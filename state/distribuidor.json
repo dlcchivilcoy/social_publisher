@@ -33,27 +33,6 @@
   }
  },
  "contenidos": {
-  "bot:video_matias-zucchi_mwmae6f5pe7w_01.mp4": {
-   "descripcion": "Atiadim y el grupo Kilómetros que Ayudan impulsan dos iniciativas solidarias en Chivilcoy con el objetivo de recaudar fondos para reactivar las propuestas acuáticas de verano destinadas a los chicos, jóvenes y adultos que asisten a la institución.\n\nLa primera actividad programada consiste en una venta de pollos asados con ensalada, prevista para el domingo 29 de noviembre al mediodía. Federico Fage, integrante de Kilómetros que Ayudan, señaló que la preventa ya está en marcha y que las reservas pueden coordinarse a través de las redes sociales de ambas entidades.\n\nLa segunda propuesta se desarrollará el domingo 6 de diciembre y consistirá en una bicicleteada solidaria y participativa por caminos rurales. El recorrido abarcará aproximadamente 25 kilómetros, sin modalidad competitiva, y se requerirá el uso obligatorio del casco para quienes formen parte del trayecto.\n\nFernanda Ré y Marcelo Videla destacaron la importancia de estas actividades para sostener un espacio valioso de recreación e inclusión, ya que lo recaudado permitirá cubrir los gastos operativos y el personal necesario para las jornadas de verano.",
-   "duracion_seg": 60.3,
-   "generado": "2026-11-18T15:44:46.000Z",
-   "id": "bot:video_matias-zucchi_mwmae6f5pe7w_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-atiadim-y-kilometros-que-ayudan",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Atiadim y Kilómetros que Ayudan organizan dos eventos solidarios",
-   "urgente": false,
-   "video_bytes": 4651078,
-   "video_mb": 4.4,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_61e46f1480540eb6.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/6YSzOjJz5kU"
-  },
   "bot:video_matias-zucchi_mwpjplbs46th_01.mp4": {
    "descripcion": "Un video registró una fuerte caída de granizo en Chivilcoy, en un sector señalado en la propia filmación como la zona de la Ruta Nacional 5 y el Parque Industrial.\n\nEn las imágenes se observa una intensa precipitación y el impacto constante de las piedras de hielo contra el suelo. El registro fue realizado desde un acceso cubierto, donde varias personas permanecían resguardadas mientras observaban el avance de la tormenta.\n\nDurante la secuencia, de unos veinte segundos de duración, la cámara recorre parte del exterior y permite apreciar la fuerza con la que caía el granizo sobre un espacio de trabajo al aire libre. Asimismo, quedaron reflejadas la abundante presencia de agua acumulada sobre la superficie y la reducción de la visibilidad provocada por el temporal.\n\nEl material documenta las severas condiciones climáticas que se presentaron en ese punto específico de la ciudad, aunque no permite determinar la duración total del fenómeno meteorológico ni si ocasionó daños materiales en instalaciones o en vehículos estacionados en el lugar.",
    "duracion_seg": 25.9,
@@ -6001,45 +5980,6 @@
   }
  },
  "publicaciones": {
-  "bot:video_matias-zucchi_mwmae6f5pe7w_01.mp4|tiktok": {
-   "actualizado": "2026-11-18T21:20:15.000Z",
-   "buffer_id": "6afe11e60d8c064ce4d65a8a",
-   "categoria": "",
-   "clave": "bot:video_matias-zucchi_mwmae6f5pe7w_01.mp4|tiktok",
-   "creado": "2026-11-18T16:00:21.000Z",
-   "dueAt": "2026-11-18T21:03:31.000Z",
-   "enviado": "2026-11-18T21:05:53.036Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-18T15:44:46.000Z",
-   "id": "bot:video_matias-zucchi_mwmae6f5pe7w_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7709620276052495637",
-   "metricas": {
-    "averageTimeWatched": 4.57,
-    "comments": 0,
-    "engagementRate": 0.82,
-    "reach": 38,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 13.93,
-    "views": 122
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-atiadim-y-kilometros-que-ayudan",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Atiadim y Kilómetros que Ayudan organizan dos eventos solidarios\n\nAmbas entidades impulsan una venta de pollos y una bicicleteada participativa en Chivilcoy para recaudar fondos. Fernanda Ré y Marcelo Videla destacaron la importancia de estas iniciativas para reactivar propuestas acuáticas de recreación e inclusión destinadas a quienes asisten a la institución.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-atiadim-y-kilometros-que-ayudan\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Atiadim y Kilómetros que Ayudan organizan dos eventos solidarios",
-   "urgente": false,
-   "vence": "2026-11-20T15:44:46.000Z",
-   "video_bytes": 4651078,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_61e46f1480540eb6.mp4",
-   "viral": false
-  },
   "bot:video_matias-zucchi_mwpjplbs46th_01.mp4|tiktok": {
    "actualizado": "2026-11-21T01:00:20.000Z",
    "buffer_id": "6b00df149ffbc8503ce541b1",
