@@ -3382,25 +3382,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/handball-superliga-de-asambal-independiente-de-chivilcoy-se-consagro",
    "volanta": "Handball"
   },
-  "web:3bf7ae35-5231-4c00-9dfe-f07b4f90cb35": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Atiadim y Kilómetros que Ayudan organizan dos eventos solidarios Atiadim y el grupo Kilómetros que Ayudan preparan dos actividades solidarias en Chivilcoy con un objetivo común: reunir los recursos necesarios para volver a poner en marcha la actividad acuática durante el verano. La iniciativa incluye una venta de pollos asados con ensalada y una bicicleteada por caminos rurales. Marcelo Videla explicó que la propuesta surge de la necesidad de recuperar una actividad importante para...",
-   "generado": "2026-11-18T15:44:13.779Z",
-   "id": "web:3bf7ae35-5231-4c00-9dfe-f07b4f90cb35",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_5dfc8b9b44524d93979b12d6ecc2fc7b~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-atiadim-y-kilometros-que-ayudan",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Atiadim y Kilómetros que Ayudan organizan dos eventos solidarios",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-solidaridad-chivilcoy-atiadim-y-kilometros-que-ayudan",
-   "volanta": "Chivilcoy · Solidaridad"
-  },
   "web:3d6dd4d6-874c-4845-9393-b40b2650e570": {
    "categoria": "",
    "descripcion": "Chivilcoy: SECUESTRARON un revólver en un allanamiento por amenazas agravadas Personal de la Subdelegación Departamental de Investigaciones (SubDDI) Chivilcoy, en un trabajo conjunto con efectivos de la Jefatura Comunal local, llevó a cabo un allanamiento en una vivienda de esta ciudad que culminó con el secuestro de un arma de fuego. La diligencia judicial se concretó en el marco de una investigación penal preparatoria caratulada como «Amenazas agravadas», en la que interviene la Unidad...",
@@ -12969,31 +12950,6 @@
    "titulo": "Superliga de ASAMBAL: Independiente de Chivilcoy se consagró campeón en ocho categorías",
    "urgente": false,
    "vence": "2026-11-19T13:55:35.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:3bf7ae35-5231-4c00-9dfe-f07b4f90cb35|x": {
-   "actualizado": "2026-11-18T16:00:21.000Z",
-   "buffer_id": "",
-   "clave": "web:3bf7ae35-5231-4c00-9dfe-f07b4f90cb35|x",
-   "creado": "2026-11-18T16:00:21.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-11-18T15:44:13.779Z",
-   "id": "web:3bf7ae35-5231-4c00-9dfe-f07b4f90cb35",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-atiadim-y-kilometros-que-ayudan",
-   "noticia": "nota:chivilcoy-solidaridad-chivilcoy-atiadim-y-kilometros-que-ayudan",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Atiadim y Kilómetros que Ayudan organizan dos eventos solidarios",
-   "urgente": false,
-   "vence": "2026-11-18T19:44:13.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
