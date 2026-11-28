@@ -266,6 +266,13 @@ def _fb_hay_lugar_reel(contar=None) -> bool:
     return True
 
 
+def _con_pregunta(caption: str, titular: str, cuerpo) -> str:
+    """28/11/2026: la pregunta para comentar al final del posteo de Facebook (utils/pregunta_final.py). El titular y
+    el link siguen arriba; la pregunta va al final. Si no hay (nota triste o Gemini no contestó), igual que antes."""
+    from utils import pregunta_final as PF
+    return PF.agregar(caption, titular, " ".join(cuerpo or []))
+
+
 def _caption_fb_reel(volanta: str, titular: str, url: str, primer: str) -> str:
     """El texto del reel: el mismo comienzo que la foto (titular y link arriba) y un resumen corto."""
     resumen = _resumen_caption(primer, 280) if primer else ""
@@ -418,7 +425,8 @@ def _postear_notas_facebook(posts_folder: Path, notes: list, dry_run: bool) -> N
                 time.sleep(falta)
         if mp4 is not None and _fb_hay_lugar_reel():
             try:
-                _publicar_reel_fb(_caption_fb_reel(volanta, titular, url, cuerpo[0] if cuerpo else ""), mp4)
+                _publicar_reel_fb(_con_pregunta(_caption_fb_reel(volanta, titular, url, cuerpo[0] if cuerpo else ""),
+                                                titular, cuerpo), mp4)
                 ultimo = time.monotonic()
                 fb_ledger.add(note["key"])
                 _save_fb_ledger(posts_folder, fb_ledger)
@@ -431,7 +439,7 @@ def _postear_notas_facebook(posts_folder: Path, notes: list, dry_run: bool) -> N
                 # Subimos la FOTO PROPIA de la nota → la imagen SIEMPRE es la correcta.
                 img = _prepare_image(note["image"])
                 try:
-                    facebook.publish(_caption_fb_nota(volanta, titular, url), img)
+                    facebook.publish(_con_pregunta(_caption_fb_nota(volanta, titular, url), titular, cuerpo), img)
                 finally:
                     if img != note["image"] and img.exists():
                         img.unlink()
@@ -869,9 +877,10 @@ def _carrusel_explicativo(note: dict, volanta: str, titular: str, cuerpo: list, 
 
 
 def _caption_individual(note: dict, volanta: str, titular: str, primer: str, site: str,
-                        reel: bool = False, resumen=None) -> str:
+                        reel: bool = False, resumen=None, pregunta: str = "") -> str:
     """El texto de cada nota en Instagram: volanta, titular, un resumen, la invitación a deslizar (en el
-    carrusel) y la WEB del diario (pedido del 18/10/2026: nunca el link de la nota) + hashtags."""
+    carrusel), la PREGUNTA para comentar (28/11/2026, utils/pregunta_final.py) y la WEB del diario (pedido del
+    18/10/2026: nunca el link de la nota) + hashtags."""
     cabeza = f"{volanta.strip().upper()}\n📰 {titular}" if (volanta or "").strip() else f"📰 {titular}"
     partes = [cabeza]
     if resumen is None:
@@ -880,6 +889,8 @@ def _caption_individual(note: dict, volanta: str, titular: str, primer: str, sit
         partes.append(resumen)
     if not reel:
         partes.append("👉 Deslizá para conocer los detalles.")
+    if pregunta:
+        partes.append(f"💬 {pregunta}")
     partes += [f"📲 Más noticias en {site}", _hashtags(note)]
     return "\n\n".join(p for p in partes if p)
 
@@ -903,9 +914,12 @@ def _instagram_individual(posts_folder: Path, notas: list, ledger: set, hoy: dat
             logger.error(f"[instagram] no se pudo armar el carrusel de «{titular[:40]}»: {e}")
             continue
         resumen = _resumen_nota(volanta, titular, cuerpo, primer)       # una sola vez: sirve a los dos textos
+        from utils import pregunta_final as PF
+        preg = PF.pregunta(titular, " ".join([primer or ""] + list(cuerpo or []))) if not dry_run else ""
         armadas.append((note, titular, placas,
-                        _caption_individual(note, volanta, titular, primer, site, reel, resumen=resumen),
-                        _caption_individual(note, volanta, titular, primer, site, resumen=resumen)))
+                        _caption_individual(note, volanta, titular, primer, site, reel, resumen=resumen,
+                                            pregunta=preg),
+                        _caption_individual(note, volanta, titular, primer, site, resumen=resumen, pregunta=preg)))
     intervalo = _intervalo_seg()
     logger.info(f"[instagram] {len(armadas)} nota(s) como {formato}, una cada {intervalo // 60} min")
     if dry_run:

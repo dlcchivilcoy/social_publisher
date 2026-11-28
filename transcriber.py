@@ -2314,6 +2314,11 @@ def run_publish_video(file: str = "", dry_run: bool = False) -> None:
         caption = yt_desc  # IG/FB parten de la descripción SEO (sin firma)
     elif hay and desc:
         caption = _caption(titulo, desc)
+    # 28/11/2026: la pregunta para comentar al final de los VIDEOS PROPIOS (antes de los hashtags, que Instagram
+    # recorta); en un fallecimiento o algo triste no va (utils/pregunta_final.py). PREGUNTA_FINAL=0 la apaga.
+    if hay and caption:
+        from utils import pregunta_final as PF
+        caption = PF.agregar(caption, titulo, texto)
     # IG/FB: nada de texto tras los primeros 5 hashtags (en YouTube va la descripción completa).
     caption = _solo_5_hashtags(caption)
     # Y si aun así se pasa de lo que entra en Instagram, se resume (no se corta al medio).
@@ -2914,7 +2919,12 @@ def _corresponsal_foto_publish(fila: dict, dry_run: bool) -> None:
                               topicos=espec.get("hashtags"),
                               sobrio=espec.get("tema") == "fallecimiento")
     yt_desc = meta["descripcion"]
-    caption = _caption_ig(_solo_5_hashtags(yt_desc), titular)
+    # 28/11/2026: la pregunta para comentar (antes de los hashtags); nunca en un fallecimiento.
+    con_pregunta = yt_desc
+    if espec.get("tema") != "fallecimiento":
+        from utils import pregunta_final as PF
+        con_pregunta = PF.agregar(yt_desc, titular, texto)
+    caption = _caption_ig(_solo_5_hashtags(con_pregunta), titular)
 
     # Fotos solas con texto de nota (3/11/2026): carrusel como las notas de la mañana, sin reel.
     carrusel = fila.get("formato") == "carrusel" and not decl
