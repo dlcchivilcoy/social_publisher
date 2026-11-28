@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/11/2026 12:00 (hora AR) · ACTIVO
+Actualizado: 28/11/2026 12:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 28/11/2026 12:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -33,10 +33,6 @@ Actualizado: 28/11/2026 12:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-27T22:40 enviado entrevistas:job00361|tiktok 
-- 2026-11-27T23:20 recibido web:80364ba0-4c1a-45c6-9d40-06eb53d67897|x 
-- 2026-11-27T23:20 recibido web:58459b5e-c957-4576-9d37-2bf95a3dd6ca|x 
-- 2026-11-27T23:20 depurado web:80364ba0-4c1a-45c6-9d40-06eb53d67897|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-27T23:20 depurado web:58459b5e-c957-4576-9d37-2bf95a3dd6ca|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-28T00:00 recibido web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d|x 
 - 2026-11-28T00:00 depurado web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d|x de la web, a X solo van las notas del diario de la mañana
@@ -58,3 +54,7 @@ Actualizado: 28/11/2026 12:00 (hora AR) · ACTIVO
 - 2026-11-28T09:00 vencido policiales:http://www.elcivismo.com.ar/notas/59435/detuviero no hubo lugar antes de su vencimiento
 - 2026-11-28T15:00 recibido web:612c2070-4d65-458b-8dc5-e8ffb611d163|x 
 - 2026-11-28T15:00 depurado web:612c2070-4d65-458b-8dc5-e8ffb611d163|x de la web, a X solo van las notas del diario de la mañana
+- 2026-11-28T15:20 recibido web:06f07899-0361-4d0d-b724-58d82de72d08|x 
+- 2026-11-28T15:20 recibido web:02bf741b-2c5e-48b2-b69f-4d6511003a0b|x 
+- 2026-11-28T15:20 depurado web:06f07899-0361-4d0d-b724-58d82de72d08|x de la web, a X solo van las notas del diario de la mañana
+- 2026-11-28T15:20 depurado web:02bf741b-2c5e-48b2-b69f-4d6511003a0b|x de la web, a X solo van las notas del diario de la mañana
