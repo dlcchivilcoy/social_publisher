@@ -3857,6 +3857,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-racing-vencio-a-gimnasia-y-es-finalista",
    "volanta": "Chivilcoy · Deportes"
   },
+  "web:612c2070-4d65-458b-8dc5-e8ffb611d163": {
+   "categoria": "",
+   "descripcion": "Municipales de Chivilcoy participaron de una protesta en la Ruta 51 Municipales de Chivilcoy participaron de un corte en la Ruta 51 y reclamaron un piso salarial. La delegación encabezada por Mario Lara acompañó la protesta realizada en el cruce con la Ruta 205, cerca de Saladillo. Los gremios pidieron mejoras salariales y la convocatoria al Consejo del Empleo Municipal. El Sindicato de Trabajadores Municipales de Chivilcoy participó de una manifestación en la intersección de las rutas 51 y...",
+   "generado": "2026-11-28T14:54:24.202Z",
+   "id": "web:612c2070-4d65-458b-8dc5-e8ffb611d163",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_620778cbeae64ada907a2e50425a0735~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/saladillo-gremiales-municipales-de-chivilcoy-participaron-de-una",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Municipales de Chivilcoy participaron de una protesta en la Ruta 51",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/saladillo-gremiales-municipales-de-chivilcoy-participaron-de-una",
+   "volanta": "Saladillo · Gremiales"
+  },
   "web:62b6ac08-1dae-4a6d-b73b-37323b3b83d6": {
    "categoria": "",
    "descripcion": "Chivilcoy: Liga Nacional: Joaquín Valinotti, tras el desahogo de Racing: “Ganamos desde la defensa y esta victoria nos va a dar mucha confianza” El base analizó el triunfo que cortó una racha adversa de cinco caídas consecutivas. Destacó la solidez del equipo para dejar al rival en 66 puntos, el respaldo del público en Chivilcoy y la paridad de una temporada exigente. Racing se reencontró con el éxito en la Liga Nacional tras superar a Lanús en su casa por 69 a 66 y su próxima parada será...",
@@ -13772,6 +13791,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:612c2070-4d65-458b-8dc5-e8ffb611d163|x": {
+   "actualizado": "2026-11-28T15:00:19.000Z",
+   "buffer_id": "",
+   "clave": "web:612c2070-4d65-458b-8dc5-e8ffb611d163|x",
+   "creado": "2026-11-28T15:00:17.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-11-28T14:54:24.202Z",
+   "id": "web:612c2070-4d65-458b-8dc5-e8ffb611d163",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/saladillo-gremiales-municipales-de-chivilcoy-participaron-de-una",
+   "noticia": "nota:saladillo-gremiales-municipales-de-chivilcoy-participaron-de-una",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Municipales de Chivilcoy participaron de una protesta en la Ruta 51\n\nGremios reclamaron un piso salarial y la convocatoria al Consejo del Empleo Municipal. La protesta se realizó cerca de Saladillo.\n\nhttps://www.diariolacampaña.com.ar/n/saladillo-gremiales-municipales-de-chivilcoy-participaron-de-una",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Municipales de Chivilcoy participaron de una protesta en la Ruta 51",
+   "urgente": false,
+   "vence": "2026-11-28T18:54:24.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:62b6ac08-1dae-4a6d-b73b-37323b3b83d6|x": {
    "actualizado": "2026-11-23T12:40:13.000Z",
    "buffer_id": "6b04180db37f5256c8d982a3",
@@ -17300,20 +17346,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_matias-zucchi_mwr66auc1o7g_01.mp4|tiktok",
-   "cuando": "2026-11-22T13:20:14.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7710981526237760789"
-  },
-  {
-   "clave": "web:2b45ee99-77fa-4008-8536-ab636885bf9e|x",
-   "cuando": "2026-11-22T16:00:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:2b45ee99-77fa-4008-8536-ab636885bf9e|x",
    "cuando": "2026-11-22T16:00:20.000Z",
@@ -21456,6 +21488,20 @@
    "cuando": "2026-11-28T09:00:30.000Z",
    "evento": "vencido",
    "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "web:612c2070-4d65-458b-8dc5-e8ffb611d163|x",
+   "cuando": "2026-11-28T15:00:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:612c2070-4d65-458b-8dc5-e8ffb611d163|x",
+   "cuando": "2026-11-28T15:00:19.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -21502,7 +21548,6 @@
   "baja:chivilcoy-salud-chivilcoy-guillermo-britos-advirtio-que-el-sanatorio": "2026-11-21T12:00:17.000Z",
   "baja:chivilcoy-servicios-chivilcoy-baja-presion-de-agua-por-una-falla": "2026-11-18T00:00:18.000Z",
   "baja:incendio-forestal-chivilcoy-emmanuel-artola-bomberos-acuden-a-un": "2026-10-31T21:40:15.000Z",
-  "bot:corresponsal_2026-10-29_matias-zucchi_mvtmrp2e9c0b": "2026-10-29T14:40:15.000Z",
   "bot:corresponsal_2026-10-29_matias-zucchi_mvtozqbggxh2": "2026-10-29T15:40:17.000Z",
   "bot:corresponsal_2026-10-29_matias-zucchi_mvu7atotqdf9": "2026-10-30T00:20:14.000Z",
   "bot:corresponsal_2026-10-30_matias-zucchi_mvu8935nq6nv": "2026-10-30T00:40:16.000Z",
@@ -21526,7 +21571,6 @@
   "bot:corresponsal_2026-11-17_juan-huertas-2284669269_mwkzazs7s9z2": "2026-11-17T18:40:17.000Z",
   "bot:corresponsal_2026-11-17_matias-zucchi_mwkzuzdfbu4w": "2026-11-18T00:00:18.000Z",
   "bot:corresponsal_2026-11-21_matias-zucchi_mwqc3v64udx0": "2026-11-21T12:00:17.000Z",
-  "bot:video_matias-zucchi_mvtn1n69ll48_01.mp4": "2026-10-29T14:40:15.000Z",
   "bot:video_matias-zucchi_mvtqggky9fnr_01.mp4": "2026-10-29T16:20:15.000Z",
   "bot:video_matias-zucchi_mvtqxhkuuza1_01.mp4": "2026-10-29T16:40:15.000Z",
   "bot:video_matias-zucchi_mvtz71lc4d46_01.mp4": "2026-10-29T20:20:13.000Z",
@@ -22017,6 +22061,7 @@
   "web:5ebf1b07-aee9-4e1a-b860-841adf1527aa": "2026-11-17T10:03:18.000Z",
   "web:60168ccc-c626-4cdc-b170-c86efab84f3d": "2026-11-16T09:00:18.000Z",
   "web:606007a3-f032-422b-ace3-ee59408ba8de": "2026-10-30T10:01:54.000Z",
+  "web:612c2070-4d65-458b-8dc5-e8ffb611d163": "2026-11-28T15:00:17.000Z",
   "web:616edca2-10fd-421a-b351-8a958b1e4519": "2026-11-06T18:00:18.000Z",
   "web:62b6ac08-1dae-4a6d-b73b-37323b3b83d6": "2026-11-23T09:03:47.000Z",
   "web:62d60b10-08a0-4e4a-b50b-4faca841dd26": "2026-11-16T10:03:28.000Z",
@@ -22047,7 +22092,6 @@
   "web:7043907f-96fa-4ca7-b7a2-aec9499785ad": "2026-11-06T10:02:35.000Z",
   "web:706eae81-2a51-4d9e-98d8-0d5709170bd0": "2026-11-27T11:40:19.000Z",
   "web:708b3dc3-89c1-4021-87b6-cceb80ad74dc": "2026-11-27T09:04:17.000Z",
-  "web:714face4-6e7c-4d56-be14-b048fd1cefb1": "2026-10-29T14:40:15.000Z",
   "web:715ed60b-7e27-4f93-b061-3e96c07992e4": "2026-11-12T10:02:44.000Z",
   "web:71906e74-9a3f-42e4-a88d-7341f49d98b3": "2026-11-05T23:20:13.000Z",
   "web:72962c62-5965-4c6f-846b-7ccd90b6b31b": "2026-11-18T10:02:51.000Z",
@@ -22055,7 +22099,6 @@
   "web:747d5ae9-2756-46ee-8d93-309ec883e498": "2026-11-18T10:02:51.000Z",
   "web:761944f8-e1c1-436a-9ef1-bf5df2286672": "2026-11-15T01:20:17.000Z",
   "web:764b2539-78a7-4f05-92a1-20413bf6f24b": "2026-11-15T18:00:17.000Z",
-  "web:76e7c276-9244-4833-b1f9-9ae148587bd5": "2026-10-29T14:40:15.000Z",
   "web:794daf57-3bf9-4a6f-b86f-2619bcbbdf44": "2026-11-26T09:06:23.000Z",
   "web:79b2a1c9-ea02-4daf-9e3e-3dd29dd81958": "2026-11-16T10:03:28.000Z",
   "web:79f11ed7-89de-45e5-a88c-d315c3f0d9f0": "2026-10-30T10:01:54.000Z",
