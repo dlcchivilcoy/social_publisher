@@ -348,6 +348,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_13ec58b6049ce221.mp4",
    "youtube_url": "https://www.youtube.com/shorts/_DOaZZ_AYs0"
   },
+  "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4": {
+   "descripcion": "Se puso en marcha la primera edición del Cross Country en las instalaciones del Club La Pampa.\n\nLa competencia deportiva cuenta con distancias competitivas de 6 y 12 kilómetros para los corredores.\n\nAdemás de las carreras principales, la jornada incluye una modalidad participativa con la realización de una caminata en el predio.",
+   "duracion_seg": 68.0,
+   "generado": "2026-11-29T12:50:01.000Z",
+   "id": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Comenzó la primera edición del Cross Country en el Club La Pampa",
+   "urgente": false,
+   "video_bytes": 20062988,
+   "video_mb": 19.1,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9d4f35373c696381.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/daKSLhUQjrc"
+  },
   "entrevistas:job00328": {
    "descripcion": "En Chivilcoy, Silvia Gonzalez, presidenta de la Fundación Estrellas Amarillas, advirtió sobre el dramático cambio en las víctimas viales. Explicó que la gravedad de los choques ahora se cobra la vida de todos los ocupantes de los vehículos.",
    "duracion_seg": null,
@@ -2611,25 +2632,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-se-lleva-a-cabo-la-quinta-edicion-de-la",
    "volanta": "Chivilcoy · Cultura"
   },
-  "web:0649b9df-9dcf-46f0-b904-cf607353f7e7": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Torneo Clausura de Primera División: Racing y Gimnasia abren una serie semifinal en el Estadio Norte Este jueves por la noche, desde las 21:00, el clásico chivilcoyano tendrá un nuevo capítulo de alto voltaje en el Estadio Norte \"Julio Nicieza\". La revancha será el domingo en el mismo horario. En la otra llave, Colón y Bragado Club ya pusieron primera. La etapa decisiva del Torneo Clausura de la Asociación Básquetbol Chivilcoy (ABCh) ingresa en su tramo más vibrante. Este jueves 19...",
-   "generado": "2026-11-19T09:04:20.624Z",
-   "id": "web:0649b9df-9dcf-46f0-b904-cf607353f7e7",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_b2f4138e953e48b79377954cbc9a2353~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/basquetbol-chivilcoy-torneo-clausura-de-primera-division-racing-y",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Torneo Clausura de Primera División: Racing y Gimnasia abren una serie semifinal en el Estadio Norte",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquetbol-chivilcoy-torneo-clausura-de-primera-division-racing-y",
-   "volanta": "Básquetbol"
-  },
   "web:06a62431-1821-4e06-8415-f2cee6c6ab22": {
    "categoria": "",
    "descripcion": "Chivilcoy: Un inspector de Migraciones está en terapia intensiva tras sufrir una agresión Tomás Destaville, de 36 años, permanece internado en la Unidad de Terapia Intensiva del Hospital Municipal de Chivilcoy tras sufrir un traumatismo de cráneo durante un episodio ocurrido el sábado por la noche, luego de los festejos de hinchas de Boca Juniors en la Plaza Principal. Su padre, Jorge Destaville, relató que el hombre estaba de visita en la ciudad y que trabaja como inspector de Migraciones en...",
@@ -3123,6 +3125,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-tradicion-chivilcoy-se-realizo-el-tradicional-desfile-de-la",
    "volanta": "Chivilcoy · Tradición"
+  },
+  "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Comenzó la primera edición del Cross Country en el Club La Pampa CHIVILCOY.– Comenzó la primera edición del Cross Country en el Club La Pampa. Se corren 6 y 12 kilómetros y se realiza una caminata.",
+   "generado": "2026-11-29T12:49:15.037Z",
+   "id": "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_b7be004c5bc944fa89442c262ab0ce46~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Comenzó la primera edición del Cross Country en el Club La Pampa",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
+   "volanta": "Chivilcoy · Deportes"
   },
   "web:2e1f463d-cd94-4055-a6a9-a12845b09bf8": {
    "categoria": "",
@@ -4606,25 +4627,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-bomberos-chivilcoy-tres-dotaciones-de-bomberos-controlaron",
    "volanta": "Chivilcoy · Bomberos"
   },
-  "web:b25195a6-8663-4776-9925-1b3d65850489": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Con oficio y experiencia, Super Moli selló su pase a la final de la LICHFA CHIVILCOY.– Tras superar una exigente llave de semifinales, Maximiliano Migueliza analizó el sufrimiento del cierre, destacó el aporte de los refuerzos y palpitó la definición del próximo sábado en Benítez. En una semifinal disputada con los dientes apretados, Super Moli logró meterse en el partido decisivo de la Liga Chivilcoyana de Fútbol Amateur (LICHFA). Luego del encuentro, una de sus figuras,...",
-   "generado": "2026-11-19T09:04:11.983Z",
-   "id": "web:b25195a6-8663-4776-9925-1b3d65850489",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_634d56fce78c4d3199f6be1a234a1b9e~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-con-oficio-y-experiencia-super-moli-sello-su",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Con oficio y experiencia, Super Moli selló su pase a la final de la LICHFA",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-amateur-chivilcoy-con-oficio-y-experiencia-super-moli-sello-su",
-   "volanta": "Fútbol Amateur"
-  },
   "web:b569c879-d38b-4d24-9658-e00056ee70e7": {
    "categoria": "",
    "descripcion": "Chivilcoy: Robaron una moto del Globo de la Muerte del Circo Safari Show El Circo Safari Show, instalado en el sector de las avenidas Ortiz y Carlos Gardel de Chivilcoy, informó el robo de una motocicleta que utiliza en el número del Globo de la Muerte. Se trata de una Yamaha XTZ azul utilizada en las funciones. Los responsables del espectáculo difundieron el hecho en Facebook y pidieron colaboración para recuperarla. Según publicaron en su cuenta oficial de Facebook, la Yamaha XTZ se...",
@@ -5252,25 +5254,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/circulo-de-atletas-chivilcoy-el-exito-deportivo-contrasto-con-las",
    "volanta": "Círculo de Atletas"
   },
-  "web:e3c0a836-b40d-420b-b76b-e8a9f383a162": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Liga Nacional: Noche de desahogo y sonrisa para Racing que venció a Lanús en un cierre vibrante CHIVILCOY.– En el marco del triunfo por 69-66 que cortó una racha adversa, Nicolás Romano superó la barrera histórica de los 10.000 puntos en la Liga Nacional. Racing Club volvió a sonreír ante su gente en una velada que quedará marcada a fuego en la memoria del básquet local. El conjunto chivilcoyano derrotó a Lanús por 69 a 66 en un duelo sumamente equilibrado, cortando así una sequía...",
-   "generado": "2026-11-19T09:04:16.318Z",
-   "id": "web:e3c0a836-b40d-420b-b76b-e8a9f383a162",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_d144e8bc0dd14c9a84ad4e16caf8ba52~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-nacional-noche-de-desahogo-y-sonrisa-para",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Liga Nacional: Noche de desahogo y sonrisa para Racing que venció a Lanús en un cierre vibrante",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-chivilcoy-liga-nacional-noche-de-desahogo-y-sonrisa-para",
-   "volanta": "Básquet"
-  },
   "web:e4274fd1-053f-4ac0-8b14-aefcffccd755": {
    "categoria": "",
    "descripcion": "Chivilcoy: Concientización acerca del Día Internacional de los Derechos de la Niñez con actividades abiertas y la inauguración de un mural Este viernes 20 de noviembre, la Municipalidad de Chivilcoy celebró el Día Internacional de los Derechos de la Niñez frente a la sede de la Dirección de Niñez, Adolescencia y Familia —dependiente de la Secretaría de Derechos Humanos, Género y Diversidad Sexual—, ubicada en Salta 110. En este marco, el secretario del área, Arturo Pertosa, explicó que la...",
@@ -5403,25 +5386,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-miss-bolivia-participo-en-la-quinta",
    "volanta": "Chivilcoy · Cultura"
-  },
-  "web:efb8b273-d909-4552-a200-a555ac7dd49f": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Torneo Federal ‘A’ - Reválida: Cuatro candidatos para un solo boleto, así se jugarán las semifinales por el segundo ascenso CHIVILCOY.– Tras una apasionante definición de cuartos de final, Cipolletti, Olimpo, Douglas Haig y Sarmiento de La Banda quedaron a un paso de la final del Reducido. Los partidos de ida se disputarán este domingo 22 de noviembre en Pergamino y Santiago del Estero. El Torneo Federal ‘A’ entra en su recta definitiva. Con San Martín de Formosa ya consagrado y...",
-   "generado": "2026-11-19T09:04:06.981Z",
-   "id": "web:efb8b273-d909-4552-a200-a555ac7dd49f",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_79fc35bac3fc49899b0bde5d5afe8ffe~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-torneo-federal-a-revalida-cuatro-candidatos-para-un",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Torneo Federal ‘A’ - Reválida: Cuatro candidatos para un solo boleto, así se jugarán las semifinales por el segundo ascenso",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-chivilcoy-torneo-federal-a-revalida-cuatro-candidatos-para-un",
-   "volanta": "Fútbol"
   },
   "web:f1f5b74d-dab6-4cbf-b460-011968d98b30": {
    "categoria": "",
@@ -6672,15 +6636,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T00:20:13.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-11-29T13:00:25.000Z",
+   "buffer_id": "6b0c21f2b0c89c1e602dffe1",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok",
    "creado": "2026-11-29T00:20:13.000Z",
-   "dueAt": "",
+   "dueAt": "2026-11-29T14:03:26.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-11-29T00:15:16.000Z",
    "id": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4",
    "intentos": 0,
@@ -6729,15 +6693,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T00:40:13.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-11-29T13:00:25.000Z",
+   "buffer_id": "6b0c21f17efd61abd33a9bb3",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok",
    "creado": "2026-11-29T00:40:13.000Z",
-   "dueAt": "",
+   "dueAt": "2026-11-29T13:43:30.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-11-29T00:32:49.000Z",
    "id": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4",
    "intentos": 0,
@@ -6786,15 +6750,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T01:00:19.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-11-29T13:00:25.000Z",
+   "buffer_id": "6b0c21f16bb6589bea78c07e",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok",
    "creado": "2026-11-29T01:00:19.000Z",
-   "dueAt": "",
+   "dueAt": "2026-11-29T13:23:01.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-11-29T00:51:04.000Z",
    "id": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4",
    "intentos": 0,
@@ -6840,6 +6804,62 @@
    "vence": "2026-11-29T02:51:04.000Z",
    "video_bytes": 9459789,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_13ec58b6049ce221.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok": {
+   "actualizado": "2026-11-29T13:00:25.000Z",
+   "buffer_id": "6b0c21ef7efd61abd33a99ba",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok",
+   "creado": "2026-11-29T13:00:22.000Z",
+   "dueAt": "2026-11-29T13:03:44.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-11-29T12:50:01.000Z",
+   "id": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Comenzó la primera edición del Cross Country en el Club La Pampa\n\nSe puso en marcha la primera edición del Cross Country en las instalaciones del Club La Pampa. La competencia deportiva cuenta con distancias competitivas de 6 y 12 kilómetros para los corredores. Además de las carreras principales, la jornada incluye una modalidad participativa con la realización de una caminata en el predio.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Comenzó la primera edición del Cross Country en el Club La Pampa",
+   "urgente": false,
+   "vence": "2026-12-01T12:50:01.000Z",
+   "video_bytes": 20062988,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9d4f35373c696381.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x": {
+   "actualizado": "2026-11-29T13:00:25.000Z",
+   "buffer_id": "6b0c21ebb0c89c1e602df6f1",
+   "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x",
+   "creado": "2026-11-29T13:00:22.000Z",
+   "dueAt": "2026-11-29T13:02:05.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-11-29T12:50:01.000Z",
+   "id": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Comenzó la primera edición del Cross Country en el Club La Pampa\n\nEl evento cuenta con distancias de 6 y 12 kilómetros para corredores. Además, la jornada incluye una caminata participativa en el predio.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Comenzó la primera edición del Cross Country en el Club La Pampa",
+   "urgente": false,
+   "vence": "2026-11-29T14:50:01.000Z",
+   "video_bytes": 20062988,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9d4f35373c696381.mp4",
    "viral": false
   },
   "entrevistas:job00328|tiktok": {
@@ -11259,44 +11279,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:0649b9df-9dcf-46f0-b904-cf607353f7e7|x": {
-   "actualizado": "2026-11-19T12:40:15.000Z",
-   "buffer_id": "6afed6c6ffd0192517ab2257",
-   "clave": "web:0649b9df-9dcf-46f0-b904-cf607353f7e7|x",
-   "creado": "2026-11-19T09:05:46.000Z",
-   "dueAt": "2026-11-19T12:25:28.000Z",
-   "enviado": "2026-11-19T12:25:31.162Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-19T09:04:20.624Z",
-   "id": "web:0649b9df-9dcf-46f0-b904-cf607353f7e7",
-   "ig_hora": "2026-11-19T12:25:35.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2123392221160395145",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 9.68,
-    "impressions": 31,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/basquetbol-chivilcoy-torneo-clausura-de-primera-division-racing-y",
-   "noticia": "nota:basquetbol-chivilcoy-torneo-clausura-de-primera-division-racing-y",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Torneo Clausura de Primera División: Racing y Gimnasia abren una serie semifinal en el Estadio Norte\n\nhttps://www.diariolacampaña.com.ar/n/basquetbol-chivilcoy-torneo-clausura-de-primera-division-racing-y",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Torneo Clausura de Primera División: Racing y Gimnasia abren una serie semifinal en el Estadio Norte",
-   "urgente": false,
-   "vence": "2026-11-19T13:25:35.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:06a62431-1821-4e06-8415-f2cee6c6ab22|x": {
    "actualizado": "2026-11-24T16:00:25.000Z",
    "buffer_id": "",
@@ -12150,6 +12132,31 @@
    "titulo": "Chivilcoy: Se realizó el tradicional desfile de la Fiesta del Resero de El Fogón",
    "urgente": false,
    "vence": "2026-11-22T19:59:32.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3|x": {
+   "actualizado": "2026-11-29T13:00:22.000Z",
+   "buffer_id": "",
+   "clave": "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3|x",
+   "creado": "2026-11-29T13:00:22.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-11-29T12:49:15.037Z",
+   "id": "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Comenzó la primera edición del Cross Country en el Club La Pampa",
+   "urgente": false,
+   "vence": "2026-11-29T16:49:15.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -14624,44 +14631,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:b25195a6-8663-4776-9925-1b3d65850489|x": {
-   "actualizado": "2026-11-19T12:40:15.000Z",
-   "buffer_id": "6afed20f7c25de751c32ec14",
-   "clave": "web:b25195a6-8663-4776-9925-1b3d65850489|x",
-   "creado": "2026-11-19T09:05:46.000Z",
-   "dueAt": "2026-11-19T11:55:31.000Z",
-   "enviado": "2026-11-19T11:55:46.227Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-19T09:04:11.983Z",
-   "id": "web:b25195a6-8663-4776-9925-1b3d65850489",
-   "ig_hora": "2026-11-19T11:55:35.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2123384734680039471",
-   "metricas": {
-    "clicks": 2,
-    "comments": 0,
-    "engagementRate": 8.33,
-    "impressions": 36,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-con-oficio-y-experiencia-super-moli-sello-su",
-   "noticia": "nota:futbol-amateur-chivilcoy-con-oficio-y-experiencia-super-moli-sello-su",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Con oficio y experiencia, Super Moli selló su pase a la final de la LICHFA\n\nMaximiliano Migueliza analizó el pase de ronda, destacó a los refuerzos y palpitó el partido decisivo.\n\nhttps://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-con-oficio-y-experiencia-super-moli-sello-su",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Con oficio y experiencia, Super Moli selló su pase a la final de la LICHFA",
-   "urgente": false,
-   "vence": "2026-11-19T13:04:11.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:b569c879-d38b-4d24-9658-e00056ee70e7|x": {
    "actualizado": "2026-11-21T16:40:22.000Z",
    "buffer_id": "",
@@ -15740,44 +15709,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:e3c0a836-b40d-420b-b76b-e8a9f383a162|x": {
-   "actualizado": "2026-11-19T12:40:15.000Z",
-   "buffer_id": "6afed6c4ffd0192517ab1eb6",
-   "clave": "web:e3c0a836-b40d-420b-b76b-e8a9f383a162|x",
-   "creado": "2026-11-19T09:05:46.000Z",
-   "dueAt": "2026-11-19T12:10:09.000Z",
-   "enviado": "2026-11-19T12:10:16.189Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-19T09:04:16.318Z",
-   "id": "web:e3c0a836-b40d-420b-b76b-e8a9f383a162",
-   "ig_hora": "2026-11-19T12:10:35.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2123388383468687810",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 2.44,
-    "impressions": 41,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-nacional-noche-de-desahogo-y-sonrisa-para",
-   "noticia": "nota:basquet-chivilcoy-liga-nacional-noche-de-desahogo-y-sonrisa-para",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Liga Nacional: Noche de desahogo y sonrisa para Racing que venció a Lanús en un cierre vibrante\n\nNicolás Romano superó los 10.000 puntos en la Liga Nacional durante el triunfo de Racing Club ante Lanús por 69-66.\n\nhttps://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-nacional-noche-de-desahogo-y-sonrisa-para",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Liga Nacional: Noche de desahogo y sonrisa para Racing que venció a Lanús en un cierre vibrante",
-   "urgente": false,
-   "vence": "2026-11-19T13:10:35.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:e4274fd1-053f-4ac0-8b14-aefcffccd755|x": {
    "actualizado": "2026-11-23T10:40:13.000Z",
    "buffer_id": "6b04055551038c931bab2778",
@@ -15993,44 +15924,6 @@
    "titulo": "Chivilcoy: Miss Bolivia participó en la quinta edición de la FLICH",
    "urgente": false,
    "vence": "2026-11-23T17:18:22.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:efb8b273-d909-4552-a200-a555ac7dd49f|x": {
-   "actualizado": "2026-11-19T12:40:15.000Z",
-   "buffer_id": "6afecd6dec3834f154509d49",
-   "clave": "web:efb8b273-d909-4552-a200-a555ac7dd49f|x",
-   "creado": "2026-11-19T09:05:46.000Z",
-   "dueAt": "2026-11-19T11:40:06.000Z",
-   "enviado": "2026-11-19T11:40:16.299Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-19T09:04:06.981Z",
-   "id": "web:efb8b273-d909-4552-a200-a555ac7dd49f",
-   "ig_hora": "2026-11-19T11:40:35.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2123380834006716631",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 6.25,
-    "impressions": 16,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-torneo-federal-a-revalida-cuatro-candidatos-para-un",
-   "noticia": "nota:futbol-chivilcoy-torneo-federal-a-revalida-cuatro-candidatos-para-un",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Torneo Federal ‘A’ - Reválida: Cuatro candidatos para un solo boleto, así se jugarán las semifinales por el segundo ascenso\n\nhttps://www.diariolacampaña.com.ar/n/futbol-chivilcoy-torneo-federal-a-revalida-cuatro-candidatos-para-un",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Torneo Federal ‘A’ - Reválida: Cuatro candidatos para un solo boleto, así se jugarán las semifinales por el segundo ascenso",
-   "urgente": false,
-   "vence": "2026-11-19T13:04:06.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -16565,69 +16458,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:e4274fd1-053f-4ac0-8b14-aefcffccd755|x",
-   "cuando": "2026-11-23T09:04:39.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:33a866e0-a7fe-4701-ac8b-885a55855c7e|x",
-   "cuando": "2026-11-23T09:04:47.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:3f8887ff-4fa1-4011-9138-62d2d037d36b|x",
-   "cuando": "2026-11-23T09:04:54.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:97069d4b-6dd1-45f5-83f8-f19d0e9df3ba|x",
-   "cuando": "2026-11-23T09:05:03.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:0905cc0b-2dcc-44a0-a8b2-c7b651813a28|x",
-   "cuando": "2026-11-23T09:05:05.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:0a15fc2c-0108-44f3-b021-e0f9df166285|x",
-   "cuando": "2026-11-23T09:05:07.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:228b6d6b-86cb-4392-a8ca-6599d475ecc3|x",
-   "cuando": "2026-11-23T09:05:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b0401cb9c207fed958ba5fb",
-   "clave": "web:228b6d6b-86cb-4392-a8ca-6599d475ecc3|x",
-   "cuando": "2026-11-23T09:05:17.000Z",
-   "dueAt": "2026-11-23T09:08:55.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b0401cb00ec56c26fef44c9",
    "clave": "web:0a15fc2c-0108-44f3-b021-e0f9df166285|x",
@@ -20720,11 +20550,69 @@
    "cuando": "2026-11-29T09:00:27.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2126864547176669462"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x",
+   "cuando": "2026-11-29T13:00:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok",
+   "cuando": "2026-11-29T13:00:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3|x",
+   "cuando": "2026-11-29T13:00:25.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b0c21ebb0c89c1e602df6f1",
+   "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x",
+   "cuando": "2026-11-29T13:00:34.000Z",
+   "dueAt": "2026-11-29T13:02:05.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b0c21ef7efd61abd33a99ba",
+   "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok",
+   "cuando": "2026-11-29T13:00:34.000Z",
+   "dueAt": "2026-11-29T13:03:44.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b0c21f16bb6589bea78c07e",
+   "clave": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok",
+   "cuando": "2026-11-29T13:00:34.000Z",
+   "dueAt": "2026-11-29T13:23:01.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b0c21f17efd61abd33a9bb3",
+   "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok",
+   "cuando": "2026-11-29T13:00:34.000Z",
+   "dueAt": "2026-11-29T13:43:30.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b0c21f2b0c89c1e602dffe1",
+   "clave": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok",
+   "cuando": "2026-11-29T13:00:34.000Z",
+   "dueAt": "2026-11-29T14:03:26.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-11-19 10",
    "2026-11-19 18",
    "2026-11-19 21",
    "2026-11-20 10",
@@ -20753,7 +20641,8 @@
    "2026-11-27 21",
    "2026-11-28 10",
    "2026-11-28 18",
-   "2026-11-28 21"
+   "2026-11-28 21",
+   "2026-11-29 10"
   ]
  },
  "ultima_limpieza_release": "2026-11-29",
@@ -20833,6 +20722,7 @@
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4": "2026-11-29T00:20:13.000Z",
   "bot:video_matias-zucchi_mx13npcg2h28_01.mp4": "2026-11-29T00:40:13.000Z",
   "bot:video_matias-zucchi_mx14acv50oyw_01.mp4": "2026-11-29T01:00:19.000Z",
+  "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4": "2026-11-29T13:00:22.000Z",
   "entrevistas:job00265": "2026-10-30T16:20:14.000Z",
   "entrevistas:job00266": "2026-10-30T17:00:20.000Z",
   "entrevistas:job00267": "2026-10-30T17:40:14.000Z",
@@ -21168,6 +21058,7 @@
   "web:2a28c1ac-35c5-477c-ae7f-6d0c714c6d79": "2026-11-20T09:03:47.000Z",
   "web:2a3acecc-93f5-47dc-8a55-ab56cc4a7f0b": "2026-11-12T10:02:44.000Z",
   "web:2b45ee99-77fa-4008-8536-ab636885bf9e": "2026-11-22T16:00:16.000Z",
+  "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3": "2026-11-29T13:00:22.000Z",
   "web:2c6f475b-bc10-4a41-b949-4390268a7b97": "2026-11-02T10:03:22.000Z",
   "web:2c8c4ee8-0fd4-4a9f-ab59-ace34d375557": "2026-11-12T10:02:44.000Z",
   "web:2cd145f9-d647-4204-81bc-4c12d0944591": "2026-11-02T10:03:22.000Z",
