@@ -1,23 +1,23 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/11/2026 16:20 (hora AR) · ACTIVO
+Actualizado: 29/11/2026 16:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 4 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 5 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 6 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 4 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 53 · likes 0
+- X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 50 · likes 0
 - X · Reels del bot: 14 con métricas · mediana vistas/impresiones 50 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 82 · likes 0
 - X · Notas web: 75 con métricas · mediana vistas/impresiones 25 · likes 0
@@ -34,7 +34,6 @@ Actualizado: 29/11/2026 16:20 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-29T13:00 programado bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok 
 - 2026-11-29T13:00 programado bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok 
 - 2026-11-29T13:00 programado bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok 
 - 2026-11-29T13:00 programado bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok 
@@ -59,3 +58,4 @@ Actualizado: 29/11/2026 16:20 (hora AR) · ACTIVO
 - 2026-11-29T19:20 recibido bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok 
 - 2026-11-29T19:20 recibido web:24ad8d45-84a7-4b12-8b0a-35c9c0cc84d5|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-11-29T19:20 programado bot:video_matias-zucchi_mx27ghiddt15_01.mp4|x 
+- 2026-11-29T19:40 enviado bot:video_matias-zucchi_mx27ghiddt15_01.mp4|x 
