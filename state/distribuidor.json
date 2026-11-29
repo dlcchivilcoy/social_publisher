@@ -6971,15 +6971,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T19:20:13.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-11-29T21:00:19.000Z",
+   "buffer_id": "6b0c92687409e3e862afd5b3",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok",
    "creado": "2026-11-29T19:20:13.000Z",
-   "dueAt": "",
+   "dueAt": "2026-11-29T21:23:24.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-11-29T19:08:00.000Z",
    "id": "bot:video_matias-zucchi_mx27ghiddt15_01.mp4",
    "intentos": 0,
@@ -7028,15 +7028,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T20:20:15.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-11-29T21:00:19.000Z",
+   "buffer_id": "6b0c9265ccd88670282ce551",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|tiktok",
    "creado": "2026-11-29T20:20:15.000Z",
-   "dueAt": "",
+   "dueAt": "2026-11-29T21:03:02.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-11-29T20:12:42.000Z",
    "id": "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4",
    "intentos": 0,
@@ -16541,18 +16541,6 @@
  },
  "registro": [
   {
-   "clave": "web:62b6ac08-1dae-4a6d-b73b-37323b3b83d6|x",
-   "cuando": "2026-11-23T12:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2124833847770489338"
-  },
-  {
-   "clave": "web:ba8e819e-fc43-4315-8b96-fd90deb06634|x",
-   "cuando": "2026-11-23T12:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2124841332338311468"
-  },
-  {
    "clave": "web:d29b119d-8f9b-47c4-8582-f320c151dbba|x",
    "cuando": "2026-11-23T12:40:14.000Z",
    "evento": "enviado",
@@ -20701,11 +20689,24 @@
    "cuando": "2026-11-29T20:40:15.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2127136266772779074"
+  },
+  {
+   "buffer_id": "6b0c9265ccd88670282ce551",
+   "clave": "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|tiktok",
+   "cuando": "2026-11-29T21:00:25.000Z",
+   "dueAt": "2026-11-29T21:03:02.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b0c92687409e3e862afd5b3",
+   "clave": "bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok",
+   "cuando": "2026-11-29T21:00:25.000Z",
+   "dueAt": "2026-11-29T21:23:24.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-11-19 18",
    "2026-11-19 21",
    "2026-11-20 10",
    "2026-11-20 18",
@@ -20734,7 +20735,8 @@
    "2026-11-28 10",
    "2026-11-28 18",
    "2026-11-28 21",
-   "2026-11-29 10"
+   "2026-11-29 10",
+   "2026-11-29 18"
   ]
  },
  "ultima_limpieza_release": "2026-11-29",
@@ -20744,6 +20746,7 @@
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
   "baja:chivilcoy-deportes-se-realizara-el-torneo-intercolegial-de-ajedrez": "2026-10-31T21:40:15.000Z",
   "baja:chivilcoy-murio-un-joven-de-22-anos-tras-chocar-con-su-moto-2efdaf": "2026-11-16T00:20:15.000Z",
+  "baja:chivilcoy-policiales-chivilcoy-denuncian-un-intento-de-asalto-a-un": "2026-11-29T21:00:19.000Z",
   "baja:chivilcoy-salud-chivilcoy-guillermo-britos-advirtio-que-el-sanatorio": "2026-11-21T12:00:17.000Z",
   "baja:chivilcoy-servicios-chivilcoy-baja-presion-de-agua-por-una-falla": "2026-11-18T00:00:18.000Z",
   "baja:incendio-forestal-chivilcoy-emmanuel-artola-bomberos-acuden-a-un": "2026-10-31T21:40:15.000Z",
@@ -20764,6 +20767,7 @@
   "bot:corresponsal_2026-11-17_juan-huertas-2284669269_mwkzazs7s9z2": "2026-11-17T18:40:17.000Z",
   "bot:corresponsal_2026-11-17_matias-zucchi_mwkzuzdfbu4w": "2026-11-18T00:00:18.000Z",
   "bot:corresponsal_2026-11-21_matias-zucchi_mwqc3v64udx0": "2026-11-21T12:00:17.000Z",
+  "bot:corresponsal_2026-11-29_matias-zucchi_mx1w8z8360o0": "2026-11-29T21:00:19.000Z",
   "bot:video_matias-zucchi_mvvldft40mvd_01.mp4": "2026-10-30T23:40:18.000Z",
   "bot:video_matias-zucchi_mvvsxaoqghzp_01.mp4": "2026-10-31T09:00:16.000Z",
   "bot:video_matias-zucchi_mvwm7s2vy1m8_01.mp4": "2026-10-31T16:40:18.000Z",
@@ -21107,7 +21111,7 @@
   "web:14192db7-5d91-4203-a34b-3cc4138f57f8": "2026-11-19T13:20:14.000Z",
   "web:14c161cd-c8d1-48e8-8946-281aee6be5d2": "2026-11-17T10:03:18.000Z",
   "web:160a1c97-6c1f-4723-8b48-a54f7405c098": "2026-11-09T10:20:14.000Z",
-  "web:17311e83-a947-4ded-bccf-476490c8666c": "2026-11-29T14:00:23.000Z",
+  "web:17311e83-a947-4ded-bccf-476490c8666c": "2026-11-29T21:00:19.000Z",
   "web:18542f99-eee2-4a32-b4a1-6ef1af84ede2": "2026-11-05T10:02:30.000Z",
   "web:191fa87d-084e-4d11-bc6e-011231dad2c0": "2026-11-04T09:00:19.000Z",
   "web:19a4e6dc-921a-46cf-ace1-21162f872a9b": "2026-11-26T09:06:23.000Z",

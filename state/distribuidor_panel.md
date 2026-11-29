@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/11/2026 17:40 (hora AR) · ACTIVO
+Actualizado: 29/11/2026 18:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 29/11/2026 17:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 3 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 4 | 0 | 2 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 4 | 2 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 9 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,16 +27,12 @@ Actualizado: 29/11/2026 17:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
-- TikTok · Reels del bot · Se juega el triangular final de Cadetes en básquet femenino — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Reels del bot · Se disputan las finales del torneo local de Newcom — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-29T14:00 recibido web:17311e83-a947-4ded-bccf-476490c8666c|x 
-- 2026-11-29T14:00 depurado web:17311e83-a947-4ded-bccf-476490c8666c|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-29T14:20 recibido web:1c353424-a81f-47ac-b4fc-e2e07986aa15|x 
 - 2026-11-29T14:20 depurado web:1c353424-a81f-47ac-b4fc-e2e07986aa15|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-29T14:20 enviado bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok 
@@ -60,3 +56,5 @@ Actualizado: 29/11/2026 17:40 (hora AR) · ACTIVO
 - 2026-11-29T20:20 recibido web:5aada20c-d99e-4653-98ee-bb06a636ad80|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-11-29T20:20 programado bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|x 
 - 2026-11-29T20:40 enviado bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|x 
+- 2026-11-29T21:00 programado bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|tiktok 
+- 2026-11-29T21:00 programado bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok 
