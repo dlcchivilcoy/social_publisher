@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/11/2026 16:00 (hora AR) · ACTIVO
+Actualizado: 29/11/2026 16:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 4 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 4 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 7 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,13 @@ Actualizado: 29/11/2026 16:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Reels del bot · Se disputan las finales del torneo local de Newcom — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-29T13:00 recibido bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x 
-- 2026-11-29T13:00 recibido bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok 
-- 2026-11-29T13:00 recibido web:2bd542c5-b3a3-4e12-8540-bdef9445baf3|x la misma noticia ya sale en X (Reels del bot, pendiente)
-- 2026-11-29T13:00 programado bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x 
 - 2026-11-29T13:00 programado bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok 
 - 2026-11-29T13:00 programado bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok 
 - 2026-11-29T13:00 programado bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok 
@@ -58,3 +55,7 @@ Actualizado: 29/11/2026 16:00 (hora AR) · ACTIVO
 - 2026-11-29T17:40 depurado web:6b968f59-dc78-440a-b959-dde514b3fd1f|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-29T18:00 recibido web:9bad26bd-7b73-4685-97f7-f5a566251d01|x 
 - 2026-11-29T18:00 depurado web:9bad26bd-7b73-4685-97f7-f5a566251d01|x de la web, a X solo van las notas del diario de la mañana
+- 2026-11-29T19:20 recibido bot:video_matias-zucchi_mx27ghiddt15_01.mp4|x 
+- 2026-11-29T19:20 recibido bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok 
+- 2026-11-29T19:20 recibido web:24ad8d45-84a7-4b12-8b0a-35c9c0cc84d5|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-11-29T19:20 programado bot:video_matias-zucchi_mx27ghiddt15_01.mp4|x 
