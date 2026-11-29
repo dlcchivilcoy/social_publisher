@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 25,
     "scheduled": 0,
-    "sent": 7
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-11-28T00:20:15.000Z"
+   "visto": "2026-11-29T00:40:24.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 19
+    "sent": 1
    },
    "pausado": false,
-   "visto": "2026-11-28T00:20:15.000Z"
+   "visto": "2026-11-29T00:40:24.000Z"
   }
  },
  "contenidos": {
@@ -305,6 +305,27 @@
    "video_mb": 7.5,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_98dfc54f303672b9.mp4",
    "youtube_url": "https://www.youtube.com/shorts/veGIDQntn6Y"
+  },
+  "bot:video_matias-zucchi_mx13npcg2h28_01.mp4": {
+   "descripcion": "La Biblioteca de Tango \"Gaspar Astarita\", que funcionaba en la Cafetería La Perla, quedará en guarda en la Biblioteca Popular Dr. Antonio Novaro de Chivilcoy. La medida se presentó en el marco de la Noche de los Museos y busca preservar un valioso material cultural cuyo destino generaba preocupación tras el cierre del tradicional establecimiento.\n\nEl acervo se construyó a lo largo del tiempo gracias al aporte de clientes y colaboradores del café. Según detallaron Marcela Del Río y Susana Fahey, la colección incluye 83 libros sobre el género, además de letras, folletos, programas de espectáculos y testimonios con firmas y dedicatorias, todo resguardado en el característico mueble fileteado.\n\nDurante el acto de entrega se recordó la incertidumbre provocada por el cese de actividades de La Perla, un espacio sumamente valorado por vecinos y visitantes. Las gestiones alcanzadas permitieron encontrar en la Biblioteca Popular una alternativa para evitar la dispersión de este patrimonio local.\n\nEl acuerdo establece una guarda inicial por tres años. A lo largo de este período, las obras podrán consultarse exclusivamente en sala y no estarán disponibles para préstamo domiciliario, ya que todavía no forman parte formal del patrimonio de la institución.",
+   "duracion_seg": 63.2,
+   "generado": "2026-11-29T00:32:49.000Z",
+   "id": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro",
+   "urgente": false,
+   "video_bytes": 6082813,
+   "video_mb": 5.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_c9aff933e9605a08.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/MJJkFVkGtIQ"
   },
   "entrevistas:job00328": {
    "descripcion": "En Chivilcoy, Silvia Gonzalez, presidenta de la Fundación Estrellas Amarillas, advirtió sobre el dramático cambio en las víctimas viales. Explicó que la gravedad de los choques ahora se cobra la vida de todos los ocupantes de los vehículos.",
@@ -3621,6 +3642,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/gorostiaga-transito-secuestraron-la-camioneta-que-se-fugo-tras-un",
    "volanta": "Gorostiaga · Tránsito"
   },
+  "web:5162e6cd-e108-4256-af2d-a246c9d8c866": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro CHIVILCOY.– La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Popular Novaro. La colección “Gaspar Astarita”, formada con aportes de clientes y colaboradores de la cafetería, tendrá resguardo en la institución de Chivilcoy. La iniciativa busca preservar libros y documentos vinculados con la historia del tango. La Biblioteca de Tango “Gaspar Astarita”, que funcionaba en Cafetería La...",
+   "generado": "2026-11-29T00:32:08.628Z",
+   "id": "web:5162e6cd-e108-4256-af2d-a246c9d8c866",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_e33fe718a9ec40bfb2f629254b816a95~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
+   "volanta": "Chivilcoy · Cultura"
+  },
   "web:52e07397-06d1-46f3-be67-3d5ae940b537": {
    "categoria": "",
    "descripcion": "Chivilcoy: Iván Bothin destacó el alcance de la Ley Joaquín, la seguridad en clubes, en los espacios públicos y piletas CHIVILCOY.– El referente del espacio ‘Papa Previene’, Iván Bothin, dialogó con Radio del Centro tras la sanción definitiva en el Senado de la Nación de la denominada Ley Joaquín. La flamante normativa busca fiscalizar y garantizar estándares estrictos de seguridad e infraestructura en instalaciones deportivas y recreativas en todo el territorio nacional, con la premisa...",
@@ -6817,18 +6857,19 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|x": {
-   "actualizado": "2026-11-29T00:20:17.000Z",
+   "actualizado": "2026-11-29T00:40:24.000Z",
    "buffer_id": "6b0b6fc25e276ead9fe650b4",
    "clave": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|x",
    "creado": "2026-11-29T00:20:13.000Z",
    "dueAt": "2026-11-29T00:22:46.000Z",
+   "enviado": "2026-11-29T00:23:06.730Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-29T00:15:16.000Z",
    "id": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2126834300293120181",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-novaro-sumo-literatura-y",
    "noticia": "nota:chivilcoy-cultura-chivilcoy-la-biblioteca-novaro-sumo-literatura-y",
    "origen": "bot",
@@ -6842,6 +6883,62 @@
    "vence": "2026-11-29T02:15:16.000Z",
    "video_bytes": 7885763,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_98dfc54f303672b9.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok": {
+   "actualizado": "2026-11-29T00:40:13.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok",
+   "creado": "2026-11-29T00:40:13.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-11-29T00:32:49.000Z",
+   "id": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro\n\nLa colección Gaspar Astarita fue trasladada a la institución de Chivilcoy para preservar el material cultural tras el cierre del café. El acuerdo fijó una guarda inicial por tres años en la que las obras solo podrán consultarse en sala.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro",
+   "urgente": false,
+   "vence": "2026-12-01T00:32:49.000Z",
+   "video_bytes": 6082813,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_c9aff933e9605a08.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|x": {
+   "actualizado": "2026-11-29T00:40:24.000Z",
+   "buffer_id": "6b0b747864285fb3374d0063",
+   "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|x",
+   "creado": "2026-11-29T00:40:13.000Z",
+   "dueAt": "2026-11-29T00:42:05.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-11-29T00:32:49.000Z",
+   "id": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
+   "noticia": "nota:chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro\n\nEl espacio preservará este valioso acervo cultural tras el cierre de la cafetería. El acuerdo establece una guarda inicial por tres años para consulta exclusiva en sala.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro",
+   "urgente": false,
+   "vence": "2026-11-29T02:32:49.000Z",
+   "video_bytes": 6082813,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_c9aff933e9605a08.mp4",
    "viral": false
   },
   "entrevistas:job00328|tiktok": {
@@ -13117,6 +13214,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:5162e6cd-e108-4256-af2d-a246c9d8c866|x": {
+   "actualizado": "2026-11-29T00:40:13.000Z",
+   "buffer_id": "",
+   "clave": "web:5162e6cd-e108-4256-af2d-a246c9d8c866|x",
+   "creado": "2026-11-29T00:40:13.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-11-29T00:32:08.628Z",
+   "id": "web:5162e6cd-e108-4256-af2d-a246c9d8c866",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
+   "noticia": "nota:chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro",
+   "urgente": false,
+   "vence": "2026-11-29T04:32:08.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:52e07397-06d1-46f3-be67-3d5ae940b537|x": {
    "actualizado": "2026-11-24T09:20:46.000Z",
    "buffer_id": "6b055302e7f2021e56832532",
@@ -16894,42 +17016,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b038212846b0ee907c9da32",
-   "clave": "bot:video_matias-zucchi_mwscbcaibvm2_01.mp4|tiktok",
-   "cuando": "2026-11-23T00:00:19.000Z",
-   "dueAt": "2026-11-23T00:03:18.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwscbcaibvm2_01.mp4|tiktok",
-   "cuando": "2026-11-23T00:20:18.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7711150826638593301"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/choque-entre-autos-en-chacabuco.html|x",
-   "cuando": "2026-11-23T02:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/|x",
-   "cuando": "2026-11-23T02:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "buffer_id": "6b03a2e1d864a011051385b2",
-   "clave": "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/|x",
-   "cuando": "2026-11-23T02:20:17.000Z",
-   "dueAt": "2026-11-23T02:23:32.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31215/fin-de-semana-largo-con-dos-aprehendidos-por-resistencia-a-la-autoridad-y-un-hecho-de-dano.html|x",
    "cuando": "2026-11-23T02:40:16.000Z",
@@ -21052,6 +21138,43 @@
    "cuando": "2026-11-29T00:20:18.000Z",
    "dueAt": "2026-11-29T00:22:46.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|x",
+   "cuando": "2026-11-29T00:40:15.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok",
+   "cuando": "2026-11-29T00:40:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:5162e6cd-e108-4256-af2d-a246c9d8c866|x",
+   "cuando": "2026-11-29T00:40:24.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|x",
+   "cuando": "2026-11-29T00:40:24.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2126834300293120181"
+  },
+  {
+   "buffer_id": "6b0b747864285fb3374d0063",
+   "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|x",
+   "cuando": "2026-11-29T00:40:24.000Z",
+   "dueAt": "2026-11-29T00:42:05.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21089,7 +21212,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-11-29",
- "ultima_sync": "2026-11-28T00:20:15.000Z",
+ "ultima_sync": "2026-11-29T00:40:24.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -21098,7 +21221,6 @@
   "baja:chivilcoy-salud-chivilcoy-guillermo-britos-advirtio-que-el-sanatorio": "2026-11-21T12:00:17.000Z",
   "baja:chivilcoy-servicios-chivilcoy-baja-presion-de-agua-por-una-falla": "2026-11-18T00:00:18.000Z",
   "baja:incendio-forestal-chivilcoy-emmanuel-artola-bomberos-acuden-a-un": "2026-10-31T21:40:15.000Z",
-  "bot:corresponsal_2026-10-30_matias-zucchi_mvu8935nq6nv": "2026-10-30T00:40:16.000Z",
   "bot:corresponsal_2026-10-30_matias-zucchi_mvua3jscgnsj": "2026-10-30T01:20:15.000Z",
   "bot:corresponsal_2026-10-30_matias-zucchi_mvubc79tl6va": "2026-10-30T02:00:19.000Z",
   "bot:corresponsal_2026-10-30_matias-zucchi_mvvc2tlbm6k3": "2026-10-30T19:20:18.000Z",
@@ -21166,6 +21288,7 @@
   "bot:video_matias-zucchi_mwywfyb710ld_01.mp4": "2026-11-27T11:40:19.000Z",
   "bot:video_matias-zucchi_mwziihamszrj_01.mp4": "2026-11-27T22:00:18.000Z",
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4": "2026-11-29T00:20:13.000Z",
+  "bot:video_matias-zucchi_mx13npcg2h28_01.mp4": "2026-11-29T00:40:13.000Z",
   "entrevistas:job00265": "2026-10-30T16:20:14.000Z",
   "entrevistas:job00266": "2026-10-30T17:00:20.000Z",
   "entrevistas:job00267": "2026-10-30T17:40:14.000Z",
@@ -21540,7 +21663,6 @@
   "web:3fae7597-04b8-4378-8e2d-22c4f444cefd": "2026-11-04T10:20:13.000Z",
   "web:415bcffd-26ca-41bb-807f-0d3961339b5c": "2026-10-30T10:01:54.000Z",
   "web:418d89ff-d0d5-4393-a00a-aa5a186423df": "2026-11-24T09:03:24.000Z",
-  "web:41b50fea-05eb-4988-89d9-dc639e73ba72": "2026-10-30T00:40:16.000Z",
   "web:41ee3e32-bcc0-459d-bd54-85372c380544": "2026-11-17T09:00:20.000Z",
   "web:436624c4-dead-4338-b58f-541ff1196bfe": "2026-10-31T21:20:16.000Z",
   "web:43a80259-224c-4361-b631-3814b78880dc": "2026-11-20T09:03:47.000Z",
@@ -21571,6 +21693,7 @@
   "web:50ef56fd-4c47-4dfd-b6a7-6c243fec43e7": "2026-11-22T02:00:23.000Z",
   "web:51250292-3f3e-4b65-8aa7-227449825ad0": "2026-11-25T23:40:16.000Z",
   "web:512d8f8c-4b67-478b-90a4-9a8f2c6c2110": "2026-11-20T13:40:15.000Z",
+  "web:5162e6cd-e108-4256-af2d-a246c9d8c866": "2026-11-29T00:40:13.000Z",
   "web:51d406e0-8d07-4bc1-b1c2-9567feb03776": "2026-11-11T10:02:35.000Z",
   "web:520b9327-4abb-4720-aa44-9684331b9ca6": "2026-11-04T22:40:21.000Z",
   "web:5296a026-93a3-4ae5-a568-78482a52580c": "2026-11-15T17:00:25.000Z",
