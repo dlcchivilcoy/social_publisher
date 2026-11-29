@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-11-29T02:00:25.000Z"
+   "visto": "2026-11-29T09:00:27.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 3
+    "sent": 4
    },
    "pausado": false,
-   "visto": "2026-11-29T02:00:25.000Z"
+   "visto": "2026-11-29T09:00:27.000Z"
   }
  },
  "contenidos": {
@@ -1549,32 +1549,6 @@
    "volanta": "Condena en Mercedes",
    "youtube_url": "https://youtube.com/shorts/Y1Zo10E7_pw"
   },
-  "policiales:https://www.abcsaladillo.com.ar/general/la-patrulla-rural-secuestro-trasmallos-en-del-carril/": {
-   "categoria": "otro_policial",
-   "descripcion": "El Comando de Prevención Rural interceptó a dos infractores que utilizaban mallas prohibidas en el arroyo Saladillo. El material fue incautado.",
-   "distancia_km": 82.0,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-19T02:46:26.000Z",
-   "id": "policiales:https://www.abcsaladillo.com.ar/general/la-patrulla-rural-secuestro-trasmallos-en-del-carril/",
-   "localidad": "Del Carril",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/del-carril-secuestraron-redes-ilegales-de-pesca-en-el-arroyo-a3532d",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 4,
-   "radio_ok": true,
-   "texto_tiktok": "La Patrulla Rural sorprendió a dos personas empleando redes de tipo trasmallo en aguas prohibidas.\n\nEl procedimiento se llevó a cabo sobre el arroyo Saladillo, en la localidad de Del Carril.\n\nLos agentes incautaron los elementos de pesca y elevaron las actuaciones al Juzgado Municipal de Faltas local.\n\nDesde la fuerza recordaron que la normativa bonaerense prohíbe el uso de redes y autoriza únicamente la caña.\n\n📲 Más noticias de Del Carril en www.diariolacampaña.com.ar\n\n#DelCarril #Policiales #BuenosAires",
-   "tipo": "video",
-   "titulo": "Secuestran redes ilegales de pesca en un arroyo de Del Carril",
-   "urgente": false,
-   "video_bytes": 90637,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-19_0134_05_roque-perez_secuestran-redes-ilegales-de-p.mp4",
-   "volanta": "Operativo en Del Carril",
-   "youtube_url": "https://youtube.com/shorts/GPxtCaTIk7I"
-  },
   "policiales:https://www.bragadoinforma.com.ar/nota/31210/un-motociclista-resulto-herido-tras-chocar-contra-una-camioneta-en-pellegrini-y-combate-de-san-lorenzo.html": {
    "categoria": "accidente_vial",
    "descripcion": "Leandro Del Basto, de 35 años, debió ser llevado de urgencia al hospital tras impactar con su moto contra una camioneta en Pellegrini y Combate de San Lorenzo.",
@@ -1861,32 +1835,6 @@
    "volanta": "Hallazgo en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/hPITNMN9hjo"
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/11/incidente-con-demorados-entre-chacabuco.html": {
-   "categoria": "otro_policial",
-   "descripcion": "Personal de la Patrulla Rural interceptó a dos hombres en el camino que une Chacabuco con Irala. Uno llevaba un machete y habían intentado escapar tras el llamado de una mujer que denunció el robo de su nieto a su propio padre.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-19T02:02:08.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/11/incidente-con-demorados-entre-chacabuco.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-dos-hombres-tras-el-robo-de-una-moto-y-91f54c",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Un operativo policial culminó con la aprehensión de dos sospechosos en el camino rural que vincula a Chacabuco con la localidad de Irala.\n\nLa intervención se originó tras una alerta telefónica sobre la presencia de personas sospechosas y la denuncia de una mujer que indicó que su nieto le había sustraído una moto Gilera a su padre con intenciones de venderla.\n\nEfectivos de la Patrulla Rural divisaron a los involucrados junto a un automóvil antes del puente sobre el Río Salado.\n\nAl intentar su identificación, los sujetos intentaron fuga hacia un campo cercano pero fueron rápidamente reducidos, incautándose además un arma blanca tipo machete.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #PatrullaRural #Seguridad #BuenosAires",
-   "tipo": "video",
-   "titulo": "Demoraron a dos sospechosos tras un robo de moto entre Chacabuco e Irala",
-   "urgente": false,
-   "video_bytes": 82429,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-19_0134_01_chacabuco_demoraron-a-dos-sospechosos-tr.mp4",
-   "volanta": "Incidente en el camino a Irala",
-   "youtube_url": "https://youtube.com/shorts/frctnc1FdMc"
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/11/le-robaron-temprano-en-chacabuco.html": {
    "categoria": "robo",
    "descripcion": "Delincuentes le sustrajeron el motovehículo a un vecino en las inmediaciones de Hipólito Yrigoyen y Falucho. La víctima radicó la denuncia en la Comisaría local.",
@@ -1991,32 +1939,6 @@
    "volanta": "Zona rural de Chacabuco",
    "youtube_url": "https://youtube.com/shorts/QwgeVBSuBJY"
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/11/nuevo-robo-en-una-zina-particular-de.html": {
-   "categoria": "robo",
-   "descripcion": "Delincuentes sustrajeron dos bicicletas, una marca Shifter y una Schwinn, durante la madrugada en una zona alejada del centro de Chacabuco. Intentaron estafar a la dueña pidiendo un rescate.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-19T03:02:13.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/11/nuevo-robo-en-una-zina-particular-de.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-robaron-dos-bicicletas-una-marca-shifter-y-una-12cd27",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Delincuentes ingresaron durante la madrugada a una propiedad ubicada en la continuación de la calle Andrés de Vera, en las inmediaciones de la sede de la colectividad boliviana de Chacabuco.\n\nLos ladrones se llevaron dos bicicletas, una marca Shifter y la otra marca Schwinn.\n\nPosteriormente, la damnificada sufrió un intento de estafa telefónica cuando una persona con acento paraguayo le exigió 70 mil pesos de rescate a cambio de devolverle los rodados.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Inseguridad #Robo #BuenosAires",
-   "tipo": "video",
-   "titulo": "Robaron dos bicicletas, una marca Shifter y una Schwinn, en la madrugada de Chacabuco",
-   "urgente": false,
-   "video_bytes": 112358,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-19_0134_06_chacabuco_robaron-dos-bicicletas-una-mar.mp4",
-   "volanta": "Robo en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/EOiBgga_Q2I"
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/11/nuevo21112026.html": {
    "categoria": "robo",
    "descripcion": "Delincuentes ingresaron a una vivienda durante la madrugada y se llevaron una motocicleta marca Motomel tras dañar el cierre del portón. Ocurrió en la ciudad de Chacabuco.",
@@ -2120,32 +2042,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-22_0134_03_chacabuco_muri-un-alba-il-tras-recibir-u.mp4",
    "volanta": "Accidente laboral en Junín",
    "youtube_url": "https://youtube.com/shorts/0P7KiZg7X6o"
-  },
-  "policiales:https://www.diariodemocracia.com/policiales/348231-robaron-una-caja-de-seguridad-en-un-estudio-contab": {
-   "categoria": "robo",
-   "descripcion": "Un sujeto de 31 años fue capturado durante un operativo policial en Junín luego de sustraer una caja de seguridad con millonarias sumas de dinero y cheques de un estudio profesional.",
-   "distancia_km": 91.2,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-19T02:32:13.000Z",
-   "id": "policiales:https://www.diariodemocracia.com/policiales/348231-robaron-una-caja-de-seguridad-en-un-estudio-contab",
-   "localidad": "Junín",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-cayo-un-hombre-de-31-anos-tras-robar-una-caja-fuerte-y-50e404",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 8,
-   "radio_ok": true,
-   "texto_tiktok": "Un estudio jurídico contable ubicado en la calle Coronel Suárez al 100 fue blanco de un importante asalto donde desconocidos se apoderaron de una caja fuerte.\n\nTras tareas investigativas que incluyeron análisis de cámaras, agentes del Grupo Táctico Operativo identificaron al presunto autor del delito.\n\nDurante un procedimiento de urgencia en un domicilio de Narbondo al 200, los efectivos detuvieron a un hombre de 31 años.\n\nEn el lugar incautaron el dinero robado, documentación y valores bancarios que fueron restituidos a su dueño por orden judicial.\n\n📲 Más noticias de Junín en www.diariolacampaña.com.ar\n\n#Junin #Policiales #Robo #Seguridad #BuenosAires",
-   "tipo": "video",
-   "titulo": "Cayó un hombre de 31 años tras robar una caja fuerte en Junín y recuperaron el botín",
-   "urgente": false,
-   "video_bytes": 100590,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-19_0134_04_chacabuco_cay-un-hombre-de-31-a-os-tras-.mp4",
-   "volanta": "Robo en Junín",
-   "youtube_url": "https://youtube.com/shorts/D88uCjxMrB4"
   },
   "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna": {
    "categoria": "otro_policial",
@@ -2303,6 +2199,32 @@
    "volanta": "Robo en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/1R4VU4sP77o"
   },
+  "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171": {
+   "categoria": "accidente_vial",
+   "descripcion": "Un motociclista sufrió la fractura de muñeca y rótula derechas tras impactar contra una camioneta estacionada. Fue asistido por la doctora Gorosito y derivado al hospital.",
+   "distancia_km": 61.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-11-29T02:47:57.000Z",
+   "id": "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171",
+   "localidad": "25 de Mayo",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-motociclista-sufrio-graves-fracturas-tras-chocar-71ec83",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un motociclista terminó internado en el hospital municipal tras protagonizar un fuerte choque en la avenida 25 de Mayo de esta localidad.\n\nEl hecho ocurrió este sábado cuando una moto marca Honda impactó violentamente contra una camioneta Fiat Toro que se encontraba estacionada.\n\nComo consecuencia del violento impacto, el conductor del rodado menor sufrió fractura de muñeca y rótula derechas, por lo que requirió urgente asistencia médica.\n\nEn el lugar trabajaron efectivos policiales, agentes de Seguridad Vial, personal de Defensa Civil y una ambulancia a cargo de la doctora Gorosito.\n\n📲 Más noticias de 25 de Mayo en www.diariolacampaña.com.ar\n\n#25DeMayo #SiniestroVial #AccidenteDeMoto #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Motociclista grave tras chocar contra una camioneta estacionada en 25 de Mayo",
+   "urgente": false,
+   "video_bytes": 101357,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-29_0132_06_bolivar_motociclista-grave-tras-chocar.mp4",
+   "volanta": "Siniestro vial en 25 de Mayo",
+   "youtube_url": "https://youtube.com/shorts/oOqT57eTf4k"
+  },
   "policiales:https://www.junindigital.com/policiales/2026-11-19-10-15-0-junin-dos-hombres-aprehendidos-tras-esclarecer-un-robo-a-un-comercio": {
    "categoria": "robo",
    "descripcion": "Capturaron a un joven de 19 años señalado por sustraer dinero de un negocio tras romper la entrada. En el operativo arrestaron a otro sujeto de 34 por atacar a los efectivos con piedras.",
@@ -2355,6 +2277,32 @@
    "volanta": "Operativo policial en Junín",
    "youtube_url": "https://youtube.com/shorts/dMSqNIdsaS8"
   },
+  "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco": {
+   "categoria": "otro_policial",
+   "descripcion": "Mariana Castronuevo, de 53 años, volcó con su camioneta Jeep blanca en la Ruta Nacional 7, entre el acceso Hipólito Yrigoyen y La Spada Rota. La conductora fue encandilada por el sol y no sufrió lesiones.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-11-29T03:03:32.000Z",
+   "id": "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-volco-una-camioneta-en-la-ruta-7-y-la-conductora-04581c",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 4,
+   "radio_ok": true,
+   "texto_tiktok": "Una vecina protagonizó un impresionante vuelco este viernes por la tarde sobre la banquina de la Ruta Nacional 7, en cercanías a la ciudad de Chacabuco.\n\nEl episodio vial tuvo lugar en el tramo que se extiende entre el acceso Hipólito Yrigoyen y la zona conocida como La Spada Rota.\n\nLa conductora del rodado fue identificada como Mariana Castronuevo, de 53 años, quien iba al mando de una camioneta Jeep de color blanco.\n\nSegún informaron fuentes oficiales, la automovilista perdió el control del vehículo luego de ser encandilada por la luz solar, aunque afortunadamente no sufrió lesiones.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Volcó una camioneta sobre la Ruta 7 a la altura de Chacabuco",
+   "urgente": false,
+   "video_bytes": 88868,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-29_0132_07_junin_volc-una-camioneta-sobre-la-ru.mp4",
+   "volanta": "Vuelco en la Ruta 7",
+   "youtube_url": "https://youtube.com/shorts/qyUtnTLaQU8"
+  },
   "policiales:https://www.junindigital.com/policiales/2026-11-28-21-14-0-esclarecieron-dos-robos-en-distintos-puntos-de-junin-y-aprehendieron-a-los-autores": {
    "categoria": "robo",
    "descripcion": "La policía detuvo a dos hombres de 34 y 53 años, acusados de cometer robos en una escuela, una peluquería y una zona industrial. Secuestraron una notebook, un monitor, una máquina de cortar cabello, un carro y una camioneta.",
@@ -2381,32 +2329,6 @@
    "volanta": "Operativos policiales en Junín",
    "youtube_url": "https://youtube.com/shorts/bO0Ww_d57A4"
   },
-  "policiales:https://www.lamanana.com.ar/detuvieron-a-un-hombre-por-violencia-de-genero-reiterada/": {
-   "categoria": "violencia_genero",
-   "descripcion": "Un individuo fue apresado por la policía tras presentarse dos veces en un día en la casa de su expareja. Violó restricciones judiciales y la intimidó.",
-   "distancia_km": 61.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-19T02:18:14.000Z",
-   "id": "policiales:https://www.lamanana.com.ar/detuvieron-a-un-hombre-por-violencia-de-genero-reiterada/",
-   "localidad": "25 de Mayo",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-arrestaron-a-un-sujeto-por-desobedecer-restricciones-80ef22",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "radio_ok": true,
-   "texto_tiktok": "La detención se concretó tras reiteradas llamadas de alerta emitidas desde el domicilio de la víctima.\n\nEl agresor se había presentado en dos ocasiones en la misma jornada para intimidarla.\n\nLas actuaciones quedaron bajo la órbita de la fiscalía local a la espera de su declaración indagatoria.\n\n📲 Más noticias de 25 de Mayo en www.diariolacampaña.com.ar\n\n#25DeMayo #ViolenciaDeGenero #Detenido #Policiales #BuenosAires",
-   "tipo": "video",
-   "titulo": "Capturan a un hombre que hostigó a su expareja e incumplió la prohibición de acercamiento",
-   "urgente": false,
-   "video_bytes": 110111,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-19_0134_02_25-de-mayo_capturan-a-un-hombre-que-hosti.mp4",
-   "volanta": "Violencia de género en 25 de Mayo",
-   "youtube_url": "https://youtube.com/shorts/N3Hra_x5jYI"
-  },
   "policiales:https://www.lamanana.com.ar/perdidas-totales-tras-el-incendio-de-una-vivienda/": {
    "categoria": "incendio",
    "descripcion": "El fuego consumió por completo una vivienda este jueves por la tarde. Tres dotaciones de bomberos combatieron el foco ígneo para evitar daños en inmuebles vecinos y una mujer recibió asistencia médica tras sufrir una crisis nerviosa.",
@@ -2432,32 +2354,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-20_0132_04_25-de-mayo_destrucci-n-total-de-una-casa-.mp4",
    "volanta": "Incendio en 25 de Mayo",
    "youtube_url": "https://youtube.com/shorts/OgiuA5F3i5w"
-  },
-  "policiales:https://www.latrochadigital.com.ar/2026/11/18/un-hombre-murio-en-un-violento-accidente-sobre-la-ruta-5/": {
-   "categoria": "otro_policial",
-   "descripcion": "Un conductor falleció tras chocar su camioneta Toyota Hilux contra un camión de La Serenísima en la Ruta Nacional 5, a la altura de 9 de Julio. El tránsito quedó interrumpido y trabajaron en el lugar bomberos y personal policial.",
-   "distancia_km": 99.4,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-19T03:18:06.000Z",
-   "id": "policiales:https://www.latrochadigital.com.ar/2026/11/18/un-hombre-murio-en-un-violento-accidente-sobre-la-ruta-5/",
-   "localidad": "9 de Julio",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/tragedia-en-la-ruta-5-en-9-de-julio-murio-el-conductor-de-una-224403",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 9,
-   "radio_ok": true,
-   "texto_tiktok": "Un trágico choque en la Ruta Nacional 5 dejó como saldo la muerte del conductor de una camioneta Toyota Hilux.\n\nEl hecho ocurrió anoche cerca de una estación de servicio en jurisdicción de 9 de Julio, cuando el rodado menor ingresaba desde el acceso a Cadret.\n\nAllí colisionó con un camión de la empresa La Serenísima, cuyo acoplado quedó atravesado sobre la calzada en posición de tijera.\n\nTrabajaron en el lugar bomberos voluntarios, agentes policiales, personal de Guardia urbana y una ambulancia para ordenar el tránsito y peritar la zona.\n\n📲 Más noticias de 9 de Julio en www.diariolacampaña.com.ar\n\n#9DeJulio #Policiales #BuenosAires",
-   "tipo": "video",
-   "titulo": "Murió un hombre en un fuerte choque entre un camión y una Hilux en la Ruta 5",
-   "urgente": false,
-   "video_bytes": 105371,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-19_0134_10_9-de-julio_muri-un-hombre-en-un-fuerte-ch.mp4",
-   "volanta": "Siniestro vial en 9 de Julio",
-   "youtube_url": "https://youtube.com/shorts/9B9sbOhOa88"
   },
   "policiales:https://www.latrochadigital.com.ar/2026/11/20/felipe-fort-protagonizo-un-accidente-en-la-ruta-5/": {
    "categoria": "otro_policial",
@@ -10204,18 +10100,19 @@
    "viral": false
   },
   "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/|x": {
-   "actualizado": "2026-11-29T02:20:23.000Z",
+   "actualizado": "2026-11-29T09:00:27.000Z",
    "buffer_id": "6b0b8be85d4376bde3f7e893",
    "clave": "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/|x",
    "creado": "2026-11-29T02:20:12.000Z",
    "dueAt": "2026-11-29T02:23:14.000Z",
+   "enviado": "2026-11-29T02:23:18.138Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-29T02:03:13.000Z",
    "id": "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2126864547176669462",
    "nota_url": "https://www.diariolacampaña.com.ar/n/lobos-voraz-incendio-en-la-galeria-spinosa-afecto-varios-02dd0f",
    "noticia": "nota:lobos-voraz-incendio-en-la-galeria-spinosa-afecto-varios-02dd0f",
    "origen": "policiales",
@@ -10285,33 +10182,6 @@
    "video_bytes": 103403,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-20_0132_07_mercedes_excapit-n-de-la-bonaerense-con.mp4",
    "viral": true
-  },
-  "policiales:https://www.abcsaladillo.com.ar/general/la-patrulla-rural-secuestro-trasmallos-en-del-carril/|x": {
-   "actualizado": "2026-11-19T09:00:23.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.abcsaladillo.com.ar/general/la-patrulla-rural-secuestro-trasmallos-en-del-carril/|x",
-   "creado": "2026-11-19T09:00:19.000Z",
-   "dueAt": "",
-   "error": "no hubo lugar antes de su vencimiento",
-   "estado": "vencido",
-   "generado": "2026-11-19T02:46:26.000Z",
-   "id": "policiales:https://www.abcsaladillo.com.ar/general/la-patrulla-rural-secuestro-trasmallos-en-del-carril/",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/del-carril-secuestraron-redes-ilegales-de-pesca-en-el-arroyo-a3532d",
-   "noticia": "nota:del-carril-secuestraron-redes-ilegales-de-pesca-en-el-arroyo-a3532d",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 4,
-   "texto": "Secuestran redes ilegales de pesca en un arroyo de Del Carril\n\nEl Comando de Prevención Rural interceptó a dos infractores que utilizaban mallas prohibidas en el arroyo Saladillo. El material fue incautado.\n\nhttps://www.diariolacampaña.com.ar/n/del-carril-secuestraron-redes-ilegales-de-pesca-en-el-arroyo-a3532d",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Secuestran redes ilegales de pesca en un arroyo de Del Carril",
-   "urgente": false,
-   "vence": "2026-11-19T04:46:26.000Z",
-   "video_bytes": 90637,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-19_0134_05_roque-perez_secuestran-redes-ilegales-de-p.mp4",
-   "viral": false
   },
   "policiales:https://www.bragadoinforma.com.ar/nota/31210/un-motociclista-resulto-herido-tras-chocar-contra-una-camioneta-en-pellegrini-y-combate-de-san-lorenzo.html|x": {
    "actualizado": "2026-11-21T02:40:31.000Z",
@@ -10461,14 +10331,14 @@
    "viral": false
   },
   "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html|x": {
-   "actualizado": "2026-11-29T02:40:14.000Z",
+   "actualizado": "2026-11-29T09:00:27.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html|x",
    "creado": "2026-11-29T02:40:14.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-11-29T02:33:15.000Z",
    "id": "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html",
    "intentos": 0,
@@ -10635,43 +10505,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-22_0134_02_chacabuco_hallaron-este-s-bado-una-moto-.mp4",
    "viral": false
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/11/incidente-con-demorados-entre-chacabuco.html|x": {
-   "actualizado": "2026-11-19T02:40:23.000Z",
-   "buffer_id": "6afe5ce946636f319e7ebdad",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/incidente-con-demorados-entre-chacabuco.html|x",
-   "creado": "2026-11-19T02:20:21.000Z",
-   "dueAt": "2026-11-19T02:23:27.000Z",
-   "enviado": "2026-11-19T02:23:33.401Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-19T02:02:08.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/11/incidente-con-demorados-entre-chacabuco.html",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2123240732467105866",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 85,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-dos-hombres-tras-el-robo-de-una-moto-y-91f54c",
-   "noticia": "nota:chacabuco-demoraron-a-dos-hombres-tras-el-robo-de-una-moto-y-91f54c",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Demoraron a dos sospechosos tras un robo de moto entre Chacabuco e Irala\n\nLa Patrulla Rural interceptó a dos hombres armados con un machete. Habían intentado escapar tras la denuncia de una mujer por el robo que sufrió su nieto.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-dos-hombres-tras-el-robo-de-una-moto-y-91f54c",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Demoraron a dos sospechosos tras un robo de moto entre Chacabuco e Irala",
-   "urgente": false,
-   "vence": "2026-11-19T04:02:08.000Z",
-   "video_bytes": 82429,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-19_0134_01_chacabuco_demoraron-a-dos-sospechosos-tr.mp4",
-   "viral": false
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/11/le-robaron-temprano-en-chacabuco.html|x": {
    "actualizado": "2026-11-21T09:00:36.000Z",
    "buffer_id": "",
@@ -10781,33 +10614,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-23_0134_10_chacabuco_denunciaron-un-robo-en-un-esta.mp4",
    "viral": false
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/11/nuevo-robo-en-una-zina-particular-de.html|x": {
-   "actualizado": "2026-11-19T09:00:23.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/nuevo-robo-en-una-zina-particular-de.html|x",
-   "creado": "2026-11-19T09:00:19.000Z",
-   "dueAt": "",
-   "error": "no hubo lugar antes de su vencimiento",
-   "estado": "vencido",
-   "generado": "2026-11-19T03:02:13.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/11/nuevo-robo-en-una-zina-particular-de.html",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-robaron-dos-bicicletas-una-marca-shifter-y-una-12cd27",
-   "noticia": "nota:chacabuco-robaron-dos-bicicletas-una-marca-shifter-y-una-12cd27",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Robaron dos bicicletas, una marca Shifter y una Schwinn, en la madrugada de Chacabuco\n\nEl hecho ocurrió en una zona alejada del centro. Además, los ladrones intentaron estafar a la dueña pidiendo un rescate.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-robaron-dos-bicicletas-una-marca-shifter-y-una-12cd27",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Robaron dos bicicletas, una marca Shifter y una Schwinn, en la madrugada de Chacabuco",
-   "urgente": false,
-   "vence": "2026-11-19T05:02:13.000Z",
-   "video_bytes": 112358,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-19_0134_06_chacabuco_robaron-dos-bicicletas-una-mar.mp4",
-   "viral": false
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/11/nuevo21112026.html|x": {
    "actualizado": "2026-11-22T09:00:31.000Z",
    "buffer_id": "",
@@ -10915,34 +10721,6 @@
    "vence": "2026-11-22T04:18:19.000Z",
    "video_bytes": 93360,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-22_0134_03_chacabuco_muri-un-alba-il-tras-recibir-u.mp4",
-   "viral": false
-  },
-  "policiales:https://www.diariodemocracia.com/policiales/348231-robaron-una-caja-de-seguridad-en-un-estudio-contab|x": {
-   "actualizado": "2026-11-19T09:00:23.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/348231-robaron-una-caja-de-seguridad-en-un-estudio-contab|x",
-   "creado": "2026-11-19T02:40:14.000Z",
-   "dueAt": "",
-   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "vencido",
-   "generado": "2026-11-19T02:32:13.000Z",
-   "id": "policiales:https://www.diariodemocracia.com/policiales/348231-robaron-una-caja-de-seguridad-en-un-estudio-contab",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-cayo-un-hombre-de-31-anos-tras-robar-una-caja-fuerte-y-50e404",
-   "noticia": "nota:junin-cayo-un-hombre-de-31-anos-tras-robar-una-caja-fuerte-y-50e404",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 8,
-   "texto": "Cayó un hombre de 31 años tras robar una caja fuerte en Junín y recuperaron el botín\n\nhttps://www.diariolacampaña.com.ar/n/junin-cayo-un-hombre-de-31-anos-tras-robar-una-caja-fuerte-y-50e404",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Cayó un hombre de 31 años tras robar una caja fuerte en Junín y recuperaron el botín",
-   "urgente": false,
-   "vence": "2026-11-19T04:32:13.000Z",
-   "video_bytes": 100590,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-19_0134_04_chacabuco_cay-un-hombre-de-31-a-os-tras-.mp4",
    "viral": false
   },
   "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna|x": {
@@ -11120,6 +10898,33 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-27_0132_02_chacabuco_detuvieron-a-un-sospechoso-por.mp4",
    "viral": false
   },
+  "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171|x": {
+   "actualizado": "2026-11-29T09:00:27.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171|x",
+   "creado": "2026-11-29T09:00:17.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-11-29T02:47:57.000Z",
+   "id": "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-motociclista-sufrio-graves-fracturas-tras-chocar-71ec83",
+   "noticia": "nota:25-de-mayo-motociclista-sufrio-graves-fracturas-tras-chocar-71ec83",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Motociclista grave tras chocar contra una camioneta estacionada en 25 de Mayo\n\nUn motociclista sufrió la fractura de muñeca y rótula derechas tras impactar contra una camioneta estacionada. Fue asistido por la doctora Gorosito y derivado al hospital.\n\nhttps://www.diariolacampaña.com.ar/n/25-de-mayo-motociclista-sufrio-graves-fracturas-tras-chocar-71ec83",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Motociclista grave tras chocar contra una camioneta estacionada en 25 de Mayo",
+   "urgente": false,
+   "vence": "2026-11-29T04:47:57.000Z",
+   "video_bytes": 101357,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-29_0132_06_bolivar_motociclista-grave-tras-chocar.mp4",
+   "viral": false
+  },
   "policiales:https://www.junindigital.com/policiales/2026-11-19-10-15-0-junin-dos-hombres-aprehendidos-tras-esclarecer-un-robo-a-un-comercio|x": {
    "actualizado": "2026-11-20T09:00:29.000Z",
    "buffer_id": "",
@@ -11175,15 +10980,42 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-21_0133_05_junin_aprehendieron-a-un-joven-y-sec.mp4",
    "viral": false
   },
+  "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco|x": {
+   "actualizado": "2026-11-29T09:00:27.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco|x",
+   "creado": "2026-11-29T09:00:17.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-11-29T03:03:32.000Z",
+   "id": "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-volco-una-camioneta-en-la-ruta-7-y-la-conductora-04581c",
+   "noticia": "nota:chacabuco-volco-una-camioneta-en-la-ruta-7-y-la-conductora-04581c",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 4,
+   "texto": "Volcó una camioneta sobre la Ruta 7 a la altura de Chacabuco\n\nMariana Castronuevo, de 53 años, volcó con su camioneta Jeep blanca en la Ruta Nacional 7, entre el acceso Hipólito Yrigoyen y La Spada Rota.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-volco-una-camioneta-en-la-ruta-7-y-la-conductora-04581c",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Volcó una camioneta sobre la Ruta 7 a la altura de Chacabuco",
+   "urgente": false,
+   "vence": "2026-11-29T05:03:32.000Z",
+   "video_bytes": 88868,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-29_0132_07_junin_volc-una-camioneta-sobre-la-ru.mp4",
+   "viral": false
+  },
   "policiales:https://www.junindigital.com/policiales/2026-11-28-21-14-0-esclarecieron-dos-robos-en-distintos-puntos-de-junin-y-aprehendieron-a-los-autores|x": {
-   "actualizado": "2026-11-29T02:20:12.000Z",
+   "actualizado": "2026-11-29T09:00:27.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.junindigital.com/policiales/2026-11-28-21-14-0-esclarecieron-dos-robos-en-distintos-puntos-de-junin-y-aprehendieron-a-los-autores|x",
    "creado": "2026-11-29T02:20:12.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-11-29T02:18:23.000Z",
    "id": "policiales:https://www.junindigital.com/policiales/2026-11-28-21-14-0-esclarecieron-dos-robos-en-distintos-puntos-de-junin-y-aprehendieron-a-los-autores",
    "intentos": 0,
@@ -11201,34 +11033,6 @@
    "vence": "2026-11-29T04:18:23.000Z",
    "video_bytes": 81940,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-29_0132_03_junin_dos-detenidos-y-secuestros-tra.mp4",
-   "viral": false
-  },
-  "policiales:https://www.lamanana.com.ar/detuvieron-a-un-hombre-por-violencia-de-genero-reiterada/|x": {
-   "actualizado": "2026-11-19T09:00:23.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.lamanana.com.ar/detuvieron-a-un-hombre-por-violencia-de-genero-reiterada/|x",
-   "creado": "2026-11-19T02:20:21.000Z",
-   "dueAt": "",
-   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "vencido",
-   "generado": "2026-11-19T02:18:14.000Z",
-   "id": "policiales:https://www.lamanana.com.ar/detuvieron-a-un-hombre-por-violencia-de-genero-reiterada/",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-arrestaron-a-un-sujeto-por-desobedecer-restricciones-80ef22",
-   "noticia": "nota:25-de-mayo-arrestaron-a-un-sujeto-por-desobedecer-restricciones-80ef22",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Capturan a un hombre que hostigó a su expareja e incumplió la prohibición de acercamiento\n\nUn individuo fue apresado por la policía tras presentarse dos veces en un día en la casa de su expareja. Violó restricciones judiciales y la intimidó.\n\nhttps://www.diariolacampaña.com.ar/n/25-de-mayo-arrestaron-a-un-sujeto-por-desobedecer-restricciones-80ef22",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Capturan a un hombre que hostigó a su expareja e incumplió la prohibición de acercamiento",
-   "urgente": false,
-   "vence": "2026-11-19T04:18:14.000Z",
-   "video_bytes": 110111,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-19_0134_02_25-de-mayo_capturan-a-un-hombre-que-hosti.mp4",
    "viral": false
   },
   "policiales:https://www.lamanana.com.ar/perdidas-totales-tras-el-incendio-de-una-vivienda/|x": {
@@ -11258,33 +11062,6 @@
    "video_bytes": 120550,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-20_0132_04_25-de-mayo_destrucci-n-total-de-una-casa-.mp4",
    "viral": false
-  },
-  "policiales:https://www.latrochadigital.com.ar/2026/11/18/un-hombre-murio-en-un-violento-accidente-sobre-la-ruta-5/|x": {
-   "actualizado": "2026-11-19T09:00:23.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.latrochadigital.com.ar/2026/11/18/un-hombre-murio-en-un-violento-accidente-sobre-la-ruta-5/|x",
-   "creado": "2026-11-19T09:00:19.000Z",
-   "dueAt": "",
-   "error": "no hubo lugar antes de su vencimiento",
-   "estado": "vencido",
-   "generado": "2026-11-19T03:18:06.000Z",
-   "id": "policiales:https://www.latrochadigital.com.ar/2026/11/18/un-hombre-murio-en-un-violento-accidente-sobre-la-ruta-5/",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/tragedia-en-la-ruta-5-en-9-de-julio-murio-el-conductor-de-una-224403",
-   "noticia": "nota:tragedia-en-la-ruta-5-en-9-de-julio-murio-el-conductor-de-una-224403",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 9,
-   "texto": "Murió un hombre en un fuerte choque entre un camión y una Hilux en la Ruta 5\n\nEl siniestro ocurrió a la altura de 9 de Julio con un vehículo de La Serenísima. El tránsito fue interrumpido mientras trabajaron bomberos y policías.\n\nhttps://www.diariolacampaña.com.ar/n/tragedia-en-la-ruta-5-en-9-de-julio-murio-el-conductor-de-una-224403",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Murió un hombre en un fuerte choque entre un camión y una Hilux en la Ruta 5",
-   "urgente": false,
-   "vence": "2026-11-19T05:18:06.000Z",
-   "video_bytes": 105371,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-19_0134_10_9-de-julio_muri-un-hombre-en-un-fuerte-ch.mp4",
-   "viral": true
   },
   "policiales:https://www.latrochadigital.com.ar/2026/11/20/felipe-fort-protagonizo-un-accidente-en-la-ruta-5/|x": {
    "actualizado": "2026-11-21T09:00:36.000Z",
@@ -17302,62 +17079,6 @@
  },
  "registro": [
   {
-   "clave": "web:d29b119d-8f9b-47c4-8582-f320c151dbba|x",
-   "cuando": "2026-11-23T09:03:49.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:ba8e819e-fc43-4315-8b96-fd90deb06634|x",
-   "cuando": "2026-11-23T09:03:52.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:088d70a9-6599-4e6c-a6ca-3fdc90c8d32f|x",
-   "cuando": "2026-11-23T09:03:59.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:62b6ac08-1dae-4a6d-b73b-37323b3b83d6|x",
-   "cuando": "2026-11-23T09:04:06.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:4d89ade0-7563-4650-985d-371fb8d64317|x",
-   "cuando": "2026-11-23T09:04:18.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:7b4c678e-eea3-4a99-bc8c-725c6dd831f6|x",
-   "cuando": "2026-11-23T09:04:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:1f8a4af4-b2db-4be5-b0a6-a5c9b1109b84|x",
-   "cuando": "2026-11-23T09:04:28.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:e4274fd1-053f-4ac0-8b14-aefcffccd755|x",
    "cuando": "2026-11-23T09:04:39.000Z",
    "estado": "pendiente",
@@ -21466,6 +21187,52 @@
    "evento": "recibido",
    "motivo": "",
    "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171|x",
+   "cuando": "2026-11-29T09:00:17.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco|x",
+   "cuando": "2026-11-29T09:00:27.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html|x",
+   "cuando": "2026-11-29T09:00:27.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.junindigital.com/policiales/2026-11-28-21-14-0-esclarecieron-dos-robos-en-distintos-puntos-de-junin-y-aprehendieron-a-los-autores|x",
+   "cuando": "2026-11-29T09:00:27.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171|x",
+   "cuando": "2026-11-29T09:00:27.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco|x",
+   "cuando": "2026-11-29T09:00:27.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/|x",
+   "cuando": "2026-11-29T09:00:27.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2126864547176669462"
   }
  ],
  "tandas": {
@@ -21503,7 +21270,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-11-29",
- "ultima_sync": "2026-11-29T02:00:25.000Z",
+ "ultima_sync": "2026-11-29T09:00:27.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -21803,9 +21570,11 @@
   "policiales:https://www.diariodemocracia.com/policiales/348582-dos-aprehendidos-por-tenencia-de-marihuana-y-una-m": "2026-11-27T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348584-detuvieron-a-un-sospechoso-tras-un-robo-en-la-esqu": "2026-11-27T02:20:16.000Z",
   "policiales:https://www.diariojunin.com/noticias/103054_estafa-inmobiliaria-en-eeuu-el-juninense-ezequiel-quotpocho-quot-cerutti-y-otros-seis-futbolistas-figuran-entre-los-millonarios-damnificados.html": "2026-11-05T00:40:13.000Z",
+  "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171": "2026-11-29T09:00:17.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-11-10-17-0-junin-persecucion-tras-una-fuga-en-la-ruta-188-y-recuperan-una-moto-robada-que-conducia-un-menor": "2026-11-11T23:20:14.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-19-10-15-0-junin-dos-hombres-aprehendidos-tras-esclarecer-un-robo-a-un-comercio": "2026-11-20T09:00:18.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-20-11-53-0-secuestraron-un-volkswagen-gol-trend-y-aprehendieron-a-un-joven-en-junin": "2026-11-21T02:20:13.000Z",
+  "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco": "2026-11-29T09:00:17.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-28-21-14-0-esclarecieron-dos-robos-en-distintos-puntos-de-junin-y-aprehendieron-a-los-autores": "2026-11-29T02:20:12.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-4-9-51-0-violento-choque-entre-un-camion-y-un-auto-cerca-de-chivilcoy-dos-conductores-hospitalizados": "2026-11-04T22:20:15.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-8-10-1-0-una-estafa-de-11-7-millones-por-whatsapp-termino-con-allanamientos-y-el-dinero-llego-a-presos-de-junin": "2026-11-08T23:20:14.000Z",
