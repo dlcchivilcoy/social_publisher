@@ -3867,6 +3867,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/muestra-pictorica-chivilcoy-beatriz-canepa-y-fabiana-rocha-son-dos-de",
    "volanta": "Muestra Pictórica"
   },
+  "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Henry Bell celebró su aniversario con un acto encabezado por Guillermo Britos CHIVILCOY.– En el marco de la celebración de un nuevo aniversario de Henry Bell, el intendente Guillermo Britos encabezó el acto conmemorativo, acompañado por funcionarios municipales, veteranos de la Guerra de Malvinas, representantes de instituciones y vecinos. Durante la ceremonia, y como es tradicional en este tipo de celebraciones, se realizó un reconocimiento al vecino Víctor Atilio Grassi, en...",
+   "generado": "2026-11-29T17:18:36.148Z",
+   "id": "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_c42e8f330d17421c9138dd76cf8a3d83~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/henry-bell-sociedad-chivilcoy-henry-bell-celebro-su-aniversario-con",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Henry Bell celebró su aniversario con un acto encabezado por Guillermo Britos",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/henry-bell-sociedad-chivilcoy-henry-bell-celebro-su-aniversario-con",
+   "volanta": "Henry Bell · Sociedad"
+  },
   "web:794daf57-3bf9-4a6f-b86f-2619bcbbdf44": {
    "categoria": "",
    "descripcion": "Gina Viscardi presentó sus Haikus de ‘Tierra y Viento’, mientras desarrolla una serie de viñetas y prepara el lanzamiento de su próxima novela La escritora, docente y dibujante Gina Viscardi estuvo en el estudio de Radio del Centro para exponer en profundidad los detalles de su propuesta artística y literaria titulada ‘Haikus de Tierra y Viento’. Se trata de un proyecto autogestivo que combina la síntesis poética de origen japonés con ilustraciones de su propia autoría, elaborado a partir de...",
@@ -6868,43 +6887,6 @@
    "titulo": "Silvia Gonzalez: \"Están muriendo familias enteras en la Ruta 5\"",
    "urgente": false,
    "vence": "2026-11-21T17:00:18.000Z",
-   "video_bytes": 32855490,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00328.mp4",
-   "viral": false
-  },
-  "entrevistas:job00328|x": {
-   "actualizado": "2026-11-19T17:20:13.000Z",
-   "buffer_id": "6aff2b32d32f1cc858d67bdc",
-   "clave": "entrevistas:job00328|x",
-   "creado": "2026-11-19T17:00:18.000Z",
-   "dueAt": "2026-11-19T17:02:34.000Z",
-   "enviado": "2026-11-19T17:10:26.226Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-19T17:00:18.000Z",
-   "id": "entrevistas:job00328",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2123463923215016135",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 1.9,
-    "impressions": 158,
-    "reactions": 3,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:enteras-estan-familias-gonzalez-muriendo-ruta-silvia",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Silvia Gonzalez: \"Están muriendo familias enteras en la Ruta 5\"\n\nEn Chivilcoy, Silvia Gonzalez, presidenta de la Fundación Estrellas Amarillas, advirtió sobre el dramático cambio en las víctimas viales.\n\nhttps://youtu.be/pxj4BD7gXE8",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Silvia Gonzalez: \"Están muriendo familias enteras en la Ruta 5\"",
-   "urgente": false,
-   "vence": "2026-11-19T19:00:18.000Z",
    "video_bytes": 32855490,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00328.mp4",
    "viral": false
@@ -13384,6 +13366,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1|x": {
+   "actualizado": "2026-11-29T17:20:24.000Z",
+   "buffer_id": "",
+   "clave": "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1|x",
+   "creado": "2026-11-29T17:20:14.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-11-29T17:18:36.148Z",
+   "id": "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/henry-bell-sociedad-chivilcoy-henry-bell-celebro-su-aniversario-con",
+   "noticia": "nota:henry-bell-sociedad-chivilcoy-henry-bell-celebro-su-aniversario-con",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Henry Bell celebró su aniversario con un acto encabezado por Guillermo Britos\n\nhttps://www.diariolacampaña.com.ar/n/henry-bell-sociedad-chivilcoy-henry-bell-celebro-su-aniversario-con",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Henry Bell celebró su aniversario con un acto encabezado por Guillermo Britos",
+   "urgente": false,
+   "vence": "2026-11-29T21:18:36.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:794daf57-3bf9-4a6f-b86f-2619bcbbdf44|x": {
    "actualizado": "2026-11-26T10:40:14.000Z",
    "buffer_id": "6b07f6cc17fc84b971bb13ec",
@@ -16306,18 +16315,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:0905cc0b-2dcc-44a0-a8b2-c7b651813a28|x",
-   "cuando": "2026-11-23T10:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2124799682983440698"
-  },
-  {
-   "clave": "web:0a15fc2c-0108-44f3-b021-e0f9df166285|x",
-   "cuando": "2026-11-23T10:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2124796101714751838"
-  },
   {
    "clave": "web:33a866e0-a7fe-4701-ac8b-885a55855c7e|x",
    "cuando": "2026-11-23T10:40:13.000Z",
@@ -20454,6 +20451,20 @@
    "cuando": "2026-11-29T15:00:23.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1|x",
+   "cuando": "2026-11-29T17:20:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1|x",
+   "cuando": "2026-11-29T17:20:24.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -20565,7 +20576,6 @@
   "bot:video_matias-zucchi_mx13npcg2h28_01.mp4": "2026-11-29T00:40:13.000Z",
   "bot:video_matias-zucchi_mx14acv50oyw_01.mp4": "2026-11-29T01:00:19.000Z",
   "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4": "2026-11-29T13:00:22.000Z",
-  "entrevistas:job00266": "2026-10-30T17:00:20.000Z",
   "entrevistas:job00267": "2026-10-30T17:40:14.000Z",
   "entrevistas:job00268": "2026-10-30T18:20:15.000Z",
   "entrevistas:job00269": "2026-11-02T17:00:19.000Z",
@@ -21030,6 +21040,7 @@
   "web:708b3dc3-89c1-4021-87b6-cceb80ad74dc": "2026-11-27T09:04:17.000Z",
   "web:715ed60b-7e27-4f93-b061-3e96c07992e4": "2026-11-12T10:02:44.000Z",
   "web:71906e74-9a3f-42e4-a88d-7341f49d98b3": "2026-11-05T23:20:13.000Z",
+  "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1": "2026-11-29T17:20:14.000Z",
   "web:72962c62-5965-4c6f-846b-7ccd90b6b31b": "2026-11-18T10:02:51.000Z",
   "web:7363be41-1ea0-41ce-bd34-f99c8ec33ac2": "2026-11-13T10:02:41.000Z",
   "web:747d5ae9-2756-46ee-8d93-309ec883e498": "2026-11-18T10:02:51.000Z",
