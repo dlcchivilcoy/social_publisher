@@ -4361,6 +4361,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/comercios-y-venta-de-pirotecnia-chivilcoy-entregamos-en-varias",
    "volanta": "Comercios y venta de pirotecnia"
   },
+  "web:9bad26bd-7b73-4685-97f7-f5a566251d01": {
+   "categoria": "",
+   "descripcion": "La Juventud Radical realizó una jornada con debate sobre bullying Referentes y militantes de la Juventud Radical de la Cuarta Sección realizaron una jornada en Vedia que combinó recorridas por el distrito, diálogo con vecinos y un cine-debate para reflexionar sobre problemáticas que atraviesan a los jóvenes. Este sábado 28 de noviembre, la Juventud Radical de la Cuarta Sección Electoral llevó adelante una jornada de militancia y participación en Vedia, distrito de la senadora provincial...",
+   "generado": "2026-11-29T17:46:16.937Z",
+   "id": "web:9bad26bd-7b73-4685-97f7-f5a566251d01",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_feee86712c824031b108c49838b0d250~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/vedia-politica-la-juventud-radical-realizo-una-jornada-con-debate",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "La Juventud Radical realizó una jornada con debate sobre bullying",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/vedia-politica-la-juventud-radical-realizo-una-jornada-con-debate",
+   "volanta": "Vedia · Política"
+  },
   "web:9d0de243-3208-4e13-9995-ff07670f898d": {
    "categoria": "",
    "descripcion": "Chivilcoy: Alumnas de la Secundaria 8 promueven la separación de residuos junto a RSU CHIVILCOY. En el marco de las acciones de concientización sobre el cuidado del medio ambiente, alumnas de la Escuela Secundaria N.º 8 participaron como promotoras de RSU Ambiental en una jornada de difusión y entrega de bolsas a los vecinos de la ciudad. Durante la actividad, las estudiantes dialogaron con la comunidad sobre la importancia de incorporar hábitos sustentables en el día a día y aprovechar los...",
@@ -14180,6 +14199,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:9bad26bd-7b73-4685-97f7-f5a566251d01|x": {
+   "actualizado": "2026-11-29T18:00:27.000Z",
+   "buffer_id": "",
+   "clave": "web:9bad26bd-7b73-4685-97f7-f5a566251d01|x",
+   "creado": "2026-11-29T18:00:26.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-11-29T17:46:16.937Z",
+   "id": "web:9bad26bd-7b73-4685-97f7-f5a566251d01",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/vedia-politica-la-juventud-radical-realizo-una-jornada-con-debate",
+   "noticia": "nota:vedia-politica-la-juventud-radical-realizo-una-jornada-con-debate",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "La Juventud Radical realizó una jornada con debate sobre bullying\n\nMilitantes de la Cuarta Sección realizaron una jornada en Vedia con recorridas y diálogo vecinal. Incluyó un cine-debate sobre problemáticas juveniles.\n\nhttps://www.diariolacampaña.com.ar/n/vedia-politica-la-juventud-radical-realizo-una-jornada-con-debate",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "La Juventud Radical realizó una jornada con debate sobre bullying",
+   "urgente": false,
+   "vence": "2026-11-29T21:46:16.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:9d0de243-3208-4e13-9995-ff07670f898d|x": {
    "actualizado": "2026-11-25T00:40:14.000Z",
    "buffer_id": "",
@@ -16361,18 +16407,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:97069d4b-6dd1-45f5-83f8-f19d0e9df3ba|x",
-   "cuando": "2026-11-23T10:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2124803457622086113"
-  },
-  {
-   "clave": "web:e4274fd1-053f-4ac0-8b14-aefcffccd755|x",
-   "cuando": "2026-11-23T10:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2124814782293311592"
-  },
   {
    "buffer_id": "6b04180db37f5256c8d982a3",
    "clave": "web:62b6ac08-1dae-4a6d-b73b-37323b3b83d6|x",
@@ -20513,6 +20547,20 @@
    "cuando": "2026-11-29T17:40:24.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:9bad26bd-7b73-4685-97f7-f5a566251d01|x",
+   "cuando": "2026-11-29T18:00:27.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:9bad26bd-7b73-4685-97f7-f5a566251d01|x",
+   "cuando": "2026-11-29T18:00:27.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -21161,6 +21209,7 @@
   "web:9abd2e31-effb-412b-b22a-68d9f05f7765": "2026-11-24T09:03:24.000Z",
   "web:9ac331e3-58a9-43ce-9986-c29dbe470fdf": "2026-11-03T10:02:22.000Z",
   "web:9acc6c98-f75c-4e62-a910-7a47963fb3b9": "2026-11-17T10:03:18.000Z",
+  "web:9bad26bd-7b73-4685-97f7-f5a566251d01": "2026-11-29T18:00:26.000Z",
   "web:9c2673f5-3976-4a53-b1e8-0746d539c8b0": "2026-11-11T10:02:35.000Z",
   "web:9d0de243-3208-4e13-9995-ff07670f898d": "2026-11-25T00:40:14.000Z",
   "web:9d6e2c2f-9fc7-45c1-b526-e6505524729f": "2026-10-30T19:20:18.000Z",
