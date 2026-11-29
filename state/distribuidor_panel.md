@@ -1,19 +1,19 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/11/2026 20:00 (hora AR) · ACTIVO
+Actualizado: 29/11/2026 20:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 3 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 6 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 10 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 7 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 8 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 6 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -34,7 +34,6 @@ Actualizado: 29/11/2026 20:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-29T15:00 depurado web:dd26c1de-1db2-455c-bbfd-932e8bff9491|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-29T17:20 recibido web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1|x 
 - 2026-11-29T17:20 depurado web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-29T17:40 recibido web:6b968f59-dc78-440a-b959-dde514b3fd1f|x 
@@ -59,3 +58,4 @@ Actualizado: 29/11/2026 20:00 (hora AR) · ACTIVO
 - 2026-11-29T22:20 recibido bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok 
 - 2026-11-29T22:20 recibido web:65309b1d-d9d0-4b46-b399-b42821150c35|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-11-29T22:20 programado bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|x 
+- 2026-11-29T23:20 enviado bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|x 
