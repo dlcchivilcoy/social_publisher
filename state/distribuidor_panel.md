@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/11/2026 10:40 (hora AR) · ACTIVO
+Actualizado: 29/11/2026 11:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 29/11/2026 10:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 3 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,7 +20,7 @@ Actualizado: 29/11/2026 10:40 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 55 · likes 0
 - X · Reels del bot: 14 con métricas · mediana vistas/impresiones 50 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 82 · likes 0
-- X · Notas web: 77 con métricas · mediana vistas/impresiones 25 · likes 0
+- X · Notas web: 75 con métricas · mediana vistas/impresiones 25 · likes 0
 - TikTok · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 145.5 · likes 1.5
 - TikTok · Reels del bot: 13 con métricas · mediana vistas/impresiones 219 · likes 3
 
@@ -33,8 +33,6 @@ Actualizado: 29/11/2026 10:40 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-29T01:00 recibido web:f49e1931-3c9c-43c1-9064-d04bc537fc4b|x la misma noticia ya sale en X (Reels del bot, pendiente)
-- 2026-11-29T01:00 programado bot:video_matias-zucchi_mx14acv50oyw_01.mp4|x 
 - 2026-11-29T02:00 enviado bot:video_matias-zucchi_mx13npcg2h28_01.mp4|x 
 - 2026-11-29T02:00 enviado bot:video_matias-zucchi_mx14acv50oyw_01.mp4|x 
 - 2026-11-29T02:20 recibido policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio- 
@@ -58,3 +56,5 @@ Actualizado: 29/11/2026 10:40 (hora AR) · ACTIVO
 - 2026-11-29T13:00 programado bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok 
 - 2026-11-29T13:20 enviado bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok 
 - 2026-11-29T13:20 enviado bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x 
+- 2026-11-29T14:00 recibido web:17311e83-a947-4ded-bccf-476490c8666c|x 
+- 2026-11-29T14:00 depurado web:17311e83-a947-4ded-bccf-476490c8666c|x de la web, a X solo van las notas del diario de la mañana
