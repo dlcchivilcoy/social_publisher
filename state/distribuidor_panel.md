@@ -1,28 +1,28 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/11/2026 10:00 (hora AR) · ACTIVO
+Actualizado: 29/11/2026 10:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 4 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 3 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 4 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 5 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 1 enviadas + 3 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 55 · likes 0
-- X · Reels del bot: 10 con métricas · mediana vistas/impresiones 107.5 · likes 0
-- X · Reels policiales: 7 con métricas · mediana vistas/impresiones 89 · likes 0
-- X · Notas web: 77 con métricas · mediana vistas/impresiones 24 · likes 0
-- TikTok · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 138.5 · likes 1
-- TikTok · Reels del bot: 12 con métricas · mediana vistas/impresiones 203.5 · likes 3.5
+- X · Reels del bot: 14 con métricas · mediana vistas/impresiones 50 · likes 0
+- X · Reels policiales: 8 con métricas · mediana vistas/impresiones 82 · likes 0
+- X · Notas web: 77 con métricas · mediana vistas/impresiones 25 · likes 0
+- TikTok · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 145.5 · likes 1.5
+- TikTok · Reels del bot: 13 con métricas · mediana vistas/impresiones 219 · likes 3
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
@@ -33,8 +33,6 @@ Actualizado: 29/11/2026 10:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-29T01:00 recibido bot:video_matias-zucchi_mx14acv50oyw_01.mp4|x 
-- 2026-11-29T01:00 recibido bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok 
 - 2026-11-29T01:00 recibido web:f49e1931-3c9c-43c1-9064-d04bc537fc4b|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-11-29T01:00 programado bot:video_matias-zucchi_mx14acv50oyw_01.mp4|x 
 - 2026-11-29T02:00 enviado bot:video_matias-zucchi_mx13npcg2h28_01.mp4|x 
@@ -58,3 +56,5 @@ Actualizado: 29/11/2026 10:00 (hora AR) · ACTIVO
 - 2026-11-29T13:00 programado bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok 
 - 2026-11-29T13:00 programado bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok 
 - 2026-11-29T13:00 programado bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok 
+- 2026-11-29T13:20 enviado bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok 
+- 2026-11-29T13:20 enviado bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x 

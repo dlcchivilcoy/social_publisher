@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 25,
-    "scheduled": 0,
-    "sent": 0
+    "scheduled": 3,
+    "sent": 1
    },
    "pausado": false,
-   "visto": "2026-11-29T09:00:27.000Z"
+   "visto": "2026-11-29T13:20:14.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 4
+    "sent": 5
    },
    "pausado": false,
-   "visto": "2026-11-29T09:00:27.000Z"
+   "visto": "2026-11-29T13:20:14.000Z"
   }
  },
  "contenidos": {
@@ -2802,25 +2802,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/en-la-plaza-y-en-la-unlu-chivilcoy-dos-realidades-en-el-hospital",
    "volanta": "En la Plaza y en la UNLu"
-  },
-  "web:14192db7-5d91-4203-a34b-3cc4138f57f8": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Una motociclista fue hospitalizada tras chocar con un utilitario Una motociclista resultó lesionada este jueves por la mañana tras un choque con un utilitario en inmediaciones de General Rodríguez y La Rica, en Chivilcoy. Por circunstancias que aún se investigan, colisionaron una motocicleta blanca de 110 centímetros cúbicos y un furgón Fiat Ducato. La conductora de la moto recibió las primeras atenciones del SAME en el lugar y luego fue trasladada al hospital para una evaluación...",
-   "generado": "2026-11-19T13:06:15.177Z",
-   "id": "web:14192db7-5d91-4203-a34b-3cc4138f57f8",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_9728c4cf94f842b489e72dedf0daeccb~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-motociclista-fue-hospitalizada-tras",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Una motociclista fue hospitalizada tras chocar con un utilitario",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-una-motociclista-fue-hospitalizada-tras",
-   "volanta": "Chivilcoy · Accidente"
   },
   "web:19a4e6dc-921a-46cf-ace1-21162f872a9b": {
    "categoria": "",
@@ -5730,11 +5711,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 62,
+  "con_metricas": 42,
   "disponible": true,
-  "enviados": 62,
+  "enviados": 42,
   "motivo": "",
-  "visto": "2026-11-28T13:20:13.000Z"
+  "visto": "2026-11-29T13:20:13.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -6435,14 +6416,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7712635293282667782",
    "metricas": {
-    "averageTimeWatched": 5.93,
+    "averageTimeWatched": 5.94,
     "comments": 0,
-    "engagementRate": 1.11,
-    "reach": 0,
+    "engagementRate": 1.03,
+    "reach": 279,
     "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 42.58,
-    "views": 270
+    "totalTimeWatched": 45.13,
+    "views": 292
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-bomberos-acudieron-por-humo-en-el",
    "origen": "bot",
@@ -6476,7 +6457,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 118,
+    "impressions": 122,
     "reactions": 0,
     "reposts": 0
    },
@@ -6511,14 +6492,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7712837639698664725",
    "metricas": {
-    "averageTimeWatched": 10.7,
+    "averageTimeWatched": 11.7,
     "comments": 0,
-    "engagementRate": 3.3,
-    "reach": 0,
+    "engagementRate": 2.74,
+    "reach": 192,
     "reactions": 6,
     "shares": 0,
-    "totalTimeWatched": 41.73,
-    "views": 182
+    "totalTimeWatched": 60.45,
+    "views": 219
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-bomberos-voluntarios-realizo-el-pase-a",
    "origen": "bot",
@@ -6575,14 +6556,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7713006313109736725",
    "metricas": {
-    "averageTimeWatched": 0,
+    "averageTimeWatched": 10.93,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 1.43,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 0,
-    "views": 0
+    "totalTimeWatched": 58.82,
+    "views": 210
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-un-hombre-fue-aprehendido-tras-un",
    "origen": "bot",
@@ -6615,8 +6596,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 2.44,
+    "impressions": 41,
     "reactions": 0,
     "reposts": 0
    },
@@ -6677,6 +6658,14 @@
    "id": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2126834300293120181",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-novaro-sumo-literatura-y",
    "noticia": "nota:chivilcoy-cultura-chivilcoy-la-biblioteca-novaro-sumo-literatura-y",
    "origen": "bot",
@@ -6734,6 +6723,14 @@
    "id": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2126839141845418010",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
    "noticia": "nota:chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
    "origen": "bot",
@@ -6791,6 +6788,14 @@
    "id": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2126844284288524308",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-escuela-industrial-participa-de-la",
    "noticia": "nota:chivilcoy-cultura-chivilcoy-la-escuela-industrial-participa-de-la",
    "origen": "bot",
@@ -6807,19 +6812,30 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T13:00:25.000Z",
+   "actualizado": "2026-11-29T13:20:14.000Z",
    "buffer_id": "6b0c21ef7efd61abd33a99ba",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok",
    "creado": "2026-11-29T13:00:22.000Z",
    "dueAt": "2026-11-29T13:03:44.000Z",
+   "enviado": "2026-11-29T13:05:23.436Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-29T12:50:01.000Z",
    "id": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7713577686794358017",
+   "metricas": {
+    "averageTimeWatched": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0,
+    "views": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6835,18 +6851,27 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x": {
-   "actualizado": "2026-11-29T13:00:25.000Z",
+   "actualizado": "2026-11-29T13:20:14.000Z",
    "buffer_id": "6b0c21ebb0c89c1e602df6f1",
    "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x",
    "creado": "2026-11-29T13:00:22.000Z",
    "dueAt": "2026-11-29T13:02:05.000Z",
+   "enviado": "2026-11-29T13:03:28.755Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-29T12:50:01.000Z",
    "id": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127025652817596553",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
    "noticia": "nota:chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
    "origen": "bot",
@@ -8778,14 +8803,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7712604245110967573",
    "metricas": {
-    "averageTimeWatched": 6.7,
+    "averageTimeWatched": 6.19,
     "comments": 0,
-    "engagementRate": 2.01,
-    "reach": 0,
+    "engagementRate": 1.82,
+    "reach": 159,
     "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 19.75,
-    "views": 149
+    "totalTimeWatched": 19.58,
+    "views": 165
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8819,7 +8844,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 35,
+    "impressions": 37,
     "reactions": 0,
     "reposts": 0
    },
@@ -8904,14 +8929,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7712599010976091399",
    "metricas": {
-    "averageTimeWatched": 3.37,
+    "averageTimeWatched": 3.32,
     "comments": 0,
-    "engagementRate": 1.8,
-    "reach": 0,
+    "engagementRate": 1.55,
+    "reach": 125,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 7.47,
-    "views": 111
+    "totalTimeWatched": 8.02,
+    "views": 129
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8980,14 +9005,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7712593991438568711",
    "metricas": {
-    "averageTimeWatched": 10.8,
+    "averageTimeWatched": 11.87,
     "comments": 0,
-    "engagementRate": 5,
-    "reach": 0,
-    "reactions": 9,
+    "engagementRate": 3.69,
+    "reach": 29,
+    "reactions": 11,
     "shares": 0,
-    "totalTimeWatched": 44.45,
-    "views": 180
+    "totalTimeWatched": 75.18,
+    "views": 298
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9021,7 +9046,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 41,
+    "impressions": 47,
     "reactions": 0,
     "reposts": 0
    },
@@ -9056,14 +9081,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7712588847422393607",
    "metricas": {
-    "averageTimeWatched": 3.22,
+    "averageTimeWatched": 3.11,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 118,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 7.87,
-    "views": 112
+    "totalTimeWatched": 8.18,
+    "views": 124
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9097,7 +9122,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 26,
+    "impressions": 27,
     "reactions": 0,
     "reposts": 0
    },
@@ -9132,14 +9157,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7712979818752625928",
    "metricas": {
-    "averageTimeWatched": 0,
+    "averageTimeWatched": 9.1,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 3.26,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 6,
     "shares": 0,
-    "totalTimeWatched": 0,
-    "views": 0
+    "totalTimeWatched": 35.47,
+    "views": 184
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9172,8 +9197,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5,
-    "impressions": 20,
+    "engagementRate": 3.57,
+    "impressions": 28,
     "reactions": 0,
     "reposts": 1
    },
@@ -9208,14 +9233,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7712974805573618996",
    "metricas": {
-    "averageTimeWatched": 0,
+    "averageTimeWatched": 4.32,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 24,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 0,
-    "views": 0
+    "totalTimeWatched": 12.58,
+    "views": 135
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9249,7 +9274,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 10,
+    "impressions": 19,
     "reactions": 0,
     "reposts": 0
    },
@@ -9284,14 +9309,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7712970028521491720",
    "metricas": {
-    "averageTimeWatched": 0,
+    "averageTimeWatched": 4.28,
     "comments": 0,
-    "engagementRate": 0,
-    "reach": 0,
-    "reactions": 0,
+    "engagementRate": 0.72,
+    "reach": 25,
+    "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 0,
-    "views": 0
+    "totalTimeWatched": 12.62,
+    "views": 139
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9325,7 +9350,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 11,
+    "impressions": 23,
     "reactions": 0,
     "reposts": 0
    },
@@ -9360,14 +9385,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7712965117129788673",
    "metricas": {
-    "averageTimeWatched": 0,
+    "averageTimeWatched": 2.97,
     "comments": 0,
-    "engagementRate": 0,
-    "reach": 0,
-    "reactions": 0,
+    "engagementRate": 1.02,
+    "reach": 24,
+    "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 0,
-    "views": 0
+    "totalTimeWatched": 5.78,
+    "views": 98
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9401,7 +9426,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 11,
+    "impressions": 24,
     "reactions": 0,
     "reposts": 0
    },
@@ -9436,14 +9461,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7712959864753949972",
    "metricas": {
-    "averageTimeWatched": 0,
+    "averageTimeWatched": 5.29,
     "comments": 0,
-    "engagementRate": 0,
-    "reach": 0,
-    "reactions": 0,
+    "engagementRate": 1.74,
+    "reach": 26,
+    "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 0,
-    "views": 0
+    "totalTimeWatched": 16.57,
+    "views": 115
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9477,7 +9502,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 5,
+    "impressions": 29,
     "reactions": 0,
     "reposts": 0
    },
@@ -9846,7 +9871,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 62,
+    "impressions": 75,
     "reactions": 0,
     "reposts": 0
    },
@@ -9962,6 +9987,14 @@
    "id": "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2126864547176669462",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/lobos-voraz-incendio-en-la-galeria-spinosa-afecto-varios-02dd0f",
    "noticia": "nota:lobos-voraz-incendio-en-la-galeria-spinosa-afecto-varios-02dd0f",
    "origen": "policiales",
@@ -11352,7 +11385,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 11,
+    "impressions": 13,
     "reactions": 0,
     "reposts": 0
    },
@@ -11574,31 +11607,6 @@
    "titulo": "Chivilcoy: Dos realidades en el Hospital Municipal: el alta domiciliaria de Theo y la crítica internación de Tomás Destaville",
    "urgente": false,
    "vence": "2026-11-25T13:01:59.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:14192db7-5d91-4203-a34b-3cc4138f57f8|x": {
-   "actualizado": "2026-11-19T13:20:14.000Z",
-   "buffer_id": "",
-   "clave": "web:14192db7-5d91-4203-a34b-3cc4138f57f8|x",
-   "creado": "2026-11-19T13:20:14.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Notas web, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-11-19T13:06:15.177Z",
-   "id": "web:14192db7-5d91-4203-a34b-3cc4138f57f8",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-motociclista-fue-hospitalizada-tras",
-   "noticia": "nota:chivilcoy-accidente-chivilcoy-una-motociclista-fue-hospitalizada-tras",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Una motociclista fue hospitalizada tras chocar con un utilitario",
-   "urgente": false,
-   "vence": "2026-11-19T17:06:15.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -12479,10 +12487,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 18,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 7.69,
+    "impressions": 26,
+    "reactions": 1,
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/politica-regional-el-frente-grande-realiza-su-primer-encuentro-de-la",
    "noticia": "nota:politica-regional-el-frente-grande-realiza-su-primer-encuentro-de-la",
@@ -12773,7 +12781,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 28,
+    "impressions": 32,
     "reactions": 0,
     "reposts": 0
    },
@@ -13450,8 +13458,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 3.57,
-    "impressions": 28,
+    "engagementRate": 3.03,
+    "impressions": 33,
     "reactions": 0,
     "reposts": 1
    },
@@ -13603,7 +13611,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 16,
+    "impressions": 19,
     "reactions": 0,
     "reposts": 0
    },
@@ -14520,7 +14528,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 26,
+    "impressions": 38,
     "reactions": 0,
     "reposts": 0
    },
@@ -14584,8 +14592,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 10,
-    "impressions": 10,
+    "engagementRate": 8.33,
+    "impressions": 12,
     "reactions": 0,
     "reposts": 0
    },
@@ -14794,7 +14802,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 29,
+    "impressions": 55,
     "reactions": 0,
     "reposts": 0
    },
@@ -15125,7 +15133,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 20,
+    "impressions": 21,
     "reactions": 0,
     "reposts": 0
    },
@@ -15614,7 +15622,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 20,
+    "impressions": 26,
     "reactions": 0,
     "reposts": 0
    },
@@ -15690,7 +15698,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 21,
+    "impressions": 26,
     "reactions": 0,
     "reposts": 0
    },
@@ -16458,20 +16466,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b0401cb00ec56c26fef44c9",
-   "clave": "web:0a15fc2c-0108-44f3-b021-e0f9df166285|x",
-   "cuando": "2026-11-23T09:05:17.000Z",
-   "dueAt": "2026-11-23T09:23:46.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b0401cc9c1a68014f60fe7d",
-   "clave": "web:0905cc0b-2dcc-44a0-a8b2-c7b651813a28|x",
-   "cuando": "2026-11-23T09:05:17.000Z",
-   "dueAt": "2026-11-23T09:38:10.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b0401cc9c207fed958ba688",
    "clave": "web:97069d4b-6dd1-45f5-83f8-f19d0e9df3ba|x",
@@ -20609,6 +20603,18 @@
    "cuando": "2026-11-29T13:00:34.000Z",
    "dueAt": "2026-11-29T14:03:26.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok",
+   "cuando": "2026-11-29T13:20:14.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7713577686794358017"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x",
+   "cuando": "2026-11-29T13:20:14.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127025652817596553"
   }
  ],
  "tandas": {
@@ -20646,7 +20652,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-11-29",
- "ultima_sync": "2026-11-29T09:00:27.000Z",
+ "ultima_sync": "2026-11-29T13:20:14.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
