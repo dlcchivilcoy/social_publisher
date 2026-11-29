@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/11/2026 11:00 (hora AR) · ACTIVO
+Actualizado: 29/11/2026 11:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,14 +7,14 @@ Actualizado: 29/11/2026 11:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 3 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
 - X: conectado · Buffer: 5 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 1 enviadas + 3 programadas de 25 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 4 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 55 · likes 0
@@ -33,11 +33,6 @@ Actualizado: 29/11/2026 11:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-29T02:00 enviado bot:video_matias-zucchi_mx13npcg2h28_01.mp4|x 
-- 2026-11-29T02:00 enviado bot:video_matias-zucchi_mx14acv50oyw_01.mp4|x 
-- 2026-11-29T02:20 recibido policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio- 
-- 2026-11-29T02:20 recibido policiales:https://www.junindigital.com/policiales/2026-11-2 
-- 2026-11-29T02:20 programado policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio- 
 - 2026-11-29T02:40 recibido policiales:https://www.bragadoinforma.com.ar/nota/31247/se-i 
 - 2026-11-29T09:00 recibido policiales:https://www.diariolamanana.com.ar/nota-motociclis 
 - 2026-11-29T09:00 recibido policiales:https://www.junindigital.com/policiales/2026-11-2 
@@ -58,3 +53,8 @@ Actualizado: 29/11/2026 11:00 (hora AR) · ACTIVO
 - 2026-11-29T13:20 enviado bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x 
 - 2026-11-29T14:00 recibido web:17311e83-a947-4ded-bccf-476490c8666c|x 
 - 2026-11-29T14:00 depurado web:17311e83-a947-4ded-bccf-476490c8666c|x de la web, a X solo van las notas del diario de la mañana
+- 2026-11-29T14:20 recibido web:1c353424-a81f-47ac-b4fc-e2e07986aa15|x 
+- 2026-11-29T14:20 depurado web:1c353424-a81f-47ac-b4fc-e2e07986aa15|x de la web, a X solo van las notas del diario de la mañana
+- 2026-11-29T14:20 enviado bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok 
+- 2026-11-29T14:20 enviado bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok 
+- 2026-11-29T14:20 enviado bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok 

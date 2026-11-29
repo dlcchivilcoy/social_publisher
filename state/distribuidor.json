@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 25,
-    "scheduled": 3,
-    "sent": 1
+    "scheduled": 0,
+    "sent": 4
    },
    "pausado": false,
-   "visto": "2026-11-29T13:20:14.000Z"
+   "visto": "2026-11-29T14:20:23.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 5
    },
    "pausado": false,
-   "visto": "2026-11-29T13:20:14.000Z"
+   "visto": "2026-11-29T14:20:23.000Z"
   }
  },
  "contenidos": {
@@ -2897,6 +2897,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-un-auto-se-incendio-por-completo-en-la",
    "volanta": "Chivilcoy · Accidente"
+  },
+  "web:1c353424-a81f-47ac-b4fc-e2e07986aa15": {
+   "categoria": "",
+   "descripcion": "Investigan a dos menores de Chivilcoy por el hurto de una moto Dos adolescentes de Chivilcoy son investigados por el hurto de una moto en Alberti. La investigación identificó a tres menores de 14, 16 y 17 años como presuntos involucrados. Uno de ellos fue aprehendido en Chivilcoy. La Honda XR 150 todavía no fue recuperada. Una investigación por el hurto de una motocicleta en Alberti permitió identificar a tres adolescentes como presuntos participantes del hecho. Dos son de Chivilcoy y el...",
+   "generado": "2026-11-29T14:12:17.680Z",
+   "id": "web:1c353424-a81f-47ac-b4fc-e2e07986aa15",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_bae22f6c22f04bff972cf6adbe64094f~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/alberti-policiales-investigan-a-dos-menores-de-chivilcoy-por-el-hurto",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Investigan a dos menores de Chivilcoy por el hurto de una moto",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/alberti-policiales-investigan-a-dos-menores-de-chivilcoy-por-el-hurto",
+   "volanta": "Alberti · Policiales"
   },
   "web:1efd7937-7442-429d-9454-7538e34225e8": {
    "categoria": "",
@@ -6560,19 +6579,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T13:00:25.000Z",
+   "actualizado": "2026-11-29T14:20:23.000Z",
    "buffer_id": "6b0c21f2b0c89c1e602dffe1",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok",
    "creado": "2026-11-29T00:20:13.000Z",
    "dueAt": "2026-11-29T14:03:26.000Z",
+   "enviado": "2026-11-29T14:07:05.719Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-29T00:15:16.000Z",
    "id": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7713594158950206726",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-novaro-sumo-literatura-y",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6625,19 +6645,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T13:00:25.000Z",
+   "actualizado": "2026-11-29T14:20:23.000Z",
    "buffer_id": "6b0c21f17efd61abd33a9bb3",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok",
    "creado": "2026-11-29T00:40:13.000Z",
    "dueAt": "2026-11-29T13:43:30.000Z",
+   "enviado": "2026-11-29T13:45:15.088Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-29T00:32:49.000Z",
    "id": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7713588640609307911",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6690,19 +6711,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T13:00:25.000Z",
+   "actualizado": "2026-11-29T14:20:23.000Z",
    "buffer_id": "6b0c21f16bb6589bea78c07e",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok",
    "creado": "2026-11-29T01:00:19.000Z",
    "dueAt": "2026-11-29T13:23:01.000Z",
+   "enviado": "2026-11-29T13:24:58.351Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-29T00:51:04.000Z",
    "id": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7713583442239180040",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-escuela-industrial-participa-de-la",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -11722,6 +11744,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:1c353424-a81f-47ac-b4fc-e2e07986aa15|x": {
+   "actualizado": "2026-11-29T14:20:23.000Z",
+   "buffer_id": "",
+   "clave": "web:1c353424-a81f-47ac-b4fc-e2e07986aa15|x",
+   "creado": "2026-11-29T14:20:12.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-11-29T14:12:17.680Z",
+   "id": "web:1c353424-a81f-47ac-b4fc-e2e07986aa15",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/alberti-policiales-investigan-a-dos-menores-de-chivilcoy-por-el-hurto",
+   "noticia": "nota:alberti-policiales-investigan-a-dos-menores-de-chivilcoy-por-el-hurto",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Investigan a dos menores de Chivilcoy por el hurto de una moto\n\nDos adolescentes de Chivilcoy son investigados por el hurto de una moto en Alberti. La investigación identificó a tres menores de 14, 16 y 17 años como presuntos involucrados.\n\nhttps://www.diariolacampaña.com.ar/n/alberti-policiales-investigan-a-dos-menores-de-chivilcoy-por-el-hurto",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Investigan a dos menores de Chivilcoy por el hurto de una moto",
+   "urgente": false,
+   "vence": "2026-11-29T18:12:17.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:1efd7937-7442-429d-9454-7538e34225e8|x": {
    "actualizado": "2026-11-25T10:40:15.000Z",
    "buffer_id": "6b06a4d240e1d58d12149ee0",
@@ -16305,39 +16354,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b0401cd9c1a68014f60ff4b",
-   "clave": "web:33a866e0-a7fe-4701-ac8b-885a55855c7e|x",
-   "cuando": "2026-11-23T09:05:17.000Z",
-   "dueAt": "2026-11-23T10:23:38.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:228b6d6b-86cb-4392-a8ca-6599d475ecc3|x",
-   "cuando": "2026-11-23T09:20:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2124792326400663659"
-  },
-  {
-   "buffer_id": "6b04055551038c931bab2778",
-   "clave": "web:e4274fd1-053f-4ac0-8b14-aefcffccd755|x",
-   "cuando": "2026-11-23T09:20:22.000Z",
-   "dueAt": "2026-11-23T10:38:10.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b040a019c207fed958f6fe6",
-   "clave": "web:1f8a4af4-b2db-4be5-b0a6-a5c9b1109b84|x",
-   "cuando": "2026-11-23T09:40:18.000Z",
-   "dueAt": "2026-11-23T10:53:37.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:1f8a4af4-b2db-4be5-b0a6-a5c9b1109b84|x",
-   "cuando": "2026-11-23T10:00:24.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
    "buffer_id": "6b040eb83c0b3ee4f418f4ba",
    "clave": "web:7b4c678e-eea3-4a99-bc8c-725c6dd831f6|x",
    "cuando": "2026-11-23T10:00:24.000Z",
@@ -20453,6 +20469,38 @@
    "cuando": "2026-11-29T14:00:30.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:1c353424-a81f-47ac-b4fc-e2e07986aa15|x",
+   "cuando": "2026-11-29T14:20:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:1c353424-a81f-47ac-b4fc-e2e07986aa15|x",
+   "cuando": "2026-11-29T14:20:23.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok",
+   "cuando": "2026-11-29T14:20:23.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7713594158950206726"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok",
+   "cuando": "2026-11-29T14:20:23.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7713588640609307911"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok",
+   "cuando": "2026-11-29T14:20:23.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7713583442239180040"
   }
  ],
  "tandas": {
@@ -20490,7 +20538,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-11-29",
- "ultima_sync": "2026-11-29T13:20:14.000Z",
+ "ultima_sync": "2026-11-29T14:20:23.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -20874,6 +20922,7 @@
   "web:1ad007ee-de8a-4d54-b75c-4f87b9c62d71": "2026-11-20T09:03:47.000Z",
   "web:1afcd512-3a37-4dc0-bb3c-2ef89d740d1b": "2026-11-24T09:03:24.000Z",
   "web:1b8bfb3e-fba9-4474-af0a-f5415d7256cf": "2026-11-21T17:00:24.000Z",
+  "web:1c353424-a81f-47ac-b4fc-e2e07986aa15": "2026-11-29T14:20:12.000Z",
   "web:1c5322d0-2568-4a34-90d1-f120402f4197": "2026-11-13T10:02:41.000Z",
   "web:1cd196f2-3537-4e49-be39-a657b9945fa4": "2026-11-17T10:03:18.000Z",
   "web:1cf6c8dd-ef97-4a6d-9e47-0aa93f5612ec": "2026-11-10T13:20:13.000Z",
