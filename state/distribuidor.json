@@ -4703,25 +4703,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-un-hombre-fue-aprehendido-tras-un",
    "volanta": "CHIVILCOY · Policiales"
   },
-  "web:c215b26a-1860-4016-8c29-ff480e2f8fcc": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Un motociclista herido tras ser chocado por una camioneta que se fugó Un motociclista resultó herido este jueves 19 de noviembre, alrededor de las 8:45, en la intersección de las avenidas Güemes y Ortiz, en Chivilcoy. El otro vehículo involucrado, una Ford Ranchero, abandonó el lugar tras el choque. El conductor de la moto fue identificado como Miguel Oviedo, quien transportaba una escalera de trabajo. Por circunstancias que aún deben establecerse, se produjo el impacto que lo dejó...",
-   "generado": "2026-11-19T16:05:09.449Z",
-   "id": "web:c215b26a-1860-4016-8c29-ff480e2f8fcc",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_d8519f0b1a7748c1b19e44965b38e1a4~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-un-motociclista-herido-tras-ser-chocado",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Un motociclista herido tras ser chocado por una camioneta que se fugó",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-un-motociclista-herido-tras-ser-chocado",
-   "volanta": "Chivilcoy · Accidente"
-  },
   "web:c25e06c6-b03a-4b49-9eb0-c0ab16fd8fa8": {
    "categoria": "",
    "descripcion": "Chivilcoy: Allanamiento por comercialización de drogas: secuestro de cocaína y elementos utilizados para el fraccionamiento En el marco de una investigación por infracción a la Ley de Drogas, personal de la Delegación de Drogas Ilícitas Chivilcoy realizó un procedimiento policial que culminó con un allanamiento en una vivienda de nuestra ciudad y la aprehensión de un hombre de 25 años, acusado de tenencia de estupefacientes con fines de comercialización. El operativo se llevó a cabo durante...",
@@ -14733,33 +14714,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:c215b26a-1860-4016-8c29-ff480e2f8fcc|x": {
-   "actualizado": "2026-11-19T16:20:16.000Z",
-   "buffer_id": "",
-   "clave": "web:c215b26a-1860-4016-8c29-ff480e2f8fcc|x",
-   "creado": "2026-11-19T16:20:14.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-19T16:05:09.449Z",
-   "id": "web:c215b26a-1860-4016-8c29-ff480e2f8fcc",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-un-motociclista-herido-tras-ser-chocado",
-   "noticia": "nota:chivilcoy-accidente-chivilcoy-un-motociclista-herido-tras-ser-chocado",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Un motociclista herido tras ser chocado por una camioneta que se fugó\n\nMiguel Oviedo fue hospitalizado tras ser embestido en Güemes y Ortiz por una camioneta Ford Ranchero. El conductor del vehículo involucrado abandonó el lugar del hecho.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-un-motociclista-herido-tras-ser-chocado",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Un motociclista herido tras ser chocado por una camioneta que se fugó",
-   "urgente": false,
-   "vence": "2026-11-19T20:05:09.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:c25e06c6-b03a-4b49-9eb0-c0ab16fd8fa8|x": {
    "actualizado": "2026-11-27T10:00:22.000Z",
    "buffer_id": "",
@@ -20611,7 +20565,6 @@
   "bot:video_matias-zucchi_mx13npcg2h28_01.mp4": "2026-11-29T00:40:13.000Z",
   "bot:video_matias-zucchi_mx14acv50oyw_01.mp4": "2026-11-29T01:00:19.000Z",
   "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4": "2026-11-29T13:00:22.000Z",
-  "entrevistas:job00265": "2026-10-30T16:20:14.000Z",
   "entrevistas:job00266": "2026-10-30T17:00:20.000Z",
   "entrevistas:job00267": "2026-10-30T17:40:14.000Z",
   "entrevistas:job00268": "2026-10-30T18:20:15.000Z",
