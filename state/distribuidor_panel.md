@@ -1,19 +1,19 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/11/2026 22:40 (hora AR) · ACTIVO
+Actualizado: 28/11/2026 23:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 2 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 1 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 3 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -36,8 +36,6 @@ Actualizado: 28/11/2026 22:40 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-28T09:00 vencido policiales:https://elregionaldigital.com.ar/un-nuevo-hecho-d espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- 2026-11-28T09:00 vencido policiales:https://lobos24.com.ar/2026/11/27/tres-sujetos-de espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-11-28T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/11/dos-salid espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-11-28T09:00 vencido policiales:https://www.bragadoinforma.com.ar/nota/31241/fuer no hubo lugar antes de su vencimiento
 - 2026-11-28T09:00 vencido policiales:https://www.bragadoinforma.com.ar/nota/31240/volv no hubo lugar antes de su vencimiento
@@ -61,3 +59,5 @@ Actualizado: 28/11/2026 22:40 (hora AR) · ACTIVO
 - 2026-11-29T01:00 recibido bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok 
 - 2026-11-29T01:00 recibido web:f49e1931-3c9c-43c1-9064-d04bc537fc4b|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-11-29T01:00 programado bot:video_matias-zucchi_mx14acv50oyw_01.mp4|x 
+- 2026-11-29T02:00 enviado bot:video_matias-zucchi_mx13npcg2h28_01.mp4|x 
+- 2026-11-29T02:00 enviado bot:video_matias-zucchi_mx14acv50oyw_01.mp4|x 
