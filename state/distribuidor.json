@@ -1705,6 +1705,32 @@
    "volanta": "Operativo policial en Bragado",
    "youtube_url": "https://youtube.com/shorts/xIpyr-2Sk0w"
   },
+  "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html": {
+   "categoria": "incendio",
+   "descripcion": "Un Peugeot 405 sin patente se prendió fuego este sábado en un camino rural de Bragado. No hubo heridos y actuaron los bomberos.",
+   "distancia_km": 49.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-11-29T02:33:15.000Z",
+   "id": "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html",
+   "localidad": "Bragado",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-se-incendio-un-auto-en-un-camino-rural-y-la-justicia-629eef",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 5,
+   "radio_ok": true,
+   "texto_tiktok": "Un automóvil se prendió fuego en la zona rural de Bragado durante la jornada del sábado.\n\nEl rodado afectado resultó ser un Peugeot 405 que circulaba sin chapa patente colocada.\n\nPersonal de bomberos intervino rápidamente en el lugar y logró controlar las llamas.\n\nAfortunadamente, no se reportaron personas heridas tras el episodio.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #Incendio #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Se incendió un Peugeot 405 en un camino rural",
+   "urgente": false,
+   "video_bytes": 92862,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-29_0132_04_bragado_se-incendi-un-peugeot-405-en-u.mp4",
+   "volanta": "Incendio en camino rural de Bragado",
+   "youtube_url": "https://youtube.com/shorts/eW6_A2DqYa0"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/11/choque-entre-autos-en-chacabuco.html": {
    "categoria": "accidente_vial",
    "descripcion": "Una mujer sufrió una lesión cervical este martes a la tarde tras colisionar dos vehículos Volkswagen en la esquina de Aristóbulo del Valle y diagonal Eva Duarte de Perón. Fue asistida y trasladada al Hospital Municipal en una ambulancia.",
@@ -10434,6 +10460,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-28_0132_05_bragado_denunci-agresiones-y-una-multa.mp4",
    "viral": false
   },
+  "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html|x": {
+   "actualizado": "2026-11-29T02:40:14.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html|x",
+   "creado": "2026-11-29T02:40:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-11-29T02:33:15.000Z",
+   "id": "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-se-incendio-un-auto-en-un-camino-rural-y-la-justicia-629eef",
+   "noticia": "nota:bragado-se-incendio-un-auto-en-un-camino-rural-y-la-justicia-629eef",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 5,
+   "texto": "Se incendió un Peugeot 405 en un camino rural\n\nUn Peugeot 405 sin patente se prendió fuego este sábado en un camino rural de Bragado. No hubo heridos y actuaron los bomberos.\n\nhttps://www.diariolacampaña.com.ar/n/bragado-se-incendio-un-auto-en-un-camino-rural-y-la-justicia-629eef",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Se incendió un Peugeot 405 en un camino rural",
+   "urgente": false,
+   "vence": "2026-11-29T04:33:15.000Z",
+   "video_bytes": 92862,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-29_0132_04_bragado_se-incendi-un-peugeot-405-en-u.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/11/choque-entre-autos-en-chacabuco.html|x": {
    "actualizado": "2026-11-23T09:00:32.000Z",
    "buffer_id": "",
@@ -17248,12 +17302,6 @@
  },
  "registro": [
   {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/noche21112026.html|x",
-   "cuando": "2026-11-23T09:00:32.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
    "clave": "web:d29b119d-8f9b-47c4-8582-f320c151dbba|x",
    "cuando": "2026-11-23T09:03:49.000Z",
    "estado": "pendiente",
@@ -21410,6 +21458,14 @@
    "cuando": "2026-11-29T02:20:24.000Z",
    "dueAt": "2026-11-29T02:23:14.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html|x",
+   "cuando": "2026-11-29T02:40:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
   }
  ],
  "tandas": {
@@ -21685,6 +21741,7 @@
   "policiales:https://www.bragadoinforma.com.ar/nota/31220/tension-en-el-acceso-elizondo-redujeron-a-un-automovilista-que-se-resistio-al-secuestro-de-su-vehiculo.html": "2026-11-25T02:40:13.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31240/volvio-el-calor-y-regreso-el-humo-nuevo-incendio-en-el-basural-municipal-en-medio-de-la-polemica-por-los-fondos-para-obras.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31241/fuerte-descargo-del-automovilista-aprehendido-denuncio-maltratos-una-multa-de-702-mil-pesos-y-acusaciones-falsas.html": "2026-11-28T09:00:18.000Z",
+  "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html": "2026-11-29T02:40:14.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/10/31/26700-un-adolescente-resulto-con-lesiones-leves-tras-un-choque-entre-un-auto-y-una-moto": "2026-10-31T23:20:16.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/10/31/26703-una-camioneta-se-incendio-durante-la-madrugada-en-la-via-publica": "2026-10-31T22:40:14.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/10/31/26730-aprehendieron-a-un-hombre-acusado-de-cometer-dos-robos-utilizando-inhibidores-de-senal": "2026-10-31T22:20:15.000Z",

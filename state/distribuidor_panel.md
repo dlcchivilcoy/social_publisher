@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/11/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 28/11/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 28/11/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 3 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 3 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 2 | 0 | 3 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,17 +27,17 @@ Actualizado: 28/11/2026 23:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (5 esperando)
 - TikTok · Reels del bot · La Escuela Industrial participa de la Noche de los Museos — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · La Biblioteca Novaro sumó literatura y tango en la Noche de los Museos — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - X · Reels policiales · Dos detenidos y secuestros tras esclarecer robos en Junín — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Reels policiales · Se incendió un Peugeot 405 en un camino rural — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-28T09:00 vencido policiales:http://www.elcivismo.com.ar/notas/59435/detuviero no hubo lugar antes de su vencimiento
 - 2026-11-28T15:00 recibido web:612c2070-4d65-458b-8dc5-e8ffb611d163|x 
 - 2026-11-28T15:00 depurado web:612c2070-4d65-458b-8dc5-e8ffb611d163|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-28T15:20 recibido web:06f07899-0361-4d0d-b724-58d82de72d08|x 
@@ -62,3 +62,4 @@ Actualizado: 28/11/2026 23:20 (hora AR) · ACTIVO
 - 2026-11-29T02:20 recibido policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio- 
 - 2026-11-29T02:20 recibido policiales:https://www.junindigital.com/policiales/2026-11-2 
 - 2026-11-29T02:20 programado policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio- 
+- 2026-11-29T02:40 recibido policiales:https://www.bragadoinforma.com.ar/nota/31247/se-i 
