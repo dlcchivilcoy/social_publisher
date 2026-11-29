@@ -5140,6 +5140,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/palemon-huergo-policiales-chivilcoy-robaron-un-tractor-cortacesped-y",
    "volanta": "Palemón Huergo · Policiales"
   },
+  "web:dd26c1de-1db2-455c-bbfd-932e8bff9491": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Prevén licitar la adecuación de la planta potabilizadora en febrero de 2027 CHIVILCOY.– El proyecto contempla una inversión estimada de US$ 3.657.110. Según informó Naturaleza de Derechos, el cronograma del BID fija el 15 de febrero como fecha tentativa para iniciar la licitación y el 30 de junio para firmar el contrato. La convocatoria todavía no fue publicada. La adecuación de la planta potabilizadora de Chivilcoy tiene un cronograma administrativo previsto para 2027, en el marco...",
+   "generado": "2026-11-29T14:43:21.735Z",
+   "id": "web:dd26c1de-1db2-455c-bbfd-932e8bff9491",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_1154972295534c2994e737f1bf879030~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-preven-licitar-la-adecuacion-de-la",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Prevén licitar la adecuación de la planta potabilizadora en febrero de 2027",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-obras-publicas-chivilcoy-preven-licitar-la-adecuacion-de-la",
+   "volanta": "Chivilcoy · Obras públicas"
+  },
   "web:dd73165f-97fa-44c4-a931-0cc77c9c80f5": {
    "categoria": "",
    "descripcion": "Dos hechos delictivos esclarecidos en Chivilcoy: un aprehendido por hurto y otro por tentativa de robo La Policía de Chivilcoy informó el esclarecimiento de dos episodios delictivos registrados en distintos sectores de la ciudad, con intervenciones de la Estación de Policía Comunal, la SubDDI y el Grupo Táctico Operativo (GTO). Hurto en un vehículo, allanamiento y aprehensión Efectivos de la Estación de Policía Comunal Chivilcoy y de la Subdelegación Departamental de Investigaciones (SubDDI)...",
@@ -15471,6 +15490,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:dd26c1de-1db2-455c-bbfd-932e8bff9491|x": {
+   "actualizado": "2026-11-29T15:00:23.000Z",
+   "buffer_id": "",
+   "clave": "web:dd26c1de-1db2-455c-bbfd-932e8bff9491|x",
+   "creado": "2026-11-29T15:00:20.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-11-29T14:43:21.735Z",
+   "id": "web:dd26c1de-1db2-455c-bbfd-932e8bff9491",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-preven-licitar-la-adecuacion-de-la",
+   "noticia": "nota:chivilcoy-obras-publicas-chivilcoy-preven-licitar-la-adecuacion-de-la",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Prevén licitar la adecuación de la planta potabilizadora en febrero de 2027\n\nEl proyecto prevé invertir US$ 3.657.110. Según informó Naturaleza de Derechos, el cronograma del BID fija el 15 de febrero como fecha tentativa para licitar.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-preven-licitar-la-adecuacion-de-la",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Prevén licitar la adecuación de la planta potabilizadora en febrero de 2027",
+   "urgente": false,
+   "vence": "2026-11-29T18:43:21.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:dd73165f-97fa-44c4-a931-0cc77c9c80f5|x": {
    "actualizado": "2026-11-27T09:40:13.000Z",
    "buffer_id": "6b0947dc776ce2127600ffac",
@@ -16306,20 +16352,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b040eb83c0b3ee4f418f4ba",
-   "clave": "web:7b4c678e-eea3-4a99-bc8c-725c6dd831f6|x",
-   "cuando": "2026-11-23T10:00:24.000Z",
-   "dueAt": "2026-11-23T11:23:03.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b04135e95bbdb5492eb880d",
-   "clave": "web:4d89ade0-7563-4650-985d-371fb8d64317|x",
-   "cuando": "2026-11-23T10:20:14.000Z",
-   "dueAt": "2026-11-23T11:38:14.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "web:0905cc0b-2dcc-44a0-a8b2-c7b651813a28|x",
    "cuando": "2026-11-23T10:40:13.000Z",
@@ -20454,6 +20486,20 @@
    "cuando": "2026-11-29T14:20:23.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7713583442239180040"
+  },
+  {
+   "clave": "web:dd26c1de-1db2-455c-bbfd-932e8bff9491|x",
+   "cuando": "2026-11-29T15:00:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:dd26c1de-1db2-455c-bbfd-932e8bff9491|x",
+   "cuando": "2026-11-29T15:00:23.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -20518,7 +20564,6 @@
   "bot:corresponsal_2026-11-17_juan-huertas-2284669269_mwkzazs7s9z2": "2026-11-17T18:40:17.000Z",
   "bot:corresponsal_2026-11-17_matias-zucchi_mwkzuzdfbu4w": "2026-11-18T00:00:18.000Z",
   "bot:corresponsal_2026-11-21_matias-zucchi_mwqc3v64udx0": "2026-11-21T12:00:17.000Z",
-  "bot:video_matias-zucchi_mvv359tb9ekp_01.mp4": "2026-10-30T15:00:19.000Z",
   "bot:video_matias-zucchi_mvvldft40mvd_01.mp4": "2026-10-30T23:40:18.000Z",
   "bot:video_matias-zucchi_mvvsxaoqghzp_01.mp4": "2026-10-31T09:00:16.000Z",
   "bot:video_matias-zucchi_mvwm7s2vy1m8_01.mp4": "2026-10-31T16:40:18.000Z",
@@ -21025,7 +21070,6 @@
   "web:6c2549f5-4da4-476d-9999-68ca2d91f5cf": "2026-11-07T23:40:13.000Z",
   "web:6c408fc2-8757-49c7-81fb-32d1d39afb67": "2026-11-10T13:20:13.000Z",
   "web:6d05ce9c-c561-4117-8261-a57d0b738f32": "2026-11-26T21:40:15.000Z",
-  "web:6d89df05-3cd7-473e-86f0-a26bb0b4a677": "2026-10-30T15:00:19.000Z",
   "web:6e187d9a-8633-4631-9f81-02dcf59a7bbb": "2026-11-09T10:02:37.000Z",
   "web:6f1c27db-98fb-45a0-b31a-9079360edfc6": "2026-11-21T23:00:20.000Z",
   "web:7043907f-96fa-4ca7-b7a2-aec9499785ad": "2026-11-06T10:02:35.000Z",
@@ -21232,6 +21276,7 @@
   "web:dc97c866-ac5d-4b68-a77b-dcdada7a4b3a": "2026-11-09T10:02:37.000Z",
   "web:dcb22c81-7d51-4e86-bbc1-15b7a80a5a24": "2026-11-07T09:00:16.000Z",
   "web:dcf40e93-0805-42f1-9ed0-237091519937": "2026-11-11T14:00:18.000Z",
+  "web:dd26c1de-1db2-455c-bbfd-932e8bff9491": "2026-11-29T15:00:20.000Z",
   "web:dd73165f-97fa-44c4-a931-0cc77c9c80f5": "2026-11-27T09:04:17.000Z",
   "web:ddb372e9-f75f-433a-ad8d-44035f486a1c": "2026-11-10T10:02:42.000Z",
   "web:ddb4bc54-794b-4b92-8f34-46b1c1e25b4a": "2026-11-25T09:03:59.000Z",
