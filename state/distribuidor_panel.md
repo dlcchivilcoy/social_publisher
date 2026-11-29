@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/11/2026 14:20 (hora AR) · ACTIVO
+Actualizado: 29/11/2026 14:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 29/11/2026 14:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 5 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -33,8 +33,6 @@ Actualizado: 29/11/2026 14:20 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-29T09:00 vencido policiales:https://www.junindigital.com/policiales/2026-11-2 espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- 2026-11-29T09:00 vencido policiales:https://www.diariolamanana.com.ar/nota-motociclis no hubo lugar antes de su vencimiento
 - 2026-11-29T09:00 vencido policiales:https://www.junindigital.com/policiales/2026-11-2 no hubo lugar antes de su vencimiento
 - 2026-11-29T09:00 enviado policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio- 
 - 2026-11-29T13:00 recibido bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x 
@@ -58,3 +56,5 @@ Actualizado: 29/11/2026 14:20 (hora AR) · ACTIVO
 - 2026-11-29T15:00 depurado web:dd26c1de-1db2-455c-bbfd-932e8bff9491|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-29T17:20 recibido web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1|x 
 - 2026-11-29T17:20 depurado web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1|x de la web, a X solo van las notas del diario de la mañana
+- 2026-11-29T17:40 recibido web:6b968f59-dc78-440a-b959-dde514b3fd1f|x 
+- 2026-11-29T17:40 depurado web:6b968f59-dc78-440a-b959-dde514b3fd1f|x de la web, a X solo van las notas del diario de la mañana

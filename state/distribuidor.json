@@ -3791,6 +3791,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-chivilcoy-el-torneo-clausura-cerro-su-fase-regular-con-goleada",
    "volanta": "Fútbol"
   },
+  "web:6b968f59-dc78-440a-b959-dde514b3fd1f": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Gran participación de vecinos en una nueva edición de La Noche de los Museos Con una importante concurrencia de vecinos y visitantes, se llevó adelante una nueva edición de La Noche de los Museos en Chivilcoy, una propuesta que invitó a recorrer y descubrir el patrimonio histórico, cultural y artístico de la ciudad a través de 13 espacios y propuestas. El intendente Guillermo Britos, acompañado por funcionarios municipales, participó de los distintos recorridos, compartiendo la...",
+   "generado": "2026-11-29T17:24:45.744Z",
+   "id": "web:6b968f59-dc78-440a-b959-dde514b3fd1f",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_7abd7f6f4e57454ab37242c9566f97c8~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-gran-participacion-de-vecinos-en-una",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Gran participación de vecinos en una nueva edición de La Noche de los Museos",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-gran-participacion-de-vecinos-en-una",
+   "volanta": "Chivilcoy · Cultura"
+  },
   "web:6d05ce9c-c561-4117-8261-a57d0b738f32": {
    "categoria": "",
    "descripcion": "Chivilcoy: Bomberos acudieron por humo en el ascensor de un edificio CHIVILCOY.– Se reportó humo proveniente de un ascensor en un edificio ubicado en avenida De Tomaso 99, frente a la estación de servicio Shell. En el lugar intervino una dotación de bomberos.",
@@ -13248,6 +13267,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:6b968f59-dc78-440a-b959-dde514b3fd1f|x": {
+   "actualizado": "2026-11-29T17:40:24.000Z",
+   "buffer_id": "",
+   "clave": "web:6b968f59-dc78-440a-b959-dde514b3fd1f|x",
+   "creado": "2026-11-29T17:40:14.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-11-29T17:24:45.744Z",
+   "id": "web:6b968f59-dc78-440a-b959-dde514b3fd1f",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-gran-participacion-de-vecinos-en-una",
+   "noticia": "nota:chivilcoy-cultura-chivilcoy-gran-participacion-de-vecinos-en-una",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Gran participación de vecinos en una nueva edición de La Noche de los Museos\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-gran-participacion-de-vecinos-en-una",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Gran participación de vecinos en una nueva edición de La Noche de los Museos",
+   "urgente": false,
+   "vence": "2026-11-29T21:24:45.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:6d05ce9c-c561-4117-8261-a57d0b738f32|x": {
    "actualizado": "2026-11-26T21:40:15.000Z",
    "buffer_id": "",
@@ -16315,18 +16361,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:33a866e0-a7fe-4701-ac8b-885a55855c7e|x",
-   "cuando": "2026-11-23T10:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2124811134339256628"
-  },
-  {
-   "clave": "web:3f8887ff-4fa1-4011-9138-62d2d037d36b|x",
-   "cuando": "2026-11-23T10:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2124807295280254980"
-  },
   {
    "clave": "web:97069d4b-6dd1-45f5-83f8-f19d0e9df3ba|x",
    "cuando": "2026-11-23T10:40:13.000Z",
@@ -20465,6 +20499,20 @@
    "cuando": "2026-11-29T17:20:24.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:6b968f59-dc78-440a-b959-dde514b3fd1f|x",
+   "cuando": "2026-11-29T17:40:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:6b968f59-dc78-440a-b959-dde514b3fd1f|x",
+   "cuando": "2026-11-29T17:40:24.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -20576,7 +20624,6 @@
   "bot:video_matias-zucchi_mx13npcg2h28_01.mp4": "2026-11-29T00:40:13.000Z",
   "bot:video_matias-zucchi_mx14acv50oyw_01.mp4": "2026-11-29T01:00:19.000Z",
   "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4": "2026-11-29T13:00:22.000Z",
-  "entrevistas:job00267": "2026-10-30T17:40:14.000Z",
   "entrevistas:job00268": "2026-10-30T18:20:15.000Z",
   "entrevistas:job00269": "2026-11-02T17:00:19.000Z",
   "entrevistas:job00270": "2026-11-02T17:20:15.000Z",
@@ -21029,6 +21076,7 @@
   "web:6aa2da6b-4b8f-417d-82c8-0fc553eebcfa": "2026-11-13T10:02:41.000Z",
   "web:6aad4ebd-2759-453f-84f9-c45d2d44f4b6": "2026-11-17T15:20:16.000Z",
   "web:6b678702-87da-4470-9680-6bda53c0a3ee": "2026-11-18T10:02:51.000Z",
+  "web:6b968f59-dc78-440a-b959-dde514b3fd1f": "2026-11-29T17:40:14.000Z",
   "web:6c0a8ea0-4fe2-4867-afec-9de1d0d9c1ed": "2026-11-05T16:20:20.000Z",
   "web:6c2549f5-4da4-476d-9999-68ca2d91f5cf": "2026-11-07T23:40:13.000Z",
   "web:6c408fc2-8757-49c7-81fb-32d1d39afb67": "2026-11-10T13:20:13.000Z",
