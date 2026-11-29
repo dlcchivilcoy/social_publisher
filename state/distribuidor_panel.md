@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/11/2026 18:40 (hora AR) · ACTIVO
+Actualizado: 29/11/2026 19:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,14 +7,14 @@ Actualizado: 29/11/2026 18:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 3 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 4 | 2 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 6 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 9 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
 - X: conectado · Buffer: 7 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 4 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 6 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 50 · likes 0
@@ -33,8 +33,6 @@ Actualizado: 29/11/2026 18:40 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-29T14:20 recibido web:1c353424-a81f-47ac-b4fc-e2e07986aa15|x 
-- 2026-11-29T14:20 depurado web:1c353424-a81f-47ac-b4fc-e2e07986aa15|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-29T14:20 enviado bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok 
 - 2026-11-29T14:20 enviado bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok 
 - 2026-11-29T14:20 enviado bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok 
@@ -58,3 +56,5 @@ Actualizado: 29/11/2026 18:40 (hora AR) · ACTIVO
 - 2026-11-29T20:40 enviado bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|x 
 - 2026-11-29T21:00 programado bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|tiktok 
 - 2026-11-29T21:00 programado bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok 
+- 2026-11-29T22:00 enviado bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok 
+- 2026-11-29T22:00 enviado bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|tiktok 

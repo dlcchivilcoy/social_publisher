@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 25,
     "scheduled": 0,
-    "sent": 4
+    "sent": 6
    },
    "pausado": false,
-   "visto": "2026-11-29T20:40:15.000Z"
+   "visto": "2026-11-29T22:00:29.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 7
    },
    "pausado": false,
-   "visto": "2026-11-29T20:40:15.000Z"
+   "visto": "2026-11-29T22:00:29.000Z"
   }
  },
  "contenidos": {
@@ -4838,25 +4838,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/un-aprehendido-chivilcoy-allanamiento-por-comercializacion-de-drogas",
    "volanta": "Un aprehendido"
   },
-  "web:c50043a5-8e6c-4be2-b1a2-f6974b815d4e": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Personal policial local intervino en un masivo operativo contra el abuso infantil En el marco de la \"Operación Provincial Protección de las Infancias VIII\", que se desarrolló el 18 de noviembre en 75 localidades bonaerenses, personal de la División de Investigaciones en Ciberdelitos contra Niños, Niñas y Adolescentes (DICCNNA), con sede en Chivilcoy, participó de un procedimiento que tuvo resultado positivo en la localidad de Matheu, partido de Escobar. La investigación se inició a...",
-   "generado": "2026-11-19T21:30:49.263Z",
-   "id": "web:c50043a5-8e6c-4be2-b1a2-f6974b815d4e",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_9e4a1045209946c98f72edf6d9ae1c22~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-personal-policial-local-intervino-en",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Personal policial local intervino en un masivo operativo contra el abuso infantil",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-personal-policial-local-intervino-en",
-   "volanta": "Chivilcoy · Policiales"
-  },
   "web:c53a271f-c74d-4ba8-8781-ca59fb8f9e78": {
    "categoria": "",
    "descripcion": "Marcelo Speranza advirtió sobre tormentas severas y el avance del calor en Chivilcoy El meteorólogo chivilcoyano Marcelo Speranza brindó un minucioso diagnóstico acerca del escenario climático actual y adelantó el comportamiento de la atmósfera para los próximos días, durante una entrevista concedida a La Mañana del Centro. A lo largo del diálogo, el especialista desglosó los motivos detrás de los recientes episodios de tormentas con abundantes precipitaciones en lapsos acotados y fuerte...",
@@ -6950,19 +6931,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T21:00:19.000Z",
+   "actualizado": "2026-11-29T22:00:29.000Z",
    "buffer_id": "6b0c92687409e3e862afd5b3",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok",
    "creado": "2026-11-29T19:20:13.000Z",
    "dueAt": "2026-11-29T21:23:24.000Z",
+   "enviado": "2026-11-29T21:24:13.282Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-29T19:08:00.000Z",
    "id": "bot:video_matias-zucchi_mx27ghiddt15_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7713707164052868353",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-disputan-las-finales-del-torneo-local",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -7007,19 +6989,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T21:00:19.000Z",
+   "actualizado": "2026-11-29T22:00:29.000Z",
    "buffer_id": "6b0c9265ccd88670282ce551",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|tiktok",
    "creado": "2026-11-29T20:20:15.000Z",
    "dueAt": "2026-11-29T21:03:02.000Z",
+   "enviado": "2026-11-29T21:04:58.880Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-29T20:12:42.000Z",
    "id": "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7713701458218175745",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -14916,33 +14899,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:c50043a5-8e6c-4be2-b1a2-f6974b815d4e|x": {
-   "actualizado": "2026-11-19T21:40:28.000Z",
-   "buffer_id": "",
-   "clave": "web:c50043a5-8e6c-4be2-b1a2-f6974b815d4e|x",
-   "creado": "2026-11-19T21:40:26.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-19T21:30:49.263Z",
-   "id": "web:c50043a5-8e6c-4be2-b1a2-f6974b815d4e",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-personal-policial-local-intervino-en",
-   "noticia": "nota:chivilcoy-policiales-chivilcoy-personal-policial-local-intervino-en",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Personal policial local intervino en un masivo operativo contra el abuso infantil\n\nLa policía de investigaciones en ciberdelitos participó de un procedimiento con resultado positivo en Matheu, en el marco de un operativo en la Provincia.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-personal-policial-local-intervino-en",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Personal policial local intervino en un masivo operativo contra el abuso infantil",
-   "urgente": false,
-   "vence": "2026-11-20T01:30:49.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:c53a271f-c74d-4ba8-8781-ca59fb8f9e78|x": {
    "actualizado": "2026-11-26T09:40:13.000Z",
    "buffer_id": "6b07f6cb63939e1d0089f693",
@@ -16480,20 +16436,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:d29b119d-8f9b-47c4-8582-f320c151dbba|x",
-   "cuando": "2026-11-23T12:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2124845106960183604"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwtacmnt6ylu_01.mp4|x",
-   "cuando": "2026-11-23T13:20:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
   {
    "clave": "bot:video_matias-zucchi_mwtacmnt6ylu_01.mp4|tiktok",
    "cuando": "2026-11-23T13:20:17.000Z",
@@ -20643,6 +20585,18 @@
    "cuando": "2026-11-29T21:00:25.000Z",
    "dueAt": "2026-11-29T21:23:24.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok",
+   "cuando": "2026-11-29T22:00:30.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7713707164052868353"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|tiktok",
+   "cuando": "2026-11-29T22:00:30.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7713701458218175745"
   }
  ],
  "tandas": {
@@ -20680,7 +20634,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-11-29",
- "ultima_sync": "2026-11-29T20:40:15.000Z",
+ "ultima_sync": "2026-11-29T22:00:29.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
