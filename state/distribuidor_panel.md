@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 08:20 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 08:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 30/11/2026 08:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 3 | 7 | 0 | 0 | 0 | 3 |
+| Notas web | X | 15 | 6 | 4 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 8 enviadas + 4 programadas de 100 por día
+- X: conectado · Buffer: 11 enviadas + 4 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -34,9 +34,6 @@ Actualizado: 30/11/2026 08:20 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T09:07 recibido web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x 
-- 2026-11-30T09:07 recibido web:133a1224-1b3f-4601-8de3-810dca5f6820|x 
-- 2026-11-30T09:07 recibido web:1dc814db-4e1c-4703-b61e-d69c914c8cd5|x 
 - 2026-11-30T09:08 recibido web:8e94aac1-21ef-4e76-8fa9-cdb32881da57|x 
 - 2026-11-30T09:08 recibido web:1a88d719-afc2-400f-bc73-55e3c2bf38fc|x 
 - 2026-11-30T09:08 recibido web:0c53570e-6449-450c-8dae-15e079914aec|x 
@@ -59,3 +56,6 @@ Actualizado: 30/11/2026 08:20 (hora AR) · ACTIVO
 - 2026-11-30T10:40 programado web:d128b94d-3f09-4dd2-a882-e1c4f63737f6|x 
 - 2026-11-30T11:00 programado web:1372bd33-a99a-47b1-b638-c6d758a0e99a|x 
 - 2026-11-30T11:00 programado web:232226d2-fe8b-4dbc-8b13-a573ea5fd109|x 
+- 2026-11-30T11:40 enviado web:133a1224-1b3f-4601-8de3-810dca5f6820|x 
+- 2026-11-30T11:40 enviado web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x 
+- 2026-11-30T11:40 enviado web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x 

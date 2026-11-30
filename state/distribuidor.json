@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-11-30T10:40:13.000Z"
+   "visto": "2026-11-30T11:40:13.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 4,
-    "sent": 8
+    "sent": 11
    },
    "pausado": false,
-   "visto": "2026-11-30T10:40:13.000Z"
+   "visto": "2026-11-30T11:40:13.000Z"
   }
  },
  "contenidos": {
@@ -11637,19 +11637,20 @@
    "viral": false
   },
   "web:133a1224-1b3f-4601-8de3-810dca5f6820|x": {
-   "actualizado": "2026-11-30T09:20:22.000Z",
+   "actualizado": "2026-11-30T11:40:13.000Z",
    "buffer_id": "6b0d3fd715035160ec1c2de5",
    "clave": "web:133a1224-1b3f-4601-8de3-810dca5f6820|x",
    "creado": "2026-11-30T09:07:10.000Z",
    "dueAt": "2026-11-30T10:41:59.000Z",
+   "enviado": "2026-11-30T10:42:02.122Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-30T09:01:54.937Z",
    "id": "web:133a1224-1b3f-4601-8de3-810dca5f6820",
    "ig_hora": "2026-11-30T10:41:59.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127352445047095545",
    "nota_url": "https://www.diariolacampaña.com.ar/n/debate-y-reflexion-la-juventud-radical-llevo-sus-propuestas-a-vedia",
    "noticia": "nota:debate-y-reflexion-la-juventud-radical-llevo-sus-propuestas-a-vedia",
    "origen": "web",
@@ -14933,19 +14934,20 @@
    "viral": false
   },
   "web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x": {
-   "actualizado": "2026-11-30T09:40:13.000Z",
+   "actualizado": "2026-11-30T11:40:13.000Z",
    "buffer_id": "6b0d447de88bd9210b3e7a27",
    "clave": "web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x",
    "creado": "2026-11-30T09:07:10.000Z",
    "dueAt": "2026-11-30T10:56:10.000Z",
+   "enviado": "2026-11-30T10:56:15.925Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-30T09:01:59.661Z",
    "id": "web:c011f20f-e2da-44c7-8094-67dad0d37c1d",
    "ig_hora": "2026-11-30T10:56:59.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127356026257035297",
    "nota_url": "https://www.diariolacampaña.com.ar/n/opinion-los-valores-conculcados",
    "noticia": "nota:opinion-los-valores-conculcados",
    "origen": "web",
@@ -15121,19 +15123,20 @@
    "viral": false
   },
   "web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x": {
-   "actualizado": "2026-11-30T10:00:22.000Z",
+   "actualizado": "2026-11-30T11:40:13.000Z",
    "buffer_id": "6b0d493749e9d725ccd7fab3",
    "clave": "web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x",
    "creado": "2026-11-30T09:07:10.000Z",
    "dueAt": "2026-11-30T11:26:48.000Z",
+   "enviado": "2026-11-30T11:27:03.075Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-30T09:02:08.361Z",
    "id": "web:c91bc088-0d49-4f4c-a169-e379e875c3c6",
    "ig_hora": "2026-11-30T11:26:59.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127363772738142619",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-torneo-clausura-de-primera-division-quedaron-1",
    "noticia": "nota:futbol-chivilcoy-torneo-clausura-de-primera-division-quedaron-1",
    "origen": "web",
@@ -16465,24 +16468,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/348453-apunalaron-a-un-joven-en-calle-belgrano-y-aprehend|x",
-   "cuando": "2026-11-24T09:00:27.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna|x",
-   "cuando": "2026-11-24T09:00:27.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "policiales:https://junin24.com/locales/tratan-de-recuperar-una-bicicleta-robada|x",
-   "cuando": "2026-11-24T09:00:27.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
   {
    "clave": "policiales:https://www.latrochadigital.com.ar/2026/11/23/incendio-de-un-automovil-en-la-ruta-5-a-la-altura-de-9-de-julio/|x",
    "cuando": "2026-11-24T09:00:27.000Z",
@@ -20642,6 +20627,24 @@
    "cuando": "2026-11-30T11:00:30.000Z",
    "dueAt": "2026-11-30T12:26:39.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:133a1224-1b3f-4601-8de3-810dca5f6820|x",
+   "cuando": "2026-11-30T11:40:13.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127352445047095545"
+  },
+  {
+   "clave": "web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x",
+   "cuando": "2026-11-30T11:40:13.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127356026257035297"
+  },
+  {
+   "clave": "web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x",
+   "cuando": "2026-11-30T11:40:13.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127363772738142619"
   }
  ],
  "tandas": {
@@ -20679,7 +20682,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-11-30",
- "ultima_sync": "2026-11-30T10:40:13.000Z",
+ "ultima_sync": "2026-11-30T11:40:13.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
