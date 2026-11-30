@@ -15274,14 +15274,14 @@
    "viral": false
   },
   "web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x": {
-   "actualizado": "2026-11-30T09:07:10.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-11-30T09:40:13.000Z",
+   "buffer_id": "6b0d447de88bd9210b3e7a27",
    "clave": "web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x",
    "creado": "2026-11-30T09:07:10.000Z",
-   "dueAt": "",
+   "dueAt": "2026-11-30T10:56:10.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-11-30T09:01:59.661Z",
    "id": "web:c011f20f-e2da-44c7-8094-67dad0d37c1d",
    "ig_hora": "2026-11-30T10:56:59.000Z",
@@ -16919,12 +16919,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00337|tiktok",
-   "cuando": "2026-11-23T23:20:17.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7711496295940246804"
-  },
   {
    "clave": "entrevistas:job00338|tiktok",
    "cuando": "2026-11-23T23:20:17.000Z",
@@ -21102,6 +21096,13 @@
    "clave": "web:133a1224-1b3f-4601-8de3-810dca5f6820|x",
    "cuando": "2026-11-30T09:20:23.000Z",
    "dueAt": "2026-11-30T10:41:59.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b0d447de88bd9210b3e7a27",
+   "clave": "web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x",
+   "cuando": "2026-11-30T09:40:14.000Z",
+   "dueAt": "2026-11-30T10:56:10.000Z",
    "evento": "programado"
   }
  ],

@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 06:20 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 06:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 30/11/2026 06:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 1 | 4 | 8 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 5 | 7 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,14 +27,13 @@ Actualizado: 30/11/2026 06:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (9 esperando)
+## Cola propia (8 esperando)
 - TikTok · Reels del bot · Un incendio provocó daños totales en dos ambientes de una vivienda — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - X · Notas web · La subcomisión organizó un torneo en Chivilcoy a beneficio del Hospital de Rawso — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Dionisio Caro y Marina Romero brillaron en el primer Cross Country de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Argentino de Chivilcoy es subcampeón en Cadetes y Mariano Moreno se consagró en  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Villarino hace historia y se consagra como el primer campeón invicto  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Torneo Clausura de Primera División: Quedaron definidos los cuartos d — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Los valores conculcados — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: El Intendente Britos reafirmó: “todas las comunidades del Partido deb — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Bettina Casselli detalló el cierre de año previsto para este lunes, el último en — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
@@ -42,7 +41,6 @@ Actualizado: 30/11/2026 06:20 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T09:00 vencido policiales:https://junin24.com/policiales/barrio-foetra-apre espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-11-30T09:00 vencido policiales:https://www.bragadoinforma.com.ar/nota/31250/terc espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-11-30T09:00 vencido policiales:https://www.diariodemocracia.com/policiales/34871 espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-11-30T09:00 vencido policiales:https://www.latrochadigital.com.ar/2026/11/29/bra no hubo lugar antes de su vencimiento
@@ -67,3 +65,4 @@ Actualizado: 30/11/2026 06:20 (hora AR) · ACTIVO
 - 2026-11-30T09:08 programado web:0c53570e-6449-450c-8dae-15e079914aec|x 
 - 2026-11-30T09:20 enviado web:e65d07cf-0ed8-4388-82e8-10fc894fadf6|x 
 - 2026-11-30T09:20 programado web:133a1224-1b3f-4601-8de3-810dca5f6820|x 
+- 2026-11-30T09:40 programado web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x 
