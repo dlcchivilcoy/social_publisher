@@ -1102,6 +1102,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00362.mp4",
    "youtube_url": "https://youtu.be/m4uZNMuqmVI"
   },
+  "entrevistas:job00363": {
+   "descripcion": "En diálogo con Radio del Centro, el especialista de INTA Marcos Juárez, Enrique Alberione, advirtió sobre el impacto sanitario en los cultivos. Explicó cómo la roya del tallo y la roya amarilla pueden provocar caídas de rendimiento críticas.",
+   "duracion_seg": null,
+   "entrevistado": "Enrique Alberione",
+   "generado": "2026-11-30T16:40:15.000Z",
+   "id": "entrevistas:job00363",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Enrique Alberione: pérdidas de hasta el 80% por roya",
+   "urgente": false,
+   "video_bytes": 16738347,
+   "video_mb": 16.0,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00363.mp4",
+   "youtube_url": "https://youtu.be/MILCR3BWHPo"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -3999,25 +4020,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/ruta-51-accidente-chivilcoy-se-incendio-un-auto-en-la-ruta-y-el",
    "volanta": "Ruta 51 · Accidente"
-  },
-  "web:7f27bdc8-3410-406c-a7fa-a0920049340f": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: El Municipio limpia el canal de las Tres Bocas y reclama obras provinciales CHIVILCOY.– En medio del alerta por el fenómeno de El Niño y ante las graves inundaciones que golpean a distintas provincias, el intendente municipal Guillermo Britos y el secretario de Obras Públicas Eduardo Alonso informaron sobre las tareas de saneamiento hídrico que se ejecutan en el distrito, detallaron los frentes de obra activos, cuestionaron la demora de la Provincia en proyectos estructurales y...",
-   "generado": "2026-11-20T16:18:32.720Z",
-   "id": "web:7f27bdc8-3410-406c-a7fa-a0920049340f",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_58c1ccbfaee24e26944aedc0e2a9093f~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-el-municipio-limpia-el-canal-de",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: El Municipio limpia el canal de las Tres Bocas y reclama obras provinciales",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-obras-publicas-chivilcoy-el-municipio-limpia-el-canal-de",
-   "volanta": "Chivilcoy · Obras públicas"
   },
   "web:80364ba0-4c1a-45c6-9d40-06eb53d67897": {
    "categoria": "",
@@ -9440,6 +9442,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00362.mp4",
    "viral": false
   },
+  "entrevistas:job00363|tiktok": {
+   "actualizado": "2026-11-30T16:40:15.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00363|tiktok",
+   "creado": "2026-11-30T16:40:15.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-11-30T16:40:15.000Z",
+   "id": "entrevistas:job00363",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Enrique Alberione: pérdidas de hasta el 80% por roya\n\nEn diálogo con Radio del Centro, el especialista de INTA Marcos Juárez, Enrique Alberione, advirtió sobre el impacto sanitario en los cultivos. Explicó cómo la roya del tallo y la roya amarilla pueden provocar caídas de rendimiento críticas.\n\nhttps://youtu.be/MILCR3BWHPo\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Enrique Alberione: pérdidas de hasta el 80% por roya",
+   "urgente": false,
+   "vence": "2026-12-02T16:40:15.000Z",
+   "video_bytes": 16738347,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00363.mp4",
+   "viral": false
+  },
+  "entrevistas:job00363|x": {
+   "actualizado": "2026-11-30T16:40:24.000Z",
+   "buffer_id": "6b0da6f9ddc952e725034991",
+   "clave": "entrevistas:job00363|x",
+   "creado": "2026-11-30T16:40:15.000Z",
+   "dueAt": "2026-11-30T16:42:18.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-11-30T16:40:15.000Z",
+   "id": "entrevistas:job00363",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:alberione-enrique-perdidas-roya",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Enrique Alberione: pérdidas de hasta el 80% por roya\n\nEn diálogo con Radio del Centro, el especialista de INTA Marcos Juárez, Enrique Alberione, advirtió sobre el impacto sanitario en los cultivos.\n\nhttps://youtu.be/MILCR3BWHPo",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Enrique Alberione: pérdidas de hasta el 80% por roya",
+   "urgente": false,
+   "vence": "2026-11-30T18:40:15.000Z",
+   "video_bytes": 16738347,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00363.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -13532,33 +13590,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:7f27bdc8-3410-406c-a7fa-a0920049340f|x": {
-   "actualizado": "2026-11-20T16:20:17.000Z",
-   "buffer_id": "",
-   "clave": "web:7f27bdc8-3410-406c-a7fa-a0920049340f|x",
-   "creado": "2026-11-20T16:20:13.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-20T16:18:32.720Z",
-   "id": "web:7f27bdc8-3410-406c-a7fa-a0920049340f",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-el-municipio-limpia-el-canal-de",
-   "noticia": "nota:chivilcoy-obras-publicas-chivilcoy-el-municipio-limpia-el-canal-de",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: El Municipio limpia el canal de las Tres Bocas y reclama obras provinciales\n\nAnte inundaciones por El Niño, el intendente y el secretario de Obras Públicas informaron sobre tareas de saneamiento y cuestionaron demoras provinciales.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-el-municipio-limpia-el-canal-de",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: El Municipio limpia el canal de las Tres Bocas y reclama obras provinciales",
-   "urgente": false,
-   "vence": "2026-11-20T20:18:32.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:80364ba0-4c1a-45c6-9d40-06eb53d67897|x": {
    "actualizado": "2026-11-27T23:20:18.000Z",
    "buffer_id": "",
@@ -16116,36 +16147,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:7a946b68-69fc-44b2-9078-8a533f5cbacf|x",
-   "cuando": "2026-11-24T09:03:47.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:52e07397-06d1-46f3-be67-3d5ae940b537|x",
-   "cuando": "2026-11-24T09:04:01.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b055302e7f2021e56832532",
-   "clave": "web:52e07397-06d1-46f3-be67-3d5ae940b537|x",
-   "cuando": "2026-11-24T09:04:03.000Z",
-   "dueAt": "2026-11-24T09:08:06.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b055302e7f2021e5683259d",
-   "clave": "web:7a946b68-69fc-44b2-9078-8a533f5cbacf|x",
-   "cuando": "2026-11-24T09:04:03.000Z",
-   "dueAt": "2026-11-24T09:23:20.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b055303e7f2021e568325e8",
    "clave": "web:1f15c022-45f1-4b4d-9705-ccfc81248ef4|x",
@@ -20284,6 +20285,34 @@
    "cuando": "2026-11-30T14:00:24.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7713950302138977543"
+  },
+  {
+   "clave": "entrevistas:job00363",
+   "cuando": "2026-11-30T16:40:15.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00363|x",
+   "cuando": "2026-11-30T16:40:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00363|tiktok",
+   "cuando": "2026-11-30T16:40:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b0da6f9ddc952e725034991",
+   "clave": "entrevistas:job00363|x",
+   "cuando": "2026-11-30T16:40:25.000Z",
+   "dueAt": "2026-11-30T16:42:18.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20345,7 +20374,6 @@
   "bot:corresponsal_2026-11-17_matias-zucchi_mwkzuzdfbu4w": "2026-11-18T00:00:18.000Z",
   "bot:corresponsal_2026-11-21_matias-zucchi_mwqc3v64udx0": "2026-11-21T12:00:17.000Z",
   "bot:corresponsal_2026-11-29_matias-zucchi_mx1w8z8360o0": "2026-11-29T21:00:19.000Z",
-  "bot:video_matias-zucchi_mvwm7s2vy1m8_01.mp4": "2026-10-31T16:40:18.000Z",
   "bot:video_matias-zucchi_mvwuu4pyr3xh_01.mp4": "2026-10-31T20:40:14.000Z",
   "bot:video_matias-zucchi_mvwv5r5js633_01.mp4": "2026-10-31T21:40:15.000Z",
   "bot:video_matias-zucchi_mvwvvnzfgqs8_01.mp4": "2026-10-31T21:20:16.000Z",
@@ -20491,6 +20519,7 @@
   "entrevistas:job00360": "2026-11-27T17:40:15.000Z",
   "entrevistas:job00361": "2026-11-27T18:20:25.000Z",
   "entrevistas:job00362": "2026-11-27T19:00:18.000Z",
+  "entrevistas:job00363": "2026-11-30T16:40:15.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
@@ -21093,7 +21122,6 @@
   "web:e945c1a3-3c6c-49cc-8cd6-fe9f29b8360a": "2026-11-27T15:40:14.000Z",
   "web:e9cee33f-5562-4cef-aec9-c786a2894f5c": "2026-11-18T15:40:15.000Z",
   "web:ea0d58ec-3864-413c-8f0e-9afa61d9f57a": "2026-11-24T09:20:14.000Z",
-  "web:ea13235b-dbb9-482c-b517-2865e5df2d34": "2026-10-31T16:40:18.000Z",
   "web:ea501eca-e6aa-48e2-81a7-be44a5f2529a": "2026-11-16T10:03:28.000Z",
   "web:ea8aaf01-2797-47ff-a625-b439567a99be": "2026-11-06T10:02:35.000Z",
   "web:eaacf3db-efb8-47ba-a1c1-76b857c7021f": "2026-11-02T10:03:22.000Z",

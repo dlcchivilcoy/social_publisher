@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 13:20 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 13:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,16 +27,13 @@ Actualizado: 30/11/2026 13:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Recortes de entrevistas · Enrique Alberione: pérdidas de hasta el 80% por roya — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T09:08 programado web:e63d61be-6a29-4641-b312-cb9d4403963a|x 
-- 2026-11-30T09:08 programado web:8e94aac1-21ef-4e76-8fa9-cdb32881da57|x 
-- 2026-11-30T09:08 programado web:0c53570e-6449-450c-8dae-15e079914aec|x 
-- 2026-11-30T09:20 enviado web:e65d07cf-0ed8-4388-82e8-10fc894fadf6|x 
 - 2026-11-30T09:20 programado web:133a1224-1b3f-4601-8de3-810dca5f6820|x 
 - 2026-11-30T09:40 programado web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x 
 - 2026-11-30T10:00 depurado web:1a88d719-afc2-400f-bc73-55e3c2bf38fc|x no está en el carrusel del diario de hoy
@@ -58,3 +55,7 @@ Actualizado: 30/11/2026 13:20 (hora AR) · ACTIVO
 - 2026-11-30T12:40 enviado web:d128b94d-3f09-4dd2-a882-e1c4f63737f6|x 
 - 2026-11-30T13:00 programado bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|tiktok 
 - 2026-11-30T14:00 enviado bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|tiktok 
+- 2026-11-30T16:40 entrevista_aprobada entrevistas:job00363 
+- 2026-11-30T16:40 recibido entrevistas:job00363|x 
+- 2026-11-30T16:40 recibido entrevistas:job00363|tiktok 
+- 2026-11-30T16:40 programado entrevistas:job00363|x 
