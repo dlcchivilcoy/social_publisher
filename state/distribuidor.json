@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 25,
     "scheduled": 0,
-    "sent": 7
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-11-30T02:40:23.000Z"
+   "visto": "2026-11-30T09:20:22.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
-    "sent": 5
+    "scheduled": 3,
+    "sent": 6
    },
    "pausado": false,
-   "visto": "2026-11-30T02:40:23.000Z"
+   "visto": "2026-11-30T09:20:22.000Z"
   }
  },
  "contenidos": {
@@ -5595,25 +5595,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-clima-chivilcoy-una-fuerte-granizada-afecto-la-zona-del",
    "volanta": "Chivilcoy · Clima"
-  },
-  "web:eb8b75f6-688a-44fd-b4de-4b9bb4386276": {
-   "categoria": "",
-   "descripcion": "Allanamientos en Marcos Paz, Chivilcoy, Salto, y Luján en la Protección de las Infancias Este jueves 18 del corriente se llevaron a cabo siete allanamientos en viviendas de las localidades de Marcos Paz (3), Chivilcoy, Salto, Luján (2) en el marco de la “Operación Provincial Protección de las Infancias VIII”. Este operativo que lleva adelante el Ministerio Público de la provincia de Buenos Aires, es la octava misión organizada de acciones para combatir la pornografía y abuso sexual infantil....",
-   "generado": "2026-11-20T09:00:50.331Z",
-   "id": "web:eb8b75f6-688a-44fd-b4de-4b9bb4386276",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_62ad6551c9a6473f95a8a92c3bf442fc~mv2.jpeg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/operativo-provincial-allanamientos-en-marcos-paz-chivilcoy-salto-y",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Allanamientos en Marcos Paz, Chivilcoy, Salto, y Luján en la Protección de las Infancias",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/operativo-provincial-allanamientos-en-marcos-paz-chivilcoy-salto-y",
-   "volanta": "Operativo Provincial"
   },
   "web:ec55e592-9c0f-4539-8414-481ecbfa2719": {
    "categoria": "",
@@ -11808,14 +11789,14 @@
    "viral": false
   },
   "web:133a1224-1b3f-4601-8de3-810dca5f6820|x": {
-   "actualizado": "2026-11-30T09:07:10.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-11-30T09:20:22.000Z",
+   "buffer_id": "6b0d3fd715035160ec1c2de5",
    "clave": "web:133a1224-1b3f-4601-8de3-810dca5f6820|x",
    "creado": "2026-11-30T09:07:10.000Z",
-   "dueAt": "",
+   "dueAt": "2026-11-30T10:41:59.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-11-30T09:01:54.937Z",
    "id": "web:133a1224-1b3f-4601-8de3-810dca5f6820",
    "ig_hora": "2026-11-30T10:41:59.000Z",
@@ -16291,19 +16272,20 @@
    "viral": false
   },
   "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6|x": {
-   "actualizado": "2026-11-30T09:08:29.000Z",
+   "actualizado": "2026-11-30T09:20:22.000Z",
    "buffer_id": "6b0d3d0ee88bd9210b3aa08d",
    "clave": "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6|x",
    "creado": "2026-11-30T09:07:10.000Z",
    "dueAt": "2026-11-30T09:11:38.000Z",
+   "enviado": "2026-11-30T09:11:45.937Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-30T09:00:53.887Z",
    "id": "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6",
    "ig_hora": "2026-11-30T09:11:59.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127329728063217787",
    "nota_url": "https://www.diariolacampaña.com.ar/n/planta-potabilizadora-chivilcoy-la-lucha-vecinal-por-el-derecho",
    "noticia": "nota:planta-potabilizadora-chivilcoy-la-lucha-vecinal-por-el-derecho",
    "origen": "web",
@@ -16395,44 +16377,6 @@
    "titulo": "Chivilcoy: Una fuerte granizada afectó la zona del Parque Industrial y la Ruta 5",
    "urgente": false,
    "vence": "2026-11-21T02:27:48.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:eb8b75f6-688a-44fd-b4de-4b9bb4386276|x": {
-   "actualizado": "2026-11-20T09:20:12.000Z",
-   "buffer_id": "6b000d37d5f8acdd0d871667",
-   "clave": "web:eb8b75f6-688a-44fd-b4de-4b9bb4386276|x",
-   "creado": "2026-11-20T09:03:47.000Z",
-   "dueAt": "2026-11-20T09:08:45.000Z",
-   "enviado": "2026-11-20T09:08:46.283Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-20T09:00:50.331Z",
-   "id": "web:eb8b75f6-688a-44fd-b4de-4b9bb4386276",
-   "ig_hora": "2026-11-20T09:08:36.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2123705095535644892",
-   "metricas": {
-    "clicks": 2,
-    "comments": 0,
-    "engagementRate": 14.93,
-    "impressions": 67,
-    "reactions": 1,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/operativo-provincial-allanamientos-en-marcos-paz-chivilcoy-salto-y",
-   "noticia": "nota:operativo-provincial-allanamientos-en-marcos-paz-chivilcoy-salto-y",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Allanamientos en Marcos Paz, Chivilcoy, Salto, y Luján en la Protección de las Infancias\n\nEl Ministerio Público bonaerense realizó siete allanamientos en viviendas de la provincia. La misión busca combatir la pornografía y el abuso sexual infantil.\n\nhttps://www.diariolacampaña.com.ar/n/operativo-provincial-allanamientos-en-marcos-paz-chivilcoy-salto-y",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Allanamientos en Marcos Paz, Chivilcoy, Salto, y Luján en la Protección de las Infancias",
-   "urgente": false,
-   "vence": "2026-11-20T13:00:50.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -16975,20 +16919,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:03d609d2-1da8-4b67-a7c2-18219a814938|x",
-   "cuando": "2026-11-23T23:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:03d609d2-1da8-4b67-a7c2-18219a814938|x",
-   "cuando": "2026-11-23T23:20:16.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
   {
    "clave": "entrevistas:job00337|tiktok",
    "cuando": "2026-11-23T23:20:17.000Z",
@@ -21160,6 +21090,19 @@
    "cuando": "2026-11-30T09:08:32.000Z",
    "dueAt": "2026-11-30T10:26:11.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6|x",
+   "cuando": "2026-11-30T09:20:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127329728063217787"
+  },
+  {
+   "buffer_id": "6b0d3fd715035160ec1c2de5",
+   "clave": "web:133a1224-1b3f-4601-8de3-810dca5f6820|x",
+   "cuando": "2026-11-30T09:20:23.000Z",
+   "dueAt": "2026-11-30T10:41:59.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21197,7 +21140,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-11-30",
- "ultima_sync": "2026-11-30T02:40:23.000Z",
+ "ultima_sync": "2026-11-30T09:20:22.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
