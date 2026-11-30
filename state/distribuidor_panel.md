@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 10:40 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 11:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,20 +7,20 @@ Actualizado: 30/11/2026 10:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
 | Notas web | X | 15 | 10 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 14 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 50 · likes 0
 - X · Reels del bot: 18 con métricas · mediana vistas/impresiones 76.5 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 99 · likes 0
-- X · Notas web: 72 con métricas · mediana vistas/impresiones 24 · likes 0
+- X · Notas web: 69 con métricas · mediana vistas/impresiones 24 · likes 0
 - TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 137.5 · likes 1.5
 - TikTok · Reels del bot: 20 con métricas · mediana vistas/impresiones 138.5 · likes 3
 
@@ -33,7 +33,6 @@ Actualizado: 30/11/2026 10:40 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T09:08 programado web:e65d07cf-0ed8-4388-82e8-10fc894fadf6|x 
 - 2026-11-30T09:08 programado web:e63d61be-6a29-4641-b312-cb9d4403963a|x 
 - 2026-11-30T09:08 programado web:8e94aac1-21ef-4e76-8fa9-cdb32881da57|x 
 - 2026-11-30T09:08 programado web:0c53570e-6449-450c-8dae-15e079914aec|x 
@@ -58,3 +57,4 @@ Actualizado: 30/11/2026 10:40 (hora AR) · ACTIVO
 - 2026-11-30T12:40 enviado web:ad5ed864-9037-483d-bd0f-01d34b36d8ce|x 
 - 2026-11-30T12:40 enviado web:d128b94d-3f09-4dd2-a882-e1c4f63737f6|x 
 - 2026-11-30T13:00 programado bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|tiktok 
+- 2026-11-30T14:00 enviado bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|tiktok 
