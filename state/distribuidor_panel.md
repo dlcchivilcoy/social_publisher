@@ -1,10 +1,10 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 17:00 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 17:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 3 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
@@ -38,7 +38,6 @@ Actualizado: 30/11/2026 17:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T16:40 programado entrevistas:job00363|x 
 - 2026-11-30T17:00 enviado entrevistas:job00363|x 
 - 2026-11-30T17:40 entrevista_aprobada entrevistas:job00364 
 - 2026-11-30T17:40 recibido entrevistas:job00364|x 
@@ -63,3 +62,4 @@ Actualizado: 30/11/2026 17:00 (hora AR) · ACTIVO
 - 2026-11-30T19:00 enviado bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x 
 - 2026-11-30T19:00 enviado entrevistas:job00365|x 
 - 2026-11-30T19:00 programado entrevistas:job00366|x 
+- 2026-11-30T20:20 enviado entrevistas:job00366|x 
