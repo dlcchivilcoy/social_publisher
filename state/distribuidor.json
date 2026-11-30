@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 25,
     "scheduled": 0,
-    "sent": 6
+    "sent": 7
    },
    "pausado": false,
-   "visto": "2026-11-29T23:20:17.000Z"
+   "visto": "2026-11-30T00:40:15.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 8
+    "sent": 7
    },
    "pausado": false,
-   "visto": "2026-11-29T23:20:17.000Z"
+   "visto": "2026-11-30T00:40:15.000Z"
   }
  },
  "contenidos": {
@@ -6967,19 +6967,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok": {
-   "actualizado": "2026-11-30T00:00:26.000Z",
+   "actualizado": "2026-11-30T00:40:15.000Z",
    "buffer_id": "6b0cbc9bfdca5b489415735a",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok",
    "creado": "2026-11-29T22:20:22.000Z",
    "dueAt": "2026-11-30T00:03:46.000Z",
+   "enviado": "2026-11-30T00:05:44.960Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-29T22:06:20.000Z",
    "id": "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7713748563146165512",
    "nota_url": "https://www.diariolacampaña.com.ar/n/junin-deportes-el-equipo-femenino-de-cadetes-de-argentino-se-consagro",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -16241,14 +16242,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00337|x",
-   "cuando": "2026-11-23T17:00:32.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00337|tiktok",
    "cuando": "2026-11-23T17:00:32.000Z",
    "estado": "pendiente",
@@ -20406,6 +20399,12 @@
    "cuando": "2026-11-30T00:00:27.000Z",
    "dueAt": "2026-11-30T00:03:46.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok",
+   "cuando": "2026-11-30T00:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7713748563146165512"
   }
  ],
  "tandas": {
@@ -20443,7 +20442,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-11-30",
- "ultima_sync": "2026-11-29T23:20:17.000Z",
+ "ultima_sync": "2026-11-30T00:40:15.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -20668,7 +20667,6 @@
   "policiales:https://semanariodejunin.com.ar/nota/76536/detuvieron-en-junin-a-un-hombre-de-41-anos-acusado-de-abuso-sexual-contra-una-menor": "2026-11-14T00:20:14.000Z",
   "policiales:https://semanariodejunin.com.ar/nota/76579/feroz-intento-de-robo-a-un-delivery-en-junin-se-resistio-a-golpes-y-evito-el-asalto": "2026-11-15T23:40:13.000Z",
   "policiales:https://www.abcsaladillo.com.ar/general/la-patrulla-rural-secuestro-trasmallos-en-del-carril/": "2026-11-19T09:00:19.000Z",
-  "policiales:https://www.bragadoinforma.com.ar/nota/31090/un-automovil-se-incendio-anoche-en-la-ruta-provincial-46.html": "2026-10-31T00:20:20.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31099/chocaron-dos-motos-una-mujer-sufrio-una-fractura-grave-y-un-adolescente-fue-aprehendido.html": "2026-11-01T00:20:15.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31116/volco-una-camioneta-en-ruta-5-entre-bragado-y-9-de-julio.html": "2026-11-03T22:20:16.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31139/motociclista-alcoholizado-choco-contra-un-auto-estacionado-frente-al-teatro-constantino.html": "2026-11-08T22:40:14.000Z",
@@ -20691,7 +20689,6 @@
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/13/26984-alerta-naranja-por-tormentas-fuertes-para-bragado-y-la-region": "2026-11-13T22:40:14.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/16/27009-bragado-bajo-alerta-amarilla-por-tormentas-cuando-se-esperan-las-lluvias-mas-intensas": "2026-11-17T00:40:17.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/17/27024-tres-aprehendidos-por-circular-con-armas-sin-autorizacion": "2026-11-18T00:20:16.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/10/policiales-robo-conflicto-de-ex-pareja.html": "2026-10-31T00:20:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/calle07112026.html": "2026-11-07T23:40:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/choque-en-el-centro-de-chacabuco.html": "2026-11-12T23:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/choque-entre-autos-en-chacabuco.html": "2026-11-23T02:20:14.000Z",
@@ -20722,7 +20719,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/robo-en-la-madrugada-de-chacabuco.html": "2026-11-13T00:40:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/tragedia-en-una-obra-en-construccion-en.html": "2026-11-22T02:20:21.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/348152-un-fuerte-temporal-provoco-inundaciones-cortes-de": "2026-11-17T23:40:12.000Z",
-  "policiales:https://www.diariodemocracia.com/ciudad/junin/347344-bomberos-y-la-policia-actuaron-tras-un-principio-d": "2026-10-31T00:20:20.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/347450-detuvieron-al-autor-del-robo-ocurrido-en-el-edific": "2026-11-01T22:20:15.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/347623-liberaron-al-detenido-por-el-millonario-robo-al-co": "2026-11-05T23:20:13.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/347689-un-joven-fue-aprehendido-con-cocaina-durante-un-op": "2026-11-06T22:20:13.000Z",
@@ -20753,7 +20749,6 @@
   "policiales:https://www.lamanana.com.ar/perdidas-totales-tras-el-incendio-de-una-vivienda/": "2026-11-20T02:20:19.000Z",
   "policiales:https://www.lamanana.com.ar/secuestraron-seis-vehiculos-y-detectaron-un-caso-de-alcoholemia-en-operativos-de-transito/": "2026-11-13T22:20:13.000Z",
   "policiales:https://www.lamanana.com.ar/unos-35-efectivos-policiales-fueron-parte-del-operativo-de-seguridad-en-lujan/": "2026-11-11T22:40:16.000Z",
-  "policiales:https://www.latrochadigital.com.ar/2026/10/30/dos-allanamientos-por-una-causa-de-homicidio-en-grado-de-tentativa/": "2026-10-31T00:20:20.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/10/31/allanamientos-en-la-ciudad-con-secuestro-de-ropa-y-calzado-deportivo/": "2026-10-31T23:40:14.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/03/ruta-5-fuerte-operativo-y-dos-detenidos/": "2026-11-04T00:40:13.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/04/millonario-robo-en-un-corralon-de-chacabuco-un-empleado-imputado/": "2026-11-05T00:40:13.000Z",
