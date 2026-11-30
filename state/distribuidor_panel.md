@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/11/2026 20:40 (hora AR) · ACTIVO
+Actualizado: 29/11/2026 21:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 29/11/2026 20:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 4 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 6 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 6 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 10 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,14 +27,12 @@ Actualizado: 29/11/2026 20:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · El equipo femenino de Cadetes de Argentino se consagró bicampeón — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-29T17:20 recibido web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1|x 
 - 2026-11-29T17:20 depurado web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-29T17:40 recibido web:6b968f59-dc78-440a-b959-dde514b3fd1f|x 
 - 2026-11-29T17:40 depurado web:6b968f59-dc78-440a-b959-dde514b3fd1f|x de la web, a X solo van las notas del diario de la mañana
@@ -59,3 +57,4 @@ Actualizado: 29/11/2026 20:40 (hora AR) · ACTIVO
 - 2026-11-29T22:20 recibido web:65309b1d-d9d0-4b46-b399-b42821150c35|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-11-29T22:20 programado bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|x 
 - 2026-11-29T23:20 enviado bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|x 
+- 2026-11-30T00:00 programado bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok 

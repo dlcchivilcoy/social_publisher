@@ -6967,15 +6967,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T22:20:22.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-11-30T00:00:26.000Z",
+   "buffer_id": "6b0cbc9bfdca5b489415735a",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok",
    "creado": "2026-11-29T22:20:22.000Z",
-   "dueAt": "",
+   "dueAt": "2026-11-30T00:03:46.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-11-29T22:06:20.000Z",
    "id": "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4",
    "intentos": 0,
@@ -16241,11 +16241,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00338",
-   "cuando": "2026-11-23T17:00:21.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00337|x",
    "cuando": "2026-11-23T17:00:32.000Z",
    "estado": "pendiente",
@@ -20404,11 +20399,17 @@
    "cuando": "2026-11-29T23:20:18.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2127166364250964469"
+  },
+  {
+   "buffer_id": "6b0cbc9bfdca5b489415735a",
+   "clave": "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok",
+   "cuando": "2026-11-30T00:00:27.000Z",
+   "dueAt": "2026-11-30T00:03:46.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-11-19 21",
    "2026-11-20 10",
    "2026-11-20 18",
    "2026-11-20 21",
@@ -20437,10 +20438,11 @@
    "2026-11-28 18",
    "2026-11-28 21",
    "2026-11-29 10",
-   "2026-11-29 18"
+   "2026-11-29 18",
+   "2026-11-29 21"
   ]
  },
- "ultima_limpieza_release": "2026-11-29",
+ "ultima_limpieza_release": "2026-11-30",
  "ultima_sync": "2026-11-29T23:20:17.000Z",
  "version": 1,
  "vistos": {
@@ -20468,7 +20470,6 @@
   "bot:corresponsal_2026-11-17_matias-zucchi_mwkzuzdfbu4w": "2026-11-18T00:00:18.000Z",
   "bot:corresponsal_2026-11-21_matias-zucchi_mwqc3v64udx0": "2026-11-21T12:00:17.000Z",
   "bot:corresponsal_2026-11-29_matias-zucchi_mx1w8z8360o0": "2026-11-29T21:00:19.000Z",
-  "bot:video_matias-zucchi_mvvldft40mvd_01.mp4": "2026-10-30T23:40:18.000Z",
   "bot:video_matias-zucchi_mvvsxaoqghzp_01.mp4": "2026-10-31T09:00:16.000Z",
   "bot:video_matias-zucchi_mvwm7s2vy1m8_01.mp4": "2026-10-31T16:40:18.000Z",
   "bot:video_matias-zucchi_mvwuu4pyr3xh_01.mp4": "2026-10-31T20:40:14.000Z",
@@ -20752,7 +20753,6 @@
   "policiales:https://www.lamanana.com.ar/perdidas-totales-tras-el-incendio-de-una-vivienda/": "2026-11-20T02:20:19.000Z",
   "policiales:https://www.lamanana.com.ar/secuestraron-seis-vehiculos-y-detectaron-un-caso-de-alcoholemia-en-operativos-de-transito/": "2026-11-13T22:20:13.000Z",
   "policiales:https://www.lamanana.com.ar/unos-35-efectivos-policiales-fueron-parte-del-operativo-de-seguridad-en-lujan/": "2026-11-11T22:40:16.000Z",
-  "policiales:https://www.latrochadigital.com.ar/2026/10/30/bragado-un-detenido-por-droga-intento-arrebatar-el-arma-a-un-policia/": "2026-10-30T23:40:18.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/10/30/dos-allanamientos-por-una-causa-de-homicidio-en-grado-de-tentativa/": "2026-10-31T00:20:20.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/10/31/allanamientos-en-la-ciudad-con-secuestro-de-ropa-y-calzado-deportivo/": "2026-10-31T23:40:14.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/03/ruta-5-fuerte-operativo-y-dos-detenidos/": "2026-11-04T00:40:13.000Z",
@@ -21196,7 +21196,6 @@
   "web:e3c0a836-b40d-420b-b76b-e8a9f383a162": "2026-11-19T09:05:46.000Z",
   "web:e4274fd1-053f-4ac0-8b14-aefcffccd755": "2026-11-23T09:03:47.000Z",
   "web:e5265ed2-c719-4005-9f45-041765495e36": "2026-11-12T13:40:16.000Z",
-  "web:e54d9265-71d9-4648-b23f-4daf8e41d1fc": "2026-10-30T23:40:18.000Z",
   "web:e56a91c0-523a-41b5-aa2a-c50bb88fa51a": "2026-11-02T10:03:22.000Z",
   "web:e570a0c3-9d95-48dd-984f-3bf24b18af2c": "2026-11-10T10:02:42.000Z",
   "web:e5999468-a4ca-4894-bd6f-4cc43da3cca5": "2026-10-31T21:40:15.000Z",
