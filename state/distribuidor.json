@@ -11706,14 +11706,14 @@
    "viral": false
   },
   "web:0c53570e-6449-450c-8dae-15e079914aec|x": {
-   "actualizado": "2026-11-30T09:08:29.000Z",
+   "actualizado": "2026-11-30T10:00:22.000Z",
    "buffer_id": "6b0d3d1039c644af429de42b",
    "clave": "web:0c53570e-6449-450c-8dae-15e079914aec|x",
    "creado": "2026-11-30T09:07:10.000Z",
    "dueAt": "2026-11-30T10:26:11.000Z",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy (sacado de Buffer)",
    "espera": "",
-   "estado": "programado",
+   "estado": "descartado",
    "generado": "2026-11-30T09:01:03.288Z",
    "id": "web:0c53570e-6449-450c-8dae-15e079914aec",
    "intentos": 0,
@@ -11912,14 +11912,14 @@
    "viral": false
   },
   "web:1a88d719-afc2-400f-bc73-55e3c2bf38fc|x": {
-   "actualizado": "2026-11-30T09:07:10.000Z",
+   "actualizado": "2026-11-30T10:00:22.000Z",
    "buffer_id": "",
    "clave": "web:1a88d719-afc2-400f-bc73-55e3c2bf38fc|x",
    "creado": "2026-11-30T09:07:10.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-11-30T09:01:31.331Z",
    "id": "web:1a88d719-afc2-400f-bc73-55e3c2bf38fc",
    "intentos": 0,
@@ -12070,14 +12070,14 @@
    "viral": false
   },
   "web:1dc814db-4e1c-4703-b61e-d69c914c8cd5|x": {
-   "actualizado": "2026-11-30T09:07:10.000Z",
+   "actualizado": "2026-11-30T10:00:22.000Z",
    "buffer_id": "",
    "clave": "web:1dc814db-4e1c-4703-b61e-d69c914c8cd5|x",
    "creado": "2026-11-30T09:07:10.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-11-30T09:01:47.941Z",
    "id": "web:1dc814db-4e1c-4703-b61e-d69c914c8cd5",
    "intentos": 0,
@@ -15462,14 +15462,14 @@
    "viral": false
   },
   "web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x": {
-   "actualizado": "2026-11-30T09:07:10.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-11-30T10:00:22.000Z",
+   "buffer_id": "6b0d493749e9d725ccd7fab3",
    "clave": "web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x",
    "creado": "2026-11-30T09:07:10.000Z",
-   "dueAt": "",
+   "dueAt": "2026-11-30T11:26:48.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-11-30T09:02:08.361Z",
    "id": "web:c91bc088-0d49-4f4c-a169-e379e875c3c6",
    "ig_hora": "2026-11-30T11:26:59.000Z",
@@ -16919,35 +16919,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00338|tiktok",
-   "cuando": "2026-11-23T23:20:17.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7711501393864985877"
-  },
-  {
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/348457-aprehendieron-a-un-menor-de-15-anos-por-el-robo-de|x",
-   "cuando": "2026-11-24T02:20:31.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/348453-apunalaron-a-un-joven-en-calle-belgrano-y-aprehend|x",
-   "cuando": "2026-11-24T02:20:35.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "buffer_id": "6b04f4749a4bd32ca3e826c4",
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/348457-aprehendieron-a-un-menor-de-15-anos-por-el-robo-de|x",
-   "cuando": "2026-11-24T02:20:36.000Z",
-   "dueAt": "2026-11-24T02:23:56.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/|x",
    "cuando": "2026-11-24T02:40:19.000Z",
@@ -21103,6 +21074,31 @@
    "clave": "web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x",
    "cuando": "2026-11-30T09:40:14.000Z",
    "dueAt": "2026-11-30T10:56:10.000Z",
+   "evento": "programado"
+  },
+  {
+   "clave": "web:1a88d719-afc2-400f-bc73-55e3c2bf38fc|x",
+   "cuando": "2026-11-30T10:00:22.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:1dc814db-4e1c-4703-b61e-d69c914c8cd5|x",
+   "cuando": "2026-11-30T10:00:22.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:0c53570e-6449-450c-8dae-15e079914aec|x",
+   "cuando": "2026-11-30T10:00:22.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
+  },
+  {
+   "buffer_id": "6b0d493749e9d725ccd7fab3",
+   "clave": "web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x",
+   "cuando": "2026-11-30T10:00:23.000Z",
+   "dueAt": "2026-11-30T11:26:48.000Z",
    "evento": "programado"
   }
  ],
