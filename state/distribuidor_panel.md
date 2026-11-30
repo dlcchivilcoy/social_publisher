@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 15:20 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 15:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 10 | 0 | 0 | 0 | 0 | 5 |
+| Notas web | X | 15 | 10 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,7 +27,8 @@ Actualizado: 30/11/2026 15:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (4 esperando)
+- TikTok · Reels del bot · Le robaron todas las herramientas de trabajo a un joven barbero — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Diego Vercelli: El público joven elige Pampero Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Sebastián Grandinetti: ¿Pollo al verdeo en la pizza? — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Enrique Alberione: pérdidas de hasta el 80% por roya — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -36,10 +37,6 @@ Actualizado: 30/11/2026 15:20 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T11:40 enviado web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x 
-- 2026-11-30T12:40 enviado web:1372bd33-a99a-47b1-b638-c6d758a0e99a|x 
-- 2026-11-30T12:40 enviado web:232226d2-fe8b-4dbc-8b13-a573ea5fd109|x 
-- 2026-11-30T12:40 enviado web:ad5ed864-9037-483d-bd0f-01d34b36d8ce|x 
 - 2026-11-30T12:40 enviado web:d128b94d-3f09-4dd2-a882-e1c4f63737f6|x 
 - 2026-11-30T13:00 programado bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|tiktok 
 - 2026-11-30T14:00 enviado bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|tiktok 
@@ -61,3 +58,7 @@ Actualizado: 30/11/2026 15:20 (hora AR) · ACTIVO
 - 2026-11-30T18:20 depurado web:acb2b41d-e34b-4d3c-8108-5d2ac036c236|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-30T18:20 depurado web:5fcb6c3f-6141-41de-8dba-5433430e53e8|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-30T18:20 programado entrevistas:job00365|x 
+- 2026-11-30T18:40 recibido bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x 
+- 2026-11-30T18:40 recibido bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok 
+- 2026-11-30T18:40 recibido web:5435be82-97d9-475e-81eb-78651627db55|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-11-30T18:40 programado bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x 

@@ -453,6 +453,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_97e63e1bc07c6166.mp4",
    "youtube_url": "https://www.youtube.com/shorts/y7E2bmbo6Uc"
   },
+  "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": {
+   "descripcion": "Un joven barbero de Chivilcoy sufrió un importante robo en su local comercial, luego de que delincuentes forzaran el acceso y se llevaran la totalidad de sus herramientas de trabajo.\n\nEl hecho ocurrió en el comercio Barber Shop Bascaran, ubicado en Alem 123, en la zona céntrica de la ciudad. El propietario constató lo sucedido en la mañana del lunes 30 de noviembre, al llegar al establecimiento y advertir que la puerta de blindex había sido violentada.\n\nAl ingresar, descubrió que los autores del ilícito sustrajeron prácticamente todas las máquinas y elementos que utilizaba a diario para desarrollar su actividad laboral, adquiridos con esfuerzo e inversión personal.\n\nFrente a este episodio que afecta de manera directa su fuente de sustento, el damnificado solicitó a la comunidad que, ante la eventual oferta de herramientas o máquinas de barbería de dudosa procedencia, eviten comprarlas y envíen un mensaje para aportar información.",
+   "duracion_seg": 37.3,
+   "generado": "2026-11-30T18:30:25.000Z",
+   "id": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Le robaron todas las herramientas de trabajo a un joven barbero",
+   "urgente": false,
+   "video_bytes": 8196764,
+   "video_mb": 7.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_5efe0143c71e5f1a.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/0OLBVv2pc9Y"
+  },
   "entrevistas:job00332": {
    "descripcion": "El gestor cultural Gustavo Caggiano anunció la presentación de 'Anatomía de mi barrio' en el Teatro La Cueva de Chivilcoy. La propuesta reúne a 17 actores en escena a través de tres historias barriales.",
    "duracion_seg": null,
@@ -3624,6 +3645,25 @@
    "titulo": "Chivilcoy: Aprehendieron a un joven y recuperaron una moto robada",
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-joven-y-recuperaron",
+   "volanta": "Chivilcoy · Policiales"
+  },
+  "web:5435be82-97d9-475e-81eb-78651627db55": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Le robaron todas las herramientas de trabajo a un joven barbero Un joven barbero de Chivilcoy sufrió un importante robo en su local comercial, luego de que delincuentes forzaran la puerta de blindex y se llevaran todas sus máquinas de trabajo y herramientas. El hecho ocurrió en Barber Shop Bascaran, ubicado en Alem 123, en pleno centro de la ciudad. El propietario se encontró con la desagradable sorpresa este lunes por la mañana, al llegar al negocio y descubrir que habían...",
+   "generado": "2026-11-30T18:29:08.847Z",
+   "id": "web:5435be82-97d9-475e-81eb-78651627db55",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_c15c26729a334344957d03bc981e4c8d~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Le robaron todas las herramientas de trabajo a un joven barbero",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
    "volanta": "Chivilcoy · Policiales"
   },
   "web:5787b273-eb59-4cd3-b83e-1e5be0b2b53f": {
@@ -7171,6 +7211,62 @@
    "vence": "2026-11-30T04:14:31.000Z",
    "video_bytes": 6117937,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_97e63e1bc07c6166.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok": {
+   "actualizado": "2026-11-30T18:40:13.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok",
+   "creado": "2026-11-30T18:40:13.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-11-30T18:30:25.000Z",
+   "id": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Le robaron todas las herramientas de trabajo a un joven barbero\n\nDelincuentes forzaron el acceso a un local comercial céntrico de Chivilcoy y se llevaron la totalidad de los elementos de trabajo. Ante la pérdida de su fuente de sustento, el damnificado solicitó a la comunidad evitar comprar máquinas de dudosa procedencia y aportar información.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Le robaron todas las herramientas de trabajo a un joven barbero",
+   "urgente": false,
+   "vence": "2026-12-02T18:30:25.000Z",
+   "video_bytes": 8196764,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_5efe0143c71e5f1a.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x": {
+   "actualizado": "2026-11-30T18:40:17.000Z",
+   "buffer_id": "6b0dc312e95f5aeeb39c3773",
+   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x",
+   "creado": "2026-11-30T18:40:13.000Z",
+   "dueAt": "2026-11-30T18:42:15.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-11-30T18:30:25.000Z",
+   "id": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Le robaron todas las herramientas de trabajo a un joven barbero\n\nDelincuentes forzaron el acceso a una barbería céntrica de Chivilcoy y se llevaron los elementos laborales. El damnificado pidió no comprar máquinas de dudosa procedencia y aportar datos.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Le robaron todas las herramientas de trabajo a un joven barbero",
+   "urgente": false,
+   "vence": "2026-11-30T20:30:25.000Z",
+   "video_bytes": 8196764,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_5efe0143c71e5f1a.mp4",
    "viral": false
   },
   "entrevistas:job00332|tiktok": {
@@ -12975,6 +13071,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:5435be82-97d9-475e-81eb-78651627db55|x": {
+   "actualizado": "2026-11-30T18:40:13.000Z",
+   "buffer_id": "",
+   "clave": "web:5435be82-97d9-475e-81eb-78651627db55|x",
+   "creado": "2026-11-30T18:40:13.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-11-30T18:29:08.847Z",
+   "id": "web:5435be82-97d9-475e-81eb-78651627db55",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Le robaron todas las herramientas de trabajo a un joven barbero",
+   "urgente": false,
+   "vence": "2026-11-30T22:29:08.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:5787b273-eb59-4cd3-b83e-1e5be0b2b53f|x": {
    "actualizado": "2026-11-24T10:40:15.000Z",
    "buffer_id": "6b055303b0942b30ce2107ca",
@@ -16275,30 +16396,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:370421fa-a7e4-4b47-b517-6386c3f56b35|x",
-   "cuando": "2026-11-24T10:00:20.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
-  {
-   "clave": "web:a8b3d0f8-ed98-4eaa-9399-3460c9aa587c|x",
-   "cuando": "2026-11-24T10:00:20.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
-  {
-   "clave": "web:9abd2e31-effb-412b-b22a-68d9f05f7765|x",
-   "cuando": "2026-11-24T10:00:23.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
-   "clave": "web:ea0d58ec-3864-413c-8f0e-9afa61d9f57a|x",
-   "cuando": "2026-11-24T10:00:23.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
   {
    "buffer_id": "6b056038e860c84f09c7c1bb",
    "clave": "web:64604e9f-8703-4ec5-996d-0046ce6f4991|x",
@@ -20433,6 +20530,37 @@
    "cuando": "2026-11-30T18:20:32.000Z",
    "dueAt": "2026-11-30T18:22:43.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x",
+   "cuando": "2026-11-30T18:40:15.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok",
+   "cuando": "2026-11-30T18:40:17.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:5435be82-97d9-475e-81eb-78651627db55|x",
+   "cuando": "2026-11-30T18:40:17.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b0dc312e95f5aeeb39c3773",
+   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x",
+   "cuando": "2026-11-30T18:40:18.000Z",
+   "dueAt": "2026-11-30T18:42:15.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20542,6 +20670,7 @@
   "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4": "2026-11-29T20:20:15.000Z",
   "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4": "2026-11-29T22:20:22.000Z",
   "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": "2026-11-30T02:20:12.000Z",
+  "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": "2026-11-30T18:40:13.000Z",
   "entrevistas:job00269": "2026-11-02T17:00:19.000Z",
   "entrevistas:job00270": "2026-11-02T17:20:15.000Z",
   "entrevistas:job00271": "2026-11-03T17:00:23.000Z",
@@ -20965,6 +21094,7 @@
   "web:53643e41-5b43-415e-b955-0740b1d0ee5b": "2026-11-17T13:40:13.000Z",
   "web:538c9642-3889-4297-9eed-8227576f7a51": "2026-11-19T13:20:14.000Z",
   "web:53a73a04-7714-4da8-a6b3-30f272f523ee": "2026-11-03T10:02:22.000Z",
+  "web:5435be82-97d9-475e-81eb-78651627db55": "2026-11-30T18:40:13.000Z",
   "web:547df2b0-7a1a-4b57-923f-b7947b7b5134": "2026-11-07T22:40:14.000Z",
   "web:5787b273-eb59-4cd3-b83e-1e5be0b2b53f": "2026-11-24T09:03:24.000Z",
   "web:57ce77f4-620f-458a-bf27-3a9cfba99984": "2026-11-24T09:20:14.000Z",
