@@ -1,27 +1,27 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 19:40 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 20:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 4 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 1 | 3 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
 | Notas web | X | 15 | 10 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 17 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 2 enviadas + 3 programadas de 25 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 6 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 25 con métricas · mediana vistas/impresiones 45 · likes 0
 - X · Reels del bot: 18 con métricas · mediana vistas/impresiones 76.5 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 99 · likes 0
 - X · Notas web: 69 con métricas · mediana vistas/impresiones 24 · likes 0
-- TikTok · Recortes de entrevistas: 28 con métricas · mediana vistas/impresiones 137.5 · likes 1.5
+- TikTok · Recortes de entrevistas: 25 con métricas · mediana vistas/impresiones 139 · likes 2
 - TikTok · Reels del bot: 20 con métricas · mediana vistas/impresiones 138.5 · likes 3
 
 ## Cuota de la API de Buffer
@@ -33,10 +33,6 @@ Actualizado: 30/11/2026 19:40 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T18:20 entrevista_aprobada entrevistas:job00365 
-- 2026-11-30T18:20 recibido entrevistas:job00365|x 
-- 2026-11-30T18:20 recibido entrevistas:job00365|tiktok 
-- 2026-11-30T18:20 recibido web:acb2b41d-e34b-4d3c-8108-5d2ac036c236|x 
 - 2026-11-30T18:20 recibido web:5fcb6c3f-6141-41de-8dba-5433430e53e8|x 
 - 2026-11-30T18:20 depurado web:acb2b41d-e34b-4d3c-8108-5d2ac036c236|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-30T18:20 depurado web:5fcb6c3f-6141-41de-8dba-5433430e53e8|x de la web, a X solo van las notas del diario de la mañana
@@ -58,3 +54,7 @@ Actualizado: 30/11/2026 19:40 (hora AR) · ACTIVO
 - 2026-11-30T21:00 programado entrevistas:job00364|tiktok 
 - 2026-11-30T21:00 programado entrevistas:job00363|tiktok 
 - 2026-11-30T21:40 enviado entrevistas:job00366|tiktok 
+- 2026-11-30T23:00 enviado bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok 
+- 2026-11-30T23:00 enviado entrevistas:job00363|tiktok 
+- 2026-11-30T23:00 enviado entrevistas:job00364|tiktok 
+- 2026-11-30T23:00 enviado entrevistas:job00365|tiktok 

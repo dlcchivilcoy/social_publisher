@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 25,
-    "scheduled": 3,
-    "sent": 2
+    "scheduled": 0,
+    "sent": 6
    },
    "pausado": false,
-   "visto": "2026-11-30T21:40:22.000Z"
+   "visto": "2026-11-30T23:00:21.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 17
+    "sent": 16
    },
    "pausado": false,
-   "visto": "2026-11-30T21:40:22.000Z"
+   "visto": "2026-11-30T23:00:21.000Z"
   }
  },
  "contenidos": {
@@ -473,69 +473,6 @@
    "video_mb": 7.8,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_5efe0143c71e5f1a.mp4",
    "youtube_url": "https://www.youtube.com/shorts/0OLBVv2pc9Y"
-  },
-  "entrevistas:job00332": {
-   "descripcion": "El gestor cultural Gustavo Caggiano anunció la presentación de 'Anatomía de mi barrio' en el Teatro La Cueva de Chivilcoy. La propuesta reúne a 17 actores en escena a través de tres historias barriales.",
-   "duracion_seg": null,
-   "entrevistado": "Gustavo Caggiano",
-   "generado": "2026-11-20T17:00:17.000Z",
-   "id": "entrevistas:job00332",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Gustavo Caggiano: Anatomía de mi barrio en Chivilcoy",
-   "urgente": false,
-   "video_bytes": 29350314,
-   "video_mb": 28.0,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00332.mp4",
-   "youtube_url": "https://youtu.be/_-la-acv6xw"
-  },
-  "entrevistas:job00333": {
-   "descripcion": "El delegado regional del Ministerio de Trabajo en Chivilcoy, Fernando Antonelli, advirtió sobre el impacto del fin de las sanciones por empleo no registrado. Explicó que al desaparecer las multas administrativas y judiciales ya no habrá castigo para la informalidad laboral.",
-   "duracion_seg": null,
-   "entrevistado": "Fernando Antonelli",
-   "generado": "2026-11-20T17:40:14.000Z",
-   "id": "entrevistas:job00333",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Fernando Antonelli: Sin multas crece el trabajo en negro",
-   "urgente": false,
-   "video_bytes": 18367934,
-   "video_mb": 17.5,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00333.mp4",
-   "youtube_url": "https://youtu.be/m6aF4XTWtzg"
-  },
-  "entrevistas:job00334": {
-   "descripcion": "Ornella Martinez Marcelo, presidenta del Teatro El Chasqui de Chivilcoy, explica su método para desafiar a los actores y salir de la zona de confort. Descubrí el trabajo formativo detrás de cada obra teatral.",
-   "duracion_seg": null,
-   "entrevistado": "Ornella Martinez Marcelo",
-   "generado": "2026-11-20T18:20:14.000Z",
-   "id": "entrevistas:job00334",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Ornella Martinez Marcelo y la dirección teatral",
-   "urgente": false,
-   "video_bytes": 35449648,
-   "video_mb": 33.8,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00334.mp4",
-   "youtube_url": "https://youtu.be/6z12dXFxtwk"
   },
   "entrevistas:job00337": {
    "descripcion": "El ex concejal de Mercedes Carlos Mosso cuestionó el destino de los fondos viales que afectan a Chivilcoy y la región. Advirtió que la recaudación millonaria se retiene para equilibrio fiscal en lugar de invertirse en rutas.",
@@ -2542,25 +2479,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-25_0132_02_roque-perez_dos-aprehendidos-y-motos-recup.mp4",
    "volanta": "Operativos en Roque Pérez",
    "youtube_url": "https://youtube.com/shorts/-9e0-1bSYSc"
-  },
-  "web:01599053-9367-4272-a3b7-d36e906da218": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Una vecina denunció el robo de dos motos de su patio Romina Di Benedetto denunció el robo de dos motocicletas del patio de su vivienda, ubicada en Las Heras al 1100, en Chivilcoy. Según relató, los autores ingresaron durante la madrugada de este viernes tras acceder a través de la propiedad de su madre. Desde ese lugar, cortaron el tejido perimetral para entrar al sector donde se encontraban guardadas una Honda Wave 110 y una Honda XR 125. La damnificada explicó que dejaba las...",
-   "generado": "2026-11-20T22:42:10.979Z",
-   "id": "web:01599053-9367-4272-a3b7-d36e906da218",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_47c488bae1614411a3a6e3a41adb9b76~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-una-vecina-denuncio-el-robo-de-dos",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Una vecina denunció el robo de dos motos de su patio",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-una-vecina-denuncio-el-robo-de-dos",
-   "volanta": "Chivilcoy · Policiales"
   },
   "web:0231552d-c918-4a4d-bf98-84c65feb7c8e": {
    "categoria": "",
@@ -5488,25 +5406,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-el-recreo-ofrecera-arte-y-folclore-en-la",
    "volanta": "Chivilcoy · Cultura"
   },
-  "web:f6713c0e-7058-4a61-af6e-2cb5e32fb4f9": {
-   "categoria": "",
-   "descripcion": "Murió Juan Carlos Lausano, reconocido entrenador del fútbol chivilcoyano Juan Carlos Lausano, una figura de extensa trayectoria en el fútbol chivilcoyano, falleció el jueves 19 de noviembre por la noche en San Bernardo, localidad en la que vivía junto a su pareja. Su carrera como entrenador estuvo marcada por la obtención de títulos con distintos clubes de la ciudad. Alcanzó campeonatos al frente de Atlético Independiente y posteriormente con Atlético Villarino, Deportivo Colón y Florencio...",
-   "generado": "2026-11-20T22:34:35.720Z",
-   "id": "web:f6713c0e-7058-4a61-af6e-2cb5e32fb4f9",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_b1ef837b7c234ca5bee66365e45909ab~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-de-duelo-murio-juan-carlos-lausano-reconocido-entrenador",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Murió Juan Carlos Lausano, reconocido entrenador del fútbol chivilcoyano",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-de-duelo-murio-juan-carlos-lausano-reconocido-entrenador",
-   "volanta": "Chivilcoy · De duelo"
-  },
   "web:f698d077-1709-4e35-97fc-3ba2f9d16745": {
    "categoria": "",
    "descripcion": "Chivilcoy: Alimentos No Perecederos y Juguetes: Iván Elizalde junto a Salva Oteiza impulsan un partido de básquet solidario para Los Piruchitos Una propuesta solidaria convocará a la comunidad chivilcoyana en torno al deporte, el entretenimiento familiar y el compromiso social. Iván Elizalde visitó los estudios de Radio del Centro para brindar detalles sobre la organización de un encuentro de básquetbol a total beneficio del comedor Los Piruchitos. La iniciativa fue ideada y articulada de...",
@@ -7174,19 +7073,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok": {
-   "actualizado": "2026-11-30T21:00:19.000Z",
+   "actualizado": "2026-11-30T23:00:21.000Z",
    "buffer_id": "6b0de3ea55997774a9a29232",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok",
    "creado": "2026-11-30T18:40:13.000Z",
    "dueAt": "2026-11-30T21:23:04.000Z",
+   "enviado": "2026-11-30T21:43:00.198Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-30T18:30:25.000Z",
    "id": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7714081036631624978",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -7228,123 +7128,6 @@
    "vence": "2026-11-30T20:30:25.000Z",
    "video_bytes": 8196764,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_5efe0143c71e5f1a.mp4",
-   "viral": false
-  },
-  "entrevistas:job00332|tiktok": {
-   "actualizado": "2026-11-20T22:40:38.000Z",
-   "buffer_id": "6b00b4f1dd205ed779968b87",
-   "categoria": "",
-   "clave": "entrevistas:job00332|tiktok",
-   "creado": "2026-11-20T17:00:17.000Z",
-   "dueAt": "2026-11-20T22:23:03.000Z",
-   "enviado": "2026-11-20T22:24:58.560Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-20T17:00:17.000Z",
-   "id": "entrevistas:job00332",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7710382757339352372",
-   "metricas": {
-    "averageTimeWatched": 2.91,
-    "comments": 0,
-    "engagementRate": 0.98,
-    "reach": 22,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 8.03,
-    "views": 102
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Gustavo Caggiano: Anatomía de mi barrio en Chivilcoy\n\nEl gestor cultural Gustavo Caggiano anunció la presentación de 'Anatomía de mi barrio' en el Teatro La Cueva de Chivilcoy. La propuesta reúne a 17 actores en escena a través de tres historias barriales.\n\nhttps://youtu.be/_-la-acv6xw\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Gustavo Caggiano: Anatomía de mi barrio en Chivilcoy",
-   "urgente": false,
-   "vence": "2026-11-22T17:00:17.000Z",
-   "video_bytes": 29350314,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00332.mp4",
-   "viral": false
-  },
-  "entrevistas:job00333|tiktok": {
-   "actualizado": "2026-11-20T22:40:38.000Z",
-   "buffer_id": "6b00b4f05e993799d82abfc6",
-   "categoria": "",
-   "clave": "entrevistas:job00333|tiktok",
-   "creado": "2026-11-20T17:40:14.000Z",
-   "dueAt": "2026-11-20T22:03:45.000Z",
-   "enviado": "2026-11-20T22:05:28.123Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-20T17:40:14.000Z",
-   "id": "entrevistas:job00333",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7710377818684689671",
-   "metricas": {
-    "averageTimeWatched": 6.68,
-    "comments": 1,
-    "engagementRate": 1.06,
-    "reach": 46,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 31.07,
-    "views": 188
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Fernando Antonelli: Sin multas crece el trabajo en negro\n\nEl delegado regional del Ministerio de Trabajo en Chivilcoy, Fernando Antonelli, advirtió sobre el impacto del fin de las sanciones por empleo no registrado. Explicó que al desaparecer las multas administrativas y judiciales ya no habrá castigo para la informalidad laboral.\n\nhttps://youtu.be/m6aF4XTWtzg\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Fernando Antonelli: Sin multas crece el trabajo en negro",
-   "urgente": false,
-   "vence": "2026-11-22T17:40:14.000Z",
-   "video_bytes": 18367934,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00333.mp4",
-   "viral": false
-  },
-  "entrevistas:job00334|tiktok": {
-   "actualizado": "2026-11-20T22:40:38.000Z",
-   "buffer_id": "6b00b4ef20a2d09a0aadab69",
-   "categoria": "",
-   "clave": "entrevistas:job00334|tiktok",
-   "creado": "2026-11-20T18:20:14.000Z",
-   "dueAt": "2026-11-20T21:43:08.000Z",
-   "enviado": "2026-11-20T21:44:58.606Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-20T18:20:14.000Z",
-   "id": "entrevistas:job00334",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7710372544339119368",
-   "metricas": {
-    "averageTimeWatched": 3.52,
-    "comments": 0,
-    "engagementRate": 0.76,
-    "reach": 22,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 10.43,
-    "views": 132
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Ornella Martinez Marcelo y la dirección teatral\n\nOrnella Martinez Marcelo, presidenta del Teatro El Chasqui de Chivilcoy, explica su método para desafiar a los actores y salir de la zona de confort. Descubrí el trabajo formativo detrás de cada obra teatral.\n\nhttps://youtu.be/6z12dXFxtwk\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Ornella Martinez Marcelo y la dirección teatral",
-   "urgente": false,
-   "vence": "2026-11-22T18:20:14.000Z",
-   "video_bytes": 35449648,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00334.mp4",
    "viral": false
   },
   "entrevistas:job00337|tiktok": {
@@ -9298,19 +9081,20 @@
    "viral": false
   },
   "entrevistas:job00363|tiktok": {
-   "actualizado": "2026-11-30T21:00:19.000Z",
+   "actualizado": "2026-11-30T23:00:21.000Z",
    "buffer_id": "6b0de3f155997774a9a29c23",
    "categoria": "",
    "clave": "entrevistas:job00363|tiktok",
    "creado": "2026-11-30T16:40:15.000Z",
    "dueAt": "2026-11-30T22:23:22.000Z",
+   "enviado": "2026-11-30T22:24:13.846Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-30T16:40:15.000Z",
    "id": "entrevistas:job00363",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7714093750196112661",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9355,19 +9139,20 @@
    "viral": false
   },
   "entrevistas:job00364|tiktok": {
-   "actualizado": "2026-11-30T21:00:19.000Z",
+   "actualizado": "2026-11-30T23:00:21.000Z",
    "buffer_id": "6b0de3ee99f1e23e9350055a",
    "categoria": "",
    "clave": "entrevistas:job00364|tiktok",
    "creado": "2026-11-30T17:40:22.000Z",
    "dueAt": "2026-11-30T22:03:12.000Z",
+   "enviado": "2026-11-30T22:05:07.644Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-30T17:40:22.000Z",
    "id": "entrevistas:job00364",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7714088527104937224",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9412,19 +9197,20 @@
    "viral": false
   },
   "entrevistas:job00365|tiktok": {
-   "actualizado": "2026-11-30T21:00:19.000Z",
+   "actualizado": "2026-11-30T23:00:21.000Z",
    "buffer_id": "6b0de3ec484a0c306af29b3f",
    "categoria": "",
    "clave": "entrevistas:job00365|tiktok",
    "creado": "2026-11-30T18:20:15.000Z",
    "dueAt": "2026-11-30T21:43:03.000Z",
+   "enviado": "2026-11-30T21:44:58.243Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-30T18:20:15.000Z",
    "id": "entrevistas:job00365",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7714082038717992198",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -11048,33 +10834,6 @@
    "vence": "2026-11-25T04:18:09.000Z",
    "video_bytes": 95136,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-25_0132_02_roque-perez_dos-aprehendidos-y-motos-recup.mp4",
-   "viral": false
-  },
-  "web:01599053-9367-4272-a3b7-d36e906da218|x": {
-   "actualizado": "2026-11-20T23:00:20.000Z",
-   "buffer_id": "",
-   "clave": "web:01599053-9367-4272-a3b7-d36e906da218|x",
-   "creado": "2026-11-20T23:00:18.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-20T22:42:10.979Z",
-   "id": "web:01599053-9367-4272-a3b7-d36e906da218",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-una-vecina-denuncio-el-robo-de-dos",
-   "noticia": "nota:chivilcoy-policiales-chivilcoy-una-vecina-denuncio-el-robo-de-dos",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Una vecina denunció el robo de dos motos de su patio\n\nSegún relató la damnificada, ingresaron a la madrugada tras cortar el tejido perimetral desde la propiedad de su madre. Se llevaron una Honda Wave 110 y una Honda XR 125.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-una-vecina-denuncio-el-robo-de-dos",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Una vecina denunció el robo de dos motos de su patio",
-   "urgente": false,
-   "vence": "2026-11-21T02:42:10.000Z",
-   "video_bytes": 0,
-   "video_url": "",
    "viral": false
   },
   "web:0231552d-c918-4a4d-bf98-84c65feb7c8e|x": {
@@ -15949,33 +15708,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:f6713c0e-7058-4a61-af6e-2cb5e32fb4f9|x": {
-   "actualizado": "2026-11-20T22:40:38.000Z",
-   "buffer_id": "",
-   "clave": "web:f6713c0e-7058-4a61-af6e-2cb5e32fb4f9|x",
-   "creado": "2026-11-20T22:40:15.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-20T22:34:35.720Z",
-   "id": "web:f6713c0e-7058-4a61-af6e-2cb5e32fb4f9",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-de-duelo-murio-juan-carlos-lausano-reconocido-entrenador",
-   "noticia": "nota:chivilcoy-de-duelo-murio-juan-carlos-lausano-reconocido-entrenador",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Murió Juan Carlos Lausano, reconocido entrenador del fútbol chivilcoyano\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-de-duelo-murio-juan-carlos-lausano-reconocido-entrenador",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Murió Juan Carlos Lausano, reconocido entrenador del fútbol chivilcoyano",
-   "urgente": false,
-   "vence": "2026-11-21T02:34:35.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:f698d077-1709-4e35-97fc-3ba2f9d16745|x": {
    "actualizado": "2026-11-25T13:00:18.000Z",
    "buffer_id": "6b06bb10f81b8caf36900059",
@@ -16202,32 +15934,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:57ce77f4-620f-458a-bf27-3a9cfba99984|x",
-   "cuando": "2026-11-24T12:40:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125207369046970647"
-  },
-  {
-   "clave": "web:f1f5b74d-dab6-4cbf-b460-011968d98b30|x",
-   "cuando": "2026-11-24T12:40:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125196234939854863"
-  },
-  {
-   "clave": "web:3e764d05-c40e-4a27-9a3a-b330f6736f0a|x",
-   "cuando": "2026-11-24T14:00:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125211270101999745"
-  },
-  {
-   "clave": "web:06a62431-1821-4e06-8415-f2cee6c6ab22|x",
-   "cuando": "2026-11-24T16:00:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:be164541-87a8-46ba-bfc0-d7351086d27e|x",
    "cuando": "2026-11-24T16:00:25.000Z",
@@ -20369,6 +20075,30 @@
    "cuando": "2026-11-30T21:40:22.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7714073167106526471"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok",
+   "cuando": "2026-11-30T23:00:22.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7714081036631624978"
+  },
+  {
+   "clave": "entrevistas:job00363|tiktok",
+   "cuando": "2026-11-30T23:00:22.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7714093750196112661"
+  },
+  {
+   "clave": "entrevistas:job00364|tiktok",
+   "cuando": "2026-11-30T23:00:22.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7714088527104937224"
+  },
+  {
+   "clave": "entrevistas:job00365|tiktok",
+   "cuando": "2026-11-30T23:00:22.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7714082038717992198"
   }
  ],
  "tandas": {
@@ -20406,7 +20136,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-11-30",
- "ultima_sync": "2026-11-30T21:40:22.000Z",
+ "ultima_sync": "2026-11-30T23:00:21.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
