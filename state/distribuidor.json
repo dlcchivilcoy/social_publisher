@@ -11742,14 +11742,14 @@
    "viral": false
   },
   "web:1372bd33-a99a-47b1-b638-c6d758a0e99a|x": {
-   "actualizado": "2026-11-30T09:07:10.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-11-30T11:00:21.000Z",
+   "buffer_id": "6b0d574b85ba94fcf6a5d8b8",
    "clave": "web:1372bd33-a99a-47b1-b638-c6d758a0e99a|x",
    "creado": "2026-11-30T09:07:10.000Z",
-   "dueAt": "",
+   "dueAt": "2026-11-30T12:11:27.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-11-30T09:02:22.536Z",
    "id": "web:1372bd33-a99a-47b1-b638-c6d758a0e99a",
    "ig_hora": "2026-11-30T12:11:59.000Z",
@@ -12191,14 +12191,14 @@
    "viral": false
   },
   "web:232226d2-fe8b-4dbc-8b13-a573ea5fd109|x": {
-   "actualizado": "2026-11-30T09:07:10.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-11-30T11:00:21.000Z",
+   "buffer_id": "6b0d574e060868e9054e6a9d",
    "clave": "web:232226d2-fe8b-4dbc-8b13-a573ea5fd109|x",
    "creado": "2026-11-30T09:07:10.000Z",
-   "dueAt": "",
+   "dueAt": "2026-11-30T12:26:39.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-11-30T09:02:27.136Z",
    "id": "web:232226d2-fe8b-4dbc-8b13-a573ea5fd109",
    "ig_hora": "2026-11-30T12:26:59.000Z",
@@ -16694,20 +16694,6 @@
  },
  "registro": [
   {
-   "clave": "policiales:https://www.latrochadigital.com.ar/2026/11/23/incendio-de-un-automovil-en-la-ruta-5-a-la-altura-de-9-de-julio/|x",
-   "cuando": "2026-11-24T09:00:27.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/|x",
-   "cuando": "2026-11-24T09:00:27.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
    "clave": "policiales:https://www.diariodemocracia.com/policiales/348453-apunalaron-a-un-joven-en-calle-belgrano-y-aprehend|x",
    "cuando": "2026-11-24T09:00:27.000Z",
    "evento": "vencido",
@@ -20869,6 +20855,20 @@
    "clave": "web:d128b94d-3f09-4dd2-a882-e1c4f63737f6|x",
    "cuando": "2026-11-30T10:40:14.000Z",
    "dueAt": "2026-11-30T11:56:39.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b0d574b85ba94fcf6a5d8b8",
+   "clave": "web:1372bd33-a99a-47b1-b638-c6d758a0e99a|x",
+   "cuando": "2026-11-30T11:00:30.000Z",
+   "dueAt": "2026-11-30T12:11:27.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b0d574e060868e9054e6a9d",
+   "clave": "web:232226d2-fe8b-4dbc-8b13-a573ea5fd109|x",
+   "cuando": "2026-11-30T11:00:30.000Z",
+   "dueAt": "2026-11-30T12:26:39.000Z",
    "evento": "programado"
   }
  ],
