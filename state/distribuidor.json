@@ -432,6 +432,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_08c3d893fb897cf3.mp4",
    "youtube_url": "https://www.youtube.com/shorts/c4hWryYmjJE"
   },
+  "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": {
+   "descripcion": "Un incendio provocó daños totales en dos ambientes de una vivienda ubicada en calle Brandsen al 280, durante la noche del domingo 29 de noviembre.\n\nHéctor Alagia, integrante del cuerpo de Bomberos Voluntarios de Chivilcoy, detalló que al arribar al lugar constataron que el fuego afectaba de forma generalizada a una dependencia situada en el fondo de la propiedad. Según explicó, existía además riesgo de propagación hacia un tercer ambiente contiguo.\n\nEl accionar de la dotación permitió controlar las llamas y evitar que continuaran avanzando sobre la estructura. Pese a la intervención, los dos espacios alcanzados sufrieron destrucción total, mientras que el tercer ambiente resultó afectado por el humo y las altas temperaturas, aunque sin llegar a ser tomado por el fuego.\n\nFinalmente, los bomberos completaron las tareas de enfriamiento y verificaron que el siniestro no se hubiera extendido hacia la vivienda lindera, logrando dejar la situación plenamente controlada.",
+   "duracion_seg": 55.2,
+   "generado": "2026-11-30T02:14:31.000Z",
+   "id": "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-un-incendio-provoco-danos-totales-en-dos",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Un incendio provocó daños totales en dos ambientes de una vivienda",
+   "urgente": false,
+   "video_bytes": 6117937,
+   "video_mb": 5.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_97e63e1bc07c6166.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/y7E2bmbo6Uc"
+  },
   "entrevistas:job00332": {
    "descripcion": "El gestor cultural Gustavo Caggiano anunció la presentación de 'Anatomía de mi barrio' en el Teatro La Cueva de Chivilcoy. La propuesta reúne a 17 actores en escena a través de tres historias barriales.",
    "duracion_seg": null,
@@ -1393,6 +1414,32 @@
    "volanta": "Choque en Nueve de Julio",
    "youtube_url": "https://youtube.com/shorts/zKzY67oHZaQ"
   },
+  "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto": {
+   "categoria": "narcotrafico",
+   "descripcion": "Un adolescente de 16 años fue aprehendido en Junín tras ser sorprendido con marihuana durante un operativo de prevención en el barrio Foetra. En el mismo procedimiento secuestraron una moto a un joven de 18 años.",
+   "distancia_km": 91.2,
+   "duracion_seg": 13.0,
+   "generado": "2026-11-30T02:16:13.000Z",
+   "id": "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto",
+   "localidad": "Junín",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-aprehendieron-a-un-menor-con-marihuana-y-secuestraron-una-4d1e6a",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un operativo de seguridad realizado en la ciudad de Junín terminó con un adolescente de 16 años aprehendido por tenencia de marihuana.\n\nEl procedimiento estuvo a cargo de efectivos de la Sección Apoyo de Seguridad Urbana en la esquina de las calles República y Siria, dentro del barrio Foetra.\n\nDurante la misma intervención, las autoridades secuestraron una motocicleta Gilera de 110 cc a un joven de 18 años por circular sin la documentación obligatoria.\n\n📲 Más noticias de Junín en www.diariolacampaña.com.ar\n\n#Junin #Narcotrafico #Operativo #BuenosAires",
+   "tipo": "video",
+   "titulo": "Aprehendieron a un menor por tenencia de marihuana en el barrio Foetra",
+   "urgente": false,
+   "video_bytes": 82430,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_05_junin_aprehendieron-a-un-menor-por-t.mp4",
+   "volanta": "Operativo en Junín",
+   "youtube_url": "https://youtube.com/shorts/KM18c1ni_KM"
+  },
   "policiales:https://junin24.com/policiales/operativos-en-junin-recuperaron-una-motocicleta-robada-en-el-barrio-foetra-y-una-bicicleta-sustraida-tras-un-allanamiento": {
    "categoria": "robo",
    "descripcion": "La policía recuperó una moto y una bicicleta en distintos procedimientos. Además, aprehendieron a tres sujetos por tentativa de robo, disturbios e incumplimiento de una medida cautelar.",
@@ -2198,6 +2245,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-27_0132_02_chacabuco_detuvieron-a-un-sospechoso-por.mp4",
    "volanta": "Robo en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/1R4VU4sP77o"
+  },
+  "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un": {
+   "categoria": "estafa",
+   "descripcion": "Un preso de 27 años fue notificado de una causa por defraudación informática este domingo 29 de noviembre de 2026. Operaba desde la Unidad Penitenciaria Nº 54 haciéndose pasar por una vecina para pedir dinero a sus familiares por WhatsApp.",
+   "distancia_km": 91.2,
+   "duracion_seg": 13.0,
+   "generado": "2026-11-30T02:01:01.000Z",
+   "id": "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un",
+   "localidad": "Junín",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-secuestraron-un-celular-en-una-carcel-de-florencio-varela-bcc537",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un preso de 27 años fue notificado de una causa por estafa virtual tras un allanamiento en la Unidad Penitenciaria Nº 54 de Florencio Varela.\n\nEl operativo lo realizó la División de Investigaciones de Delitos Informáticos Junín junto a la Dirección de Investigaciones Cibercrimen este domingo 29 de noviembre de 2026.\n\nEl implicado se hacía pasar por una vecina en WhatsApp para pedir transferencias a familiares.\n\nLa investigación quedó en manos de la Unidad Funcional de Instrucción y Juicio Nº 6 del Departamento Judicial Junín.\n\n📲 Más noticias de Junín en www.diariolacampaña.com.ar\n\n#Junin #Estafa #Alerta #BuenosAires",
+   "tipo": "video",
+   "titulo": "Secuestran celular en cárcel de Florencio Varela por estafa en Junín",
+   "urgente": false,
+   "video_bytes": 87867,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_02_chacabuco_secuestran-celular-en-c-rcel-d.mp4",
+   "volanta": "Estafa virtual en Junín",
+   "youtube_url": "https://youtube.com/shorts/mwzoQ1OqWJU"
   },
   "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171": {
    "categoria": "accidente_vial",
@@ -4186,6 +4259,25 @@
    "titulo": "Chivilcoy: Cuatro dotaciones de bomberos trabajaron en el incendio de una cava",
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-bomberos-chivilcoy-cuatro-dotaciones-de-bomberos-trabajaron",
+   "volanta": "Chivilcoy · Bomberos"
+  },
+  "web:8c537a20-d0e0-4569-8ba7-49c06cec01ee": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Un incendio provocó daños totales en dos ambientes de una vivienda CHIVILCOY. Héctor Alagia, integrante del cuerpo de Bomberos Voluntarios de Chivilcoy, brindó detalles sobre el incendio que se registró en la noche de este domingo en una vivienda ubicada en calle Brandsen al 280. Alagia explicó que, al arribar al lugar, el personal se encontró con una dependencia ubicada en el fondo de la propiedad, donde dos ambientes estaban totalmente generalizados por el fuego. “Había riesgo de...",
+   "generado": "2026-11-30T02:12:42.814Z",
+   "id": "web:8c537a20-d0e0-4569-8ba7-49c06cec01ee",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_c08acc733d5441da9862b960c235a074~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-un-incendio-provoco-danos-totales-en-dos",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Un incendio provocó daños totales en dos ambientes de una vivienda",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-bomberos-chivilcoy-un-incendio-provoco-danos-totales-en-dos",
    "volanta": "Chivilcoy · Bomberos"
   },
   "web:8e817278-db9c-4cf6-92d0-f5c02816d27d": {
@@ -7024,6 +7116,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_08c3d893fb897cf3.mp4",
    "viral": false
   },
+  "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|tiktok": {
+   "actualizado": "2026-11-30T02:20:12.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|tiktok",
+   "creado": "2026-11-30T02:20:12.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-11-30T02:14:31.000Z",
+   "id": "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-un-incendio-provoco-danos-totales-en-dos",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Un incendio provocó daños totales en dos ambientes de una vivienda\n\nEl hecho ocurrió en calle Brandsen al 280 durante la noche del domingo 29 de noviembre. Héctor Alagia, de los Bomberos Voluntarios de Chivilcoy, detalló que el fuego afectó una dependencia en el fondo con riesgo de propagarse a un tercer ambiente, logrando la dotación controlar las llamas y evitar que alcancen a la vivienda lindera.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-un-incendio-provoco-danos-totales-en-dos\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Un incendio provocó daños totales en dos ambientes de una vivienda",
+   "urgente": false,
+   "vence": "2026-12-02T02:14:31.000Z",
+   "video_bytes": 6117937,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_97e63e1bc07c6166.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|x": {
+   "actualizado": "2026-11-30T02:20:34.000Z",
+   "buffer_id": "6b0cdd73f861a56d874ac8ec",
+   "clave": "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|x",
+   "creado": "2026-11-30T02:20:12.000Z",
+   "dueAt": "2026-11-30T02:22:34.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-11-30T02:14:31.000Z",
+   "id": "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-un-incendio-provoco-danos-totales-en-dos",
+   "noticia": "nota:chivilcoy-bomberos-chivilcoy-un-incendio-provoco-danos-totales-en-dos",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Un incendio provocó daños totales en dos ambientes de una vivienda\n\nBomberos Voluntarios de Chivilcoy controlaron el fuego y evitaron su propagación a un tercer ambiente y a una casa lindera. Pese a su labor, dos dependencias sufrieron destrucción total.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-un-incendio-provoco-danos-totales-en-dos",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Un incendio provocó daños totales en dos ambientes de una vivienda",
+   "urgente": false,
+   "vence": "2026-11-30T04:14:31.000Z",
+   "video_bytes": 6117937,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_97e63e1bc07c6166.mp4",
+   "viral": false
+  },
   "entrevistas:job00332|tiktok": {
    "actualizado": "2026-11-20T22:40:38.000Z",
    "buffer_id": "6b00b4f1dd205ed779968b87",
@@ -9723,6 +9871,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-27_0132_01_junin_nueve-de-julio-automovilista-d.mp4",
    "viral": true
   },
+  "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto|x": {
+   "actualizado": "2026-11-30T02:20:12.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto|x",
+   "creado": "2026-11-30T02:20:12.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-11-30T02:16:13.000Z",
+   "id": "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-aprehendieron-a-un-menor-con-marihuana-y-secuestraron-una-4d1e6a",
+   "noticia": "nota:junin-aprehendieron-a-un-menor-con-marihuana-y-secuestraron-una-4d1e6a",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Aprehendieron a un menor por tenencia de marihuana en el barrio Foetra\n\nUn adolescente de 16 años fue aprehendido en Junín tras ser sorprendido con marihuana durante un operativo de prevención en el barrio Foetra.\n\nhttps://www.diariolacampaña.com.ar/n/junin-aprehendieron-a-un-menor-con-marihuana-y-secuestraron-una-4d1e6a",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Aprehendieron a un menor por tenencia de marihuana en el barrio Foetra",
+   "urgente": false,
+   "vence": "2026-11-30T04:16:13.000Z",
+   "video_bytes": 82430,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_05_junin_aprehendieron-a-un-menor-por-t.mp4",
+   "viral": false
+  },
   "policiales:https://junin24.com/policiales/operativos-en-junin-recuperaron-una-motocicleta-robada-en-el-barrio-foetra-y-una-bicicleta-sustraida-tras-un-allanamiento|x": {
    "actualizado": "2026-11-26T09:00:20.000Z",
    "buffer_id": "",
@@ -10611,6 +10787,34 @@
    "vence": "2026-11-27T04:18:21.000Z",
    "video_bytes": 76194,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-27_0132_02_chacabuco_detuvieron-a-un-sospechoso-por.mp4",
+   "viral": false
+  },
+  "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un|x": {
+   "actualizado": "2026-11-30T02:20:12.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un|x",
+   "creado": "2026-11-30T02:20:12.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-11-30T02:01:01.000Z",
+   "id": "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-secuestraron-un-celular-en-una-carcel-de-florencio-varela-bcc537",
+   "noticia": "nota:junin-secuestraron-un-celular-en-una-carcel-de-florencio-varela-bcc537",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Secuestran celular en cárcel de Florencio Varela por estafa en Junín\n\nUn preso de la Unidad Penitenciaria Nº 54 fue notificado por defraudación informática. Se hacía pasar por una vecina para pedir plata a sus familiares por WhatsApp.\n\nhttps://www.diariolacampaña.com.ar/n/junin-secuestraron-un-celular-en-una-carcel-de-florencio-varela-bcc537",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Secuestran celular en cárcel de Florencio Varela por estafa en Junín",
+   "urgente": false,
+   "vence": "2026-11-30T04:01:01.000Z",
+   "video_bytes": 87867,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_02_chacabuco_secuestran-celular-en-c-rcel-d.mp4",
    "viral": false
   },
   "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171|x": {
@@ -13807,6 +14011,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:8c537a20-d0e0-4569-8ba7-49c06cec01ee|x": {
+   "actualizado": "2026-11-30T02:20:12.000Z",
+   "buffer_id": "",
+   "clave": "web:8c537a20-d0e0-4569-8ba7-49c06cec01ee|x",
+   "creado": "2026-11-30T02:20:12.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-11-30T02:12:42.814Z",
+   "id": "web:8c537a20-d0e0-4569-8ba7-49c06cec01ee",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-un-incendio-provoco-danos-totales-en-dos",
+   "noticia": "nota:chivilcoy-bomberos-chivilcoy-un-incendio-provoco-danos-totales-en-dos",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Un incendio provocó daños totales en dos ambientes de una vivienda",
+   "urgente": false,
+   "vence": "2026-11-30T06:12:42.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:8e817278-db9c-4cf6-92d0-f5c02816d27d|x": {
    "actualizado": "2026-11-20T12:20:17.000Z",
    "buffer_id": "6b001edfc0a7142f84af200f",
@@ -16241,50 +16470,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00337|tiktok",
-   "cuando": "2026-11-23T17:00:32.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00338|x",
-   "cuando": "2026-11-23T17:00:39.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00338|tiktok",
-   "cuando": "2026-11-23T17:00:39.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b0471386b0f5eaba88d7d1d",
-   "clave": "entrevistas:job00337|x",
-   "cuando": "2026-11-23T17:00:40.000Z",
-   "dueAt": "2026-11-23T17:02:03.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b047138827feee79c0e231f",
-   "clave": "entrevistas:job00338|x",
-   "cuando": "2026-11-23T17:00:40.000Z",
-   "dueAt": "2026-11-23T17:07:53.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00337|x",
-   "cuando": "2026-11-23T17:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2124913659050610966"
-  },
   {
    "clave": "entrevistas:job00338|x",
    "cuando": "2026-11-23T17:20:15.000Z",
@@ -20405,6 +20590,53 @@
    "cuando": "2026-11-30T00:40:15.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7713748563146165512"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|x",
+   "cuando": "2026-11-30T02:20:15.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|tiktok",
+   "cuando": "2026-11-30T02:20:18.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un|x",
+   "cuando": "2026-11-30T02:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto|x",
+   "cuando": "2026-11-30T02:20:34.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "web:8c537a20-d0e0-4569-8ba7-49c06cec01ee|x",
+   "cuando": "2026-11-30T02:20:34.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b0cdd73f861a56d874ac8ec",
+   "clave": "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|x",
+   "cuando": "2026-11-30T02:20:35.000Z",
+   "dueAt": "2026-11-30T02:22:34.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20518,6 +20750,7 @@
   "bot:video_matias-zucchi_mx27ghiddt15_01.mp4": "2026-11-29T19:20:13.000Z",
   "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4": "2026-11-29T20:20:15.000Z",
   "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4": "2026-11-29T22:20:22.000Z",
+  "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": "2026-11-30T02:20:12.000Z",
   "entrevistas:job00269": "2026-11-02T17:00:19.000Z",
   "entrevistas:job00270": "2026-11-02T17:20:15.000Z",
   "entrevistas:job00271": "2026-11-03T17:00:23.000Z",
@@ -20643,6 +20876,7 @@
   "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin": "2026-11-26T02:20:23.000Z",
   "policiales:https://junin24.com/noticias/chivilcoy-un-joven-de-22-anos-murio-tras-un-choque-entre-dos-motocicletas": "2026-11-15T23:20:14.000Z",
   "policiales:https://junin24.com/noticias/violento-choque-entre-un-camion-y-un-automovil-en-la-ruta-5-dejo-el-saldo-de-una-victima-fatal": "2026-11-27T02:20:16.000Z",
+  "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto": "2026-11-30T02:20:12.000Z",
   "policiales:https://junin24.com/policiales/esclarecen-un-hurto-tras-un-allanamiento-en-el-barrio-la-celeste-y-atrapan-a-un-sujeto-que-intento-entrar-a-una-casa-con-destornilladores": "2026-11-14T22:40:13.000Z",
   "policiales:https://junin24.com/policiales/esclarecieron-el-robo-de-una-bicicleta-en-el-diario-democracia-y-aprehendieron-a-un-sujeto-por-violencia-de-genero": "2026-11-03T00:40:17.000Z",
   "policiales:https://junin24.com/policiales/la-ddi-junin-esclarecio-hurtos-cometidos-con-inhibidores-de-senal-tras-un-allanamiento-de-urgencia": "2026-11-04T00:40:13.000Z",
@@ -20734,6 +20968,7 @@
   "policiales:https://www.diariodemocracia.com/policiales/348578-un-incendio-destruyo-tres-contenedores-de-basura-y": "2026-11-27T09:00:20.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348582-dos-aprehendidos-por-tenencia-de-marihuana-y-una-m": "2026-11-27T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348584-detuvieron-a-un-sospechoso-tras-un-robo-en-la-esqu": "2026-11-27T02:20:16.000Z",
+  "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un": "2026-11-30T02:20:12.000Z",
   "policiales:https://www.diariojunin.com/noticias/103054_estafa-inmobiliaria-en-eeuu-el-juninense-ezequiel-quotpocho-quot-cerutti-y-otros-seis-futbolistas-figuran-entre-los-millonarios-damnificados.html": "2026-11-05T00:40:13.000Z",
   "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171": "2026-11-29T09:00:17.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-11-10-17-0-junin-persecucion-tras-una-fuga-en-la-ruta-188-y-recuperan-una-moto-robada-que-conducia-un-menor": "2026-11-11T23:20:14.000Z",
@@ -21019,11 +21254,11 @@
   "web:87f82441-faec-422a-8856-fdfb0a63cf9e": "2026-11-09T10:02:37.000Z",
   "web:88924ce4-1995-4f4b-89aa-ccea3f791d0e": "2026-11-06T10:02:35.000Z",
   "web:8979344a-0701-4069-b470-ee00954debc6": "2026-11-19T09:05:46.000Z",
-  "web:8a02f2cf-a18f-4f47-8cbc-72ba76bfff54": "2026-10-31T02:20:13.000Z",
   "web:8b10d292-9c09-4b23-af31-8a3268e37c10": "2026-11-25T12:40:23.000Z",
   "web:8b8cc9b7-8b3a-48c1-8302-f8e32d2ab17c": "2026-11-09T10:02:37.000Z",
   "web:8bab1cce-2b2a-4883-99b7-a4921e1c962f": "2026-11-27T09:00:20.000Z",
   "web:8bcf2503-f895-462b-af3a-dffcba6750bb": "2026-11-11T10:02:35.000Z",
+  "web:8c537a20-d0e0-4569-8ba7-49c06cec01ee": "2026-11-30T02:20:12.000Z",
   "web:8ccde707-f548-4c61-83cf-fb2ee30a7c99": "2026-11-03T10:02:22.000Z",
   "web:8d454526-fe37-4a5c-a733-afb21a24349b": "2026-11-09T10:20:14.000Z",
   "web:8d685a3e-55db-42df-bf39-d5595b1bafe9": "2026-11-19T22:00:18.000Z",

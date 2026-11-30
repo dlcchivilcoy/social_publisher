@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/11/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 29/11/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 4 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 7 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 10 |
+| Reels del bot | X | 10 | 4 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 7 | 0 | 1 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 2 | 0 | 2 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 11 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,18 +27,15 @@ Actualizado: 29/11/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (3 esperando)
+- TikTok · Reels del bot · Un incendio provocó daños totales en dos ambientes de una vivienda — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- X · Reels policiales · Secuestran celular en cárcel de Florencio Varela por estafa en Junín — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Reels policiales · Aprehendieron a un menor por tenencia de marihuana en el barrio Foetra — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-29T17:40 recibido web:6b968f59-dc78-440a-b959-dde514b3fd1f|x 
-- 2026-11-29T17:40 depurado web:6b968f59-dc78-440a-b959-dde514b3fd1f|x de la web, a X solo van las notas del diario de la mañana
-- 2026-11-29T18:00 recibido web:9bad26bd-7b73-4685-97f7-f5a566251d01|x 
-- 2026-11-29T18:00 depurado web:9bad26bd-7b73-4685-97f7-f5a566251d01|x de la web, a X solo van las notas del diario de la mañana
-- 2026-11-29T19:20 recibido bot:video_matias-zucchi_mx27ghiddt15_01.mp4|x 
-- 2026-11-29T19:20 recibido bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok 
 - 2026-11-29T19:20 recibido web:24ad8d45-84a7-4b12-8b0a-35c9c0cc84d5|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-11-29T19:20 programado bot:video_matias-zucchi_mx27ghiddt15_01.mp4|x 
 - 2026-11-29T19:40 enviado bot:video_matias-zucchi_mx27ghiddt15_01.mp4|x 
@@ -58,3 +55,9 @@ Actualizado: 29/11/2026 23:00 (hora AR) · ACTIVO
 - 2026-11-29T23:20 enviado bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|x 
 - 2026-11-30T00:00 programado bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok 
 - 2026-11-30T00:40 enviado bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok 
+- 2026-11-30T02:20 recibido bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|x 
+- 2026-11-30T02:20 recibido bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|tiktok 
+- 2026-11-30T02:20 recibido policiales:https://www.diariodemocracia.com/policiales/34871 
+- 2026-11-30T02:20 recibido policiales:https://junin24.com/policiales/barrio-foetra-apre 
+- 2026-11-30T02:20 recibido web:8c537a20-d0e0-4569-8ba7-49c06cec01ee|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-11-30T02:20 programado bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|x 
