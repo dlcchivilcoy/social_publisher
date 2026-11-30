@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 14:20 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 14:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,17 +27,14 @@ Actualizado: 30/11/2026 14:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- TikTok · Recortes de entrevistas · Sebastián Grandinetti: ¿Pollo al verdeo en la pizza? — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Enrique Alberione: pérdidas de hasta el 80% por roya — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T09:40 programado web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x 
-- 2026-11-30T10:00 depurado web:1a88d719-afc2-400f-bc73-55e3c2bf38fc|x no está en el carrusel del diario de hoy
-- 2026-11-30T10:00 depurado web:1dc814db-4e1c-4703-b61e-d69c914c8cd5|x no está en el carrusel del diario de hoy
-- 2026-11-30T10:00 depurado web:0c53570e-6449-450c-8dae-15e079914aec|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-11-30T10:00 programado web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x 
 - 2026-11-30T10:20 programado web:ad5ed864-9037-483d-bd0f-01d34b36d8ce|x 
 - 2026-11-30T10:40 enviado web:8e94aac1-21ef-4e76-8fa9-cdb32881da57|x 
@@ -59,3 +56,7 @@ Actualizado: 30/11/2026 14:20 (hora AR) · ACTIVO
 - 2026-11-30T16:40 recibido entrevistas:job00363|tiktok 
 - 2026-11-30T16:40 programado entrevistas:job00363|x 
 - 2026-11-30T17:00 enviado entrevistas:job00363|x 
+- 2026-11-30T17:40 entrevista_aprobada entrevistas:job00364 
+- 2026-11-30T17:40 recibido entrevistas:job00364|x 
+- 2026-11-30T17:40 recibido entrevistas:job00364|tiktok 
+- 2026-11-30T17:40 programado entrevistas:job00364|x 

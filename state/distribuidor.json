@@ -1123,6 +1123,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00363.mp4",
    "youtube_url": "https://youtu.be/MILCR3BWHPo"
   },
+  "entrevistas:job00364": {
+   "descripcion": "Sebastián Grandinetti, referente de Q Pizza en Chivilcoy, explica por qué la combinación de pollo al verdeo sobre la masa funciona tan bien. Mirá su defensa de este polémico y exitoso sabor.",
+   "duracion_seg": null,
+   "entrevistado": "Cristian Clavio",
+   "generado": "2026-11-30T17:40:22.000Z",
+   "id": "entrevistas:job00364",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Sebastián Grandinetti: ¿Pollo al verdeo en la pizza?",
+   "urgente": false,
+   "video_bytes": 16229388,
+   "video_mb": 15.5,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00364.mp4",
+   "youtube_url": "https://youtu.be/FryBGRXj_qU"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -9443,6 +9464,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00363.mp4",
    "viral": false
   },
+  "entrevistas:job00364|tiktok": {
+   "actualizado": "2026-11-30T17:40:22.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00364|tiktok",
+   "creado": "2026-11-30T17:40:22.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-11-30T17:40:22.000Z",
+   "id": "entrevistas:job00364",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Sebastián Grandinetti: ¿Pollo al verdeo en la pizza?\n\nSebastián Grandinetti, referente de Q Pizza en Chivilcoy, explica por qué la combinación de pollo al verdeo sobre la masa funciona tan bien. Mirá su defensa de este polémico y exitoso sabor.\n\nhttps://youtu.be/FryBGRXj_qU\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Sebastián Grandinetti: ¿Pollo al verdeo en la pizza?",
+   "urgente": false,
+   "vence": "2026-12-02T17:40:22.000Z",
+   "video_bytes": 16229388,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00364.mp4",
+   "viral": false
+  },
+  "entrevistas:job00364|x": {
+   "actualizado": "2026-11-30T17:40:22.000Z",
+   "buffer_id": "6b0db50771b2629fee31fffa",
+   "clave": "entrevistas:job00364|x",
+   "creado": "2026-11-30T17:40:22.000Z",
+   "dueAt": "2026-11-30T17:42:22.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-11-30T17:40:22.000Z",
+   "id": "entrevistas:job00364",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:grandinetti-pizza-pollo-sebastian-verdeo",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Sebastián Grandinetti: ¿Pollo al verdeo en la pizza?\n\nSebastián Grandinetti, referente de Q Pizza en Chivilcoy, explica por qué la combinación de pollo al verdeo sobre la masa funciona tan bien. Mirá su defensa de este polémico y exitoso sabor.\n\nhttps://youtu.be/FryBGRXj_qU",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Sebastián Grandinetti: ¿Pollo al verdeo en la pizza?",
+   "urgente": false,
+   "vence": "2026-11-30T19:40:22.000Z",
+   "video_bytes": 16229388,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00364.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -16066,36 +16143,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b055303b0942b30ce2107ca",
-   "clave": "web:5787b273-eb59-4cd3-b83e-1e5be0b2b53f|x",
-   "cuando": "2026-11-24T09:04:03.000Z",
-   "dueAt": "2026-11-24T09:53:53.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b0553032acbde8befbcc375",
-   "clave": "web:1afcd512-3a37-4dc0-bb3c-2ef89d740d1b|x",
-   "cuando": "2026-11-24T09:04:03.000Z",
-   "dueAt": "2026-11-24T10:23:37.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:57ce77f4-620f-458a-bf27-3a9cfba99984|x",
-   "cuando": "2026-11-24T09:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:26ada5c9-0420-490f-9b5e-4fe3e7c41ba8|x",
-   "cuando": "2026-11-24T09:20:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:a8b3d0f8-ed98-4eaa-9399-3460c9aa587c|x",
    "cuando": "2026-11-24T09:20:22.000Z",
    "estado": "pendiente",
@@ -20230,6 +20277,34 @@
    "cuando": "2026-11-30T17:00:25.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2127443224822202774"
+  },
+  {
+   "clave": "entrevistas:job00364",
+   "cuando": "2026-11-30T17:40:22.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00364|x",
+   "cuando": "2026-11-30T17:40:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00364|tiktok",
+   "cuando": "2026-11-30T17:40:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b0db50771b2629fee31fffa",
+   "clave": "entrevistas:job00364|x",
+   "cuando": "2026-11-30T17:40:23.000Z",
+   "dueAt": "2026-11-30T17:42:22.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20437,6 +20512,7 @@
   "entrevistas:job00361": "2026-11-27T18:20:25.000Z",
   "entrevistas:job00362": "2026-11-27T19:00:18.000Z",
   "entrevistas:job00363": "2026-11-30T16:40:15.000Z",
+  "entrevistas:job00364": "2026-11-30T17:40:22.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
