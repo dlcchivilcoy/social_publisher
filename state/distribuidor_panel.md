@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 07:20 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 07:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 30/11/2026 07:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 1 | 6 | 3 | 0 | 0 | 3 |
+| Notas web | X | 15 | 3 | 5 | 2 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 6 enviadas + 3 programadas de 100 por día
+- X: conectado · Buffer: 8 enviadas + 4 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,19 +27,15 @@ Actualizado: 30/11/2026 07:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (3 esperando)
 - TikTok · Reels del bot · Un incendio provocó daños totales en dos ambientes de una vivienda — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - X · Notas web · La subcomisión organizó un torneo en Chivilcoy a beneficio del Hospital de Rawso — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Dionisio Caro y Marina Romero brillaron en el primer Cross Country de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Argentino de Chivilcoy es subcampeón en Cadetes y Mariano Moreno se consagró en  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T09:07 recibido web:232226d2-fe8b-4dbc-8b13-a573ea5fd109|x 
-- 2026-11-30T09:07 recibido web:1372bd33-a99a-47b1-b638-c6d758a0e99a|x 
-- 2026-11-30T09:07 recibido web:d128b94d-3f09-4dd2-a882-e1c4f63737f6|x 
 - 2026-11-30T09:07 recibido web:ad5ed864-9037-483d-bd0f-01d34b36d8ce|x 
 - 2026-11-30T09:07 recibido web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x 
 - 2026-11-30T09:07 recibido web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x 
@@ -62,3 +58,6 @@ Actualizado: 30/11/2026 07:20 (hora AR) · ACTIVO
 - 2026-11-30T10:00 depurado web:0c53570e-6449-450c-8dae-15e079914aec|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-11-30T10:00 programado web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x 
 - 2026-11-30T10:20 programado web:ad5ed864-9037-483d-bd0f-01d34b36d8ce|x 
+- 2026-11-30T10:40 enviado web:8e94aac1-21ef-4e76-8fa9-cdb32881da57|x 
+- 2026-11-30T10:40 enviado web:e63d61be-6a29-4641-b312-cb9d4403963a|x 
+- 2026-11-30T10:40 programado web:d128b94d-3f09-4dd2-a882-e1c4f63737f6|x 
