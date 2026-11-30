@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 09:20 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 09:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,18 +9,18 @@ Actualizado: 30/11/2026 09:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 6 | 4 | 0 | 0 | 0 | 3 |
+| Notas web | X | 15 | 10 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 11 enviadas + 4 programadas de 100 por día
+- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 50 · likes 0
 - X · Reels del bot: 14 con métricas · mediana vistas/impresiones 50 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 75 · likes 0
-- X · Notas web: 66 con métricas · mediana vistas/impresiones 25 · likes 0
+- X · Notas web: 62 con métricas · mediana vistas/impresiones 25 · likes 0
 - TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 137 · likes 1.5
 - TikTok · Reels del bot: 13 con métricas · mediana vistas/impresiones 219 · likes 3
 
@@ -34,10 +34,6 @@ Actualizado: 30/11/2026 09:20 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T09:08 recibido web:8e94aac1-21ef-4e76-8fa9-cdb32881da57|x 
-- 2026-11-30T09:08 recibido web:1a88d719-afc2-400f-bc73-55e3c2bf38fc|x 
-- 2026-11-30T09:08 recibido web:0c53570e-6449-450c-8dae-15e079914aec|x 
-- 2026-11-30T09:08 recibido web:e63d61be-6a29-4641-b312-cb9d4403963a|x 
 - 2026-11-30T09:08 recibido web:e65d07cf-0ed8-4388-82e8-10fc894fadf6|x 
 - 2026-11-30T09:08 programado web:e65d07cf-0ed8-4388-82e8-10fc894fadf6|x 
 - 2026-11-30T09:08 programado web:e63d61be-6a29-4641-b312-cb9d4403963a|x 
@@ -59,3 +55,7 @@ Actualizado: 30/11/2026 09:20 (hora AR) · ACTIVO
 - 2026-11-30T11:40 enviado web:133a1224-1b3f-4601-8de3-810dca5f6820|x 
 - 2026-11-30T11:40 enviado web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x 
 - 2026-11-30T11:40 enviado web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x 
+- 2026-11-30T12:40 enviado web:1372bd33-a99a-47b1-b638-c6d758a0e99a|x 
+- 2026-11-30T12:40 enviado web:232226d2-fe8b-4dbc-8b13-a573ea5fd109|x 
+- 2026-11-30T12:40 enviado web:ad5ed864-9037-483d-bd0f-01d34b36d8ce|x 
+- 2026-11-30T12:40 enviado web:d128b94d-3f09-4dd2-a882-e1c4f63737f6|x 
