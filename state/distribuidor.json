@@ -17,7 +17,7 @@
     "sent": 1
    },
    "pausado": false,
-   "visto": "2026-11-30T18:00:23.000Z"
+   "visto": "2026-11-30T19:00:25.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 16
+    "sent": 18
    },
    "pausado": false,
-   "visto": "2026-11-30T18:00:23.000Z"
+   "visto": "2026-11-30T19:00:25.000Z"
   }
  },
  "contenidos": {
@@ -1185,6 +1185,27 @@
    "video_mb": 13.4,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00365.mp4",
    "youtube_url": "https://youtu.be/KUqrQXydHWE"
+  },
+  "entrevistas:job00366": {
+   "descripcion": "El kinesiólogo Javier Viscardi, referente de la Asociación Civil Paso Firme en Chivilcoy, explica cómo el Parkinson trasciende lo motor y afecta la parte emocional de los pacientes y sus familias.",
+   "duracion_seg": null,
+   "entrevistado": "Javier Viscardi",
+   "generado": "2026-11-30T19:00:18.000Z",
+   "id": "entrevistas:job00366",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Javier Viscardi: Parkinson, emociones y dopamina en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 11079415,
+   "video_mb": 10.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00366.mp4",
+   "youtube_url": "https://youtu.be/157HHzL8Ga0"
   },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
@@ -7242,18 +7263,19 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x": {
-   "actualizado": "2026-11-30T18:40:17.000Z",
+   "actualizado": "2026-11-30T19:00:25.000Z",
    "buffer_id": "6b0dc312e95f5aeeb39c3773",
    "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x",
    "creado": "2026-11-30T18:40:13.000Z",
    "dueAt": "2026-11-30T18:42:15.000Z",
+   "enviado": "2026-11-30T18:42:22.350Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-30T18:30:25.000Z",
    "id": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127473326037565557",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
    "noticia": "nota:chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
    "origen": "bot",
@@ -9668,18 +9690,19 @@
    "viral": false
   },
   "entrevistas:job00365|x": {
-   "actualizado": "2026-11-30T18:20:31.000Z",
+   "actualizado": "2026-11-30T19:00:25.000Z",
    "buffer_id": "6b0dbe709cd074c7ff7d1a0d",
    "clave": "entrevistas:job00365|x",
    "creado": "2026-11-30T18:20:15.000Z",
    "dueAt": "2026-11-30T18:22:43.000Z",
+   "enviado": "2026-11-30T18:22:55.668Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-11-30T18:20:15.000Z",
    "id": "entrevistas:job00365",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127468431775584433",
    "nota_url": "",
    "noticia": "titulo:chivilcoy-diego-elige-joven-pampero-publico-vercelli",
    "origen": "entrevistas",
@@ -9693,6 +9716,62 @@
    "vence": "2026-11-30T20:20:15.000Z",
    "video_bytes": 14081352,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00365.mp4",
+   "viral": false
+  },
+  "entrevistas:job00366|tiktok": {
+   "actualizado": "2026-11-30T19:00:18.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00366|tiktok",
+   "creado": "2026-11-30T19:00:18.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-11-30T19:00:18.000Z",
+   "id": "entrevistas:job00366",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Javier Viscardi: Parkinson, emociones y dopamina en Chivilcoy\n\nEl kinesiólogo Javier Viscardi, referente de la Asociación Civil Paso Firme en Chivilcoy, explica cómo el Parkinson trasciende lo motor y afecta la parte emocional de los pacientes y sus familias.\n\nhttps://youtu.be/157HHzL8Ga0\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Javier Viscardi: Parkinson, emociones y dopamina en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-02T19:00:18.000Z",
+   "video_bytes": 11079415,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00366.mp4",
+   "viral": false
+  },
+  "entrevistas:job00366|x": {
+   "actualizado": "2026-11-30T19:00:25.000Z",
+   "buffer_id": "6b0dc7ca21460d3566529f98",
+   "clave": "entrevistas:job00366|x",
+   "creado": "2026-11-30T19:00:18.000Z",
+   "dueAt": "2026-11-30T19:02:09.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-11-30T19:00:18.000Z",
+   "id": "entrevistas:job00366",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:chivilcoy-dopamina-emociones-javier-parkinson-viscardi",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Javier Viscardi: Parkinson, emociones y dopamina en Chivilcoy\n\nEl kinesiólogo Javier Viscardi explica cómo el Parkinson trasciende lo motor y afecta la parte emocional de los pacientes y sus familias.\n\nhttps://youtu.be/157HHzL8Ga0",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Javier Viscardi: Parkinson, emociones y dopamina en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-11-30T21:00:18.000Z",
+   "video_bytes": 11079415,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00366.mp4",
    "viral": false
   },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
@@ -16397,43 +16476,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b056038e860c84f09c7c1bb",
-   "clave": "web:64604e9f-8703-4ec5-996d-0046ce6f4991|x",
-   "cuando": "2026-11-24T10:00:24.000Z",
-   "dueAt": "2026-11-24T11:23:01.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:1afcd512-3a37-4dc0-bb3c-2ef89d740d1b|x",
-   "cuando": "2026-11-24T10:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125173521043067376"
-  },
-  {
-   "clave": "web:1f15c022-45f1-4b4d-9705-ccfc81248ef4|x",
-   "cuando": "2026-11-24T10:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125162196007014907"
-  },
-  {
-   "clave": "web:418d89ff-d0d5-4393-a00a-aa5a186423df|x",
-   "cuando": "2026-11-24T10:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125177360622272584"
-  },
-  {
-   "clave": "web:5787b273-eb59-4cd3-b83e-1e5be0b2b53f|x",
-   "cuando": "2026-11-24T10:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125166037171662960"
-  },
-  {
-   "clave": "web:7a946b68-69fc-44b2-9078-8a533f5cbacf|x",
-   "cuando": "2026-11-24T10:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125158358281847116"
-  },
-  {
    "buffer_id": "6b05698f3eddeb40cea5654d",
    "clave": "web:f1f5b74d-dab6-4cbf-b460-011968d98b30|x",
    "cuando": "2026-11-24T10:40:15.000Z",
@@ -20561,6 +20603,46 @@
    "cuando": "2026-11-30T18:40:18.000Z",
    "dueAt": "2026-11-30T18:42:15.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00366",
+   "cuando": "2026-11-30T19:00:18.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00366|x",
+   "cuando": "2026-11-30T19:00:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00366|tiktok",
+   "cuando": "2026-11-30T19:00:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x",
+   "cuando": "2026-11-30T19:00:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127473326037565557"
+  },
+  {
+   "clave": "entrevistas:job00365|x",
+   "cuando": "2026-11-30T19:00:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127468431775584433"
+  },
+  {
+   "buffer_id": "6b0dc7ca21460d3566529f98",
+   "clave": "entrevistas:job00366|x",
+   "cuando": "2026-11-30T19:00:26.000Z",
+   "dueAt": "2026-11-30T19:02:09.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20598,7 +20680,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-11-30",
- "ultima_sync": "2026-11-30T18:00:23.000Z",
+ "ultima_sync": "2026-11-30T19:00:25.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -20771,6 +20853,7 @@
   "entrevistas:job00363": "2026-11-30T16:40:15.000Z",
   "entrevistas:job00364": "2026-11-30T17:40:22.000Z",
   "entrevistas:job00365": "2026-11-30T18:20:15.000Z",
+  "entrevistas:job00366": "2026-11-30T19:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
