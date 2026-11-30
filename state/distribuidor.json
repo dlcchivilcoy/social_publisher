@@ -5355,25 +5355,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/historia-y-entrevistas-gustavo-caggiano-se-encuentra-abocado-a-la",
    "volanta": "Historia y entrevistas"
   },
-  "web:eb7dd6ce-68b1-4158-924b-cd46e922a21a": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Una fuerte granizada afectó la zona del Parque Industrial y la Ruta 5 Un video registró una fuerte caída de granizo en Chivilcoy, en un sector señalado en la propia grabación como la zona de la Ruta Nacional 5 y el Parque Industrial. En las imágenes se observa una intensa precipitación y el impacto de las piedras de hielo contra el suelo. El registro fue realizado desde un acceso cubierto, donde varias personas permanecían resguardadas mientras observaban la tormenta. Durante la...",
-   "generado": "2026-11-20T22:27:48.155Z",
-   "id": "web:eb7dd6ce-68b1-4158-924b-cd46e922a21a",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_1199888098474fa19902aa83598a108e~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-clima-chivilcoy-una-fuerte-granizada-afecto-la-zona-del",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Una fuerte granizada afectó la zona del Parque Industrial y la Ruta 5",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-clima-chivilcoy-una-fuerte-granizada-afecto-la-zona-del",
-   "volanta": "Chivilcoy · Clima"
-  },
   "web:edfa9f86-d847-403f-9858-10233e91d347": {
    "categoria": "",
    "descripcion": "Chivilcoy: Miss Bolivia participó en la quinta edición de la FLICH CHIVILCOY.– Paz Ferreyra, más conocida artísticamente como Miss Bolivia, fue una de las participantes en la quinta edición de la FLICH. La escritora y cantante fue entrevistada por Sami San Rome, ocasión en la que reflexionó no solamente acerca de sus textos o letras musicales, sino principalmente sobre la vida cotidiana y su injerencia en la faz artística. Un destacado marco de público acompañó la entrevista escuchando y...",
@@ -15759,31 +15740,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:eb7dd6ce-68b1-4158-924b-cd46e922a21a|x": {
-   "actualizado": "2026-11-20T22:40:15.000Z",
-   "buffer_id": "",
-   "clave": "web:eb7dd6ce-68b1-4158-924b-cd46e922a21a|x",
-   "creado": "2026-11-20T22:40:15.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-11-20T22:27:48.155Z",
-   "id": "web:eb7dd6ce-68b1-4158-924b-cd46e922a21a",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-clima-chivilcoy-una-fuerte-granizada-afecto-la-zona-del",
-   "noticia": "nota:chivilcoy-clima-chivilcoy-una-fuerte-granizada-afecto-la-zona-del",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Una fuerte granizada afectó la zona del Parque Industrial y la Ruta 5",
-   "urgente": false,
-   "vence": "2026-11-21T02:27:48.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:edfa9f86-d847-403f-9858-10233e91d347|x": {
    "actualizado": "2026-11-23T13:20:13.000Z",
    "buffer_id": "",
@@ -20682,7 +20638,6 @@
   "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html": "2026-11-29T02:40:14.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31250/tercer-auto-incendiado-durante-el-fin-de-semana.html": "2026-11-30T02:40:15.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/10/31/26700-un-adolescente-resulto-con-lesiones-leves-tras-un-choque-entre-un-auto-y-una-moto": "2026-10-31T23:20:16.000Z",
-  "policiales:https://www.bragadotv.com.ar/noticias/2026/10/31/26703-una-camioneta-se-incendio-durante-la-madrugada-en-la-via-publica": "2026-10-31T22:40:14.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/03/26775-esclarecieron-un-hurto-en-una-vivienda-de-bragado-y-aprehendieron-a-un-hombre-de-40-anos": "2026-11-03T23:40:19.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/03/26781-alertan-por-tormentas-en-bragado-y-anticipan-un-viernes-con-lluvias-y-viento": "2026-11-03T23:20:14.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/04/26811-un-motociclista-sufrio-una-fractura-expuesta-tras-un-choque-en-el-acceso-elizondo": "2026-11-05T00:40:13.000Z",
