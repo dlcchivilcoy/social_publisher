@@ -1,10 +1,10 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 14:40 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 15:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
@@ -13,7 +13,7 @@ Actualizado: 30/11/2026 14:40 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -35,7 +35,6 @@ Actualizado: 30/11/2026 14:40 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T10:00 programado web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x 
 - 2026-11-30T10:20 programado web:ad5ed864-9037-483d-bd0f-01d34b36d8ce|x 
 - 2026-11-30T10:40 enviado web:8e94aac1-21ef-4e76-8fa9-cdb32881da57|x 
 - 2026-11-30T10:40 enviado web:e63d61be-6a29-4641-b312-cb9d4403963a|x 
@@ -60,3 +59,4 @@ Actualizado: 30/11/2026 14:40 (hora AR) · ACTIVO
 - 2026-11-30T17:40 recibido entrevistas:job00364|x 
 - 2026-11-30T17:40 recibido entrevistas:job00364|tiktok 
 - 2026-11-30T17:40 programado entrevistas:job00364|x 
+- 2026-11-30T18:00 enviado entrevistas:job00364|x 
