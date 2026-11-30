@@ -1144,6 +1144,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00364.mp4",
    "youtube_url": "https://youtu.be/FryBGRXj_qU"
   },
+  "entrevistas:job00365": {
+   "descripcion": "Diego Vercelli, titular de Pampero en Chivilcoy y Chacabuco, detalló cómo las redes sociales acercaron la marca al público joven para regalos y uso urbano. Conocé más sobre el crecimiento de la franquicia.",
+   "duracion_seg": null,
+   "entrevistado": "Diego Vercelli",
+   "generado": "2026-11-30T18:20:15.000Z",
+   "id": "entrevistas:job00365",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Diego Vercelli: El público joven elige Pampero Chivilcoy",
+   "urgente": false,
+   "video_bytes": 14081352,
+   "video_mb": 13.4,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00365.mp4",
+   "youtube_url": "https://youtu.be/KUqrQXydHWE"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -3700,6 +3721,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
    "volanta": "Chivilcoy · Deportes"
   },
+  "web:5fcb6c3f-6141-41de-8dba-5433430e53e8": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Racing venció a Colón y la final se define el martes CHIVILCOY.– Racing le ganó 89-77 a Colón y jugarán en el Oscar y Alfredo Barca el tercer y definitorio partido. Francisco Gonzales con 19 y Tomi Delia con 18 fueron los mejores. En el primer tiempo se repartieron un cuarto cada uno. Racing le sacó 12 puntos de ventaja y Colón tuvo una gran reacción para irse empatados al descanso. Denicio con 20 puntos y De Pietro con 17 fueron los goleadores del León. En el mejor momento de...",
+   "generado": "2026-11-30T18:00:53.553Z",
+   "id": "web:5fcb6c3f-6141-41de-8dba-5433430e53e8",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_fc10fb9d55574b049db9687f67e76120~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-vencio-a-colon-y-la-final-se",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Racing venció a Colón y la final se define el martes",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-racing-vencio-a-colon-y-la-final-se",
+   "volanta": "Chivilcoy · Deportes"
+  },
   "web:612c2070-4d65-458b-8dc5-e8ffb611d163": {
    "categoria": "",
    "descripcion": "Municipales de Chivilcoy participaron de una protesta en la Ruta 51 Municipales de Chivilcoy participaron de un corte en la Ruta 51 y reclamaron un piso salarial. La delegación encabezada por Mario Lara acompañó la protesta realizada en el cruce con la Ruta 205, cerca de Saladillo. Los gremios pidieron mejoras salariales y la convocatoria al Consejo del Empleo Municipal. El Sindicato de Trabajadores Municipales de Chivilcoy participó de una manifestación en la intersección de las rutas 51 y...",
@@ -4478,6 +4518,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-una-motociclista-fue-hospitalizada-tras-2",
    "volanta": "Chivilcoy · Accidente"
+  },
+  "web:acb2b41d-e34b-4d3c-8108-5d2ac036c236": {
+   "categoria": "",
+   "descripcion": "El Consejo Escolar de Chivilcoy celebró sus 150 años de historia En el marco del Día de los Consejos Escolares, el Consejo Escolar de Chivilcoy celebró el 150.º aniversario de su creación con un acto oficial encabezado por su presidenta, Sandra Martínez; el director provincial de Consejos Escolares, Alejandro Perrone; y el intendente municipal, Guillermo Britos. La institución nació en marzo de 1876 —determinándose su creación el 20 de marzo y celebrándose su primera reunión formal el 30 de...",
+   "generado": "2026-11-30T18:15:27.135Z",
+   "id": "web:acb2b41d-e34b-4d3c-8108-5d2ac036c236",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_7df705729a1a43f2b8a8e64a2fdc0b4f~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-el-consejo-escolar-de-chivilcoy-celebro-sus-150",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "El Consejo Escolar de Chivilcoy celebró sus 150 años de historia",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-educacion-el-consejo-escolar-de-chivilcoy-celebro-sus-150",
+   "volanta": "Chivilcoy · Educación"
   },
   "web:acddc0ea-365f-4fd8-a6ff-85ede5935e71": {
    "categoria": "",
@@ -7192,43 +7251,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00333.mp4",
    "viral": false
   },
-  "entrevistas:job00333|x": {
-   "actualizado": "2026-11-20T18:20:16.000Z",
-   "buffer_id": "6b0086066f199ec35b6b5318",
-   "clave": "entrevistas:job00333|x",
-   "creado": "2026-11-20T17:40:14.000Z",
-   "dueAt": "2026-11-20T17:42:30.000Z",
-   "enviado": "2026-11-20T17:42:38.134Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-20T17:40:14.000Z",
-   "id": "entrevistas:job00333",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2123834414157234491",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0.99,
-    "impressions": 101,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "",
-   "noticia": "titulo:antonelli-crece-fernando-multas-negro-trabajo",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Fernando Antonelli: Sin multas crece el trabajo en negro\n\nEl delegado regional del Ministerio de Trabajo en Chivilcoy, Fernando Antonelli, advirtió sobre el impacto del fin de las sanciones por empleo no registrado.\n\nhttps://youtu.be/m6aF4XTWtzg",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Fernando Antonelli: Sin multas crece el trabajo en negro",
-   "urgente": false,
-   "vence": "2026-11-20T19:40:14.000Z",
-   "video_bytes": 18367934,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00333.mp4",
-   "viral": false
-  },
   "entrevistas:job00334|tiktok": {
    "actualizado": "2026-11-20T22:40:38.000Z",
    "buffer_id": "6b00b4ef20a2d09a0aadab69",
@@ -9519,6 +9541,62 @@
    "vence": "2026-11-30T19:40:22.000Z",
    "video_bytes": 16229388,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00364.mp4",
+   "viral": false
+  },
+  "entrevistas:job00365|tiktok": {
+   "actualizado": "2026-11-30T18:20:15.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00365|tiktok",
+   "creado": "2026-11-30T18:20:15.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-11-30T18:20:15.000Z",
+   "id": "entrevistas:job00365",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Diego Vercelli: El público joven elige Pampero Chivilcoy\n\nDiego Vercelli, titular de Pampero en Chivilcoy y Chacabuco, detalló cómo las redes sociales acercaron la marca al público joven para regalos y uso urbano. Conocé más sobre el crecimiento de la franquicia.\n\nhttps://youtu.be/KUqrQXydHWE\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Diego Vercelli: El público joven elige Pampero Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-02T18:20:15.000Z",
+   "video_bytes": 14081352,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00365.mp4",
+   "viral": false
+  },
+  "entrevistas:job00365|x": {
+   "actualizado": "2026-11-30T18:20:31.000Z",
+   "buffer_id": "6b0dbe709cd074c7ff7d1a0d",
+   "clave": "entrevistas:job00365|x",
+   "creado": "2026-11-30T18:20:15.000Z",
+   "dueAt": "2026-11-30T18:22:43.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-11-30T18:20:15.000Z",
+   "id": "entrevistas:job00365",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:chivilcoy-diego-elige-joven-pampero-publico-vercelli",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Diego Vercelli: El público joven elige Pampero Chivilcoy\n\nDiego Vercelli, titular de Pampero en Chivilcoy y Chacabuco, detalló cómo las redes sociales acercaron la marca al público joven para regalos y uso urbano.\n\nhttps://youtu.be/KUqrQXydHWE",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Diego Vercelli: El público joven elige Pampero Chivilcoy",
+   "urgente": false,
+   "vence": "2026-11-30T20:20:15.000Z",
+   "video_bytes": 14081352,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00365.mp4",
    "viral": false
   },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
@@ -13053,6 +13131,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:5fcb6c3f-6141-41de-8dba-5433430e53e8|x": {
+   "actualizado": "2026-11-30T18:20:31.000Z",
+   "buffer_id": "",
+   "clave": "web:5fcb6c3f-6141-41de-8dba-5433430e53e8|x",
+   "creado": "2026-11-30T18:20:15.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-11-30T18:00:53.553Z",
+   "id": "web:5fcb6c3f-6141-41de-8dba-5433430e53e8",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-vencio-a-colon-y-la-final-se",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-racing-vencio-a-colon-y-la-final-se",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Racing venció a Colón y la final se define el martes\n\nEl ganador se impuso 89-77 y el tercer y definitorio partido se jugará en el Oscar y Alfredo Barca. Francisco Gonzales sumó 19 puntos y Denicio anotó 20 para su equipo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-vencio-a-colon-y-la-final-se",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Racing venció a Colón y la final se define el martes",
+   "urgente": false,
+   "vence": "2026-11-30T22:00:53.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:612c2070-4d65-458b-8dc5-e8ffb611d163|x": {
    "actualizado": "2026-11-28T15:00:19.000Z",
    "buffer_id": "",
@@ -14264,6 +14369,33 @@
    "titulo": "Chivilcoy: Una motociclista fue hospitalizada tras caer en la avenida El Grito de Alcorta",
    "urgente": false,
    "vence": "2026-11-22T01:16:11.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:acb2b41d-e34b-4d3c-8108-5d2ac036c236|x": {
+   "actualizado": "2026-11-30T18:20:31.000Z",
+   "buffer_id": "",
+   "clave": "web:acb2b41d-e34b-4d3c-8108-5d2ac036c236|x",
+   "creado": "2026-11-30T18:20:15.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-11-30T18:15:27.135Z",
+   "id": "web:acb2b41d-e34b-4d3c-8108-5d2ac036c236",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-el-consejo-escolar-de-chivilcoy-celebro-sus-150",
+   "noticia": "nota:chivilcoy-educacion-el-consejo-escolar-de-chivilcoy-celebro-sus-150",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "El Consejo Escolar de Chivilcoy celebró sus 150 años de historia\n\nPor el Día de los Consejos Escolares, la institución conmemoró su aniversario con un acto oficial encabezado por Sandra Martínez, Alejandro Perrone y Guillermo Britos.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-educacion-el-consejo-escolar-de-chivilcoy-celebro-sus-150",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "El Consejo Escolar de Chivilcoy celebró sus 150 años de historia",
+   "urgente": false,
+   "vence": "2026-11-30T22:15:27.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -16143,65 +16275,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:f1f5b74d-dab6-4cbf-b460-011968d98b30|x",
-   "cuando": "2026-11-24T09:20:32.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:370421fa-a7e4-4b47-b517-6386c3f56b35|x",
-   "cuando": "2026-11-24T09:20:34.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:64604e9f-8703-4ec5-996d-0046ce6f4991|x",
-   "cuando": "2026-11-24T09:20:37.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:ea0d58ec-3864-413c-8f0e-9afa61d9f57a|x",
-   "cuando": "2026-11-24T09:20:46.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:52e07397-06d1-46f3-be67-3d5ae940b537|x",
-   "cuando": "2026-11-24T09:20:46.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125154522137866293"
-  },
-  {
-   "buffer_id": "6b0556ef11153f46452b3837",
-   "clave": "web:418d89ff-d0d5-4393-a00a-aa5a186423df|x",
-   "cuando": "2026-11-24T09:20:47.000Z",
-   "dueAt": "2026-11-24T10:38:47.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b055b82e5a6d75c0307b769",
-   "clave": "web:9abd2e31-effb-412b-b22a-68d9f05f7765|x",
-   "cuando": "2026-11-24T09:40:18.000Z",
-   "dueAt": "2026-11-24T10:53:51.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b055b82b4eef65a7ba5970f",
-   "clave": "web:ea0d58ec-3864-413c-8f0e-9afa61d9f57a|x",
-   "cuando": "2026-11-24T09:40:18.000Z",
-   "dueAt": "2026-11-24T11:08:16.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "web:370421fa-a7e4-4b47-b517-6386c3f56b35|x",
    "cuando": "2026-11-24T10:00:20.000Z",
@@ -20304,6 +20377,62 @@
    "cuando": "2026-11-30T18:00:26.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2127458288010666174"
+  },
+  {
+   "clave": "entrevistas:job00365",
+   "cuando": "2026-11-30T18:20:16.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00365|x",
+   "cuando": "2026-11-30T18:20:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00365|tiktok",
+   "cuando": "2026-11-30T18:20:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "web:acb2b41d-e34b-4d3c-8108-5d2ac036c236|x",
+   "cuando": "2026-11-30T18:20:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:5fcb6c3f-6141-41de-8dba-5433430e53e8|x",
+   "cuando": "2026-11-30T18:20:31.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:acb2b41d-e34b-4d3c-8108-5d2ac036c236|x",
+   "cuando": "2026-11-30T18:20:31.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:5fcb6c3f-6141-41de-8dba-5433430e53e8|x",
+   "cuando": "2026-11-30T18:20:31.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "buffer_id": "6b0dbe709cd074c7ff7d1a0d",
+   "clave": "entrevistas:job00365|x",
+   "cuando": "2026-11-30T18:20:32.000Z",
+   "dueAt": "2026-11-30T18:22:43.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20512,6 +20641,7 @@
   "entrevistas:job00362": "2026-11-27T19:00:18.000Z",
   "entrevistas:job00363": "2026-11-30T16:40:15.000Z",
   "entrevistas:job00364": "2026-11-30T17:40:22.000Z",
+  "entrevistas:job00365": "2026-11-30T18:20:15.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
@@ -20852,6 +20982,7 @@
   "web:5da64ba1-ff4b-482f-b881-4a873f748575": "2026-11-17T10:03:18.000Z",
   "web:5de0a567-504a-4513-8e76-0f10b16b1c52": "2026-11-09T10:20:14.000Z",
   "web:5ebf1b07-aee9-4e1a-b860-841adf1527aa": "2026-11-17T10:03:18.000Z",
+  "web:5fcb6c3f-6141-41de-8dba-5433430e53e8": "2026-11-30T18:20:15.000Z",
   "web:60168ccc-c626-4cdc-b170-c86efab84f3d": "2026-11-16T09:00:18.000Z",
   "web:612c2070-4d65-458b-8dc5-e8ffb611d163": "2026-11-28T15:00:17.000Z",
   "web:616edca2-10fd-421a-b351-8a958b1e4519": "2026-11-06T18:00:18.000Z",
@@ -20992,6 +21123,7 @@
   "web:aa54283b-118c-4bae-8790-73ed73c0006c": "2026-11-08T20:40:12.000Z",
   "web:aa699acf-5076-4312-a4f2-93b7679d840a": "2026-11-21T21:20:14.000Z",
   "web:aa775535-c5f2-4a64-95ca-135757291376": "2026-11-10T10:02:42.000Z",
+  "web:acb2b41d-e34b-4d3c-8108-5d2ac036c236": "2026-11-30T18:20:15.000Z",
   "web:acddc0ea-365f-4fd8-a6ff-85ede5935e71": "2026-11-27T09:04:17.000Z",
   "web:ad51dbec-66aa-42b6-9fcd-3649b1bf9d7f": "2026-11-11T10:02:35.000Z",
   "web:ad5ed864-9037-483d-bd0f-01d34b36d8ce": "2026-11-30T09:07:10.000Z",
