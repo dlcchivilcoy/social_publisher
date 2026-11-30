@@ -1,13 +1,13 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 17:40 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 18:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 4 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 4 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
 | Notas web | X | 15 | 10 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,22 +27,12 @@ Actualizado: 30/11/2026 17:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
-- TikTok · Reels del bot · Le robaron todas las herramientas de trabajo a un joven barbero — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Javier Viscardi: Parkinson, emociones y dopamina en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Diego Vercelli: El público joven elige Pampero Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Sebastián Grandinetti: ¿Pollo al verdeo en la pizza? — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Enrique Alberione: pérdidas de hasta el 80% por roya — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T17:00 enviado entrevistas:job00363|x 
-- 2026-11-30T17:40 entrevista_aprobada entrevistas:job00364 
-- 2026-11-30T17:40 recibido entrevistas:job00364|x 
-- 2026-11-30T17:40 recibido entrevistas:job00364|tiktok 
-- 2026-11-30T17:40 programado entrevistas:job00364|x 
 - 2026-11-30T18:00 enviado entrevistas:job00364|x 
 - 2026-11-30T18:20 entrevista_aprobada entrevistas:job00365 
 - 2026-11-30T18:20 recibido entrevistas:job00365|x 
@@ -63,3 +53,8 @@ Actualizado: 30/11/2026 17:40 (hora AR) · ACTIVO
 - 2026-11-30T19:00 enviado entrevistas:job00365|x 
 - 2026-11-30T19:00 programado entrevistas:job00366|x 
 - 2026-11-30T20:20 enviado entrevistas:job00366|x 
+- 2026-11-30T21:00 programado entrevistas:job00366|tiktok 
+- 2026-11-30T21:00 programado bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok 
+- 2026-11-30T21:00 programado entrevistas:job00365|tiktok 
+- 2026-11-30T21:00 programado entrevistas:job00364|tiktok 
+- 2026-11-30T21:00 programado entrevistas:job00363|tiktok 
