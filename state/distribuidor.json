@@ -1388,6 +1388,32 @@
    "volanta": "Choque en Nueve de Julio",
    "youtube_url": "https://youtube.com/shorts/zKzY67oHZaQ"
   },
+  "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin": {
+   "categoria": "robo",
+   "descripcion": "Cayó un sospechoso de 53 años tras un allanamiento en el barrio San Juan. La policía secuestró el acoplado de cuatro toneladas y la camioneta empleada en el hecho. El rodado volvió a manos de su dueño.",
+   "distancia_km": 91.2,
+   "duracion_seg": 63.3,
+   "generado": "2026-11-30T03:16:47.000Z",
+   "id": "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin",
+   "localidad": "Junín",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-cayo-un-sospechoso-por-el-hurto-de-un-acoplado-en-el-8ba7dc",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "La policía detuvo a un sospechoso de 53 años luego de un operativo en el barrio San Juan.\n\nLos investigadores secuestraron el acoplado de cuatro toneladas y una camioneta Nissan Frontier.\n\nEl rodado había sido robado en la zona del Parque Industrial y ya fue devuelto a su dueño.\n\n📲 Más noticias de Junín en www.diariolacampaña.com.ar\n\n#Junin #Policiales #Seguridad #BuenosAires",
+   "tipo": "video",
+   "titulo": "Aprehendieron a un hombre de 53 años por el robo de un acoplado en Junín",
+   "urgente": false,
+   "video_bytes": 2875890,
+   "video_mb": 2.7,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_10_junin_aprehendieron-a-un-hombre-de-5.mp4",
+   "volanta": "Junín",
+   "youtube_url": "https://youtube.com/shorts/CII_Kgi-TTU"
+  },
   "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto": {
    "categoria": "narcotrafico",
    "descripcion": "Un adolescente de 16 años fue aprehendido en Junín tras ser sorprendido con marihuana durante un operativo de prevención en el barrio Foetra. En el mismo procedimiento secuestraron una moto a un joven de 18 años.",
@@ -1933,6 +1959,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-22_0134_10_chacabuco_usurpando-la-identidad-del-sob.mp4",
    "volanta": "Intento de estafa en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/U74v0Vn3MfM"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Durante la madrugada se registraron dos accidentes viales con motocicletas en distintos puntos de Chacabuco. Hubo al menos un herido que debió ser hospitalizado.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-11-30T03:02:48.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-dos-choques-de-motos-y-un-hombre-hospitalizado-en-la-fe061a",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 5,
+   "radio_ok": true,
+   "texto_tiktok": "La madrugada de este jueves estuvo marcada por la siniestralidad vial en la ciudad de Chacabuco.\n\nCerca de las 3.00 ocurrió el primer choque entre motocicletas a la altura del cruce con la calle Juan XXIII, con al menos un herido.\n\nMás tarde, a las 6.30, se reportó la caída de otro rodado similar en el sector del cruce con Elguea - Román, sobre la Variante Chacabuco.\n\nEl conductor herido en este último episodio fue trasladado en ambulancia hacia el Hospital Municipal para su atención médica.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Dos choques y una caída de moto en la madrugada de Chacabuco",
+   "urgente": false,
+   "video_bytes": 86195,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_09_chacabuco_dos-choques-y-una-ca-da-de-mot.mp4",
+   "volanta": "Choques de motos en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/MB75g_G4shc"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/11/mas-datos-de-un-accidente-ocurrido-en.html": {
    "categoria": "otro_policial",
@@ -2505,6 +2557,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-24_0132_09_9-de-julio_un-auto-se-prendi-fuego-en-la-.mp4",
    "volanta": "Incendio en la Ruta 5",
    "youtube_url": "https://youtube.com/shorts/vH_ofaebd-s"
+  },
+  "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/": {
+   "categoria": "incendio",
+   "descripcion": "Una mujer provocó un principio de incendio en su casa de la calle Alem al 700 tras dormirse con un cigarrillo en la mano. Los bomberos controlaron el fuego y una ambulancia del SAME atendió a la propietaria.",
+   "distancia_km": 49.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-11-30T02:46:06.000Z",
+   "id": "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/",
+   "localidad": "Bragado",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-se-durmio-con-un-cigarrillo-encendido-y-se-incendio-un-0e1401",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un domicilio de la calle Alem al 700 fue escenario de un incendio durante la madrugada de este domingo.\n\nLa propietaria admitió ante las autoridades que el fuego se inició porque se durmió con un cigarrillo encendido en la mano.\n\nUna dotación de Bomberos Voluntarios trabajó rápidamente en el lugar para controlar las llamas.\n\nPersonal médico del SAME acudió al sitio para revisar a la moradora.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #Incendio #BomberosVoluntarios #Siniestro #BuenosAires",
+   "tipo": "video",
+   "titulo": "Bragado: se quedó dormida fumando y se prendió fuego su colchón",
+   "urgente": false,
+   "video_bytes": 112258,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_08_9-de-julio_bragado-se-qued-dormida-fumand.mp4",
+   "volanta": "Incendio en Bragado",
+   "youtube_url": ""
   },
   "policiales:https://www.roqueperezhoy.com.ar/noticias/2026/11/24/252-operativos-en-roque-prez-recuperaron-motos-robadas-y-aprehendieron-a-dos-personas": {
    "categoria": "robo",
@@ -9835,15 +9913,42 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-27_0132_01_junin_nueve-de-julio-automovilista-d.mp4",
    "viral": true
   },
+  "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin|x": {
+   "actualizado": "2026-11-30T09:00:24.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin|x",
+   "creado": "2026-11-30T09:00:17.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-11-30T03:16:47.000Z",
+   "id": "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-cayo-un-sospechoso-por-el-hurto-de-un-acoplado-en-el-8ba7dc",
+   "noticia": "nota:junin-cayo-un-sospechoso-por-el-hurto-de-un-acoplado-en-el-8ba7dc",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Aprehendieron a un hombre de 53 años por el robo de un acoplado en Junín\n\nLa policía secuestró el vehículo robado y la camioneta usada en el hecho tras un allanamiento en el barrio San Juan. El rodado volvió a manos de su dueño.\n\nhttps://www.diariolacampaña.com.ar/n/junin-cayo-un-sospechoso-por-el-hurto-de-un-acoplado-en-el-8ba7dc",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Aprehendieron a un hombre de 53 años por el robo de un acoplado en Junín",
+   "urgente": false,
+   "vence": "2026-11-30T05:16:47.000Z",
+   "video_bytes": 2875890,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_10_junin_aprehendieron-a-un-hombre-de-5.mp4",
+   "viral": false
+  },
   "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto|x": {
-   "actualizado": "2026-11-30T02:20:12.000Z",
+   "actualizado": "2026-11-30T09:00:24.000Z",
    "buffer_id": "",
    "clave": "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto|x",
    "creado": "2026-11-30T02:20:12.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-11-30T02:16:13.000Z",
    "id": "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto",
    "intentos": 0,
@@ -10214,14 +10319,14 @@
    "viral": false
   },
   "policiales:https://www.bragadoinforma.com.ar/nota/31250/tercer-auto-incendiado-durante-el-fin-de-semana.html|x": {
-   "actualizado": "2026-11-30T02:40:15.000Z",
+   "actualizado": "2026-11-30T09:00:24.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31250/tercer-auto-incendiado-durante-el-fin-de-semana.html|x",
    "creado": "2026-11-30T02:40:15.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-11-30T02:31:46.000Z",
    "id": "policiales:https://www.bragadoinforma.com.ar/nota/31250/tercer-auto-incendiado-durante-el-fin-de-semana.html",
    "intentos": 0,
@@ -10440,6 +10545,33 @@
    "vence": "2026-11-22T05:18:05.000Z",
    "video_bytes": 77373,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-22_0134_10_chacabuco_usurpando-la-identidad-del-sob.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html|x": {
+   "actualizado": "2026-11-30T09:00:24.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html|x",
+   "creado": "2026-11-30T09:00:17.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-11-30T03:02:48.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-dos-choques-de-motos-y-un-hombre-hospitalizado-en-la-fe061a",
+   "noticia": "nota:chacabuco-dos-choques-de-motos-y-un-hombre-hospitalizado-en-la-fe061a",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 5,
+   "texto": "Dos choques y una caída de moto en la madrugada de Chacabuco\n\nDurante la madrugada se registraron dos accidentes viales con motocicletas en distintos puntos de Chacabuco. Hubo al menos un herido que debió ser hospitalizado.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-dos-choques-de-motos-y-un-hombre-hospitalizado-en-la-fe061a",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Dos choques y una caída de moto en la madrugada de Chacabuco",
+   "urgente": false,
+   "vence": "2026-11-30T05:02:48.000Z",
+   "video_bytes": 86195,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_09_chacabuco_dos-choques-y-una-ca-da-de-mot.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/11/mas-datos-de-un-accidente-ocurrido-en.html|x": {
@@ -10782,14 +10914,14 @@
    "viral": false
   },
   "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un|x": {
-   "actualizado": "2026-11-30T02:20:12.000Z",
+   "actualizado": "2026-11-30T09:00:24.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un|x",
    "creado": "2026-11-30T02:20:12.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-11-30T02:01:01.000Z",
    "id": "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un",
    "intentos": 0,
@@ -11053,6 +11185,33 @@
    "vence": "2026-11-24T05:18:00.000Z",
    "video_bytes": 72825,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-24_0132_09_9-de-julio_un-auto-se-prendi-fuego-en-la-.mp4",
+   "viral": false
+  },
+  "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/|x": {
+   "actualizado": "2026-11-30T09:00:24.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/|x",
+   "creado": "2026-11-30T09:00:17.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-11-30T02:46:06.000Z",
+   "id": "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-se-durmio-con-un-cigarrillo-encendido-y-se-incendio-un-0e1401",
+   "noticia": "nota:bragado-se-durmio-con-un-cigarrillo-encendido-y-se-incendio-un-0e1401",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Bragado: se quedó dormida fumando y se prendió fuego su colchón\n\ndormida fumando y se prendió fuego su colchón\".\n\nhttps://www.diariolacampaña.com.ar/n/bragado-se-durmio-con-un-cigarrillo-encendido-y-se-incendio-un-0e1401",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Bragado: se quedó dormida fumando y se prendió fuego su colchón",
+   "urgente": false,
+   "vence": "2026-11-30T04:46:06.000Z",
+   "video_bytes": 112258,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_08_9-de-julio_bragado-se-qued-dormida-fumand.mp4",
    "viral": false
   },
   "policiales:https://www.roqueperezhoy.com.ar/noticias/2026/11/24/252-operativos-en-roque-prez-recuperaron-motos-robadas-y-aprehendieron-a-dos-personas|x": {
@@ -16463,68 +16622,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00339|x",
-   "cuando": "2026-11-23T18:00:27.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00339|tiktok",
-   "cuando": "2026-11-23T18:00:27.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b047f3c76f8581f138b9150",
-   "clave": "entrevistas:job00339|x",
-   "cuando": "2026-11-23T18:00:28.000Z",
-   "dueAt": "2026-11-23T18:02:31.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00340",
-   "cuando": "2026-11-23T18:40:20.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00340|x",
-   "cuando": "2026-11-23T18:40:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00340|tiktok",
-   "cuando": "2026-11-23T18:40:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00339|x",
-   "cuando": "2026-11-23T18:40:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2124928123745526160"
-  },
-  {
-   "buffer_id": "6b0488980191a6ffcb858869",
-   "clave": "entrevistas:job00340|x",
-   "cuando": "2026-11-23T18:40:24.000Z",
-   "dueAt": "2026-11-23T18:42:00.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00341",
-   "cuando": "2026-11-23T19:20:15.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00341|x",
    "cuando": "2026-11-23T19:20:15.000Z",
    "estado": "pendiente",
@@ -20632,6 +20729,66 @@
    "cuando": "2026-11-30T02:40:23.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2127226820223217919"
+  },
+  {
+   "clave": "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/|x",
+   "cuando": "2026-11-30T09:00:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html|x",
+   "cuando": "2026-11-30T09:00:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin|x",
+   "cuando": "2026-11-30T09:00:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto|x",
+   "cuando": "2026-11-30T09:00:24.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31250/tercer-auto-incendiado-durante-el-fin-de-semana.html|x",
+   "cuando": "2026-11-30T09:00:24.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un|x",
+   "cuando": "2026-11-30T09:00:24.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/|x",
+   "cuando": "2026-11-30T09:00:24.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html|x",
+   "cuando": "2026-11-30T09:00:24.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin|x",
+   "cuando": "2026-11-30T09:00:24.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
   }
  ],
  "tandas": {
@@ -20694,7 +20851,6 @@
   "bot:corresponsal_2026-11-17_matias-zucchi_mwkzuzdfbu4w": "2026-11-18T00:00:18.000Z",
   "bot:corresponsal_2026-11-21_matias-zucchi_mwqc3v64udx0": "2026-11-21T12:00:17.000Z",
   "bot:corresponsal_2026-11-29_matias-zucchi_mx1w8z8360o0": "2026-11-29T21:00:19.000Z",
-  "bot:video_matias-zucchi_mvvsxaoqghzp_01.mp4": "2026-10-31T09:00:16.000Z",
   "bot:video_matias-zucchi_mvwm7s2vy1m8_01.mp4": "2026-10-31T16:40:18.000Z",
   "bot:video_matias-zucchi_mvwuu4pyr3xh_01.mp4": "2026-10-31T20:40:14.000Z",
   "bot:video_matias-zucchi_mvwv5r5js633_01.mp4": "2026-10-31T21:40:15.000Z",
@@ -20869,6 +21025,7 @@
   "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin": "2026-11-26T02:20:23.000Z",
   "policiales:https://junin24.com/noticias/chivilcoy-un-joven-de-22-anos-murio-tras-un-choque-entre-dos-motocicletas": "2026-11-15T23:20:14.000Z",
   "policiales:https://junin24.com/noticias/violento-choque-entre-un-camion-y-un-automovil-en-la-ruta-5-dejo-el-saldo-de-una-victima-fatal": "2026-11-27T02:20:16.000Z",
+  "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin": "2026-11-30T09:00:17.000Z",
   "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto": "2026-11-30T02:20:12.000Z",
   "policiales:https://junin24.com/policiales/esclarecen-un-hurto-tras-un-allanamiento-en-el-barrio-la-celeste-y-atrapan-a-un-sujeto-que-intento-entrar-a-una-casa-con-destornilladores": "2026-11-14T22:40:13.000Z",
   "policiales:https://junin24.com/policiales/esclarecieron-el-robo-de-una-bicicleta-en-el-diario-democracia-y-aprehendieron-a-un-sujeto-por-violencia-de-genero": "2026-11-03T00:40:17.000Z",
@@ -20935,6 +21092,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/le-robaron-temprano-en-chacabuco.html": "2026-11-21T09:00:22.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/le-robaron-y-algo-mas-en-un-barrio-de.html": "2026-11-07T22:40:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/llamativo-intento-de-suplantacion-de.html": "2026-11-22T09:00:16.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html": "2026-11-30T09:00:17.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/mas-datos-de-un-accidente-ocurrido-en.html": "2026-11-26T02:40:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/noche07112026.html": "2026-11-07T23:40:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/noche21112026.html": "2026-11-23T09:00:30.000Z",
@@ -20990,6 +21148,7 @@
   "policiales:https://www.latrochadigital.com.ar/2026/11/20/felipe-fort-protagonizo-un-accidente-en-la-ruta-5/": "2026-11-21T09:00:22.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/22/insolito-robaron-la-moto-del-globo-de-la-muerte-de-un-circo/": "2026-11-23T09:00:30.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/23/incendio-de-un-automovil-en-la-ruta-5-a-la-altura-de-9-de-julio/": "2026-11-24T09:00:22.000Z",
+  "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/": "2026-11-30T09:00:17.000Z",
   "policiales:https://www.roqueperezhoy.com.ar/noticias/2026/11/24/252-operativos-en-roque-prez-recuperaron-motos-robadas-y-aprehendieron-a-dos-personas": "2026-11-25T02:20:14.000Z",
   "web:00e5dd74-44ac-4950-93b6-b45c439734be": "2026-11-02T10:03:22.000Z",
   "web:00fdccfd-78ef-4101-badf-d0dc1e19b3a0": "2026-11-11T10:02:35.000Z",
@@ -21133,7 +21292,6 @@
   "web:49037013-a165-485b-983d-91a1691d32f9": "2026-11-13T10:02:41.000Z",
   "web:49e62895-3650-40a4-96b0-255e389c9fe6": "2026-11-19T09:05:46.000Z",
   "web:4a4fb364-85cb-463d-9fb5-721f301a1a4d": "2026-11-05T10:02:30.000Z",
-  "web:4aed41f5-eff4-40c9-88aa-99df16b5b94b": "2026-10-31T09:00:16.000Z",
   "web:4b0f4902-985a-4fed-8824-779dfe151dbb": "2026-11-13T10:02:41.000Z",
   "web:4b476f07-db25-4822-9855-43803cb938df": "2026-11-11T15:40:16.000Z",
   "web:4b894c99-4b3e-4cec-9703-086eaee6d5d4": "2026-11-17T00:40:17.000Z",
