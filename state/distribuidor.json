@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-01T11:40:15.000Z"
+   "visto": "2026-12-01T12:40:16.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 17
+    "sent": 14
    },
    "pausado": false,
-   "visto": "2026-12-01T11:40:15.000Z"
+   "visto": "2026-12-01T12:40:16.000Z"
   }
  },
  "contenidos": {
@@ -13078,19 +13078,20 @@
    "viral": false
   },
   "web:65dc5971-2872-4586-a497-7768525735bc|x": {
-   "actualizado": "2026-12-01T10:20:20.000Z",
+   "actualizado": "2026-12-01T12:40:16.000Z",
    "buffer_id": "6b0e9f6560becb60f747913c",
    "clave": "web:65dc5971-2872-4586-a497-7768525735bc|x",
    "creado": "2026-12-01T09:09:13.000Z",
    "dueAt": "2026-12-01T11:43:51.000Z",
+   "enviado": "2026-12-01T11:44:02.571Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-01T09:02:41.293Z",
    "id": "web:65dc5971-2872-4586-a497-7768525735bc",
    "ig_hora": "2026-12-01T11:43:58.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127730437267116074",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-el-olimpo-se-quedo-con-la-super-final-y",
    "noticia": "nota:futbol-amateur-chivilcoy-el-olimpo-se-quedo-con-la-super-final-y",
    "origen": "web",
@@ -16222,14 +16223,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_matias-zucchi_mwva3xndaqua_01.mp4|x",
-   "cuando": "2026-11-25T00:00:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
   {
    "clave": "bot:video_matias-zucchi_mwva3xndaqua_01.mp4|tiktok",
    "cuando": "2026-11-25T00:00:24.000Z",
@@ -20399,6 +20392,12 @@
    "cuando": "2026-12-01T11:40:15.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2127722818313855451"
+  },
+  {
+   "clave": "web:65dc5971-2872-4586-a497-7768525735bc|x",
+   "cuando": "2026-12-01T12:40:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127730437267116074"
   }
  ],
  "tandas": {
@@ -20436,7 +20435,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-01",
- "ultima_sync": "2026-12-01T11:40:15.000Z",
+ "ultima_sync": "2026-12-01T12:40:16.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
