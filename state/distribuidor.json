@@ -17,7 +17,7 @@
     "sent": 6
    },
    "pausado": false,
-   "visto": "2026-11-30T23:00:21.000Z"
+   "visto": "2026-12-01T02:40:29.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 16
    },
    "pausado": false,
-   "visto": "2026-11-30T23:00:21.000Z"
+   "visto": "2026-12-01T02:40:29.000Z"
   }
  },
  "contenidos": {
@@ -1522,6 +1522,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-29_0132_01_lobos_voraz-incendio-afect-a-varios-.mp4",
    "volanta": "Incendio en Galería Spinosa",
    "youtube_url": "https://youtube.com/shorts/C165fMKOWAg"
+  },
+  "policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-con-operativos-policiales-en-lobos-secuestraron-10-motos-dos-policias-resultaron-heridos-y-hubo-dos-aprehendidos/": {
+   "categoria": "operativo_policial",
+   "descripcion": "Durante el fin de semana, la fuerza policial llevó a cabo diversos procedimientos que derivaron en la retención de diez motocicletas, dos agentes con heridas leves y dos aprehensiones por delitos y resistencia.",
+   "distancia_km": 89.8,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-01T02:30:55.000Z",
+   "id": "policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-con-operativos-policiales-en-lobos-secuestraron-10-motos-dos-policias-resultaron-heridos-y-hubo-dos-aprehendidos/",
+   "localidad": "Lobos",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/lobos-secuestraron-diez-motos-hirieron-a-dos-policias-y-hubo-a09bd4",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Los operativos policiales realizados durante el fin de semana en Lobos culminaron con diez motovehículos retenidos y dos efectivos de la fuerza con lesiones leves.\n\nUno de los hechos ocurrió tras un conflicto vecinal en la calle Pedro Goyena, donde demoraron a un joven de 24 años por daños a un móvil.\n\nEn otro procedimiento sobre la intersección de Alvear y Balcarce, interceptaron un rodado en el que viajaban un hombre de 42 años y una joven de 19.\n\nLos uniformados incautaron estupefacientes, dinero en efectivo, dólares, cuatro celulares, papeles de vehículos y dos cartuchos calibre 22.\n\nAdemás, se descubrió que el conductor presentaba una captura activa vigente en su contra.\n\nLas actuaciones quedaron a cargo de la UFIJ N° 2 de Saladillo.\n\n📲 Más noticias de Lobos en www.diariolacampaña.com.ar\n\n#Lobos #OperativoPolicial #Seguridad #BuenosAires",
+   "tipo": "video",
+   "titulo": "Lobos: dos policías heridos, diez motos secuestradas y dos aprehendidos",
+   "urgente": false,
+   "video_bytes": 119216,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-01_0133_04_lobos_lobos-dos-polic-as-heridos-die.mp4",
+   "volanta": "Operativo policial en Lobos",
+   "youtube_url": "https://youtube.com/shorts/MKiqG1cOePU"
   },
   "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/": {
    "categoria": "otro_policial",
@@ -9755,6 +9781,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-29_0132_01_lobos_voraz-incendio-afect-a-varios-.mp4",
    "viral": false
   },
+  "policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-con-operativos-policiales-en-lobos-secuestraron-10-motos-dos-policias-resultaron-heridos-y-hubo-dos-aprehendidos/|x": {
+   "actualizado": "2026-12-01T02:40:22.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-con-operativos-policiales-en-lobos-secuestraron-10-motos-dos-policias-resultaron-heridos-y-hubo-dos-aprehendidos/|x",
+   "creado": "2026-12-01T02:40:22.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-01T02:30:55.000Z",
+   "id": "policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-con-operativos-policiales-en-lobos-secuestraron-10-motos-dos-policias-resultaron-heridos-y-hubo-dos-aprehendidos/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/lobos-secuestraron-diez-motos-hirieron-a-dos-policias-y-hubo-a09bd4",
+   "noticia": "nota:lobos-secuestraron-diez-motos-hirieron-a-dos-policias-y-hubo-a09bd4",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Lobos: dos policías heridos, diez motos secuestradas y dos aprehendidos\n\nLa fuerza policial realizó procedimientos durante el fin de semana. Hubo retención de motos, dos agentes con heridas leves y aprehensiones por delitos y resistencia.\n\nhttps://www.diariolacampaña.com.ar/n/lobos-secuestraron-diez-motos-hirieron-a-dos-policias-y-hubo-a09bd4",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Lobos: dos policías heridos, diez motos secuestradas y dos aprehendidos",
+   "urgente": false,
+   "vence": "2026-12-01T04:30:55.000Z",
+   "video_bytes": 119216,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-01_0133_04_lobos_lobos-dos-polic-as-heridos-die.mp4",
+   "viral": false
+  },
   "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/|x": {
    "actualizado": "2026-12-01T02:20:16.000Z",
    "buffer_id": "",
@@ -10555,18 +10609,19 @@
    "viral": false
   },
   "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h|x": {
-   "actualizado": "2026-12-01T02:20:25.000Z",
+   "actualizado": "2026-12-01T02:40:29.000Z",
    "buffer_id": "6b0e2eea96b3c445a8b189d0",
    "clave": "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h|x",
    "creado": "2026-12-01T02:20:16.000Z",
    "dueAt": "2026-12-01T02:23:39.000Z",
+   "enviado": "2026-12-01T02:23:48.262Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-01T02:01:43.000Z",
    "id": "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127589449215197290",
    "nota_url": "https://www.diariolacampaña.com.ar/n/junin-detuvieron-a-dos-acusados-de-intento-de-homicidio-tras-267966",
    "noticia": "nota:junin-detuvieron-a-dos-acusados-de-intento-de-homicidio-tras-267966",
    "origen": "policiales",
@@ -15900,19 +15955,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00342",
-   "cuando": "2026-11-24T17:00:26.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00342|x",
-   "cuando": "2026-11-24T17:00:36.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00342|tiktok",
    "cuando": "2026-11-24T17:00:36.000Z",
    "estado": "pendiente",
@@ -20067,6 +20109,20 @@
    "cuando": "2026-12-01T02:20:26.000Z",
    "dueAt": "2026-12-01T02:23:39.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-con-operativos-policiales-en-lobos-secuestraron-10-motos-dos-policias-resultaron-heridos-y-hubo-dos-aprehendidos/|x",
+   "cuando": "2026-12-01T02:40:29.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h|x",
+   "cuando": "2026-12-01T02:40:29.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127589449215197290"
   }
  ],
  "tandas": {
@@ -20104,7 +20160,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-01",
- "ultima_sync": "2026-11-30T23:00:21.000Z",
+ "ultima_sync": "2026-12-01T02:40:29.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -20311,6 +20367,7 @@
   "policiales:https://lobos24.com.ar/2026/11/24/informacion-de-prensa-cinco-procedimientos-policiales-en-lobos-demorados-por-robos-violacion-de-domicilio-y-desobediencia/": "2026-11-25T09:00:19.000Z",
   "policiales:https://lobos24.com.ar/2026/11/27/tres-sujetos-del-conurbano-aprehendidos-en-lobos-las-investigan-por-el-robo-de-ruedas-de-auxilio/": "2026-11-28T02:40:14.000Z",
   "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/": "2026-11-29T02:20:12.000Z",
+  "policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-con-operativos-policiales-en-lobos-secuestraron-10-motos-dos-policias-resultaron-heridos-y-hubo-dos-aprehendidos/": "2026-12-01T02:40:22.000Z",
   "policiales:https://noticiasgilenses.com.ar/el-conductor-de-la-moto-que-atropello-al-vecino-limonta-quedo-detenido/": "2026-11-17T22:20:13.000Z",
   "policiales:https://noticiasgilenses.com.ar/la-justicia-excarcelo-al-motoclista-que-le-quito-la-vida-a-jorge-limonta/": "2026-11-20T02:40:15.000Z",
   "policiales:https://noticiasgilenses.com.ar/otra-muerte-que-desnuda-un-problema-al-que-las-autoridades-no-le-encuentran-solucion/": "2026-11-17T00:20:16.000Z",
