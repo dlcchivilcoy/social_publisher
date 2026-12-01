@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 01/12/2026 18:00 (hora AR) · ACTIVO
+Actualizado: 01/12/2026 18:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-01)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 4 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 5 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 1 | 4 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -13,8 +13,8 @@ Actualizado: 01/12/2026 18:00 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 13 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 14 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 1 enviadas + 4 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 29 con métricas · mediana vistas/impresiones 42 · likes 0
@@ -33,8 +33,6 @@ Actualizado: 01/12/2026 18:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-01T17:40 enviado entrevistas:job00367|x 
-- 2026-12-01T18:00 entrevista_aprobada entrevistas:job00368 
 - 2026-12-01T18:00 recibido entrevistas:job00368|x 
 - 2026-12-01T18:00 recibido entrevistas:job00368|tiktok 
 - 2026-12-01T18:00 programado entrevistas:job00368|x 
@@ -58,3 +56,5 @@ Actualizado: 01/12/2026 18:00 (hora AR) · ACTIVO
 - 2026-12-01T21:00 programado entrevistas:job00369|tiktok 
 - 2026-12-01T21:00 programado entrevistas:job00368|tiktok 
 - 2026-12-01T21:00 programado entrevistas:job00367|tiktok 
+- 2026-12-01T21:20 enviado entrevistas:job00371|tiktok 
+- 2026-12-01T21:20 enviado entrevistas:job00371|x 

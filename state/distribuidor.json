@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 25,
-    "scheduled": 0,
-    "sent": 0
+    "scheduled": 4,
+    "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-01T20:00:30.000Z"
+   "visto": "2026-12-01T21:20:19.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 13
+    "sent": 14
    },
    "pausado": false,
-   "visto": "2026-12-01T20:00:30.000Z"
+   "visto": "2026-12-01T21:20:19.000Z"
   }
  },
  "contenidos": {
@@ -4577,25 +4577,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-torneo-clausura-las-repercusiones-de-los-octavos-y-un-cuadro",
    "volanta": "Fútbol"
-  },
-  "web:aa699acf-5076-4312-a4f2-93b7679d840a": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Una motociclista fue hospitalizada tras caer en la avenida El Grito de Alcorta Una motociclista debió recibir atención hospitalaria luego de sufrir una caída este sábado 21 de noviembre, alrededor del mediodía, sobre la avenida El Grito de Alcorta, en Chivilcoy. La conductora, identificada como Agustina Lorenzetti, circulaba desde la avenida 22 de Octubre hacia la avenida Mitre cuando, por circunstancias que aún no fueron determinadas, cayó sobre la calzada. Personal del SAME le...",
-   "generado": "2026-11-21T21:16:11.442Z",
-   "id": "web:aa699acf-5076-4312-a4f2-93b7679d840a",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_fec6568e244e434391d47f7fc218d5a9~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-motociclista-fue-hospitalizada-tras-2",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Una motociclista fue hospitalizada tras caer en la avenida El Grito de Alcorta",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-una-motociclista-fue-hospitalizada-tras-2",
-   "volanta": "Chivilcoy · Accidente"
   },
   "web:acb2b41d-e34b-4d3c-8108-5d2ac036c236": {
    "categoria": "",
@@ -9715,19 +9696,20 @@
    "viral": false
   },
   "entrevistas:job00371|tiktok": {
-   "actualizado": "2026-12-01T21:00:18.000Z",
+   "actualizado": "2026-12-01T21:20:19.000Z",
    "buffer_id": "6b0f35690a0698b02eaee856",
    "categoria": "",
    "clave": "entrevistas:job00371|tiktok",
    "creado": "2026-12-01T20:00:19.000Z",
    "dueAt": "2026-12-01T21:03:04.000Z",
+   "enviado": "2026-12-01T21:05:37.031Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-01T20:00:19.000Z",
    "id": "entrevistas:job00371",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7714444253279161601",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9743,18 +9725,19 @@
    "viral": false
   },
   "entrevistas:job00371|x": {
-   "actualizado": "2026-12-01T20:00:31.000Z",
+   "actualizado": "2026-12-01T21:20:19.000Z",
    "buffer_id": "6b0f2762a4c434a2f00d55a4",
    "clave": "entrevistas:job00371|x",
    "creado": "2026-12-01T20:00:19.000Z",
    "dueAt": "2026-12-01T20:02:20.000Z",
+   "enviado": "2026-12-01T20:04:46.581Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-01T20:00:19.000Z",
    "id": "entrevistas:job00371",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127856451506860293",
    "nota_url": "",
    "noticia": "titulo:cardoso-clave-guardar-humedad-leandro-silobolsa-trigo",
    "origen": "entrevistas",
@@ -14653,33 +14636,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:aa699acf-5076-4312-a4f2-93b7679d840a|x": {
-   "actualizado": "2026-11-21T21:20:16.000Z",
-   "buffer_id": "",
-   "clave": "web:aa699acf-5076-4312-a4f2-93b7679d840a|x",
-   "creado": "2026-11-21T21:20:14.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-21T21:16:11.442Z",
-   "id": "web:aa699acf-5076-4312-a4f2-93b7679d840a",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-motociclista-fue-hospitalizada-tras-2",
-   "noticia": "nota:chivilcoy-accidente-chivilcoy-una-motociclista-fue-hospitalizada-tras-2",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Una motociclista fue hospitalizada tras caer en la avenida El Grito de Alcorta\n\nUna mujer cayó de su moto al mediodía sobre la calzada mientras circulaba hacia la avenida Mitre. Recibió atención hospitalaria tras el hecho.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-motociclista-fue-hospitalizada-tras-2",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Una motociclista fue hospitalizada tras caer en la avenida El Grito de Alcorta",
-   "urgente": false,
-   "vence": "2026-11-22T01:16:11.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:acb2b41d-e34b-4d3c-8108-5d2ac036c236|x": {
    "actualizado": "2026-11-30T18:20:31.000Z",
    "buffer_id": "",
@@ -16590,20 +16546,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/rescate-en-un-campo-de-junin.html|x",
-   "cuando": "2026-11-25T09:00:37.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "web:d74994de-502e-4337-9520-6ed2b5a25bae|x",
-   "cuando": "2026-11-25T09:04:08.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:cae8f993-8dcb-468d-8000-3d7a60bcca52|x",
    "cuando": "2026-11-25T09:04:18.000Z",
@@ -20758,6 +20700,18 @@
    "cuando": "2026-12-01T21:00:53.000Z",
    "dueAt": "2026-12-01T22:23:42.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00371|tiktok",
+   "cuando": "2026-12-01T21:20:19.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7714444253279161601"
+  },
+  {
+   "clave": "entrevistas:job00371|x",
+   "cuando": "2026-12-01T21:20:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127856451506860293"
   }
  ],
  "tandas": {
@@ -20795,7 +20749,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-01",
- "ultima_sync": "2026-12-01T20:00:30.000Z",
+ "ultima_sync": "2026-12-01T21:20:19.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
