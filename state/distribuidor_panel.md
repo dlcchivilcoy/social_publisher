@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 01/12/2026 16:40 (hora AR) · ACTIVO
+Actualizado: 01/12/2026 17:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-01)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 2 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 4 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 01/12/2026 16:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (5 esperando)
+- TikTok · Recortes de entrevistas · Leandro Cardoso: humedad clave para guardar trigo en silobolsa — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Norberto Améndola: apoyo a elencos en Teatro La Cueva — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Chueco Figueroa en Chivilcoy: El folklore no es para viejos — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Florencia Mesplet: el peligro de compartir antibióticos — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -37,12 +38,6 @@ Actualizado: 01/12/2026 16:40 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-01T10:20 enviado web:98c6aa30-50a4-45b7-aefd-39480932606f|x 
-- 2026-12-01T10:20 enviado web:f226a0a5-934a-41e4-b499-b6370eb728a6|x 
-- 2026-12-01T10:20 programado web:65dc5971-2872-4586-a497-7768525735bc|x 
-- 2026-12-01T11:40 enviado web:4c928ce6-99d8-4045-8cd8-51c24e84d0fe|x 
-- 2026-12-01T11:40 enviado web:50a068ec-ce2e-41c7-8252-887d0753db9e|x 
-- 2026-12-01T11:40 enviado web:c94c219a-302d-43fc-9a48-5e822e4abc0a|x 
 - 2026-12-01T12:40 enviado web:65dc5971-2872-4586-a497-7768525735bc|x 
 - 2026-12-01T17:20 entrevista_aprobada entrevistas:job00367 
 - 2026-12-01T17:20 recibido entrevistas:job00367|x 
@@ -62,3 +57,9 @@ Actualizado: 01/12/2026 16:40 (hora AR) · ACTIVO
 - 2026-12-01T19:20 recibido entrevistas:job00370|x 
 - 2026-12-01T19:20 recibido entrevistas:job00370|tiktok 
 - 2026-12-01T19:20 programado entrevistas:job00370|x 
+- 2026-12-01T20:00 entrevista_aprobada entrevistas:job00371 
+- 2026-12-01T20:00 recibido entrevistas:job00371|x 
+- 2026-12-01T20:00 recibido entrevistas:job00371|tiktok 
+- 2026-12-01T20:00 enviado entrevistas:job00369|x 
+- 2026-12-01T20:00 enviado entrevistas:job00370|x 
+- 2026-12-01T20:00 programado entrevistas:job00371|x 

@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-01T18:40:32.000Z"
+   "visto": "2026-12-01T20:00:30.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 13
    },
    "pausado": false,
-   "visto": "2026-12-01T18:40:32.000Z"
+   "visto": "2026-12-01T20:00:30.000Z"
   }
  },
  "contenidos": {
@@ -1164,6 +1164,27 @@
    "video_mb": 29.3,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00370.mp4",
    "youtube_url": "https://youtu.be/zNlD8M8n0Rc"
+  },
+  "entrevistas:job00371": {
+   "descripcion": "En diálogo para Chivilcoy, el ingeniero Leandro Cardoso de INTA Balcarce explicó por qué apenas un 1% de humedad define la conservación del trigo en silobolsa. Alerta sobre el riesgo de hongos al superar el 14% de humedad.",
+   "duracion_seg": null,
+   "entrevistado": "Leandro Cardoso",
+   "generado": "2026-12-01T20:00:19.000Z",
+   "id": "entrevistas:job00371",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Leandro Cardoso: humedad clave para guardar trigo en silobolsa",
+   "urgente": false,
+   "video_bytes": 9953212,
+   "video_mb": 9.5,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00371.mp4",
+   "youtube_url": "https://youtu.be/GZLUOmUrGpo"
   },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
@@ -9608,18 +9629,19 @@
    "viral": false
   },
   "entrevistas:job00369|x": {
-   "actualizado": "2026-12-01T18:40:33.000Z",
+   "actualizado": "2026-12-01T20:00:30.000Z",
    "buffer_id": "6b0f14a2beceb189cf8505fb",
    "clave": "entrevistas:job00369|x",
    "creado": "2026-12-01T18:40:18.000Z",
    "dueAt": "2026-12-01T18:42:45.000Z",
+   "enviado": "2026-12-01T18:43:01.164Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-01T18:40:18.000Z",
    "id": "entrevistas:job00369",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127835876591808972",
    "nota_url": "",
    "noticia": "titulo:chivilcoy-chueco-figueroa-folklore-viejos",
    "origen": "entrevistas",
@@ -9664,18 +9686,19 @@
    "viral": false
   },
   "entrevistas:job00370|x": {
-   "actualizado": "2026-12-01T19:20:29.000Z",
+   "actualizado": "2026-12-01T20:00:30.000Z",
    "buffer_id": "6b0f1dfd9167db00b23afc8b",
    "clave": "entrevistas:job00370|x",
    "creado": "2026-12-01T19:20:15.000Z",
    "dueAt": "2026-12-01T19:22:17.000Z",
+   "enviado": "2026-12-01T19:22:44.995Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-01T19:20:15.000Z",
    "id": "entrevistas:job00370",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127845875217006726",
    "nota_url": "",
    "noticia": "titulo:amendola-apoyo-cueva-elencos-norberto-teatro",
    "origen": "entrevistas",
@@ -9689,6 +9712,62 @@
    "vence": "2026-12-01T21:20:15.000Z",
    "video_bytes": 30700024,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00370.mp4",
+   "viral": false
+  },
+  "entrevistas:job00371|tiktok": {
+   "actualizado": "2026-12-01T20:00:19.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00371|tiktok",
+   "creado": "2026-12-01T20:00:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-01T20:00:19.000Z",
+   "id": "entrevistas:job00371",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Leandro Cardoso: humedad clave para guardar trigo en silobolsa\n\nEn diálogo para Chivilcoy, el ingeniero Leandro Cardoso de INTA Balcarce explicó por qué apenas un 1% de humedad define la conservación del trigo en silobolsa. Alerta sobre el riesgo de hongos al superar el 14% de humedad.\n\nhttps://youtu.be/GZLUOmUrGpo\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Leandro Cardoso: humedad clave para guardar trigo en silobolsa",
+   "urgente": false,
+   "vence": "2026-12-03T20:00:19.000Z",
+   "video_bytes": 9953212,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00371.mp4",
+   "viral": false
+  },
+  "entrevistas:job00371|x": {
+   "actualizado": "2026-12-01T20:00:31.000Z",
+   "buffer_id": "6b0f2762a4c434a2f00d55a4",
+   "clave": "entrevistas:job00371|x",
+   "creado": "2026-12-01T20:00:19.000Z",
+   "dueAt": "2026-12-01T20:02:20.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-01T20:00:19.000Z",
+   "id": "entrevistas:job00371",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:cardoso-clave-guardar-humedad-leandro-silobolsa-trigo",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Leandro Cardoso: humedad clave para guardar trigo en silobolsa\n\nLeandro Cardoso de INTA Balcarce explicó que un 1% de humedad define la conservación del trigo en silobolsa. Alertó sobre el riesgo de hongos al superar el 14%.\n\nhttps://youtu.be/GZLUOmUrGpo",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Leandro Cardoso: humedad clave para guardar trigo en silobolsa",
+   "urgente": false,
+   "vence": "2026-12-01T22:00:19.000Z",
+   "video_bytes": 9953212,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00371.mp4",
    "viral": false
   },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
@@ -16512,49 +16591,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b0645e3a8becebb775329ec",
-   "clave": "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos|x",
-   "cuando": "2026-11-25T02:20:19.000Z",
-   "dueAt": "2026-11-25T02:23:03.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwvhqnrgy18u_01.mp4|x",
-   "cuando": "2026-11-25T02:40:45.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwvhqnrgy18u_01.mp4|tiktok",
-   "cuando": "2026-11-25T02:40:47.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31220/tension-en-el-acceso-elizondo-redujeron-a-un-automovilista-que-se-resistio-al-secuestro-de-su-vehiculo.html|x",
-   "cuando": "2026-11-25T02:41:00.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos|x",
-   "cuando": "2026-11-25T02:41:00.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125414996171501655"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwvhqnrgy18u_01.mp4|x",
-   "cuando": "2026-11-25T02:41:30.000Z",
-   "evento": "video_cambiado",
-   "motivo": "el video no se puede bajar: HTTPSConnectionPool(host='github.com', port=443): Read timed out. (read timeout=30)"
-  },
-  {
    "clave": "policiales:https://www.roqueperezhoy.com.ar/noticias/2026/11/24/252-operativos-en-roque-prez-recuperaron-motos-robadas-y-aprehendieron-a-dos-personas|x",
    "cuando": "2026-11-25T02:42:00.000Z",
    "evento": "video_cambiado",
@@ -20681,6 +20717,46 @@
    "cuando": "2026-12-01T19:20:29.000Z",
    "dueAt": "2026-12-01T19:22:17.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00371",
+   "cuando": "2026-12-01T20:00:20.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00371|x",
+   "cuando": "2026-12-01T20:00:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00371|tiktok",
+   "cuando": "2026-12-01T20:00:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00369|x",
+   "cuando": "2026-12-01T20:00:31.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127835876591808972"
+  },
+  {
+   "clave": "entrevistas:job00370|x",
+   "cuando": "2026-12-01T20:00:31.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127845875217006726"
+  },
+  {
+   "buffer_id": "6b0f2762a4c434a2f00d55a4",
+   "clave": "entrevistas:job00371|x",
+   "cuando": "2026-12-01T20:00:34.000Z",
+   "dueAt": "2026-12-01T20:02:20.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20718,7 +20794,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-01",
- "ultima_sync": "2026-12-01T18:40:32.000Z",
+ "ultima_sync": "2026-12-01T20:00:30.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -20886,6 +20962,7 @@
   "entrevistas:job00368": "2026-12-01T18:00:31.000Z",
   "entrevistas:job00369": "2026-12-01T18:40:18.000Z",
   "entrevistas:job00370": "2026-12-01T19:20:15.000Z",
+  "entrevistas:job00371": "2026-12-01T20:00:19.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
