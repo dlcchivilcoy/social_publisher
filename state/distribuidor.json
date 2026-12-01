@@ -1102,6 +1102,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00367.mp4",
    "youtube_url": "https://youtu.be/nDmLIIa2hmE"
   },
+  "entrevistas:job00368": {
+   "descripcion": "En Chivilcoy, la infectóloga Florencia Mesplet advirtió sobre los errores comunes en el uso de antibióticos y cómo desecharlos de forma segura en la farmacia del hospital para evitar la resistencia bacteriana.",
+   "duracion_seg": null,
+   "entrevistado": "Florencia Mesplet",
+   "generado": "2026-12-01T18:00:31.000Z",
+   "id": "entrevistas:job00368",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Florencia Mesplet: el peligro de compartir antibióticos",
+   "urgente": false,
+   "video_bytes": 15313789,
+   "video_mb": 14.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00368.mp4",
+   "youtube_url": "https://youtu.be/C5EN5QfvrHQ"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -9478,6 +9499,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00367.mp4",
    "viral": false
   },
+  "entrevistas:job00368|tiktok": {
+   "actualizado": "2026-12-01T18:00:31.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00368|tiktok",
+   "creado": "2026-12-01T18:00:31.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-01T18:00:31.000Z",
+   "id": "entrevistas:job00368",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Florencia Mesplet: el peligro de compartir antibióticos\n\nEn Chivilcoy, la infectóloga Florencia Mesplet advirtió sobre los errores comunes en el uso de antibióticos y cómo desecharlos de forma segura en la farmacia del hospital para evitar la resistencia bacteriana.\n\nhttps://youtu.be/C5EN5QfvrHQ\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Florencia Mesplet: el peligro de compartir antibióticos",
+   "urgente": false,
+   "vence": "2026-12-03T18:00:31.000Z",
+   "video_bytes": 15313789,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00368.mp4",
+   "viral": false
+  },
+  "entrevistas:job00368|x": {
+   "actualizado": "2026-12-01T18:00:43.000Z",
+   "buffer_id": "6b0f0b4c32ecba1ae672af9c",
+   "clave": "entrevistas:job00368|x",
+   "creado": "2026-12-01T18:00:31.000Z",
+   "dueAt": "2026-12-01T18:02:04.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-01T18:00:31.000Z",
+   "id": "entrevistas:job00368",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:antibioticos-compartir-florencia-mesplet-peligro",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Florencia Mesplet: el peligro de compartir antibióticos\n\nhttps://youtu.be/C5EN5QfvrHQ",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Florencia Mesplet: el peligro de compartir antibióticos",
+   "urgente": false,
+   "vence": "2026-12-01T20:00:31.000Z",
+   "video_bytes": 15313789,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00368.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -16326,34 +16403,6 @@
  },
  "registro": [
   {
-   "clave": "bot:video_matias-zucchi_mwva3xndaqua_01.mp4|tiktok",
-   "cuando": "2026-11-25T00:20:20.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7711892796457749766"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwva3xndaqua_01.mp4|x",
-   "cuando": "2026-11-25T00:20:20.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125380123192922557"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwve046qdarc_01.mp4|x",
-   "cuando": "2026-11-25T00:40:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwve046qdarc_01.mp4|tiktok",
-   "cuando": "2026-11-25T00:40:18.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
    "clave": "web:9d0de243-3208-4e13-9995-ff07670f898d|x",
    "cuando": "2026-11-25T00:40:19.000Z",
    "estado": "descartado",
@@ -20498,6 +20547,34 @@
    "cuando": "2026-12-01T17:40:18.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2127815688144236764"
+  },
+  {
+   "clave": "entrevistas:job00368",
+   "cuando": "2026-12-01T18:00:31.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00368|x",
+   "cuando": "2026-12-01T18:00:43.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00368|tiktok",
+   "cuando": "2026-12-01T18:00:43.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b0f0b4c32ecba1ae672af9c",
+   "clave": "entrevistas:job00368|x",
+   "cuando": "2026-12-01T18:00:44.000Z",
+   "dueAt": "2026-12-01T18:02:04.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20700,6 +20777,7 @@
   "entrevistas:job00365": "2026-11-30T18:20:15.000Z",
   "entrevistas:job00366": "2026-11-30T19:00:18.000Z",
   "entrevistas:job00367": "2026-12-01T17:20:16.000Z",
+  "entrevistas:job00368": "2026-12-01T18:00:31.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
