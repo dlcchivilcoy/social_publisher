@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/11/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 30/11/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-11-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 30/11/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 2 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 3 | 0 |
 | Notas web | X | 15 | 10 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,13 @@ Actualizado: 30/11/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Reels policiales · Mercedes: acusan a policías de presionar a una mujer para una falsa denuncia — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-11-30T18:20 recibido web:5fcb6c3f-6141-41de-8dba-5433430e53e8|x 
-- 2026-11-30T18:20 depurado web:acb2b41d-e34b-4d3c-8108-5d2ac036c236|x de la web, a X solo van las notas del diario de la mañana
-- 2026-11-30T18:20 depurado web:5fcb6c3f-6141-41de-8dba-5433430e53e8|x de la web, a X solo van las notas del diario de la mañana
 - 2026-11-30T18:20 programado entrevistas:job00365|x 
 - 2026-11-30T18:40 recibido bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x 
 - 2026-11-30T18:40 recibido bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok 
@@ -58,3 +56,6 @@ Actualizado: 30/11/2026 23:00 (hora AR) · ACTIVO
 - 2026-11-30T23:00 enviado entrevistas:job00363|tiktok 
 - 2026-11-30T23:00 enviado entrevistas:job00364|tiktok 
 - 2026-11-30T23:00 enviado entrevistas:job00365|tiktok 
+- 2026-12-01T02:20 recibido policiales:https://www.diariodemocracia.com/policiales/34876 
+- 2026-12-01T02:20 recibido policiales:https://noticiasmercedes.com/mercedes-una-mujer-d 
+- 2026-12-01T02:20 programado policiales:https://www.diariodemocracia.com/policiales/34876 
