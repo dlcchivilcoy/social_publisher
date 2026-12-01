@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 01/12/2026 18:20 (hora AR) · ACTIVO
+Actualizado: 01/12/2026 18:41 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-01)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 01/12/2026 18:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 8 | 0 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 8 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -33,8 +33,6 @@ Actualizado: 01/12/2026 18:20 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-01T18:00 recibido entrevistas:job00368|x 
-- 2026-12-01T18:00 recibido entrevistas:job00368|tiktok 
 - 2026-12-01T18:00 programado entrevistas:job00368|x 
 - 2026-12-01T18:40 entrevista_aprobada entrevistas:job00369 
 - 2026-12-01T18:40 recibido entrevistas:job00369|x 
@@ -58,3 +56,5 @@ Actualizado: 01/12/2026 18:20 (hora AR) · ACTIVO
 - 2026-12-01T21:00 programado entrevistas:job00367|tiktok 
 - 2026-12-01T21:20 enviado entrevistas:job00371|tiktok 
 - 2026-12-01T21:20 enviado entrevistas:job00371|x 
+- 2026-12-01T21:41 recibido web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95|x 
+- 2026-12-01T21:41 depurado web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95|x de la web, a X solo van las notas del diario de la mañana

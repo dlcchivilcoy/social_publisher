@@ -3723,6 +3723,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
    "volanta": "Chivilcoy · Deportes"
   },
+  "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Esclarecieron cinco robos y aprehendieron a un joven tras un allanamiento CHIVILCOY.– El secretario de Seguridad, Néstor Dabi, informó que, a partir de la investigación iniciada por el robo a una barbería ubicada en calle Alem 123, sumado a otros hechos recientes, tras el análisis de registros fílmicos y testimonios, se realizó un allanamiento que permitió esclarecer cinco hechos delictivos, recuperar elementos sustraídos y aprehender a un joven de 18 años. El último hecho...",
+   "generado": "2026-12-01T21:24:22.673Z",
+   "id": "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_3f5797fa8d03430e8caa246a0b7980a0~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-esclarecieron-cinco-robos-y",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Esclarecieron cinco robos y aprehendieron a un joven tras un allanamiento",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-esclarecieron-cinco-robos-y",
+   "volanta": "Chivilcoy · Policiales"
+  },
   "web:5fcb6c3f-6141-41de-8dba-5433430e53e8": {
    "categoria": "",
    "descripcion": "Chivilcoy: Racing venció a Colón y la final se define el martes CHIVILCOY.– Racing le ganó 89-77 a Colón y jugarán en el Oscar y Alfredo Barca el tercer y definitorio partido. Francisco Gonzales con 19 y Tomi Delia con 18 fueron los mejores. En el primer tiempo se repartieron un cuarto cada uno. Racing le sacó 12 puntos de ventaja y Colón tuvo una gran reacción para irse empatados al descanso. Denicio con 20 puntos y De Pietro con 17 fueron los goleadores del León. En el mejor momento de...",
@@ -4235,25 +4254,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/noche-de-los-museos-chivilcoy-literatura-tango-y-patrimonio-la",
    "volanta": "Noche de los Museos"
-  },
-  "web:907296ec-5419-464c-91d8-137c3a16176c": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Recuperaron dos motos robadas tras un siniestro vial e investigaciones policiales CHIVILCOY.– Dos motocicletas que habían sido sustraídas fueron recuperadas, una de ellas tras un siniestro vial registrado en la esquina de San Martín y avenida 22 de Octubre. El siniestro vial involucró a una motocicleta Honda XR 125 sin patente, conducida por un menor de 17 años, y a una pick-up Toyota Hilux. Al verificar los datos del rodado de menor porte, el personal policial constató que la moto...",
-   "generado": "2026-11-21T21:22:16.449Z",
-   "id": "web:907296ec-5419-464c-91d8-137c3a16176c",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_ed119e56e88d45fe99e5e688e11ae141~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-recuperaron-dos-motos-robadas-tras-un",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Recuperaron dos motos robadas tras un siniestro vial e investigaciones policiales",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-recuperaron-dos-motos-robadas-tras-un",
-   "volanta": "Chivilcoy · Policiales"
   },
   "web:90eb41ef-51b3-4a4f-bd23-6c5f4ce3b180": {
    "categoria": "",
@@ -13278,6 +13278,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95|x": {
+   "actualizado": "2026-12-01T21:41:03.000Z",
+   "buffer_id": "",
+   "clave": "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95|x",
+   "creado": "2026-12-01T21:40:26.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-01T21:24:22.673Z",
+   "id": "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-esclarecieron-cinco-robos-y",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-esclarecieron-cinco-robos-y",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Esclarecieron cinco robos y aprehendieron a un joven tras un allanamiento\n\nEl secretario de Seguridad, Néstor Dabi, informó que recuperaron elementos sustraídos tras un allanamiento iniciado por el robo a una barbería y otros hechos.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-esclarecieron-cinco-robos-y",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Esclarecieron cinco robos y aprehendieron a un joven tras un allanamiento",
+   "urgente": false,
+   "vence": "2026-12-02T01:24:22.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:5fcb6c3f-6141-41de-8dba-5433430e53e8|x": {
    "actualizado": "2026-11-30T18:20:31.000Z",
    "buffer_id": "",
@@ -14110,33 +14137,6 @@
    "titulo": "Chivilcoy: Literatura, tango y patrimonio: La Biblioteca Popular ‘Dr. Antonio Novaro’ recibió una valiosa colección perteneciente a la histórica confitería ‘La Perla’",
    "urgente": false,
    "vence": "2026-11-30T13:01:35.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:907296ec-5419-464c-91d8-137c3a16176c|x": {
-   "actualizado": "2026-11-21T21:40:15.000Z",
-   "buffer_id": "",
-   "clave": "web:907296ec-5419-464c-91d8-137c3a16176c|x",
-   "creado": "2026-11-21T21:40:13.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-21T21:22:16.449Z",
-   "id": "web:907296ec-5419-464c-91d8-137c3a16176c",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-recuperaron-dos-motos-robadas-tras-un",
-   "noticia": "nota:chivilcoy-policiales-chivilcoy-recuperaron-dos-motos-robadas-tras-un",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Recuperaron dos motos robadas tras un siniestro vial e investigaciones policiales\n\nHallaron dos rodados sustraídos. Uno de ellos fue localizado luego de un choque entre una moto sin patente y una camioneta.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-recuperaron-dos-motos-robadas-tras-un",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Recuperaron dos motos robadas tras un siniestro vial e investigaciones policiales",
-   "urgente": false,
-   "vence": "2026-11-22T01:22:16.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -16546,22 +16546,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:cae8f993-8dcb-468d-8000-3d7a60bcca52|x",
-   "cuando": "2026-11-25T09:04:18.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:2e1f463d-cd94-4055-a6a9-a12845b09bf8|x",
-   "cuando": "2026-11-25T09:04:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:f698d077-1709-4e35-97fc-3ba2f9d16745|x",
    "cuando": "2026-11-25T09:04:30.000Z",
@@ -20712,6 +20696,20 @@
    "cuando": "2026-12-01T21:20:19.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2127856451506860293"
+  },
+  {
+   "clave": "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95|x",
+   "cuando": "2026-12-01T21:41:03.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95|x",
+   "cuando": "2026-12-01T21:41:03.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -21254,6 +21252,7 @@
   "web:5b212ff6-9006-4b2b-ae18-48b4e0798b82": "2026-11-05T10:02:30.000Z",
   "web:5b92851b-96ea-4e38-9225-346618040e09": "2026-11-05T10:02:30.000Z",
   "web:5cc5344e-df2a-4e5c-beba-2b15b56032eb": "2026-11-14T20:20:13.000Z",
+  "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95": "2026-12-01T21:40:26.000Z",
   "web:5d3261d2-cc3a-49db-9b44-0eebec69a1c3": "2026-11-10T10:02:42.000Z",
   "web:5da64ba1-ff4b-482f-b881-4a873f748575": "2026-11-17T10:03:18.000Z",
   "web:5de0a567-504a-4513-8e76-0f10b16b1c52": "2026-11-09T10:20:14.000Z",
