@@ -43104,7 +43104,107 @@
     "ig_historia_id": "18029426324863721",
     "fb_historia_id": "1013499904403798",
     "yt_video_id": "3eJ3pOfVS1E",
-    "yt_url": "https://www.youtube.com/shorts/3eJ3pOfVS1E"
+    "yt_url": "https://www.youtube.com/shorts/3eJ3pOfVS1E",
+    "metricas": {
+      "capturado": "2026-12-01T09:00:46",
+      "horas": 329.4,
+      "facebook": {
+        "vistas": 271,
+        "alcance": 0,
+        "likes": 1,
+        "comentarios": 0,
+        "compartidas": 0,
+        "guardados": 0
+      },
+      "instagram": {
+        "vistas": 465,
+        "alcance": 327,
+        "likes": 6,
+        "comentarios": 0,
+        "compartidas": 1,
+        "guardados": 0
+      },
+      "youtube": {
+        "vistas": 5,
+        "alcance": 0,
+        "likes": 0,
+        "comentarios": 0,
+        "compartidas": 0,
+        "guardados": 0
+      },
+      "web": {
+        "vistas": 51,
+        "alcance": 0,
+        "likes": 0,
+        "comentarios": 0,
+        "compartidas": 0,
+        "guardados": 0
+      }
+    },
+    "_indice": 0.503,
+    "_detalle": {
+      "facebook": {
+        "interacciones": 1.0,
+        "alcance": 271,
+        "tasa": 0.0037,
+        "indice": 1.0
+      },
+      "instagram": {
+        "interacciones": 9.0,
+        "alcance": 327,
+        "tasa": 0.0275,
+        "indice": 1.013
+      },
+      "youtube": {
+        "interacciones": 0.0,
+        "alcance": 5,
+        "tasa": 0.0,
+        "indice": 0.0
+      },
+      "web": {
+        "interacciones": 0.0,
+        "alcance": 51,
+        "tasa": 0.0,
+        "indice": 0.0
+      }
+    },
+    "_redes": 4,
+    "_vistas": 792,
+    "_inter": 10.0,
+    "ranking_metrics": {
+      "mes": "2026-11",
+      "indice": 0.503,
+      "redes": 4,
+      "vistas": 792,
+      "interacciones": 10.0,
+      "detalle": {
+        "facebook": {
+          "interacciones": 1.0,
+          "alcance": 271,
+          "tasa": 0.0037,
+          "indice": 1.0
+        },
+        "instagram": {
+          "interacciones": 9.0,
+          "alcance": 327,
+          "tasa": 0.0275,
+          "indice": 1.013
+        },
+        "youtube": {
+          "interacciones": 0.0,
+          "alcance": 5,
+          "tasa": 0.0,
+          "indice": 0.0
+        },
+        "web": {
+          "interacciones": 0.0,
+          "alcance": 51,
+          "tasa": 0.0,
+          "indice": 0.0
+        }
+      },
+      "calculado": "2026-12-01T09:00:52"
+    }
   },
   {
     "file": "corresponsal_2026-11-17_matias-zucchi_mwkzuzdfbu4w",
@@ -45237,7 +45337,67 @@
     "ig_media_id": "18277130290306696",
     "fb_video_id": "",
     "ig_historia_id": "",
-    "fb_historia_id": ""
+    "fb_historia_id": "",
+    "metricas": {
+      "capturado": "2026-12-01T09:00:50",
+      "horas": 208.0,
+      "instagram": {
+        "vistas": 3705,
+        "alcance": 1547,
+        "likes": 17,
+        "comentarios": 1,
+        "compartidas": 0,
+        "guardados": 0
+      },
+      "web": {
+        "vistas": 17,
+        "alcance": 0,
+        "likes": 0,
+        "comentarios": 0,
+        "compartidas": 0,
+        "guardados": 0
+      }
+    },
+    "_indice": 0.494,
+    "_detalle": {
+      "instagram": {
+        "interacciones": 19.0,
+        "alcance": 1547,
+        "tasa": 0.0123,
+        "indice": 0.987
+      },
+      "web": {
+        "interacciones": 0.0,
+        "alcance": 17,
+        "tasa": 0.0,
+        "indice": 0.0
+      }
+    },
+    "_redes": 2,
+    "_vistas": 3722,
+    "_inter": 19.0,
+    "ranking_metrics": {
+      "mes": "2026-11",
+      "indice": 0.494,
+      "redes": 2,
+      "vistas": 3722,
+      "interacciones": 19.0,
+      "detalle": {
+        "instagram": {
+          "interacciones": 19.0,
+          "alcance": 1547,
+          "tasa": 0.0123,
+          "indice": 0.987
+        },
+        "web": {
+          "interacciones": 0.0,
+          "alcance": 17,
+          "tasa": 0.0,
+          "indice": 0.0
+        }
+      },
+      "calculado": "2026-12-01T09:00:52"
+    }
   },
   {
     "file": "video_matias-zucchi_mwscbcaibvm2_01.mp4",
