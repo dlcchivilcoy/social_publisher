@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-01T10:20:20.000Z"
+   "visto": "2026-12-01T11:40:15.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 3,
-    "sent": 15
+    "scheduled": 0,
+    "sent": 17
    },
    "pausado": false,
-   "visto": "2026-12-01T10:20:20.000Z"
+   "visto": "2026-12-01T11:40:15.000Z"
   }
  },
  "contenidos": {
@@ -12496,19 +12496,20 @@
    "viral": false
   },
   "web:4c928ce6-99d8-4045-8cd8-51c24e84d0fe|x": {
-   "actualizado": "2026-12-01T09:40:14.000Z",
+   "actualizado": "2026-12-01T11:40:15.000Z",
    "buffer_id": "6b0e95ff5ed03043de8917db",
    "clave": "web:4c928ce6-99d8-4045-8cd8-51c24e84d0fe|x",
    "creado": "2026-12-01T09:09:13.000Z",
    "dueAt": "2026-12-01T10:58:27.000Z",
+   "enviado": "2026-12-01T10:58:31.081Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-01T09:02:25.434Z",
    "id": "web:4c928ce6-99d8-4045-8cd8-51c24e84d0fe",
    "ig_hora": "2026-12-01T10:58:58.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127718980995469452",
    "nota_url": "https://www.diariolacampaña.com.ar/n/festejo-institucional-el-consejo-escolar-de-chivilcoy-celebro-sus-150",
    "noticia": "nota:festejo-institucional-el-consejo-escolar-de-chivilcoy-celebro-sus-150",
    "origen": "web",
@@ -12590,19 +12591,20 @@
    "viral": false
   },
   "web:50a068ec-ce2e-41c7-8252-887d0753db9e|x": {
-   "actualizado": "2026-12-01T09:20:21.000Z",
+   "actualizado": "2026-12-01T11:40:15.000Z",
    "buffer_id": "6b0e9155b20b08e92f34e5be",
    "clave": "web:50a068ec-ce2e-41c7-8252-887d0753db9e|x",
    "creado": "2026-12-01T09:09:13.000Z",
    "dueAt": "2026-12-01T10:43:31.000Z",
+   "enviado": "2026-12-01T10:43:46.084Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-01T09:02:19.567Z",
    "id": "web:50a068ec-ce2e-41c7-8252-887d0753db9e",
    "ig_hora": "2026-12-01T10:43:58.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127715268889587953",
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-racing-gano-en-la-vuelta-y-este-martes-en-el-oscar",
    "noticia": "nota:basquet-chivilcoy-racing-gano-en-la-vuelta-y-este-martes-en-el-oscar",
    "origen": "web",
@@ -14926,19 +14928,20 @@
    "viral": false
   },
   "web:c94c219a-302d-43fc-9a48-5e822e4abc0a|x": {
-   "actualizado": "2026-12-01T10:00:22.000Z",
+   "actualizado": "2026-12-01T11:40:15.000Z",
    "buffer_id": "6b0e9ab77fc55e7fa22ee45b",
    "clave": "web:c94c219a-302d-43fc-9a48-5e822e4abc0a|x",
    "creado": "2026-12-01T09:09:13.000Z",
    "dueAt": "2026-12-01T11:13:44.000Z",
+   "enviado": "2026-12-01T11:13:45.997Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-01T09:02:30.588Z",
    "id": "web:c94c219a-302d-43fc-9a48-5e822e4abc0a",
    "ig_hora": "2026-12-01T11:13:58.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127722818313855451",
    "nota_url": "https://www.diariolacampaña.com.ar/n/opinion-justicia-penal-y-politica-penitenciaria-bonaerense-una",
    "noticia": "nota:opinion-justicia-penal-y-politica-penitenciaria-bonaerense-una",
    "origen": "web",
@@ -16265,26 +16268,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00345|tiktok",
-   "cuando": "2026-11-24T22:40:16.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7711856994105281810"
-  },
-  {
-   "clave": "web:95a435dd-1b55-4e07-8169-5d47a9388837|x",
-   "cuando": "2026-11-24T23:40:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:95a435dd-1b55-4e07-8169-5d47a9388837|x",
-   "cuando": "2026-11-24T23:40:15.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
   {
    "clave": "bot:video_matias-zucchi_mwva3xndaqua_01.mp4|x",
    "cuando": "2026-11-25T00:00:22.000Z",
@@ -20444,6 +20427,24 @@
    "cuando": "2026-12-01T10:20:21.000Z",
    "dueAt": "2026-12-01T11:43:51.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:4c928ce6-99d8-4045-8cd8-51c24e84d0fe|x",
+   "cuando": "2026-12-01T11:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127718980995469452"
+  },
+  {
+   "clave": "web:50a068ec-ce2e-41c7-8252-887d0753db9e|x",
+   "cuando": "2026-12-01T11:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127715268889587953"
+  },
+  {
+   "clave": "web:c94c219a-302d-43fc-9a48-5e822e4abc0a|x",
+   "cuando": "2026-12-01T11:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127722818313855451"
   }
  ],
  "tandas": {
@@ -20481,7 +20482,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-01",
- "ultima_sync": "2026-12-01T10:20:20.000Z",
+ "ultima_sync": "2026-12-01T11:40:15.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
