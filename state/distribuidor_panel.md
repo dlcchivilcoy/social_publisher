@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 01/12/2026 07:00 (hora AR) · ACTIVO
+Actualizado: 01/12/2026 07:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-01)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 01/12/2026 07:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 1 | 6 | 1 | 0 | 0 | 2 |
+| Notas web | X | 15 | 4 | 4 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 14 enviadas + 5 programadas de 100 por día
+- X: conectado · Buffer: 15 enviadas + 3 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,17 +27,12 @@ Actualizado: 01/12/2026 07:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- X · Notas web · Chivilcoy: El Olimpo se quedó con la Súper Final y cerró un Clausura a pura glor — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-01T09:00 vencido policiales:https://noticiasgilenses.com.ar/preocupan-los-rob no hubo lugar antes de su vencimiento
-- 2026-12-01T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/ no hubo lugar antes de su vencimiento
-- 2026-12-01T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/11/accidente no hubo lugar antes de su vencimiento
-- 2026-12-01T09:09 recibido web:65dc5971-2872-4586-a497-7768525735bc|x 
 - 2026-12-01T09:09 recibido web:a8efed3e-26d8-41cf-b61d-b8d1e1523f81|x 
 - 2026-12-01T09:09 recibido web:c94c219a-302d-43fc-9a48-5e822e4abc0a|x 
 - 2026-12-01T09:09 recibido web:4c928ce6-99d8-4045-8cd8-51c24e84d0fe|x 
@@ -59,3 +54,7 @@ Actualizado: 01/12/2026 07:00 (hora AR) · ACTIVO
 - 2026-12-01T10:00 depurado web:841d00fd-b214-46ee-a3f1-d72cef071a33|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-01T10:00 depurado web:a8efed3e-26d8-41cf-b61d-b8d1e1523f81|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-01T10:00 programado web:c94c219a-302d-43fc-9a48-5e822e4abc0a|x 
+- 2026-12-01T10:20 enviado web:7c1c337a-8e66-498e-ba74-eb58c99a2275|x 
+- 2026-12-01T10:20 enviado web:98c6aa30-50a4-45b7-aefd-39480932606f|x 
+- 2026-12-01T10:20 enviado web:f226a0a5-934a-41e4-b499-b6370eb728a6|x 
+- 2026-12-01T10:20 programado web:65dc5971-2872-4586-a497-7768525735bc|x 

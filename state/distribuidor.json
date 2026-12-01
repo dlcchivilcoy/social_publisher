@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-01T09:20:20.000Z"
+   "visto": "2026-12-01T10:20:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 5,
-    "sent": 14
+    "scheduled": 3,
+    "sent": 15
    },
    "pausado": false,
-   "visto": "2026-12-01T09:20:20.000Z"
+   "visto": "2026-12-01T10:20:20.000Z"
   }
  },
  "contenidos": {
@@ -13122,14 +13122,14 @@
    "viral": false
   },
   "web:65dc5971-2872-4586-a497-7768525735bc|x": {
-   "actualizado": "2026-12-01T09:09:13.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-01T10:20:20.000Z",
+   "buffer_id": "6b0e9f6560becb60f747913c",
    "clave": "web:65dc5971-2872-4586-a497-7768525735bc|x",
    "creado": "2026-12-01T09:09:13.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-01T11:43:51.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-01T09:02:41.293Z",
    "id": "web:65dc5971-2872-4586-a497-7768525735bc",
    "ig_hora": "2026-12-01T11:43:58.000Z",
@@ -13437,19 +13437,20 @@
    "viral": false
   },
   "web:7c1c337a-8e66-498e-ba74-eb58c99a2275|x": {
-   "actualizado": "2026-12-01T09:10:20.000Z",
+   "actualizado": "2026-12-01T10:20:20.000Z",
    "buffer_id": "6b0e8efc0575db5db3163fef",
    "clave": "web:7c1c337a-8e66-498e-ba74-eb58c99a2275|x",
    "creado": "2026-12-01T09:09:13.000Z",
    "dueAt": "2026-12-01T09:28:47.000Z",
+   "enviado": "2026-12-01T09:29:01.908Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-01T09:01:55.876Z",
    "id": "web:7c1c337a-8e66-498e-ba74-eb58c99a2275",
    "ig_hora": "2026-12-01T09:28:58.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127696460829413667",
    "nota_url": "https://www.diariolacampaña.com.ar/n/en-calle-alem-chivilcoy-robaron-y-destrozaron-una-barberia-se",
    "noticia": "nota:en-calle-alem-chivilcoy-robaron-y-destrozaron-una-barberia-se",
    "origen": "web",
@@ -13961,19 +13962,20 @@
    "viral": false
   },
   "web:98c6aa30-50a4-45b7-aefd-39480932606f|x": {
-   "actualizado": "2026-12-01T09:10:20.000Z",
+   "actualizado": "2026-12-01T10:20:20.000Z",
    "buffer_id": "6b0e8efd0575db5db316432c",
    "clave": "web:98c6aa30-50a4-45b7-aefd-39480932606f|x",
    "creado": "2026-12-01T09:09:13.000Z",
    "dueAt": "2026-12-01T09:58:53.000Z",
+   "enviado": "2026-12-01T09:59:02.539Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-01T09:02:05.354Z",
    "id": "web:98c6aa30-50a4-45b7-aefd-39480932606f",
    "ig_hora": "2026-12-01T09:58:58.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127704013227295110",
    "nota_url": "https://www.diariolacampaña.com.ar/n/salud-y-contencion-presentaron-en-chivilcoy-la-asociacion-civil-paso",
    "noticia": "nota:salud-y-contencion-presentaron-en-chivilcoy-la-asociacion-civil-paso",
    "origen": "web",
@@ -15862,19 +15864,20 @@
    "viral": false
   },
   "web:f226a0a5-934a-41e4-b499-b6370eb728a6|x": {
-   "actualizado": "2026-12-01T09:10:20.000Z",
+   "actualizado": "2026-12-01T10:20:20.000Z",
    "buffer_id": "6b0e8efdf3f7339c649555ec",
    "clave": "web:f226a0a5-934a-41e4-b499-b6370eb728a6|x",
    "creado": "2026-12-01T09:09:13.000Z",
    "dueAt": "2026-12-01T09:43:55.000Z",
+   "enviado": "2026-12-01T09:44:02.063Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-01T09:02:00.525Z",
    "id": "web:f226a0a5-934a-41e4-b499-b6370eb728a6",
    "ig_hora": "2026-12-01T09:43:58.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2127700236306989251",
    "nota_url": "https://www.diariolacampaña.com.ar/n/gastronomia-y-comercio-local-q-pizza-festeja-sus-21-anos-con",
    "noticia": "nota:gastronomia-y-comercio-local-q-pizza-festeja-sus-21-anos-con",
    "origen": "web",
@@ -16262,30 +16265,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00342|tiktok",
-   "cuando": "2026-11-24T21:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7711846814248455444"
-  },
-  {
-   "clave": "entrevistas:job00346|tiktok",
-   "cuando": "2026-11-24T21:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7711850430405430580"
-  },
-  {
-   "clave": "entrevistas:job00343|tiktok",
-   "cuando": "2026-11-24T22:40:16.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7711866696838941953"
-  },
-  {
-   "clave": "entrevistas:job00344|tiktok",
-   "cuando": "2026-11-24T22:40:16.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7711862131200707847"
-  },
   {
    "clave": "entrevistas:job00345|tiktok",
    "cuando": "2026-11-24T22:40:16.000Z",
@@ -20440,6 +20419,31 @@
    "cuando": "2026-12-01T10:00:24.000Z",
    "dueAt": "2026-12-01T11:13:44.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:7c1c337a-8e66-498e-ba74-eb58c99a2275|x",
+   "cuando": "2026-12-01T10:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127696460829413667"
+  },
+  {
+   "clave": "web:98c6aa30-50a4-45b7-aefd-39480932606f|x",
+   "cuando": "2026-12-01T10:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127704013227295110"
+  },
+  {
+   "clave": "web:f226a0a5-934a-41e4-b499-b6370eb728a6|x",
+   "cuando": "2026-12-01T10:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2127700236306989251"
+  },
+  {
+   "buffer_id": "6b0e9f6560becb60f747913c",
+   "clave": "web:65dc5971-2872-4586-a497-7768525735bc|x",
+   "cuando": "2026-12-01T10:20:21.000Z",
+   "dueAt": "2026-12-01T11:43:51.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20477,7 +20481,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-01",
- "ultima_sync": "2026-12-01T09:20:20.000Z",
+ "ultima_sync": "2026-12-01T10:20:20.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
