@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 01/12/2026 06:20 (hora AR) · ACTIVO
+Actualizado: 01/12/2026 06:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-01)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 01/12/2026 06:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 1 | 6 | 3 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 7 | 2 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,14 @@ Actualizado: 01/12/2026 06:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (2 esperando)
 - X · Notas web · Chivilcoy: El Olimpo se quedó con la Súper Final y cerró un Clausura a pura glor — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Justicia penal y política penitenciaria bonaerense: una necesaria revisión insti — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · El Consejo Escolar de Chivilcoy celebró sus 150 años de historia con un acto pro — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-01T09:00 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/ 
 - 2026-12-01T09:00 recibido policiales:https://www.chacabuquero.com.ar/2026/11/accidente 
 - 2026-12-01T09:00 vencido policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-c espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-01T09:00 vencido policiales:https://noticiasmercedes.com/mercedes-una-mujer-d espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -61,3 +59,4 @@ Actualizado: 01/12/2026 06:20 (hora AR) · ACTIVO
 - 2026-12-01T09:10 programado web:a8efed3e-26d8-41cf-b61d-b8d1e1523f81|x 
 - 2026-12-01T09:20 enviado web:d36fb9a2-42cf-48b6-8d6b-12a9d36b1aa5|x 
 - 2026-12-01T09:20 programado web:50a068ec-ce2e-41c7-8252-887d0753db9e|x 
+- 2026-12-01T09:40 programado web:4c928ce6-99d8-4045-8cd8-51c24e84d0fe|x 
