@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/12/2026 13:40 (hora AR) · ACTIVO
+Actualizado: 02/12/2026 14:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,16 +27,13 @@ Actualizado: 02/12/2026 13:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Recortes de entrevistas · Dino Bercellini: femicidios en medios de Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-02T10:00 depurado web:2de17341-2c23-447c-ab90-f15b4a861b18|x no está en el carrusel del diario de hoy (sacado de Buffer)
-- 2026-12-02T10:00 depurado web:f2f7bd40-8af6-4abd-8bc6-d1a688d41ac8|x no está en el carrusel del diario de hoy (sacado de Buffer)
-- 2026-12-02T10:40 programado web:868253ea-6fff-430f-9c52-5fc4be2a67dc|x 
-- 2026-12-02T10:40 programado web:8fb46c64-5502-4908-980a-45e39acb4f77|x 
 - 2026-12-02T11:00 enviado web:1bf7a42d-9d2b-4806-909d-650e1fa63bf7|x 
 - 2026-12-02T11:00 enviado web:56be9cc2-da3b-4a4a-a37c-91f42a7190f5|x 
 - 2026-12-02T11:00 enviado web:96abf834-8713-4342-84e2-e2457f8b7222|x 
@@ -58,3 +55,7 @@ Actualizado: 02/12/2026 13:40 (hora AR) · ACTIVO
 - 2026-12-02T13:20 enviado web:558f0d94-273c-4721-81b6-81b89b26deeb|x 
 - 2026-12-02T13:20 enviado web:8fb46c64-5502-4908-980a-45e39acb4f77|x 
 - 2026-12-02T13:20 enviado web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297|x 
+- 2026-12-02T17:00 entrevista_aprobada entrevistas:job00372 
+- 2026-12-02T17:00 recibido entrevistas:job00372|x 
+- 2026-12-02T17:00 recibido entrevistas:job00372|tiktok 
+- 2026-12-02T17:00 programado entrevistas:job00372|x 

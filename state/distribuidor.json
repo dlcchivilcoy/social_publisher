@@ -1186,6 +1186,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00371.mp4",
    "youtube_url": "https://youtu.be/GZLUOmUrGpo"
   },
+  "entrevistas:job00372": {
+   "descripcion": "Dino Bercellini, docente del Programa Envión en Chivilcoy, detalló la investigación juvenil sobre el tratamiento de femicidios en la prensa local. Las jóvenes consultaron el archivo de la biblioteca popular y dialogaron con Ni Una Menos.",
+   "duracion_seg": null,
+   "entrevistado": "Dino Bercellini",
+   "generado": "2026-12-02T17:00:22.000Z",
+   "id": "entrevistas:job00372",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Dino Bercellini: femicidios en medios de Chivilcoy",
+   "urgente": false,
+   "video_bytes": 29778770,
+   "video_mb": 28.4,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00372.mp4",
+   "youtube_url": "https://youtu.be/07aBMDghVi8"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -10023,6 +10044,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00371.mp4",
    "viral": false
   },
+  "entrevistas:job00372|tiktok": {
+   "actualizado": "2026-12-02T17:00:22.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00372|tiktok",
+   "creado": "2026-12-02T17:00:22.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-02T17:00:22.000Z",
+   "id": "entrevistas:job00372",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Dino Bercellini: femicidios en medios de Chivilcoy\n\nDino Bercellini, docente del Programa Envión en Chivilcoy, detalló la investigación juvenil sobre el tratamiento de femicidios en la prensa local. Las jóvenes consultaron el archivo de la biblioteca popular y dialogaron con Ni Una Menos.\n\nhttps://youtu.be/07aBMDghVi8\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Dino Bercellini: femicidios en medios de Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-04T17:00:22.000Z",
+   "video_bytes": 29778770,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00372.mp4",
+   "viral": false
+  },
+  "entrevistas:job00372|x": {
+   "actualizado": "2026-12-02T17:00:27.000Z",
+   "buffer_id": "6b104eb626f83a23d9d0ed08",
+   "clave": "entrevistas:job00372|x",
+   "creado": "2026-12-02T17:00:22.000Z",
+   "dueAt": "2026-12-02T17:02:13.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-02T17:00:22.000Z",
+   "id": "entrevistas:job00372",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:bercellini-chivilcoy-dino-femicidios-medios",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Dino Bercellini: femicidios en medios de Chivilcoy\n\nDino Bercellini detalló la investigación juvenil sobre el tratamiento de femicidios en la prensa local. Las jóvenes consultaron el archivo de la biblioteca y dialogaron con Ni Una Menos.\n\nhttps://youtu.be/07aBMDghVi8",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Dino Bercellini: femicidios en medios de Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-02T19:00:22.000Z",
+   "video_bytes": 29778770,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00372.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -17212,32 +17289,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00348|tiktok",
-   "cuando": "2026-11-25T18:00:32.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b072243e895bb55fb453260",
-   "clave": "entrevistas:job00348|x",
-   "cuando": "2026-11-25T18:00:37.000Z",
-   "dueAt": "2026-11-25T18:02:38.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00348|x",
-   "cuando": "2026-11-25T18:40:17.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125652955684602002"
-  },
-  {
-   "clave": "entrevistas:job00349",
-   "cuando": "2026-11-25T19:00:22.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00349|x",
    "cuando": "2026-11-25T19:00:22.000Z",
    "estado": "pendiente",
@@ -21379,6 +21430,34 @@
    "cuando": "2026-12-02T13:20:20.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2128106849257890192"
+  },
+  {
+   "clave": "entrevistas:job00372",
+   "cuando": "2026-12-02T17:00:22.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00372|x",
+   "cuando": "2026-12-02T17:00:27.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00372|tiktok",
+   "cuando": "2026-12-02T17:00:27.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b104eb626f83a23d9d0ed08",
+   "clave": "entrevistas:job00372|x",
+   "cuando": "2026-12-02T17:00:39.000Z",
+   "dueAt": "2026-12-02T17:02:13.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21480,7 +21559,6 @@
   "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": "2026-11-30T02:20:12.000Z",
   "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": "2026-11-30T18:40:13.000Z",
   "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4": "2026-12-02T12:00:22.000Z",
-  "entrevistas:job00269": "2026-11-02T17:00:19.000Z",
   "entrevistas:job00270": "2026-11-02T17:20:15.000Z",
   "entrevistas:job00271": "2026-11-03T17:00:23.000Z",
   "entrevistas:job00272": "2026-11-03T17:40:15.000Z",
@@ -21586,6 +21664,7 @@
   "entrevistas:job00369": "2026-12-01T18:40:18.000Z",
   "entrevistas:job00370": "2026-12-01T19:20:15.000Z",
   "entrevistas:job00371": "2026-12-01T20:00:19.000Z",
+  "entrevistas:job00372": "2026-12-02T17:00:22.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
