@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 01/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 01/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-01)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 01/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 3 | 0 |
 | Notas web | X | 15 | 8 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,13 @@ Actualizado: 01/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Reels policiales · Detuvieron en el centro a dos hombres armados y con pedido de captura — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-01T18:40 enviado entrevistas:job00368|x 
-- 2026-12-01T18:40 programado entrevistas:job00369|x 
-- 2026-12-01T19:20 entrevista_aprobada entrevistas:job00370 
 - 2026-12-01T19:20 recibido entrevistas:job00370|x 
 - 2026-12-01T19:20 recibido entrevistas:job00370|tiktok 
 - 2026-12-01T19:20 programado entrevistas:job00370|x 
@@ -58,3 +56,6 @@ Actualizado: 01/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-01T22:40 enviado entrevistas:job00368|tiktok 
 - 2026-12-01T22:40 enviado entrevistas:job00369|tiktok 
 - 2026-12-01T22:40 enviado entrevistas:job00370|tiktok 
+- 2026-12-02T02:20 recibido policiales:https://elnuevocronista.com/alerta-amarilla-por-v 
+- 2026-12-02T02:20 recibido policiales:https://noticiasgilenses.com.ar/detuvieron-en-el- 
+- 2026-12-02T02:20 programado policiales:https://elnuevocronista.com/alerta-amarilla-por-v 
