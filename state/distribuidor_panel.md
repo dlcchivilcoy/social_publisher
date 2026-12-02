@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/12/2026 08:00 (hora AR) · ACTIVO
+Actualizado: 02/12/2026 08:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 02/12/2026 08:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 5 | 3 | 3 | 0 | 0 | 4 |
+| Notas web | X | 15 | 5 | 4 | 2 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,14 @@ Actualizado: 02/12/2026 08:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (2 esperando)
 - X · Notas web · La Liga Chivilcoyana cerró la temporada 2026 con un par de campeones locales — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Dionisio Caro y sus sensaciones tras quedarse con los 12 kilómetros en el debut  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Argentino imparable: la Primera División goleó a Porteño y se quedó con la punta — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-02T09:20 recibido web:f2f7bd40-8af6-4abd-8bc6-d1a688d41ac8|x 
 - 2026-12-02T09:20 recibido web:96abf834-8713-4342-84e2-e2457f8b7222|x 
 - 2026-12-02T09:20 recibido web:1bf7a42d-9d2b-4806-909d-650e1fa63bf7|x 
 - 2026-12-02T09:21 recibido web:b08b37b4-7904-45da-9512-3f9ee96490cd|x 
@@ -61,3 +59,4 @@ Actualizado: 02/12/2026 08:00 (hora AR) · ACTIVO
 - 2026-12-02T11:00 enviado web:96abf834-8713-4342-84e2-e2457f8b7222|x 
 - 2026-12-02T11:00 enviado web:b08b37b4-7904-45da-9512-3f9ee96490cd|x 
 - 2026-12-02T11:00 programado web:4df76dac-c10e-4473-82f5-03f3255f7eb3|x 
+- 2026-12-02T11:20 programado web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297|x 
