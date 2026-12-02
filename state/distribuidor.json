@@ -2252,6 +2252,32 @@
    "volanta": "Accidente laboral en Junín",
    "youtube_url": "https://youtube.com/shorts/0P7KiZg7X6o"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Una familia oriunda de Baigorrita protagonizó un fuerte siniestro vial al impactar contra un animal suelto en cercanías de 25 de Mayo. A pesar de los importantes daños materiales en el vehículo, no se registraron heridos de gravedad.",
+   "distancia_km": 61.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-02T02:46:12.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html",
+   "localidad": "25 de Mayo",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/choque-en-la-ruta-46-una-familia-de-baigorrita-embistio-a-una-e0c30a",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Una familia que viajaba a bordo de una camioneta protagonizó un tremendo susto al chocar contra un animal suelto en plena traza vial.\n\nEl impacto ocurrió sobre la Ruta 46 a la altura de la localidad de 25 de Mayo, cuando el rodado colisionó de lleno contra una vaca.\n\nA pesar de la violencia del impacto y los importantes daños materiales sufridos por el vehículo, los ocupantes resultaron sin lesiones de gravedad.\n\nTras el episodio, los damnificados decidieron compartir lo sucedido en las redes sociales con el objetivo de alertar sobre el peligro que representan los animales sueltos en las rutas.\n\n📲 Más noticias de 25 de Mayo en www.diariolacampaña.com.ar\n\n#25DeMayo #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Chocó contra una vaca en la Ruta 46 y destrozó su camioneta",
+   "urgente": false,
+   "video_bytes": 117590,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-02_0132_08_chacabuco_choc-contra-una-vaca-en-la-rut.mp4",
+   "volanta": "Choque en la Ruta 46",
+   "youtube_url": "https://youtube.com/shorts/dLVeyp9Cdik"
+  },
   "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna": {
    "categoria": "otro_policial",
    "descripcion": "Pablo 'El Ruso' Taulamet, de 47 años y oriundo de Lincoln, falleció este domingo tras un presunto accidente náutico en Junín. Cayó de una moto de agua y llegó sin vida al hospital.",
@@ -10251,14 +10277,14 @@
    "viral": false
   },
   "policiales:https://noticiasgilenses.com.ar/detuvieron-en-el-centro-de-nuestra-ciudad-a-dos-hombres-armados-y-con-pedido-de-captura/|x": {
-   "actualizado": "2026-12-02T02:20:14.000Z",
+   "actualizado": "2026-12-02T09:00:23.000Z",
    "buffer_id": "",
    "clave": "policiales:https://noticiasgilenses.com.ar/detuvieron-en-el-centro-de-nuestra-ciudad-a-dos-hombres-armados-y-con-pedido-de-captura/|x",
    "creado": "2026-12-02T02:20:14.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-02T02:16:43.000Z",
    "id": "policiales:https://noticiasgilenses.com.ar/detuvieron-en-el-centro-de-nuestra-ciudad-a-dos-hombres-armados-y-con-pedido-de-captura/",
    "intentos": 0,
@@ -10500,14 +10526,14 @@
    "viral": false
   },
   "policiales:https://www.bragadoinforma.com.ar/nota/31263/siniestro-vial-bajo-la-lluvia-en-alem-y-espana-un-motociclista-trasladado-al-hospital.html|x": {
-   "actualizado": "2026-12-02T02:40:15.000Z",
+   "actualizado": "2026-12-02T09:00:23.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31263/siniestro-vial-bajo-la-lluvia-en-alem-y-espana-un-motociclista-trasladado-al-hospital.html|x",
    "creado": "2026-12-02T02:40:15.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-02T02:31:59.000Z",
    "id": "policiales:https://www.bragadoinforma.com.ar/nota/31263/siniestro-vial-bajo-la-lluvia-en-alem-y-espana-un-motociclista-trasladado-al-hospital.html",
    "intentos": 0,
@@ -10917,6 +10943,33 @@
    "vence": "2026-11-22T04:18:19.000Z",
    "video_bytes": 93360,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-22_0134_03_chacabuco_muri-un-alba-il-tras-recibir-u.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html|x": {
+   "actualizado": "2026-12-02T09:00:23.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html|x",
+   "creado": "2026-12-02T09:00:18.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-02T02:46:12.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/choque-en-la-ruta-46-una-familia-de-baigorrita-embistio-a-una-e0c30a",
+   "noticia": "nota:choque-en-la-ruta-46-una-familia-de-baigorrita-embistio-a-una-e0c30a",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chocó contra una vaca en la Ruta 46 y destrozó su camioneta\n\nUna familia de Baigorrita protagonizó un fuerte siniestro vial al impactar contra un animal suelto cerca de 25 de Mayo. Pese a los daños materiales, no hubo heridos graves.\n\nhttps://www.diariolacampaña.com.ar/n/choque-en-la-ruta-46-una-familia-de-baigorrita-embistio-a-una-e0c30a",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Chocó contra una vaca en la Ruta 46 y destrozó su camioneta",
+   "urgente": false,
+   "vence": "2026-12-02T04:46:12.000Z",
+   "video_bytes": 117590,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-02_0132_08_chacabuco_choc-contra-una-vaca-en-la-rut.mp4",
    "viral": false
   },
   "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna|x": {
@@ -16541,37 +16594,6 @@
  },
  "registro": [
   {
-   "clave": "web:1efd7937-7442-429d-9454-7538e34225e8|x",
-   "cuando": "2026-11-25T09:05:07.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:0f583263-cff5-49e8-af45-ef80b5826e6c|x",
-   "cuando": "2026-11-25T09:05:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:050f605d-892a-436d-9386-3e34bc71592e|x",
-   "cuando": "2026-11-25T09:05:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b06a4d1d8874a038c0afd43",
-   "clave": "web:050f605d-892a-436d-9386-3e34bc71592e|x",
-   "cuando": "2026-11-25T09:05:25.000Z",
-   "dueAt": "2026-11-25T09:08:05.000Z",
-   "evento": "programado"
-  },
-  {
    "buffer_id": "6b06a4d240e1d58d12149ee0",
    "clave": "web:1efd7937-7442-429d-9454-7538e34225e8|x",
    "cuando": "2026-11-25T09:05:25.000Z",
@@ -20693,6 +20715,32 @@
    "cuando": "2026-12-02T02:40:26.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2127951837848301585"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html|x",
+   "cuando": "2026-12-02T09:00:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://noticiasgilenses.com.ar/detuvieron-en-el-centro-de-nuestra-ciudad-a-dos-hombres-armados-y-con-pedido-de-captura/|x",
+   "cuando": "2026-12-02T09:00:23.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31263/siniestro-vial-bajo-la-lluvia-en-alem-y-espana-un-motociclista-trasladado-al-hospital.html|x",
+   "cuando": "2026-12-02T09:00:23.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html|x",
+   "cuando": "2026-12-02T09:00:23.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
   }
  ],
  "tandas": {
@@ -21006,6 +21054,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/rescate-en-un-campo-de-junin.html": "2026-11-25T09:00:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/robo-en-la-madrugada-de-chacabuco.html": "2026-11-13T00:40:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/tragedia-en-una-obra-en-construccion-en.html": "2026-11-22T02:20:21.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": "2026-12-02T09:00:18.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/348152-un-fuerte-temporal-provoco-inundaciones-cortes-de": "2026-11-17T23:40:12.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/347623-liberaron-al-detenido-por-el-millonario-robo-al-co": "2026-11-05T23:20:13.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/347689-un-joven-fue-aprehendido-con-cocaina-durante-un-op": "2026-11-06T22:20:13.000Z",
