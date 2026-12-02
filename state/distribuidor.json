@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-02T09:40:17.000Z"
+   "visto": "2026-12-02T11:00:19.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 4,
-    "sent": 11
+    "scheduled": 0,
+    "sent": 13
    },
    "pausado": false,
-   "visto": "2026-12-02T09:40:17.000Z"
+   "visto": "2026-12-02T11:00:19.000Z"
   }
  },
  "contenidos": {
@@ -12114,19 +12114,20 @@
    "viral": false
   },
   "web:1bf7a42d-9d2b-4806-909d-650e1fa63bf7|x": {
-   "actualizado": "2026-12-02T09:21:09.000Z",
+   "actualizado": "2026-12-02T11:00:19.000Z",
    "buffer_id": "6b0fe3060a296cf1966b26dc",
    "clave": "web:1bf7a42d-9d2b-4806-909d-650e1fa63bf7|x",
    "creado": "2026-12-02T09:19:27.000Z",
    "dueAt": "2026-12-02T10:09:18.000Z",
+   "enviado": "2026-12-02T10:09:31.162Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-02T09:03:44.594Z",
    "id": "web:1bf7a42d-9d2b-4806-909d-650e1fa63bf7",
    "ig_hora": "2026-12-02T10:09:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128069037900882249",
    "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-un-herido-grave-luego-de-un-choque-en-ruta-5-y-acceso-sur",
    "noticia": "nota:mercedes-un-herido-grave-luego-de-un-choque-en-ruta-5-y-acceso-sur",
    "origen": "web",
@@ -13115,14 +13116,14 @@
    "viral": false
   },
   "web:4df76dac-c10e-4473-82f5-03f3255f7eb3|x": {
-   "actualizado": "2026-12-02T09:19:27.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-02T11:00:22.000Z",
+   "buffer_id": "6b0ffa4c35fbc47cf96c0f24",
    "clave": "web:4df76dac-c10e-4473-82f5-03f3255f7eb3|x",
    "creado": "2026-12-02T09:19:27.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-02T12:24:15.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-02T09:05:47.298Z",
    "id": "web:4df76dac-c10e-4473-82f5-03f3255f7eb3",
    "ig_hora": "2026-12-02T12:24:14.000Z",
@@ -13409,19 +13410,20 @@
    "viral": false
   },
   "web:56be9cc2-da3b-4a4a-a37c-91f42a7190f5|x": {
-   "actualizado": "2026-12-02T09:40:17.000Z",
+   "actualizado": "2026-12-02T11:00:19.000Z",
    "buffer_id": "6b0fe78271e01309817e8b49",
    "clave": "web:56be9cc2-da3b-4a4a-a37c-91f42a7190f5|x",
    "creado": "2026-12-02T09:19:27.000Z",
    "dueAt": "2026-12-02T10:54:31.000Z",
+   "enviado": "2026-12-02T10:54:45.982Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-02T09:04:41.644Z",
    "id": "web:56be9cc2-da3b-4a4a-a37c-91f42a7190f5",
    "ig_hora": "2026-12-02T10:54:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128080424555401239",
    "nota_url": "https://www.diariolacampaña.com.ar/n/inclusion-laboral-y-prevencion-dario-corrao-participo-en-buenos-aires",
    "noticia": "nota:inclusion-laboral-y-prevencion-dario-corrao-participo-en-buenos-aires",
    "origen": "web",
@@ -14571,19 +14573,20 @@
    "viral": false
   },
   "web:96abf834-8713-4342-84e2-e2457f8b7222|x": {
-   "actualizado": "2026-12-02T09:21:09.000Z",
+   "actualizado": "2026-12-02T11:00:19.000Z",
    "buffer_id": "6b0fe307e026c1e1e2a577f9",
    "clave": "web:96abf834-8713-4342-84e2-e2457f8b7222|x",
    "creado": "2026-12-02T09:19:27.000Z",
    "dueAt": "2026-12-02T10:24:42.000Z",
+   "enviado": "2026-12-02T10:24:46.085Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-02T09:04:00.845Z",
    "id": "web:96abf834-8713-4342-84e2-e2457f8b7222",
    "ig_hora": "2026-12-02T10:24:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128072875307339782",
    "nota_url": "https://www.diariolacampaña.com.ar/n/coyuntura-nacional-y-local-ramon-biaus-sanguineti-analizo-el-rumbo-de",
    "noticia": "nota:coyuntura-nacional-y-local-ramon-biaus-sanguineti-analizo-el-rumbo-de",
    "origen": "web",
@@ -15115,19 +15118,20 @@
    "viral": false
   },
   "web:b08b37b4-7904-45da-9512-3f9ee96490cd|x": {
-   "actualizado": "2026-12-02T09:21:09.000Z",
+   "actualizado": "2026-12-02T11:00:19.000Z",
    "buffer_id": "6b0fe306e026c1e1e2a57554",
    "clave": "web:b08b37b4-7904-45da-9512-3f9ee96490cd|x",
    "creado": "2026-12-02T09:19:27.000Z",
    "dueAt": "2026-12-02T09:54:30.000Z",
+   "enviado": "2026-12-02T09:54:31.085Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-02T09:03:40.600Z",
    "id": "web:b08b37b4-7904-45da-9512-3f9ee96490cd",
    "ig_hora": "2026-12-02T09:54:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128065262708560321",
    "nota_url": "https://www.diariolacampaña.com.ar/n/salud-publica-chivilcoy-florencia-mesplet-analizo-la-situacion-del",
    "noticia": "nota:salud-publica-chivilcoy-florencia-mesplet-analizo-la-situacion-del",
    "origen": "web",
@@ -16980,38 +16984,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b06d742dfcc141a2abd7e55",
-   "clave": "web:d7b743b0-decb-4fd8-8f34-dc15c4a2e39c|x",
-   "cuando": "2026-11-25T12:40:34.000Z",
-   "dueAt": "2026-11-25T13:08:26.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b06d742981067389cada5ad",
-   "clave": "web:8b10d292-9c09-4b23-af31-8a3268e37c10|x",
-   "cuando": "2026-11-25T12:40:34.000Z",
-   "dueAt": "2026-11-25T13:23:31.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:2e1f463d-cd94-4055-a6a9-a12845b09bf8|x",
-   "cuando": "2026-11-25T13:00:19.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125566107654222311"
-  },
-  {
-   "clave": "web:cae8f993-8dcb-468d-8000-3d7a60bcca52|x",
-   "cuando": "2026-11-25T13:00:19.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125569757764079688"
-  },
-  {
-   "clave": "web:d74994de-502e-4337-9520-6ed2b5a25bae|x",
-   "cuando": "2026-11-25T13:00:19.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125573726221512814"
-  },
   {
    "clave": "web:f698d077-1709-4e35-97fc-3ba2f9d16745|x",
    "cuando": "2026-11-25T13:00:19.000Z",
@@ -21147,6 +21119,37 @@
    "cuando": "2026-12-02T10:40:15.000Z",
    "dueAt": "2026-12-02T12:09:36.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:1bf7a42d-9d2b-4806-909d-650e1fa63bf7|x",
+   "cuando": "2026-12-02T11:00:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128069037900882249"
+  },
+  {
+   "clave": "web:56be9cc2-da3b-4a4a-a37c-91f42a7190f5|x",
+   "cuando": "2026-12-02T11:00:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128080424555401239"
+  },
+  {
+   "clave": "web:96abf834-8713-4342-84e2-e2457f8b7222|x",
+   "cuando": "2026-12-02T11:00:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128072875307339782"
+  },
+  {
+   "clave": "web:b08b37b4-7904-45da-9512-3f9ee96490cd|x",
+   "cuando": "2026-12-02T11:00:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128065262708560321"
+  },
+  {
+   "buffer_id": "6b0ffa4c35fbc47cf96c0f24",
+   "clave": "web:4df76dac-c10e-4473-82f5-03f3255f7eb3|x",
+   "cuando": "2026-12-02T11:00:30.000Z",
+   "dueAt": "2026-12-02T12:24:15.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21184,7 +21187,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-02",
- "ultima_sync": "2026-12-02T09:40:17.000Z",
+ "ultima_sync": "2026-12-02T11:00:19.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",

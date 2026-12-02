@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/12/2026 07:40 (hora AR) · ACTIVO
+Actualizado: 02/12/2026 08:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 02/12/2026 07:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 1 | 6 | 4 | 0 | 0 | 4 |
+| Notas web | X | 15 | 5 | 3 | 3 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 11 enviadas + 4 programadas de 100 por día
+- X: conectado · Buffer: 13 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,21 +27,15 @@ Actualizado: 02/12/2026 07:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (3 esperando)
 - X · Notas web · La Liga Chivilcoyana cerró la temporada 2026 con un par de campeones locales — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Dionisio Caro y sus sensaciones tras quedarse con los 12 kilómetros en el debut  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Argentino imparable: la Primera División goleó a Porteño y se quedó con la punta — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Salva Oteiza organiza un partido de básquet solidario para ayudar a L — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-02T09:19 recibido web:8fb46c64-5502-4908-980a-45e39acb4f77|x 
-- 2026-12-02T09:20 recibido web:868253ea-6fff-430f-9c52-5fc4be2a67dc|x 
-- 2026-12-02T09:20 recibido web:52a28f77-a860-462f-af2d-79aa96ef1597|x 
-- 2026-12-02T09:20 recibido web:01170074-03ff-4730-9158-1a3345323412|x 
-- 2026-12-02T09:20 recibido web:56be9cc2-da3b-4a4a-a37c-91f42a7190f5|x 
 - 2026-12-02T09:20 recibido web:f2f7bd40-8af6-4abd-8bc6-d1a688d41ac8|x 
 - 2026-12-02T09:20 recibido web:96abf834-8713-4342-84e2-e2457f8b7222|x 
 - 2026-12-02T09:20 recibido web:1bf7a42d-9d2b-4806-909d-650e1fa63bf7|x 
@@ -62,3 +56,8 @@ Actualizado: 02/12/2026 07:40 (hora AR) · ACTIVO
 - 2026-12-02T10:00 depurado web:f2f7bd40-8af6-4abd-8bc6-d1a688d41ac8|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-02T10:40 programado web:868253ea-6fff-430f-9c52-5fc4be2a67dc|x 
 - 2026-12-02T10:40 programado web:8fb46c64-5502-4908-980a-45e39acb4f77|x 
+- 2026-12-02T11:00 enviado web:1bf7a42d-9d2b-4806-909d-650e1fa63bf7|x 
+- 2026-12-02T11:00 enviado web:56be9cc2-da3b-4a4a-a37c-91f42a7190f5|x 
+- 2026-12-02T11:00 enviado web:96abf834-8713-4342-84e2-e2457f8b7222|x 
+- 2026-12-02T11:00 enviado web:b08b37b4-7904-45da-9512-3f9ee96490cd|x 
+- 2026-12-02T11:00 programado web:4df76dac-c10e-4473-82f5-03f3255f7eb3|x 
