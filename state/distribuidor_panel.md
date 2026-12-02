@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/12/2026 16:00 (hora AR) · ACTIVO
+Actualizado: 02/12/2026 16:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 11 | 0 | 0 | 0 | 0 | 8 |
+| Notas web | X | 15 | 11 | 0 | 0 | 0 | 0 | 9 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,7 +27,8 @@ Actualizado: 02/12/2026 16:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (4 esperando)
+- TikTok · Recortes de entrevistas · Paula Ares: Emprender en Ramón Biaus no es solo negocio — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Romina Galván: "Pasé hambre y hoy ayudo" — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Erardo Spinelli: El peligro del mal liderazgo laboral en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Dino Bercellini: femicidios en medios de Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -36,12 +37,6 @@ Actualizado: 02/12/2026 16:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-02T13:20 enviado web:2505286e-937a-470b-a348-9e73015a10fd|x 
-- 2026-12-02T13:20 enviado web:4df76dac-c10e-4473-82f5-03f3255f7eb3|x 
-- 2026-12-02T13:20 enviado web:558f0d94-273c-4721-81b6-81b89b26deeb|x 
-- 2026-12-02T13:20 enviado web:8fb46c64-5502-4908-980a-45e39acb4f77|x 
-- 2026-12-02T13:20 enviado web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297|x 
-- 2026-12-02T17:00 entrevista_aprobada entrevistas:job00372 
 - 2026-12-02T17:00 recibido entrevistas:job00372|x 
 - 2026-12-02T17:00 recibido entrevistas:job00372|tiktok 
 - 2026-12-02T17:00 programado entrevistas:job00372|x 
@@ -61,3 +56,9 @@ Actualizado: 02/12/2026 16:00 (hora AR) · ACTIVO
 - 2026-12-02T18:40 recibido entrevistas:job00374|tiktok 
 - 2026-12-02T18:40 enviado entrevistas:job00373|x 
 - 2026-12-02T18:40 programado entrevistas:job00374|x 
+- 2026-12-02T19:20 entrevista_aprobada entrevistas:job00375 
+- 2026-12-02T19:20 recibido entrevistas:job00375|x 
+- 2026-12-02T19:20 recibido entrevistas:job00375|tiktok 
+- 2026-12-02T19:20 recibido web:78758a0a-b45c-4590-9c84-2c39814beefc|x 
+- 2026-12-02T19:20 depurado web:78758a0a-b45c-4590-9c84-2c39814beefc|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-02T19:20 programado entrevistas:job00375|x 

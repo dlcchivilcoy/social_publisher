@@ -1249,6 +1249,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00374.mp4",
    "youtube_url": "https://youtu.be/0YMZHBjFvZE"
   },
+  "entrevistas:job00375": {
+   "descripcion": "Paula Ares, organizadora de Biaus al Disco y dueña de La Pituca en Ramón Biaus, partido de Chivilcoy, explicó que abrir un restaurante rural va más allá de lo comercial. Aseguró que recibir gente en su local es como abrir las puertas de su propia casa.",
+   "duracion_seg": null,
+   "entrevistado": "Paula Ares",
+   "generado": "2026-12-02T19:20:17.000Z",
+   "id": "entrevistas:job00375",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Paula Ares: Emprender en Ramón Biaus no es solo negocio",
+   "urgente": false,
+   "video_bytes": 28584191,
+   "video_mb": 27.3,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00375.mp4",
+   "youtube_url": "https://youtu.be/ihsGfY6n8ng"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -4151,6 +4172,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/henry-bell-sociedad-chivilcoy-henry-bell-celebro-su-aniversario-con",
    "volanta": "Henry Bell · Sociedad"
+  },
+  "web:78758a0a-b45c-4590-9c84-2c39814beefc": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Una ciclista de 17 años fue hospitalizada tras chocar con un auto CHIVILCOY.– La adolescente fue asistida por el SAME y trasladada al Hospital Municipal para una evaluación médica. En el siniestro estuvo involucrado un Toyota Etios. Una adolescente de 17 años que circulaba en bicicleta fue trasladada al Hospital Municipal luego de protagonizar una colisión con un automóvil este miércoles 2 de diciembre, en la esquina de Lavalle y Las Heras, en Chivilcoy. Por circunstancias que...",
+   "generado": "2026-12-02T19:17:09.884Z",
+   "id": "web:78758a0a-b45c-4590-9c84-2c39814beefc",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_220d9bb019cc42d0841bc2b69a3949e5~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-ciclista-de-17-anos-fue",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Una ciclista de 17 años fue hospitalizada tras chocar con un auto",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-una-ciclista-de-17-anos-fue",
+   "volanta": "Chivilcoy · Accidente"
   },
   "web:794daf57-3bf9-4a6f-b86f-2619bcbbdf44": {
    "categoria": "",
@@ -10313,6 +10353,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00374.mp4",
    "viral": false
   },
+  "entrevistas:job00375|tiktok": {
+   "actualizado": "2026-12-02T19:20:17.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00375|tiktok",
+   "creado": "2026-12-02T19:20:17.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-02T19:20:17.000Z",
+   "id": "entrevistas:job00375",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Paula Ares: Emprender en Ramón Biaus no es solo negocio\n\nPaula Ares, organizadora de Biaus al Disco y dueña de La Pituca en Ramón Biaus, partido de Chivilcoy, explicó que abrir un restaurante rural va más allá de lo comercial. Aseguró que recibir gente en su local es como abrir las puertas de su propia casa.\n\nhttps://youtu.be/ihsGfY6n8ng\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Paula Ares: Emprender en Ramón Biaus no es solo negocio",
+   "urgente": false,
+   "vence": "2026-12-04T19:20:17.000Z",
+   "video_bytes": 28584191,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00375.mp4",
+   "viral": false
+  },
+  "entrevistas:job00375|x": {
+   "actualizado": "2026-12-02T19:20:24.000Z",
+   "buffer_id": "6b106f7ab2444d5a5ddbde8e",
+   "clave": "entrevistas:job00375|x",
+   "creado": "2026-12-02T19:20:17.000Z",
+   "dueAt": "2026-12-02T19:22:00.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-02T19:20:17.000Z",
+   "id": "entrevistas:job00375",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:ares-biaus-emprender-negocio-paula-ramon-solo",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Paula Ares: Emprender en Ramón Biaus no es solo negocio\n\nPaula Ares, dueña de La Pituca, explicó que abrir un restaurante rural va más allá de lo comercial. Aseguró que recibir gente allí es como abrir su propia casa.\n\nhttps://youtu.be/ihsGfY6n8ng",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Paula Ares: Emprender en Ramón Biaus no es solo negocio",
+   "urgente": false,
+   "vence": "2026-12-02T21:20:17.000Z",
+   "video_bytes": 28584191,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00375.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -14490,6 +14586,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:78758a0a-b45c-4590-9c84-2c39814beefc|x": {
+   "actualizado": "2026-12-02T19:20:24.000Z",
+   "buffer_id": "",
+   "clave": "web:78758a0a-b45c-4590-9c84-2c39814beefc|x",
+   "creado": "2026-12-02T19:20:17.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-02T19:17:09.884Z",
+   "id": "web:78758a0a-b45c-4590-9c84-2c39814beefc",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-ciclista-de-17-anos-fue",
+   "noticia": "nota:chivilcoy-accidente-chivilcoy-una-ciclista-de-17-anos-fue",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Una ciclista de 17 años fue hospitalizada tras chocar con un auto\n\nLa joven fue asistida por el SAME y trasladada al Hospital Municipal para una evaluación médica. En el siniestro estuvo involucrado un Toyota Etios.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-ciclista-de-17-anos-fue",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Una ciclista de 17 años fue hospitalizada tras chocar con un auto",
+   "urgente": false,
+   "vence": "2026-12-02T23:17:09.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:794daf57-3bf9-4a6f-b86f-2619bcbbdf44|x": {
    "actualizado": "2026-11-26T10:40:14.000Z",
    "buffer_id": "6b07f6cc17fc84b971bb13ec",
@@ -17582,48 +17705,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00351|tiktok",
-   "cuando": "2026-11-25T20:20:18.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b0743036d6a7603c626421d",
-   "clave": "entrevistas:job00351|x",
-   "cuando": "2026-11-25T20:20:19.000Z",
-   "dueAt": "2026-11-25T20:22:11.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00352",
-   "cuando": "2026-11-25T21:00:19.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00352|x",
-   "cuando": "2026-11-25T21:00:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00352|tiktok",
-   "cuando": "2026-11-25T21:00:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwwi0l704484_01.mp4|x",
-   "cuando": "2026-11-25T21:00:20.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125676474170536404"
-  },
   {
    "clave": "entrevistas:job00350|x",
    "cuando": "2026-11-25T21:00:20.000Z",
@@ -21747,6 +21828,48 @@
    "cuando": "2026-12-02T18:40:26.000Z",
    "dueAt": "2026-12-02T18:42:06.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00375",
+   "cuando": "2026-12-02T19:20:17.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00375|x",
+   "cuando": "2026-12-02T19:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00375|tiktok",
+   "cuando": "2026-12-02T19:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "web:78758a0a-b45c-4590-9c84-2c39814beefc|x",
+   "cuando": "2026-12-02T19:20:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:78758a0a-b45c-4590-9c84-2c39814beefc|x",
+   "cuando": "2026-12-02T19:20:24.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "buffer_id": "6b106f7ab2444d5a5ddbde8e",
+   "clave": "entrevistas:job00375|x",
+   "cuando": "2026-12-02T19:20:26.000Z",
+   "dueAt": "2026-12-02T19:22:00.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21954,6 +22077,7 @@
   "entrevistas:job00372": "2026-12-02T17:00:22.000Z",
   "entrevistas:job00373": "2026-12-02T17:40:14.000Z",
   "entrevistas:job00374": "2026-12-02T18:40:15.000Z",
+  "entrevistas:job00375": "2026-12-02T19:20:17.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
@@ -22342,6 +22466,7 @@
   "web:747d5ae9-2756-46ee-8d93-309ec883e498": "2026-11-18T10:02:51.000Z",
   "web:761944f8-e1c1-436a-9ef1-bf5df2286672": "2026-11-15T01:20:17.000Z",
   "web:764b2539-78a7-4f05-92a1-20413bf6f24b": "2026-11-15T18:00:17.000Z",
+  "web:78758a0a-b45c-4590-9c84-2c39814beefc": "2026-12-02T19:20:17.000Z",
   "web:794daf57-3bf9-4a6f-b86f-2619bcbbdf44": "2026-11-26T09:06:23.000Z",
   "web:79b2a1c9-ea02-4daf-9e3e-3dd29dd81958": "2026-11-16T10:03:28.000Z",
   "web:7a38384a-57c1-43f8-a275-9335467a7e1b": "2026-11-16T10:03:28.000Z",
