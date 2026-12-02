@@ -5148,25 +5148,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/palabra-arte-y-justicia-colectivo-por-la-memoria-de-chivilcoy-charla",
    "volanta": "“Palabra Arte y Justicia”"
   },
-  "web:d8d9e806-dc3e-4887-b796-d8971d445e58": {
-   "categoria": "",
-   "descripcion": "PAMI Chivilcoy espera nuevas autoridades y habría demoras en trámites PAMI Chivilcoy continúa a la espera de la definición de sus nuevas autoridades tras la salida de Federico Feminella y Guillermo Giuri, lo que dejó dos cargos vacantes. La demora en cubrir esas responsabilidades habría provocado dificultades en trámites de jubilados y pensionados vinculados con autorizaciones, cobertura médica y otros servicios. Mientras se aguardan las designaciones, en la sede de avenida Villarino y Biedma...",
-   "generado": "2026-11-21T23:43:19.912Z",
-   "id": "web:d8d9e806-dc3e-4887-b796-d8971d445e58",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_e3d78b720d514c4e8db0702b880988ff~mv2.webp",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-pami-chivilcoy-espera-nuevas-autoridades-y-habria",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "PAMI Chivilcoy espera nuevas autoridades y habría demoras en trámites",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-salud-pami-chivilcoy-espera-nuevas-autoridades-y-habria",
-   "volanta": "Chivilcoy · Salud"
-  },
   "web:d9830c7a-a731-4ed2-b3ed-124084977d6f": {
    "categoria": "",
    "descripcion": "Alberti licita una planta potabilizadora y Chivilcoy mantiene el reclamo Arsénico en el agua: Alberti licita una planta de más de $4.668 millones y Chivilcoy mantiene el reclamo por obras. La Provincia convocó a licitación para construir una planta de ósmosis inversa en Alberti, tras un amparo iniciado por vecinos en 2010. En Chivilcoy, continúa el reclamo por el cumplimiento de las sentencias que exigen reducir la presencia de arsénico en el agua de red. La construcción de una planta...",
@@ -15639,33 +15620,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:d8d9e806-dc3e-4887-b796-d8971d445e58|x": {
-   "actualizado": "2026-11-22T00:00:26.000Z",
-   "buffer_id": "",
-   "clave": "web:d8d9e806-dc3e-4887-b796-d8971d445e58|x",
-   "creado": "2026-11-22T00:00:17.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-21T23:43:19.912Z",
-   "id": "web:d8d9e806-dc3e-4887-b796-d8971d445e58",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-pami-chivilcoy-espera-nuevas-autoridades-y-habria",
-   "noticia": "nota:chivilcoy-salud-pami-chivilcoy-espera-nuevas-autoridades-y-habria",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "PAMI Chivilcoy espera nuevas autoridades y habría demoras en trámites\n\nLa falta de designación de cargos vacantes habría provocado dificultades en trámites de jubilados vinculados con autorizaciones y cobertura médica.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-salud-pami-chivilcoy-espera-nuevas-autoridades-y-habria",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "PAMI Chivilcoy espera nuevas autoridades y habría demoras en trámites",
-   "urgente": false,
-   "vence": "2026-11-22T03:43:19.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:d9830c7a-a731-4ed2-b3ed-124084977d6f|x": {
    "actualizado": "2026-11-26T12:20:21.000Z",
    "buffer_id": "6b081f5896d200044e42652a",
@@ -20887,7 +20841,6 @@
   "policiales:https://infociudad.com.ar/actualidad/intento-robar-una-moto-de-un-deposito-y-termino-detenido/": "2026-11-02T22:40:16.000Z",
   "policiales:https://junin24.com/locales/comerciante-sufrio-en-su-local-dos-robos-en-menos-de-una-semana-estamos-podridos": "2026-11-16T23:20:29.000Z",
   "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos": "2026-11-25T02:20:14.000Z",
-  "policiales:https://junin24.com/locales/solo-danos-materiales-como-consecuencia-de-un-principio-de-incendio-en-una-cocina": "2026-11-02T00:20:13.000Z",
   "policiales:https://junin24.com/locales/tratan-de-recuperar-una-bicicleta-robada": "2026-11-24T09:00:22.000Z",
   "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin": "2026-11-26T02:20:23.000Z",
   "policiales:https://junin24.com/noticias/chivilcoy-un-joven-de-22-anos-murio-tras-un-choque-entre-dos-motocicletas": "2026-11-15T23:20:14.000Z",
