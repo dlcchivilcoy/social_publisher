@@ -1,19 +1,19 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/12/2026 14:00 (hora AR) · ACTIVO
+Actualizado: 02/12/2026 14:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 11 | 0 | 0 | 0 | 0 | 5 |
+| Notas web | X | 15 | 11 | 0 | 0 | 0 | 0 | 7 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 18 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 19 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -34,11 +34,6 @@ Actualizado: 02/12/2026 14:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-02T11:00 enviado web:1bf7a42d-9d2b-4806-909d-650e1fa63bf7|x 
-- 2026-12-02T11:00 enviado web:56be9cc2-da3b-4a4a-a37c-91f42a7190f5|x 
-- 2026-12-02T11:00 enviado web:96abf834-8713-4342-84e2-e2457f8b7222|x 
-- 2026-12-02T11:00 enviado web:b08b37b4-7904-45da-9512-3f9ee96490cd|x 
-- 2026-12-02T11:00 programado web:4df76dac-c10e-4473-82f5-03f3255f7eb3|x 
 - 2026-12-02T11:20 programado web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297|x 
 - 2026-12-02T11:40 programado web:2505286e-937a-470b-a348-9e73015a10fd|x 
 - 2026-12-02T11:40 programado web:558f0d94-273c-4721-81b6-81b89b26deeb|x 
@@ -59,3 +54,8 @@ Actualizado: 02/12/2026 14:00 (hora AR) · ACTIVO
 - 2026-12-02T17:00 recibido entrevistas:job00372|x 
 - 2026-12-02T17:00 recibido entrevistas:job00372|tiktok 
 - 2026-12-02T17:00 programado entrevistas:job00372|x 
+- 2026-12-02T17:20 recibido web:51e4667e-1986-423e-8932-f7602daaa319|x 
+- 2026-12-02T17:20 recibido web:40370f15-69bb-4609-9a65-1d78bdc86e28|x 
+- 2026-12-02T17:20 depurado web:51e4667e-1986-423e-8932-f7602daaa319|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-02T17:20 depurado web:40370f15-69bb-4609-9a65-1d78bdc86e28|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-02T17:20 enviado entrevistas:job00372|x 

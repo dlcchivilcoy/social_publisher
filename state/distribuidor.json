@@ -17,7 +17,7 @@
     "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-02T13:20:20.000Z"
+   "visto": "2026-12-02T17:20:25.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 18
+    "sent": 19
    },
    "pausado": false,
-   "visto": "2026-12-02T13:20:20.000Z"
+   "visto": "2026-12-02T17:20:25.000Z"
   }
  },
  "contenidos": {
@@ -3407,6 +3407,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/panorama-laboral-local-fernando-antonelli-advirtio-sobre-despidos-y",
    "volanta": "PANORAMA LABORAL LOCAL"
   },
+  "web:40370f15-69bb-4609-9a65-1d78bdc86e28": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Limpiaron más de mil metros de canal para prevenir anegamientos Con el objetivo de reforzar la prevención ante los pronósticos de tormentas intensas y fenómenos climáticos adversos como El Niño, el Municipio intensificó las tareas de mantenimiento hídrico en las localidades rurales del partido de Chivilcoy. En Palemón Huergo se concretó una profunda limpieza y despeje en 1.100 metros del canal principal del pueblo, replicando en la zona rural el mismo plan preventivo que se ejecuta...",
+   "generado": "2026-12-02T17:00:57.210Z",
+   "id": "web:40370f15-69bb-4609-9a65-1d78bdc86e28",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_22649fc2e5834a2bafa7c0d7f5de6b51~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/palemon-huergo-sociedad-chivilcoy-limpiaron-mas-de-mil-metros-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Limpiaron más de mil metros de canal para prevenir anegamientos",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/palemon-huergo-sociedad-chivilcoy-limpiaron-mas-de-mil-metros-de",
+   "volanta": "Palemón Huergo · Sociedad"
+  },
   "web:418d89ff-d0d5-4393-a00a-aa5a186423df": {
    "categoria": "",
    "descripcion": "Fotografía: Muestra Colectiva Fin de Año: Miradas que cuentan...imágenes que perduran El pasado viernes 20, tuvo lugar la exposición fotográfica de los artistas; Pedro Gabastou, Alicia Galante, Camila Racciatti y Rogelio Zillotti, en el ATENEO Cultural \" Jorge Luis BORGES \" sito en Humberto Primero y Pasaje Fournier. La exposición dio apertura a las 20.30 horas con un numeroso público quienes pudieron apreciar maravillosas tomas captadas por los expositores asimismo se extendió durante sábado...",
@@ -3615,6 +3634,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
    "volanta": "Chivilcoy · Cultura"
+  },
+  "web:51e4667e-1986-423e-8932-f7602daaa319": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Un auto se incendió por completo en Basso Dastugue y Las Heras Un Volkswagen Gol Country sufrió pérdidas totales al incendiarse este miércoles por la mañana en la intersección de Basso Dastugue y Las Heras, en Chivilcoy. Sus dos ocupantes lograron descender a tiempo y resultaron ilesos. La alerta ingresó al cuartel de Bomberos Voluntarios alrededor de las 11:20. Una dotación integrada por siete efectivos, a cargo del jefe del cuerpo activo, Héctor Alagia, acudió al lugar y encontró...",
+   "generado": "2026-12-02T17:08:11.623Z",
+   "id": "web:51e4667e-1986-423e-8932-f7602daaa319",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_b556601dce314aa181e85f9e4ab6e536~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-siniestro-chivilcoy-un-auto-se-incendio-por-completo-en",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Un auto se incendió por completo en Basso Dastugue y Las Heras",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-siniestro-chivilcoy-un-auto-se-incendio-por-completo-en",
+   "volanta": "Chivilcoy · Siniestro"
   },
   "web:52a28f77-a860-462f-af2d-79aa96ef1597": {
    "categoria": "",
@@ -10073,18 +10111,19 @@
    "viral": false
   },
   "entrevistas:job00372|x": {
-   "actualizado": "2026-12-02T17:00:27.000Z",
+   "actualizado": "2026-12-02T17:20:25.000Z",
    "buffer_id": "6b104eb626f83a23d9d0ed08",
    "clave": "entrevistas:job00372|x",
    "creado": "2026-12-02T17:00:22.000Z",
    "dueAt": "2026-12-02T17:02:13.000Z",
+   "enviado": "2026-12-02T17:12:41.106Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-02T17:00:22.000Z",
    "id": "entrevistas:job00372",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128175531052974109",
    "nota_url": "",
    "noticia": "titulo:bercellini-chivilcoy-dino-femicidios-medios",
    "origen": "entrevistas",
@@ -13100,6 +13139,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:40370f15-69bb-4609-9a65-1d78bdc86e28|x": {
+   "actualizado": "2026-12-02T17:20:25.000Z",
+   "buffer_id": "",
+   "clave": "web:40370f15-69bb-4609-9a65-1d78bdc86e28|x",
+   "creado": "2026-12-02T17:20:13.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-02T17:00:57.210Z",
+   "id": "web:40370f15-69bb-4609-9a65-1d78bdc86e28",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/palemon-huergo-sociedad-chivilcoy-limpiaron-mas-de-mil-metros-de",
+   "noticia": "nota:palemon-huergo-sociedad-chivilcoy-limpiaron-mas-de-mil-metros-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Limpiaron más de mil metros de canal para prevenir anegamientos\n\nhttps://www.diariolacampaña.com.ar/n/palemon-huergo-sociedad-chivilcoy-limpiaron-mas-de-mil-metros-de",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Limpiaron más de mil metros de canal para prevenir anegamientos",
+   "urgente": false,
+   "vence": "2026-12-02T21:00:57.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:418d89ff-d0d5-4393-a00a-aa5a186423df|x": {
    "actualizado": "2026-11-24T10:40:15.000Z",
    "buffer_id": "6b0556ef11153f46452b3837",
@@ -13477,6 +13543,33 @@
    "titulo": "Chivilcoy: La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro",
    "urgente": false,
    "vence": "2026-11-29T04:32:08.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:51e4667e-1986-423e-8932-f7602daaa319|x": {
+   "actualizado": "2026-12-02T17:20:25.000Z",
+   "buffer_id": "",
+   "clave": "web:51e4667e-1986-423e-8932-f7602daaa319|x",
+   "creado": "2026-12-02T17:20:13.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-02T17:08:11.623Z",
+   "id": "web:51e4667e-1986-423e-8932-f7602daaa319",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-siniestro-chivilcoy-un-auto-se-incendio-por-completo-en",
+   "noticia": "nota:chivilcoy-siniestro-chivilcoy-un-auto-se-incendio-por-completo-en",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Un auto se incendió por completo en Basso Dastugue y Las Heras\n\nUn Volkswagen Gol Country sufrió pérdidas totales. Sus dos ocupantes lograron descender a tiempo y resultaron ilesos. Bomberos Voluntarios acudieron al lugar.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-siniestro-chivilcoy-un-auto-se-incendio-por-completo-en",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Un auto se incendió por completo en Basso Dastugue y Las Heras",
+   "urgente": false,
+   "vence": "2026-12-02T21:08:11.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -17288,43 +17381,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00349|x",
-   "cuando": "2026-11-25T19:00:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00349|tiktok",
-   "cuando": "2026-11-25T19:00:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b07304803e79bc5c6f80b2a",
-   "clave": "entrevistas:job00349|x",
-   "cuando": "2026-11-25T19:00:24.000Z",
-   "dueAt": "2026-11-25T19:02:39.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:86d44e99-7320-4ee4-bcfb-52ce147d042c|x",
-   "cuando": "2026-11-25T19:20:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:86d44e99-7320-4ee4-bcfb-52ce147d042c|x",
-   "cuando": "2026-11-25T19:20:19.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
   {
    "clave": "entrevistas:job00350",
    "cuando": "2026-11-25T19:40:15.000Z",
@@ -21458,6 +21514,40 @@
    "cuando": "2026-12-02T17:00:39.000Z",
    "dueAt": "2026-12-02T17:02:13.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:51e4667e-1986-423e-8932-f7602daaa319|x",
+   "cuando": "2026-12-02T17:20:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:40370f15-69bb-4609-9a65-1d78bdc86e28|x",
+   "cuando": "2026-12-02T17:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:51e4667e-1986-423e-8932-f7602daaa319|x",
+   "cuando": "2026-12-02T17:20:25.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:40370f15-69bb-4609-9a65-1d78bdc86e28|x",
+   "cuando": "2026-12-02T17:20:25.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "entrevistas:job00372|x",
+   "cuando": "2026-12-02T17:20:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128175531052974109"
   }
  ],
  "tandas": {
@@ -21495,7 +21585,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-02",
- "ultima_sync": "2026-12-02T13:20:20.000Z",
+ "ultima_sync": "2026-12-02T17:20:25.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -21559,7 +21649,6 @@
   "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": "2026-11-30T02:20:12.000Z",
   "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": "2026-11-30T18:40:13.000Z",
   "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4": "2026-12-02T12:00:22.000Z",
-  "entrevistas:job00270": "2026-11-02T17:20:15.000Z",
   "entrevistas:job00271": "2026-11-03T17:00:23.000Z",
   "entrevistas:job00272": "2026-11-03T17:40:15.000Z",
   "entrevistas:job00273": "2026-11-03T20:20:21.000Z",
@@ -21946,6 +22035,7 @@
   "web:3eafe838-318c-4ddb-95e3-9d06fd8cab1c": "2026-11-15T01:20:17.000Z",
   "web:3f8887ff-4fa1-4011-9138-62d2d037d36b": "2026-11-23T09:03:47.000Z",
   "web:3fae7597-04b8-4378-8e2d-22c4f444cefd": "2026-11-04T10:20:13.000Z",
+  "web:40370f15-69bb-4609-9a65-1d78bdc86e28": "2026-12-02T17:20:13.000Z",
   "web:418d89ff-d0d5-4393-a00a-aa5a186423df": "2026-11-24T09:03:24.000Z",
   "web:41ee3e32-bcc0-459d-bd54-85372c380544": "2026-11-17T09:00:20.000Z",
   "web:43a80259-224c-4361-b631-3814b78880dc": "2026-11-20T09:03:47.000Z",
@@ -21980,6 +22070,7 @@
   "web:512d8f8c-4b67-478b-90a4-9a8f2c6c2110": "2026-11-20T13:40:15.000Z",
   "web:5162e6cd-e108-4256-af2d-a246c9d8c866": "2026-11-29T00:40:13.000Z",
   "web:51d406e0-8d07-4bc1-b1c2-9567feb03776": "2026-11-11T10:02:35.000Z",
+  "web:51e4667e-1986-423e-8932-f7602daaa319": "2026-12-02T17:20:13.000Z",
   "web:520b9327-4abb-4720-aa44-9684331b9ca6": "2026-11-04T22:40:21.000Z",
   "web:5296a026-93a3-4ae5-a568-78482a52580c": "2026-11-15T17:00:25.000Z",
   "web:52a28f77-a860-462f-af2d-79aa96ef1597": "2026-12-02T09:19:27.000Z",
