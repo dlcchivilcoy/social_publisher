@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/12/2026 09:40 (hora AR) · ACTIVO
+Actualizado: 02/12/2026 10:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 02/12/2026 09:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Notas web | X | 15 | 6 | 5 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,14 +27,12 @@ Actualizado: 02/12/2026 09:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · Deportivo Colón se consagró campeón del Torneo Clausura de Primera División — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-02T09:21 programado web:1bf7a42d-9d2b-4806-909d-650e1fa63bf7|x 
 - 2026-12-02T09:21 programado web:96abf834-8713-4342-84e2-e2457f8b7222|x 
 - 2026-12-02T09:21 programado web:2de17341-2c23-447c-ab90-f15b4a861b18|x 
 - 2026-12-02T09:40 enviado web:4fb94b58-2605-4cbb-bc3e-7533aa38482b|x 
@@ -59,3 +57,4 @@ Actualizado: 02/12/2026 09:40 (hora AR) · ACTIVO
 - 2026-12-02T12:00 recibido web:e5050785-ce1d-47e8-992a-27a70bf846fb|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-02T12:00 enviado web:868253ea-6fff-430f-9c52-5fc4be2a67dc|x 
 - 2026-12-02T12:00 programado bot:video_matias-zucchi_mx61swpsfqn3_01.mp4|x 
+- 2026-12-02T13:00 programado bot:video_matias-zucchi_mx61swpsfqn3_01.mp4|tiktok 
