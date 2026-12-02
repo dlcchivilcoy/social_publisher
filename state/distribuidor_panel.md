@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/12/2026 14:20 (hora AR) · ACTIVO
+Actualizado: 02/12/2026 14:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,17 +27,14 @@ Actualizado: 02/12/2026 14:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- TikTok · Recortes de entrevistas · Erardo Spinelli: El peligro del mal liderazgo laboral en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Dino Bercellini: femicidios en medios de Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-02T11:20 programado web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297|x 
-- 2026-12-02T11:40 programado web:2505286e-937a-470b-a348-9e73015a10fd|x 
-- 2026-12-02T11:40 programado web:558f0d94-273c-4721-81b6-81b89b26deeb|x 
-- 2026-12-02T12:00 recibido bot:video_matias-zucchi_mx61swpsfqn3_01.mp4|x 
 - 2026-12-02T12:00 recibido bot:video_matias-zucchi_mx61swpsfqn3_01.mp4|tiktok 
 - 2026-12-02T12:00 recibido web:e5050785-ce1d-47e8-992a-27a70bf846fb|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-02T12:00 enviado web:868253ea-6fff-430f-9c52-5fc4be2a67dc|x 
@@ -59,3 +56,7 @@ Actualizado: 02/12/2026 14:20 (hora AR) · ACTIVO
 - 2026-12-02T17:20 depurado web:51e4667e-1986-423e-8932-f7602daaa319|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-02T17:20 depurado web:40370f15-69bb-4609-9a65-1d78bdc86e28|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-02T17:20 enviado entrevistas:job00372|x 
+- 2026-12-02T17:40 entrevista_aprobada entrevistas:job00373 
+- 2026-12-02T17:40 recibido entrevistas:job00373|x 
+- 2026-12-02T17:40 recibido entrevistas:job00373|tiktok 
+- 2026-12-02T17:40 programado entrevistas:job00373|x 
