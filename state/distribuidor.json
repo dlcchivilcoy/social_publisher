@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 25,
-    "scheduled": 0,
-    "sent": 1
+    "scheduled": 2,
+    "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-02T21:00:20.000Z"
+   "visto": "2026-12-02T22:00:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 18
    },
    "pausado": false,
-   "visto": "2026-12-02T21:00:20.000Z"
+   "visto": "2026-12-02T22:00:20.000Z"
   }
  },
  "contenidos": {
@@ -2768,25 +2768,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/paso-por-chivilcoy-franco-flexas-recorre-a-pie-la-provincia-de-buenos",
    "volanta": "Paso por Chivilcoy"
-  },
-  "web:0631a52f-24c6-4511-a712-b95f4a815afb": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Se lleva a cabo la quinta edición de la FLICH en Racing Club En el salón de Racing Club se lleva a cabo la quinta edición de la FLICH, el festival y feria del libro independiente de Chivilcoy, con stands de distintas editoriales, instituciones y escritores independientes. Asimismo, se realizan entrevistas a destacados autores nacionales y habrá un cierre musical a cargo de Miss Bolivia.",
-   "generado": "2026-11-22T21:24:09.084Z",
-   "id": "web:0631a52f-24c6-4511-a712-b95f4a815afb",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_cfcfb3670c6c4ce7bd2a119d36d0f387~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-se-lleva-a-cabo-la-quinta-edicion-de-la",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Se lleva a cabo la quinta edición de la FLICH en Racing Club",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-se-lleva-a-cabo-la-quinta-edicion-de-la",
-   "volanta": "Chivilcoy · Cultura"
   },
   "web:06a62431-1821-4e06-8415-f2cee6c6ab22": {
    "categoria": "",
@@ -6088,43 +6069,6 @@
    "titulo": "Se lleva a cabo la quinta edición de la FLICH en Racing Club",
    "urgente": false,
    "vence": "2026-11-24T21:25:37.000Z",
-   "video_bytes": 8785187,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_0b62713fe392f66c.mp4",
-   "viral": false
-  },
-  "bot:video_matias-zucchi_mwscbcaibvm2_01.mp4|x": {
-   "actualizado": "2026-11-22T22:00:16.000Z",
-   "buffer_id": "6b03614dd5eabfb8cce071ff",
-   "clave": "bot:video_matias-zucchi_mwscbcaibvm2_01.mp4|x",
-   "creado": "2026-11-22T21:40:18.000Z",
-   "dueAt": "2026-11-22T21:42:03.000Z",
-   "enviado": "2026-11-22T21:42:26.627Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-22T21:25:37.000Z",
-   "id": "bot:video_matias-zucchi_mwscbcaibvm2_01.mp4",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2124619539493040343",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 97,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-se-lleva-a-cabo-la-quinta-edicion-de-la",
-   "noticia": "nota:chivilcoy-cultura-chivilcoy-se-lleva-a-cabo-la-quinta-edicion-de-la",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Se lleva a cabo la quinta edición de la FLICH en Racing Club\n\nEn las instalaciones de Racing Club se lleva a cabo la quinta edición de la FLICH, el tradicional festival y feria del libro independiente de Chivilcoy.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-se-lleva-a-cabo-la-quinta-edicion-de-la",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Se lleva a cabo la quinta edición de la FLICH en Racing Club",
-   "urgente": false,
-   "vence": "2026-11-22T23:25:37.000Z",
    "video_bytes": 8785187,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_0b62713fe392f66c.mp4",
    "viral": false
@@ -10300,19 +10244,20 @@
    "viral": false
   },
   "entrevistas:job00374|tiktok": {
-   "actualizado": "2026-12-02T21:00:40.000Z",
+   "actualizado": "2026-12-02T22:00:20.000Z",
    "buffer_id": "6b1087149850d5cafe688ccb",
    "categoria": "",
    "clave": "entrevistas:job00374|tiktok",
    "creado": "2026-12-02T18:40:15.000Z",
    "dueAt": "2026-12-02T21:43:08.000Z",
+   "enviado": "2026-12-02T21:44:58.560Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-02T18:40:15.000Z",
    "id": "entrevistas:job00374",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7714825549067275527",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -10357,19 +10302,20 @@
    "viral": false
   },
   "entrevistas:job00375|tiktok": {
-   "actualizado": "2026-12-02T21:00:40.000Z",
+   "actualizado": "2026-12-02T22:00:20.000Z",
    "buffer_id": "6b10870d06e10dd98ffc4bf6",
    "categoria": "",
    "clave": "entrevistas:job00375|tiktok",
    "creado": "2026-12-02T19:20:17.000Z",
    "dueAt": "2026-12-02T21:23:45.000Z",
+   "enviado": "2026-12-02T21:25:28.718Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-02T19:20:17.000Z",
    "id": "entrevistas:job00375",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7714820521984036148",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -10414,19 +10360,20 @@
    "viral": false
   },
   "entrevistas:job00376|tiktok": {
-   "actualizado": "2026-12-02T21:00:40.000Z",
+   "actualizado": "2026-12-02T22:00:20.000Z",
    "buffer_id": "6b1086fb47f2388f26465cc8",
    "categoria": "",
    "clave": "entrevistas:job00376|tiktok",
    "creado": "2026-12-02T19:40:23.000Z",
    "dueAt": "2026-12-02T21:03:31.000Z",
+   "enviado": "2026-12-02T21:06:15.170Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-02T19:40:23.000Z",
    "id": "entrevistas:job00376",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7714815033506565428",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -12197,31 +12144,6 @@
    "titulo": "Franco Flexas recorre a pie la provincia de Buenos Aires: de Los Toldos a La Plata, pueblo por pueblo",
    "urgente": false,
    "vence": "2026-11-25T13:02:14.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:0631a52f-24c6-4511-a712-b95f4a815afb|x": {
-   "actualizado": "2026-11-22T21:40:18.000Z",
-   "buffer_id": "",
-   "clave": "web:0631a52f-24c6-4511-a712-b95f4a815afb|x",
-   "creado": "2026-11-22T21:40:18.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-11-22T21:24:09.084Z",
-   "id": "web:0631a52f-24c6-4511-a712-b95f4a815afb",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-se-lleva-a-cabo-la-quinta-edicion-de-la",
-   "noticia": "nota:chivilcoy-cultura-chivilcoy-se-lleva-a-cabo-la-quinta-edicion-de-la",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Se lleva a cabo la quinta edición de la FLICH en Racing Club",
-   "urgente": false,
-   "vence": "2026-11-23T01:24:09.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -17740,24 +17662,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00351|tiktok",
-   "cuando": "2026-11-25T22:20:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7712227904884706566"
-  },
-  {
-   "clave": "entrevistas:job00352|tiktok",
-   "cuando": "2026-11-25T22:20:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7712222794179792146"
-  },
-  {
-   "clave": "entrevistas:job00352|x",
-   "cuando": "2026-11-25T22:20:22.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125697001740214286"
-  },
-  {
    "clave": "web:b0b9173e-bae3-4c9c-a326-c2f824151b29|x",
    "cuando": "2026-11-25T22:40:22.000Z",
    "estado": "pendiente",
@@ -21905,6 +21809,24 @@
    "cuando": "2026-12-02T21:01:20.000Z",
    "dueAt": "2026-12-02T22:23:08.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00374|tiktok",
+   "cuando": "2026-12-02T22:00:21.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7714825549067275527"
+  },
+  {
+   "clave": "entrevistas:job00375|tiktok",
+   "cuando": "2026-12-02T22:00:21.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7714820521984036148"
+  },
+  {
+   "clave": "entrevistas:job00376|tiktok",
+   "cuando": "2026-12-02T22:00:21.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7714815033506565428"
   }
  ],
  "tandas": {
@@ -21942,7 +21864,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-02",
- "ultima_sync": "2026-12-02T21:00:20.000Z",
+ "ultima_sync": "2026-12-02T22:00:20.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",

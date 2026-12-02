@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/12/2026 18:40 (hora AR) · ACTIVO
+Actualizado: 02/12/2026 19:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 5 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 3 | 2 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -14,11 +14,11 @@ Actualizado: 02/12/2026 18:40 (hora AR) · ACTIVO
 
 ## Canales
 - X: conectado · Buffer: 18 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 4 enviadas + 2 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 41 · likes 0
-- X · Reels del bot: 18 con métricas · mediana vistas/impresiones 62 · likes 0
+- X · Reels del bot: 17 con métricas · mediana vistas/impresiones 53 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 51 · likes 0
 - X · Notas web: 88 con métricas · mediana vistas/impresiones 24 · likes 0
 - TikTok · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 135.5 · likes 1
@@ -33,9 +33,6 @@ Actualizado: 02/12/2026 18:40 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-02T18:20 recibido web:01b8a14c-ac34-4cda-a89d-0648a99b03b6|x 
-- 2026-12-02T18:20 depurado web:01b8a14c-ac34-4cda-a89d-0648a99b03b6|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-02T18:40 entrevista_aprobada entrevistas:job00374 
 - 2026-12-02T18:40 recibido entrevistas:job00374|x 
 - 2026-12-02T18:40 recibido entrevistas:job00374|tiktok 
 - 2026-12-02T18:40 enviado entrevistas:job00373|x 
@@ -58,3 +55,6 @@ Actualizado: 02/12/2026 18:40 (hora AR) · ACTIVO
 - 2026-12-02T21:01 programado entrevistas:job00374|tiktok 
 - 2026-12-02T21:01 programado entrevistas:job00373|tiktok 
 - 2026-12-02T21:01 programado entrevistas:job00372|tiktok 
+- 2026-12-02T22:00 enviado entrevistas:job00374|tiktok 
+- 2026-12-02T22:00 enviado entrevistas:job00375|tiktok 
+- 2026-12-02T22:00 enviado entrevistas:job00376|tiktok 
