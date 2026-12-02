@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/12/2026 07:20 (hora AR) · ACTIVO
+Actualizado: 02/12/2026 07:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 02/12/2026 07:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 1 | 4 | 6 | 0 | 0 | 4 |
+| Notas web | X | 15 | 1 | 6 | 4 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,20 +27,16 @@ Actualizado: 02/12/2026 07:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (6 esperando)
+## Cola propia (4 esperando)
 - X · Notas web · La Liga Chivilcoyana cerró la temporada 2026 con un par de campeones locales — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Dionisio Caro y sus sensaciones tras quedarse con los 12 kilómetros en el debut  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Argentino imparable: la Primera División goleó a Porteño y se quedó con la punta — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Salva Oteiza organiza un partido de básquet solidario para ayudar a L — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Se definieron los octavos de final del Torneo Sub 23 de la Liga Chivilcoyana — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Triple Corona para Chacinados El Pato! Se quedó con la Copa de Campeones 2026 en — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-02T09:19 recibido web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297|x 
-- 2026-12-02T09:19 recibido web:4df76dac-c10e-4473-82f5-03f3255f7eb3|x 
 - 2026-12-02T09:19 recibido web:8fb46c64-5502-4908-980a-45e39acb4f77|x 
 - 2026-12-02T09:20 recibido web:868253ea-6fff-430f-9c52-5fc4be2a67dc|x 
 - 2026-12-02T09:20 recibido web:52a28f77-a860-462f-af2d-79aa96ef1597|x 
@@ -64,3 +60,5 @@ Actualizado: 02/12/2026 07:20 (hora AR) · ACTIVO
 - 2026-12-02T10:00 depurado web:52a28f77-a860-462f-af2d-79aa96ef1597|x no está en el carrusel del diario de hoy
 - 2026-12-02T10:00 depurado web:2de17341-2c23-447c-ab90-f15b4a861b18|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-02T10:00 depurado web:f2f7bd40-8af6-4abd-8bc6-d1a688d41ac8|x no está en el carrusel del diario de hoy (sacado de Buffer)
+- 2026-12-02T10:40 programado web:868253ea-6fff-430f-9c52-5fc4be2a67dc|x 
+- 2026-12-02T10:40 programado web:8fb46c64-5502-4908-980a-45e39acb4f77|x 

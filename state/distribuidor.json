@@ -14285,14 +14285,14 @@
    "viral": false
   },
   "web:868253ea-6fff-430f-9c52-5fc4be2a67dc|x": {
-   "actualizado": "2026-12-02T09:19:27.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-02T10:40:14.000Z",
+   "buffer_id": "6b0ff58e8d0b249d43c0ed1d",
    "clave": "web:868253ea-6fff-430f-9c52-5fc4be2a67dc|x",
    "creado": "2026-12-02T09:19:27.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-02T11:54:33.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-02T09:05:38.921Z",
    "id": "web:868253ea-6fff-430f-9c52-5fc4be2a67dc",
    "ig_hora": "2026-12-02T11:54:14.000Z",
@@ -14459,14 +14459,14 @@
    "viral": false
   },
   "web:8fb46c64-5502-4908-980a-45e39acb4f77|x": {
-   "actualizado": "2026-12-02T09:19:27.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-02T10:40:14.000Z",
+   "buffer_id": "6b0ff58f8029845c565f3f9b",
    "clave": "web:8fb46c64-5502-4908-980a-45e39acb4f77|x",
    "creado": "2026-12-02T09:19:27.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-02T12:09:36.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-02T09:05:43.218Z",
    "id": "web:8fb46c64-5502-4908-980a-45e39acb4f77",
    "ig_hora": "2026-12-02T12:09:14.000Z",
@@ -16980,20 +16980,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:d7b743b0-decb-4fd8-8f34-dc15c4a2e39c|x",
-   "cuando": "2026-11-25T12:40:32.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:f949cd3a-20b5-4eff-981f-52a316b0ff85|x",
-   "cuando": "2026-11-25T12:40:33.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
   {
    "buffer_id": "6b06d742dfcc141a2abd7e55",
    "clave": "web:d7b743b0-decb-4fd8-8f34-dc15c4a2e39c|x",
@@ -21147,6 +21133,20 @@
    "cuando": "2026-12-02T10:00:22.000Z",
    "evento": "depurado",
    "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
+  },
+  {
+   "buffer_id": "6b0ff58e8d0b249d43c0ed1d",
+   "clave": "web:868253ea-6fff-430f-9c52-5fc4be2a67dc|x",
+   "cuando": "2026-12-02T10:40:15.000Z",
+   "dueAt": "2026-12-02T11:54:33.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b0ff58f8029845c565f3f9b",
+   "clave": "web:8fb46c64-5502-4908-980a-45e39acb4f77|x",
+   "cuando": "2026-12-02T10:40:15.000Z",
+   "dueAt": "2026-12-02T12:09:36.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
