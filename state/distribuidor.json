@@ -2617,6 +2617,25 @@
    "volanta": "Operativos en Roque Pérez",
    "youtube_url": "https://youtube.com/shorts/-9e0-1bSYSc"
   },
+  "web:002bd711-2877-44db-bef8-805119ff70eb": {
+   "categoria": "",
+   "descripcion": "Guillermo Britos participó del tercer encuentro regional de intendentes El intendente Guillermo Britos participó del 3° Encuentro del Foro Regional de Intendentes para el Crecimiento y el Desarrollo (FRICDe), donde se reclamó la coparticipación total de los fondos del proyecto de Ley de Ludopatía. Se trata de un espacio de intercambio y trabajo conjunto entre municipios del interior bonaerense, que en esta oportunidad abordó la modernización y la innovación en la gestión local, además de...",
+   "generado": "2026-12-02T22:21:51.063Z",
+   "id": "web:002bd711-2877-44db-bef8-805119ff70eb",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_6c26a5899335479481a4ec6c0de8032a~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/general-alvear-politica-guillermo-britos-participo-del-tercer",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Guillermo Britos participó del tercer encuentro regional de intendentes",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/general-alvear-politica-guillermo-britos-participo-del-tercer",
+   "volanta": "General Alvear · Política"
+  },
   "web:01170074-03ff-4730-9158-1a3345323412": {
    "categoria": "",
    "descripcion": "Sanción definitiva de la Ley contra la ludopatía: el recorrido desde una investigación en Chivilcoy hasta el Congreso Nacional CHIVILCOY.– La presidenta del bloque de concejales de Fuerza Patria, Constanza Alonso, celebró la aprobación definitiva de la normativa que regula las apuestas en línea y restringe su publicidad. El proyecto, que había obtenido media sanción en Diputados hace dos años, surgió a partir de un relevamiento local que luego escaló a nivel provincial y nacional. Tras dos...",
@@ -11887,6 +11906,33 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-25_0132_02_roque-perez_dos-aprehendidos-y-motos-recup.mp4",
    "viral": false
   },
+  "web:002bd711-2877-44db-bef8-805119ff70eb|x": {
+   "actualizado": "2026-12-02T22:40:17.000Z",
+   "buffer_id": "",
+   "clave": "web:002bd711-2877-44db-bef8-805119ff70eb|x",
+   "creado": "2026-12-02T22:40:15.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-02T22:21:51.063Z",
+   "id": "web:002bd711-2877-44db-bef8-805119ff70eb",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/general-alvear-politica-guillermo-britos-participo-del-tercer",
+   "noticia": "nota:general-alvear-politica-guillermo-britos-participo-del-tercer",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Guillermo Britos participó del tercer encuentro regional de intendentes\n\nEn el Foro Regional de Intendentes se reclamó la coparticipación total de los fondos del proyecto de Ley de Ludopatía. Además, se abordó la modernización en la gestión local.\n\nhttps://www.diariolacampaña.com.ar/n/general-alvear-politica-guillermo-britos-participo-del-tercer",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Guillermo Britos participó del tercer encuentro regional de intendentes",
+   "urgente": false,
+   "vence": "2026-12-03T02:21:51.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:01170074-03ff-4730-9158-1a3345323412|x": {
    "actualizado": "2026-12-02T10:00:20.000Z",
    "buffer_id": "",
@@ -17662,20 +17708,6 @@
  },
  "registro": [
   {
-   "clave": "web:b0b9173e-bae3-4c9c-a326-c2f824151b29|x",
-   "cuando": "2026-11-25T22:40:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:b0b9173e-bae3-4c9c-a326-c2f824151b29|x",
-   "cuando": "2026-11-25T22:40:22.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
    "clave": "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|x",
    "cuando": "2026-11-25T23:40:18.000Z",
    "estado": "pendiente",
@@ -21827,6 +21859,20 @@
    "cuando": "2026-12-02T22:00:21.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7714815033506565428"
+  },
+  {
+   "clave": "web:002bd711-2877-44db-bef8-805119ff70eb|x",
+   "cuando": "2026-12-02T22:40:17.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:002bd711-2877-44db-bef8-805119ff70eb|x",
+   "cuando": "2026-12-02T22:40:17.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -22055,7 +22101,6 @@
   "policiales:https://diarionucleo.com/ciudad/pergamino/291502-trasladaron-plata-joven-herida-durante-persecucion": "2026-11-02T23:40:16.000Z",
   "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/": "2026-12-02T02:20:14.000Z",
   "policiales:https://elregionaldigital.com.ar/un-nuevo-hecho-de-abigeato-en-un-campo-de-9-de-julio-mataron-dos-terneros-de-240-kilos/": "2026-11-28T02:20:15.000Z",
-  "policiales:https://infociudad.com.ar/actualidad/intento-robar-una-moto-de-un-deposito-y-termino-detenido/": "2026-11-02T22:40:16.000Z",
   "policiales:https://junin24.com/locales/comerciante-sufrio-en-su-local-dos-robos-en-menos-de-una-semana-estamos-podridos": "2026-11-16T23:20:29.000Z",
   "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos": "2026-11-25T02:20:14.000Z",
   "policiales:https://junin24.com/locales/tratan-de-recuperar-una-bicicleta-robada": "2026-11-24T09:00:22.000Z",
@@ -22189,6 +22234,7 @@
   "policiales:https://www.latrochadigital.com.ar/2026/11/23/incendio-de-un-automovil-en-la-ruta-5-a-la-altura-de-9-de-julio/": "2026-11-24T09:00:22.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/": "2026-11-30T09:00:17.000Z",
   "policiales:https://www.roqueperezhoy.com.ar/noticias/2026/11/24/252-operativos-en-roque-prez-recuperaron-motos-robadas-y-aprehendieron-a-dos-personas": "2026-11-25T02:20:14.000Z",
+  "web:002bd711-2877-44db-bef8-805119ff70eb": "2026-12-02T22:40:15.000Z",
   "web:00fdccfd-78ef-4101-badf-d0dc1e19b3a0": "2026-11-11T10:02:35.000Z",
   "web:01170074-03ff-4730-9158-1a3345323412": "2026-12-02T09:19:27.000Z",
   "web:01420ed6-06ac-426a-b80b-a6cc421e4e5e": "2026-11-12T10:02:44.000Z",
