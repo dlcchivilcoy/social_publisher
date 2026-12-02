@@ -2573,6 +2573,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/apostar-no-es-un-juego-sancion-definitiva-de-la-ley-contra-la",
    "volanta": "‘Apostar no es un juego’"
   },
+  "web:01b8a14c-ac34-4cda-a89d-0648a99b03b6": {
+   "categoria": "",
+   "descripcion": "Un chivilcoyano volcó con su auto en el camino a Plá Un hombre de 26 años, oriundo de Chivilcoy, perdió el control de su vehículo y terminó volcando en el camino real entre Alberti y Plá. Fue trasladado al Hospital Municipal de Alberti, donde constataron que no había sufrido lesiones. El vuelco vehicular se registró este martes alrededor de las 18:35 en el camino real que une Alberti con la localidad de Plá. Según informó el Comando de Prevención Rural (CPR) de Alberti, el hecho involucró a...",
+   "generado": "2026-12-02T18:04:11.869Z",
+   "id": "web:01b8a14c-ac34-4cda-a89d-0648a99b03b6",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_808ec461f36e4174b23dc11c97b8a700~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/alberti-accidente-un-chivilcoyano-volco-con-su-auto-en-el-camino-a-pla",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Un chivilcoyano volcó con su auto en el camino a Plá",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/alberti-accidente-un-chivilcoyano-volco-con-su-auto-en-el-camino-a-pla",
+   "volanta": "Alberti · Accidente"
+  },
   "web:0231552d-c918-4a4d-bf98-84c65feb7c8e": {
    "categoria": "",
    "descripcion": "Chivilcoy: Arrancó la Supercopa “Agustín Latanci”: emoción, homenaje y cuatro semifinalistas definidos Con un sentido tributo a la memoria de “Barto”, una figura emblemática de la disciplina en la ciudad, se disputaron los cuartos de final del último certamen de la temporada 2026 de la Liga Chivilcoyana de Fútbol Amateur. El fútbol amateur de Chivilcoy puso en marcha su última competencia oficial del año con una carga emotiva particular. En esta edición 2026, el certamen lleva el nombre de...",
@@ -11714,6 +11733,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:01b8a14c-ac34-4cda-a89d-0648a99b03b6|x": {
+   "actualizado": "2026-12-02T18:20:21.000Z",
+   "buffer_id": "",
+   "clave": "web:01b8a14c-ac34-4cda-a89d-0648a99b03b6|x",
+   "creado": "2026-12-02T18:20:19.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-02T18:04:11.869Z",
+   "id": "web:01b8a14c-ac34-4cda-a89d-0648a99b03b6",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/alberti-accidente-un-chivilcoyano-volco-con-su-auto-en-el-camino-a-pla",
+   "noticia": "nota:alberti-accidente-un-chivilcoyano-volco-con-su-auto-en-el-camino-a-pla",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Un chivilcoyano volcó con su auto en el camino a Plá\n\nUn joven de 26 años volcó su auto en el camino entre Alberti y Plá. Fue trasladado al hospital local, donde constataron que no sufrió lesiones.\n\nhttps://www.diariolacampaña.com.ar/n/alberti-accidente-un-chivilcoyano-volco-con-su-auto-en-el-camino-a-pla",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Un chivilcoyano volcó con su auto en el camino a Plá",
+   "urgente": false,
+   "vence": "2026-12-02T22:04:11.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:0231552d-c918-4a4d-bf98-84c65feb7c8e|x": {
    "actualizado": "2026-11-26T13:00:24.000Z",
    "buffer_id": "6b0811462c18150e104851bc",
@@ -17459,22 +17505,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00350|tiktok",
-   "cuando": "2026-11-25T19:40:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "web:b7ed9672-3521-445f-a1f0-54fa7ba3e5dd|x",
-   "cuando": "2026-11-25T19:40:20.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
    "clave": "entrevistas:job00349|x",
    "cuando": "2026-11-25T19:40:21.000Z",
    "evento": "enviado",
@@ -21624,6 +21654,20 @@
    "cuando": "2026-12-02T17:40:16.000Z",
    "dueAt": "2026-12-02T17:42:39.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:01b8a14c-ac34-4cda-a89d-0648a99b03b6|x",
+   "cuando": "2026-12-02T18:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:01b8a14c-ac34-4cda-a89d-0648a99b03b6|x",
+   "cuando": "2026-12-02T18:20:21.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -21669,7 +21713,6 @@
   "baja:chivilcoy-policiales-chivilcoy-denuncian-un-intento-de-asalto-a-un": "2026-11-29T21:00:19.000Z",
   "baja:chivilcoy-salud-chivilcoy-guillermo-britos-advirtio-que-el-sanatorio": "2026-11-21T12:00:17.000Z",
   "baja:chivilcoy-servicios-chivilcoy-baja-presion-de-agua-por-una-falla": "2026-11-18T00:00:18.000Z",
-  "bot:corresponsal_2026-11-02_matias-zucchi_mvzkpct7nvpl": "2026-11-02T18:20:16.000Z",
   "bot:corresponsal_2026-11-03_matias-zucchi_mw014gc2pgu6": "2026-11-03T02:00:19.000Z",
   "bot:corresponsal_2026-11-03_matias-zucchi_mw0m36uekvbi": "2026-11-03T12:00:20.000Z",
   "bot:corresponsal_2026-11-06_matias-zucchi_mw4d4fxd917v": "2026-11-06T09:00:16.000Z",
@@ -21988,6 +22031,7 @@
   "web:01170074-03ff-4730-9158-1a3345323412": "2026-12-02T09:19:27.000Z",
   "web:01420ed6-06ac-426a-b80b-a6cc421e4e5e": "2026-11-12T10:02:44.000Z",
   "web:01599053-9367-4272-a3b7-d36e906da218": "2026-11-20T23:00:18.000Z",
+  "web:01b8a14c-ac34-4cda-a89d-0648a99b03b6": "2026-12-02T18:20:19.000Z",
   "web:01bf9e9c-5d81-432e-9d5f-303e147f07d7": "2026-11-03T10:02:22.000Z",
   "web:0231552d-c918-4a4d-bf98-84c65feb7c8e": "2026-11-26T09:06:23.000Z",
   "web:02bf741b-2c5e-48b2-b69f-4d6511003a0b": "2026-11-28T15:20:14.000Z",
@@ -22187,7 +22231,6 @@
   "web:6333bc8a-d6d6-459b-86f0-28db21c7dfcf": "2026-11-21T18:20:14.000Z",
   "web:64604e9f-8703-4ec5-996d-0046ce6f4991": "2026-11-24T09:20:14.000Z",
   "web:65309b1d-d9d0-4b46-b399-b42821150c35": "2026-11-29T22:20:22.000Z",
-  "web:6541af24-4488-427f-95aa-ae535252bd65": "2026-11-02T18:20:16.000Z",
   "web:65dc5971-2872-4586-a497-7768525735bc": "2026-12-01T09:09:13.000Z",
   "web:6660aa77-72e5-4b87-ac3a-0c96160d4930": "2026-11-15T01:00:17.000Z",
   "web:67beb8fd-c98a-40d7-bf9b-c8169e153f9d": "2026-11-09T10:02:37.000Z",
@@ -22314,7 +22357,6 @@
   "web:a6553dae-33dd-4e2f-97f9-a1eb44c4e105": "2026-11-13T00:40:18.000Z",
   "web:a7006b82-c26d-419f-8d32-75902a38cfde": "2026-11-25T09:03:59.000Z",
   "web:a84ee201-6571-4781-a9ba-cda913722cca": "2026-11-19T09:05:46.000Z",
-  "web:a872c57c-897c-4bec-8f45-2e83bffd630f": "2026-11-02T18:20:16.000Z",
   "web:a8b3d0f8-ed98-4eaa-9399-3460c9aa587c": "2026-11-24T09:20:14.000Z",
   "web:a8efed3e-26d8-41cf-b61d-b8d1e1523f81": "2026-12-01T09:09:13.000Z",
   "web:a90209ec-7ecb-4911-8fe1-6f0708e7fa60": "2026-11-03T10:02:22.000Z",

@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/12/2026 15:00 (hora AR) · ACTIVO
+Actualizado: 02/12/2026 15:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 02/12/2026 15:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 11 | 0 | 0 | 0 | 0 | 7 |
+| Notas web | X | 15 | 11 | 0 | 0 | 0 | 0 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -35,8 +35,6 @@ Actualizado: 02/12/2026 15:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-02T12:00 recibido bot:video_matias-zucchi_mx61swpsfqn3_01.mp4|tiktok 
-- 2026-12-02T12:00 recibido web:e5050785-ce1d-47e8-992a-27a70bf846fb|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-02T12:00 enviado web:868253ea-6fff-430f-9c52-5fc4be2a67dc|x 
 - 2026-12-02T12:00 programado bot:video_matias-zucchi_mx61swpsfqn3_01.mp4|x 
 - 2026-12-02T13:00 programado bot:video_matias-zucchi_mx61swpsfqn3_01.mp4|tiktok 
@@ -60,3 +58,5 @@ Actualizado: 02/12/2026 15:00 (hora AR) · ACTIVO
 - 2026-12-02T17:40 recibido entrevistas:job00373|x 
 - 2026-12-02T17:40 recibido entrevistas:job00373|tiktok 
 - 2026-12-02T17:40 programado entrevistas:job00373|x 
+- 2026-12-02T18:20 recibido web:01b8a14c-ac34-4cda-a89d-0648a99b03b6|x 
+- 2026-12-02T18:20 depurado web:01b8a14c-ac34-4cda-a89d-0648a99b03b6|x de la web, a X solo van las notas del diario de la mañana
