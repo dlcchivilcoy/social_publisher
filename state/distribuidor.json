@@ -13587,14 +13587,14 @@
    "viral": false
   },
   "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7|x": {
-   "actualizado": "2026-12-03T09:14:26.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-03T11:20:14.000Z",
+   "buffer_id": "6b11506f9bed717b1230b8c7",
    "clave": "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7|x",
    "creado": "2026-12-03T09:14:26.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-03T12:49:56.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-03T09:03:08.206Z",
    "id": "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7",
    "ig_hora": "2026-12-03T12:49:14.000Z",
@@ -14507,14 +14507,14 @@
    "viral": false
   },
   "web:6c255ce3-f88b-47c8-9a1e-06e44460903d|x": {
-   "actualizado": "2026-12-03T09:14:26.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-03T11:20:14.000Z",
+   "buffer_id": "6b11506fd31941cb0cb628a7",
    "clave": "web:6c255ce3-f88b-47c8-9a1e-06e44460903d|x",
    "creado": "2026-12-03T09:14:26.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-03T12:34:39.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-03T09:03:04.062Z",
    "id": "web:6c255ce3-f88b-47c8-9a1e-06e44460903d",
    "ig_hora": "2026-12-03T12:34:14.000Z",
@@ -17874,19 +17874,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:794daf57-3bf9-4a6f-b86f-2619bcbbdf44|x",
-   "cuando": "2026-11-26T10:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125891501913682333"
-  },
-  {
-   "buffer_id": "6b080c8ed8848786e0d93e82",
-   "clave": "web:d26cf0c8-ecfc-4aac-a8d9-6f44e56b77d5|x",
-   "cuando": "2026-11-26T10:40:14.000Z",
-   "dueAt": "2026-11-26T11:56:53.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b0811462c18150e104851bc",
    "clave": "web:0231552d-c918-4a4d-bf98-84c65feb7c8e|x",
@@ -22038,6 +22025,20 @@
    "clave": "web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355|x",
    "cuando": "2026-12-03T11:00:34.000Z",
    "dueAt": "2026-12-03T12:19:26.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b11506fd31941cb0cb628a7",
+   "clave": "web:6c255ce3-f88b-47c8-9a1e-06e44460903d|x",
+   "cuando": "2026-12-03T11:20:15.000Z",
+   "dueAt": "2026-12-03T12:34:39.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b11506f9bed717b1230b8c7",
+   "clave": "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7|x",
+   "cuando": "2026-12-03T11:20:15.000Z",
+   "dueAt": "2026-12-03T12:49:56.000Z",
    "evento": "programado"
   }
  ],

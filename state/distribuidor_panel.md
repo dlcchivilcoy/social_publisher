@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 08:00 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 08:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 03/12/2026 08:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 7 | 5 | 2 | 0 | 0 | 0 |
+| Notas web | X | 15 | 7 | 7 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,12 @@ Actualizado: 03/12/2026 08:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
-- X · Notas web · Chivilcoy: Marina Romero se quedó con los 12K de cross country bajo un calor ago — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Nahuel Roldán se consagró campeón del Súper Champions Interligas en L — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T09:16 recibido web:4330a4a0-3576-46f8-82d6-d81ac326d09f|x 
-- 2026-12-03T09:16 recibido web:3152e3e1-24a5-4688-ae91-1ed413d97c72|x 
 - 2026-12-03T09:16 recibido web:450a8b6a-e575-4358-a6b9-e8276d08b077|x 
 - 2026-12-03T09:16 recibido web:7d3b7492-563b-442e-b806-babd17f89020|x 
 - 2026-12-03T09:16 recibido web:d0c9f608-f103-41c1-b88b-6d3bdc854567|x 
@@ -60,3 +56,5 @@ Actualizado: 03/12/2026 08:00 (hora AR) · ACTIVO
 - 2026-12-03T11:00 enviado web:450a8b6a-e575-4358-a6b9-e8276d08b077|x 
 - 2026-12-03T11:00 enviado web:7d3b7492-563b-442e-b806-babd17f89020|x 
 - 2026-12-03T11:00 programado web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355|x 
+- 2026-12-03T11:20 programado web:6c255ce3-f88b-47c8-9a1e-06e44460903d|x 
+- 2026-12-03T11:20 programado web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7|x 
