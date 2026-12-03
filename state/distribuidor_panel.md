@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 09:20 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 09:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 03/12/2026 09:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 10 | 5 | 1 | 0 | 0 | 0 |
+| Notas web | X | 15 | 10 | 4 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,22 +20,19 @@ Actualizado: 03/12/2026 09:20 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 41 · likes 0
 - X · Reels del bot: 17 con métricas · mediana vistas/impresiones 53 · likes 0
 - X · Reels policiales: 6 con métricas · mediana vistas/impresiones 49 · likes 0
-- X · Notas web: 79 con métricas · mediana vistas/impresiones 24 · likes 0
+- X · Notas web: 75 con métricas · mediana vistas/impresiones 24 · likes 0
 - TikTok · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 135.5 · likes 1
 - TikTok · Reels del bot: 19 con métricas · mediana vistas/impresiones 147 · likes 3
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- X · Notas web · Chivilcoy: Una pelea con machetes y palas dejó varios heridos — cupo diario de Notas web en X completo (15)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T09:16 programado web:7d3b7492-563b-442e-b806-babd17f89020|x 
-- 2026-12-03T09:16 programado web:450a8b6a-e575-4358-a6b9-e8276d08b077|x 
 - 2026-12-03T09:16 programado web:3152e3e1-24a5-4688-ae91-1ed413d97c72|x 
 - 2026-12-03T09:16 programado web:4330a4a0-3576-46f8-82d6-d81ac326d09f|x 
 - 2026-12-03T09:20 programado web:05ebdbf7-74f4-44f0-a9f1-12c174a3471d|x 
@@ -59,3 +56,5 @@ Actualizado: 03/12/2026 09:20 (hora AR) · ACTIVO
 - 2026-12-03T12:00 enviado web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c|x 
 - 2026-12-03T12:00 enviado web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x 
 - 2026-12-03T12:00 programado web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757|x 
+- 2026-12-03T12:40 depurado web:9b3ba8fc-222c-4440-b34f-dc5f9a0db4db|x no está en el carrusel del diario de hoy
+- 2026-12-03T12:40 depurado web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757|x no está en el carrusel del diario de hoy (sacado de Buffer)
