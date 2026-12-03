@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/12/2026 23:40 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 06:00 (hora AR) · ACTIVO
 
-## Hoy (2026-12-02)
+## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 1 | 0 | 2 | 0 | 1 | 0 |
-| Notas web | X | 15 | 11 | 0 | 0 | 0 | 0 | 10 |
+| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,22 +27,12 @@ Actualizado: 02/12/2026 23:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
-- X · Reels policiales · Apuñaló a un taxista en Junín y le robó el celular, dinero y las llaves del auto — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Reels policiales · Robaron una moto Yamaha XTZ blanca en la localidad de O'Higgins — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-02T19:20 programado entrevistas:job00375|x 
-- 2026-12-02T19:40 entrevista_aprobada entrevistas:job00376 
-- 2026-12-02T19:40 recibido entrevistas:job00376|x 
-- 2026-12-02T19:40 recibido entrevistas:job00376|tiktok 
-- 2026-12-02T19:40 enviado entrevistas:job00374|x 
-- 2026-12-02T19:40 enviado entrevistas:job00375|x 
-- 2026-12-02T19:40 programado entrevistas:job00376|x 
-- 2026-12-02T21:00 enviado entrevistas:job00376|x 
 - 2026-12-02T21:01 programado entrevistas:job00376|tiktok 
 - 2026-12-02T21:01 programado entrevistas:job00375|tiktok 
 - 2026-12-02T21:01 programado entrevistas:job00374|tiktok 
@@ -60,3 +50,11 @@ Actualizado: 02/12/2026 23:40 (hora AR) · ACTIVO
 - 2026-12-03T02:20 programado policiales:https://elnuevocronista.com/choque-entre-un-camio 
 - 2026-12-03T02:40 recibido policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-u 
 - 2026-12-03T02:40 enviado policiales:https://elnuevocronista.com/choque-entre-un-camio 
+- 2026-12-03T09:00 recibido policiales:https://diarioelsalado.com.ar/2026/12/un-automovi 
+- 2026-12-03T09:00 recibido policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la- 
+- 2026-12-03T09:00 recibido policiales:https://www.latrochadigital.com.ar/2026/12/02/con 
+- 2026-12-03T09:00 vencido policiales:https://junin24.com/locales/lastimo-con-un-arma-b espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-03T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-u espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-03T09:00 vencido policiales:https://diarioelsalado.com.ar/2026/12/un-automovi no hubo lugar antes de su vencimiento
+- 2026-12-03T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la- no hubo lugar antes de su vencimiento
+- 2026-12-03T09:00 vencido policiales:https://www.latrochadigital.com.ar/2026/12/02/con no hubo lugar antes de su vencimiento
