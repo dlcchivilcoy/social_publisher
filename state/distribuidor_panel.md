@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 07:00 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 07:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 03/12/2026 07:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 2 | 7 | 5 | 0 | 0 | 0 |
+| Notas web | X | 15 | 2 | 8 | 4 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,18 +27,16 @@ Actualizado: 03/12/2026 07:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (4 esperando)
 - X · Notas web · Chivilcoy: Marina Romero se quedó con los 12K de cross country bajo un calor ago — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Nahuel Roldán se consagró campeón del Súper Champions Interligas en L — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Con goleada de Alsina, quedaron definidos los cuartos de final del To — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Primera División: Cuartos de final en suspenso en la Liga Chivilcoyana tras los  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Andrés Rolandelli analizó una nueva consagración de Colón tras quedar — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T09:14 recibido web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7|x 
 - 2026-12-03T09:14 recibido web:6c255ce3-f88b-47c8-9a1e-06e44460903d|x 
 - 2026-12-03T09:14 recibido web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355|x 
 - 2026-12-03T09:14 recibido web:f07dc3c5-2972-481e-9f8b-2126f7299a34|x 
@@ -63,3 +61,4 @@ Actualizado: 03/12/2026 07:00 (hora AR) · ACTIVO
 - 2026-12-03T09:40 enviado web:d0c9f608-f103-41c1-b88b-6d3bdc854567|x 
 - 2026-12-03T09:40 programado web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x 
 - 2026-12-03T10:00 programado web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x 
+- 2026-12-03T10:20 programado web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c|x 
