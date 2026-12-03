@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 07:20 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 07:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 03/12/2026 07:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 2 | 8 | 4 | 0 | 0 | 0 |
+| Notas web | X | 15 | 2 | 9 | 3 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,24 +20,22 @@ Actualizado: 03/12/2026 07:20 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 41 · likes 0
 - X · Reels del bot: 17 con métricas · mediana vistas/impresiones 53 · likes 0
 - X · Reels policiales: 6 con métricas · mediana vistas/impresiones 49 · likes 0
-- X · Notas web: 87 con métricas · mediana vistas/impresiones 24 · likes 0
+- X · Notas web: 81 con métricas · mediana vistas/impresiones 24 · likes 0
 - TikTok · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 135.5 · likes 1
 - TikTok · Reels del bot: 19 con métricas · mediana vistas/impresiones 147 · likes 3
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (3 esperando)
 - X · Notas web · Chivilcoy: Marina Romero se quedó con los 12K de cross country bajo un calor ago — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Nahuel Roldán se consagró campeón del Súper Champions Interligas en L — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Con goleada de Alsina, quedaron definidos los cuartos de final del To — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Primera División: Cuartos de final en suspenso en la Liga Chivilcoyana tras los  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T09:14 recibido web:6c255ce3-f88b-47c8-9a1e-06e44460903d|x 
 - 2026-12-03T09:14 recibido web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355|x 
 - 2026-12-03T09:14 recibido web:f07dc3c5-2972-481e-9f8b-2126f7299a34|x 
 - 2026-12-03T09:15 recibido web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c|x 
@@ -62,3 +60,4 @@ Actualizado: 03/12/2026 07:20 (hora AR) · ACTIVO
 - 2026-12-03T09:40 programado web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x 
 - 2026-12-03T10:00 programado web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x 
 - 2026-12-03T10:20 programado web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c|x 
+- 2026-12-03T10:40 programado web:f07dc3c5-2972-481e-9f8b-2126f7299a34|x 
