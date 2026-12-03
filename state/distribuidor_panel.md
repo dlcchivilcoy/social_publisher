@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 07:40 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 08:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 03/12/2026 07:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 2 | 9 | 3 | 0 | 0 | 0 |
+| Notas web | X | 15 | 7 | 5 | 2 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 16 enviadas + 5 programadas de 100 por día
+- X: conectado · Buffer: 20 enviadas + 3 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,21 +27,14 @@ Actualizado: 03/12/2026 07:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (2 esperando)
 - X · Notas web · Chivilcoy: Marina Romero se quedó con los 12K de cross country bajo un calor ago — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Nahuel Roldán se consagró campeón del Súper Champions Interligas en L — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Con goleada de Alsina, quedaron definidos los cuartos de final del To — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T09:14 recibido web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355|x 
-- 2026-12-03T09:14 recibido web:f07dc3c5-2972-481e-9f8b-2126f7299a34|x 
-- 2026-12-03T09:15 recibido web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c|x 
-- 2026-12-03T09:15 recibido web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x 
-- 2026-12-03T09:15 recibido web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x 
-- 2026-12-03T09:15 recibido web:05ebdbf7-74f4-44f0-a9f1-12c174a3471d|x 
 - 2026-12-03T09:16 recibido web:4330a4a0-3576-46f8-82d6-d81ac326d09f|x 
 - 2026-12-03T09:16 recibido web:3152e3e1-24a5-4688-ae91-1ed413d97c72|x 
 - 2026-12-03T09:16 recibido web:450a8b6a-e575-4358-a6b9-e8276d08b077|x 
@@ -61,3 +54,9 @@ Actualizado: 03/12/2026 07:40 (hora AR) · ACTIVO
 - 2026-12-03T10:00 programado web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x 
 - 2026-12-03T10:20 programado web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c|x 
 - 2026-12-03T10:40 programado web:f07dc3c5-2972-481e-9f8b-2126f7299a34|x 
+- 2026-12-03T11:00 enviado web:05ebdbf7-74f4-44f0-a9f1-12c174a3471d|x 
+- 2026-12-03T11:00 enviado web:3152e3e1-24a5-4688-ae91-1ed413d97c72|x 
+- 2026-12-03T11:00 enviado web:4330a4a0-3576-46f8-82d6-d81ac326d09f|x 
+- 2026-12-03T11:00 enviado web:450a8b6a-e575-4358-a6b9-e8276d08b077|x 
+- 2026-12-03T11:00 enviado web:7d3b7492-563b-442e-b806-babd17f89020|x 
+- 2026-12-03T11:00 programado web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355|x 
