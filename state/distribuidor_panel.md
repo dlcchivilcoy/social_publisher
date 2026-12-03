@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 20:00 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 20:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 3 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -14,7 +14,7 @@ Actualizado: 03/12/2026 20:00 (hora AR) · ACTIVO
 
 ## Canales
 - X: conectado · Buffer: 20 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 3 enviadas + 2 programadas de 25 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 5 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 35.5 · likes 0
@@ -33,8 +33,6 @@ Actualizado: 03/12/2026 20:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T18:20 enviado entrevistas:job00379|x 
-- 2026-12-03T18:20 programado entrevistas:job00380|x 
 - 2026-12-03T19:20 entrevista_aprobada entrevistas:job00381 
 - 2026-12-03T19:20 recibido entrevistas:job00381|x 
 - 2026-12-03T19:20 recibido entrevistas:job00381|tiktok 
@@ -58,3 +56,5 @@ Actualizado: 03/12/2026 20:00 (hora AR) · ACTIVO
 - 2026-12-03T22:00 enviado entrevistas:job00381|tiktok 
 - 2026-12-03T22:40 recibido web:da6057ad-9d3e-4a56-aa72-0f8864675bcb|x 
 - 2026-12-03T22:40 depurado web:da6057ad-9d3e-4a56-aa72-0f8864675bcb|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-03T23:20 enviado entrevistas:job00377|tiktok 
+- 2026-12-03T23:20 enviado entrevistas:job00379|tiktok 
