@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 16:20 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 16:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 2 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 4 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 03/12/2026 16:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (5 esperando)
+- TikTok · Recortes de entrevistas · Silvina Vaccarezza: ludopatía juvenil y endeudamiento — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Marcelo Lobo y la autocrítica del peronismo en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Germán Pruzzo en Chivilcoy: fuerte crítica al ajuste y a Milei — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Romina de San Celedonio: heladas y daño en el trigo — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -37,12 +38,6 @@ Actualizado: 03/12/2026 16:20 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T12:00 programado web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757|x 
-- 2026-12-03T12:40 depurado web:9b3ba8fc-222c-4440-b34f-dc5f9a0db4db|x no está en el carrusel del diario de hoy
-- 2026-12-03T12:40 depurado web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757|x no está en el carrusel del diario de hoy (sacado de Buffer)
-- 2026-12-03T13:20 enviado web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7|x 
-- 2026-12-03T13:20 enviado web:6c255ce3-f88b-47c8-9a1e-06e44460903d|x 
-- 2026-12-03T13:20 enviado web:f07dc3c5-2972-481e-9f8b-2126f7299a34|x 
 - 2026-12-03T13:20 enviado web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355|x 
 - 2026-12-03T17:00 entrevista_aprobada entrevistas:job00377 
 - 2026-12-03T17:00 recibido entrevistas:job00377|x 
@@ -62,3 +57,9 @@ Actualizado: 03/12/2026 16:20 (hora AR) · ACTIVO
 - 2026-12-03T19:20 recibido entrevistas:job00381|x 
 - 2026-12-03T19:20 recibido entrevistas:job00381|tiktok 
 - 2026-12-03T19:20 programado entrevistas:job00381|x 
+- 2026-12-03T19:40 entrevista_aprobada entrevistas:job00378 
+- 2026-12-03T19:40 recibido entrevistas:job00378|x 
+- 2026-12-03T19:40 recibido entrevistas:job00378|tiktok 
+- 2026-12-03T19:40 enviado entrevistas:job00380|x 
+- 2026-12-03T19:40 enviado entrevistas:job00381|x 
+- 2026-12-03T19:40 programado entrevistas:job00378|x 
