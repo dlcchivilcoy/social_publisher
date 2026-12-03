@@ -17,7 +17,7 @@
     "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-02T23:00:20.000Z"
+   "visto": "2026-12-03T02:40:26.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 18
    },
    "pausado": false,
-   "visto": "2026-12-02T23:00:20.000Z"
+   "visto": "2026-12-03T02:40:26.000Z"
   }
  },
  "contenidos": {
@@ -1296,32 +1296,6 @@
    "volanta": "Robo en Luján",
    "youtube_url": "https://youtube.com/shorts/p1gNZfcFeDc"
   },
-  "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/": {
-   "categoria": "accidente_vial",
-   "descripcion": "Un violento siniestro vial a la altura del kilómetro 118 dejó dos fallecidos y un herido internado. El vehículo se prendió fuego y estaría vinculado a un robo previo.",
-   "distancia_km": 88.2,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-23T02:18:02.000Z",
-   "id": "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/",
-   "localidad": "San Antonio de Areco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/san-antonio-de-areco-dos-muertos-y-un-herido-tras-un-choque-e-4d1488",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 9,
-   "radio_ok": true,
-   "texto_tiktok": "Dos personas perdieron la vida este sábado por la noche tras chocar e incendiarse el auto en el que circulaban por la Autovía Nacional 8.\n\nEl dramático episodio sucedió a la altura del kilómetro 118, debajo del puente de la Ruta Provincial 31, en jurisdicción de San Antonio de Areco.\n\nBomberos Voluntarios locales acudieron al lugar y debieron combatir las llamas que envolvían por completo al rodado.\n\nPersonal médico del Hospital Municipal constató el deceso de dos ocupantes en el habitáculo, mientras que una tercera persona permanece internada.\n\nEl vehículo involucrado estaría vinculado a un asalto perpetrado previamente en la vecina ciudad de San Pedro.\n\nLas causas del fatal desenlace son materia de investigación por parte de la Policía y los peritos de Policía Científica.\n\n📲 Más noticias de San Antonio de Areco en www.diariolacampaña.com.ar\n\n#SanAntonioDeAreco #SiniestroVial #Transito #BuenosAires",
-   "tipo": "video",
-   "titulo": "Dos muertos tras un choque e incendio de un auto en la Autovía 8",
-   "urgente": false,
-   "video_bytes": 123647,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-23_0134_03_san-antonio-de-areco_dos-muertos-tras-un-choque-e-i.mp4",
-   "volanta": "Tragedia en San Antonio de Areco",
-   "youtube_url": "https://youtube.com/shorts/q2a1tJHciFY"
-  },
   "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/": {
    "categoria": "estafa",
    "descripcion": "Tres mayores de edad fueron aprehendidos tras intentar retirar dólares con DNI falsos en una entidad bancaria. La investigación reveló maniobras previas en Bragado y derivó en operativos con secuestros y pericias.",
@@ -2257,6 +2231,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-02_0132_08_chacabuco_choc-contra-una-vaca-en-la-rut.mp4",
    "volanta": "Choque en la Ruta 46",
    "youtube_url": "https://youtube.com/shorts/dLVeyp9Cdik"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": {
+   "categoria": "robo",
+   "descripcion": "Sustrajeron un motovehículo propiedad de un vecino conocido como Pichuquín en la localidad de O'Higgins, partido de Chacabuco. Solicitan aportar datos al 911 ante cualquier novedad sobre el rodado.",
+   "distancia_km": 71.2,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-03T02:31:50.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html",
+   "localidad": "O'Higgins",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/robaron-una-moto-yamaha-xtz-blanca-en-la-localidad-de-o-higgins-b09146",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un motochorro o delincuentes concretaron el robo de un motovehículo en la localidad de O'Higgins, partido de Chacabuco.\n\nLa unidad sustraída es una moto Yamaha XTZ de color blanco, según confirmaron fuentes vinculadas al caso.\n\nEl rodado pertenece a un vecino de la zona conocido popularmente como Pichuquín.\n\nLas autoridades policiales solicitaron a la comunidad que cualquier información o novedad sobre el paradero del vehículo sea comunicada de inmediato al servicio de emergencias 911.\n\n📲 Más noticias de O'Higgins en www.diariolacampaña.com.ar\n\n#OHiggins #Inseguridad #RoboDeMotos #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Robaron una moto Yamaha XTZ blanca en la localidad de O'Higgins",
+   "urgente": false,
+   "video_bytes": 80799,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_04_chacabuco_robaron-una-moto-yamaha-xtz-bl.mp4",
+   "volanta": "Robo en O'Higgins",
+   "youtube_url": "https://youtube.com/shorts/P-t50ozjcC8"
   },
   "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna": {
    "categoria": "otro_policial",
@@ -10457,43 +10457,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-28_0132_07_lujan_atraparon-al-delincuente-en-mo.mp4",
    "viral": false
   },
-  "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/|x": {
-   "actualizado": "2026-11-23T02:40:16.000Z",
-   "buffer_id": "6b03a2e1d864a011051385b2",
-   "clave": "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/|x",
-   "creado": "2026-11-23T02:20:14.000Z",
-   "dueAt": "2026-11-23T02:23:32.000Z",
-   "enviado": "2026-11-23T02:23:48.063Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-23T02:18:02.000Z",
-   "id": "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2124690345501884791",
-   "metricas": {
-    "clicks": 1,
-    "comments": 0,
-    "engagementRate": 0.79,
-    "impressions": 252,
-    "reactions": 1,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/san-antonio-de-areco-dos-muertos-y-un-herido-tras-un-choque-e-4d1488",
-   "noticia": "nota:san-antonio-de-areco-dos-muertos-y-un-herido-tras-un-choque-e-4d1488",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 9,
-   "texto": "Dos muertos tras un choque e incendio de un auto en la Autovía 8\n\nUn violento siniestro vial a la altura del kilómetro 118 dejó dos fallecidos y un herido internado. El vehículo se prendió fuego y estaría vinculado a un robo previo.\n\nhttps://www.diariolacampaña.com.ar/n/san-antonio-de-areco-dos-muertos-y-un-herido-tras-un-choque-e-4d1488",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Dos muertos tras un choque e incendio de un auto en la Autovía 8",
-   "urgente": false,
-   "vence": "2026-11-23T04:18:02.000Z",
-   "video_bytes": 123647,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-23_0134_03_san-antonio-de-areco_dos-muertos-tras-un-choque-e-i.mp4",
-   "viral": true
-  },
   "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/|x": {
    "actualizado": "2026-11-24T09:00:27.000Z",
    "buffer_id": "",
@@ -10560,18 +10523,19 @@
    "viral": false
   },
   "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/|x": {
-   "actualizado": "2026-12-03T02:20:25.000Z",
+   "actualizado": "2026-12-03T02:40:26.000Z",
    "buffer_id": "6b10d1ea5b599d9cea9cf2e2",
    "clave": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/|x",
    "creado": "2026-12-03T02:20:14.000Z",
    "dueAt": "2026-12-03T02:23:20.000Z",
+   "enviado": "2026-12-03T02:23:33.318Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T02:02:19.000Z",
    "id": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128314162061217905",
    "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-un-herido-grave-tras-un-choque-entre-un-camion-y-una-c38e3b",
    "noticia": "nota:mercedes-un-herido-grave-tras-un-choque-entre-un-camion-y-una-c38e3b",
    "origen": "policiales",
@@ -11523,6 +11487,34 @@
    "vence": "2026-12-02T04:46:12.000Z",
    "video_bytes": 117590,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-02_0132_08_chacabuco_choc-contra-una-vaca-en-la-rut.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html|x": {
+   "actualizado": "2026-12-03T02:40:19.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html|x",
+   "creado": "2026-12-03T02:40:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-03T02:31:50.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/robaron-una-moto-yamaha-xtz-blanca-en-la-localidad-de-o-higgins-b09146",
+   "noticia": "nota:robaron-una-moto-yamaha-xtz-blanca-en-la-localidad-de-o-higgins-b09146",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Robaron una moto Yamaha XTZ blanca en la localidad de O'Higgins\n\nSustrajeron el vehículo de un vecino en el partido de Chacabuco. Piden aportar datos al 911 ante cualquier novedad.\n\nhttps://www.diariolacampaña.com.ar/n/robaron-una-moto-yamaha-xtz-blanca-en-la-localidad-de-o-higgins-b09146",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Robaron una moto Yamaha XTZ blanca en la localidad de O'Higgins",
+   "urgente": false,
+   "vence": "2026-12-03T04:31:50.000Z",
+   "video_bytes": 80799,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_04_chacabuco_robaron-una-moto-yamaha-xtz-bl.mp4",
    "viral": false
   },
   "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna|x": {
@@ -17758,19 +17750,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00349|tiktok",
-   "cuando": "2026-11-25T23:40:19.000Z",
-   "evento": "enviado",
-   "link": "https://www.tiktok.com/@diarioyradio/video/7712238450640047367?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
-  },
-  {
-   "buffer_id": "6b0771e4a791bea1b2379ece",
-   "clave": "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|x",
-   "cuando": "2026-11-25T23:40:20.000Z",
-   "dueAt": "2026-11-25T23:42:45.000Z",
-   "evento": "programado"
-  },
-  {
    "buffer_id": "6b077696d4eda4b659bfb8a9",
    "clave": "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|tiktok",
    "cuando": "2026-11-26T00:00:22.000Z",
@@ -21922,6 +21901,20 @@
    "cuando": "2026-12-03T02:20:26.000Z",
    "dueAt": "2026-12-03T02:23:20.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html|x",
+   "cuando": "2026-12-03T02:40:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/|x",
+   "cuando": "2026-12-03T02:40:26.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128314162061217905"
   }
  ],
  "tandas": {
@@ -21959,7 +21952,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-03",
- "ultima_sync": "2026-12-02T23:00:20.000Z",
+ "ultima_sync": "2026-12-03T02:40:26.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -22234,6 +22227,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/robo-en-la-madrugada-de-chacabuco.html": "2026-11-13T00:40:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/tragedia-en-una-obra-en-construccion-en.html": "2026-11-22T02:20:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": "2026-12-02T09:00:18.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": "2026-12-03T02:40:19.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/348152-un-fuerte-temporal-provoco-inundaciones-cortes-de": "2026-11-17T23:40:12.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/347623-liberaron-al-detenido-por-el-millonario-robo-al-co": "2026-11-05T23:20:13.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/347689-un-joven-fue-aprehendido-con-cocaina-durante-un-op": "2026-11-06T22:20:13.000Z",
