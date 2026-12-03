@@ -33,27 +33,6 @@
   }
  },
  "contenidos": {
-  "bot:video_matias-zucchi_mwscbcaibvm2_01.mp4": {
-   "descripcion": "En las instalaciones de Racing Club se lleva a cabo la quinta edición de la FLICH, el tradicional festival y feria del libro independiente de Chivilcoy.\n\nEl encuentro cuenta con una amplia propuesta que reúne stands de diversas editoriales, instituciones y escritores independientes que acercan sus producciones al público local.\n\nA lo largo de la jornada, la programación incluye la realización de entrevistas a destacados autores del ámbito nacional que forman parte de esta nueva convocatoria literaria.\n\nEl cierre de esta quinta edición del festival independiente estará a cargo de la reconocida artista Miss Bolivia con una presentación musical.",
-   "duracion_seg": 40.0,
-   "generado": "2026-11-22T21:25:37.000Z",
-   "id": "bot:video_matias-zucchi_mwscbcaibvm2_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-se-lleva-a-cabo-la-quinta-edicion-de-la",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Se lleva a cabo la quinta edición de la FLICH en Racing Club",
-   "urgente": false,
-   "video_bytes": 8785187,
-   "video_mb": 8.4,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_0b62713fe392f66c.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/SQN8Pf7U-jQ"
-  },
   "bot:video_matias-zucchi_mwtacmnt6ylu_01.mp4": {
    "descripcion": "Paz Ferreyra, reconocida artísticamente como Miss Bolivia, formó parte de la quinta edición de la FLICH.\n\nDurante el encuentro, la cantante y escritora fue entrevistada por Sami San Rome en una charla abierta donde abordaron diversos temas vinculados a su trayectoria y su mirada personal.\n\nA lo largo de la conversación, la artista compartió reflexiones que fueron más allá de sus textos y composiciones musicales, profundizando sobre aspectos de la vida cotidiana y la manera en que estos influyen directamente en su faceta creativa.\n\nLa actividad contó con un destacado marco de público, que siguió atentamente la entrevista y acompañó las intervenciones de la invitada con aplausos.",
    "duracion_seg": 73.5,
@@ -6053,45 +6032,6 @@
   }
  },
  "publicaciones": {
-  "bot:video_matias-zucchi_mwscbcaibvm2_01.mp4|tiktok": {
-   "actualizado": "2026-11-23T00:20:18.000Z",
-   "buffer_id": "6b038212846b0ee907c9da32",
-   "categoria": "",
-   "clave": "bot:video_matias-zucchi_mwscbcaibvm2_01.mp4|tiktok",
-   "creado": "2026-11-22T21:40:18.000Z",
-   "dueAt": "2026-11-23T00:03:18.000Z",
-   "enviado": "2026-11-23T00:05:13.252Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-22T21:25:37.000Z",
-   "id": "bot:video_matias-zucchi_mwscbcaibvm2_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7711150826638593301",
-   "metricas": {
-    "averageTimeWatched": 5.91,
-    "comments": 0,
-    "engagementRate": 1.6,
-    "reach": 0,
-    "reactions": 4,
-    "shares": 0,
-    "totalTimeWatched": 35.53,
-    "views": 250
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-se-lleva-a-cabo-la-quinta-edicion-de-la",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Se lleva a cabo la quinta edición de la FLICH en Racing Club\n\nEl tradicional festival y feria del libro independiente de Chivilcoy cuenta con stands de diversas editoriales, instituciones y escritores. Además, la programación incluye entrevistas a destacados autores nacionales y un cierre musical a cargo de Miss Bolivia.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-se-lleva-a-cabo-la-quinta-edicion-de-la\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Se lleva a cabo la quinta edición de la FLICH en Racing Club",
-   "urgente": false,
-   "vence": "2026-11-24T21:25:37.000Z",
-   "video_bytes": 8785187,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_0b62713fe392f66c.mp4",
-   "viral": false
-  },
   "bot:video_matias-zucchi_mwtacmnt6ylu_01.mp4|tiktok": {
    "actualizado": "2026-11-23T21:20:14.000Z",
    "buffer_id": "6b04a966f72f10e188311eff",
@@ -22107,7 +22047,6 @@
   "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin": "2026-11-30T09:00:17.000Z",
   "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto": "2026-11-30T02:20:12.000Z",
   "policiales:https://junin24.com/policiales/esclarecen-un-hurto-tras-un-allanamiento-en-el-barrio-la-celeste-y-atrapan-a-un-sujeto-que-intento-entrar-a-una-casa-con-destornilladores": "2026-11-14T22:40:13.000Z",
-  "policiales:https://junin24.com/policiales/esclarecieron-el-robo-de-una-bicicleta-en-el-diario-democracia-y-aprehendieron-a-un-sujeto-por-violencia-de-genero": "2026-11-03T00:40:17.000Z",
   "policiales:https://junin24.com/policiales/la-ddi-junin-esclarecio-hurtos-cometidos-con-inhibidores-de-senal-tras-un-allanamiento-de-urgencia": "2026-11-04T00:40:13.000Z",
   "policiales:https://junin24.com/policiales/operativos-en-junin-recuperaron-una-motocicleta-robada-en-el-barrio-foetra-y-una-bicicleta-sustraida-tras-un-allanamiento": "2026-11-26T02:20:23.000Z",
   "policiales:https://junin24.com/policiales/rapido-accionar-policial-en-junin-recuperan-una-motocicleta-robada-en-menos-de-dos-horas-tras-seguirla-por-las-camaras-del-com": "2026-11-18T00:40:14.000Z",
@@ -22125,7 +22064,6 @@
   "policiales:https://noticiasgilenses.com.ar/violento-robo-en-el-candil-recuperan-el-vehiculo-sustraido/": "2026-11-05T23:40:18.000Z",
   "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/": "2026-12-01T02:20:16.000Z",
   "policiales:https://noticiasmercedes.com/policia-de-mercedes-condenado-por-abusos-sexuales-en-su-casa-cobrando-2-364-000/": "2026-11-20T09:00:18.000Z",
-  "policiales:https://semanariodejunin.com.ar/nota/76160/siniestro-vial-en-respuela-y-zapiola-un-conductor-borracho-choco-un-auto-estacionado": "2026-11-03T00:40:17.000Z",
   "policiales:https://semanariodejunin.com.ar/nota/76304/ddi-junin-secuestro-un-gol-trend-con-patentes-apocrifas-y-numeracion-borrada": "2026-11-05T22:20:13.000Z",
   "policiales:https://semanariodejunin.com.ar/nota/76336/chivilcoy-una-beba-fue-internada-con-signos-de-abuso-y-su-madre-denuncio-al-padre": "2026-11-06T22:40:13.000Z",
   "policiales:https://semanariodejunin.com.ar/nota/76374/un-motociclista-choco-contra-una-camioneta-estacionada-sobre-la-avenida-san-martin": "2026-11-09T00:20:14.000Z",
@@ -22164,7 +22102,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/dia12112026.html": "2026-11-12T23:40:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/dos-salidas-de-bomberos-por-emergencias.html": "2026-11-28T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/emergencia-y-choque-en-chacabuco.html": "2026-11-22T09:00:16.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/11/granizo-para-iniciar-el-dia-en-chacabuco.html": "2026-11-03T00:40:17.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/hallazgo-en-un-descampado-de-chacabuco.html": "2026-11-22T02:20:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/incendio-de-un-vehiculo-en-la-autopista.html": "2026-11-08T23:40:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/incidente-con-demorados-entre-chacabuco.html": "2026-11-19T02:20:21.000Z",
