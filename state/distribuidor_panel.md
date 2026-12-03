@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 06:16 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 06:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 03/12/2026 06:16 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 0 | 6 | 8 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 7 | 7 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,7 +27,7 @@ Actualizado: 03/12/2026 06:16 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (8 esperando)
+## Cola propia (7 esperando)
 - X · Notas web · Chivilcoy: Marina Romero se quedó con los 12K de cross country bajo un calor ago — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Nahuel Roldán se consagró campeón del Súper Champions Interligas en L — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Con goleada de Alsina, quedaron definidos los cuartos de final del To — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -35,13 +35,11 @@ Actualizado: 03/12/2026 06:16 (hora AR) · ACTIVO
 - X · Notas web · Chivilcoy: Andrés Rolandelli analizó una nueva consagración de Colón tras quedar — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · DIA DEL EUSKERA — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: El Teatro La Cueva cierra el año con obras locales y la visita de Gus — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Un automóvil, conducido por un hombre oriundo de Chivilcoy, volcó en el camino r — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T09:00 vencido policiales:https://junin24.com/locales/lastimo-con-un-arma-b espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-03T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-u espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-03T09:00 vencido policiales:https://diarioelsalado.com.ar/2026/12/un-automovi no hubo lugar antes de su vencimiento
 - 2026-12-03T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la- no hubo lugar antes de su vencimiento
@@ -66,3 +64,4 @@ Actualizado: 03/12/2026 06:16 (hora AR) · ACTIVO
 - 2026-12-03T09:16 programado web:450a8b6a-e575-4358-a6b9-e8276d08b077|x 
 - 2026-12-03T09:16 programado web:3152e3e1-24a5-4688-ae91-1ed413d97c72|x 
 - 2026-12-03T09:16 programado web:4330a4a0-3576-46f8-82d6-d81ac326d09f|x 
+- 2026-12-03T09:20 programado web:05ebdbf7-74f4-44f0-a9f1-12c174a3471d|x 
