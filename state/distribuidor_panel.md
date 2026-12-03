@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 02/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 02/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 1 | 0 |
 | Notas web | X | 15 | 11 | 0 | 0 | 0 | 0 | 10 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,13 @@ Actualizado: 02/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Reels policiales · Apuñaló a un taxista en Junín y le robó el celular, dinero y las llaves del auto — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-02T19:20 entrevista_aprobada entrevistas:job00375 
-- 2026-12-02T19:20 recibido entrevistas:job00375|x 
-- 2026-12-02T19:20 recibido entrevistas:job00375|tiktok 
 - 2026-12-02T19:20 recibido web:78758a0a-b45c-4590-9c84-2c39814beefc|x 
 - 2026-12-02T19:20 depurado web:78758a0a-b45c-4590-9c84-2c39814beefc|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-02T19:20 programado entrevistas:job00375|x 
@@ -58,3 +56,6 @@ Actualizado: 02/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-02T22:40 depurado web:002bd711-2877-44db-bef8-805119ff70eb|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-02T23:00 enviado entrevistas:job00372|tiktok 
 - 2026-12-02T23:00 enviado entrevistas:job00373|tiktok 
+- 2026-12-03T02:20 recibido policiales:https://elnuevocronista.com/choque-entre-un-camio 
+- 2026-12-03T02:20 recibido policiales:https://junin24.com/locales/lastimo-con-un-arma-b 
+- 2026-12-03T02:20 programado policiales:https://elnuevocronista.com/choque-entre-un-camio 

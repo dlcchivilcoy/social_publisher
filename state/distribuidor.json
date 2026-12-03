@@ -1374,6 +1374,32 @@
    "volanta": "Alerta meteorológica en Mercedes",
    "youtube_url": "https://youtube.com/shorts/9gPyHieM1Iw"
   },
+  "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/": {
+   "categoria": "accidente_vial",
+   "descripcion": "Un hombre resultó con heridas de gravedad este martes tras colisionar frontalmente con su vehículo de transporte de pasajeros contra un rodado de gran porte en el Acceso San Martín.",
+   "distancia_km": 60.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-03T02:02:19.000Z",
+   "id": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/",
+   "localidad": "Mercedes",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-un-herido-grave-tras-un-choque-entre-un-camion-y-una-c38e3b",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento choque entre un camión y una combi dejó a una persona gravemente herida en el Acceso San Martín de nuestra ciudad.\n\nEl siniestro vial ocurrió este martes por motivos que todavía se intentan establecer por parte de las autoridades locales.\n\nEl conductor del vehículo menor sufrió lesiones de consideración y debió ser asistido de urgencia en el lugar.\n\n📲 Más noticias de Mercedes en www.diariolacampaña.com.ar\n\n#Mercedes #SiniestroVial #Transito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Un herido grave tras un choque entre un camión y una combi",
+   "urgente": false,
+   "video_bytes": 96225,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_01_mercedes_un-herido-grave-tras-un-choque.mp4",
+   "volanta": "Siniestro vial en Mercedes",
+   "youtube_url": "https://youtube.com/shorts/qp_ZWZKFIeg"
+  },
   "policiales:https://elregionaldigital.com.ar/un-nuevo-hecho-de-abigeato-en-un-campo-de-9-de-julio-mataron-dos-terneros-de-240-kilos/": {
    "categoria": "robo",
    "descripcion": "Delincuentes faenaron un animal y mataron a otro de un disparo en un establecimiento rural ubicado a unos 2.000 metros de la ruta nacional 5. El propietario alertó que la zona se convirtió en tierra de nadie.",
@@ -1399,6 +1425,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-28_0132_02_9-de-julio_mataron-dos-terneros-de-240-ki.mp4",
    "volanta": "Abigeato en 9 de Julio",
    "youtube_url": ""
+  },
+  "policiales:https://junin24.com/locales/lastimo-con-un-arma-blanca-a-un-taxista-le-robo-dinero-telefono-y-hasta-las-llaves-del-auto": {
+   "categoria": "robo",
+   "descripcion": "Un trabajador del volante fue interceptado por un falso pasajero que lo amenazó con un arma blanca en la esquina de Padre Ghio y Alberti. Tras lastimarlo, le sacó el celular, efectivo y las llaves del vehículo.",
+   "distancia_km": 91.2,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-03T02:17:13.000Z",
+   "id": "policiales:https://junin24.com/locales/lastimo-con-un-arma-blanca-a-un-taxista-le-robo-dinero-telefono-y-hasta-las-llaves-del-auto",
+   "localidad": "Junín",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-asaltaron-a-un-taxista-con-un-arma-blanca-y-le-robaron-el-c8675d",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento asalto se registró en la madrugada cuando un falso pasajero abordó un taxi en la parada situada en Libertad y República.\n\nEn el trayecto, a la altura de Padre Ghio y Alberti, el delincuente amenazó al conductor con un arma blanca, lo lastimó y le exigió la entrega de sus pertenencias.\n\nEl ladrón logró escapar con dinero en efectivo, un teléfono celular y las llaves del coche.\n\nToda la secuencia del ataque quedó registrada por una cámara de seguridad privada, cuyas imágenes complican al agresor y son clave para la investigación.\n\n📲 Más noticias de Junín en www.diariolacampaña.com.ar\n\n#Junin #Robo #Inseguridad #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Apuñaló a un taxista en Junín y le robó el celular, dinero y las llaves del auto",
+   "urgente": false,
+   "video_bytes": 88694,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_03_junin_apu-al-a-un-taxista-en-jun-n-y.mp4",
+   "volanta": "Violento asalto en Junín",
+   "youtube_url": "https://youtube.com/shorts/54CPIHLS_Wo"
   },
   "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos": {
    "categoria": "robo",
@@ -10507,6 +10559,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-02_0132_02_mercedes_emiten-alerta-amarilla-por-vie.mp4",
    "viral": false
   },
+  "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/|x": {
+   "actualizado": "2026-12-03T02:20:25.000Z",
+   "buffer_id": "6b10d1ea5b599d9cea9cf2e2",
+   "clave": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/|x",
+   "creado": "2026-12-03T02:20:14.000Z",
+   "dueAt": "2026-12-03T02:23:20.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-03T02:02:19.000Z",
+   "id": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-un-herido-grave-tras-un-choque-entre-un-camion-y-una-c38e3b",
+   "noticia": "nota:mercedes-un-herido-grave-tras-un-choque-entre-un-camion-y-una-c38e3b",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Un herido grave tras un choque entre un camión y una combi\n\nUn hombre resultó con heridas de gravedad este martes tras colisionar frontalmente con su vehículo de transporte de pasajeros contra un rodado de gran porte en el Acceso San Martín.\n\nhttps://www.diariolacampaña.com.ar/n/mercedes-un-herido-grave-tras-un-choque-entre-un-camion-y-una-c38e3b",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Un herido grave tras un choque entre un camión y una combi",
+   "urgente": false,
+   "vence": "2026-12-03T04:02:19.000Z",
+   "video_bytes": 96225,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_01_mercedes_un-herido-grave-tras-un-choque.mp4",
+   "viral": false
+  },
   "policiales:https://elregionaldigital.com.ar/un-nuevo-hecho-de-abigeato-en-un-campo-de-9-de-julio-mataron-dos-terneros-de-240-kilos/|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -10533,6 +10613,34 @@
    "vence": "2026-11-28T04:01:26.000Z",
    "video_bytes": 168829,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-28_0132_02_9-de-julio_mataron-dos-terneros-de-240-ki.mp4",
+   "viral": false
+  },
+  "policiales:https://junin24.com/locales/lastimo-con-un-arma-blanca-a-un-taxista-le-robo-dinero-telefono-y-hasta-las-llaves-del-auto|x": {
+   "actualizado": "2026-12-03T02:20:14.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://junin24.com/locales/lastimo-con-un-arma-blanca-a-un-taxista-le-robo-dinero-telefono-y-hasta-las-llaves-del-auto|x",
+   "creado": "2026-12-03T02:20:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-03T02:17:13.000Z",
+   "id": "policiales:https://junin24.com/locales/lastimo-con-un-arma-blanca-a-un-taxista-le-robo-dinero-telefono-y-hasta-las-llaves-del-auto",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-asaltaron-a-un-taxista-con-un-arma-blanca-y-le-robaron-el-c8675d",
+   "noticia": "nota:junin-asaltaron-a-un-taxista-con-un-arma-blanca-y-le-robaron-el-c8675d",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Apuñaló a un taxista en Junín y le robó el celular, dinero y las llaves del auto\n\nUn trabajador del volante fue interceptado por un falso pasajero que lo amenazó con un arma blanca en la esquina de Padre Ghio y Alberti.\n\nhttps://www.diariolacampaña.com.ar/n/junin-asaltaron-a-un-taxista-con-un-arma-blanca-y-le-robaron-el-c8675d",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Apuñaló a un taxista en Junín y le robó el celular, dinero y las llaves del auto",
+   "urgente": false,
+   "vence": "2026-12-03T04:17:13.000Z",
+   "video_bytes": 88694,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_03_junin_apu-al-a-un-taxista-en-jun-n-y.mp4",
    "viral": false
   },
   "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos|x": {
@@ -17650,26 +17758,6 @@
  },
  "registro": [
   {
-   "clave": "web:51250292-3f3e-4b65-8aa7-227449825ad0|x",
-   "cuando": "2026-11-25T23:40:19.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "clave": "entrevistas:job00347|tiktok",
-   "cuando": "2026-11-25T23:40:19.000Z",
-   "evento": "enviado",
-   "link": "https://www.tiktok.com/@diarioyradio/video/7712248751217265940?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
-  },
-  {
-   "clave": "entrevistas:job00348|tiktok",
-   "cuando": "2026-11-25T23:40:19.000Z",
-   "evento": "enviado",
-   "link": "https://www.tiktok.com/@diarioyradio/video/7712243507338939654?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
-  },
-  {
    "clave": "entrevistas:job00349|tiktok",
    "cuando": "2026-11-25T23:40:19.000Z",
    "evento": "enviado",
@@ -21811,6 +21899,29 @@
    "cuando": "2026-12-02T23:00:21.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7714830901477182740"
+  },
+  {
+   "clave": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/|x",
+   "cuando": "2026-12-03T02:20:15.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://junin24.com/locales/lastimo-con-un-arma-blanca-a-un-taxista-le-robo-dinero-telefono-y-hasta-las-llaves-del-auto|x",
+   "cuando": "2026-12-03T02:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b10d1ea5b599d9cea9cf2e2",
+   "clave": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/|x",
+   "cuando": "2026-12-03T02:20:26.000Z",
+   "dueAt": "2026-12-03T02:23:20.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -22036,8 +22147,10 @@
   "policiales:https://diarioelsalado.com.ar/2026/11/un-motociclista-sufrio-una-fractura-tras-un-choque-en-la-avenida-san-martin/": "2026-11-21T02:40:31.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/11/un-vecino-de-alberti-murio-en-un-choque-frontal-sobre-la-ruta-5/": "2026-11-15T22:40:14.000Z",
   "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/": "2026-12-02T02:20:14.000Z",
+  "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/": "2026-12-03T02:20:14.000Z",
   "policiales:https://elregionaldigital.com.ar/un-nuevo-hecho-de-abigeato-en-un-campo-de-9-de-julio-mataron-dos-terneros-de-240-kilos/": "2026-11-28T02:20:15.000Z",
   "policiales:https://junin24.com/locales/comerciante-sufrio-en-su-local-dos-robos-en-menos-de-una-semana-estamos-podridos": "2026-11-16T23:20:29.000Z",
+  "policiales:https://junin24.com/locales/lastimo-con-un-arma-blanca-a-un-taxista-le-robo-dinero-telefono-y-hasta-las-llaves-del-auto": "2026-12-03T02:20:14.000Z",
   "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos": "2026-11-25T02:20:14.000Z",
   "policiales:https://junin24.com/locales/tratan-de-recuperar-una-bicicleta-robada": "2026-11-24T09:00:22.000Z",
   "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin": "2026-11-26T02:20:23.000Z",
