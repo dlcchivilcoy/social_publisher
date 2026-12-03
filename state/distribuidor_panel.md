@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 19:20 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 19:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 03/12/2026 19:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 14 | 0 | 0 | 0 | 0 | 3 |
+| Notas web | X | 15 | 14 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -21,7 +21,7 @@ Actualizado: 03/12/2026 19:20 (hora AR) · ACTIVO
 - X · Reels del bot: 16 con métricas · mediana vistas/impresiones 52.5 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 51 · likes 0
 - X · Notas web: 89 con métricas · mediana vistas/impresiones 24 · likes 0
-- TikTok · Recortes de entrevistas: 39 con métricas · mediana vistas/impresiones 136 · likes 1
+- TikTok · Recortes de entrevistas: 36 con métricas · mediana vistas/impresiones 134 · likes 1
 - TikTok · Reels del bot: 18 con métricas · mediana vistas/impresiones 150 · likes 3
 
 ## Cuota de la API de Buffer
@@ -33,8 +33,6 @@ Actualizado: 03/12/2026 19:20 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T18:20 recibido entrevistas:job00380|x 
-- 2026-12-03T18:20 recibido entrevistas:job00380|tiktok 
 - 2026-12-03T18:20 enviado entrevistas:job00379|x 
 - 2026-12-03T18:20 programado entrevistas:job00380|x 
 - 2026-12-03T19:20 entrevista_aprobada entrevistas:job00381 
@@ -58,3 +56,5 @@ Actualizado: 03/12/2026 19:20 (hora AR) · ACTIVO
 - 2026-12-03T22:00 enviado entrevistas:job00378|tiktok 
 - 2026-12-03T22:00 enviado entrevistas:job00380|tiktok 
 - 2026-12-03T22:00 enviado entrevistas:job00381|tiktok 
+- 2026-12-03T22:40 recibido web:da6057ad-9d3e-4a56-aa72-0f8864675bcb|x 
+- 2026-12-03T22:40 depurado web:da6057ad-9d3e-4a56-aa72-0f8864675bcb|x de la web, a X solo van las notas del diario de la mañana
