@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-03T13:20:16.000Z"
+   "visto": "2026-12-03T17:20:16.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-03T13:20:16.000Z"
+   "visto": "2026-12-03T17:20:16.000Z"
   }
  },
  "contenidos": {
@@ -7477,43 +7477,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00337.mp4",
    "viral": false
   },
-  "entrevistas:job00337|x": {
-   "actualizado": "2026-11-23T17:20:15.000Z",
-   "buffer_id": "6b0471386b0f5eaba88d7d1d",
-   "clave": "entrevistas:job00337|x",
-   "creado": "2026-11-23T17:00:21.000Z",
-   "dueAt": "2026-11-23T17:02:03.000Z",
-   "enviado": "2026-11-23T17:11:10.183Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-23T17:00:21.000Z",
-   "id": "entrevistas:job00337",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2124913659050610966",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 101,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:carlos-combustibles-impuesto-mosso",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Carlos Mosso: ¿A dónde va el impuesto a los combustibles?\n\nEl ex concejal de Mercedes Carlos Mosso cuestionó el destino de los fondos viales que afectan a Chivilcoy y la región.\n\nhttps://youtu.be/rzowJnhf390",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Carlos Mosso: ¿A dónde va el impuesto a los combustibles?",
-   "urgente": false,
-   "vence": "2026-11-23T19:00:21.000Z",
-   "video_bytes": 29021969,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00337.mp4",
-   "viral": false
-  },
   "entrevistas:job00338|tiktok": {
    "actualizado": "2026-11-23T23:20:16.000Z",
    "buffer_id": "6b04a96a58d65b8ef8ca2d01",
@@ -7549,43 +7512,6 @@
    "titulo": "Gabriela Gilli: la diferencia entre tango show y tango al piso",
    "urgente": false,
    "vence": "2026-11-25T17:00:21.000Z",
-   "video_bytes": 21169098,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00338.mp4",
-   "viral": false
-  },
-  "entrevistas:job00338|x": {
-   "actualizado": "2026-11-23T17:20:15.000Z",
-   "buffer_id": "6b047138827feee79c0e231f",
-   "clave": "entrevistas:job00338|x",
-   "creado": "2026-11-23T17:00:21.000Z",
-   "dueAt": "2026-11-23T17:07:53.000Z",
-   "enviado": "2026-11-23T17:11:20.983Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-23T17:00:21.000Z",
-   "id": "entrevistas:job00338",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2124913704361689490",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 154,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:diferencia-gabriela-gilli-piso-show-tango",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Gabriela Gilli: la diferencia entre tango show y tango al piso\n\nGabriela Gilli explicó cómo se distingue el baile social de improvisación del tango de escenario. Además, destacó el valor del abrazo y el encuentro con el otro en la pista.\n\nhttps://youtu.be/RPCdWPIXL8s",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Gabriela Gilli: la diferencia entre tango show y tango al piso",
-   "urgente": false,
-   "vence": "2026-11-23T19:00:21.000Z",
    "video_bytes": 21169098,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00338.mp4",
    "viral": false
@@ -10481,18 +10407,19 @@
    "viral": false
   },
   "entrevistas:job00377|x": {
-   "actualizado": "2026-12-03T17:00:22.000Z",
+   "actualizado": "2026-12-03T17:20:16.000Z",
    "buffer_id": "6b11a02a615a08b78b40c227",
    "clave": "entrevistas:job00377|x",
    "creado": "2026-12-03T17:00:21.000Z",
    "dueAt": "2026-12-03T17:02:25.000Z",
+   "enviado": "2026-12-03T17:10:27.910Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T17:00:21.000Z",
    "id": "entrevistas:job00377",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128537360061075890",
    "nota_url": "",
    "noticia": "titulo:javier-opositora-pide-sanchez-union-wrba",
    "origen": "entrevistas",
@@ -17793,12 +17720,6 @@
  },
  "registro": [
   {
-   "clave": "web:f9d89116-1d9c-4c4a-85f0-c8b4fa1baeb2|x",
-   "cuando": "2026-11-26T13:00:24.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
    "clave": "web:0231552d-c918-4a4d-bf98-84c65feb7c8e|x",
    "cuando": "2026-11-26T13:00:25.000Z",
    "evento": "enviado",
@@ -21953,6 +21874,12 @@
    "cuando": "2026-12-03T17:00:27.000Z",
    "dueAt": "2026-12-03T17:02:25.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00377|x",
+   "cuando": "2026-12-03T17:20:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128537360061075890"
   }
  ],
  "tandas": {
@@ -21990,7 +21917,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-03",
- "ultima_sync": "2026-12-03T13:20:16.000Z",
+ "ultima_sync": "2026-12-03T17:20:16.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
