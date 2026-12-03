@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 25,
     "scheduled": 0,
-    "sent": 6
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-03T02:40:26.000Z"
+   "visto": "2026-12-03T09:40:26.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
-    "sent": 18
+    "scheduled": 5,
+    "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-03T02:40:26.000Z"
+   "visto": "2026-12-03T09:40:26.000Z"
   }
  },
  "contenidos": {
@@ -3184,25 +3184,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/recordando-al-sacerdote-jose-lindor-zaccardi-nacido-en-chivilcoy-el-8",
    "volanta": ""
-  },
-  "web:228b6d6b-86cb-4392-a8ca-6599d475ecc3": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Una serie de operativos policiales desbarató múltiples robos de motos protagonizados por menores CHIVILCOY.– Entre octubre y noviembre, la Policía Comunal, el GTO y la SubDDI recuperaron más de una docena de motovehículos sustraídos —tanto a nivel local como en la región—. La mayoría de los aprehendidos tiene entre 14 y 17 años y, tras ser notificados por la Justicia de Menores, son restituidos a sus progenitores. El robo de motocicletas estacionadas en la vía pública y la...",
-   "generado": "2026-11-23T09:00:55.932Z",
-   "id": "web:228b6d6b-86cb-4392-a8ca-6599d475ecc3",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_442f68a96cd047c4a72fc9d78d077e5e~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/preocupacion-en-chivilcoy-chivilcoy-una-serie-de-operativos",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Una serie de operativos policiales desbarató múltiples robos de motos protagonizados por menores",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/preocupacion-en-chivilcoy-chivilcoy-una-serie-de-operativos",
-   "volanta": "Preocupación en Chivilcoy"
   },
   "web:229196b7-11f9-40f8-985a-00bedd97d6c6": {
    "categoria": "",
@@ -13116,44 +13097,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:228b6d6b-86cb-4392-a8ca-6599d475ecc3|x": {
-   "actualizado": "2026-11-23T09:20:21.000Z",
-   "buffer_id": "6b0401cb9c207fed958ba5fb",
-   "clave": "web:228b6d6b-86cb-4392-a8ca-6599d475ecc3|x",
-   "creado": "2026-11-23T09:03:47.000Z",
-   "dueAt": "2026-11-23T09:08:55.000Z",
-   "enviado": "2026-11-23T09:09:02.221Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-23T09:00:55.932Z",
-   "id": "web:228b6d6b-86cb-4392-a8ca-6599d475ecc3",
-   "ig_hora": "2026-11-23T09:08:36.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2124792326400663659",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 25,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/preocupacion-en-chivilcoy-chivilcoy-una-serie-de-operativos",
-   "noticia": "nota:preocupacion-en-chivilcoy-chivilcoy-una-serie-de-operativos",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Una serie de operativos policiales desbarató múltiples robos de motos protagonizados por menores\n\nRecuperaron más de una docena de motos sustraídas. La mayoría de los aprehendidos tiene entre 14 y 17 años.\n\nhttps://www.diariolacampaña.com.ar/n/preocupacion-en-chivilcoy-chivilcoy-una-serie-de-operativos",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Una serie de operativos policiales desbarató múltiples robos de motos protagonizados por menores",
-   "urgente": false,
-   "vence": "2026-11-23T13:00:55.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:229196b7-11f9-40f8-985a-00bedd97d6c6|x": {
    "actualizado": "2026-11-26T11:40:29.000Z",
    "buffer_id": "6b0803360c8fd35c65173b3c",
@@ -13789,19 +13732,20 @@
    "viral": false
   },
   "web:42bd7769-5460-458b-8eab-12e2169bc94b|x": {
-   "actualizado": "2026-12-03T09:16:36.000Z",
+   "actualizado": "2026-12-03T09:40:26.000Z",
    "buffer_id": "6b1133750490384cf8044768",
    "clave": "web:42bd7769-5460-458b-8eab-12e2169bc94b|x",
    "creado": "2026-12-03T09:14:26.000Z",
    "dueAt": "2026-12-03T09:19:28.000Z",
+   "enviado": "2026-12-03T09:19:31.153Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T09:01:45.559Z",
    "id": "web:42bd7769-5460-458b-8eab-12e2169bc94b",
    "ig_hora": "2026-12-03T09:19:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128418842481250644",
    "nota_url": "https://www.diariolacampaña.com.ar/n/robos-en-la-ciudad-jovenes-en-el-delito-varios-detenidos-y-hechos",
    "noticia": "nota:robos-en-la-ciudad-jovenes-en-el-delito-varios-detenidos-y-hechos",
    "origen": "web",
@@ -15519,14 +15463,14 @@
    "viral": false
   },
   "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x": {
-   "actualizado": "2026-12-03T09:14:26.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-03T09:40:27.000Z",
+   "buffer_id": "6b11390baca4f99f4ed6026f",
    "clave": "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x",
    "creado": "2026-12-03T09:14:26.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-03T11:04:29.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-03T09:02:38.518Z",
    "id": "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772",
    "ig_hora": "2026-12-03T11:04:14.000Z",
@@ -17005,19 +16949,20 @@
    "viral": false
   },
   "web:d0c9f608-f103-41c1-b88b-6d3bdc854567|x": {
-   "actualizado": "2026-12-03T09:16:36.000Z",
+   "actualizado": "2026-12-03T09:40:26.000Z",
    "buffer_id": "6b113375030186430d86333d",
    "clave": "web:d0c9f608-f103-41c1-b88b-6d3bdc854567|x",
    "creado": "2026-12-03T09:14:26.000Z",
    "dueAt": "2026-12-03T09:34:05.000Z",
+   "enviado": "2026-12-03T09:34:16.063Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T09:01:49.616Z",
    "id": "web:d0c9f608-f103-41c1-b88b-6d3bdc854567",
    "ig_hora": "2026-12-03T09:34:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128422554293457371",
    "nota_url": "https://www.diariolacampaña.com.ar/n/salida-de-bomberos-ahora-en-la-ciudad-un-vehiculo-con-perdidas",
    "noticia": "nota:salida-de-bomberos-ahora-en-la-ciudad-un-vehiculo-con-perdidas",
    "origen": "web",
@@ -18313,27 +18258,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b07f6cc7cb39d7aa3659206",
-   "clave": "web:a422d85e-f533-4299-ac23-3caa379ec2ad|x",
-   "cuando": "2026-11-26T09:07:25.000Z",
-   "dueAt": "2026-11-26T10:11:45.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b07f6cd7cb39d7aa3659232",
-   "clave": "web:98b0f753-ec92-48e9-b7b8-d415a4b356db|x",
-   "cuando": "2026-11-26T09:07:25.000Z",
-   "dueAt": "2026-11-26T10:26:11.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b07f9d0d96a331f4a786b8f",
-   "clave": "web:2ecb73c4-da12-40da-975d-8e154064d700|x",
-   "cuando": "2026-11-26T09:20:17.000Z",
-   "dueAt": "2026-11-26T10:41:02.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "web:c53a271f-c74d-4ba8-8781-ca59fb8f9e78|x",
    "cuando": "2026-11-26T09:40:14.000Z",
@@ -22479,6 +22403,25 @@
    "cuando": "2026-12-03T09:20:17.000Z",
    "dueAt": "2026-12-03T10:49:18.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:42bd7769-5460-458b-8eab-12e2169bc94b|x",
+   "cuando": "2026-12-03T09:40:27.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128418842481250644"
+  },
+  {
+   "clave": "web:d0c9f608-f103-41c1-b88b-6d3bdc854567|x",
+   "cuando": "2026-12-03T09:40:27.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128422554293457371"
+  },
+  {
+   "buffer_id": "6b11390baca4f99f4ed6026f",
+   "clave": "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x",
+   "cuando": "2026-12-03T09:40:27.000Z",
+   "dueAt": "2026-12-03T11:04:29.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -22516,7 +22459,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-03",
- "ultima_sync": "2026-12-03T02:40:26.000Z",
+ "ultima_sync": "2026-12-03T09:40:26.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
