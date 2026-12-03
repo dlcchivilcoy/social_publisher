@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-03T17:20:16.000Z"
+   "visto": "2026-12-03T18:20:39.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-03T17:20:16.000Z"
+   "visto": "2026-12-03T18:20:39.000Z"
   }
  },
  "contenidos": {
@@ -1311,6 +1311,27 @@
    "video_mb": 17.1,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00379.mp4",
    "youtube_url": "https://youtu.be/uKUGdQqZ6Ow"
+  },
+  "entrevistas:job00380": {
+   "descripcion": "En Chivilcoy, el referente de Suteba Germán Pruzzo cuestionó el impacto de las políticas económicas en el acceso a bienes culturales y el bienestar social. Mirá el análisis del dirigente gremial.",
+   "duracion_seg": null,
+   "entrevistado": "Germán Pruzzo",
+   "generado": "2026-12-03T18:20:19.000Z",
+   "id": "entrevistas:job00380",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Germán Pruzzo en Chivilcoy: fuerte crítica al ajuste y a Milei",
+   "urgente": false,
+   "video_bytes": 40020834,
+   "video_mb": 38.2,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00380.mp4",
+   "youtube_url": "https://youtu.be/64sgsPtHsUg"
   },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
@@ -10485,18 +10506,19 @@
    "viral": false
   },
   "entrevistas:job00379|x": {
-   "actualizado": "2026-12-03T17:40:18.000Z",
+   "actualizado": "2026-12-03T18:20:39.000Z",
    "buffer_id": "6b11a982b6816803d7fde416",
    "clave": "entrevistas:job00379|x",
    "creado": "2026-12-03T17:40:15.000Z",
    "dueAt": "2026-12-03T17:42:10.000Z",
+   "enviado": "2026-12-03T17:42:31.132Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T17:40:15.000Z",
    "id": "entrevistas:job00379",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128545426974331303",
    "nota_url": "",
    "noticia": "titulo:celedonio-dano-heladas-romina-trigo",
    "origen": "entrevistas",
@@ -10510,6 +10532,62 @@
    "vence": "2026-12-03T19:40:15.000Z",
    "video_bytes": 17900184,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00379.mp4",
+   "viral": false
+  },
+  "entrevistas:job00380|tiktok": {
+   "actualizado": "2026-12-03T18:20:19.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00380|tiktok",
+   "creado": "2026-12-03T18:20:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-03T18:20:19.000Z",
+   "id": "entrevistas:job00380",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Germán Pruzzo en Chivilcoy: fuerte crítica al ajuste y a Milei\n\nEn Chivilcoy, el referente de Suteba Germán Pruzzo cuestionó el impacto de las políticas económicas en el acceso a bienes culturales y el bienestar social. Mirá el análisis del dirigente gremial.\n\nhttps://youtu.be/64sgsPtHsUg\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Germán Pruzzo en Chivilcoy: fuerte crítica al ajuste y a Milei",
+   "urgente": false,
+   "vence": "2026-12-05T18:20:19.000Z",
+   "video_bytes": 40020834,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00380.mp4",
+   "viral": false
+  },
+  "entrevistas:job00380|x": {
+   "actualizado": "2026-12-03T18:20:39.000Z",
+   "buffer_id": "6b11b2f828410e31ee147a82",
+   "clave": "entrevistas:job00380|x",
+   "creado": "2026-12-03T18:20:19.000Z",
+   "dueAt": "2026-12-03T18:22:53.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-03T18:20:19.000Z",
+   "id": "entrevistas:job00380",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:ajuste-chivilcoy-critica-fuerte-german-milei-pruzzo",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Germán Pruzzo en Chivilcoy: fuerte crítica al ajuste y a Milei\n\nEn Chivilcoy, el referente de Suteba Germán Pruzzo cuestionó el impacto de las políticas económicas en el acceso a bienes culturales y el bienestar social.\n\nhttps://youtu.be/64sgsPtHsUg",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Germán Pruzzo en Chivilcoy: fuerte crítica al ajuste y a Milei",
+   "urgente": false,
+   "vence": "2026-12-03T20:20:19.000Z",
+   "video_bytes": 40020834,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00380.mp4",
    "viral": false
   },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
@@ -17797,39 +17875,6 @@
  },
  "registro": [
   {
-   "clave": "web:9e24f711-f945-4e5b-82f6-f435d45a615f|x",
-   "cuando": "2026-11-26T15:40:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:9e24f711-f945-4e5b-82f6-f435d45a615f|x",
-   "cuando": "2026-11-26T15:40:21.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "web:29486b4a-cb57-4e22-902c-589d7ff385b1|x",
-   "cuando": "2026-11-26T16:00:32.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:29486b4a-cb57-4e22-902c-589d7ff385b1|x",
-   "cuando": "2026-11-26T16:00:32.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "entrevistas:job00353",
-   "cuando": "2026-11-26T17:00:19.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00353|x",
    "cuando": "2026-11-26T17:00:21.000Z",
    "estado": "pendiente",
@@ -21961,6 +22006,40 @@
    "cuando": "2026-12-03T17:40:19.000Z",
    "dueAt": "2026-12-03T17:42:10.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00380",
+   "cuando": "2026-12-03T18:20:19.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00380|x",
+   "cuando": "2026-12-03T18:20:39.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00380|tiktok",
+   "cuando": "2026-12-03T18:20:39.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00379|x",
+   "cuando": "2026-12-03T18:20:39.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128545426974331303"
+  },
+  {
+   "buffer_id": "6b11b2f828410e31ee147a82",
+   "clave": "entrevistas:job00380|x",
+   "cuando": "2026-12-03T18:20:40.000Z",
+   "dueAt": "2026-12-03T18:22:53.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21998,7 +22077,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-03",
- "ultima_sync": "2026-12-03T17:20:16.000Z",
+ "ultima_sync": "2026-12-03T18:20:39.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -22168,6 +22247,7 @@
   "entrevistas:job00376": "2026-12-02T19:40:23.000Z",
   "entrevistas:job00377": "2026-12-03T17:00:21.000Z",
   "entrevistas:job00379": "2026-12-03T17:40:15.000Z",
+  "entrevistas:job00380": "2026-12-03T18:20:19.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
