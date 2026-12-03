@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-03T12:00:31.000Z"
+   "visto": "2026-12-03T13:20:16.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 1,
-    "sent": 22
+    "scheduled": 0,
+    "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-03T12:00:31.000Z"
+   "visto": "2026-12-03T13:20:16.000Z"
   }
  },
  "contenidos": {
@@ -5673,25 +5673,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/historia-y-entrevistas-gustavo-caggiano-se-encuentra-abocado-a-la",
    "volanta": "Historia y entrevistas"
-  },
-  "web:edfa9f86-d847-403f-9858-10233e91d347": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Miss Bolivia participó en la quinta edición de la FLICH CHIVILCOY.– Paz Ferreyra, más conocida artísticamente como Miss Bolivia, fue una de las participantes en la quinta edición de la FLICH. La escritora y cantante fue entrevistada por Sami San Rome, ocasión en la que reflexionó no solamente acerca de sus textos o letras musicales, sino principalmente sobre la vida cotidiana y su injerencia en la faz artística. Un destacado marco de público acompañó la entrevista escuchando y...",
-   "generado": "2026-11-23T13:18:22.490Z",
-   "id": "web:edfa9f86-d847-403f-9858-10233e91d347",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_fd54ad4669a644679ee07436c0a9996c~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-miss-bolivia-participo-en-la-quinta",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Miss Bolivia participó en la quinta edición de la FLICH",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-miss-bolivia-participo-en-la-quinta",
-   "volanta": "Chivilcoy · Cultura"
   },
   "web:f07dc3c5-2972-481e-9f8b-2126f7299a34": {
    "categoria": "",
@@ -13482,19 +13463,20 @@
    "viral": false
   },
   "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7|x": {
-   "actualizado": "2026-12-03T11:20:14.000Z",
+   "actualizado": "2026-12-03T13:20:16.000Z",
    "buffer_id": "6b11506f9bed717b1230b8c7",
    "clave": "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7|x",
    "creado": "2026-12-03T09:14:26.000Z",
    "dueAt": "2026-12-03T12:49:56.000Z",
+   "enviado": "2026-12-03T12:50:04.282Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T09:03:08.206Z",
    "id": "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7",
    "ig_hora": "2026-12-03T12:49:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128471829937369543",
    "nota_url": "https://www.diariolacampaña.com.ar/n/atletismo-chivilcoy-marina-romero-se-quedo-con-los-12k-de-cross",
    "noticia": "nota:atletismo-chivilcoy-marina-romero-se-quedo-con-los-12k-de-cross",
    "origen": "web",
@@ -14298,19 +14280,20 @@
    "viral": false
   },
   "web:6c255ce3-f88b-47c8-9a1e-06e44460903d|x": {
-   "actualizado": "2026-12-03T11:20:14.000Z",
+   "actualizado": "2026-12-03T13:20:16.000Z",
    "buffer_id": "6b11506fd31941cb0cb628a7",
    "clave": "web:6c255ce3-f88b-47c8-9a1e-06e44460903d|x",
    "creado": "2026-12-03T09:14:26.000Z",
    "dueAt": "2026-12-03T12:34:39.000Z",
+   "enviado": "2026-12-03T12:34:46.008Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T09:03:04.062Z",
    "id": "web:6c255ce3-f88b-47c8-9a1e-06e44460903d",
    "ig_hora": "2026-12-03T12:34:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128467978391855570",
    "nota_url": "https://www.diariolacampaña.com.ar/n/boxeo-chivilcoy-nahuel-roldan-se-consagro-campeon-del-super-champions",
    "noticia": "nota:boxeo-chivilcoy-nahuel-roldan-se-consagro-campeon-del-super-champions",
    "origen": "web",
@@ -17023,45 +17006,21 @@
    "video_url": "",
    "viral": false
   },
-  "web:edfa9f86-d847-403f-9858-10233e91d347|x": {
-   "actualizado": "2026-11-23T13:20:13.000Z",
-   "buffer_id": "",
-   "clave": "web:edfa9f86-d847-403f-9858-10233e91d347|x",
-   "creado": "2026-11-23T13:20:13.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-11-23T13:18:22.490Z",
-   "id": "web:edfa9f86-d847-403f-9858-10233e91d347",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-miss-bolivia-participo-en-la-quinta",
-   "noticia": "nota:chivilcoy-cultura-chivilcoy-miss-bolivia-participo-en-la-quinta",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Miss Bolivia participó en la quinta edición de la FLICH",
-   "urgente": false,
-   "vence": "2026-11-23T17:18:22.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:f07dc3c5-2972-481e-9f8b-2126f7299a34|x": {
-   "actualizado": "2026-12-03T10:40:15.000Z",
+   "actualizado": "2026-12-03T13:20:16.000Z",
    "buffer_id": "6b11470f9a67767a82a3e0df",
    "clave": "web:f07dc3c5-2972-481e-9f8b-2126f7299a34|x",
    "creado": "2026-12-03T09:14:26.000Z",
    "dueAt": "2026-12-03T12:04:45.000Z",
+   "enviado": "2026-12-03T12:06:31.170Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T09:02:55.925Z",
    "id": "web:f07dc3c5-2972-481e-9f8b-2126f7299a34",
    "ig_hora": "2026-12-03T12:04:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128460869256216696",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-primera-division-cuartos-de-final-en-suspenso-en-la-liga",
    "noticia": "nota:futbol-primera-division-cuartos-de-final-en-suspenso-en-la-liga",
    "origen": "web",
@@ -17275,19 +17234,20 @@
    "viral": false
   },
   "web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355|x": {
-   "actualizado": "2026-12-03T11:00:24.000Z",
+   "actualizado": "2026-12-03T13:20:16.000Z",
    "buffer_id": "6b114bcefef4679ca105283e",
    "clave": "web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355|x",
    "creado": "2026-12-03T09:14:26.000Z",
    "dueAt": "2026-12-03T12:19:26.000Z",
+   "enviado": "2026-12-03T12:19:31.000Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T09:02:59.871Z",
    "id": "web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355",
    "ig_hora": "2026-12-03T12:19:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128464140624646549",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-con-goleada-de-alsina-quedaron-definidos-los-cuartos",
    "noticia": "nota:futbol-chivilcoy-con-goleada-de-alsina-quedaron-definidos-los-cuartos",
    "origen": "web",
@@ -17582,36 +17542,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:c9cf8f55-d133-43d5-9b4b-654e0625b95b|x",
-   "cuando": "2026-11-26T12:00:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b081f5896d200044e42652a",
-   "clave": "web:d9830c7a-a731-4ed2-b3ed-124084977d6f|x",
-   "cuando": "2026-11-26T12:00:30.000Z",
-   "dueAt": "2026-11-26T13:11:37.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b081f5c3fe6982f760db060",
-   "clave": "web:c9cf8f55-d133-43d5-9b4b-654e0625b95b|x",
-   "cuando": "2026-11-26T12:00:30.000Z",
-   "dueAt": "2026-11-26T13:26:51.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:f9d89116-1d9c-4c4a-85f0-c8b4fa1baeb2|x",
-   "cuando": "2026-11-26T12:20:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:d9830c7a-a731-4ed2-b3ed-124084977d6f|x",
    "cuando": "2026-11-26T12:20:22.000Z",
@@ -21746,6 +21676,30 @@
    "cuando": "2026-12-03T12:40:14.000Z",
    "evento": "depurado",
    "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
+  },
+  {
+   "clave": "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7|x",
+   "cuando": "2026-12-03T13:20:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128471829937369543"
+  },
+  {
+   "clave": "web:6c255ce3-f88b-47c8-9a1e-06e44460903d|x",
+   "cuando": "2026-12-03T13:20:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128467978391855570"
+  },
+  {
+   "clave": "web:f07dc3c5-2972-481e-9f8b-2126f7299a34|x",
+   "cuando": "2026-12-03T13:20:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128460869256216696"
+  },
+  {
+   "clave": "web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355|x",
+   "cuando": "2026-12-03T13:20:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128464140624646549"
   }
  ],
  "tandas": {
@@ -21783,7 +21737,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-03",
- "ultima_sync": "2026-12-03T12:00:31.000Z",
+ "ultima_sync": "2026-12-03T13:20:16.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
