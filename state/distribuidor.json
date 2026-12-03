@@ -1333,6 +1333,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00380.mp4",
    "youtube_url": "https://youtu.be/64sgsPtHsUg"
   },
+  "entrevistas:job00381": {
+   "descripcion": "Mirá la entrevista completa para conocer su análisis político.",
+   "duracion_seg": null,
+   "entrevistado": "Marcelo Lobo",
+   "generado": "2026-12-03T19:20:14.000Z",
+   "id": "entrevistas:job00381",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Marcelo Lobo y la autocrítica del peronismo en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 35797922,
+   "video_mb": 34.1,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00381.mp4",
+   "youtube_url": "https://youtu.be/wCINJwzY1rc"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -10553,6 +10574,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00380.mp4",
    "viral": false
   },
+  "entrevistas:job00381|tiktok": {
+   "actualizado": "2026-12-03T19:20:14.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00381|tiktok",
+   "creado": "2026-12-03T19:20:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-03T19:20:14.000Z",
+   "id": "entrevistas:job00381",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Marcelo Lobo y la autocrítica del peronismo en Chivilcoy\n\nMirá la entrevista completa para conocer su análisis político.\n\nhttps://youtu.be/wCINJwzY1rc\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Marcelo Lobo y la autocrítica del peronismo en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-05T19:20:14.000Z",
+   "video_bytes": 35797922,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00381.mp4",
+   "viral": false
+  },
+  "entrevistas:job00381|x": {
+   "actualizado": "2026-12-03T19:20:14.000Z",
+   "buffer_id": "6b11c0ef0f6dbd3205ab51c3",
+   "clave": "entrevistas:job00381|x",
+   "creado": "2026-12-03T19:20:14.000Z",
+   "dueAt": "2026-12-03T19:22:12.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-03T19:20:14.000Z",
+   "id": "entrevistas:job00381",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:autocritica-chivilcoy-lobo-marcelo-peronismo",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Marcelo Lobo y la autocrítica del peronismo en Chivilcoy\n\nMirá la entrevista completa para conocer su análisis político.\n\nhttps://youtu.be/wCINJwzY1rc",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Marcelo Lobo y la autocrítica del peronismo en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-03T21:20:14.000Z",
+   "video_bytes": 35797922,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00381.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -17838,35 +17915,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00353|x",
-   "cuando": "2026-11-26T17:00:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00353|tiktok",
-   "cuando": "2026-11-26T17:00:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b0865a983496b7c1b383a0d",
-   "clave": "entrevistas:job00353|x",
-   "cuando": "2026-11-26T17:00:26.000Z",
-   "dueAt": "2026-11-26T17:02:27.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00353|x",
-   "cuando": "2026-11-26T17:20:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126000641097019395"
-  },
-  {
    "clave": "entrevistas:job00354",
    "cuando": "2026-11-26T17:40:13.000Z",
    "evento": "entrevista_aprobada"
@@ -22003,6 +22051,34 @@
    "cuando": "2026-12-03T18:20:40.000Z",
    "dueAt": "2026-12-03T18:22:53.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00381",
+   "cuando": "2026-12-03T19:20:14.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00381|x",
+   "cuando": "2026-12-03T19:20:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00381|tiktok",
+   "cuando": "2026-12-03T19:20:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b11c0ef0f6dbd3205ab51c3",
+   "clave": "entrevistas:job00381|x",
+   "cuando": "2026-12-03T19:20:16.000Z",
+   "dueAt": "2026-12-03T19:22:12.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -22210,6 +22286,7 @@
   "entrevistas:job00377": "2026-12-03T17:00:21.000Z",
   "entrevistas:job00379": "2026-12-03T17:40:15.000Z",
   "entrevistas:job00380": "2026-12-03T18:20:19.000Z",
+  "entrevistas:job00381": "2026-12-03T19:20:14.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
