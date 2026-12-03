@@ -1270,6 +1270,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00376.mp4",
    "youtube_url": "https://youtu.be/jYZGfDk_GJs"
   },
+  "entrevistas:job00377": {
+   "descripcion": "Javier Sánchez Wrba convocó a un gran acuerdo entre las fuerzas del cambio bonaerense.",
+   "duracion_seg": null,
+   "entrevistado": "Javier Sánchez Wrba",
+   "generado": "2026-12-03T17:00:21.000Z",
+   "id": "entrevistas:job00377",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Javier Sánchez Wrba pide unión opositora en PBA",
+   "urgente": false,
+   "video_bytes": 15038632,
+   "video_mb": 14.3,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00377.mp4",
+   "youtube_url": "https://youtu.be/Bfh80Twg3Q0"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -10431,6 +10452,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00376.mp4",
    "viral": false
   },
+  "entrevistas:job00377|tiktok": {
+   "actualizado": "2026-12-03T17:00:21.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00377|tiktok",
+   "creado": "2026-12-03T17:00:21.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-03T17:00:21.000Z",
+   "id": "entrevistas:job00377",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Javier Sánchez Wrba pide unión opositora en PBA\n\nJavier Sánchez Wrba convocó a un gran acuerdo entre las fuerzas del cambio bonaerense.\n\nhttps://youtu.be/Bfh80Twg3Q0\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Javier Sánchez Wrba pide unión opositora en PBA",
+   "urgente": false,
+   "vence": "2026-12-05T17:00:21.000Z",
+   "video_bytes": 15038632,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00377.mp4",
+   "viral": false
+  },
+  "entrevistas:job00377|x": {
+   "actualizado": "2026-12-03T17:00:22.000Z",
+   "buffer_id": "6b11a02a615a08b78b40c227",
+   "clave": "entrevistas:job00377|x",
+   "creado": "2026-12-03T17:00:21.000Z",
+   "dueAt": "2026-12-03T17:02:25.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-03T17:00:21.000Z",
+   "id": "entrevistas:job00377",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:javier-opositora-pide-sanchez-union-wrba",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Javier Sánchez Wrba pide unión opositora en PBA\n\nJavier Sánchez Wrba convocó a un gran acuerdo entre las fuerzas del cambio bonaerense.\n\nhttps://youtu.be/Bfh80Twg3Q0",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Javier Sánchez Wrba pide unión opositora en PBA",
+   "urgente": false,
+   "vence": "2026-12-03T19:00:21.000Z",
+   "video_bytes": 15038632,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00377.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -17716,31 +17793,6 @@
  },
  "registro": [
   {
-   "clave": "web:d9830c7a-a731-4ed2-b3ed-124084977d6f|x",
-   "cuando": "2026-11-26T12:20:22.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
-   "clave": "web:f56995a6-b101-4a83-8cd4-dabb08b85b0a|x",
-   "cuando": "2026-11-26T12:20:22.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
-   "buffer_id": "6b0824069bacd0ac3d243f0c",
-   "clave": "web:f9d89116-1d9c-4c4a-85f0-c8b4fa1baeb2|x",
-   "cuando": "2026-11-26T12:20:22.000Z",
-   "dueAt": "2026-11-26T13:41:25.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:c9cf8f55-d133-43d5-9b4b-654e0625b95b|x",
-   "cuando": "2026-11-26T12:40:15.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
    "clave": "web:f9d89116-1d9c-4c4a-85f0-c8b4fa1baeb2|x",
    "cuando": "2026-11-26T13:00:24.000Z",
    "evento": "depurado",
@@ -21873,6 +21925,34 @@
    "cuando": "2026-12-03T13:20:16.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2128464140624646549"
+  },
+  {
+   "clave": "entrevistas:job00377",
+   "cuando": "2026-12-03T17:00:22.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00377|x",
+   "cuando": "2026-12-03T17:00:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00377|tiktok",
+   "cuando": "2026-12-03T17:00:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b11a02a615a08b78b40c227",
+   "clave": "entrevistas:job00377|x",
+   "cuando": "2026-12-03T17:00:27.000Z",
+   "dueAt": "2026-12-03T17:02:25.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21971,7 +22051,6 @@
   "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": "2026-11-30T02:20:12.000Z",
   "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": "2026-11-30T18:40:13.000Z",
   "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4": "2026-12-02T12:00:22.000Z",
-  "entrevistas:job00271": "2026-11-03T17:00:23.000Z",
   "entrevistas:job00272": "2026-11-03T17:40:15.000Z",
   "entrevistas:job00273": "2026-11-03T20:20:21.000Z",
   "entrevistas:job00274": "2026-11-03T18:40:17.000Z",
@@ -22080,6 +22159,7 @@
   "entrevistas:job00374": "2026-12-02T18:40:15.000Z",
   "entrevistas:job00375": "2026-12-02T19:20:17.000Z",
   "entrevistas:job00376": "2026-12-02T19:40:23.000Z",
+  "entrevistas:job00377": "2026-12-03T17:00:21.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
