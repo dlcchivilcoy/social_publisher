@@ -3166,25 +3166,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/olimpiada-de-matematica-chivilcoy-vicente-fontana-era-mi-primera-vez",
    "volanta": "Olimpiada de Matemática"
   },
-  "web:1f8a4af4-b2db-4be5-b0a6-a5c9b1109b84": {
-   "categoria": "",
-   "descripcion": "Nacido en Chivilcoy, el 8 de diciembre de 1932, fue hallado muerto en Villa Soldati, el 16 de noviembre de 1992, a los 59 años de edad, víctima de un…",
-   "generado": "2026-11-23T09:01:43.763Z",
-   "id": "web:1f8a4af4-b2db-4be5-b0a6-a5c9b1109b84",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_032ff961b33542d28bf03fbb5a102a13~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/recordando-al-sacerdote-jose-lindor-zaccardi-nacido-en-chivilcoy-el-8",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Recordando al sacerdote José Lindor Zaccardi",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/recordando-al-sacerdote-jose-lindor-zaccardi-nacido-en-chivilcoy-el-8",
-   "volanta": ""
-  },
   "web:229196b7-11f9-40f8-985a-00bedd97d6c6": {
    "categoria": "",
    "descripcion": "Final repetida: Colón no dejó dudas ante Bragado Club y nuevamente definirá el título ante Racing El \"Rojinegro\" se impuso por 109 a 44 en el tercer y decisivo juego de semifinales, cerrando la serie 2-1. De esta manera, el equipo dirigido por Tamburini alcanza su cuarta definición consecutiva y volverá a verse las caras con la \"Academia\" en una serie donde contará con ventaja de localía. El Torneo de Primera División de la Asociación Básquetbol Chivilcoy (ABCh) ya tiene a sus dos...",
@@ -13069,34 +13050,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:1f8a4af4-b2db-4be5-b0a6-a5c9b1109b84|x": {
-   "actualizado": "2026-11-23T10:00:18.000Z",
-   "buffer_id": "6b040a019c207fed958f6fe6",
-   "clave": "web:1f8a4af4-b2db-4be5-b0a6-a5c9b1109b84|x",
-   "creado": "2026-11-23T09:03:47.000Z",
-   "dueAt": "2026-11-23T10:53:37.000Z",
-   "error": "no está en el carrusel del diario de hoy (sacado de Buffer)",
-   "espera": "",
-   "estado": "descartado",
-   "generado": "2026-11-23T09:01:43.763Z",
-   "id": "web:1f8a4af4-b2db-4be5-b0a6-a5c9b1109b84",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/recordando-al-sacerdote-jose-lindor-zaccardi-nacido-en-chivilcoy-el-8",
-   "noticia": "nota:recordando-al-sacerdote-jose-lindor-zaccardi-nacido-en-chivilcoy-el-8",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Recordando al sacerdote José Lindor Zaccardi\n\nNacido en Chivilcoy el 8 de diciembre de 1932, fue hallado muerto en Villa Soldati el 16 de noviembre de 1992, a los 59 años de edad.\n\nhttps://www.diariolacampaña.com.ar/n/recordando-al-sacerdote-jose-lindor-zaccardi-nacido-en-chivilcoy-el-8",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Recordando al sacerdote José Lindor Zaccardi",
-   "urgente": false,
-   "vence": "2026-11-23T13:01:43.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:229196b7-11f9-40f8-985a-00bedd97d6c6|x": {
    "actualizado": "2026-11-26T11:40:29.000Z",
    "buffer_id": "6b0803360c8fd35c65173b3c",
@@ -16363,14 +16316,14 @@
    "viral": false
   },
   "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x": {
-   "actualizado": "2026-12-03T09:14:26.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-03T10:00:21.000Z",
+   "buffer_id": "6b113db6866f0719aa47e61a",
    "clave": "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x",
    "creado": "2026-12-03T09:14:26.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-03T11:19:14.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-03T09:02:42.556Z",
    "id": "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf",
    "ig_hora": "2026-12-03T11:19:14.000Z",
@@ -18258,12 +18211,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:c53a271f-c74d-4ba8-8781-ca59fb8f9e78|x",
-   "cuando": "2026-11-26T09:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125884023905898674"
-  },
   {
    "buffer_id": "6b07fe7ebfa140308ddf7820",
    "clave": "web:f29282a3-153c-48df-bcfd-f74e206f03a3|x",
@@ -22421,6 +22368,13 @@
    "clave": "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x",
    "cuando": "2026-12-03T09:40:27.000Z",
    "dueAt": "2026-12-03T11:04:29.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b113db6866f0719aa47e61a",
+   "clave": "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x",
+   "cuando": "2026-12-03T10:00:22.000Z",
+   "dueAt": "2026-12-03T11:19:14.000Z",
    "evento": "programado"
   }
  ],

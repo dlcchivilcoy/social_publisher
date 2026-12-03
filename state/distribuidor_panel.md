@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 06:40 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 07:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 03/12/2026 06:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 2 | 6 | 6 | 0 | 0 | 0 |
+| Notas web | X | 15 | 2 | 7 | 5 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,19 +27,17 @@ Actualizado: 03/12/2026 06:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (6 esperando)
+## Cola propia (5 esperando)
 - X · Notas web · Chivilcoy: Marina Romero se quedó con los 12K de cross country bajo un calor ago — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Nahuel Roldán se consagró campeón del Súper Champions Interligas en L — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Con goleada de Alsina, quedaron definidos los cuartos de final del To — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Primera División: Cuartos de final en suspenso en la Liga Chivilcoyana tras los  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Andrés Rolandelli analizó una nueva consagración de Colón tras quedar — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · DIA DEL EUSKERA — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T09:00 vencido policiales:https://www.latrochadigital.com.ar/2026/12/02/con no hubo lugar antes de su vencimiento
 - 2026-12-03T09:14 recibido web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7|x 
 - 2026-12-03T09:14 recibido web:6c255ce3-f88b-47c8-9a1e-06e44460903d|x 
 - 2026-12-03T09:14 recibido web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355|x 
@@ -64,3 +62,4 @@ Actualizado: 03/12/2026 06:40 (hora AR) · ACTIVO
 - 2026-12-03T09:40 enviado web:42bd7769-5460-458b-8eab-12e2169bc94b|x 
 - 2026-12-03T09:40 enviado web:d0c9f608-f103-41c1-b88b-6d3bdc854567|x 
 - 2026-12-03T09:40 programado web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x 
+- 2026-12-03T10:00 programado web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x 
