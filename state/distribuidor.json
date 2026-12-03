@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-03T11:00:21.000Z"
+   "visto": "2026-12-03T12:00:31.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 3,
-    "sent": 20
+    "scheduled": 1,
+    "sent": 22
    },
    "pausado": false,
-   "visto": "2026-12-03T11:00:21.000Z"
+   "visto": "2026-12-03T12:00:31.000Z"
   }
  },
  "contenidos": {
@@ -3546,6 +3546,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/escuela-local-defensa-civil-de-chivilcoy-sumo-18-nuevos-voluntarios-y",
    "volanta": "Escuela local"
   },
+  "web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Aprehendieron a un joven tras hallar sus ojotas en el techo del comercio Un par de ojotas rosas halladas en el techo de un comercio de Chivilcoy se convirtió en una pista clave para esclarecer el robo de dos máquinas profesionales de cortar cabello. El damnificado, Renzo Calandrino, reconoció el calzado y aportó esa información a la Policía, que posteriormente realizó un allanamiento y recuperó los elementos sustraídos. El comerciante descubrió lo ocurrido el martes, alrededor de...",
+   "generado": "2026-12-03T11:40:35.611Z",
+   "id": "web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_a186d63873334e17ba7732552eabd1f5~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-joven-tras-hallar",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Aprehendieron a un joven tras hallar sus ojotas en el techo del comercio",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-joven-tras-hallar",
+   "volanta": "Chivilcoy · Policiales"
+  },
   "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7": {
    "categoria": "",
    "descripcion": "Chivilcoy: Marina Romero se quedó con los 12K de cross country bajo un calor agobiante CHIVILCOY.– La corredora *Marina Romero, oriunda de Rawson, se consagró ganadora de la prueba de **12 kilómetros de cross country* en una jornada marcada por las altas temperaturas y el sol intenso. Tras cruzar la meta, la atleta destacó la exigencia física del recorrido y el esfuerzo necesario para completar la competencia pese al clima adverso. Un circuito exigente Durante la entrevista posterior a la...",
@@ -4647,6 +4666,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/comercios-y-venta-de-pirotecnia-chivilcoy-entregamos-en-varias",
    "volanta": "Comercios y venta de pirotecnia"
+  },
+  "web:9b3ba8fc-222c-4440-b34f-dc5f9a0db4db": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Una pelea con machetes y palas dejó varios heridos CHIVILCOY.– El enfrentamiento ocurrió el martes por la noche, frente al campo de deportes del Club La Pampa. Intervinieron varios móviles policiales y ambulancias. Según la Policía, estaría relacionado con un conflicto vecinal previo. Varias personas resultaron heridas durante una pelea entre vecinos registrada el martes por la noche en calle 114, frente al campo de deportes del Club La Pampa, en Chivilcoy. Durante el...",
+   "generado": "2026-12-03T11:54:01.122Z",
+   "id": "web:9b3ba8fc-222c-4440-b34f-dc5f9a0db4db",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_a35b6eab55384c049085f055e9f6ce3c~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-una-pelea-con-machetes-y-palas-dejo",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Una pelea con machetes y palas dejó varios heridos",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-una-pelea-con-machetes-y-palas-dejo",
+   "volanta": "Chivilcoy · Policiales"
   },
   "web:9bad26bd-7b73-4685-97f7-f5a566251d01": {
    "categoria": "",
@@ -13548,6 +13586,34 @@
    "video_url": "",
    "viral": false
   },
+  "web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757|x": {
+   "actualizado": "2026-12-03T12:00:37.000Z",
+   "buffer_id": "6b1159eec63417001fee9e4f",
+   "clave": "web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757|x",
+   "creado": "2026-12-03T12:00:20.000Z",
+   "dueAt": "2026-12-03T13:04:38.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-03T11:40:35.611Z",
+   "id": "web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-joven-tras-hallar",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-aprehendieron-a-un-joven-tras-hallar",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Aprehendieron a un joven tras hallar sus ojotas en el techo del comercio\n\nLa Policía recuperó máquinas de cortar cabello sustraídas en un comercio tras un allanamiento. El damnificado reconoció un calzado hallado en el techo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-joven-tras-hallar",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Aprehendieron a un joven tras hallar sus ojotas en el techo del comercio",
+   "urgente": false,
+   "vence": "2026-12-03T15:40:35.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7|x": {
    "actualizado": "2026-12-03T11:20:14.000Z",
    "buffer_id": "6b11506f9bed717b1230b8c7",
@@ -15041,19 +15107,20 @@
    "viral": false
   },
   "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x": {
-   "actualizado": "2026-12-03T09:40:27.000Z",
+   "actualizado": "2026-12-03T12:00:31.000Z",
    "buffer_id": "6b11390baca4f99f4ed6026f",
    "clave": "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x",
    "creado": "2026-12-03T09:14:26.000Z",
    "dueAt": "2026-12-03T11:04:29.000Z",
+   "enviado": "2026-12-03T11:04:31.200Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T09:02:38.518Z",
    "id": "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772",
    "ig_hora": "2026-12-03T11:04:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128445266650952034",
    "nota_url": "https://www.diariolacampaña.com.ar/n/actividad-de-diciembre-chivilcoy-el-teatro-la-cueva-cierra-el-ano-con",
    "noticia": "nota:actividad-de-diciembre-chivilcoy-el-teatro-la-cueva-cierra-el-ano-con",
    "origen": "web",
@@ -15360,6 +15427,34 @@
    "video_url": "",
    "viral": false
   },
+  "web:9b3ba8fc-222c-4440-b34f-dc5f9a0db4db|x": {
+   "actualizado": "2026-12-03T12:00:20.000Z",
+   "buffer_id": "",
+   "clave": "web:9b3ba8fc-222c-4440-b34f-dc5f9a0db4db|x",
+   "creado": "2026-12-03T12:00:20.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "cupo diario de Notas web en X completo (15)",
+   "estado": "pendiente",
+   "generado": "2026-12-03T11:54:01.122Z",
+   "id": "web:9b3ba8fc-222c-4440-b34f-dc5f9a0db4db",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-una-pelea-con-machetes-y-palas-dejo",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-una-pelea-con-machetes-y-palas-dejo",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Una pelea con machetes y palas dejó varios heridos\n\nCHIVILCOY.– El enfrentamiento ocurrió el martes por la noche, frente al campo de deportes del Club La Pampa. Intervinieron varios móviles policiales y ambulancias.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-una-pelea-con-machetes-y-palas-dejo",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Una pelea con machetes y palas dejó varios heridos",
+   "urgente": false,
+   "vence": "2026-12-03T15:54:01.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:9bad26bd-7b73-4685-97f7-f5a566251d01|x": {
    "actualizado": "2026-11-29T18:00:27.000Z",
    "buffer_id": "",
@@ -15585,19 +15680,20 @@
    "viral": false
   },
   "web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c|x": {
-   "actualizado": "2026-12-03T10:20:16.000Z",
+   "actualizado": "2026-12-03T12:00:31.000Z",
    "buffer_id": "6b114261c5c8f57f7ed7bd66",
    "clave": "web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c|x",
    "creado": "2026-12-03T09:14:26.000Z",
    "dueAt": "2026-12-03T11:49:49.000Z",
+   "enviado": "2026-12-03T11:50:03.812Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T09:02:51.843Z",
    "id": "web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c",
    "ig_hora": "2026-12-03T11:49:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128456727464919523",
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquetbol-chivilcoy-andres-rolandelli-analizo-una-nueva-consagracion",
    "noticia": "nota:basquetbol-chivilcoy-andres-rolandelli-analizo-una-nueva-consagracion",
    "origen": "web",
@@ -15903,19 +15999,20 @@
    "viral": false
   },
   "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x": {
-   "actualizado": "2026-12-03T10:00:21.000Z",
+   "actualizado": "2026-12-03T12:00:31.000Z",
    "buffer_id": "6b113db6866f0719aa47e61a",
    "clave": "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x",
    "creado": "2026-12-03T09:14:26.000Z",
    "dueAt": "2026-12-03T11:19:14.000Z",
+   "enviado": "2026-12-03T11:19:16.057Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T09:02:42.556Z",
    "id": "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf",
    "ig_hora": "2026-12-03T11:19:14.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128448978500956655",
    "nota_url": "https://www.diariolacampaña.com.ar/n/pedido-de-publicacion-dia-del-euskera",
    "noticia": "nota:pedido-de-publicacion-dia-del-euskera",
    "origen": "web",
@@ -17760,48 +17857,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b0811462c18150e104851bc",
-   "clave": "web:0231552d-c918-4a4d-bf98-84c65feb7c8e|x",
-   "cuando": "2026-11-26T11:00:22.000Z",
-   "dueAt": "2026-11-26T12:11:49.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b0815efbb834d5e8e9e9241",
-   "clave": "web:fd5e3906-9aff-490a-890a-bfeb9d0339fe|x",
-   "cuando": "2026-11-26T11:20:16.000Z",
-   "dueAt": "2026-11-26T12:41:30.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:d9830c7a-a731-4ed2-b3ed-124084977d6f|x",
-   "cuando": "2026-11-26T11:40:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:f56995a6-b101-4a83-8cd4-dabb08b85b0a|x",
-   "cuando": "2026-11-26T11:40:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:229196b7-11f9-40f8-985a-00bedd97d6c6|x",
-   "cuando": "2026-11-26T11:40:30.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125914024919388179"
-  },
-  {
-   "clave": "web:2ecb73c4-da12-40da-975d-8e154064d700|x",
-   "cuando": "2026-11-26T11:40:30.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125902700944527408"
-  },
   {
    "clave": "web:f29282a3-153c-48df-bcfd-f74e206f03a3|x",
    "cuando": "2026-11-26T11:40:30.000Z",
@@ -21926,6 +21981,47 @@
    "cuando": "2026-12-03T11:20:15.000Z",
    "dueAt": "2026-12-03T12:49:56.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:9b3ba8fc-222c-4440-b34f-dc5f9a0db4db|x",
+   "cuando": "2026-12-03T12:00:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757|x",
+   "cuando": "2026-12-03T12:00:31.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x",
+   "cuando": "2026-12-03T12:00:37.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128445266650952034"
+  },
+  {
+   "clave": "web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c|x",
+   "cuando": "2026-12-03T12:00:37.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128456727464919523"
+  },
+  {
+   "clave": "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x",
+   "cuando": "2026-12-03T12:00:37.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128448978500956655"
+  },
+  {
+   "buffer_id": "6b1159eec63417001fee9e4f",
+   "clave": "web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757|x",
+   "cuando": "2026-12-03T12:00:50.000Z",
+   "dueAt": "2026-12-03T13:04:38.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21963,7 +22059,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-03",
- "ultima_sync": "2026-12-03T11:00:21.000Z",
+ "ultima_sync": "2026-12-03T12:00:31.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -21971,7 +22067,6 @@
   "baja:chivilcoy-policiales-chivilcoy-denuncian-un-intento-de-asalto-a-un": "2026-11-29T21:00:19.000Z",
   "baja:chivilcoy-salud-chivilcoy-guillermo-britos-advirtio-que-el-sanatorio": "2026-11-21T12:00:17.000Z",
   "baja:chivilcoy-servicios-chivilcoy-baja-presion-de-agua-por-una-falla": "2026-11-18T00:00:18.000Z",
-  "bot:corresponsal_2026-11-03_matias-zucchi_mw0m36uekvbi": "2026-11-03T12:00:20.000Z",
   "bot:corresponsal_2026-11-06_matias-zucchi_mw4d4fxd917v": "2026-11-06T09:00:16.000Z",
   "bot:corresponsal_2026-11-06_matias-zucchi_mw59mp12wmxh": "2026-11-06T18:00:18.000Z",
   "bot:corresponsal_2026-11-07_matias-zucchi_mw5temp2tz8d": "2026-11-07T09:00:16.000Z",
@@ -22430,6 +22525,7 @@
   "web:450a8b6a-e575-4358-a6b9-e8276d08b077": "2026-12-03T09:14:26.000Z",
   "web:455e03e1-e3b5-4a62-94b9-89e1d7016505": "2026-11-17T13:40:13.000Z",
   "web:46596aaa-b0f8-414c-8516-8d50938e3ec9": "2026-11-21T12:00:17.000Z",
+  "web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757": "2026-12-03T12:00:20.000Z",
   "web:49037013-a165-485b-983d-91a1691d32f9": "2026-11-13T10:02:41.000Z",
   "web:49e62895-3650-40a4-96b0-255e389c9fe6": "2026-11-19T09:05:46.000Z",
   "web:4a4fb364-85cb-463d-9fb5-721f301a1a4d": "2026-11-05T10:02:30.000Z",
@@ -22593,6 +22689,7 @@
   "web:9aac6be9-6fc0-49c0-a625-b3cae9f000c8": "2026-11-11T10:02:35.000Z",
   "web:9abd2e31-effb-412b-b22a-68d9f05f7765": "2026-11-24T09:03:24.000Z",
   "web:9acc6c98-f75c-4e62-a910-7a47963fb3b9": "2026-11-17T10:03:18.000Z",
+  "web:9b3ba8fc-222c-4440-b34f-dc5f9a0db4db": "2026-12-03T12:00:20.000Z",
   "web:9bad26bd-7b73-4685-97f7-f5a566251d01": "2026-11-29T18:00:26.000Z",
   "web:9c2673f5-3976-4a53-b1e8-0746d539c8b0": "2026-11-11T10:02:35.000Z",
   "web:9d0de243-3208-4e13-9995-ff07670f898d": "2026-11-25T00:40:14.000Z",
