@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-03T19:40:14.000Z"
+   "visto": "2026-12-03T20:40:30.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-03T19:40:14.000Z"
+   "visto": "2026-12-03T20:40:30.000Z"
   }
  },
  "contenidos": {
@@ -3346,6 +3346,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
    "volanta": "Chivilcoy · Deportes"
+  },
+  "web:2c11593b-0cdf-42ad-9906-1320e44772ea": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Dos personas resultaron heridas tras un choque de motos Dos motocicletas colisionaron este jueves 3 de diciembre por la tarde en la intersección de la avenida Bernardo de Irigoyen y la calle Pueyrredón, en Chivilcoy. Una mujer que circulaba en uno de los rodados recibió asistencia del SAME y fue trasladada de urgencia al Hospital Municipal; la información preliminar indica que presentaba una fractura expuesta. Por su parte, el conductor de la otra moto, un joven, habría sufrido...",
+   "generado": "2026-12-03T20:23:00.264Z",
+   "id": "web:2c11593b-0cdf-42ad-9906-1320e44772ea",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_a98021be99a84415bc6102577859b84c~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-dos-personas-resultaron-heridas-tras-un",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Dos personas resultaron heridas tras un choque de motos",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-dos-personas-resultaron-heridas-tras-un",
+   "volanta": "Chivilcoy · Accidente"
   },
   "web:2de17341-2c23-447c-ab90-f15b4a861b18": {
    "categoria": "",
@@ -10437,18 +10456,19 @@
    "viral": false
   },
   "entrevistas:job00378|x": {
-   "actualizado": "2026-12-03T19:40:15.000Z",
+   "actualizado": "2026-12-03T20:40:30.000Z",
    "buffer_id": "6b11c59f0f6dbd3205ade89b",
    "clave": "entrevistas:job00378|x",
    "creado": "2026-12-03T19:40:14.000Z",
    "dueAt": "2026-12-03T19:42:27.000Z",
+   "enviado": "2026-12-03T19:42:36.880Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-03T19:40:14.000Z",
    "id": "entrevistas:job00378",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128575650126565406",
    "nota_url": "",
    "noticia": "titulo:endeudamiento-juvenil-ludopatia-silvina-vaccarezza",
    "origen": "entrevistas",
@@ -13207,6 +13227,33 @@
    "titulo": "Chivilcoy: Comenzó la primera edición del Cross Country en el Club La Pampa",
    "urgente": false,
    "vence": "2026-11-29T16:49:15.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:2c11593b-0cdf-42ad-9906-1320e44772ea|x": {
+   "actualizado": "2026-12-03T20:40:30.000Z",
+   "buffer_id": "",
+   "clave": "web:2c11593b-0cdf-42ad-9906-1320e44772ea|x",
+   "creado": "2026-12-03T20:40:27.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-03T20:23:00.264Z",
+   "id": "web:2c11593b-0cdf-42ad-9906-1320e44772ea",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-dos-personas-resultaron-heridas-tras-un",
+   "noticia": "nota:chivilcoy-accidente-chivilcoy-dos-personas-resultaron-heridas-tras-un",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Dos personas resultaron heridas tras un choque de motos\n\nUna mujer fue trasladada al Hospital Municipal por el SAME con una fractura expuesta. El siniestro ocurrió en la intersección de Bernardo de Irigoyen y Pueyrredón.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-dos-personas-resultaron-heridas-tras-un",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Dos personas resultaron heridas tras un choque de motos",
+   "urgente": false,
+   "vence": "2026-12-04T00:23:00.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -17920,24 +17967,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b087862ce64081689e0e44c",
-   "clave": "entrevistas:job00355|x",
-   "cuando": "2026-11-26T18:20:18.000Z",
-   "dueAt": "2026-11-26T18:22:28.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00355|x",
-   "cuando": "2026-11-26T18:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126018804375257359"
-  },
-  {
-   "clave": "entrevistas:job00356",
-   "cuando": "2026-11-26T19:00:18.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00356|x",
    "cuando": "2026-11-26T19:00:20.000Z",
    "estado": "pendiente",
@@ -22082,6 +22111,26 @@
    "cuando": "2026-12-03T19:40:16.000Z",
    "dueAt": "2026-12-03T19:42:27.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:2c11593b-0cdf-42ad-9906-1320e44772ea|x",
+   "cuando": "2026-12-03T20:40:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:2c11593b-0cdf-42ad-9906-1320e44772ea|x",
+   "cuando": "2026-12-03T20:40:30.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "entrevistas:job00378|x",
+   "cuando": "2026-12-03T20:40:30.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128575650126565406"
   }
  ],
  "tandas": {
@@ -22119,7 +22168,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-03",
- "ultima_sync": "2026-12-03T19:40:14.000Z",
+ "ultima_sync": "2026-12-03T20:40:30.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -22180,7 +22229,6 @@
   "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": "2026-11-30T02:20:12.000Z",
   "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": "2026-11-30T18:40:13.000Z",
   "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4": "2026-12-02T12:00:22.000Z",
-  "entrevistas:job00273": "2026-11-03T20:20:21.000Z",
   "entrevistas:job00275": "2026-11-04T17:00:23.000Z",
   "entrevistas:job00276": "2026-11-04T17:20:18.000Z",
   "entrevistas:job00277": "2026-11-04T18:20:14.000Z",
@@ -22533,6 +22581,7 @@
   "web:2a3acecc-93f5-47dc-8a55-ab56cc4a7f0b": "2026-11-12T10:02:44.000Z",
   "web:2b45ee99-77fa-4008-8536-ab636885bf9e": "2026-11-22T16:00:16.000Z",
   "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3": "2026-11-29T13:00:22.000Z",
+  "web:2c11593b-0cdf-42ad-9906-1320e44772ea": "2026-12-03T20:40:27.000Z",
   "web:2c8c4ee8-0fd4-4a9f-ab59-ace34d375557": "2026-11-12T10:02:44.000Z",
   "web:2de17341-2c23-447c-ab90-f15b4a861b18": "2026-12-02T09:19:27.000Z",
   "web:2e1f463d-cd94-4055-a6a9-a12845b09bf8": "2026-11-25T09:03:59.000Z",
