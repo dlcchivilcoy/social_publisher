@@ -33,27 +33,6 @@
   }
  },
  "contenidos": {
-  "bot:video_matias-zucchi_mwtacmnt6ylu_01.mp4": {
-   "descripcion": "Paz Ferreyra, reconocida artísticamente como Miss Bolivia, formó parte de la quinta edición de la FLICH.\n\nDurante el encuentro, la cantante y escritora fue entrevistada por Sami San Rome en una charla abierta donde abordaron diversos temas vinculados a su trayectoria y su mirada personal.\n\nA lo largo de la conversación, la artista compartió reflexiones que fueron más allá de sus textos y composiciones musicales, profundizando sobre aspectos de la vida cotidiana y la manera en que estos influyen directamente en su faceta creativa.\n\nLa actividad contó con un destacado marco de público, que siguió atentamente la entrevista y acompañó las intervenciones de la invitada con aplausos.",
-   "duracion_seg": 73.5,
-   "generado": "2026-11-23T13:19:06.000Z",
-   "id": "bot:video_matias-zucchi_mwtacmnt6ylu_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-miss-bolivia-participo-en-la-quinta",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Miss Bolivia participó en la quinta edición de la FLICH",
-   "urgente": false,
-   "video_bytes": 8780457,
-   "video_mb": 8.4,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_5fc5bb6f990e2e22.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/h9SEWYFbpN4"
-  },
   "bot:video_matias-zucchi_mwva3xndaqua_01.mp4": {
    "descripcion": "La joven autora Joha Dixon presentó su primera novela, titulada «MystigressJane: Los secretos entre las sombras», durante la Feria del Libro de Chivilcoy (FLICH).\n\nEl evento se llevó a cabo el domingo 22 de noviembre en las instalaciones del Club Racing, donde la escritora contó con un stand propio para dar a conocer su obra, la cual formará parte de una saga.\n\nLa novela fue escrita por Dixon cuando tenía 11 años y logró publicarla a sus 15 años. La trama propone una historia cargada de giros inesperados y fantasía.\n\nSegún detalla su sinopsis, la narración se sitúa tras una etapa de paz en la que humanos y animales compartían costumbres y vivencias, momento en el que estalla el caos ante una amenaza oscura y una misteriosa bestia que busca venganza contra la humanidad, mientras distintos bandos secretos se disputan el destino del reino animal.",
    "duracion_seg": 79.3,
@@ -6156,45 +6135,6 @@
   }
  },
  "publicaciones": {
-  "bot:video_matias-zucchi_mwtacmnt6ylu_01.mp4|tiktok": {
-   "actualizado": "2026-11-23T21:20:14.000Z",
-   "buffer_id": "6b04a966f72f10e188311eff",
-   "categoria": "",
-   "clave": "bot:video_matias-zucchi_mwtacmnt6ylu_01.mp4|tiktok",
-   "creado": "2026-11-23T13:20:13.000Z",
-   "dueAt": "2026-11-23T21:03:02.000Z",
-   "enviado": "2026-11-23T21:05:53.365Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-23T13:19:06.000Z",
-   "id": "bot:video_matias-zucchi_mwtacmnt6ylu_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7711474430341352711",
-   "metricas": {
-    "averageTimeWatched": 4.79,
-    "comments": 0,
-    "engagementRate": 0,
-    "reach": 32,
-    "reactions": 0,
-    "shares": 0,
-    "totalTimeWatched": 16.28,
-    "views": 147
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-miss-bolivia-participo-en-la-quinta",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Miss Bolivia participó en la quinta edición de la FLICH\n\nPaz Ferreyra fue entrevistada por Sami San Rome en una charla abierta donde abordó su trayectoria, su mirada personal y cómo la vida cotidiana influye en su faceta creativa. El encuentro contó con un destacado marco de público que acompañó las intervenciones con aplausos.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-miss-bolivia-participo-en-la-quinta\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Miss Bolivia participó en la quinta edición de la FLICH",
-   "urgente": false,
-   "vence": "2026-11-25T13:19:06.000Z",
-   "video_bytes": 8780457,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_5fc5bb6f990e2e22.mp4",
-   "viral": false
-  },
   "bot:video_matias-zucchi_mwva3xndaqua_01.mp4|tiktok": {
    "actualizado": "2026-11-25T00:20:20.000Z",
    "buffer_id": "6b06251b9192919413257e58",
