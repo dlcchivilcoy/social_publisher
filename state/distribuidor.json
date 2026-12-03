@@ -1291,6 +1291,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00377.mp4",
    "youtube_url": "https://youtu.be/Bfh80Twg3Q0"
   },
+  "entrevistas:job00379": {
+   "descripcion": "Romina de San Celedonio, jefa de la Agencia Local del INTA Chivilcoy, explicó cómo las heladas tardías de septiembre y octubre dañaron los cultivos de trigo. Señaló que se esperan pérdidas de rendimiento y atrasos en la cosecha de la región.",
+   "duracion_seg": null,
+   "entrevistado": "Romina de San Celedonio",
+   "generado": "2026-12-03T17:40:15.000Z",
+   "id": "entrevistas:job00379",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Romina de San Celedonio: heladas y daño en el trigo",
+   "urgente": false,
+   "video_bytes": 17900184,
+   "video_mb": 17.1,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00379.mp4",
+   "youtube_url": "https://youtu.be/uKUGdQqZ6Ow"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -10435,6 +10456,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00377.mp4",
    "viral": false
   },
+  "entrevistas:job00379|tiktok": {
+   "actualizado": "2026-12-03T17:40:15.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00379|tiktok",
+   "creado": "2026-12-03T17:40:15.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-03T17:40:15.000Z",
+   "id": "entrevistas:job00379",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Romina de San Celedonio: heladas y daño en el trigo\n\nRomina de San Celedonio, jefa de la Agencia Local del INTA Chivilcoy, explicó cómo las heladas tardías de septiembre y octubre dañaron los cultivos de trigo. Señaló que se esperan pérdidas de rendimiento y atrasos en la cosecha de la región.\n\nhttps://youtu.be/uKUGdQqZ6Ow\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Romina de San Celedonio: heladas y daño en el trigo",
+   "urgente": false,
+   "vence": "2026-12-05T17:40:15.000Z",
+   "video_bytes": 17900184,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00379.mp4",
+   "viral": false
+  },
+  "entrevistas:job00379|x": {
+   "actualizado": "2026-12-03T17:40:18.000Z",
+   "buffer_id": "6b11a982b6816803d7fde416",
+   "clave": "entrevistas:job00379|x",
+   "creado": "2026-12-03T17:40:15.000Z",
+   "dueAt": "2026-12-03T17:42:10.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-03T17:40:15.000Z",
+   "id": "entrevistas:job00379",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:celedonio-dano-heladas-romina-trigo",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Romina de San Celedonio: heladas y daño en el trigo\n\nRomina de San Celedonio, del INTA Chivilcoy, explicó que las heladas tardías de septiembre y octubre dañaron el trigo. Señaló que prevén mermas de rendimiento y atrasos en la cosecha.\n\nhttps://youtu.be/uKUGdQqZ6Ow",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Romina de San Celedonio: heladas y daño en el trigo",
+   "urgente": false,
+   "vence": "2026-12-03T19:40:15.000Z",
+   "video_bytes": 17900184,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00379.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -17720,30 +17797,6 @@
  },
  "registro": [
   {
-   "clave": "web:0231552d-c918-4a4d-bf98-84c65feb7c8e|x",
-   "cuando": "2026-11-26T13:00:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125925549398741167"
-  },
-  {
-   "clave": "web:19a4e6dc-921a-46cf-ace1-21162f872a9b|x",
-   "cuando": "2026-11-26T13:00:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125917997822832887"
-  },
-  {
-   "clave": "web:d26cf0c8-ecfc-4aac-a8d9-6f44e56b77d5|x",
-   "cuando": "2026-11-26T13:00:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125921776152539423"
-  },
-  {
-   "clave": "web:fd5e3906-9aff-490a-890a-bfeb9d0339fe|x",
-   "cuando": "2026-11-26T13:00:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2125932963443437822"
-  },
-  {
    "clave": "web:9e24f711-f945-4e5b-82f6-f435d45a615f|x",
    "cuando": "2026-11-26T15:40:21.000Z",
    "estado": "pendiente",
@@ -21880,6 +21933,34 @@
    "cuando": "2026-12-03T17:20:16.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2128537360061075890"
+  },
+  {
+   "clave": "entrevistas:job00379",
+   "cuando": "2026-12-03T17:40:15.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00379|x",
+   "cuando": "2026-12-03T17:40:18.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00379|tiktok",
+   "cuando": "2026-12-03T17:40:18.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b11a982b6816803d7fde416",
+   "clave": "entrevistas:job00379|x",
+   "cuando": "2026-12-03T17:40:19.000Z",
+   "dueAt": "2026-12-03T17:42:10.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21978,7 +22059,6 @@
   "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": "2026-11-30T02:20:12.000Z",
   "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": "2026-11-30T18:40:13.000Z",
   "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4": "2026-12-02T12:00:22.000Z",
-  "entrevistas:job00272": "2026-11-03T17:40:15.000Z",
   "entrevistas:job00273": "2026-11-03T20:20:21.000Z",
   "entrevistas:job00274": "2026-11-03T18:40:17.000Z",
   "entrevistas:job00275": "2026-11-04T17:00:23.000Z",
@@ -22087,6 +22167,7 @@
   "entrevistas:job00375": "2026-12-02T19:20:17.000Z",
   "entrevistas:job00376": "2026-12-02T19:40:23.000Z",
   "entrevistas:job00377": "2026-12-03T17:00:21.000Z",
+  "entrevistas:job00379": "2026-12-03T17:40:15.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",

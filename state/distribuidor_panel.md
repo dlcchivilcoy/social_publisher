@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 14:20 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 14:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,17 +27,14 @@ Actualizado: 03/12/2026 14:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- TikTok · Recortes de entrevistas · Romina de San Celedonio: heladas y daño en el trigo — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Javier Sánchez Wrba pide unión opositora en PBA — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T11:00 enviado web:05ebdbf7-74f4-44f0-a9f1-12c174a3471d|x 
-- 2026-12-03T11:00 enviado web:3152e3e1-24a5-4688-ae91-1ed413d97c72|x 
-- 2026-12-03T11:00 enviado web:4330a4a0-3576-46f8-82d6-d81ac326d09f|x 
-- 2026-12-03T11:00 enviado web:450a8b6a-e575-4358-a6b9-e8276d08b077|x 
 - 2026-12-03T11:00 enviado web:7d3b7492-563b-442e-b806-babd17f89020|x 
 - 2026-12-03T11:00 programado web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355|x 
 - 2026-12-03T11:20 programado web:6c255ce3-f88b-47c8-9a1e-06e44460903d|x 
@@ -59,3 +56,7 @@ Actualizado: 03/12/2026 14:20 (hora AR) · ACTIVO
 - 2026-12-03T17:00 recibido entrevistas:job00377|tiktok 
 - 2026-12-03T17:00 programado entrevistas:job00377|x 
 - 2026-12-03T17:20 enviado entrevistas:job00377|x 
+- 2026-12-03T17:40 entrevista_aprobada entrevistas:job00379 
+- 2026-12-03T17:40 recibido entrevistas:job00379|x 
+- 2026-12-03T17:40 recibido entrevistas:job00379|tiktok 
+- 2026-12-03T17:40 programado entrevistas:job00379|x 
