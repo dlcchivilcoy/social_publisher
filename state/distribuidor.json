@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-04T19:20:23.000Z"
+   "visto": "2026-12-04T20:20:24.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 13
+    "sent": 12
    },
    "pausado": false,
-   "visto": "2026-12-04T19:20:23.000Z"
+   "visto": "2026-12-04T20:20:24.000Z"
   }
  },
  "contenidos": {
@@ -1332,6 +1332,27 @@
    "video_mb": 29.7,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00386.mp4",
    "youtube_url": "https://youtu.be/xMUbQ5dps0Y"
+  },
+  "entrevistas:job00387": {
+   "descripcion": "En Chivilcoy, la coach ontológica y entrenadora Candela Speranza reflexionó sobre la falta de propósito y la dificultad habitual de definir lo que realmente buscamos.",
+   "duracion_seg": null,
+   "entrevistado": "Candela Speranza",
+   "generado": "2026-12-04T20:20:23.000Z",
+   "id": "entrevistas:job00387",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Candela Speranza: Por qué nos cuesta saber qué queremos",
+   "urgente": false,
+   "video_bytes": 31298620,
+   "video_mb": 29.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00387.mp4",
+   "youtube_url": "https://youtu.be/0M3lPePNX8w"
   },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
@@ -10436,18 +10457,19 @@
    "viral": false
   },
   "entrevistas:job00386|x": {
-   "actualizado": "2026-12-04T19:20:23.000Z",
+   "actualizado": "2026-12-04T20:20:24.000Z",
    "buffer_id": "6b131278d295acd338313278",
    "clave": "entrevistas:job00386|x",
    "creado": "2026-12-04T19:20:14.000Z",
    "dueAt": "2026-12-04T19:22:49.000Z",
+   "enviado": "2026-12-04T19:23:10.822Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-04T19:20:14.000Z",
    "id": "entrevistas:job00386",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128933147043659961",
    "nota_url": "",
    "noticia": "titulo:alcec-altilio-chivilcoy-frios-gorros-lujan-maria",
    "origen": "entrevistas",
@@ -10461,6 +10483,62 @@
    "vence": "2026-12-04T21:20:14.000Z",
    "video_bytes": 31110337,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00386.mp4",
+   "viral": false
+  },
+  "entrevistas:job00387|tiktok": {
+   "actualizado": "2026-12-04T20:20:23.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00387|tiktok",
+   "creado": "2026-12-04T20:20:23.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-04T20:20:23.000Z",
+   "id": "entrevistas:job00387",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Candela Speranza: Por qué nos cuesta saber qué queremos\n\nEn Chivilcoy, la coach ontológica y entrenadora Candela Speranza reflexionó sobre la falta de propósito y la dificultad habitual de definir lo que realmente buscamos.\n\nhttps://youtu.be/0M3lPePNX8w\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Candela Speranza: Por qué nos cuesta saber qué queremos",
+   "urgente": false,
+   "vence": "2026-12-06T20:20:23.000Z",
+   "video_bytes": 31298620,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00387.mp4",
+   "viral": false
+  },
+  "entrevistas:job00387|x": {
+   "actualizado": "2026-12-04T20:20:24.000Z",
+   "buffer_id": "6b1320891925655da3c09b4a",
+   "clave": "entrevistas:job00387|x",
+   "creado": "2026-12-04T20:20:23.000Z",
+   "dueAt": "2026-12-04T20:22:08.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-04T20:20:23.000Z",
+   "id": "entrevistas:job00387",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:candela-cuesta-queremos-saber-speranza",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Candela Speranza: Por qué nos cuesta saber qué queremos\n\nEn Chivilcoy, la coach ontológica y entrenadora Candela Speranza reflexionó sobre la falta de propósito y la dificultad habitual de definir lo que realmente buscamos.\n\nhttps://youtu.be/0M3lPePNX8w",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Candela Speranza: Por qué nos cuesta saber qué queremos",
+   "urgente": false,
+   "vence": "2026-12-04T22:20:23.000Z",
+   "video_bytes": 31298620,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00387.mp4",
    "viral": false
   },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
@@ -17628,37 +17706,6 @@
  },
  "registro": [
   {
-   "clave": "web:b0c4567c-9a3c-445c-89b9-0994cd239b90|x",
-   "cuando": "2026-11-27T11:40:20.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126279747319505291"
-  },
-  {
-   "buffer_id": "6b096c25776ce2127611bd12",
-   "clave": "web:706eae81-2a51-4d9e-98d8-0d5709170bd0|x",
-   "cuando": "2026-11-27T11:40:21.000Z",
-   "dueAt": "2026-11-27T12:54:12.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:706eae81-2a51-4d9e-98d8-0d5709170bd0|x",
-   "cuando": "2026-11-27T12:20:16.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
-   "clave": "web:45099b95-c331-4cfc-8065-4d8d9dd70046|x",
-   "cuando": "2026-11-27T13:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126291202970378348"
-  },
-  {
-   "clave": "web:acddc0ea-365f-4fd8-a6ff-85ede5935e71|x",
-   "cuando": "2026-11-27T13:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126287233908928657"
-  },
-  {
    "clave": "web:be6e81ab-17b2-4338-80bd-01f750a85d0f|x",
    "cuando": "2026-11-27T13:00:22.000Z",
    "evento": "enviado",
@@ -21779,6 +21826,40 @@
    "cuando": "2026-12-04T19:20:24.000Z",
    "dueAt": "2026-12-04T19:22:49.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00387",
+   "cuando": "2026-12-04T20:20:24.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00387|x",
+   "cuando": "2026-12-04T20:20:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00387|tiktok",
+   "cuando": "2026-12-04T20:20:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00386|x",
+   "cuando": "2026-12-04T20:20:24.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128933147043659961"
+  },
+  {
+   "buffer_id": "6b1320891925655da3c09b4a",
+   "clave": "entrevistas:job00387|x",
+   "cuando": "2026-12-04T20:20:25.000Z",
+   "dueAt": "2026-12-04T20:22:08.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21816,7 +21897,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-04",
- "ultima_sync": "2026-12-04T19:20:23.000Z",
+ "ultima_sync": "2026-12-04T20:20:24.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -21988,6 +22069,7 @@
   "entrevistas:job00384": "2026-12-04T18:00:20.000Z",
   "entrevistas:job00385": "2026-12-04T18:40:15.000Z",
   "entrevistas:job00386": "2026-12-04T19:20:14.000Z",
+  "entrevistas:job00387": "2026-12-04T20:20:23.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",

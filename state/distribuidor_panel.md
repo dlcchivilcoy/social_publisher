@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 04/12/2026 17:00 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 17:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 3 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 4 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -13,7 +13,7 @@ Actualizado: 04/12/2026 17:00 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 13 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 12 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,7 +27,8 @@ Actualizado: 04/12/2026 17:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (5 esperando)
+- TikTok · Recortes de entrevistas · Candela Speranza: Por qué nos cuesta saber qué queremos — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Gorros fríos en ALCEC Chivilcoy: María Luján Altilio — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Guillermo Britos criticó la concesión de Ruta 5 — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Lucas Bracco: «Yo traje el Jiu-Jitsu a Chivilcoy» — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -37,11 +38,6 @@ Actualizado: 04/12/2026 17:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-04T11:40 enviado web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x 
-- 2026-12-04T11:40 enviado web:fa35a155-46da-4d7d-addc-e13920928906|x 
-- 2026-12-04T12:40 enviado web:6072f41a-4892-4157-a367-65da7b81369c|x 
-- 2026-12-04T13:40 enviado web:7d10824b-4783-4a19-b5af-6f7e216929c2|x 
-- 2026-12-04T15:20 recibido web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9|x 
 - 2026-12-04T15:20 depurado web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-04T17:00 entrevista_aprobada entrevistas:job00383 
 - 2026-12-04T17:00 recibido entrevistas:job00383|x 
@@ -62,3 +58,8 @@ Actualizado: 04/12/2026 17:00 (hora AR) · ACTIVO
 - 2026-12-04T19:20 recibido entrevistas:job00386|tiktok 
 - 2026-12-04T19:20 enviado entrevistas:job00385|x 
 - 2026-12-04T19:20 programado entrevistas:job00386|x 
+- 2026-12-04T20:20 entrevista_aprobada entrevistas:job00387 
+- 2026-12-04T20:20 recibido entrevistas:job00387|x 
+- 2026-12-04T20:20 recibido entrevistas:job00387|tiktok 
+- 2026-12-04T20:20 enviado entrevistas:job00386|x 
+- 2026-12-04T20:20 programado entrevistas:job00387|x 
