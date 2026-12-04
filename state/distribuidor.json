@@ -4410,6 +4410,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/mate-cultura-y-comercio-chivilcoy-esteban-fitzsimons-repaso-el",
    "volanta": "Mate: Cultura y comercio"
   },
+  "web:92f4ad99-193f-454c-a3a7-3bea882f4111": {
+   "categoria": "",
+   "descripcion": "Diario La Campaña y Radio del Centro rectifican la información publicada sobre un supuesto cierre de la empresa. Plantium comunicó a nuestra redacción…",
+   "generado": "2026-12-04T21:50:45Z",
+   "id": "web:92f4ad99-193f-454c-a3a7-3bea882f4111",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_55cc0cf11d1b40c7b68930d2bc2d7d9a~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/fe-de-erratas-plantium-continua-en-actividad-diario-la-campana-y",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Fe de erratas: Plantium continúa en actividad",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/fe-de-erratas-plantium-continua-en-actividad-diario-la-campana-y",
+   "volanta": ""
+  },
   "web:95a435dd-1b55-4e07-8169-5d47a9388837": {
    "categoria": "",
    "descripcion": "Chivilcoy: Joha Dixon presentó su primera novela en la FLICH CHIVILCOY.– «MystigressJane: Los secretos entre las sombras» te cautivará con su trama llena de giros inesperados. Escrita por Joha Dixon cuando tenía 11 años y publicada a sus 15, esta novela es una prueba de que la imaginación no tiene límites. La joven autora ocupó uno de los stands en la FLICH realizada el pasado domingo en las instalaciones del Club Racing, ocasión en la que estuvo presentando su primer libro, que formará parte...",
@@ -14890,6 +14909,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:92f4ad99-193f-454c-a3a7-3bea882f4111|x": {
+   "actualizado": "2026-12-04T22:00:28.000Z",
+   "buffer_id": "",
+   "clave": "web:92f4ad99-193f-454c-a3a7-3bea882f4111|x",
+   "creado": "2026-12-04T22:00:20.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-04T21:50:45Z",
+   "id": "web:92f4ad99-193f-454c-a3a7-3bea882f4111",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/fe-de-erratas-plantium-continua-en-actividad-diario-la-campana-y",
+   "noticia": "nota:fe-de-erratas-plantium-continua-en-actividad-diario-la-campana-y",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Fe de erratas: Plantium continúa en actividad\n\nDiario La Campaña y Radio del Centro rectifican la información sobre un supuesto cierre. La empresa Plantium comunicó la aclaración a la redacción.\n\nhttps://www.diariolacampaña.com.ar/n/fe-de-erratas-plantium-continua-en-actividad-diario-la-campana-y",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Fe de erratas: Plantium continúa en actividad",
+   "urgente": false,
+   "vence": "2026-12-05T01:50:45.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:95a435dd-1b55-4e07-8169-5d47a9388837|x": {
    "actualizado": "2026-11-24T23:40:15.000Z",
    "buffer_id": "",
@@ -17551,17 +17597,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00358|x",
-   "cuando": "2026-11-27T17:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126355965654049059"
-  },
-  {
-   "clave": "entrevistas:job00359",
-   "cuando": "2026-11-27T17:20:13.000Z",
-   "evento": "entrevista_aprobada"
-  },
   {
    "clave": "entrevistas:job00359|x",
    "cuando": "2026-11-27T17:20:13.000Z",
@@ -21706,6 +21741,20 @@
    "cuando": "2026-12-04T21:40:16.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2128948045391839437"
+  },
+  {
+   "clave": "web:92f4ad99-193f-454c-a3a7-3bea882f4111|x",
+   "cuando": "2026-12-04T22:00:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:92f4ad99-193f-454c-a3a7-3bea882f4111|x",
+   "cuando": "2026-12-04T22:00:28.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -21746,6 +21795,7 @@
  "ultima_sync": "2026-12-04T21:40:16.000Z",
  "version": 1,
  "vistos": {
+  "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
   "baja:chivilcoy-murio-un-joven-de-22-anos-tras-chocar-con-su-moto-2efdaf": "2026-11-16T00:20:15.000Z",
   "baja:chivilcoy-policiales-chivilcoy-denuncian-un-intento-de-asalto-a-un": "2026-11-29T21:00:19.000Z",
@@ -22361,6 +22411,7 @@
   "web:907296ec-5419-464c-91d8-137c3a16176c": "2026-11-21T21:40:13.000Z",
   "web:90eb41ef-51b3-4a4f-bd23-6c5f4ce3b180": "2026-11-26T09:06:23.000Z",
   "web:91c0aa8b-9aaf-43ba-b968-8de8f756b954": "2026-11-27T09:04:17.000Z",
+  "web:92f4ad99-193f-454c-a3a7-3bea882f4111": "2026-12-04T22:00:20.000Z",
   "web:93018c2f-e4af-4ca4-8846-c489c90f0853": "2026-11-18T10:02:51.000Z",
   "web:93908f78-67cb-4a45-a902-712d32f96cb3": "2026-11-05T10:02:30.000Z",
   "web:95a435dd-1b55-4e07-8169-5d47a9388837": "2026-11-24T23:40:13.000Z",
@@ -22369,6 +22420,7 @@
   "web:96d85e09-8f23-403a-86f7-10166fdcbddb": "2026-12-04T10:20:15.000Z",
   "web:96d8a1d2-9950-4aad-8e5a-ac9eec980838": "2026-11-05T10:02:30.000Z",
   "web:97069d4b-6dd1-45f5-83f8-f19d0e9df3ba": "2026-11-23T09:03:47.000Z",
+  "web:98102a35-9199-434f-aaeb-724d592cd93e": "2026-12-04T22:00:20.000Z",
   "web:9869ea43-5e12-4498-bdb2-3cb48381f45a": "2026-11-11T10:02:35.000Z",
   "web:98b0f753-ec92-48e9-b7b8-d415a4b356db": "2026-11-26T09:06:23.000Z",
   "web:98c6aa30-50a4-45b7-aefd-39480932606f": "2026-12-01T09:09:13.000Z",
