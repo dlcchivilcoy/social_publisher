@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-04T11:40:13.000Z"
+   "visto": "2026-12-04T12:40:14.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
-    "sent": 16
+    "scheduled": 1,
+    "sent": 13
    },
    "pausado": false,
-   "visto": "2026-12-04T11:40:13.000Z"
+   "visto": "2026-12-04T12:40:14.000Z"
   }
  },
  "contenidos": {
@@ -13887,19 +13887,20 @@
    "viral": false
   },
   "web:6072f41a-4892-4157-a367-65da7b81369c|x": {
-   "actualizado": "2026-12-04T11:00:29.000Z",
+   "actualizado": "2026-12-04T12:40:14.000Z",
    "buffer_id": "6b129d4f12ffb28ae13e8794",
    "clave": "web:6072f41a-4892-4157-a367-65da7b81369c|x",
    "creado": "2026-12-04T09:07:13.000Z",
    "dueAt": "2026-12-04T12:11:19.000Z",
+   "enviado": "2026-12-04T12:11:31.217Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-04T09:03:02.051Z",
    "id": "web:6072f41a-4892-4157-a367-65da7b81369c",
    "ig_hora": "2026-12-04T12:11:59.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128824515794751506",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-el-tach-define-a-sus-campeones-del-clausura",
    "noticia": "nota:futbol-amateur-chivilcoy-el-tach-define-a-sus-campeones-del-clausura",
    "origen": "web",
@@ -17581,13 +17582,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b0947dd776ce21276010476",
-   "clave": "web:d8227d2d-fc78-4fa7-8572-e2873ba15670|x",
-   "cuando": "2026-11-27T09:05:34.000Z",
-   "dueAt": "2026-11-27T09:54:44.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b0947de658222306cfaf0e8",
    "clave": "web:708b3dc3-89c1-4021-87b6-cceb80ad74dc|x",
@@ -21731,6 +21725,12 @@
    "cuando": "2026-12-04T11:40:13.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2128801993955103032"
+  },
+  {
+   "clave": "web:6072f41a-4892-4157-a367-65da7b81369c|x",
+   "cuando": "2026-12-04T12:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128824515794751506"
   }
  ],
  "tandas": {
@@ -21768,7 +21768,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-04",
- "ultima_sync": "2026-12-04T11:40:13.000Z",
+ "ultima_sync": "2026-12-04T12:40:14.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
