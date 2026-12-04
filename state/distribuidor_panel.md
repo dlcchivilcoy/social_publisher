@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 04/12/2026 17:40 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 18:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 4 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 5 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,22 +27,12 @@ Actualizado: 04/12/2026 17:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
-- TikTok · Recortes de entrevistas · Candela Speranza: Por qué nos cuesta saber qué queremos — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Gorros fríos en ALCEC Chivilcoy: María Luján Altilio — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Guillermo Britos criticó la concesión de Ruta 5 — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Lucas Bracco: «Yo traje el Jiu-Jitsu a Chivilcoy» — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Mariana Cortes: Bajar un cambio y vivir las fiestas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-04T15:20 depurado web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-04T17:00 entrevista_aprobada entrevistas:job00383 
-- 2026-12-04T17:00 recibido entrevistas:job00383|x 
-- 2026-12-04T17:00 recibido entrevistas:job00383|tiktok 
-- 2026-12-04T17:00 programado entrevistas:job00383|x 
 - 2026-12-04T17:20 enviado entrevistas:job00383|x 
 - 2026-12-04T18:00 entrevista_aprobada entrevistas:job00384 
 - 2026-12-04T18:00 recibido entrevistas:job00384|x 
@@ -63,3 +53,8 @@ Actualizado: 04/12/2026 17:40 (hora AR) · ACTIVO
 - 2026-12-04T20:20 recibido entrevistas:job00387|tiktok 
 - 2026-12-04T20:20 enviado entrevistas:job00386|x 
 - 2026-12-04T20:20 programado entrevistas:job00387|x 
+- 2026-12-04T21:00 programado entrevistas:job00387|tiktok 
+- 2026-12-04T21:00 programado entrevistas:job00386|tiktok 
+- 2026-12-04T21:00 programado entrevistas:job00385|tiktok 
+- 2026-12-04T21:00 programado entrevistas:job00384|tiktok 
+- 2026-12-04T21:00 programado entrevistas:job00383|tiktok 
