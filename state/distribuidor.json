@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 25,
-    "scheduled": 0,
-    "sent": 0
+    "scheduled": 3,
+    "sent": 2
    },
    "pausado": false,
-   "visto": "2026-12-04T20:20:24.000Z"
+   "visto": "2026-12-04T21:40:16.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 12
+    "sent": 13
    },
    "pausado": false,
-   "visto": "2026-12-04T20:20:24.000Z"
+   "visto": "2026-12-04T21:40:16.000Z"
   }
  },
  "contenidos": {
@@ -411,27 +411,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_a0889de0aad8832e.mp4",
    "youtube_url": "https://www.youtube.com/shorts/9LUpM3CX0Bs"
   },
-  "entrevistas:job00342": {
-   "descripcion": "El concejal Martin Etcheverria propone en Chivilcoy el secuestro en domicilio y la compactación de motos que generen ruidos molestos o maniobras peligrosas. Destacó el caso de San Nicolás como modelo a replicar ante la falta de apoyo local.",
-   "duracion_seg": null,
-   "entrevistado": "Martin Etcheverria",
-   "generado": "2026-11-24T17:00:25.000Z",
-   "id": "entrevistas:job00342",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Martin Etcheverria: allanamiento y compactación de motos",
-   "urgente": false,
-   "video_bytes": 26320106,
-   "video_mb": 25.1,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00342.mp4",
-   "youtube_url": "https://youtu.be/94HnAa1sifo"
-  },
   "entrevistas:job00343": {
    "descripcion": "El meteorólogo Marcelo Speranza analizó el clima en Chivilcoy y desmintió los pronósticos que anuncian un verano frío. Explicó cómo afectará El Niño y las ventanas de calor intenso.",
    "duracion_seg": null,
@@ -494,27 +473,6 @@
    "video_mb": 25.1,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00345.mp4",
    "youtube_url": "https://youtu.be/hAfBJo55ZlM"
-  },
-  "entrevistas:job00346": {
-   "descripcion": "El ingeniero Gonzalo Perez, del INTA Bolivar, dialogó con Radio del Centro sobre los ensayos de cultivos de cobertura con pastoreo que sumaron 200 dólares extra por hectárea. Destacó las ganancias de peso en recría y las ventajas agronómicas del manejo.",
-   "duracion_seg": null,
-   "entrevistado": "Gonzalo Perez",
-   "generado": "2026-11-24T19:40:27.000Z",
-   "id": "entrevistas:job00346",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Gonzalo Perez (INTA): US$ 200 extra por hectárea",
-   "urgente": false,
-   "video_bytes": 19603202,
-   "video_mb": 18.7,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00346.mp4",
-   "youtube_url": "https://youtu.be/Ig_qxCDwm_o"
   },
   "entrevistas:job00347": {
    "descripcion": "El fotógrafo Rogelio Zilliotti explicó en Chivilcoy por qué elige retratar estaciones de tren abandonadas y edificaciones antiguas en lugar de personas. También recordó la imagen que capturó desde Encuentro por las Artes.",
@@ -5212,6 +5170,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/automovilismo-el-campeonato-regional-de-rally-consagro-a-sus",
    "volanta": "Automovilismo"
   },
+  "web:cb80b2ce-e29e-48b6-9ec8-be551c23a000": {
+   "categoria": "",
+   "descripcion": "ACLARACIÓN Y RECTIFICACIÓN En el día de la fecha hemos tomado conocimiento de un error involuntario cometido en publicaciones referidas a la localidad de San Andrés de Giles, en las que se menciona al Sr. Marcelo Daniel Tradatti como involucrado en los hechos informados. Al respecto, queremos aclarar que el Sr. Marcelo Daniel Tradatti no se encuentra involucrado en dichos acontecimientos, sino que es el autor periodístico de las noticias publicadas. Lamentamos el error y las molestias que...",
+   "generado": "2026-12-04T21:23:04.474Z",
+   "id": "web:cb80b2ce-e29e-48b6-9ec8-be551c23a000",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_3afeeb445f6f4519a955dcf907e8d8f6~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/fe-de-erratas-aclaracion-y-rectificacion",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "ACLARACIÓN Y RECTIFICACIÓN",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/fe-de-erratas-aclaracion-y-rectificacion",
+   "volanta": "Fe de erratas"
+  },
   "web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297": {
    "categoria": "",
    "descripcion": "Argentino imparable: la Primera División goleó a Porteño y se quedó con la punta del Zonal Impar El primer equipo femenino del Club Atlético Argentino ratificó su gran presente en los torneos organizados por la Asociación Juninense de Básquetbol (AJB). En el Estadio “Carlos Aiello”, el conjunto \"Negro y Blanco\" se impuso de manera contundente por 78 a 40 ante Porteño de Chacabuco, resultado que le permitió mantener su condición de invicto y asegurar el primer puesto de la Zona Impar tras...",
@@ -7372,45 +7349,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_a0889de0aad8832e.mp4",
    "viral": false
   },
-  "entrevistas:job00342|tiktok": {
-   "actualizado": "2026-11-24T21:40:15.000Z",
-   "buffer_id": "6b05fae7bbd94e83696d8f76",
-   "categoria": "",
-   "clave": "entrevistas:job00342|tiktok",
-   "creado": "2026-11-24T17:00:25.000Z",
-   "dueAt": "2026-11-24T21:03:46.000Z",
-   "enviado": "2026-11-24T21:14:05.252Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-24T17:00:25.000Z",
-   "id": "entrevistas:job00342",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7711846814248455444",
-   "metricas": {
-    "averageTimeWatched": 2.76,
-    "comments": 0,
-    "engagementRate": 0,
-    "reach": 22,
-    "reactions": 0,
-    "shares": 0,
-    "totalTimeWatched": 4.22,
-    "views": 69
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Martin Etcheverria: allanamiento y compactación de motos\n\nEl concejal Martin Etcheverria propone en Chivilcoy el secuestro en domicilio y la compactación de motos que generen ruidos molestos o maniobras peligrosas. Destacó el caso de San Nicolás como modelo a replicar ante la falta de apoyo local.\n\nhttps://youtu.be/94HnAa1sifo\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Martin Etcheverria: allanamiento y compactación de motos",
-   "urgente": false,
-   "vence": "2026-11-26T17:00:25.000Z",
-   "video_bytes": 26320106,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00342.mp4",
-   "viral": false
-  },
   "entrevistas:job00343|tiktok": {
    "actualizado": "2026-11-24T22:40:16.000Z",
    "buffer_id": "6b05faece57cd4af41f3c314",
@@ -7526,45 +7464,6 @@
    "vence": "2026-11-26T19:00:18.000Z",
    "video_bytes": 26348422,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00345.mp4",
-   "viral": false
-  },
-  "entrevistas:job00346|tiktok": {
-   "actualizado": "2026-11-24T21:40:15.000Z",
-   "buffer_id": "6b05fae8bbd94e83696d9340",
-   "categoria": "",
-   "clave": "entrevistas:job00346|tiktok",
-   "creado": "2026-11-24T19:40:27.000Z",
-   "dueAt": "2026-11-24T21:23:20.000Z",
-   "enviado": "2026-11-24T21:33:14.896Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-24T19:40:27.000Z",
-   "id": "entrevistas:job00346",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7711850430405430580",
-   "metricas": {
-    "averageTimeWatched": 2.92,
-    "comments": 0,
-    "engagementRate": 0,
-    "reach": 10,
-    "reactions": 0,
-    "shares": 0,
-    "totalTimeWatched": 5.23,
-    "views": 50
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Gonzalo Perez (INTA): US$ 200 extra por hectárea\n\nEl ingeniero Gonzalo Perez, del INTA Bolivar, dialogó con Radio del Centro sobre los ensayos de cultivos de cobertura con pastoreo que sumaron 200 dólares extra por hectárea. Destacó las ganancias de peso en recría y las ventajas agronómicas del manejo.\n\nhttps://youtu.be/Ig_qxCDwm_o\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Gonzalo Perez (INTA): US$ 200 extra por hectárea",
-   "urgente": false,
-   "vence": "2026-11-26T19:40:27.000Z",
-   "video_bytes": 19603202,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00346.mp4",
    "viral": false
   },
   "entrevistas:job00347|tiktok": {
@@ -10373,19 +10272,20 @@
    "viral": false
   },
   "entrevistas:job00386|tiktok": {
-   "actualizado": "2026-12-04T21:00:19.000Z",
+   "actualizado": "2026-12-04T21:40:16.000Z",
    "buffer_id": "6b1329ebeeb274c85c0b7d27",
    "categoria": "",
    "clave": "entrevistas:job00386|tiktok",
    "creado": "2026-12-04T19:20:14.000Z",
    "dueAt": "2026-12-04T21:23:47.000Z",
+   "enviado": "2026-12-04T21:25:44.849Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-04T19:20:14.000Z",
    "id": "entrevistas:job00386",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7715562771575737620",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -10430,19 +10330,20 @@
    "viral": false
   },
   "entrevistas:job00387|tiktok": {
-   "actualizado": "2026-12-04T21:00:19.000Z",
+   "actualizado": "2026-12-04T21:40:16.000Z",
    "buffer_id": "6b1329e86a4ff8487fb73568",
    "categoria": "",
    "clave": "entrevistas:job00387|tiktok",
    "creado": "2026-12-04T20:20:23.000Z",
    "dueAt": "2026-12-04T21:03:59.000Z",
+   "enviado": "2026-12-04T21:05:54.740Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-04T20:20:23.000Z",
    "id": "entrevistas:job00387",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7715557726935387412",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -10458,18 +10359,19 @@
    "viral": false
   },
   "entrevistas:job00387|x": {
-   "actualizado": "2026-12-04T20:20:24.000Z",
+   "actualizado": "2026-12-04T21:40:16.000Z",
    "buffer_id": "6b1320891925655da3c09b4a",
    "clave": "entrevistas:job00387|x",
    "creado": "2026-12-04T20:20:23.000Z",
    "dueAt": "2026-12-04T20:22:08.000Z",
+   "enviado": "2026-12-04T20:22:22.843Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-04T20:20:23.000Z",
    "id": "entrevistas:job00387",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128948045391839437",
    "nota_url": "",
    "noticia": "titulo:candela-cuesta-queremos-saber-speranza",
    "origen": "entrevistas",
@@ -16266,6 +16168,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:cb80b2ce-e29e-48b6-9ec8-be551c23a000|x": {
+   "actualizado": "2026-12-04T21:40:16.000Z",
+   "buffer_id": "",
+   "clave": "web:cb80b2ce-e29e-48b6-9ec8-be551c23a000|x",
+   "creado": "2026-12-04T21:40:13.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-04T21:23:04.474Z",
+   "id": "web:cb80b2ce-e29e-48b6-9ec8-be551c23a000",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/fe-de-erratas-aclaracion-y-rectificacion",
+   "noticia": "nota:fe-de-erratas-aclaracion-y-rectificacion",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "ACLARACIÓN Y RECTIFICACIÓN\n\nAclaramos que Marcelo Daniel Tradatti no está involucrado en los hechos informados sobre San Andrés de Giles. Por un error involuntario se lo mencionó como implicado, cuando en realidad es el autor periodístico de las noticias.\n\nhttps://www.diariolacampaña.com.ar/n/fe-de-erratas-aclaracion-y-rectificacion",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "ACLARACIÓN Y RECTIFICACIÓN",
+   "urgente": false,
+   "vence": "2026-12-05T01:23:04.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297|x": {
    "actualizado": "2026-12-02T13:20:20.000Z",
    "buffer_id": "6b0ffef036ff560ac7a4ab25",
@@ -17622,40 +17551,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:e945c1a3-3c6c-49cc-8cd6-fe9f29b8360a|x",
-   "cuando": "2026-11-27T15:40:25.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "entrevistas:job00358",
-   "cuando": "2026-11-27T16:40:14.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00358|x",
-   "cuando": "2026-11-27T16:40:14.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00358|tiktok",
-   "cuando": "2026-11-27T16:40:14.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b09b26f015034238d41debe",
-   "clave": "entrevistas:job00358|x",
-   "cuando": "2026-11-27T16:40:15.000Z",
-   "dueAt": "2026-11-27T16:42:13.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "entrevistas:job00358|x",
    "cuando": "2026-11-27T17:00:22.000Z",
@@ -21779,6 +21674,38 @@
    "cuando": "2026-12-04T21:00:31.000Z",
    "dueAt": "2026-12-04T22:23:58.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:cb80b2ce-e29e-48b6-9ec8-be551c23a000|x",
+   "cuando": "2026-12-04T21:40:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:cb80b2ce-e29e-48b6-9ec8-be551c23a000|x",
+   "cuando": "2026-12-04T21:40:16.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "entrevistas:job00386|tiktok",
+   "cuando": "2026-12-04T21:40:16.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7715562771575737620"
+  },
+  {
+   "clave": "entrevistas:job00387|tiktok",
+   "cuando": "2026-12-04T21:40:16.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7715557726935387412"
+  },
+  {
+   "clave": "entrevistas:job00387|x",
+   "cuando": "2026-12-04T21:40:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128948045391839437"
   }
  ],
  "tandas": {
@@ -21816,7 +21743,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-04",
- "ultima_sync": "2026-12-04T20:20:24.000Z",
+ "ultima_sync": "2026-12-04T21:40:16.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -22459,7 +22386,6 @@
   "web:9da65e87-8b1a-426a-922a-94936fe79688": "2026-11-09T10:20:14.000Z",
   "web:9e24f711-f945-4e5b-82f6-f435d45a615f": "2026-11-26T15:40:19.000Z",
   "web:9e410369-9ce4-49e1-bf5c-09b21d0fc6b8": "2026-11-10T10:02:42.000Z",
-  "web:9e795c0b-5665-45d1-8325-8af58d45b889": "2026-11-04T21:40:12.000Z",
   "web:9fc2d3cd-ceb0-47cf-a0a0-9ee0e42443b4": "2026-11-11T10:02:35.000Z",
   "web:9ffa156e-f7e0-46db-b1d7-f1547bc03cf8": "2026-11-08T23:00:17.000Z",
   "web:a072a57b-8515-4490-a15a-e1036cfa7355": "2026-11-06T10:02:35.000Z",
@@ -22545,6 +22471,7 @@
   "web:cae8f993-8dcb-468d-8000-3d7a60bcca52": "2026-11-25T09:03:59.000Z",
   "web:cb5f9974-29df-4cd2-8ad4-ff03d6c0aa2f": "2026-11-12T02:00:16.000Z",
   "web:cb7bf669-9e6f-4d3b-b1f8-597c5e6b4b0e": "2026-11-11T13:20:17.000Z",
+  "web:cb80b2ce-e29e-48b6-9ec8-be551c23a000": "2026-12-04T21:40:13.000Z",
   "web:cc4b8a1e-7030-459f-aa2a-0b6ab3886b52": "2026-11-10T17:20:14.000Z",
   "web:cd19d51a-2d12-4c2f-a5a7-6e89ce9ab386": "2026-11-07T18:40:16.000Z",
   "web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297": "2026-12-02T09:19:27.000Z",
