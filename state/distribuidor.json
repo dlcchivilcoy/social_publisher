@@ -1769,6 +1769,32 @@
    "volanta": "San Andrés de Giles",
    "youtube_url": "https://youtube.com/shorts/Rz6LM-fTRnI"
   },
+  "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/": {
+   "categoria": "otro_policial",
+   "descripcion": "Un hombre identificado como Marcelo Daniel Tradatti falleció tras despistar su moto al atropellar un can en la ex Ruta 7 y calle 41.",
+   "distancia_km": 72.7,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-04T02:01:41.000Z",
+   "id": "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/",
+   "localidad": "San Andrés de Giles",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 8,
+   "radio_ok": true,
+   "texto_tiktok": "Un vecino identificado como Marcelo Daniel Tradatti murió en un accidente vial ocurrido sobre la ex Ruta 7 a la altura de la calle 41 en San Andrés de Giles.\n\nEl hecho sucedió hoy cuando la víctima conducía su motocicleta y chocó contra un perro que se cruzó de imprevisto en el camino.\n\nComo consecuencia del impacto, el motociclista despistó y sufrió heridas fatales al golpear contra el asfalto.\n\nLas estadísticas señalan que ya suman tres muertes viales en los últimos noventa días en el distrito.\n\n📲 Más noticias de San Andrés de Giles en www.diariolacampaña.com.ar\n\n#SanAndresDeGiles #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "San Andrés de Giles: murió un motociclista tras chocar con un perro",
+   "urgente": false,
+   "video_bytes": 127208,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-04_0136_03_san-andres-de-giles_san-andr-s-de-giles-muri-un-mo.mp4",
+   "volanta": "Siniestro vial fatal en San Andrés de Giles",
+   "youtube_url": "https://youtube.com/shorts/lE5BinBz50A"
+  },
   "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/": {
    "categoria": "otro_policial",
    "descripcion": "Sandra Rodríguez denunció que efectivos de la Comisaría de la Mujer la intimidaron para incriminar a su esposo, Mauricio Chávez, detenido tras pedir ayuda por adicciones.",
@@ -1950,6 +1976,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-02_0132_06_bragado_choque-bajo-la-lluvia-en-alem-.mp4",
    "volanta": "Siniestro vial en Bragado",
    "youtube_url": "https://youtube.com/shorts/Xx6yBox5Hzo"
+  },
+  "policiales:https://www.bragadoinforma.com.ar/nota/31278/se-incendio-un-auto-en-la-ruta-5-en-el-que-viajaba-la-directora-de-desarrollo-social-junto-a-profesionales-del-area.html": {
+   "categoria": "incendio",
+   "descripcion": "El vehículo en el que viajaba la directora de Acción Social de Bragado, Guillermina Lospice, junto a otros tres ocupantes, se incendió este jueves en el kilómetro 206 de la Ruta Nacional 5. Todos resultaron ilesos.",
+   "distancia_km": 49.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-04T02:16:15.000Z",
+   "id": "policiales:https://www.bragadoinforma.com.ar/nota/31278/se-incendio-un-auto-en-la-ruta-5-en-el-que-viajaba-la-directora-de-desarrollo-social-junto-a-profesionales-del-area.html",
+   "localidad": "Bragado",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-se-incendio-un-auto-oficial-en-la-ruta-5-y-sus-cuatro-933bee",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un automóvil perteneciente al municipio de Bragado se prendió fuego este jueves mientras circulaba por la Ruta Nacional 5.\n\nEl foco ígneo se originó en un Citroën C4 conducido por un hombre de 61 años.\n\nEn el vehículo viajaban la directora de Acción Social junto a dos profesionales del área.\n\nBomberos de Bragado y Mechita trabajaron en el lugar para controlar las llamas.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #Incendio #Ruta5 #BuenosAires",
+   "tipo": "video",
+   "titulo": "Se prendió fuego un auto de la Municipalidad de Bragado en la Ruta 5",
+   "urgente": false,
+   "video_bytes": 118158,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-04_0136_05_bragado_se-prendi-fuego-un-auto-de-la-.mp4",
+   "volanta": "Incendio en la Ruta 5 en Bragado",
+   "youtube_url": "https://youtube.com/shorts/u4K-TsRV3qg"
   },
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/27231-intensa-actividad-durante-el-fin-de-semana-tres-incendios-vehiculares-y-focos-en-el-basural": {
    "categoria": "incendio",
@@ -10880,6 +10932,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-01_0133_05_san-andres-de-giles_san-andr-s-de-giles-crecen-los.mp4",
    "viral": false
   },
+  "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/|x": {
+   "actualizado": "2026-12-04T02:20:22.000Z",
+   "buffer_id": "6b122367a1170022f5b10ef6",
+   "clave": "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/|x",
+   "creado": "2026-12-04T02:20:14.000Z",
+   "dueAt": "2026-12-04T02:23:09.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-04T02:01:41.000Z",
+   "id": "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e",
+   "noticia": "nota:san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 8,
+   "texto": "San Andrés de Giles: murió un motociclista tras chocar con un perro\n\nUn hombre identificado como Marcelo Daniel Tradatti falleció tras despistar su moto al atropellar un can en la ex Ruta 7 y calle 41.\n\nhttps://www.diariolacampaña.com.ar/n/san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "San Andrés de Giles: murió un motociclista tras chocar con un perro",
+   "urgente": false,
+   "vence": "2026-12-04T04:01:41.000Z",
+   "video_bytes": 127208,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-04_0136_03_san-andres-de-giles_san-andr-s-de-giles-muri-un-mo.mp4",
+   "viral": false
+  },
   "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/|x": {
    "actualizado": "2026-12-01T09:00:48.000Z",
    "buffer_id": "",
@@ -11072,6 +11152,34 @@
    "vence": "2026-12-02T04:31:59.000Z",
    "video_bytes": 105532,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-02_0132_06_bragado_choque-bajo-la-lluvia-en-alem-.mp4",
+   "viral": false
+  },
+  "policiales:https://www.bragadoinforma.com.ar/nota/31278/se-incendio-un-auto-en-la-ruta-5-en-el-que-viajaba-la-directora-de-desarrollo-social-junto-a-profesionales-del-area.html|x": {
+   "actualizado": "2026-12-04T02:20:14.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31278/se-incendio-un-auto-en-la-ruta-5-en-el-que-viajaba-la-directora-de-desarrollo-social-junto-a-profesionales-del-area.html|x",
+   "creado": "2026-12-04T02:20:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-04T02:16:15.000Z",
+   "id": "policiales:https://www.bragadoinforma.com.ar/nota/31278/se-incendio-un-auto-en-la-ruta-5-en-el-que-viajaba-la-directora-de-desarrollo-social-junto-a-profesionales-del-area.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-se-incendio-un-auto-oficial-en-la-ruta-5-y-sus-cuatro-933bee",
+   "noticia": "nota:bragado-se-incendio-un-auto-oficial-en-la-ruta-5-y-sus-cuatro-933bee",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Se prendió fuego un auto de la Municipalidad de Bragado en la Ruta 5\n\nEl vehículo trasladaba a la directora de Acción Social y a tres acompañantes en el kilómetro 206 de la Ruta Nacional 5. Todos resultaron ilesos.\n\nhttps://www.diariolacampaña.com.ar/n/bragado-se-incendio-un-auto-oficial-en-la-ruta-5-y-sus-cuatro-933bee",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Se prendió fuego un auto de la Municipalidad de Bragado en la Ruta 5",
+   "urgente": false,
+   "vence": "2026-12-04T04:16:15.000Z",
+   "video_bytes": 118158,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-04_0136_05_bragado_se-prendi-fuego-un-auto-de-la-.mp4",
    "viral": false
   },
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/27231-intensa-actividad-durante-el-fin-de-semana-tres-incendios-vehiculares-y-focos-en-el-basural|x": {
@@ -17566,29 +17674,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b089debc81617797de298ec",
-   "clave": "entrevistas:job00353|tiktok",
-   "cuando": "2026-11-26T21:00:27.000Z",
-   "dueAt": "2026-11-26T22:03:25.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwy2j2otveye_01.mp4|x",
-   "cuando": "2026-11-26T21:40:18.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwy2j2otveye_01.mp4|tiktok",
-   "cuando": "2026-11-26T21:40:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
    "clave": "web:6d05ce9c-c561-4117-8261-a57d0b738f32|x",
    "cuando": "2026-11-26T21:40:21.000Z",
    "estado": "descartado",
@@ -21725,6 +21810,29 @@
    "cuando": "2026-12-03T23:20:15.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7715201934172392705"
+  },
+  {
+   "clave": "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/|x",
+   "cuando": "2026-12-04T02:20:15.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31278/se-incendio-un-auto-en-la-ruta-5-en-el-que-viajaba-la-directora-de-desarrollo-social-junto-a-profesionales-del-area.html|x",
+   "cuando": "2026-12-04T02:20:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b122367a1170022f5b10ef6",
+   "clave": "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/|x",
+   "cuando": "2026-12-04T02:20:23.000Z",
+   "dueAt": "2026-12-04T02:23:09.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21975,6 +22083,7 @@
   "policiales:https://noticiasgilenses.com.ar/la-justicia-excarcelo-al-motoclista-que-le-quito-la-vida-a-jorge-limonta/": "2026-11-20T02:40:15.000Z",
   "policiales:https://noticiasgilenses.com.ar/otra-muerte-que-desnuda-un-problema-al-que-las-autoridades-no-le-encuentran-solucion/": "2026-11-17T00:20:16.000Z",
   "policiales:https://noticiasgilenses.com.ar/preocupan-los-robos-de-herramientas-de-trabajo-en-obras-en-construccion/": "2026-12-01T09:00:20.000Z",
+  "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/": "2026-12-04T02:20:14.000Z",
   "policiales:https://noticiasgilenses.com.ar/violento-robo-en-el-candil-recuperan-el-vehiculo-sustraido/": "2026-11-05T23:40:18.000Z",
   "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/": "2026-12-01T02:20:16.000Z",
   "policiales:https://noticiasmercedes.com/policia-de-mercedes-condenado-por-abusos-sexuales-en-su-casa-cobrando-2-364-000/": "2026-11-20T09:00:18.000Z",
@@ -21994,6 +22103,7 @@
   "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html": "2026-11-29T02:40:14.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31250/tercer-auto-incendiado-durante-el-fin-de-semana.html": "2026-11-30T02:40:15.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31263/siniestro-vial-bajo-la-lluvia-en-alem-y-espana-un-motociclista-trasladado-al-hospital.html": "2026-12-02T02:40:15.000Z",
+  "policiales:https://www.bragadoinforma.com.ar/nota/31278/se-incendio-un-auto-en-la-ruta-5-en-el-que-viajaba-la-directora-de-desarrollo-social-junto-a-profesionales-del-area.html": "2026-12-04T02:20:14.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/04/26811-un-motociclista-sufrio-una-fractura-expuesta-tras-un-choque-en-el-acceso-elizondo": "2026-11-05T00:40:13.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/05/26853-detuvieron-a-un-joven-de-18-anos-acusado-de-robarle-a-una-mujer-de-77": "2026-11-06T00:40:13.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/05/26856-recuperaron-un-celular-robado-en-una-vivienda-y-aprehendieron-a-un-joven-de-18-anos": "2026-11-06T00:40:13.000Z",
@@ -22201,7 +22311,6 @@
   "web:3d3373dd-ee69-4fc7-a39d-0aec74b76b6e": "2026-11-12T10:02:44.000Z",
   "web:3d6dd4d6-874c-4845-9393-b40b2650e570": "2026-11-21T00:20:13.000Z",
   "web:3d6e03e9-835c-4aa3-889f-058a5b97bb8c": "2026-11-18T23:20:24.000Z",
-  "web:3db074fa-b73d-41dc-9567-5ce1c3d65907": "2026-11-04T02:00:20.000Z",
   "web:3e30bac7-6cae-49f8-9258-347ccbb5faf6": "2026-11-27T09:04:17.000Z",
   "web:3e668e19-c4df-4209-9137-7d7c001394da": "2026-11-25T09:03:59.000Z",
   "web:3e764d05-c40e-4a27-9a3a-b330f6736f0a": "2026-11-24T12:20:17.000Z",
