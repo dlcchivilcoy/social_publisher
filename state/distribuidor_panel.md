@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 23:40 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 06:00 (hora AR) · ACTIVO
 
-## Hoy (2026-12-03)
+## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 1 | 0 | 2 | 0 | 3 | 0 |
-| Notas web | X | 15 | 14 | 0 | 0 | 0 | 0 | 4 |
+| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,18 +27,12 @@ Actualizado: 03/12/2026 23:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
-- X · Reels policiales · Demoraron a un joven de 26 años tras tres allanamientos por venta de estupefacie — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Reels policiales · Se prendió fuego un auto de la Municipalidad de Bragado en la Ruta 5 — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T19:40 recibido entrevistas:job00378|x 
-- 2026-12-03T19:40 recibido entrevistas:job00378|tiktok 
-- 2026-12-03T19:40 enviado entrevistas:job00380|x 
-- 2026-12-03T19:40 enviado entrevistas:job00381|x 
 - 2026-12-03T19:40 programado entrevistas:job00378|x 
 - 2026-12-03T20:40 recibido web:2c11593b-0cdf-42ad-9906-1320e44772ea|x 
 - 2026-12-03T20:40 depurado web:2c11593b-0cdf-42ad-9906-1320e44772ea|x de la web, a X solo van las notas del diario de la mañana
@@ -60,3 +54,7 @@ Actualizado: 03/12/2026 23:40 (hora AR) · ACTIVO
 - 2026-12-04T02:20 programado policiales:https://noticiasgilenses.com.ar/tragedia-un-vecin 
 - 2026-12-04T02:40 recibido policiales:https://www.chacabuquero.com.ar/2026/12/tres-alla 
 - 2026-12-04T02:40 enviado policiales:https://noticiasgilenses.com.ar/tragedia-un-vecin 
+- 2026-12-04T09:00 recibido policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el- 
+- 2026-12-04T09:00 vencido policiales:https://www.bragadoinforma.com.ar/nota/31278/se-i espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-04T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/tres-alla espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-04T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el- no hubo lugar antes de su vencimiento
