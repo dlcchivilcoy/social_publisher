@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 03/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 03/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-03)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 03/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 3 | 0 |
+| Reels policiales | X | 6 | 1 | 0 | 2 | 0 | 3 | 0 |
 | Notas web | X | 15 | 14 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -19,7 +19,7 @@ Actualizado: 03/12/2026 23:20 (hora AR) · ACTIVO
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 35.5 · likes 0
 - X · Reels del bot: 16 con métricas · mediana vistas/impresiones 52.5 · likes 0
-- X · Reels policiales: 7 con métricas · mediana vistas/impresiones 51 · likes 0
+- X · Reels policiales: 6 con métricas · mediana vistas/impresiones 47 · likes 0
 - X · Notas web: 89 con métricas · mediana vistas/impresiones 24 · likes 0
 - TikTok · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 136 · likes 1
 - TikTok · Reels del bot: 18 con métricas · mediana vistas/impresiones 150 · likes 3
@@ -27,15 +27,14 @@ Actualizado: 03/12/2026 23:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- X · Reels policiales · Demoraron a un joven de 26 años tras tres allanamientos por venta de estupefacie — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Reels policiales · Se prendió fuego un auto de la Municipalidad de Bragado en la Ruta 5 — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-03T19:20 programado entrevistas:job00381|x 
-- 2026-12-03T19:40 entrevista_aprobada entrevistas:job00378 
 - 2026-12-03T19:40 recibido entrevistas:job00378|x 
 - 2026-12-03T19:40 recibido entrevistas:job00378|tiktok 
 - 2026-12-03T19:40 enviado entrevistas:job00380|x 
@@ -59,3 +58,5 @@ Actualizado: 03/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-04T02:20 recibido policiales:https://noticiasgilenses.com.ar/tragedia-un-vecin 
 - 2026-12-04T02:20 recibido policiales:https://www.bragadoinforma.com.ar/nota/31278/se-i 
 - 2026-12-04T02:20 programado policiales:https://noticiasgilenses.com.ar/tragedia-un-vecin 
+- 2026-12-04T02:40 recibido policiales:https://www.chacabuquero.com.ar/2026/12/tres-alla 
+- 2026-12-04T02:40 enviado policiales:https://noticiasgilenses.com.ar/tragedia-un-vecin 
