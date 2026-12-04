@@ -452,5 +452,22 @@
     "facebook": "30155414090814810",
     "instagram_reel": "18121093105807609",
     "facebook_reel": "1064101820037232"
+  },
+  "2026-12-04": {
+    "estado": "publicada",
+    "cuando": "2026-12-04T19:01:07-03:00",
+    "semanal": false,
+    "efecto": "garabato",
+    "entrevistados": [
+      "Mariana Cortes",
+      "Paula Conti",
+      "Guillermo Britos",
+      "María Luján Altilio",
+      "Candela Speranza"
+    ],
+    "instagram": "18121709726327476",
+    "facebook": "falló: Facebook (subir video story): 500 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"unknown",
+    "instagram_reel": "falló: Instagram: el video no terminó de procesarse a tiempo (timeout de 300s) — In Progress: Media is still being processed.",
+    "facebook_reel": "1845170816602442"
   }
 }
