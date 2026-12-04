@@ -3853,6 +3853,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/boxeo-chivilcoy-nahuel-roldan-se-consagro-campeon-del-super-champions",
    "volanta": "Boxeo"
   },
+  "web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Hallaron sin vida a un hombre en una vivienda de la calle Belgrano Un hombre de 32 años, identificado como Mauricio Curbelo, fue encontrado sin vida en el interior de una vivienda de calle Belgrano al 250, en Chivilcoy. El hallazgo motivó la presencia de varios móviles policiales en la propiedad, situada entre las calles Río Juramento y Rossetti. Los efectivos acudieron para resguardar el lugar y llevar adelante las actuaciones de rigor. De acuerdo con la información inicial,...",
+   "generado": "2026-12-04T15:01:25.921Z",
+   "id": "web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_3d3405a459b74fb1a4b132c3a1833570~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-hallaron-sin-vida-a-un-hombre-en-una",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Hallaron sin vida a un hombre en una vivienda de la calle Belgrano",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-hallaron-sin-vida-a-un-hombre-en-una",
+   "volanta": "Chivilcoy · Policiales"
+  },
   "web:6d05ce9c-c561-4117-8261-a57d0b738f32": {
    "categoria": "",
    "descripcion": "Chivilcoy: Bomberos acudieron por humo en el ascensor de un edificio CHIVILCOY.– Se reportó humo proveniente de un ascensor en un edificio ubicado en avenida De Tomaso 99, frente a la estación de servicio Shell. En el lugar intervino una dotación de bomberos.",
@@ -13996,6 +14015,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9|x": {
+   "actualizado": "2026-12-04T15:20:27.000Z",
+   "buffer_id": "",
+   "clave": "web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9|x",
+   "creado": "2026-12-04T15:20:19.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-04T15:01:25.921Z",
+   "id": "web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-hallaron-sin-vida-a-un-hombre-en-una",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-hallaron-sin-vida-a-un-hombre-en-una",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Hallaron sin vida a un hombre en una vivienda de la calle Belgrano\n\nLa policía acudió a la propiedad para resguardar la zona y realizar las actuaciones de rigor tras el hallazgo de Mauricio Curbelo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-hallaron-sin-vida-a-un-hombre-en-una",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Hallaron sin vida a un hombre en una vivienda de la calle Belgrano",
+   "urgente": false,
+   "vence": "2026-12-04T19:01:25.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:6d05ce9c-c561-4117-8261-a57d0b738f32|x": {
    "actualizado": "2026-11-26T21:40:15.000Z",
    "buffer_id": "",
@@ -17510,19 +17556,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b094b4fe94385a8fd8f3828",
-   "clave": "web:7c6388e1-93d2-4dbd-bdda-d196e57cc139|x",
-   "cuando": "2026-11-27T09:20:15.000Z",
-   "dueAt": "2026-11-27T10:39:02.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:ca6740a0-8b3c-4402-895d-3e4a1450e101|x",
-   "cuando": "2026-11-27T09:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126249548691456398"
-  },
   {
    "clave": "web:dd73165f-97fa-44c4-a931-0cc77c9c80f5|x",
    "cuando": "2026-11-27T09:40:14.000Z",
@@ -21658,6 +21691,20 @@
    "cuando": "2026-12-04T13:40:14.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2128832002417684616"
+  },
+  {
+   "clave": "web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9|x",
+   "cuando": "2026-12-04T15:20:27.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9|x",
+   "cuando": "2026-12-04T15:20:27.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -22242,6 +22289,7 @@
   "web:6c2549f5-4da4-476d-9999-68ca2d91f5cf": "2026-11-07T23:40:13.000Z",
   "web:6c255ce3-f88b-47c8-9a1e-06e44460903d": "2026-12-03T09:14:26.000Z",
   "web:6c408fc2-8757-49c7-81fb-32d1d39afb67": "2026-11-10T13:20:13.000Z",
+  "web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9": "2026-12-04T15:20:19.000Z",
   "web:6d05ce9c-c561-4117-8261-a57d0b738f32": "2026-11-26T21:40:15.000Z",
   "web:6e187d9a-8633-4631-9f81-02dcf59a7bbb": "2026-11-09T10:02:37.000Z",
   "web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376": "2026-12-04T09:07:13.000Z",
@@ -22520,7 +22568,6 @@
   "web:fad92e16-ef85-4bcc-b7ff-84f088f97a85": "2026-11-18T10:02:51.000Z",
   "web:fbf18cb2-fdbc-428f-aba5-f02fe7e0ddb8": "2026-11-19T22:00:18.000Z",
   "web:fc10ebd0-7cda-42f2-88f4-259827e863aa": "2026-11-13T10:02:41.000Z",
-  "web:fc88e805-cd8e-4eaf-afdb-62cab8e762ea": "2026-11-04T15:00:21.000Z",
   "web:fc96942b-6c78-4670-b75b-1a17d5b07537": "2026-11-06T10:02:35.000Z",
   "web:fd5e3906-9aff-490a-890a-bfeb9d0339fe": "2026-11-26T09:06:23.000Z",
   "web:fdb62d8a-4184-48fa-97fa-5aa4f2fc3061": "2026-11-13T10:02:41.000Z",
