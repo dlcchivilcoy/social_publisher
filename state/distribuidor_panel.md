@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 04/12/2026 08:00 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 08:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 04/12/2026 08:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 2 | 4 | 1 | 0 | 0 | 8 |
+| Notas web | X | 15 | 2 | 5 | 0 | 0 | 0 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,14 +27,12 @@ Actualizado: 04/12/2026 08:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- X · Notas web · Chivilcoy: Argentino se consagró campeón de la Copa de Oro en Cadetes tras vence — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-04T09:07 recibido web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x 
 - 2026-12-04T09:07 recibido web:2af0724f-13b2-43a2-8180-7c20c131e37e|x 
 - 2026-12-04T09:08 recibido web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376|x 
 - 2026-12-04T09:08 recibido web:579724ee-989e-48dc-8ed6-a275a1037237|x 
@@ -59,3 +57,4 @@ Actualizado: 04/12/2026 08:00 (hora AR) · ACTIVO
 - 2026-12-04T10:20 programado web:96d85e09-8f23-403a-86f7-10166fdcbddb|x 
 - 2026-12-04T11:00 depurado web:96d85e09-8f23-403a-86f7-10166fdcbddb|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-04T11:00 programado web:6072f41a-4892-4157-a367-65da7b81369c|x 
+- 2026-12-04T11:20 programado web:7d10824b-4783-4a19-b5af-6f7e216929c2|x 
