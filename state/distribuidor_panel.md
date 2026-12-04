@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 04/12/2026 07:40 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 08:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 04/12/2026 07:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 2 | 4 | 2 | 0 | 0 | 7 |
+| Notas web | X | 15 | 2 | 4 | 1 | 0 | 0 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,23 +20,20 @@ Actualizado: 04/12/2026 07:40 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 35.5 · likes 0
 - X · Reels del bot: 16 con métricas · mediana vistas/impresiones 52.5 · likes 0
 - X · Reels policiales: 6 con métricas · mediana vistas/impresiones 47 · likes 0
-- X · Notas web: 88 con métricas · mediana vistas/impresiones 24 · likes 0
+- X · Notas web: 83 con métricas · mediana vistas/impresiones 25 · likes 0
 - TikTok · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 136 · likes 1
 - TikTok · Reels del bot: 18 con métricas · mediana vistas/impresiones 150 · likes 3
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (1 esperando)
 - X · Notas web · Chivilcoy: Argentino se consagró campeón de la Copa de Oro en Cadetes tras vence — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: El TACH define a sus campeones del Clausura “Agustín Latanci” este do — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-04T09:07 recibido web:f0059e1c-a96f-45e8-925b-77465c0d6ebf|x 
-- 2026-12-04T09:07 recibido web:fa35a155-46da-4d7d-addc-e13920928906|x 
 - 2026-12-04T09:07 recibido web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x 
 - 2026-12-04T09:07 recibido web:2af0724f-13b2-43a2-8180-7c20c131e37e|x 
 - 2026-12-04T09:08 recibido web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376|x 
@@ -60,3 +57,5 @@ Actualizado: 04/12/2026 07:40 (hora AR) · ACTIVO
 - 2026-12-04T10:20 recibido web:96d85e09-8f23-403a-86f7-10166fdcbddb|x 
 - 2026-12-04T10:20 enviado web:8d0902cb-44f2-4202-b988-6300f381ff53|x 
 - 2026-12-04T10:20 programado web:96d85e09-8f23-403a-86f7-10166fdcbddb|x 
+- 2026-12-04T11:00 depurado web:96d85e09-8f23-403a-86f7-10166fdcbddb|x no está en el carrusel del diario de hoy (sacado de Buffer)
+- 2026-12-04T11:00 programado web:6072f41a-4892-4157-a367-65da7b81369c|x 
