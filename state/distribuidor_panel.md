@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 04/12/2026 15:20 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 15:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 04/12/2026 15:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
+- TikTok · Recortes de entrevistas · Guillermo Britos criticó la concesión de Ruta 5 — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Lucas Bracco: «Yo traje el Jiu-Jitsu a Chivilcoy» — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Mariana Cortes: Bajar un cambio y vivir las fiestas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -35,10 +36,6 @@ Actualizado: 04/12/2026 15:20 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-04T10:00 depurado web:579724ee-989e-48dc-8ed6-a275a1037237|x no está en el carrusel del diario de hoy (sacado de Buffer)
-- 2026-12-04T10:00 programado web:ae2cc361-ac91-4047-8296-141462a46c0a|x 
-- 2026-12-04T10:20 recibido web:96d85e09-8f23-403a-86f7-10166fdcbddb|x 
-- 2026-12-04T10:20 enviado web:8d0902cb-44f2-4202-b988-6300f381ff53|x 
 - 2026-12-04T10:20 programado web:96d85e09-8f23-403a-86f7-10166fdcbddb|x 
 - 2026-12-04T11:00 depurado web:96d85e09-8f23-403a-86f7-10166fdcbddb|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-04T11:00 programado web:6072f41a-4892-4157-a367-65da7b81369c|x 
@@ -60,3 +57,7 @@ Actualizado: 04/12/2026 15:20 (hora AR) · ACTIVO
 - 2026-12-04T18:00 recibido entrevistas:job00384|tiktok 
 - 2026-12-04T18:00 programado entrevistas:job00384|x 
 - 2026-12-04T18:20 enviado entrevistas:job00384|x 
+- 2026-12-04T18:40 entrevista_aprobada entrevistas:job00385 
+- 2026-12-04T18:40 recibido entrevistas:job00385|x 
+- 2026-12-04T18:40 recibido entrevistas:job00385|tiktok 
+- 2026-12-04T18:40 programado entrevistas:job00385|x 

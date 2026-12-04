@@ -1291,6 +1291,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00384.mp4",
    "youtube_url": "https://youtu.be/xOUVqq9bSg0"
   },
+  "entrevistas:job00385": {
+   "descripcion": "El intendente de Chivilcoy, Guillermo Britos, denunció que la licitación de la Ruta 5 no contempla obras de autovía pero sumará peajes. Aseguró que el contrato solo prevé tareas básicas de mantenimiento.",
+   "duracion_seg": null,
+   "entrevistado": "Guillermo Britos",
+   "generado": "2026-12-04T18:40:15.000Z",
+   "id": "entrevistas:job00385",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Guillermo Britos criticó la concesión de Ruta 5",
+   "urgente": false,
+   "video_bytes": 30709832,
+   "video_mb": 29.3,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00385.mp4",
+   "youtube_url": "https://youtu.be/cJ2cuGit7Vw"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -10419,6 +10440,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00384.mp4",
    "viral": false
   },
+  "entrevistas:job00385|tiktok": {
+   "actualizado": "2026-12-04T18:40:15.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00385|tiktok",
+   "creado": "2026-12-04T18:40:15.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-04T18:40:15.000Z",
+   "id": "entrevistas:job00385",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Guillermo Britos criticó la concesión de Ruta 5\n\nEl intendente de Chivilcoy, Guillermo Britos, denunció que la licitación de la Ruta 5 no contempla obras de autovía pero sumará peajes. Aseguró que el contrato solo prevé tareas básicas de mantenimiento.\n\nhttps://youtu.be/cJ2cuGit7Vw\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Guillermo Britos criticó la concesión de Ruta 5",
+   "urgente": false,
+   "vence": "2026-12-06T18:40:15.000Z",
+   "video_bytes": 30709832,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00385.mp4",
+   "viral": false
+  },
+  "entrevistas:job00385|x": {
+   "actualizado": "2026-12-04T18:40:16.000Z",
+   "buffer_id": "6b1309108375ebce2d7178ad",
+   "clave": "entrevistas:job00385|x",
+   "creado": "2026-12-04T18:40:15.000Z",
+   "dueAt": "2026-12-04T18:42:23.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-04T18:40:15.000Z",
+   "id": "entrevistas:job00385",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:britos-concesion-critico-guillermo-ruta",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Guillermo Britos criticó la concesión de Ruta 5\n\nEl intendente de Chivilcoy, Guillermo Britos, denunció que la licitación de la Ruta 5 no contempla obras de autovía pero sumará peajes. Aseguró que el contrato solo prevé tareas básicas de mantenimiento.\n\nhttps://youtu.be/cJ2cuGit7Vw",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Guillermo Britos criticó la concesión de Ruta 5",
+   "urgente": false,
+   "vence": "2026-12-04T20:40:15.000Z",
+   "video_bytes": 30709832,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00385.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -17584,34 +17661,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b095e111fd46e62e73627bb",
-   "clave": "web:be6e81ab-17b2-4338-80bd-01f750a85d0f|x",
-   "cuando": "2026-11-27T10:40:17.000Z",
-   "dueAt": "2026-11-27T11:54:56.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b095e11776ce212760afb39",
-   "clave": "web:acddc0ea-365f-4fd8-a6ff-85ede5935e71|x",
-   "cuando": "2026-11-27T10:40:17.000Z",
-   "dueAt": "2026-11-27T12:09:02.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b0962c6049983dcfbb0a961",
-   "clave": "web:45099b95-c331-4cfc-8065-4d8d9dd70046|x",
-   "cuando": "2026-11-27T11:00:22.000Z",
-   "dueAt": "2026-11-27T12:24:52.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b09676fe94385a8fd9bc3a4",
-   "clave": "web:de88d412-54b4-470f-b2e9-11fac9bfc287|x",
-   "cuando": "2026-11-27T11:20:15.000Z",
-   "dueAt": "2026-11-27T12:39:03.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "bot:video_matias-zucchi_mwywfyb710ld_01.mp4|x",
    "cuando": "2026-11-27T11:40:20.000Z",
    "estado": "descartado",
@@ -21737,6 +21786,34 @@
    "cuando": "2026-12-04T18:20:15.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2128914504188612825"
+  },
+  {
+   "clave": "entrevistas:job00385",
+   "cuando": "2026-12-04T18:40:15.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00385|x",
+   "cuando": "2026-12-04T18:40:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00385|tiktok",
+   "cuando": "2026-12-04T18:40:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b1309108375ebce2d7178ad",
+   "clave": "entrevistas:job00385|x",
+   "cuando": "2026-12-04T18:40:16.000Z",
+   "dueAt": "2026-12-04T18:42:23.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21836,7 +21913,6 @@
   "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": "2026-11-30T02:20:12.000Z",
   "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": "2026-11-30T18:40:13.000Z",
   "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4": "2026-12-02T12:00:22.000Z",
-  "entrevistas:job00278": "2026-11-04T18:40:16.000Z",
   "entrevistas:job00279": "2026-11-05T16:40:15.000Z",
   "entrevistas:job00280": "2026-11-05T17:00:20.000Z",
   "entrevistas:job00281": "2026-11-05T17:40:13.000Z",
@@ -21945,6 +22021,7 @@
   "entrevistas:job00381": "2026-12-03T19:20:14.000Z",
   "entrevistas:job00383": "2026-12-04T17:00:21.000Z",
   "entrevistas:job00384": "2026-12-04T18:00:20.000Z",
+  "entrevistas:job00385": "2026-12-04T18:40:15.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
