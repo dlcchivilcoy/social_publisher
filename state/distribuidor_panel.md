@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 04/12/2026 06:20 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 06:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 04/12/2026 06:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 1 | 3 | 10 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 4 | 9 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,14 +20,14 @@ Actualizado: 04/12/2026 06:20 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 35.5 · likes 0
 - X · Reels del bot: 16 con métricas · mediana vistas/impresiones 52.5 · likes 0
 - X · Reels policiales: 6 con métricas · mediana vistas/impresiones 47 · likes 0
-- X · Notas web: 89 con métricas · mediana vistas/impresiones 24 · likes 0
+- X · Notas web: 88 con métricas · mediana vistas/impresiones 24 · likes 0
 - TikTok · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 136 · likes 1
 - TikTok · Reels del bot: 18 con métricas · mediana vistas/impresiones 150 · likes 3
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (10 esperando)
+## Cola propia (9 esperando)
 - X · Notas web · Chivilcoy: Argentino se consagró campeón de la Copa de Oro en Cadetes tras vence — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Thiago Paolín: "Si me tocaba hacer cero y defender, o meter 50, lo que sea, iba  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: El TACH define a sus campeones del Clausura “Agustín Latanci” este do — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -37,13 +37,11 @@ Actualizado: 04/12/2026 06:20 (hora AR) · ACTIVO
 - X · Notas web · Chivilcoy: Joaquín Gardella despide el año con un nuevo concierto de cámara: hab — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: “Si los espacios con poder pretenden quedarse con todo y no llamar a  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: “El festejo se llevó adelante sin inconvenientes, destacándose el tra — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Silvina Vaccarezza: el debate por el presupuesto, la ley de ludopatía, ordenamie — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-04T02:40 recibido policiales:https://www.chacabuquero.com.ar/2026/12/tres-alla 
 - 2026-12-04T02:40 enviado policiales:https://noticiasgilenses.com.ar/tragedia-un-vecin 
 - 2026-12-04T09:00 recibido policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el- 
 - 2026-12-04T09:00 vencido policiales:https://www.bragadoinforma.com.ar/nota/31278/se-i espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -68,3 +66,4 @@ Actualizado: 04/12/2026 06:20 (hora AR) · ACTIVO
 - 2026-12-04T09:08 programado web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x 
 - 2026-12-04T09:20 enviado web:031f4053-2d33-468b-b69d-2a24c61a6478|x 
 - 2026-12-04T09:20 programado web:fa35a155-46da-4d7d-addc-e13920928906|x 
+- 2026-12-04T09:40 programado web:579724ee-989e-48dc-8ed6-a275a1037237|x 
