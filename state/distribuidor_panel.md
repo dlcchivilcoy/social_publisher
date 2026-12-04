@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 04/12/2026 07:00 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 07:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 04/12/2026 07:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 1 | 4 | 2 | 0 | 0 | 7 |
+| Notas web | X | 15 | 2 | 4 | 2 | 0 | 0 | 7 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 20 enviadas + 1 programadas de 100 por día
+- X: conectado · Buffer: 17 enviadas + 1 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -35,9 +35,6 @@ Actualizado: 04/12/2026 07:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-04T09:07 recibido web:d94a4a39-4f31-49c6-bde6-f77839cb3d1f|x 
-- 2026-12-04T09:07 recibido web:727e6776-f95c-4ca6-9bc9-7a49983b5c25|x 
-- 2026-12-04T09:07 recibido web:ae2cc361-ac91-4047-8296-141462a46c0a|x 
 - 2026-12-04T09:07 recibido web:f0059e1c-a96f-45e8-925b-77465c0d6ebf|x 
 - 2026-12-04T09:07 recibido web:fa35a155-46da-4d7d-addc-e13920928906|x 
 - 2026-12-04T09:07 recibido web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x 
@@ -60,3 +57,6 @@ Actualizado: 04/12/2026 07:00 (hora AR) · ACTIVO
 - 2026-12-04T10:00 depurado web:f0059e1c-a96f-45e8-925b-77465c0d6ebf|x no está en el carrusel del diario de hoy
 - 2026-12-04T10:00 depurado web:579724ee-989e-48dc-8ed6-a275a1037237|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-04T10:00 programado web:ae2cc361-ac91-4047-8296-141462a46c0a|x 
+- 2026-12-04T10:20 recibido web:96d85e09-8f23-403a-86f7-10166fdcbddb|x 
+- 2026-12-04T10:20 enviado web:8d0902cb-44f2-4202-b988-6300f381ff53|x 
+- 2026-12-04T10:20 programado web:96d85e09-8f23-403a-86f7-10166fdcbddb|x 

@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-04T09:20:15.000Z"
+   "visto": "2026-12-04T10:20:25.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 1,
-    "sent": 20
+    "sent": 17
    },
    "pausado": false,
-   "visto": "2026-12-04T09:20:15.000Z"
+   "visto": "2026-12-04T10:20:25.000Z"
   }
  },
  "contenidos": {
@@ -4574,6 +4574,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/coyuntura-nacional-y-local-ramon-biaus-sanguineti-analizo-el-rumbo-de",
    "volanta": "Coyuntura nacional y local"
+  },
+  "web:96d85e09-8f23-403a-86f7-10166fdcbddb": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Detienen a una mujer acusada de comercializar estupefacientes tras un allanamiento En la tarde de este jueves 3 de diciembre de 2026, efectivos policiales detuvieron a Rocío Andrea Jiménez durante un allanamiento realizado en una vivienda de la ciudad de Chivilcoy, en el marco de una investigación por presunta venta de drogas al menudeo. El operativo estuvo a cargo de personal de la Subdelegación Departamental de Investigaciones del Tráfico de Drogas Ilícitas Chivilcoy —encabezada...",
+   "generado": "2026-12-04T10:06:35.744Z",
+   "id": "web:96d85e09-8f23-403a-86f7-10166fdcbddb",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_63c1b43dbe30496eade5d713e19230a0~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-detienen-a-una-mujer-acusada-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Detienen a una mujer acusada de comercializar estupefacientes tras un allanamiento",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-detienen-a-una-mujer-acusada-de",
+   "volanta": "Chivilcoy · Policiales"
   },
   "web:98b0f753-ec92-48e9-b7b8-d415a4b356db": {
    "categoria": "",
@@ -15030,19 +15049,20 @@
    "viral": false
   },
   "web:8d0902cb-44f2-4202-b988-6300f381ff53|x": {
-   "actualizado": "2026-12-04T09:08:21.000Z",
+   "actualizado": "2026-12-04T10:20:25.000Z",
    "buffer_id": "6b1283064176f049f219af8d",
    "clave": "web:8d0902cb-44f2-4202-b988-6300f381ff53|x",
    "creado": "2026-12-04T09:07:13.000Z",
    "dueAt": "2026-12-04T09:26:40.000Z",
+   "enviado": "2026-12-04T09:26:45.948Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-04T09:01:36.305Z",
    "id": "web:8d0902cb-44f2-4202-b988-6300f381ff53",
    "ig_hora": "2026-12-04T09:26:59.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128783054353191136",
    "nota_url": "https://www.diariolacampaña.com.ar/n/colision-e-incendio-chivilcoy-jornada-accidentada-en-las-rutas-5-y-30",
    "noticia": "nota:colision-e-incendio-chivilcoy-jornada-accidentada-en-las-rutas-5-y-30",
    "origen": "web",
@@ -15289,6 +15309,34 @@
    "titulo": "Ramón Biaus Sanguineti analizó el rumbo de la macroeconomía, la conducta de los consumidores, la situación del comercio y la salud privada en Chivilcoy",
    "urgente": false,
    "vence": "2026-12-02T13:04:00.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:96d85e09-8f23-403a-86f7-10166fdcbddb|x": {
+   "actualizado": "2026-12-04T10:20:25.000Z",
+   "buffer_id": "6b1293ea12ffb28ae13a1c94",
+   "clave": "web:96d85e09-8f23-403a-86f7-10166fdcbddb|x",
+   "creado": "2026-12-04T10:20:15.000Z",
+   "dueAt": "2026-12-04T11:26:42.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-04T10:06:35.744Z",
+   "id": "web:96d85e09-8f23-403a-86f7-10166fdcbddb",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-detienen-a-una-mujer-acusada-de",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-detienen-a-una-mujer-acusada-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Detienen a una mujer acusada de comercializar estupefacientes tras un allanamiento\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-detienen-a-una-mujer-acusada-de",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Detienen a una mujer acusada de comercializar estupefacientes tras un allanamiento",
+   "urgente": false,
+   "vence": "2026-12-04T14:06:35.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -17872,30 +17920,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:7c6388e1-93d2-4dbd-bdda-d196e57cc139|x",
-   "cuando": "2026-11-27T09:05:00.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:708b3dc3-89c1-4021-87b6-cceb80ad74dc|x",
-   "cuando": "2026-11-27T09:05:02.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:91c0aa8b-9aaf-43ba-b968-8de8f756b954|x",
-   "cuando": "2026-11-27T09:05:09.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:d8227d2d-fc78-4fa7-8572-e2873ba15670|x",
    "cuando": "2026-11-27T09:05:12.000Z",
@@ -22033,6 +22057,27 @@
    "cuando": "2026-12-04T10:00:25.000Z",
    "dueAt": "2026-12-04T11:11:24.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:96d85e09-8f23-403a-86f7-10166fdcbddb|x",
+   "cuando": "2026-12-04T10:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:8d0902cb-44f2-4202-b988-6300f381ff53|x",
+   "cuando": "2026-12-04T10:20:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128783054353191136"
+  },
+  {
+   "buffer_id": "6b1293ea12ffb28ae13a1c94",
+   "clave": "web:96d85e09-8f23-403a-86f7-10166fdcbddb|x",
+   "cuando": "2026-12-04T10:20:26.000Z",
+   "dueAt": "2026-12-04T11:26:42.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -22070,7 +22115,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-04",
- "ultima_sync": "2026-12-04T09:20:15.000Z",
+ "ultima_sync": "2026-12-04T10:20:25.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
@@ -22487,7 +22532,6 @@
   "web:2ecb73c4-da12-40da-975d-8e154064d700": "2026-11-26T09:06:23.000Z",
   "web:2ed06d62-fca6-443a-8902-833840201be4": "2026-11-07T16:40:12.000Z",
   "web:2f44ced7-23f0-4b6f-888d-c95d56334b15": "2026-11-09T10:20:14.000Z",
-  "web:306a1afa-6396-4897-94c5-e852fbb14fdd": "2026-11-04T10:20:13.000Z",
   "web:307fc9d4-4abc-4362-b593-36783c0bf652": "2026-11-20T09:03:47.000Z",
   "web:31292745-1874-4666-bb1a-583ba97f9032": "2026-11-09T01:00:19.000Z",
   "web:3152e3e1-24a5-4688-ae91-1ed413d97c72": "2026-12-03T09:14:26.000Z",
@@ -22516,7 +22560,6 @@
   "web:3e764d05-c40e-4a27-9a3a-b330f6736f0a": "2026-11-24T12:20:17.000Z",
   "web:3eafe838-318c-4ddb-95e3-9d06fd8cab1c": "2026-11-15T01:20:17.000Z",
   "web:3f8887ff-4fa1-4011-9138-62d2d037d36b": "2026-11-23T09:03:47.000Z",
-  "web:3fae7597-04b8-4378-8e2d-22c4f444cefd": "2026-11-04T10:20:13.000Z",
   "web:40370f15-69bb-4609-9a65-1d78bdc86e28": "2026-12-02T17:20:13.000Z",
   "web:418d89ff-d0d5-4393-a00a-aa5a186423df": "2026-11-24T09:03:24.000Z",
   "web:41ee3e32-bcc0-459d-bd54-85372c380544": "2026-11-17T09:00:20.000Z",
@@ -22637,10 +22680,8 @@
   "web:79b2a1c9-ea02-4daf-9e3e-3dd29dd81958": "2026-11-16T10:03:28.000Z",
   "web:7a38384a-57c1-43f8-a275-9335467a7e1b": "2026-11-16T10:03:28.000Z",
   "web:7a946b68-69fc-44b2-9078-8a533f5cbacf": "2026-11-24T09:03:24.000Z",
-  "web:7aa4bc90-c59a-4efc-a41c-8cc16f9c2f5d": "2026-11-04T10:20:13.000Z",
   "web:7ad38e57-b0ac-4dd8-ac1b-8a575a407967": "2026-11-13T23:40:13.000Z",
   "web:7b4c678e-eea3-4a99-bc8c-725c6dd831f6": "2026-11-23T09:03:47.000Z",
-  "web:7b6e6471-8bc5-4e93-9254-ba362af74bd3": "2026-11-04T10:20:13.000Z",
   "web:7c1c337a-8e66-498e-ba74-eb58c99a2275": "2026-12-01T09:09:13.000Z",
   "web:7c6388e1-93d2-4dbd-bdda-d196e57cc139": "2026-11-27T09:04:17.000Z",
   "web:7d10824b-4783-4a19-b5af-6f7e216929c2": "2026-12-04T09:07:13.000Z",
@@ -22664,7 +22705,6 @@
   "web:868253ea-6fff-430f-9c52-5fc4be2a67dc": "2026-12-02T09:19:27.000Z",
   "web:86ad29b1-82b6-4e00-868b-4e29af5b4496": "2026-11-05T10:02:30.000Z",
   "web:86d44e99-7320-4ee4-bcfb-52ce147d042c": "2026-11-25T19:20:14.000Z",
-  "web:872a2063-6765-4479-9b88-9ec7435019ea": "2026-11-04T10:20:13.000Z",
   "web:87b34ef6-682f-453d-9a41-c5e57e182a44": "2026-11-10T10:02:42.000Z",
   "web:87f82441-faec-422a-8856-fdfb0a63cf9e": "2026-11-09T10:02:37.000Z",
   "web:88924ce4-1995-4f4b-89aa-ccea3f791d0e": "2026-11-06T10:02:35.000Z",
@@ -22687,11 +22727,11 @@
   "web:90eb41ef-51b3-4a4f-bd23-6c5f4ce3b180": "2026-11-26T09:06:23.000Z",
   "web:91c0aa8b-9aaf-43ba-b968-8de8f756b954": "2026-11-27T09:04:17.000Z",
   "web:93018c2f-e4af-4ca4-8846-c489c90f0853": "2026-11-18T10:02:51.000Z",
-  "web:938b6ba4-fafa-439f-9eaa-7e8d85ab3288": "2026-11-04T10:20:13.000Z",
   "web:93908f78-67cb-4a45-a902-712d32f96cb3": "2026-11-05T10:02:30.000Z",
   "web:95a435dd-1b55-4e07-8169-5d47a9388837": "2026-11-24T23:40:13.000Z",
   "web:969326c4-49d1-4610-b2d3-40abe436dfc7": "2026-11-05T10:02:30.000Z",
   "web:96abf834-8713-4342-84e2-e2457f8b7222": "2026-12-02T09:19:27.000Z",
+  "web:96d85e09-8f23-403a-86f7-10166fdcbddb": "2026-12-04T10:20:15.000Z",
   "web:96d8a1d2-9950-4aad-8e5a-ac9eec980838": "2026-11-05T10:02:30.000Z",
   "web:97069d4b-6dd1-45f5-83f8-f19d0e9df3ba": "2026-11-23T09:03:47.000Z",
   "web:975edcef-ec1f-4523-a752-70f08fd5d109": "2026-11-04T14:00:20.000Z",
@@ -22762,8 +22802,6 @@
   "web:b925d902-abaf-4747-b015-c7ca603f167c": "2026-11-06T10:02:35.000Z",
   "web:b9614f68-7894-4d54-ab85-71bd96e07340": "2026-11-04T14:20:13.000Z",
   "web:b9f3dac0-ca2f-4bc7-8add-d4d25cc04d4e": "2026-11-26T23:40:15.000Z",
-  "web:ba6d8630-806d-4312-84ba-717760fde847": "2026-11-04T10:20:13.000Z",
-  "web:ba81d4a4-8ed1-485b-8321-eafc7a8a7a9a": "2026-11-04T10:20:13.000Z",
   "web:ba8e819e-fc43-4315-8b96-fd90deb06634": "2026-11-23T09:03:47.000Z",
   "web:baaf099e-c142-4489-acde-1d17b8a7b862": "2026-11-04T21:20:13.000Z",
   "web:baed3e4a-9c01-444d-9517-955f540623a8": "2026-11-05T10:02:30.000Z",
@@ -22851,10 +22889,8 @@
   "web:e5050785-ce1d-47e8-992a-27a70bf846fb": "2026-12-02T12:00:22.000Z",
   "web:e5265ed2-c719-4005-9f45-041765495e36": "2026-11-12T13:40:16.000Z",
   "web:e570a0c3-9d95-48dd-984f-3bf24b18af2c": "2026-11-10T10:02:42.000Z",
-  "web:e5d82418-e9e9-4497-b66c-6688ca5684d6": "2026-11-04T10:20:13.000Z",
   "web:e63d61be-6a29-4641-b312-cb9d4403963a": "2026-11-30T09:07:10.000Z",
   "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6": "2026-11-30T09:07:10.000Z",
-  "web:e734229c-79c5-449c-91b5-fec63de9a1ad": "2026-11-04T10:20:13.000Z",
   "web:e7db619d-9df6-4b45-871f-f8453608c66f": "2026-11-17T10:03:18.000Z",
   "web:e8070380-cce0-41f4-8a78-b0a02378bc68": "2026-11-08T17:20:17.000Z",
   "web:e945c1a3-3c6c-49cc-8cd6-fe9f29b8360a": "2026-11-27T15:40:14.000Z",
@@ -22899,7 +22935,6 @@
   "web:f9d89116-1d9c-4c4a-85f0-c8b4fa1baeb2": "2026-11-26T12:20:13.000Z",
   "web:fa35a155-46da-4d7d-addc-e13920928906": "2026-12-04T09:07:13.000Z",
   "web:fad92e16-ef85-4bcc-b7ff-84f088f97a85": "2026-11-18T10:02:51.000Z",
-  "web:fb96dc84-1dc8-4250-b39f-2faf6ee3d297": "2026-11-04T10:20:13.000Z",
   "web:fbf18cb2-fdbc-428f-aba5-f02fe7e0ddb8": "2026-11-19T22:00:18.000Z",
   "web:fc10ebd0-7cda-42f2-88f4-259827e863aa": "2026-11-13T10:02:41.000Z",
   "web:fc88e805-cd8e-4eaf-afdb-62cab8e762ea": "2026-11-04T15:00:21.000Z",
