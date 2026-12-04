@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-04T12:40:14.000Z"
+   "visto": "2026-12-04T13:40:14.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 1,
+    "scheduled": 0,
     "sent": 13
    },
    "pausado": false,
-   "visto": "2026-12-04T12:40:14.000Z"
+   "visto": "2026-12-04T13:40:14.000Z"
   }
  },
  "contenidos": {
@@ -14254,19 +14254,20 @@
    "viral": false
   },
   "web:7d10824b-4783-4a19-b5af-6f7e216929c2|x": {
-   "actualizado": "2026-12-04T11:20:17.000Z",
+   "actualizado": "2026-12-04T13:40:14.000Z",
    "buffer_id": "6b12a1f11aff23c60e683733",
    "clave": "web:7d10824b-4783-4a19-b5af-6f7e216929c2|x",
    "creado": "2026-12-04T09:07:13.000Z",
    "dueAt": "2026-12-04T12:41:12.000Z",
+   "enviado": "2026-12-04T12:41:16.191Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-04T09:03:11.024Z",
    "id": "web:7d10824b-4783-4a19-b5af-6f7e216929c2",
    "ig_hora": "2026-12-04T12:41:59.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128832002417684616",
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-argentino-se-consagro-campeon-de-la-copa-de-oro-en",
    "noticia": "nota:basquet-chivilcoy-argentino-se-consagro-campeon-de-la-copa-de-oro-en",
    "origen": "web",
@@ -17411,13 +17412,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b0947de658222306cfaf0e8",
-   "clave": "web:708b3dc3-89c1-4021-87b6-cceb80ad74dc|x",
-   "cuando": "2026-11-27T09:05:34.000Z",
-   "dueAt": "2026-11-27T10:24:54.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b094b4fe94385a8fd8f3828",
    "clave": "web:7c6388e1-93d2-4dbd-bdda-d196e57cc139|x",
@@ -21560,6 +21554,12 @@
    "cuando": "2026-12-04T12:40:14.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2128824515794751506"
+  },
+  {
+   "clave": "web:7d10824b-4783-4a19-b5af-6f7e216929c2|x",
+   "cuando": "2026-12-04T13:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128832002417684616"
   }
  ],
  "tandas": {
@@ -21597,7 +21597,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-04",
- "ultima_sync": "2026-12-04T12:40:14.000Z",
+ "ultima_sync": "2026-12-04T13:40:14.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
