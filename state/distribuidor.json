@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-04T10:20:25.000Z"
+   "visto": "2026-12-04T11:40:13.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 1,
-    "sent": 17
+    "scheduled": 0,
+    "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-04T10:20:25.000Z"
+   "visto": "2026-12-04T11:40:13.000Z"
   }
  },
  "contenidos": {
@@ -15544,19 +15544,20 @@
    "viral": false
   },
   "web:ae2cc361-ac91-4047-8296-141462a46c0a|x": {
-   "actualizado": "2026-12-04T10:00:23.000Z",
+   "actualizado": "2026-12-04T11:40:13.000Z",
    "buffer_id": "6b128f3866112b086f9c6dd1",
    "clave": "web:ae2cc361-ac91-4047-8296-141462a46c0a|x",
    "creado": "2026-12-04T09:07:13.000Z",
    "dueAt": "2026-12-04T11:11:24.000Z",
+   "enviado": "2026-12-04T11:11:31.051Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-04T09:02:44.464Z",
    "id": "web:ae2cc361-ac91-4047-8296-141462a46c0a",
    "ig_hora": "2026-12-04T11:11:59.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128809415813874051",
    "nota_url": "https://www.diariolacampaña.com.ar/n/san-sebastian-celebra-117-anos-chivilcoy-invitan-a-recorrer-las",
    "noticia": "nota:san-sebastian-celebra-117-anos-chivilcoy-invitan-a-recorrer-las",
    "origen": "web",
@@ -15766,19 +15767,20 @@
    "viral": false
   },
   "web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x": {
-   "actualizado": "2026-12-04T09:08:21.000Z",
+   "actualizado": "2026-12-04T11:40:13.000Z",
    "buffer_id": "6b128307e76b3bcd56ca7dad",
    "clave": "web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x",
    "creado": "2026-12-04T09:07:13.000Z",
    "dueAt": "2026-12-04T10:26:27.000Z",
+   "enviado": "2026-12-04T10:26:31.259Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-04T09:02:18.856Z",
    "id": "web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab",
    "ig_hora": "2026-12-04T10:26:59.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128798091255988393",
    "nota_url": "https://www.diariolacampaña.com.ar/n/inclusion-y-memoria-dino-bercellini-detallo-el-trabajo-del-programa",
    "noticia": "nota:inclusion-y-memoria-dino-bercellini-detallo-el-trabajo-del-programa",
    "origen": "web",
@@ -17513,19 +17515,20 @@
    "viral": false
   },
   "web:fa35a155-46da-4d7d-addc-e13920928906|x": {
-   "actualizado": "2026-12-04T09:20:16.000Z",
+   "actualizado": "2026-12-04T11:40:13.000Z",
    "buffer_id": "6b1285d0881f644bb5cdef08",
    "clave": "web:fa35a155-46da-4d7d-addc-e13920928906|x",
    "creado": "2026-12-04T09:07:13.000Z",
    "dueAt": "2026-12-04T10:41:49.000Z",
+   "enviado": "2026-12-04T10:42:01.567Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-04T09:02:22.980Z",
    "id": "web:fa35a155-46da-4d7d-addc-e13920928906",
    "ig_hora": "2026-12-04T10:41:59.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2128801993955103032",
    "nota_url": "https://www.diariolacampaña.com.ar/n/entidades-beneficiadas-banco-credicoop-filial-chivilcoy-entrego-su",
    "noticia": "nota:entidades-beneficiadas-banco-credicoop-filial-chivilcoy-entrego-su",
    "origen": "web",
@@ -17635,28 +17638,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:c25e06c6-b03a-4b49-9eb0-c0ab16fd8fa8|x",
-   "cuando": "2026-11-27T09:05:31.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b0947dc776ce2127600ffac",
-   "clave": "web:dd73165f-97fa-44c4-a931-0cc77c9c80f5|x",
-   "cuando": "2026-11-27T09:05:34.000Z",
-   "dueAt": "2026-11-27T09:24:57.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b0947dd776ce21276010385",
-   "clave": "web:ca6740a0-8b3c-4402-895d-3e4a1450e101|x",
-   "cuando": "2026-11-27T09:05:34.000Z",
-   "dueAt": "2026-11-27T09:39:25.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b0947dd776ce21276010476",
    "clave": "web:d8227d2d-fc78-4fa7-8572-e2873ba15670|x",
@@ -21789,6 +21770,24 @@
    "cuando": "2026-12-04T11:20:17.000Z",
    "dueAt": "2026-12-04T12:41:12.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:ae2cc361-ac91-4047-8296-141462a46c0a|x",
+   "cuando": "2026-12-04T11:40:13.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128809415813874051"
+  },
+  {
+   "clave": "web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x",
+   "cuando": "2026-12-04T11:40:13.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128798091255988393"
+  },
+  {
+   "clave": "web:fa35a155-46da-4d7d-addc-e13920928906|x",
+   "cuando": "2026-12-04T11:40:13.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2128801993955103032"
   }
  ],
  "tandas": {
@@ -21826,7 +21825,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-04",
- "ultima_sync": "2026-12-04T10:20:25.000Z",
+ "ultima_sync": "2026-12-04T11:40:13.000Z",
  "version": 1,
  "vistos": {
   "baja:chivilcoy-deportes-chivilcoy-racing-supero-a-quilmes-en-un-cierre-muy": "2026-11-07T09:00:16.000Z",
