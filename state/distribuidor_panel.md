@@ -1,10 +1,10 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 04/12/2026 14:00 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 14:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -34,7 +34,6 @@ Actualizado: 04/12/2026 14:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-04T10:00 depurado web:2af0724f-13b2-43a2-8180-7c20c131e37e|x no está en el carrusel del diario de hoy
 - 2026-12-04T10:00 depurado web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376|x no está en el carrusel del diario de hoy
 - 2026-12-04T10:00 depurado web:727e6776-f95c-4ca6-9bc9-7a49983b5c25|x no está en el carrusel del diario de hoy
 - 2026-12-04T10:00 depurado web:d94a4a39-4f31-49c6-bde6-f77839cb3d1f|x no está en el carrusel del diario de hoy
@@ -59,3 +58,4 @@ Actualizado: 04/12/2026 14:00 (hora AR) · ACTIVO
 - 2026-12-04T17:00 recibido entrevistas:job00383|x 
 - 2026-12-04T17:00 recibido entrevistas:job00383|tiktok 
 - 2026-12-04T17:00 programado entrevistas:job00383|x 
+- 2026-12-04T17:20 enviado entrevistas:job00383|x 
