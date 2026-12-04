@@ -1249,6 +1249,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00381.mp4",
    "youtube_url": "https://youtu.be/wCINJwzY1rc"
   },
+  "entrevistas:job00383": {
+   "descripcion": "Mariana Cortes, de la Capilla Virgen de Luján en Chivilcoy, invita a frenar la vorágine de fin de año. Destacó la importancia de buscar un momento para conectar con un sentido más profundo, más allá de lo comercial.",
+   "duracion_seg": null,
+   "entrevistado": "Mariana Cortes",
+   "generado": "2026-12-04T17:00:21.000Z",
+   "id": "entrevistas:job00383",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Mariana Cortes: Bajar un cambio y vivir las fiestas",
+   "urgente": false,
+   "video_bytes": 29423493,
+   "video_mb": 28.1,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00383.mp4",
+   "youtube_url": "https://youtu.be/6RQQZ_kwhNU"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -10300,6 +10321,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00381.mp4",
    "viral": false
   },
+  "entrevistas:job00383|tiktok": {
+   "actualizado": "2026-12-04T17:00:21.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00383|tiktok",
+   "creado": "2026-12-04T17:00:21.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-04T17:00:21.000Z",
+   "id": "entrevistas:job00383",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Mariana Cortes: Bajar un cambio y vivir las fiestas\n\nMariana Cortes, de la Capilla Virgen de Luján en Chivilcoy, invita a frenar la vorágine de fin de año. Destacó la importancia de buscar un momento para conectar con un sentido más profundo, más allá de lo comercial.\n\nhttps://youtu.be/6RQQZ_kwhNU\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Mariana Cortes: Bajar un cambio y vivir las fiestas",
+   "urgente": false,
+   "vence": "2026-12-06T17:00:21.000Z",
+   "video_bytes": 29423493,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00383.mp4",
+   "viral": false
+  },
+  "entrevistas:job00383|x": {
+   "actualizado": "2026-12-04T17:00:30.000Z",
+   "buffer_id": "6b12f1b3485b034801b1005f",
+   "clave": "entrevistas:job00383|x",
+   "creado": "2026-12-04T17:00:21.000Z",
+   "dueAt": "2026-12-04T17:02:02.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-04T17:00:21.000Z",
+   "id": "entrevistas:job00383",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:bajar-cambio-cortes-fiestas-mariana-vivir",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Mariana Cortes: Bajar un cambio y vivir las fiestas\n\nMariana Cortes, de la Capilla Virgen de Luján en Chivilcoy, invita a frenar la vorágine de fin de año.\n\nhttps://youtu.be/6RQQZ_kwhNU",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Mariana Cortes: Bajar un cambio y vivir las fiestas",
+   "urgente": false,
+   "vence": "2026-12-04T19:00:21.000Z",
+   "video_bytes": 29423493,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00383.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -17465,32 +17542,6 @@
  },
  "registro": [
   {
-   "clave": "web:dd73165f-97fa-44c4-a931-0cc77c9c80f5|x",
-   "cuando": "2026-11-27T09:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126245911105876017"
-  },
-  {
-   "buffer_id": "6b094ffe658222306cfe9f5b",
-   "clave": "web:07d8b695-b237-4c82-8347-6e7a62f222ca|x",
-   "cuando": "2026-11-27T09:40:14.000Z",
-   "dueAt": "2026-11-27T10:54:38.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b094ffe062ed764a8018a8e",
-   "clave": "web:3e30bac7-6cae-49f8-9258-347ccbb5faf6|x",
-   "cuando": "2026-11-27T09:40:14.000Z",
-   "dueAt": "2026-11-27T11:09:33.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:91c0aa8b-9aaf-43ba-b968-8de8f756b954|x",
-   "cuando": "2026-11-27T10:00:22.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
-  {
    "clave": "web:c25e06c6-b03a-4b49-9eb0-c0ab16fd8fa8|x",
    "cuando": "2026-11-27T10:00:22.000Z",
    "evento": "depurado",
@@ -21613,6 +21664,34 @@
    "cuando": "2026-12-04T15:20:27.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "entrevistas:job00383",
+   "cuando": "2026-12-04T17:00:21.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00383|x",
+   "cuando": "2026-12-04T17:00:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00383|tiktok",
+   "cuando": "2026-12-04T17:00:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b12f1b3485b034801b1005f",
+   "clave": "entrevistas:job00383|x",
+   "cuando": "2026-12-04T17:00:35.000Z",
+   "dueAt": "2026-12-04T17:02:02.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21712,7 +21791,6 @@
   "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": "2026-11-30T02:20:12.000Z",
   "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": "2026-11-30T18:40:13.000Z",
   "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4": "2026-12-02T12:00:22.000Z",
-  "entrevistas:job00275": "2026-11-04T17:00:23.000Z",
   "entrevistas:job00276": "2026-11-04T17:20:18.000Z",
   "entrevistas:job00277": "2026-11-04T18:20:14.000Z",
   "entrevistas:job00278": "2026-11-04T18:40:16.000Z",
@@ -21822,6 +21900,7 @@
   "entrevistas:job00379": "2026-12-03T17:40:15.000Z",
   "entrevistas:job00380": "2026-12-03T18:20:19.000Z",
   "entrevistas:job00381": "2026-12-03T19:20:14.000Z",
+  "entrevistas:job00383": "2026-12-04T17:00:21.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",

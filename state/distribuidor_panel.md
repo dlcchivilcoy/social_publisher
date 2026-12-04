@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 04/12/2026 13:40 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 14:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,16 +27,13 @@ Actualizado: 04/12/2026 13:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Recortes de entrevistas · Mariana Cortes: Bajar un cambio y vivir las fiestas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-04T09:08 programado web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x 
-- 2026-12-04T09:20 enviado web:031f4053-2d33-468b-b69d-2a24c61a6478|x 
-- 2026-12-04T09:20 programado web:fa35a155-46da-4d7d-addc-e13920928906|x 
-- 2026-12-04T09:40 programado web:579724ee-989e-48dc-8ed6-a275a1037237|x 
 - 2026-12-04T10:00 depurado web:2af0724f-13b2-43a2-8180-7c20c131e37e|x no está en el carrusel del diario de hoy
 - 2026-12-04T10:00 depurado web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376|x no está en el carrusel del diario de hoy
 - 2026-12-04T10:00 depurado web:727e6776-f95c-4ca6-9bc9-7a49983b5c25|x no está en el carrusel del diario de hoy
@@ -58,3 +55,7 @@ Actualizado: 04/12/2026 13:40 (hora AR) · ACTIVO
 - 2026-12-04T13:40 enviado web:7d10824b-4783-4a19-b5af-6f7e216929c2|x 
 - 2026-12-04T15:20 recibido web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9|x 
 - 2026-12-04T15:20 depurado web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-04T17:00 entrevista_aprobada entrevistas:job00383 
+- 2026-12-04T17:00 recibido entrevistas:job00383|x 
+- 2026-12-04T17:00 recibido entrevistas:job00383|tiktok 
+- 2026-12-04T17:00 programado entrevistas:job00383|x 
