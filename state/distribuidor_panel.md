@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 04/12/2026 06:08 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 06:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,12 +9,12 @@ Actualizado: 04/12/2026 06:08 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 0 | 3 | 11 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 3 | 10 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 20 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 5 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 20 enviadas + 1 programadas de 100 por día
+- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 35.5 · likes 0
@@ -27,7 +27,7 @@ Actualizado: 04/12/2026 06:08 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (11 esperando)
+## Cola propia (10 esperando)
 - X · Notas web · Chivilcoy: Argentino se consagró campeón de la Copa de Oro en Cadetes tras vence — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Thiago Paolín: "Si me tocaba hacer cero y defender, o meter 50, lo que sea, iba  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: El TACH define a sus campeones del Clausura “Agustín Latanci” este do — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -35,7 +35,6 @@ Actualizado: 04/12/2026 06:08 (hora AR) · ACTIVO
 - X · Notas web · Chivilcoy: Cataldi: “Sudamérica me está quedando corto porque hay muy pocos torn — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Invitan a recorrer las localidades de campaña “con un trabajo sosteni — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Joaquín Gardella despide el año con un nuevo concierto de cámara: hab — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Banco Credicoop filial Chivilcoy entregó su premio institucional y acompañó a en — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: “Si los espacios con poder pretenden quedarse con todo y no llamar a  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: “El festejo se llevó adelante sin inconvenientes, destacándose el tra — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Silvina Vaccarezza: el debate por el presupuesto, la ley de ludopatía, ordenamie — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -44,8 +43,6 @@ Actualizado: 04/12/2026 06:08 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-04T02:20 recibido policiales:https://www.bragadoinforma.com.ar/nota/31278/se-i 
-- 2026-12-04T02:20 programado policiales:https://noticiasgilenses.com.ar/tragedia-un-vecin 
 - 2026-12-04T02:40 recibido policiales:https://www.chacabuquero.com.ar/2026/12/tres-alla 
 - 2026-12-04T02:40 enviado policiales:https://noticiasgilenses.com.ar/tragedia-un-vecin 
 - 2026-12-04T09:00 recibido policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el- 
@@ -69,3 +66,5 @@ Actualizado: 04/12/2026 06:08 (hora AR) · ACTIVO
 - 2026-12-04T09:08 programado web:031f4053-2d33-468b-b69d-2a24c61a6478|x 
 - 2026-12-04T09:08 programado web:8d0902cb-44f2-4202-b988-6300f381ff53|x 
 - 2026-12-04T09:08 programado web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x 
+- 2026-12-04T09:20 enviado web:031f4053-2d33-468b-b69d-2a24c61a6478|x 
+- 2026-12-04T09:20 programado web:fa35a155-46da-4d7d-addc-e13920928906|x 
