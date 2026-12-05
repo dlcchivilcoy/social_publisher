@@ -2107,6 +2107,32 @@
    "volanta": "Rescate en Junín",
    "youtube_url": "https://youtube.com/shorts/fCM6zXEdHq4"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": {
+   "categoria": "incendio",
+   "descripcion": "El personal del cuartel central debió movilizarse este mediodía tras registrarse un foco ígneo en un sector de la ciudad.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-05T02:03:18.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-bomberos-debieron-acudir-por-un-incendio-registrado-70ea80",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 5,
+   "radio_ok": true,
+   "texto_tiktok": "Un llamado de emergencia alertó sobre la presencia de fuego en un sector urbano de la ciudad.\n\nLos bomberos voluntarios se movilizaron de inmediato con una dotación hacia el lugar indicado.\n\nEl episodio causó preocupación entre los vecinos de la zona durante el desarrollo de las tareas.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Incendio #BomberosVoluntarios #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Salida de bomberos por un incendio en Chacabuco",
+   "urgente": false,
+   "video_bytes": 107481,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-05_0134_02_chacabuco_salida-de-bomberos-por-un-ince.mp4",
+   "volanta": "Incendio en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/TbBiF8X7ROI"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la-alerta-meteorologica-es-por.html": {
    "categoria": "alerta_meteorologica",
    "descripcion": "El Servicio Meteorológico Nacional emitió un alerta por la llegada de vientos intensos que afectarán a la ciudad y sus alrededores. Se recomienda precaución.",
@@ -2366,6 +2392,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-01_0133_02_chacabuco_dos-detenidos-tras-una-pelea-c.mp4",
    "volanta": "Siniestro en Junín",
    "youtube_url": "https://youtube.com/shorts/EuRy-kFEq8k"
+  },
+  "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c": {
+   "categoria": "narcotrafico",
+   "descripcion": "Un sospechoso de 19 años que era buscado por la Justicia fue atrapado por personal policial en la esquina de Luis María Drago y J. B. Justo. Incautaron dosis de estupefacientes y un teléfono celular.",
+   "distancia_km": 91.2,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-05T02:16:40.000Z",
+   "id": "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c",
+   "localidad": "Junín",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-cayo-un-joven-de-19-anos-profugo-con-diez-gramos-de-276277",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un joven de 19 años que era buscado por la Justicia fue capturado en las calles Luis María Drago y J.\n\nB.\n\nJusto del barrio Capilla de Loreto.\n\nEl procedimiento estuvo a cargo de agentes provinciales antinarcóticos durante tareas de calle.\n\nEn poder del sospechoso incautaron diez gramos de cocaína fraccionados en siete bolsitas y un aparato telefónico.\n\nEl operativo se originó a partir de una directiva judicial vinculada a un registro previo realizado en agosto.\n\nEl Juzgado de Garantías N.º 1 y la Fiscalía N.º 4 avalaron el procedimiento y dispusieron el traslado del implicado a la dependencia policial bajo la causa caratulada como infracción a la Ley 23.737.\n\n📲 Más noticias de Junín en www.diariolacampaña.com.ar\n\n#Junin #Narcotrafico #Operativo #BuenosAires",
+   "tipo": "video",
+   "titulo": "Cayó un joven de 19 años prófugo con cocaína en el barrio Capilla de Loreto",
+   "urgente": false,
+   "video_bytes": 83367,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-05_0134_03_chacabuco_cay-un-joven-de-19-a-os-pr-fug.mp4",
+   "volanta": "Operativo antidrogas en Junín",
+   "youtube_url": "https://youtube.com/shorts/GGcnpU2UWYU"
   },
   "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171": {
    "categoria": "accidente_vial",
@@ -11084,6 +11136,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-25_0132_09_chacabuco_rescatan-a-un-hombre-de-44-a-o.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html|x": {
+   "actualizado": "2026-12-05T02:20:16.000Z",
+   "buffer_id": "6b1374e0440ea31429525813",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html|x",
+   "creado": "2026-12-05T02:20:13.000Z",
+   "dueAt": "2026-12-05T02:23:51.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-05T02:03:18.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-bomberos-debieron-acudir-por-un-incendio-registrado-70ea80",
+   "noticia": "nota:chacabuco-bomberos-debieron-acudir-por-un-incendio-registrado-70ea80",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 5,
+   "texto": "Salida de bomberos por un incendio en Chacabuco\n\nEl personal del cuartel central debió movilizarse este mediodía tras registrarse un foco ígneo en un sector de la ciudad.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-bomberos-debieron-acudir-por-un-incendio-registrado-70ea80",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Salida de bomberos por un incendio en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-05T04:03:18.000Z",
+   "video_bytes": 107481,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-05_0134_02_chacabuco_salida-de-bomberos-por-un-ince.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la-alerta-meteorologica-es-por.html|x": {
    "actualizado": "2026-12-03T09:00:50.000Z",
    "buffer_id": "",
@@ -11368,6 +11448,34 @@
    "video_bytes": 73187,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-01_0133_02_chacabuco_dos-detenidos-tras-una-pelea-c.mp4",
    "viral": true
+  },
+  "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c|x": {
+   "actualizado": "2026-12-05T02:20:13.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c|x",
+   "creado": "2026-12-05T02:20:13.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-05T02:16:40.000Z",
+   "id": "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-cayo-un-joven-de-19-anos-profugo-con-diez-gramos-de-276277",
+   "noticia": "nota:junin-cayo-un-joven-de-19-anos-profugo-con-diez-gramos-de-276277",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Cayó un joven de 19 años prófugo con cocaína en el barrio Capilla de Loreto\n\nPersonal policial atrapó a un sospechoso buscado por la Justicia. Incautaron dosis de estupefacientes y un teléfono celular.\n\nhttps://www.diariolacampaña.com.ar/n/junin-cayo-un-joven-de-19-anos-profugo-con-diez-gramos-de-276277",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Cayó un joven de 19 años prófugo con cocaína en el barrio Capilla de Loreto",
+   "urgente": false,
+   "vence": "2026-12-05T04:16:40.000Z",
+   "video_bytes": 83367,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-05_0134_03_chacabuco_cay-un-joven-de-19-a-os-pr-fug.mp4",
+   "viral": false
   },
   "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171|x": {
    "actualizado": "2026-11-29T09:00:27.000Z",
@@ -17228,29 +17336,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00361|x",
-   "cuando": "2026-11-27T18:20:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00361|tiktok",
-   "cuando": "2026-11-27T18:20:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b09c9ea77ae85b658506118",
-   "clave": "entrevistas:job00361|x",
-   "cuando": "2026-11-27T18:20:26.000Z",
-   "dueAt": "2026-11-27T18:22:09.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "entrevistas:job00362",
    "cuando": "2026-11-27T19:00:18.000Z",
    "evento": "entrevista_aprobada"
@@ -21385,6 +21470,29 @@
    "cuando": "2026-12-05T00:20:15.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2129003617000517900"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html|x",
+   "cuando": "2026-12-05T02:20:13.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c|x",
+   "cuando": "2026-12-05T02:20:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b1374e0440ea31429525813",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html|x",
+   "cuando": "2026-12-05T02:20:17.000Z",
+   "dueAt": "2026-12-05T02:23:51.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21697,6 +21805,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/rescate-en-un-campo-de-junin.html": "2026-11-25T09:00:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/robo-en-la-madrugada-de-chacabuco.html": "2026-11-13T00:40:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/tragedia-en-una-obra-en-construccion-en.html": "2026-11-22T02:20:21.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la-alerta-meteorologica-es-por.html": "2026-12-03T09:00:22.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": "2026-12-02T09:00:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": "2026-12-03T02:40:19.000Z",
@@ -21719,6 +21828,7 @@
   "policiales:https://www.diariodemocracia.com/policiales/348584-detuvieron-a-un-sospechoso-tras-un-robo-en-la-esqu": "2026-11-27T02:20:16.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un": "2026-11-30T02:20:12.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h": "2026-12-01T02:20:16.000Z",
+  "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171": "2026-11-29T09:00:17.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-11-10-17-0-junin-persecucion-tras-una-fuga-en-la-ruta-188-y-recuperan-una-moto-robada-que-conducia-un-menor": "2026-11-11T23:20:14.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-19-10-15-0-junin-dos-hombres-aprehendidos-tras-esclarecer-un-robo-a-un-comercio": "2026-11-20T09:00:18.000Z",
