@@ -390,6 +390,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_3e62f783edd6e495.mp4",
    "youtube_url": "https://www.youtube.com/shorts/OCOfF9c9QA8"
   },
+  "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4": {
+   "descripcion": "Comienza un partido solidario en las instalaciones del Grilón Arena, donde se enfrentan Salvador Oteiza e Iván Elizalde.\n\nEl encuentro tiene fines benéficos y reúne a ambos protagonistas en el marco de una jornada deportiva y de colaboración en la ciudad.\n\nLa actividad se lleva adelante con la participación de la comunidad que se acercó al predio para acompañar la iniciativa solidaria.",
+   "duracion_seg": 67.4,
+   "generado": "2026-12-05T21:41:21.000Z",
+   "id": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Comienza un partido solidario en el Grilon Arena",
+   "urgente": false,
+   "video_bytes": 15359706,
+   "video_mb": 14.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_51d7acd8a088eb35.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/FFr3gSpAt84"
+  },
   "entrevistas:job00347": {
    "descripcion": "El fotógrafo Rogelio Zilliotti explicó en Chivilcoy por qué elige retratar estaciones de tren abandonadas y edificaciones antiguas en lugar de personas. También recordó la imagen que capturó desde Encuentro por las Artes.",
    "duracion_seg": null,
@@ -2672,6 +2693,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/asamblea-local-num-chivilcoy-contra-la-violencia-machista-memoria",
    "volanta": "Asamblea local NUM"
+  },
+  "web:081542f6-cb5d-429f-83e4-ddf0146efef7": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Comienza un partido solidario en el Grilon Arena CHIVILCOY.– En minutos comienza el partido solidario entre Salvador Oteiza e Ivan Elizalde en el Grilon Arena.",
+   "generado": "2026-12-05T21:40:35.667Z",
+   "id": "web:081542f6-cb5d-429f-83e4-ddf0146efef7",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_ae21e1fe522b405a8241ffac6ac0ef39~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Comienza un partido solidario en el Grilon Arena",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
+   "volanta": "Chivilcoy · Deportes"
   },
   "web:09e9d4fd-267f-4983-a272-05da5d274de9": {
    "categoria": "",
@@ -6743,6 +6783,62 @@
    "vence": "2026-12-05T20:26:26.000Z",
    "video_bytes": 11640477,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_3e62f783edd6e495.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok": {
+   "actualizado": "2026-12-05T22:00:19.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok",
+   "creado": "2026-12-05T22:00:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-05T21:41:21.000Z",
+   "id": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Comienza un partido solidario en el Grilon Arena\n\nComienza un partido solidario en las instalaciones del Grilón Arena, donde se enfrentan Salvador Oteiza e Iván Elizalde. El encuentro tiene fines benéficos y reúne a ambos protagonistas en el marco de una jornada deportiva y de colaboración en la ciudad. La actividad se lleva adelante con la participación de la comunidad que se acercó al predio para acompañar la iniciativa solidaria.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Comienza un partido solidario en el Grilon Arena",
+   "urgente": false,
+   "vence": "2026-12-07T21:41:21.000Z",
+   "video_bytes": 15359706,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_51d7acd8a088eb35.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x": {
+   "actualizado": "2026-12-05T22:00:27.000Z",
+   "buffer_id": "6b14897c1835e1e9e9edbef1",
+   "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x",
+   "creado": "2026-12-05T22:00:19.000Z",
+   "dueAt": "2026-12-05T22:02:59.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-05T21:41:21.000Z",
+   "id": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Comienza un partido solidario en el Grilon Arena\n\nSalvador Oteiza e Iván Elizalde se enfrentan con fines benéficos. La comunidad se acercó al predio para acompañar la jornada deportiva.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Comienza un partido solidario en el Grilon Arena",
+   "urgente": false,
+   "vence": "2026-12-05T23:41:21.000Z",
+   "video_bytes": 15359706,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_51d7acd8a088eb35.mp4",
    "viral": false
   },
   "entrevistas:job00347|tiktok": {
@@ -11274,6 +11370,31 @@
    "titulo": "Chivilcoy: Contra la violencia machista: memoria, arte y reclamo en la Plaza Feminista",
    "urgente": false,
    "vence": "2026-11-27T13:01:40.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:081542f6-cb5d-429f-83e4-ddf0146efef7|x": {
+   "actualizado": "2026-12-05T22:00:19.000Z",
+   "buffer_id": "",
+   "clave": "web:081542f6-cb5d-429f-83e4-ddf0146efef7|x",
+   "creado": "2026-12-05T22:00:19.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-05T21:40:35.667Z",
+   "id": "web:081542f6-cb5d-429f-83e4-ddf0146efef7",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Comienza un partido solidario en el Grilon Arena",
+   "urgente": false,
+   "vence": "2026-12-06T01:40:35.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -16015,30 +16136,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00358|tiktok",
-   "cuando": "2026-11-27T22:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7712979818752625928"
-  },
-  {
-   "clave": "entrevistas:job00359|tiktok",
-   "cuando": "2026-11-27T22:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7712974805573618996"
-  },
-  {
-   "clave": "entrevistas:job00360|tiktok",
-   "cuando": "2026-11-27T22:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7712970028521491720"
-  },
-  {
-   "clave": "entrevistas:job00361|tiktok",
-   "cuando": "2026-11-27T22:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7712965117129788673"
-  },
-  {
    "clave": "web:80364ba0-4c1a-45c6-9d40-06eb53d67897|x",
    "cuando": "2026-11-27T23:20:16.000Z",
    "estado": "pendiente",
@@ -20172,6 +20269,37 @@
    "cuando": "2026-12-05T21:20:25.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7715928757604732181"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x",
+   "cuando": "2026-12-05T22:00:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok",
+   "cuando": "2026-12-05T22:00:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:081542f6-cb5d-429f-83e4-ddf0146efef7|x",
+   "cuando": "2026-12-05T22:00:27.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b14897c1835e1e9e9edbef1",
+   "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x",
+   "cuando": "2026-12-05T22:00:28.000Z",
+   "dueAt": "2026-12-05T22:02:59.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20274,6 +20402,7 @@
   "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4": "2026-12-02T12:00:22.000Z",
   "bot:video_matias-zucchi_mx9mofcg5y81_01.mp4": "2026-12-05T00:00:20.000Z",
   "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4": "2026-12-05T18:40:16.000Z",
+  "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4": "2026-12-05T22:00:19.000Z",
   "entrevistas:job00284": "2026-11-06T16:40:14.000Z",
   "entrevistas:job00285": "2026-11-06T17:20:14.000Z",
   "entrevistas:job00286": "2026-11-06T17:40:14.000Z",
@@ -20554,6 +20683,7 @@
   "web:06f07899-0361-4d0d-b724-58d82de72d08": "2026-11-28T15:20:14.000Z",
   "web:07d8b695-b237-4c82-8347-6e7a62f222ca": "2026-11-27T09:04:17.000Z",
   "web:07f6b77f-a719-48eb-ab59-425617675b7f": "2026-11-10T14:00:21.000Z",
+  "web:081542f6-cb5d-429f-83e4-ddf0146efef7": "2026-12-05T22:00:19.000Z",
   "web:088d70a9-6599-4e6c-a6ca-3fdc90c8d32f": "2026-11-23T09:03:47.000Z",
   "web:08fd2a3f-5e18-4be2-818e-34bec857979d": "2026-11-20T09:03:47.000Z",
   "web:0905cc0b-2dcc-44a0-a8b2-c7b651813a28": "2026-11-23T09:03:47.000Z",

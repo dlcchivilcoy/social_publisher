@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 05/12/2026 18:40 (hora AR) · ACTIVO
+Actualizado: 05/12/2026 19:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-05)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 3 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,13 @@ Actualizado: 05/12/2026 18:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Reels del bot · Comienza un partido solidario en el Grilon Arena — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-05T00:00 programado bot:video_matias-zucchi_mx9mofcg5y81_01.mp4|tiktok 
-- 2026-12-05T00:20 enviado bot:video_matias-zucchi_mx9mofcg5y81_01.mp4|tiktok 
-- 2026-12-05T00:20 enviado bot:video_matias-zucchi_mx9mofcg5y81_01.mp4|x 
-- 2026-12-05T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/accidente 
 - 2026-12-05T02:20 recibido policiales:https://www.diariodemocracia.com/policiales/34896 
 - 2026-12-05T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/accidente 
 - 2026-12-05T02:40 recibido policiales:https://junin24.com/policiales/operativos-policia 
@@ -58,3 +55,7 @@ Actualizado: 05/12/2026 18:40 (hora AR) · ACTIVO
 - 2026-12-05T19:00 enviado bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|x 
 - 2026-12-05T21:00 programado bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|tiktok 
 - 2026-12-05T21:20 enviado bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|tiktok 
+- 2026-12-05T22:00 recibido bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x 
+- 2026-12-05T22:00 recibido bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok 
+- 2026-12-05T22:00 recibido web:081542f6-cb5d-429f-83e4-ddf0146efef7|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-05T22:00 programado bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x 
