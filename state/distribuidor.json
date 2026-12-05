@@ -33,6 +33,27 @@
   }
  },
  "contenidos": {
+  "bot:video_claudia_mxazz8sbktrk_01.mp4": {
+   "descripcion": "Comenzó una nueva edición del Running Solidario a beneficio del Hospital de Moquehuá, una propuesta deportiva y comunitaria que convoca a participantes de diferentes edades.\n\nLa jornada atlética cuenta con diversas modalidades para los corredores, ya que se disputan pruebas en las distancias de 3, 5 y 10 kilómetros.\n\nAdemás, la actividad integra a los más chicos a través de una prueba Kids pensada especialmente para su participación, en el marco de una iniciativa destinada a colaborar con el centro de salud de la localidad.",
+   "duracion_seg": 89.0,
+   "generado": "2026-12-05T22:58:21.000Z",
+   "id": "bot:video_claudia_mxazz8sbktrk_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Comenzó el Running Solidario en beneficio del hospital local",
+   "urgente": false,
+   "video_bytes": 22076295,
+   "video_mb": 21.1,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_abdc86720325acad.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/3hvfir1TPB4"
+  },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4": {
    "descripcion": "Un siniestro vial se produjo en la intersección de la avenida Urquiza y calle Rivadavia, a la altura del Parque Infantil.\n\nEn el lugar colisionaron una motocicleta y una camioneta Renault Kangoo. A raíz del impacto, se convocó al servicio de emergencias médicas.\n\nUna ambulancia se presentó en el sitio para asistir y trasladar al conductor del rodado menor. Según se informó, no se reportaron personas con heridas de gravedad.",
    "duracion_seg": 9.3,
@@ -3503,6 +3524,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
    "volanta": "Chivilcoy · Deportes"
   },
+  "web:5cc6491b-8b43-499d-87aa-bcacd93b61dc": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Comenzó el Running Solidario en beneficio del hospital local CHIVILCOY.– Comenzó el Running Solidario a beneficio del Hospital de Moquehuá. Se corren las distancias de 3, 5 y 10 K, además de una prueba Kids.",
+   "generado": "2026-12-05T22:57:39.009Z",
+   "id": "web:5cc6491b-8b43-499d-87aa-bcacd93b61dc",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_42e15d37f22a4277adb3d668236e528a~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Comenzó el Running Solidario en beneficio del hospital local",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
+   "volanta": "Moquehuá · Deportes"
+  },
   "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95": {
    "categoria": "",
    "descripcion": "Chivilcoy: Esclarecieron cinco robos y aprehendieron a un joven tras un allanamiento CHIVILCOY.– El secretario de Seguridad, Néstor Dabi, informó que, a partir de la investigación iniciada por el robo a una barbería ubicada en calle Alem 123, sumado a otros hechos recientes, tras el análisis de registros fílmicos y testimonios, se realizó un allanamiento que permitió esclarecer cinco hechos delictivos, recuperar elementos sustraídos y aprehender a un joven de 18 años. El último hecho...",
@@ -5457,6 +5497,62 @@
   }
  },
  "publicaciones": {
+  "bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok": {
+   "actualizado": "2026-12-05T23:00:19.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok",
+   "creado": "2026-12-05T23:00:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-05T22:58:21.000Z",
+   "id": "bot:video_claudia_mxazz8sbktrk_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Comenzó el Running Solidario en beneficio del hospital local\n\nLa propuesta deportiva y comunitaria convoca a participantes de diferentes edades con pruebas de 3, 5 y 10 kilómetros. Además, la actividad integra a los más chicos a través de una prueba Kids pensada para colaborar con el centro de salud de Moquehuá.\n\nhttps://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Comenzó el Running Solidario en beneficio del hospital local",
+   "urgente": false,
+   "vence": "2026-12-07T22:58:21.000Z",
+   "video_bytes": 22076295,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_abdc86720325acad.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxazz8sbktrk_01.mp4|x": {
+   "actualizado": "2026-12-05T23:00:23.000Z",
+   "buffer_id": "6b14978e1835e1e9e9f41d17",
+   "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|x",
+   "creado": "2026-12-05T23:00:19.000Z",
+   "dueAt": "2026-12-05T23:02:09.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-05T22:58:21.000Z",
+   "id": "bot:video_claudia_mxazz8sbktrk_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
+   "noticia": "nota:moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Comenzó el Running Solidario en beneficio del hospital local\n\nLa propuesta atlética incluye pruebas de 3, 5 y 10 kilómetros para varias edades. Además, suma una categoría infantil pensada para colaborar con el centro de salud de Moquehuá.\n\nhttps://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Comenzó el Running Solidario en beneficio del hospital local",
+   "urgente": false,
+   "vence": "2026-12-06T00:58:21.000Z",
+   "video_bytes": 22076295,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_abdc86720325acad.mp4",
+   "viral": false
+  },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|tiktok": {
    "actualizado": "2026-11-26T01:00:19.000Z",
    "buffer_id": "6b077696d4eda4b659bfb8a9",
@@ -12569,6 +12665,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:5cc6491b-8b43-499d-87aa-bcacd93b61dc|x": {
+   "actualizado": "2026-12-05T23:00:19.000Z",
+   "buffer_id": "",
+   "clave": "web:5cc6491b-8b43-499d-87aa-bcacd93b61dc|x",
+   "creado": "2026-12-05T23:00:19.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-05T22:57:39.009Z",
+   "id": "web:5cc6491b-8b43-499d-87aa-bcacd93b61dc",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
+   "noticia": "nota:moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Comenzó el Running Solidario en beneficio del hospital local",
+   "urgente": false,
+   "vence": "2026-12-06T02:57:39.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95|x": {
    "actualizado": "2026-12-01T21:41:03.000Z",
    "buffer_id": "",
@@ -15813,34 +15934,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:58459b5e-c957-4576-9d37-2bf95a3dd6ca|x",
-   "cuando": "2026-11-27T23:20:18.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:80364ba0-4c1a-45c6-9d40-06eb53d67897|x",
-   "cuando": "2026-11-27T23:20:18.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "web:58459b5e-c957-4576-9d37-2bf95a3dd6ca|x",
-   "cuando": "2026-11-27T23:20:18.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d|x",
-   "cuando": "2026-11-28T00:00:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d|x",
    "cuando": "2026-11-28T00:00:22.000Z",
@@ -19976,6 +20069,37 @@
    "cuando": "2026-12-05T22:40:24.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2129335790098354653"
+  },
+  {
+   "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|x",
+   "cuando": "2026-12-05T23:00:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok",
+   "cuando": "2026-12-05T23:00:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:5cc6491b-8b43-499d-87aa-bcacd93b61dc|x",
+   "cuando": "2026-12-05T23:00:23.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b14978e1835e1e9e9f41d17",
+   "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|x",
+   "cuando": "2026-12-05T23:00:31.000Z",
+   "dueAt": "2026-12-05T23:02:09.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20034,6 +20158,7 @@
   "bot:corresponsal_2026-11-17_matias-zucchi_mwkzuzdfbu4w": "2026-11-18T00:00:18.000Z",
   "bot:corresponsal_2026-11-21_matias-zucchi_mwqc3v64udx0": "2026-11-21T12:00:17.000Z",
   "bot:corresponsal_2026-11-29_matias-zucchi_mx1w8z8360o0": "2026-11-29T21:00:19.000Z",
+  "bot:video_claudia_mxazz8sbktrk_01.mp4": "2026-12-05T23:00:19.000Z",
   "bot:video_matias-zucchi_mw4587m6w644_01.mp4": "2026-11-05T23:20:13.000Z",
   "bot:video_matias-zucchi_mw4ad2q6t68d_01.mp4": "2026-11-06T01:40:13.000Z",
   "bot:video_matias-zucchi_mw6qhfehknag_01.mp4": "2026-11-07T18:40:16.000Z",
@@ -20521,6 +20646,7 @@
   "web:5ab4f553-19c5-49e1-91e6-d9ae58211ed7": "2026-11-17T10:03:18.000Z",
   "web:5abbdc69-8f44-400c-8e8e-315798eae48e": "2026-11-17T18:40:17.000Z",
   "web:5cc5344e-df2a-4e5c-beba-2b15b56032eb": "2026-11-14T20:20:13.000Z",
+  "web:5cc6491b-8b43-499d-87aa-bcacd93b61dc": "2026-12-05T23:00:19.000Z",
   "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95": "2026-12-01T21:40:26.000Z",
   "web:5d3261d2-cc3a-49db-9b44-0eebec69a1c3": "2026-11-10T10:02:42.000Z",
   "web:5da64ba1-ff4b-482f-b881-4a873f748575": "2026-11-17T10:03:18.000Z",
