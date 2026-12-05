@@ -5559,43 +5559,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_dd03ae8cb25ddca6.mp4",
    "viral": false
   },
-  "bot:video_matias-zucchi_mwwi0l704484_01.mp4|x": {
-   "actualizado": "2026-11-25T21:00:19.000Z",
-   "buffer_id": "6b0739a6d54ca56e476570b8",
-   "clave": "bot:video_matias-zucchi_mwwi0l704484_01.mp4|x",
-   "creado": "2026-11-25T19:40:15.000Z",
-   "dueAt": "2026-11-25T19:42:01.000Z",
-   "enviado": "2026-11-25T19:42:19.531Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T19:37:03.000Z",
-   "id": "bot:video_matias-zucchi_mwwi0l704484_01.mp4",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2125676474170536404",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 49,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-forzaron-la-entrada-del-comercio",
-   "noticia": "nota:chivilcoy-policiales-chivilcoy-forzaron-la-entrada-del-comercio",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Forzaron la entrada del comercio Plackcell por segunda vez en el año\n\nUn delincuente rompió la puerta de blindex y revisó el mostrador del local. Los propietarios no constataron faltantes de mercadería, pero sí daños materiales en el acceso.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-forzaron-la-entrada-del-comercio",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Forzaron la entrada del comercio Plackcell por segunda vez en el año",
-   "urgente": false,
-   "vence": "2026-11-25T21:37:03.000Z",
-   "video_bytes": 1027557,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_dd03ae8cb25ddca6.mp4",
-   "viral": false
-  },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|tiktok": {
    "actualizado": "2026-11-26T01:00:19.000Z",
    "buffer_id": "6b077696d4eda4b659bfb8a9",
@@ -6725,15 +6688,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|tiktok": {
-   "actualizado": "2026-12-05T18:40:16.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-05T21:00:18.000Z",
+   "buffer_id": "6b147b636f7991d6c5e11286",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|tiktok",
    "creado": "2026-12-05T18:40:16.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-05T21:03:23.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-05T18:26:26.000Z",
    "id": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4",
    "intentos": 0,
@@ -6937,43 +6900,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00350.mp4",
    "viral": false
   },
-  "entrevistas:job00350|x": {
-   "actualizado": "2026-11-25T21:00:19.000Z",
-   "buffer_id": "6b0739a62c45af88d79fd01a",
-   "clave": "entrevistas:job00350|x",
-   "creado": "2026-11-25T19:40:15.000Z",
-   "dueAt": "2026-11-25T19:47:23.000Z",
-   "enviado": "2026-11-25T19:47:41.753Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T19:40:15.000Z",
-   "id": "entrevistas:job00350",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2125677825902465034",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 1.15,
-    "impressions": 87,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:chechu-dolor-explica-laberintoh-placer",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Chechu de Laberintoh explica el dolor y el placer\n\nEn Chivilcoy, Chechu del proyecto Laberintoh explicó cómo se relacionan el dolor, el placer y el consentimiento en las prácticas íntimas.\n\nhttps://youtu.be/VpRnl6u9Tx0",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Chechu de Laberintoh explica el dolor y el placer",
-   "urgente": false,
-   "vence": "2026-11-25T21:40:15.000Z",
-   "video_bytes": 31076295,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00350.mp4",
-   "viral": false
-  },
   "entrevistas:job00351|tiktok": {
    "actualizado": "2026-11-25T22:20:22.000Z",
    "buffer_id": "6b074c6abffb0dd073323df3",
@@ -7009,43 +6935,6 @@
    "titulo": "Romina Serrano: la vitamina D funciona como una hormona",
    "urgente": false,
    "vence": "2026-11-27T20:20:15.000Z",
-   "video_bytes": 39092077,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00351.mp4",
-   "viral": false
-  },
-  "entrevistas:job00351|x": {
-   "actualizado": "2026-11-25T21:00:19.000Z",
-   "buffer_id": "6b0743036d6a7603c626421d",
-   "clave": "entrevistas:job00351|x",
-   "creado": "2026-11-25T20:20:15.000Z",
-   "dueAt": "2026-11-25T20:22:11.000Z",
-   "enviado": "2026-11-25T20:22:37.413Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T20:20:15.000Z",
-   "id": "entrevistas:job00351",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2125686615766880531",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 45,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:funciona-hormona-romina-serrano-vitamina",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Romina Serrano: la vitamina D funciona como una hormona\n\nEn Chivilcoy, la médica dermatóloga Romina Serrano explicó la relevancia de la vitamina D y su déficit en la psoriasis. También detalló por qué es clave reponerla por vía oral.\n\nhttps://youtu.be/9uX07FNNcRA",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Romina Serrano: la vitamina D funciona como una hormona",
-   "urgente": false,
-   "vence": "2026-11-25T22:20:15.000Z",
    "video_bytes": 39092077,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00351.mp4",
    "viral": false
@@ -16125,13 +16014,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b09fd77277f27038a40ba65",
-   "clave": "bot:video_matias-zucchi_mwziihamszrj_01.mp4|x",
-   "cuando": "2026-11-27T22:00:24.000Z",
-   "dueAt": "2026-11-27T22:02:39.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "bot:video_matias-zucchi_mwziihamszrj_01.mp4|x",
    "cuando": "2026-11-27T22:40:13.000Z",
    "evento": "enviado",
@@ -20282,11 +20164,17 @@
    "cuando": "2026-12-05T19:00:17.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2129285382231531744"
+  },
+  {
+   "buffer_id": "6b147b636f7991d6c5e11286",
+   "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|tiktok",
+   "cuando": "2026-12-05T21:00:19.000Z",
+   "dueAt": "2026-12-05T21:03:23.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-11-25 18",
    "2026-11-25 21",
    "2026-11-26 10",
    "2026-11-26 18",
@@ -20315,7 +20203,8 @@
    "2026-12-04 10",
    "2026-12-04 18",
    "2026-12-04 21",
-   "2026-12-05 10"
+   "2026-12-05 10",
+   "2026-12-05 18"
   ]
  },
  "ultima_limpieza_release": "2026-12-05",
