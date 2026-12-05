@@ -54,6 +54,48 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_abdc86720325acad.mp4",
    "youtube_url": "https://www.youtube.com/shorts/3hvfir1TPB4"
   },
+  "bot:video_claudia_mxb00upmmrud_01.mp4": {
+   "descripcion": "Carlos Prato y Juan Ignacio Cavagna se consagraron finalistas de la Copa del Club sin hándicap en el Golf Club La Pampa, por lo que serán los encargados de definir el certamen.\n\nLa institución deportiva local confirmó la definición de esta competencia que consagrará al nuevo campeón de la categoría.\n\nPor otra parte, la actividad en los links continuará este domingo 6 de diciembre con la disputa del Torneo Clausura \"Banco Nación\".",
+   "duracion_seg": 199.9,
+   "generado": "2026-12-05T23:01:29.000Z",
+   "id": "bot:video_claudia_mxb00upmmrud_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-carlos-prato-y-juan-ignacio-cavagna",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Carlos Prato y Juan Ignacio Cavagna definirán la Copa del Club",
+   "urgente": false,
+   "video_bytes": 29623814,
+   "video_mb": 28.3,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_623444c23960b9f4.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/tJueYbKF8dk"
+  },
+  "bot:video_claudia_mxb0pm001zxl_01.mp4": {
+   "descripcion": "El atleta Edgardo Chironi, oriundo de Norberto de la Riestra, se consagró ganador de la prueba de 5 kilómetros en la jornada de Running Solidario a beneficio del Hospital de Moquehuá.\n\nLa competencia congregó a participantes que se sumaron a la iniciativa deportiva con fines benéficos para colaborar con el centro de salud de la localidad.",
+   "duracion_seg": 45.4,
+   "generado": "2026-12-05T23:19:02.000Z",
+   "id": "bot:video_claudia_mxb0pm001zxl_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Edgardo Chironi ganó los 5K del Running Solidario",
+   "urgente": false,
+   "video_bytes": 7210495,
+   "video_mb": 6.9,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f4953f45446e3140.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/Ti7sguBcOCk"
+  },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4": {
    "descripcion": "Un siniestro vial se produjo en la intersección de la avenida Urquiza y calle Rivadavia, a la altura del Parque Infantil.\n\nEn el lugar colisionaron una motocicleta y una camioneta Renault Kangoo. A raíz del impacto, se convocó al servicio de emergencias médicas.\n\nUna ambulancia se presentó en el sitio para asistir y trasladar al conductor del rodado menor. Según se informó, no se reportaron personas con heridas de gravedad.",
    "duracion_seg": 9.3,
@@ -3182,6 +3224,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-joven-tras-hallar",
    "volanta": "Chivilcoy · Policiales"
   },
+  "web:482a7726-c434-477d-8e53-5b479264cc3c": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Carlos Prato y Juan Ignacio Cavagna definirán la Copa del Club CHIVILCOY.– Golf Club La Pampa: Carlos Prato y Juan Ignacio Cavagna son los finalistas de la Copa del Club sin hándicap. Además, mañana se jugará el Torneo Clausura \"Banco Nación\".",
+   "generado": "2026-12-05T23:00:35.535Z",
+   "id": "web:482a7726-c434-477d-8e53-5b479264cc3c",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_bc4525fe5a7749a08a5696ac80bdda92~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-carlos-prato-y-juan-ignacio-cavagna",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Carlos Prato y Juan Ignacio Cavagna definirán la Copa del Club",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-carlos-prato-y-juan-ignacio-cavagna",
+   "volanta": "Chivilcoy · Deportes"
+  },
   "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7": {
    "categoria": "",
    "descripcion": "Chivilcoy: Marina Romero se quedó con los 12K de cross country bajo un calor agobiante CHIVILCOY.– La corredora *Marina Romero, oriunda de Rawson, se consagró ganadora de la prueba de **12 kilómetros de cross country* en una jornada marcada por las altas temperaturas y el sol intenso. Tras cruzar la meta, la atleta destacó la exigencia física del recorrido y el esfuerzo necesario para completar la competencia pese al clima adverso. Un circuito exigente Durante la entrevista posterior a la...",
@@ -4569,6 +4630,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/pedido-de-publicacion-dia-del-euskera",
    "volanta": "Pedido de Publicación"
   },
+  "web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Edgardo Chironi ganó los 5K del Running Solidario CHIVILCOY.– Edgardo Chironi, de Norberto de la Riestra, fue el ganador de los 5K en el Running Solidario por el Hospital de Moquehuá.",
+   "generado": "2026-12-05T23:17:30.171Z",
+   "id": "web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_df9bc3738a6b42b08642dd3d02cc2b1f~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Edgardo Chironi ganó los 5K del Running Solidario",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
+   "volanta": "Moquehuá · Deportes"
+  },
   "web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab": {
    "categoria": "",
    "descripcion": "Dino Bercellini detalló el trabajo del Programa Envión: proyecto sobre violencia de género y femicidio El docente e integrante del equipo técnico de la sede del Programa Envión con base en el Centro Integrador Comunitario (CIC) del barrio Sur, Dino Bercellini, visitó los estudios de Radio del Centro durante el programa La Mañana del Centro para detallar el funcionamiento actual del espacio y los proyectos de investigación social que llevan adelante los jóvenes asistentes. Bercellini explicó...",
@@ -5551,6 +5631,115 @@
    "vence": "2026-12-06T00:58:21.000Z",
    "video_bytes": 22076295,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_abdc86720325acad.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxb00upmmrud_01.mp4|tiktok": {
+   "actualizado": "2026-12-05T23:20:14.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxb00upmmrud_01.mp4|tiktok",
+   "creado": "2026-12-05T23:20:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-05T23:01:29.000Z",
+   "id": "bot:video_claudia_mxb00upmmrud_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-carlos-prato-y-juan-ignacio-cavagna",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Carlos Prato y Juan Ignacio Cavagna definirán la Copa del Club\n\nCarlos Prato y Juan Ignacio Cavagna se consagraron finalistas de la Copa del Club sin hándicap en el Golf Club La Pampa, por lo que serán los encargados de definir el certamen. La institución deportiva local confirmó la definición de esta competencia que consagrará al nuevo campeón de la categoría. Por otra parte, la actividad en los links continuará este domingo 6 de diciembre con la disputa del Torneo Clausura \"Banco Nación\".\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-carlos-prato-y-juan-ignacio-cavagna\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Carlos Prato y Juan Ignacio Cavagna definirán la Copa del Club",
+   "urgente": false,
+   "vence": "2026-12-07T23:01:29.000Z",
+   "video_bytes": 29623814,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_623444c23960b9f4.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxb00upmmrud_01.mp4|x": {
+   "actualizado": "2026-12-05T23:20:14.000Z",
+   "buffer_id": "",
+   "clave": "bot:video_claudia_mxb00upmmrud_01.mp4|x",
+   "creado": "2026-12-05T23:20:14.000Z",
+   "dueAt": "",
+   "error": "dura 200 s y X admite 140 s sin suscripción",
+   "estado": "descartado",
+   "generado": "2026-12-05T23:01:29.000Z",
+   "id": "bot:video_claudia_mxb00upmmrud_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-carlos-prato-y-juan-ignacio-cavagna",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-carlos-prato-y-juan-ignacio-cavagna",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Carlos Prato y Juan Ignacio Cavagna definirán la Copa del Club",
+   "urgente": false,
+   "vence": "2026-12-06T01:01:29.000Z",
+   "video_bytes": 29623814,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_623444c23960b9f4.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok": {
+   "actualizado": "2026-12-05T23:20:14.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok",
+   "creado": "2026-12-05T23:20:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-05T23:19:02.000Z",
+   "id": "bot:video_claudia_mxb0pm001zxl_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Edgardo Chironi ganó los 5K del Running Solidario\n\nEl atleta Edgardo Chironi, oriundo de Norberto de la Riestra, se consagró ganador de la prueba de 5 kilómetros en la jornada de Running Solidario a beneficio del Hospital de Moquehuá. La competencia congregó a participantes que se sumaron a la iniciativa deportiva con fines benéficos para colaborar con el centro de salud de la localidad.\n\nhttps://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Edgardo Chironi ganó los 5K del Running Solidario",
+   "urgente": false,
+   "vence": "2026-12-07T23:19:02.000Z",
+   "video_bytes": 7210495,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f4953f45446e3140.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxb0pm001zxl_01.mp4|x": {
+   "actualizado": "2026-12-05T23:20:21.000Z",
+   "buffer_id": "6b149c361c202fc1dc33184f",
+   "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|x",
+   "creado": "2026-12-05T23:20:14.000Z",
+   "dueAt": "2026-12-05T23:22:55.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-05T23:19:02.000Z",
+   "id": "bot:video_claudia_mxb0pm001zxl_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
+   "noticia": "nota:moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Edgardo Chironi ganó los 5K del Running Solidario\n\nEl atleta oriundo de Norberto de la Riestra triunfó en la prueba atlética. La competencia convocó a corredores a beneficio del Hospital de Moquehuá.\n\nhttps://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Edgardo Chironi ganó los 5K del Running Solidario",
+   "urgente": false,
+   "vence": "2026-12-06T01:19:02.000Z",
+   "video_bytes": 7210495,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f4953f45446e3140.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|tiktok": {
@@ -12110,6 +12299,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:482a7726-c434-477d-8e53-5b479264cc3c|x": {
+   "actualizado": "2026-12-05T23:20:21.000Z",
+   "buffer_id": "",
+   "clave": "web:482a7726-c434-477d-8e53-5b479264cc3c|x",
+   "creado": "2026-12-05T23:20:14.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-05T23:00:35.535Z",
+   "id": "web:482a7726-c434-477d-8e53-5b479264cc3c",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-carlos-prato-y-juan-ignacio-cavagna",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-carlos-prato-y-juan-ignacio-cavagna",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Carlos Prato y Juan Ignacio Cavagna definirán la Copa del Club\n\nCHIVILCOY.– Golf Club La Pampa: Carlos Prato y Juan Ignacio Cavagna son los finalistas de la Copa del Club sin hándicap. Además, mañana se jugará el Torneo Clausura \"Banco Nación\".\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-carlos-prato-y-juan-ignacio-cavagna",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Carlos Prato y Juan Ignacio Cavagna definirán la Copa del Club",
+   "urgente": false,
+   "vence": "2026-12-06T03:00:35.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7|x": {
    "actualizado": "2026-12-03T13:20:16.000Z",
    "buffer_id": "6b11506f9bed717b1230b8c7",
@@ -14404,6 +14620,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d|x": {
+   "actualizado": "2026-12-05T23:20:14.000Z",
+   "buffer_id": "",
+   "clave": "web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d|x",
+   "creado": "2026-12-05T23:20:14.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-05T23:17:30.171Z",
+   "id": "web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
+   "noticia": "nota:moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Edgardo Chironi ganó los 5K del Running Solidario",
+   "urgente": false,
+   "vence": "2026-12-06T03:17:30.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x": {
    "actualizado": "2026-12-04T11:40:13.000Z",
    "buffer_id": "6b128307e76b3bcd56ca7dad",
@@ -15934,63 +16175,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d|x",
-   "cuando": "2026-11-28T00:00:22.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "buffer_id": "6b0a199723fb5b77000253d9",
-   "clave": "bot:video_matias-zucchi_mwziihamszrj_01.mp4|tiktok",
-   "cuando": "2026-11-28T00:00:23.000Z",
-   "dueAt": "2026-11-28T00:03:00.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwziihamszrj_01.mp4|tiktok",
-   "cuando": "2026-11-28T00:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7713006313109736725"
-  },
-  {
-   "clave": "web:f37c1e1a-513a-464b-8229-1909fefa7fc9|x",
-   "cuando": "2026-11-28T00:40:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:f37c1e1a-513a-464b-8229-1909fefa7fc9|x",
-   "cuando": "2026-11-28T00:40:16.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "policiales:https://elregionaldigital.com.ar/un-nuevo-hecho-de-abigeato-en-un-campo-de-9-de-julio-mataron-dos-terneros-de-240-kilos/|x",
-   "cuando": "2026-11-28T02:20:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/dos-salidas-de-bomberos-por-emergencias.html|x",
-   "cuando": "2026-11-28T02:20:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://lobos24.com.ar/2026/11/27/tres-sujetos-del-conurbano-aprehendidos-en-lobos-las-investigan-por-el-robo-de-ruedas-de-auxilio/|x",
-   "cuando": "2026-11-28T02:40:14.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
   {
    "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31241/fuerte-descargo-del-automovilista-aprehendido-denuncio-maltratos-una-multa-de-702-mil-pesos-y-acusaciones-falsas.html|x",
    "cuando": "2026-11-28T09:00:28.000Z",
@@ -20100,6 +20284,67 @@
    "cuando": "2026-12-05T23:00:31.000Z",
    "dueAt": "2026-12-05T23:02:09.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxb00upmmrud_01.mp4|x",
+   "cuando": "2026-12-05T23:20:14.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "dura 200 s y X admite 140 s sin suscripción",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxb00upmmrud_01.mp4|tiktok",
+   "cuando": "2026-12-05T23:20:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|x",
+   "cuando": "2026-12-05T23:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok",
+   "cuando": "2026-12-05T23:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d|x",
+   "cuando": "2026-12-05T23:20:21.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "clave": "web:482a7726-c434-477d-8e53-5b479264cc3c|x",
+   "cuando": "2026-12-05T23:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:482a7726-c434-477d-8e53-5b479264cc3c|x",
+   "cuando": "2026-12-05T23:20:21.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "buffer_id": "6b149c361c202fc1dc33184f",
+   "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|x",
+   "cuando": "2026-12-05T23:20:22.000Z",
+   "dueAt": "2026-12-05T23:22:55.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20159,7 +20404,8 @@
   "bot:corresponsal_2026-11-21_matias-zucchi_mwqc3v64udx0": "2026-11-21T12:00:17.000Z",
   "bot:corresponsal_2026-11-29_matias-zucchi_mx1w8z8360o0": "2026-11-29T21:00:19.000Z",
   "bot:video_claudia_mxazz8sbktrk_01.mp4": "2026-12-05T23:00:19.000Z",
-  "bot:video_matias-zucchi_mw4587m6w644_01.mp4": "2026-11-05T23:20:13.000Z",
+  "bot:video_claudia_mxb00upmmrud_01.mp4": "2026-12-05T23:20:14.000Z",
+  "bot:video_claudia_mxb0pm001zxl_01.mp4": "2026-12-05T23:20:14.000Z",
   "bot:video_matias-zucchi_mw4ad2q6t68d_01.mp4": "2026-11-06T01:40:13.000Z",
   "bot:video_matias-zucchi_mw6qhfehknag_01.mp4": "2026-11-07T18:40:16.000Z",
   "bot:video_matias-zucchi_mw71kzwe3p1w_01.mp4": "2026-11-08T00:00:16.000Z",
@@ -20418,7 +20664,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el-robo-de-una-moto-en-chacabuco.html": "2026-12-04T09:00:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/348152-un-fuerte-temporal-provoco-inundaciones-cortes-de": "2026-11-17T23:40:12.000Z",
-  "policiales:https://www.diariodemocracia.com/policiales/347623-liberaron-al-detenido-por-el-millonario-robo-al-co": "2026-11-05T23:20:13.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/347689-un-joven-fue-aprehendido-con-cocaina-durante-un-op": "2026-11-06T22:20:13.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/347738-causa-por-usurpacion-en-calle-paso-aprehendieron-a": "2026-11-07T22:20:13.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/347937-ataque-a-punaladas-en-el-parque-borchex-de-junin-h": "2026-11-12T22:40:23.000Z",
@@ -20598,6 +20843,7 @@
   "web:455e03e1-e3b5-4a62-94b9-89e1d7016505": "2026-11-17T13:40:13.000Z",
   "web:46596aaa-b0f8-414c-8516-8d50938e3ec9": "2026-11-21T12:00:17.000Z",
   "web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757": "2026-12-03T12:00:20.000Z",
+  "web:482a7726-c434-477d-8e53-5b479264cc3c": "2026-12-05T23:20:14.000Z",
   "web:49037013-a165-485b-983d-91a1691d32f9": "2026-11-13T10:02:41.000Z",
   "web:49e62895-3650-40a4-96b0-255e389c9fe6": "2026-11-19T09:05:46.000Z",
   "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7": "2026-12-03T09:14:26.000Z",
@@ -20689,7 +20935,6 @@
   "web:706eae81-2a51-4d9e-98d8-0d5709170bd0": "2026-11-27T11:40:19.000Z",
   "web:708b3dc3-89c1-4021-87b6-cceb80ad74dc": "2026-11-27T09:04:17.000Z",
   "web:715ed60b-7e27-4f93-b061-3e96c07992e4": "2026-11-12T10:02:44.000Z",
-  "web:71906e74-9a3f-42e4-a88d-7341f49d98b3": "2026-11-05T23:20:13.000Z",
   "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1": "2026-11-29T17:20:14.000Z",
   "web:727e6776-f95c-4ca6-9bc9-7a49983b5c25": "2026-12-04T09:07:13.000Z",
   "web:72962c62-5965-4c6f-846b-7ccd90b6b31b": "2026-11-18T10:02:51.000Z",
@@ -20812,6 +21057,7 @@
   "web:b5a7a825-0c09-4093-a2f9-5ca4caccb455": "2026-11-06T17:40:14.000Z",
   "web:b6c2adf2-4be5-445c-aa35-6be8ff3fb6f6": "2026-11-09T10:02:37.000Z",
   "web:b6eeb454-27ba-4f49-9a61-9cc5824a1ca7": "2026-11-13T10:02:41.000Z",
+  "web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d": "2026-12-05T23:20:14.000Z",
   "web:b7ed9672-3521-445f-a1f0-54fa7ba3e5dd": "2026-11-25T19:40:15.000Z",
   "web:b7f2a88a-c904-4dbd-acd5-c3ae4b30af0b": "2026-11-19T09:05:46.000Z",
   "web:b8356399-c1a9-4319-bdf3-d449371f55e1": "2026-11-12T10:02:44.000Z",
