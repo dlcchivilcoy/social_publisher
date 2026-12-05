@@ -1275,6 +1275,32 @@
    "volanta": "Robo en Luján",
    "youtube_url": "https://youtube.com/shorts/p1gNZfcFeDc"
   },
+  "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Un camión que transportaba frutas volcó sobre la Autopista 7 a la altura de Luján. El tránsito en la zona se vio afectado por el accidente.",
+   "distancia_km": 90.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-05T02:47:53.000Z",
+   "id": "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html",
+   "localidad": "Luján",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/lujan-volco-un-camion-cargado-con-frutas-en-la-autopista-7-e6df65",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un camión cargado con frutas protagonizó un vuelco en la Autopista 7, generando complicaciones en la circulación vehicular.\n\nEl episodio movilizó a los servicios de emergencia hacia el lugar del hecho para asistir en la zona.\n\nLas autoridades trabajaron para despejar la calzada y normalizar el tránsito.\n\n📲 Más noticias de Luján en www.diariolacampaña.com.ar\n\n#Lujan #SiniestroVial #Transito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Volcó un camión con frutas en la Autopista 7",
+   "urgente": false,
+   "video_bytes": 91193,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-05_0134_06_lujan_volc-un-cami-n-con-frutas-en-l.mp4",
+   "volanta": "Siniestro vial en Luján",
+   "youtube_url": "https://youtube.com/shorts/jESx1Thv-gE"
+  },
   "policiales:https://diarioelsalado.com.ar/2026/12/un-automovil-volco-en-el-camino-real-entre-alberti-y-pla/": {
    "categoria": "otro_policial",
    "descripcion": "Un automovilista de 26 años volcó este martes por la tarde en la traza de tierra que vincula Alberti con la localidad de Plá. El conductor fue llevado al hospital local, donde confirmaron que no presentaba heridas.",
@@ -1404,32 +1430,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_03_junin_apu-al-a-un-taxista-en-jun-n-y.mp4",
    "volanta": "Violento asalto en Junín",
    "youtube_url": "https://youtube.com/shorts/54CPIHLS_Wo"
-  },
-  "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos": {
-   "categoria": "robo",
-   "descripcion": "Habitantes del complejo habitacional reclaman mayor seguridad tras una nueva madrugada de intentos de robo de motovehículos. Aseguran que el sospechoso está identificado.",
-   "distancia_km": 91.2,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-25T02:01:17.000Z",
-   "id": "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos",
-   "localidad": "Junín",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-denuncian-reiterados-intentos-de-robo-de-motos-en-el-dd621d",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Un nuevo episodio de inseguridad afectó a los residentes del barrio FOETRA durante la madrugada de este martes.\n\nUn delincuente intentó sustraer motocicletas en las torres 1 y 2 del complejo habitacional.\n\nLos vecinos exigen respuestas a las autoridades y denuncian que el sospechoso ya fue identificado.\n\n📲 Más noticias de Junín en www.diariolacampaña.com.ar\n\n#Junin #Inseguridad #RoboDeMotos #BuenosAires",
-   "tipo": "video",
-   "titulo": "Vecinos de Junín denuncian reiterados intentos de robo de motos",
-   "urgente": false,
-   "video_bytes": 75581,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-25_0132_01_junin_vecinos-de-jun-n-denuncian-rei.mp4",
-   "volanta": "Inseguridad en barrio FOETRA",
-   "youtube_url": "https://youtube.com/shorts/5ApLbovcthA"
   },
   "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin": {
    "categoria": "accidente_vial",
@@ -2003,6 +2003,32 @@
    "volanta": "Intensa actividad en Bragado",
    "youtube_url": "https://youtube.com/shorts/Bq10tbMLQyg"
   },
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/04/27323-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-cometer-una-estafa-en-bragado": {
+   "categoria": "estafa",
+   "descripcion": "Un hombre fue capturado en José C. Paz tras una investigación por una estafa bajo la modalidad del cuento del tío a una vecina de Bragado.",
+   "distancia_km": 49.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-05T03:02:24.000Z",
+   "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/04/27323-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-cometer-una-estafa-en-bragado",
+   "localidad": "Bragado",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-una-8188e6",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un hombre fue arrestado en la localidad de José C.\n\nPaz tras una investigación por una estafa bajo la modalidad del cuento del tío.\n\nEl episodio ocurrió el pasado 1 de octubre en una vivienda situada en calle Rivadavia al 600, donde una mujer mayor entregó sus ahorros.\n\nLa Policía analizó cámaras y anillos digitales para rastrear una camioneta Peugeot Partner negra y concretó el allanamiento del sospechoso.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #Estafa #Policiales #Detenido #BuenosAires",
+   "tipo": "video",
+   "titulo": "Cayó en José C. Paz un acusado de engañar a una vecina con el cuento del tío",
+   "urgente": false,
+   "video_bytes": 88308,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-05_0134_08_bragado_cay-en-jos-c-paz-un-acusado-de.mp4",
+   "volanta": "Estafa en Bragado",
+   "youtube_url": "https://youtube.com/shorts/m9LXOpHmypw"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": {
    "categoria": "accidente_vial",
    "descripcion": "Un utilitario Renault Kangoo y una camioneta Ford Raptor protagonizaron un violento choque que terminó con el vuelco de uno de los rodados en la intersección de las calles Olavarría y Sargento Cabral. Hubo heridos trasladados al hospital y asistidos por el SAME.",
@@ -2574,32 +2600,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_09_9-de-julio_buscan-una-moto-robada-en-el-b.mp4",
    "volanta": "Robo en 9 de Julio",
    "youtube_url": "https://youtube.com/shorts/SGe6VK12bZs"
-  },
-  "policiales:https://www.roqueperezhoy.com.ar/noticias/2026/11/24/252-operativos-en-roque-prez-recuperaron-motos-robadas-y-aprehendieron-a-dos-personas": {
-   "categoria": "robo",
-   "descripcion": "Durante diferentes procedimientos policiales concretados el 24/11/2026, las autoridades recuperaron dos motocicletas robadas e interceptaron a dos personas. Hallaron vehículos irregulares, labraron actas viales y detectaron un test de alcoholemia positivo.",
-   "distancia_km": 83.7,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-25T02:18:09.000Z",
-   "id": "policiales:https://www.roqueperezhoy.com.ar/noticias/2026/11/24/252-operativos-en-roque-prez-recuperaron-motos-robadas-y-aprehendieron-a-dos-personas",
-   "localidad": "Roque Pérez",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/roque-perez-recuperaron-motos-robadas-aprehendieron-a-dos-7131a7",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "La Secretaría de Seguridad municipal informó que el despliegue se desarrolló el 24/11/2026 en Roque Pérez.\n\nEn el marco de las diligencias, los agentes hallaron rodados con pedido de secuestro y arrestaron a dos personas.\n\nAdemás, concretaron retenciones vehiculares por irregularidades y un test de alcoholemia con 1,97 de resultado.\n\n📲 Más noticias de Roque Pérez en www.diariolacampaña.com.ar\n\n#RoquePerez #Robo #Inseguridad #BuenosAires",
-   "tipo": "video",
-   "titulo": "Dos aprehendidos y motos recuperadas tras diversos operativos en Roque Pérez",
-   "urgente": false,
-   "video_bytes": 95136,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-25_0132_02_roque-perez_dos-aprehendidos-y-motos-recup.mp4",
-   "volanta": "Operativos en Roque Pérez",
-   "youtube_url": "https://youtube.com/shorts/-9e0-1bSYSc"
   },
   "web:002bd711-2877-44db-bef8-805119ff70eb": {
    "categoria": "",
@@ -6035,33 +6035,6 @@
    "titulo": "Deportivo Colón y Racing Club jugarán la final del Torneo Clausura",
    "urgente": false,
    "vence": "2026-11-27T02:20:52.000Z",
-   "video_bytes": 17767150,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_a62222e977ab9497.mp4",
-   "viral": false
-  },
-  "bot:video_matias-zucchi_mwvhqnrgy18u_01.mp4|x": {
-   "actualizado": "2026-11-25T02:41:00.000Z",
-   "buffer_id": "",
-   "clave": "bot:video_matias-zucchi_mwvhqnrgy18u_01.mp4|x",
-   "creado": "2026-11-25T02:40:13.000Z",
-   "dueAt": "",
-   "error": "el video no se puede bajar: HTTPSConnectionPool(host='github.com', port=443): Read timed out. (read timeout=30)",
-   "estado": "descartado",
-   "generado": "2026-11-25T02:20:52.000Z",
-   "id": "bot:video_matias-zucchi_mwvhqnrgy18u_01.mp4",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-deportivo-colon-y-racing-club-jugaran-la",
-   "noticia": "nota:chivilcoy-deportes-chivilcoy-deportivo-colon-y-racing-club-jugaran-la",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Deportivo Colón y Racing Club jugarán la final del Torneo Clausura\n\nEl elenco rojinegro selló su pasaje a la serie decisiva tras imponerse por 109 a 44 frente a Bragado Club en semifinales. Se medirá ante Racing Club por el campeonato de Primera División.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-deportivo-colon-y-racing-club-jugaran-la",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Deportivo Colón y Racing Club jugarán la final del Torneo Clausura",
-   "urgente": false,
-   "vence": "2026-11-25T04:20:52.000Z",
    "video_bytes": 17767150,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_a62222e977ab9497.mp4",
    "viral": false
@@ -10203,6 +10176,33 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-28_0132_07_lujan_atraparon-al-delincuente-en-mo.mp4",
    "viral": false
   },
+  "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html|x": {
+   "actualizado": "2026-12-05T09:00:20.000Z",
+   "buffer_id": "",
+   "clave": "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html|x",
+   "creado": "2026-12-05T09:00:20.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-05T02:47:53.000Z",
+   "id": "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/lujan-volco-un-camion-cargado-con-frutas-en-la-autopista-7-e6df65",
+   "noticia": "nota:lujan-volco-un-camion-cargado-con-frutas-en-la-autopista-7-e6df65",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Volcó un camión con frutas en la Autopista 7\n\nUn camión que transportaba frutas volcó sobre la Autopista 7 a la altura de Luján. El tránsito en la zona se vio afectado por el accidente.\n\nhttps://www.diariolacampaña.com.ar/n/lujan-volco-un-camion-cargado-con-frutas-en-la-autopista-7-e6df65",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Volcó un camión con frutas en la Autopista 7",
+   "urgente": false,
+   "vence": "2026-12-05T04:47:53.000Z",
+   "video_bytes": 91193,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-05_0134_06_lujan_volc-un-cami-n-con-frutas-en-l.mp4",
+   "viral": false
+  },
   "policiales:https://diarioelsalado.com.ar/2026/12/un-automovil-volco-en-el-camino-real-entre-alberti-y-pla/|x": {
    "actualizado": "2026-12-03T09:00:50.000Z",
    "buffer_id": "",
@@ -10360,43 +10360,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_03_junin_apu-al-a-un-taxista-en-jun-n-y.mp4",
    "viral": false
   },
-  "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos|x": {
-   "actualizado": "2026-11-25T02:41:00.000Z",
-   "buffer_id": "6b0645e3a8becebb775329ec",
-   "clave": "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos|x",
-   "creado": "2026-11-25T02:20:14.000Z",
-   "dueAt": "2026-11-25T02:23:03.000Z",
-   "enviado": "2026-11-25T02:23:18.253Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T02:01:17.000Z",
-   "id": "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2125414996171501655",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 34,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-denuncian-reiterados-intentos-de-robo-de-motos-en-el-dd621d",
-   "noticia": "nota:junin-denuncian-reiterados-intentos-de-robo-de-motos-en-el-dd621d",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Vecinos de Junín denuncian reiterados intentos de robo de motos\n\nHabitantes del complejo habitacional reclaman mayor seguridad tras una nueva madrugada de intentos de robo de motovehículos. Aseguran que el sospechoso está identificado.\n\nhttps://www.diariolacampaña.com.ar/n/junin-denuncian-reiterados-intentos-de-robo-de-motos-en-el-dd621d",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Vecinos de Junín denuncian reiterados intentos de robo de motos",
-   "urgente": false,
-   "vence": "2026-11-25T04:01:17.000Z",
-   "video_bytes": 75581,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-25_0132_01_junin_vecinos-de-jun-n-denuncian-rei.mp4",
-   "viral": false
-  },
   "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin|x": {
    "actualizado": "2026-11-26T09:00:20.000Z",
    "buffer_id": "",
@@ -10546,14 +10509,14 @@
    "viral": false
   },
   "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto|x": {
-   "actualizado": "2026-12-05T02:40:17.000Z",
+   "actualizado": "2026-12-05T09:00:20.000Z",
    "buffer_id": "",
    "clave": "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto|x",
    "creado": "2026-12-05T02:40:17.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-05T02:31:32.000Z",
    "id": "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto",
    "intentos": 0,
@@ -11034,6 +10997,33 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-01_0133_07_bragado_bomberos-combatieron-tres-ince.mp4",
    "viral": false
   },
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/04/27323-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-cometer-una-estafa-en-bragado|x": {
+   "actualizado": "2026-12-05T09:00:20.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/04/27323-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-cometer-una-estafa-en-bragado|x",
+   "creado": "2026-12-05T09:00:20.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-05T03:02:24.000Z",
+   "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/04/27323-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-cometer-una-estafa-en-bragado",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-una-8188e6",
+   "noticia": "nota:bragado-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-una-8188e6",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Cayó en José C. Paz un acusado de engañar a una vecina con el cuento del tío\n\nUn hombre fue capturado en José C. Paz tras una investigación por una estafa bajo la modalidad del cuento del tío a una vecina de Bragado.\n\nhttps://www.diariolacampaña.com.ar/n/bragado-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-una-8188e6",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Cayó en José C. Paz un acusado de engañar a una vecina con el cuento del tío",
+   "urgente": false,
+   "vence": "2026-12-05T05:02:24.000Z",
+   "video_bytes": 88308,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-05_0134_08_bragado_cay-en-jos-c-paz-un-acusado-de.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html|x": {
    "actualizado": "2026-12-01T09:00:48.000Z",
    "buffer_id": "",
@@ -11486,14 +11476,14 @@
    "viral": true
   },
   "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c|x": {
-   "actualizado": "2026-12-05T02:20:13.000Z",
+   "actualizado": "2026-12-05T09:00:20.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c|x",
    "creado": "2026-12-05T02:20:13.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-05T02:16:40.000Z",
    "id": "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c",
    "intentos": 0,
@@ -11647,34 +11637,6 @@
    "vence": "2026-12-03T05:17:02.000Z",
    "video_bytes": 155541,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_09_9-de-julio_buscan-una-moto-robada-en-el-b.mp4",
-   "viral": false
-  },
-  "policiales:https://www.roqueperezhoy.com.ar/noticias/2026/11/24/252-operativos-en-roque-prez-recuperaron-motos-robadas-y-aprehendieron-a-dos-personas|x": {
-   "actualizado": "2026-11-25T02:41:00.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.roqueperezhoy.com.ar/noticias/2026/11/24/252-operativos-en-roque-prez-recuperaron-motos-robadas-y-aprehendieron-a-dos-personas|x",
-   "creado": "2026-11-25T02:20:14.000Z",
-   "dueAt": "",
-   "error": "el video no se puede bajar: HTTPSConnectionPool(host='github.com', port=443): Read timed out. (read timeout=30)",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "descartado",
-   "generado": "2026-11-25T02:18:09.000Z",
-   "id": "policiales:https://www.roqueperezhoy.com.ar/noticias/2026/11/24/252-operativos-en-roque-prez-recuperaron-motos-robadas-y-aprehendieron-a-dos-personas",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/roque-perez-recuperaron-motos-robadas-aprehendieron-a-dos-7131a7",
-   "noticia": "nota:roque-perez-recuperaron-motos-robadas-aprehendieron-a-dos-7131a7",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Dos aprehendidos y motos recuperadas tras diversos operativos en Roque Pérez\n\nLas autoridades hallaron vehículos irregulares y labraron actas viales durante diferentes procedimientos policiales. También detectaron un test de alcoholemia positivo.\n\nhttps://www.diariolacampaña.com.ar/n/roque-perez-recuperaron-motos-robadas-aprehendieron-a-dos-7131a7",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Dos aprehendidos y motos recuperadas tras diversos operativos en Roque Pérez",
-   "urgente": false,
-   "vence": "2026-11-25T04:18:09.000Z",
-   "video_bytes": 95136,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-25_0132_02_roque-perez_dos-aprehendidos-y-motos-recup.mp4",
    "viral": false
   },
   "web:002bd711-2877-44db-bef8-805119ff70eb|x": {
@@ -17345,47 +17307,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00362|tiktok",
-   "cuando": "2026-11-27T19:00:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b09d345117f51b3fb959204",
-   "clave": "entrevistas:job00362|x",
-   "cuando": "2026-11-27T19:00:21.000Z",
-   "dueAt": "2026-11-27T19:02:18.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00361|x",
-   "cuando": "2026-11-27T19:20:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126381133331832847"
-  },
-  {
-   "clave": "entrevistas:job00362|x",
-   "cuando": "2026-11-27T19:20:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126392070084460832"
-  },
-  {
-   "clave": "web:b2362383-962e-4ad2-84de-0eca6f2eb26f|x",
-   "cuando": "2026-11-27T19:40:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:b2362383-962e-4ad2-84de-0eca6f2eb26f|x",
-   "cuando": "2026-11-27T19:40:16.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
    "buffer_id": "6b09ef6e71e8cc12a6cd5330",
    "clave": "entrevistas:job00362|tiktok",
    "cuando": "2026-11-27T21:00:34.000Z",
@@ -21503,6 +21424,46 @@
    "cuando": "2026-12-05T02:40:19.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2129039065651597567"
+  },
+  {
+   "clave": "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html|x",
+   "cuando": "2026-12-05T09:00:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/04/27323-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-cometer-una-estafa-en-bragado|x",
+   "cuando": "2026-12-05T09:00:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto|x",
+   "cuando": "2026-12-05T09:00:20.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c|x",
+   "cuando": "2026-12-05T09:00:20.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html|x",
+   "cuando": "2026-12-05T09:00:20.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/04/27323-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-cometer-una-estafa-en-bragado|x",
+   "cuando": "2026-12-05T09:00:20.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
   }
  ],
  "tandas": {
@@ -21716,6 +21677,7 @@
   "entrevistas:job00386": "2026-12-04T19:20:14.000Z",
   "entrevistas:job00387": "2026-12-04T20:20:23.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
+  "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
   "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/": "2026-11-23T02:20:14.000Z",
@@ -21787,6 +21749,7 @@
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/16/27009-bragado-bajo-alerta-amarilla-por-tormentas-cuando-se-esperan-las-lluvias-mas-intensas": "2026-11-17T00:40:17.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/17/27024-tres-aprehendidos-por-circular-con-armas-sin-autorizacion": "2026-11-18T00:20:16.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/27231-intensa-actividad-durante-el-fin-de-semana-tres-incendios-vehiculares-y-focos-en-el-basural": "2026-12-01T09:00:20.000Z",
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/04/27323-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-cometer-una-estafa-en-bragado": "2026-12-05T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/calle07112026.html": "2026-11-07T23:40:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/choque-en-el-centro-de-chacabuco.html": "2026-11-12T23:20:13.000Z",
