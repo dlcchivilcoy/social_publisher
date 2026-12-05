@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 04/12/2026 20:40 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 21:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 7 | 0 | 0 | 0 | 0 | 11 |
+| Notas web | X | 15 | 7 | 0 | 0 | 0 | 0 | 12 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -33,11 +33,6 @@ Actualizado: 04/12/2026 20:40 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-04T19:20 entrevista_aprobada entrevistas:job00386 
-- 2026-12-04T19:20 recibido entrevistas:job00386|x 
-- 2026-12-04T19:20 recibido entrevistas:job00386|tiktok 
-- 2026-12-04T19:20 enviado entrevistas:job00385|x 
-- 2026-12-04T19:20 programado entrevistas:job00386|x 
 - 2026-12-04T20:20 entrevista_aprobada entrevistas:job00387 
 - 2026-12-04T20:20 recibido entrevistas:job00387|x 
 - 2026-12-04T20:20 recibido entrevistas:job00387|tiktok 
@@ -58,3 +53,8 @@ Actualizado: 04/12/2026 20:40 (hora AR) · ACTIVO
 - 2026-12-04T23:00 enviado entrevistas:job00383|tiktok 
 - 2026-12-04T23:00 enviado entrevistas:job00384|tiktok 
 - 2026-12-04T23:00 enviado entrevistas:job00385|tiktok 
+- 2026-12-05T00:00 recibido bot:video_matias-zucchi_mx9mofcg5y81_01.mp4|x 
+- 2026-12-05T00:00 recibido bot:video_matias-zucchi_mx9mofcg5y81_01.mp4|tiktok 
+- 2026-12-05T00:00 recibido web:560c35a9-e513-4d0e-8c1d-2d0990bc98d1|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-05T00:00 programado bot:video_matias-zucchi_mx9mofcg5y81_01.mp4|x 
+- 2026-12-05T00:00 programado bot:video_matias-zucchi_mx9mofcg5y81_01.mp4|tiktok 
