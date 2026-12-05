@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 25,
     "scheduled": 0,
-    "sent": 6
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-05T02:40:19.000Z"
+   "visto": "2026-12-05T19:00:15.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 14
+    "sent": 5
    },
    "pausado": false,
-   "visto": "2026-12-05T02:40:19.000Z"
+   "visto": "2026-12-05T19:00:15.000Z"
   }
  },
  "contenidos": {
@@ -6791,18 +6791,19 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|x": {
-   "actualizado": "2026-12-05T18:40:20.000Z",
+   "actualizado": "2026-12-05T19:00:15.000Z",
    "buffer_id": "6b145a95917a597feb49122b",
    "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|x",
    "creado": "2026-12-05T18:40:16.000Z",
    "dueAt": "2026-12-05T18:42:34.000Z",
+   "enviado": "2026-12-05T18:42:50.231Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-05T18:26:26.000Z",
    "id": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129285382231531744",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
    "noticia": "nota:chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
    "origen": "bot",
@@ -16251,14 +16252,6 @@
  },
  "registro": [
   {
-   "clave": "web:bffe1368-85f3-48b9-a81a-a5a472c88afe|x",
-   "cuando": "2026-11-27T22:00:22.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
    "buffer_id": "6b09fd77277f27038a40ba65",
    "clave": "bot:video_matias-zucchi_mwziihamszrj_01.mp4|x",
    "cuando": "2026-11-27T22:00:24.000Z",
@@ -20410,6 +20403,12 @@
    "cuando": "2026-12-05T18:40:21.000Z",
    "dueAt": "2026-12-05T18:42:34.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|x",
+   "cuando": "2026-12-05T19:00:17.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129285382231531744"
   }
  ],
  "tandas": {
@@ -20447,7 +20446,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-05",
- "ultima_sync": "2026-12-05T02:40:19.000Z",
+ "ultima_sync": "2026-12-05T19:00:15.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
