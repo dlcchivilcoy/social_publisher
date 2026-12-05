@@ -369,6 +369,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1ef7eb882c5aa607.mp4",
    "youtube_url": "https://www.youtube.com/shorts/4Lj6k9fRYFA"
   },
+  "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4": {
+   "descripcion": "Cristina Bracco, militante por los derechos de las personas con discapacidad y conductora radial, visibilizó las diversas problemáticas que atraviesa el sector en la actualidad, con un llamado de atención enfocado en dos ejes centrales: las barreras arquitectónicas cotidianas y la atención en el sistema de salud.\n\nEn primer término, Bracco se refirió a las dificultades vinculadas a la accesibilidad que padecen cotidianamente las personas tanto en el interior de sus propios domicilios como en el tránsito por la vía pública, una situación que limita de forma constante su desenvolvimiento y autonomía.\n\nPor otra parte, la referente reparó en el desconocimiento médico existente en torno a determinados tratamientos. Según advirtió, la falta de información adecuada en la práctica profesional deriva, en ciertas ocasiones, en intervenciones que terminan provocando un mayor grado de discapacidad en la persona en lugar de aportar una solución a su cuadro.",
+   "duracion_seg": 75.4,
+   "generado": "2026-12-05T18:26:26.000Z",
+   "id": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Cristina Bracco advirtió sobre problemas de accesibilidad y tratamientos médicos",
+   "urgente": false,
+   "video_bytes": 11640477,
+   "video_mb": 11.1,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_3e62f783edd6e495.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/OCOfF9c9QA8"
+  },
   "entrevistas:job00347": {
    "descripcion": "El fotógrafo Rogelio Zilliotti explicó en Chivilcoy por qué elige retratar estaciones de tren abandonadas y edificaciones antiguas en lugar de personas. También recordó la imagen que capturó desde Encuentro por las Artes.",
    "duracion_seg": null,
@@ -2651,6 +2672,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/asamblea-local-num-chivilcoy-contra-la-violencia-machista-memoria",
    "volanta": "Asamblea local NUM"
+  },
+  "web:09e9d4fd-267f-4983-a272-05da5d274de9": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Cristina Bracco advirtió sobre problemas de accesibilidad y tratamientos médicos CHIVILCOY.– Cristina Bracco, militante por los derechos de las personas con discapacidad y conductora radial, se expresó con respecto a las problemáticas vinculadas a la accesibilidad tanto en los domicilios como en la vía pública. Asimismo, reparó en el desconocimiento médico en relación con tratamientos que, en ocasiones, terminan discapacitando más a la persona en lugar de aportar una solución.",
+   "generado": "2026-12-05T18:25:16.178Z",
+   "id": "web:09e9d4fd-267f-4983-a272-05da5d274de9",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_2b66a80d79a545289b40adece8ac6d77~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Cristina Bracco advirtió sobre problemas de accesibilidad y tratamientos médicos",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
+   "volanta": "Chivilcoy · Salud"
   },
   "web:0c53570e-6449-450c-8dae-15e079914aec": {
    "categoria": "",
@@ -6722,6 +6762,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1ef7eb882c5aa607.mp4",
    "viral": false
   },
+  "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|tiktok": {
+   "actualizado": "2026-12-05T18:40:16.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|tiktok",
+   "creado": "2026-12-05T18:40:16.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-05T18:26:26.000Z",
+   "id": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Cristina Bracco advirtió sobre problemas de accesibilidad y tratamientos médicos\n\nLa militante Cristina Bracco visibilizó las barreras arquitectónicas que limitan la autonomía de las personas con discapacidad en sus domicilios y en la vía pública. Además, advirtió que la falta de información médica adecuada provoca intervenciones que agravan los cuadros en lugar de solucionarlos.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Cristina Bracco advirtió sobre problemas de accesibilidad y tratamientos médicos",
+   "urgente": false,
+   "vence": "2026-12-07T18:26:26.000Z",
+   "video_bytes": 11640477,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_3e62f783edd6e495.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|x": {
+   "actualizado": "2026-12-05T18:40:20.000Z",
+   "buffer_id": "6b145a95917a597feb49122b",
+   "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|x",
+   "creado": "2026-12-05T18:40:16.000Z",
+   "dueAt": "2026-12-05T18:42:34.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-05T18:26:26.000Z",
+   "id": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
+   "noticia": "nota:chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Cristina Bracco advirtió sobre problemas de accesibilidad y tratamientos médicos\n\nLa referente alertó sobre barreras de accesibilidad que limitan la autonomía. Además, señaló que la falta de información médica puede agravar la discapacidad.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Cristina Bracco advirtió sobre problemas de accesibilidad y tratamientos médicos",
+   "urgente": false,
+   "vence": "2026-12-05T20:26:26.000Z",
+   "video_bytes": 11640477,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_3e62f783edd6e495.mp4",
+   "viral": false
+  },
   "entrevistas:job00347|tiktok": {
    "actualizado": "2026-11-25T23:40:19.000Z",
    "buffer_id": "6b074c6d3610f1bc9168f44e",
@@ -6796,43 +6892,6 @@
    "titulo": "Gina Viscardi: organizar la mente para crear tras sufrir ansiedad",
    "urgente": false,
    "vence": "2026-11-27T18:00:31.000Z",
-   "video_bytes": 33022633,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00348.mp4",
-   "viral": false
-  },
-  "entrevistas:job00348|x": {
-   "actualizado": "2026-11-25T18:40:17.000Z",
-   "buffer_id": "6b072243e895bb55fb453260",
-   "clave": "entrevistas:job00348|x",
-   "creado": "2026-11-25T18:00:31.000Z",
-   "dueAt": "2026-11-25T18:02:38.000Z",
-   "enviado": "2026-11-25T18:08:52.227Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T18:00:31.000Z",
-   "id": "entrevistas:job00348",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2125652955684602002",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 42,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:ansiedad-crear-gina-mente-organizar-sufrir-viscardi",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Gina Viscardi: organizar la mente para crear tras sufrir ansiedad\n\nEn Chivilcoy, la escritora e ilustradora Gina Viscardi explicó cómo el uso riguroso de la agenda la ayudó a manejar los brotes de ansiedad y encontrar tiempo para sus proyectos.\n\nhttps://youtu.be/hdAmySX0l7o",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Gina Viscardi: organizar la mente para crear tras sufrir ansiedad",
-   "urgente": false,
-   "vence": "2026-11-25T20:00:31.000Z",
    "video_bytes": 33022633,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00348.mp4",
    "viral": false
@@ -11399,6 +11458,31 @@
    "titulo": "Chivilcoy: Contra la violencia machista: memoria, arte y reclamo en la Plaza Feminista",
    "urgente": false,
    "vence": "2026-11-27T13:01:40.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:09e9d4fd-267f-4983-a272-05da5d274de9|x": {
+   "actualizado": "2026-12-05T18:40:16.000Z",
+   "buffer_id": "",
+   "clave": "web:09e9d4fd-267f-4983-a272-05da5d274de9|x",
+   "creado": "2026-12-05T18:40:16.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-05T18:25:16.178Z",
+   "id": "web:09e9d4fd-267f-4983-a272-05da5d274de9",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
+   "noticia": "nota:chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Cristina Bracco advirtió sobre problemas de accesibilidad y tratamientos médicos",
+   "urgente": false,
+   "vence": "2026-12-05T22:25:16.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -16167,35 +16251,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b09ef72c02ca0988ab588e1",
-   "clave": "entrevistas:job00358|tiktok",
-   "cuando": "2026-11-27T21:00:34.000Z",
-   "dueAt": "2026-11-27T22:23:43.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00362|tiktok",
-   "cuando": "2026-11-27T21:20:14.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7712959864753949972"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwziihamszrj_01.mp4|x",
-   "cuando": "2026-11-27T22:00:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mwziihamszrj_01.mp4|tiktok",
-   "cuando": "2026-11-27T22:00:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
    "clave": "web:bffe1368-85f3-48b9-a81a-a5a472c88afe|x",
    "cuando": "2026-11-27T22:00:22.000Z",
    "estado": "descartado",
@@ -20324,6 +20379,37 @@
    "cuando": "2026-12-05T17:00:27.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|x",
+   "cuando": "2026-12-05T18:40:18.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|tiktok",
+   "cuando": "2026-12-05T18:40:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:09e9d4fd-267f-4983-a272-05da5d274de9|x",
+   "cuando": "2026-12-05T18:40:20.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b145a95917a597feb49122b",
+   "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|x",
+   "cuando": "2026-12-05T18:40:21.000Z",
+   "dueAt": "2026-12-05T18:42:34.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20425,7 +20511,7 @@
   "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": "2026-11-30T18:40:13.000Z",
   "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4": "2026-12-02T12:00:22.000Z",
   "bot:video_matias-zucchi_mx9mofcg5y81_01.mp4": "2026-12-05T00:00:20.000Z",
-  "entrevistas:job00282": "2026-11-05T18:20:15.000Z",
+  "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4": "2026-12-05T18:40:16.000Z",
   "entrevistas:job00283": "2026-11-05T19:00:18.000Z",
   "entrevistas:job00284": "2026-11-06T16:40:14.000Z",
   "entrevistas:job00285": "2026-11-06T17:20:14.000Z",
@@ -20711,6 +20797,7 @@
   "web:08fd2a3f-5e18-4be2-818e-34bec857979d": "2026-11-20T09:03:47.000Z",
   "web:0905cc0b-2dcc-44a0-a8b2-c7b651813a28": "2026-11-23T09:03:47.000Z",
   "web:09d582bb-d391-4be5-adf7-75cec83c05fe": "2026-11-18T10:02:51.000Z",
+  "web:09e9d4fd-267f-4983-a272-05da5d274de9": "2026-12-05T18:40:16.000Z",
   "web:0a15fc2c-0108-44f3-b021-e0f9df166285": "2026-11-23T09:03:47.000Z",
   "web:0a7c727d-6a67-4887-b808-eec9a0e44568": "2026-11-14T00:00:20.000Z",
   "web:0c53570e-6449-450c-8dae-15e079914aec": "2026-11-30T09:07:10.000Z",
