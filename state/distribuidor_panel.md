@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 05/12/2026 08:00 (hora AR) · ACTIVO
+Actualizado: 05/12/2026 08:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-05)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
