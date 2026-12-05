@@ -5544,25 +5544,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/encuentro-a-beneficio-chivilcoy-alimentos-no-perecederos-y-juguetes",
    "volanta": "Encuentro a beneficio"
   },
-  "web:f949cd3a-20b5-4eff-981f-52a316b0ff85": {
-   "categoria": "",
-   "descripcion": "Colón goleó a Bragado Club y clasificó a una nueva final El León dominó de principio a fin. Marcó presión y tuvo mucha efectividad, jugando bien para superar a Bragado Club por 109 a 44 y alcanzar una nueva final, la cuarta consecutiva en el ciclo Tamburini. Bragado Club hizo una gran campaña llegando a semifinales, siendo uno de los animadores del torneo y llevando al bicampeón a un tercer partido. Gran actuación hoy de Erbel De Pietro con 25 puntos y 5 triples seguidos; Luengo sumó 15 y...",
-   "generado": "2026-11-25T11:47:37.692Z",
-   "id": "web:f949cd3a-20b5-4eff-981f-52a316b0ff85",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_0f06d9a36e8b4e76901f08ad450b43ea~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-colon-goleo-a-bragado-club-y-clasifico-a-una-nueva",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Colón goleó a Bragado Club y clasificó a una nueva final",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-colon-goleo-a-bragado-club-y-clasifico-a-una-nueva",
-   "volanta": "Chivilcoy · Deportes"
-  },
   "web:f9d89116-1d9c-4c4a-85f0-c8b4fa1baeb2": {
    "categoria": "",
    "descripcion": "Chivilcoy: Arluchi cerrará su planta de producción y trasladará su actividad a Brasil La planta de Arluchi S.A. en el Parque Industrial de Chivilcoy dejará de producir el próximo 30 de noviembre, fecha en la que serán desvinculados 13 operarios. El cronograma fue informado durante una audiencia de conciliación realizada el miércoles 25 de noviembre en la delegación local del Ministerio de Trabajo bonaerense. Según confirmó el responsable de la dependencia, Fernando Antonelli, participaron del...",
@@ -16397,34 +16378,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:f949cd3a-20b5-4eff-981f-52a316b0ff85|x": {
-   "actualizado": "2026-11-25T12:40:33.000Z",
-   "buffer_id": "6b06cdd7a583b0c85eac8082",
-   "clave": "web:f949cd3a-20b5-4eff-981f-52a316b0ff85|x",
-   "creado": "2026-11-25T12:00:16.000Z",
-   "dueAt": "2026-11-25T13:08:23.000Z",
-   "error": "no está en el carrusel del diario de hoy (sacado de Buffer)",
-   "espera": "",
-   "estado": "descartado",
-   "generado": "2026-11-25T11:47:37.692Z",
-   "id": "web:f949cd3a-20b5-4eff-981f-52a316b0ff85",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-colon-goleo-a-bragado-club-y-clasifico-a-una-nueva",
-   "noticia": "nota:chivilcoy-deportes-colon-goleo-a-bragado-club-y-clasifico-a-una-nueva",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Colón goleó a Bragado Club y clasificó a una nueva final\n\nEl León dominó de principio a fin y superó a su rival por 109 a 44. Con este triunfo, alcanzó la cuarta final consecutiva en el ciclo Tamburini.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-colon-goleo-a-bragado-club-y-clasifico-a-una-nueva",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Colón goleó a Bragado Club y clasificó a una nueva final",
-   "urgente": false,
-   "vence": "2026-11-25T15:47:37.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:f9d89116-1d9c-4c4a-85f0-c8b4fa1baeb2|x": {
    "actualizado": "2026-11-26T13:00:20.000Z",
    "buffer_id": "6b0824069bacd0ac3d243f0c",
@@ -20747,7 +20700,6 @@
  ],
  "tandas": {
   "tiktok": [
-   "2026-11-25 10",
    "2026-11-25 18",
    "2026-11-25 21",
    "2026-11-26 10",
@@ -20776,7 +20728,8 @@
    "2026-12-03 21",
    "2026-12-04 10",
    "2026-12-04 18",
-   "2026-12-04 21"
+   "2026-12-04 21",
+   "2026-12-05 10"
   ]
  },
  "ultima_limpieza_release": "2026-12-05",
