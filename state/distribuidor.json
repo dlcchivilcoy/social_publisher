@@ -17,7 +17,7 @@
     "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-05T22:40:24.000Z"
+   "visto": "2026-12-05T23:40:31.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 4
+    "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-05T22:40:24.000Z"
+   "visto": "2026-12-05T23:40:31.000Z"
   }
  },
  "contenidos": {
@@ -95,6 +95,27 @@
    "video_mb": 6.9,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f4953f45446e3140.mp4",
    "youtube_url": "https://www.youtube.com/shorts/Ti7sguBcOCk"
+  },
+  "bot:video_claudia_mxb1e6eigw98_01.mp4": {
+   "descripcion": "Melany Santillan se consagró ganadora de los 5K en el marco del Running Solidario.\n\nLa competencia atlética tuvo un fin benéfico, destinada a colaborar con el Hospital de Moquehuá.\n\nLa atleta completó la prueba y logró quedarse con el primer lugar en la distancia mencionada.",
+   "duracion_seg": 38.6,
+   "generado": "2026-12-05T23:39:04.000Z",
+   "id": "bot:video_claudia_mxb1e6eigw98_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Melany Santillan ganó los 5K del Running Solidario",
+   "urgente": false,
+   "video_bytes": 6636215,
+   "video_mb": 6.3,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_64c35f9675e3f77f.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/tRzu7d5xfEs"
   },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4": {
    "descripcion": "Un siniestro vial se produjo en la intersección de la avenida Urquiza y calle Rivadavia, a la altura del Parque Infantil.\n\nEn el lugar colisionaron una motocicleta y una camioneta Renault Kangoo. A raíz del impacto, se convocó al servicio de emergencias médicas.\n\nUna ambulancia se presentó en el sitio para asistir y trasladar al conductor del rodado menor. Según se informó, no se reportaron personas con heridas de gravedad.",
@@ -453,68 +474,26 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_51d7acd8a088eb35.mp4",
    "youtube_url": "https://www.youtube.com/shorts/FFr3gSpAt84"
   },
-  "entrevistas:job00347": {
-   "descripcion": "El fotógrafo Rogelio Zilliotti explicó en Chivilcoy por qué elige retratar estaciones de tren abandonadas y edificaciones antiguas en lugar de personas. También recordó la imagen que capturó desde Encuentro por las Artes.",
-   "duracion_seg": null,
-   "entrevistado": "Rogelio Zilliotti",
-   "generado": "2026-11-25T17:20:13.000Z",
-   "id": "entrevistas:job00347",
+  "bot:video_matias-zucchi_mxb17565hl8d_01.mp4": {
+   "descripcion": "Se llevó a cabo la primera edición de la Copa Ciudad de Chivilcoy en las instalaciones del estadio Grilón Arena, en una jornada deportiva y solidaria que reunió a un importante marco de público.\n\nEl encuentro principal enfrentó a dos equipos capitaneados por Salva Oteiza e Iván Elizalde. En el plano meramente deportivo, la victoria quedó en manos del conjunto liderado por Oteiza.\n\nMás allá del resultado en la cancha, el evento contó con diversas actividades recreativas, juegos y numerosos sorteos destinados a los asistentes que se acercaron a participar.\n\nEl objetivo central de la iniciativa fue colaborar con la comunidad. Gracias a los alimentos y juguetes aportados por los concurrentes, el comedor Los Piruchitos resultó el gran beneficiado de esta primera edición solidaria.",
+   "duracion_seg": 64.9,
+   "generado": "2026-12-05T23:23:20.000Z",
+   "id": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4",
    "localidad": "Chivilcoy",
-   "origen": "entrevistas",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
+   "origen": "bot",
    "plataformas": [
     "x",
     "tiktok"
    ],
    "prioridad": 7,
    "tipo": "video",
-   "titulo": "Rogelio Zilliotti: por qué no saca fotos con gente",
+   "titulo": "Se disputó la primera edición de la Copa Ciudad de Chivilcoy a beneficio",
    "urgente": false,
-   "video_bytes": 21488991,
-   "video_mb": 20.5,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00347.mp4",
-   "youtube_url": "https://youtu.be/IJPHrvdbWB4"
-  },
-  "entrevistas:job00348": {
-   "descripcion": "En Chivilcoy, la escritora e ilustradora Gina Viscardi explicó cómo el uso riguroso de la agenda la ayudó a manejar los brotes de ansiedad y encontrar tiempo para sus proyectos.",
-   "duracion_seg": null,
-   "entrevistado": "Gina Viscardi",
-   "generado": "2026-11-25T18:00:31.000Z",
-   "id": "entrevistas:job00348",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Gina Viscardi: organizar la mente para crear tras sufrir ansiedad",
-   "urgente": false,
-   "video_bytes": 33022633,
-   "video_mb": 31.5,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00348.mp4",
-   "youtube_url": "https://youtu.be/hdAmySX0l7o"
-  },
-  "entrevistas:job00349": {
-   "descripcion": "El bombero voluntario de Chivilcoy, Alberto Butteri, detalló la exigencia física extrema de las competencias bomberiles, donde suben cinco pisos con cargas de 23 kilos y desplazan masas de 50 kilos.",
-   "duracion_seg": null,
-   "entrevistado": "Alberto Butteri",
-   "generado": "2026-11-25T19:00:22.000Z",
-   "id": "entrevistas:job00349",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Alberto Butteri y la durísima prueba de bomberos",
-   "urgente": false,
-   "video_bytes": 28981315,
-   "video_mb": 27.6,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00349.mp4",
-   "youtube_url": "https://youtu.be/1Ze4yGliA2k"
+   "video_bytes": 11953213,
+   "video_mb": 11.4,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_77bc7875a27134ee.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/KSHDkDfmnKU"
   },
   "entrevistas:job00353": {
    "descripcion": "Esteban Fitzsimons, responsable comercial de Ril Store en Chivilcoy, reveló el verdadero origen de marcas reconocidas de yerba como Canarias y Baldo. Explicó por qué se las asocia con Uruguay a pesar de producirse en Brasil.",
@@ -3338,25 +3317,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-chivilcoy-racing-gano-en-la-vuelta-y-este-martes-en-el-oscar",
    "volanta": "Básquet"
   },
-  "web:51250292-3f3e-4b65-8aa7-227449825ad0": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Chocaron una camioneta y una moto en Urquiza y Rivadavia CHIVILCOY.– Accidente en la intersección de avenida Urquiza y calle Rivadavia, a la altura del Parque Infantil. Se produjo un choque entre una moto y una camioneta Kangoo. Al lugar llegó una ambulancia que trasladó al conductor del motovehículo. No se reportaron heridos de gravedad.",
-   "generado": "2026-11-25T23:37:27.124Z",
-   "id": "web:51250292-3f3e-4b65-8aa7-227449825ad0",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_b0aa2b21292b4b5e854c35460e89002e~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-chocaron-una-camioneta-y-una-moto-en",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Chocaron una camioneta y una moto en Urquiza y Rivadavia",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-chocaron-una-camioneta-y-una-moto-en",
-   "volanta": "Chivilcoy · Accidente"
-  },
   "web:5162e6cd-e108-4256-af2d-a246c9d8c866": {
    "categoria": "",
    "descripcion": "Chivilcoy: La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro CHIVILCOY.– La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Popular Novaro. La colección “Gaspar Astarita”, formada con aportes de clientes y colaboradores de la cafetería, tendrá resguardo en la institución de Chivilcoy. La iniciativa busca preservar libros y documentos vinculados con la historia del tango. La Biblioteca de Tango “Gaspar Astarita”, que funcionaba en Cafetería La...",
@@ -4763,6 +4723,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/un-aprehendido-chivilcoy-allanamiento-por-comercializacion-de-drogas",
    "volanta": "Un aprehendido"
   },
+  "web:c4b860eb-8384-4680-8d24-d7853d5bd152": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Melany Santillan ganó los 5K del Running Solidario CHIVILCOY.– Melany Santillan fue la ganadora de los 5K del Running Solidario a beneficio del Hospital de Moquehuá.",
+   "generado": "2026-12-05T23:37:35.171Z",
+   "id": "web:c4b860eb-8384-4680-8d24-d7853d5bd152",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_16d4c26c4117453286cf6e5b4d09491f~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Melany Santillan ganó los 5K del Running Solidario",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
+   "volanta": "Moquehuá · Deportes"
+  },
   "web:c53a271f-c74d-4ba8-8781-ca59fb8f9e78": {
    "categoria": "",
    "descripcion": "Marcelo Speranza advirtió sobre tormentas severas y el avance del calor en Chivilcoy El meteorólogo chivilcoyano Marcelo Speranza brindó un minucioso diagnóstico acerca del escenario climático actual y adelantó el comportamiento de la atmósfera para los próximos días, durante una entrevista concedida a La Mañana del Centro. A lo largo del diálogo, el especialista desglosó los motivos detrás de los recientes episodios de tormentas con abundantes precipitaciones en lapsos acotados y fuerte...",
@@ -5180,6 +5159,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-de-primera-thiago-paolin-si-me-tocaba-hacer-cero-y-defender-o",
    "volanta": "Básquet de Primera"
+  },
+  "web:e0188ef8-b817-4a46-87c8-21c64ca78416": {
+   "categoria": "",
+   "descripcion": "Se disputó la primera edición de la Copa Ciudad de Chivilcoy a beneficio En el estadio Grilon Arena se disputó la primera edición de la Copa Ciudad de Chivilcoy entre los equipos capitaneados por Salva Oteiza e Ivan Elizalde, respectivamente. Con un lindo marco de público se realizó el juego, donde se impuso el equipo de Salva Oteiza para la anécdota. Durante la jornada se realizaron juegos y hubo muchos sorteos. El gran ganador del evento, sin dudas, fue el comedor Los Piruchitos, que...",
+   "generado": "2026-12-05T23:22:36.925Z",
+   "id": "web:e0188ef8-b817-4a46-87c8-21c64ca78416",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_105eac88a67247fabc7df444a9ea1b85~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Se disputó la primera edición de la Copa Ciudad de Chivilcoy a beneficio",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
+   "volanta": "Chivilcoy · Deportes"
   },
   "web:e5050785-ce1d-47e8-992a-27a70bf846fb": {
    "categoria": "",
@@ -5606,18 +5604,19 @@
    "viral": false
   },
   "bot:video_claudia_mxazz8sbktrk_01.mp4|x": {
-   "actualizado": "2026-12-05T23:00:23.000Z",
+   "actualizado": "2026-12-05T23:40:31.000Z",
    "buffer_id": "6b14978e1835e1e9e9f41d17",
    "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|x",
    "creado": "2026-12-05T23:00:19.000Z",
    "dueAt": "2026-12-05T23:02:09.000Z",
+   "enviado": "2026-12-05T23:02:52.314Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-05T22:58:21.000Z",
    "id": "bot:video_claudia_mxazz8sbktrk_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129350822106472648",
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
    "noticia": "nota:moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
    "origen": "bot",
@@ -5715,18 +5714,19 @@
    "viral": false
   },
   "bot:video_claudia_mxb0pm001zxl_01.mp4|x": {
-   "actualizado": "2026-12-05T23:20:21.000Z",
+   "actualizado": "2026-12-05T23:40:31.000Z",
    "buffer_id": "6b149c361c202fc1dc33184f",
    "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|x",
    "creado": "2026-12-05T23:20:14.000Z",
    "dueAt": "2026-12-05T23:22:55.000Z",
+   "enviado": "2026-12-05T23:23:05.757Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-05T23:19:02.000Z",
    "id": "bot:video_claudia_mxb0pm001zxl_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129355911709794762",
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
    "noticia": "nota:moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
    "origen": "bot",
@@ -5740,6 +5740,62 @@
    "vence": "2026-12-06T01:19:02.000Z",
    "video_bytes": 7210495,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f4953f45446e3140.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok": {
+   "actualizado": "2026-12-05T23:40:24.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok",
+   "creado": "2026-12-05T23:40:24.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-05T23:39:04.000Z",
+   "id": "bot:video_claudia_mxb1e6eigw98_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Melany Santillan ganó los 5K del Running Solidario\n\nMelany Santillan se consagró ganadora de los 5K en el marco del Running Solidario. La competencia atlética tuvo un fin benéfico, destinada a colaborar con el Hospital de Moquehuá. La atleta completó la prueba y logró quedarse con el primer lugar en la distancia mencionada.\n\nhttps://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Melany Santillan ganó los 5K del Running Solidario",
+   "urgente": false,
+   "vence": "2026-12-07T23:39:04.000Z",
+   "video_bytes": 6636215,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_64c35f9675e3f77f.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxb1e6eigw98_01.mp4|x": {
+   "actualizado": "2026-12-05T23:40:31.000Z",
+   "buffer_id": "6b14a0f06f7991d6c5f33fc9",
+   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|x",
+   "creado": "2026-12-05T23:40:24.000Z",
+   "dueAt": "2026-12-05T23:48:47.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-05T23:39:04.000Z",
+   "id": "bot:video_claudia_mxb1e6eigw98_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
+   "noticia": "nota:moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Melany Santillan ganó los 5K del Running Solidario\n\nLa competencia atlética tuvo un fin benéfico, destinada a colaborar con el Hospital de Moquehuá. La atleta completó la prueba y logró el primer lugar.\n\nhttps://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Melany Santillan ganó los 5K del Running Solidario",
+   "urgente": false,
+   "vence": "2026-12-06T01:39:04.000Z",
+   "video_bytes": 6636215,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_64c35f9675e3f77f.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|tiktok": {
@@ -6985,121 +7041,60 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_51d7acd8a088eb35.mp4",
    "viral": false
   },
-  "entrevistas:job00347|tiktok": {
-   "actualizado": "2026-11-25T23:40:19.000Z",
-   "buffer_id": "6b074c6d3610f1bc9168f44e",
+  "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok": {
+   "actualizado": "2026-12-05T23:40:24.000Z",
+   "buffer_id": "",
    "categoria": "",
-   "clave": "entrevistas:job00347|tiktok",
-   "creado": "2026-11-25T17:20:13.000Z",
-   "dueAt": "2026-11-25T23:03:35.000Z",
-   "enviado": "2026-11-25T23:05:39.788Z",
+   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok",
+   "creado": "2026-12-05T23:40:24.000Z",
+   "dueAt": "",
    "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T17:20:13.000Z",
-   "id": "entrevistas:job00347",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-05T23:23:20.000Z",
+   "id": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4",
    "intentos": 0,
-   "link": "https://www.tiktok.com/@diarioyradio/video/7712248751217265940?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricas": {
-    "averageTimeWatched": 3.81,
-    "comments": 0,
-    "engagementRate": 0,
-    "reach": 28,
-    "reactions": 0,
-    "shares": 0,
-    "totalTimeWatched": 11.93,
-    "views": 101
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
+   "origen": "bot",
    "plataforma": "tiktok",
    "prioridad": 7,
-   "texto": "Rogelio Zilliotti: por qué no saca fotos con gente\n\nEl fotógrafo Rogelio Zilliotti explicó en Chivilcoy por qué elige retratar estaciones de tren abandonadas y edificaciones antiguas en lugar de personas. También recordó la imagen que capturó desde Encuentro por las Artes.\n\nhttps://youtu.be/IJPHrvdbWB4\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto": "Se disputó la primera edición de la Copa Ciudad de Chivilcoy a beneficio\n\nEl evento deportivo y solidario se realizó en el estadio Grilón Arena ante un importante marco de público, con actividades recreativas y sorteos. Gracias a los alimentos y juguetes aportados por los asistentes, el comedor Los Piruchitos resultó el gran beneficiado de la jornada.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de\n\n#chivilcoy #diariolacampaña #radiodelcentro",
    "texto_v": 2,
    "tipo": "video",
-   "titulo": "Rogelio Zilliotti: por qué no saca fotos con gente",
+   "titulo": "Se disputó la primera edición de la Copa Ciudad de Chivilcoy a beneficio",
    "urgente": false,
-   "vence": "2026-11-27T17:20:13.000Z",
-   "video_bytes": 21488991,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00347.mp4",
+   "vence": "2026-12-07T23:23:20.000Z",
+   "video_bytes": 11953213,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_77bc7875a27134ee.mp4",
    "viral": false
   },
-  "entrevistas:job00348|tiktok": {
-   "actualizado": "2026-11-25T23:40:19.000Z",
-   "buffer_id": "6b074c6c3610f1bc9168f34a",
-   "categoria": "",
-   "clave": "entrevistas:job00348|tiktok",
-   "creado": "2026-11-25T18:00:31.000Z",
-   "dueAt": "2026-11-25T22:43:21.000Z",
-   "enviado": "2026-11-25T22:45:13.857Z",
+  "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|x": {
+   "actualizado": "2026-12-05T23:40:31.000Z",
+   "buffer_id": "6b14a0f06f7991d6c5f33f76",
+   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|x",
+   "creado": "2026-12-05T23:40:24.000Z",
+   "dueAt": "2026-12-05T23:42:33.000Z",
    "error": "",
    "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T18:00:31.000Z",
-   "id": "entrevistas:job00348",
+   "estado": "programado",
+   "generado": "2026-12-05T23:23:20.000Z",
+   "id": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4",
    "intentos": 0,
-   "link": "https://www.tiktok.com/@diarioyradio/video/7712243507338939654?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricas": {
-    "averageTimeWatched": 4.98,
-    "comments": 0,
-    "engagementRate": 1.65,
-    "reach": 14,
-    "reactions": 2,
-    "shares": 1,
-    "totalTimeWatched": 18.58,
-    "views": 182
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
+   "noticia": "nota:chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
+   "origen": "bot",
+   "plataforma": "x",
    "prioridad": 7,
-   "texto": "Gina Viscardi: organizar la mente para crear tras sufrir ansiedad\n\nEn Chivilcoy, la escritora e ilustradora Gina Viscardi explicó cómo el uso riguroso de la agenda la ayudó a manejar los brotes de ansiedad y encontrar tiempo para sus proyectos.\n\nhttps://youtu.be/hdAmySX0l7o\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto": "Se disputó la primera edición de la Copa Ciudad de Chivilcoy a beneficio\n\nEl encuentro en el estadio Grilón Arena reunió alimentos y juguetes para el comedor Los Piruchitos. El equipo de Oteiza ganó el partido principal.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
    "texto_v": 2,
    "tipo": "video",
-   "titulo": "Gina Viscardi: organizar la mente para crear tras sufrir ansiedad",
+   "titulo": "Se disputó la primera edición de la Copa Ciudad de Chivilcoy a beneficio",
    "urgente": false,
-   "vence": "2026-11-27T18:00:31.000Z",
-   "video_bytes": 33022633,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00348.mp4",
-   "viral": false
-  },
-  "entrevistas:job00349|tiktok": {
-   "actualizado": "2026-11-25T23:40:19.000Z",
-   "buffer_id": "6b074c6bb39ac731b6fdcb87",
-   "categoria": "",
-   "clave": "entrevistas:job00349|tiktok",
-   "creado": "2026-11-25T19:00:22.000Z",
-   "dueAt": "2026-11-25T22:23:54.000Z",
-   "enviado": "2026-11-25T22:25:43.841Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T19:00:22.000Z",
-   "id": "entrevistas:job00349",
-   "intentos": 0,
-   "link": "https://www.tiktok.com/@diarioyradio/video/7712238450640047367?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-   "metricas": {
-    "averageTimeWatched": 7.04,
-    "comments": 0,
-    "engagementRate": 3.64,
-    "reach": 5,
-    "reactions": 4,
-    "shares": 0,
-    "totalTimeWatched": 18.18,
-    "views": 110
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Alberto Butteri y la durísima prueba de bomberos\n\nEl bombero voluntario de Chivilcoy, Alberto Butteri, detalló la exigencia física extrema de las competencias bomberiles, donde suben cinco pisos con cargas de 23 kilos y desplazan masas de 50 kilos.\n\nhttps://youtu.be/1Ze4yGliA2k\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Alberto Butteri y la durísima prueba de bomberos",
-   "urgente": false,
-   "vence": "2026-11-27T19:00:22.000Z",
-   "video_bytes": 28981315,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00349.mp4",
+   "vence": "2026-12-06T01:23:20.000Z",
+   "video_bytes": 11953213,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_77bc7875a27134ee.mp4",
    "viral": false
   },
   "entrevistas:job00353|tiktok": {
@@ -12516,31 +12511,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:51250292-3f3e-4b65-8aa7-227449825ad0|x": {
-   "actualizado": "2026-11-25T23:40:16.000Z",
-   "buffer_id": "",
-   "clave": "web:51250292-3f3e-4b65-8aa7-227449825ad0|x",
-   "creado": "2026-11-25T23:40:16.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-11-25T23:37:27.124Z",
-   "id": "web:51250292-3f3e-4b65-8aa7-227449825ad0",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-chocaron-una-camioneta-y-una-moto-en",
-   "noticia": "nota:chivilcoy-accidente-chivilcoy-chocaron-una-camioneta-y-una-moto-en",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Chocaron una camioneta y una moto en Urquiza y Rivadavia",
-   "urgente": false,
-   "vence": "2026-11-26T03:37:27.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:5162e6cd-e108-4256-af2d-a246c9d8c866|x": {
    "actualizado": "2026-11-29T00:40:13.000Z",
    "buffer_id": "",
@@ -14839,6 +14809,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:c4b860eb-8384-4680-8d24-d7853d5bd152|x": {
+   "actualizado": "2026-12-05T23:40:24.000Z",
+   "buffer_id": "",
+   "clave": "web:c4b860eb-8384-4680-8d24-d7853d5bd152|x",
+   "creado": "2026-12-05T23:40:24.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-05T23:37:35.171Z",
+   "id": "web:c4b860eb-8384-4680-8d24-d7853d5bd152",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
+   "noticia": "nota:moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Melany Santillan ganó los 5K del Running Solidario",
+   "urgente": false,
+   "vence": "2026-12-06T03:37:35.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:c53a271f-c74d-4ba8-8781-ca59fb8f9e78|x": {
    "actualizado": "2026-11-26T09:40:13.000Z",
    "buffer_id": "6b07f6cb63939e1d0089f693",
@@ -15571,6 +15566,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:e0188ef8-b817-4a46-87c8-21c64ca78416|x": {
+   "actualizado": "2026-12-05T23:40:24.000Z",
+   "buffer_id": "",
+   "clave": "web:e0188ef8-b817-4a46-87c8-21c64ca78416|x",
+   "creado": "2026-12-05T23:40:24.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-05T23:22:36.925Z",
+   "id": "web:e0188ef8-b817-4a46-87c8-21c64ca78416",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
+   "noticia": "nota:chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Se disputó la primera edición de la Copa Ciudad de Chivilcoy a beneficio",
+   "urgente": false,
+   "vence": "2026-12-06T03:22:36.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:e5050785-ce1d-47e8-992a-27a70bf846fb|x": {
    "actualizado": "2026-12-02T12:00:22.000Z",
    "buffer_id": "",
@@ -16175,74 +16195,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31241/fuerte-descargo-del-automovilista-aprehendido-denuncio-maltratos-una-multa-de-702-mil-pesos-y-acusaciones-falsas.html|x",
-   "cuando": "2026-11-28T09:00:28.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31240/volvio-el-calor-y-regreso-el-humo-nuevo-incendio-en-el-basural-municipal-en-medio-de-la-polemica-por-los-fondos-para-obras.html|x",
-   "cuando": "2026-11-28T09:00:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x",
-   "cuando": "2026-11-28T09:00:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://elregionaldigital.com.ar/un-nuevo-hecho-de-abigeato-en-un-campo-de-9-de-julio-mataron-dos-terneros-de-240-kilos/|x",
-   "cuando": "2026-11-28T09:00:30.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "policiales:https://lobos24.com.ar/2026/11/27/tres-sujetos-del-conurbano-aprehendidos-en-lobos-las-investigan-por-el-robo-de-ruedas-de-auxilio/|x",
-   "cuando": "2026-11-28T09:00:30.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/dos-salidas-de-bomberos-por-emergencias.html|x",
-   "cuando": "2026-11-28T09:00:30.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31241/fuerte-descargo-del-automovilista-aprehendido-denuncio-maltratos-una-multa-de-702-mil-pesos-y-acusaciones-falsas.html|x",
-   "cuando": "2026-11-28T09:00:30.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31240/volvio-el-calor-y-regreso-el-humo-nuevo-incendio-en-el-basural-municipal-en-medio-de-la-polemica-por-los-fondos-para-obras.html|x",
-   "cuando": "2026-11-28T09:00:30.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x",
-   "cuando": "2026-11-28T09:00:30.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "web:612c2070-4d65-458b-8dc5-e8ffb611d163|x",
-   "cuando": "2026-11-28T15:00:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:612c2070-4d65-458b-8dc5-e8ffb611d163|x",
    "cuando": "2026-11-28T15:00:19.000Z",
@@ -20345,6 +20297,80 @@
    "cuando": "2026-12-05T23:20:22.000Z",
    "dueAt": "2026-12-05T23:22:55.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|x",
+   "cuando": "2026-12-05T23:40:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok",
+   "cuando": "2026-12-05T23:40:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|x",
+   "cuando": "2026-12-05T23:40:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok",
+   "cuando": "2026-12-05T23:40:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:c4b860eb-8384-4680-8d24-d7853d5bd152|x",
+   "cuando": "2026-12-05T23:40:31.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "clave": "web:e0188ef8-b817-4a46-87c8-21c64ca78416|x",
+   "cuando": "2026-12-05T23:40:31.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|x",
+   "cuando": "2026-12-05T23:40:31.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129350822106472648"
+  },
+  {
+   "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|x",
+   "cuando": "2026-12-05T23:40:31.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129355911709794762"
+  },
+  {
+   "buffer_id": "6b14a0f06f7991d6c5f33f76",
+   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|x",
+   "cuando": "2026-12-05T23:40:32.000Z",
+   "dueAt": "2026-12-05T23:42:33.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b14a0f06f7991d6c5f33fc9",
+   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|x",
+   "cuando": "2026-12-05T23:40:32.000Z",
+   "dueAt": "2026-12-05T23:48:47.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20382,7 +20408,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-05",
- "ultima_sync": "2026-12-05T22:40:24.000Z",
+ "ultima_sync": "2026-12-05T23:40:31.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20406,6 +20432,7 @@
   "bot:video_claudia_mxazz8sbktrk_01.mp4": "2026-12-05T23:00:19.000Z",
   "bot:video_claudia_mxb00upmmrud_01.mp4": "2026-12-05T23:20:14.000Z",
   "bot:video_claudia_mxb0pm001zxl_01.mp4": "2026-12-05T23:20:14.000Z",
+  "bot:video_claudia_mxb1e6eigw98_01.mp4": "2026-12-05T23:40:24.000Z",
   "bot:video_matias-zucchi_mw4ad2q6t68d_01.mp4": "2026-11-06T01:40:13.000Z",
   "bot:video_matias-zucchi_mw6qhfehknag_01.mp4": "2026-11-07T18:40:16.000Z",
   "bot:video_matias-zucchi_mw71kzwe3p1w_01.mp4": "2026-11-08T00:00:16.000Z",
@@ -20450,6 +20477,7 @@
   "bot:video_matias-zucchi_mx9mofcg5y81_01.mp4": "2026-12-05T00:00:20.000Z",
   "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4": "2026-12-05T18:40:16.000Z",
   "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4": "2026-12-05T22:00:19.000Z",
+  "bot:video_matias-zucchi_mxb17565hl8d_01.mp4": "2026-12-05T23:40:24.000Z",
   "entrevistas:job00284": "2026-11-06T16:40:14.000Z",
   "entrevistas:job00285": "2026-11-06T17:20:14.000Z",
   "entrevistas:job00286": "2026-11-06T17:40:14.000Z",
@@ -20601,7 +20629,6 @@
   "policiales:https://noticiasgilenses.com.ar/otra-muerte-que-desnuda-un-problema-al-que-las-autoridades-no-le-encuentran-solucion/": "2026-11-17T00:20:16.000Z",
   "policiales:https://noticiasgilenses.com.ar/preocupan-los-robos-de-herramientas-de-trabajo-en-obras-en-construccion/": "2026-12-01T09:00:20.000Z",
   "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/": "2026-12-04T02:20:14.000Z",
-  "policiales:https://noticiasgilenses.com.ar/violento-robo-en-el-candil-recuperan-el-vehiculo-sustraido/": "2026-11-05T23:40:18.000Z",
   "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/": "2026-12-01T02:20:16.000Z",
   "policiales:https://noticiasmercedes.com/policia-de-mercedes-condenado-por-abusos-sexuales-en-su-casa-cobrando-2-364-000/": "2026-11-20T09:00:18.000Z",
   "policiales:https://semanariodejunin.com.ar/nota/76336/chivilcoy-una-beba-fue-internada-con-signos-de-abuso-y-su-madre-denuncio-al-padre": "2026-11-06T22:40:13.000Z",
@@ -21083,6 +21110,7 @@
   "web:c4854cf8-a2b0-40af-8957-20584264a3a0": "2026-11-18T12:20:15.000Z",
   "web:c485a97b-ff68-4c59-8ea1-6c3717fa4155": "2026-11-10T10:02:42.000Z",
   "web:c49926c9-8b4a-4b9b-b4c1-2a5d2304a0c6": "2026-11-09T10:02:37.000Z",
+  "web:c4b860eb-8384-4680-8d24-d7853d5bd152": "2026-12-05T23:40:24.000Z",
   "web:c50043a5-8e6c-4be2-b1a2-f6974b815d4e": "2026-11-19T21:40:26.000Z",
   "web:c53a271f-c74d-4ba8-8781-ca59fb8f9e78": "2026-11-26T09:06:23.000Z",
   "web:c5dcbdf6-22c2-4d42-aeae-daae2b49654b": "2026-11-12T22:00:19.000Z",
@@ -21142,6 +21170,7 @@
   "web:de88d412-54b4-470f-b2e9-11fac9bfc287": "2026-11-27T09:04:17.000Z",
   "web:df5bc5d5-81e6-4f5c-b398-bc0a2cfc2589": "2026-11-06T10:02:35.000Z",
   "web:dff2919f-87e9-412c-b3c3-1059030baf2e": "2026-12-04T09:07:13.000Z",
+  "web:e0188ef8-b817-4a46-87c8-21c64ca78416": "2026-12-05T23:40:24.000Z",
   "web:e09c5f60-c7ea-4314-b2f8-d99f1c806132": "2026-11-13T10:02:41.000Z",
   "web:e0d6be2b-ab30-47c7-9857-ff090fd4e45b": "2026-11-19T09:05:46.000Z",
   "web:e3c0a836-b40d-420b-b76b-e8a9f383a162": "2026-11-19T09:05:46.000Z",
