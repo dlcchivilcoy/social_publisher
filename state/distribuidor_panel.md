@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 04/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 04/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-04)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 04/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 1 | 0 |
+| Reels policiales | X | 6 | 1 | 0 | 2 | 0 | 1 | 0 |
 | Notas web | X | 15 | 7 | 0 | 0 | 0 | 0 | 12 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,14 @@ Actualizado: 04/12/2026 23:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- X · Reels policiales · Esclarecen tres robos y detienen a varias personas tras múltiples operativos en  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Reels policiales · Cayó un joven de 19 años prófugo con cocaína en el barrio Capilla de Loreto — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-04T21:00 programado entrevistas:job00387|tiktok 
-- 2026-12-04T21:00 programado entrevistas:job00386|tiktok 
 - 2026-12-04T21:00 programado entrevistas:job00385|tiktok 
 - 2026-12-04T21:00 programado entrevistas:job00384|tiktok 
 - 2026-12-04T21:00 programado entrevistas:job00383|tiktok 
@@ -59,3 +58,5 @@ Actualizado: 04/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-05T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/accidente 
 - 2026-12-05T02:20 recibido policiales:https://www.diariodemocracia.com/policiales/34896 
 - 2026-12-05T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/accidente 
+- 2026-12-05T02:40 recibido policiales:https://junin24.com/policiales/operativos-policia 
+- 2026-12-05T02:40 enviado policiales:https://www.chacabuquero.com.ar/2026/12/accidente 

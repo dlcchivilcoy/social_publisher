@@ -17,7 +17,7 @@
     "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-05T00:20:15.000Z"
+   "visto": "2026-12-05T02:40:19.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 14
    },
    "pausado": false,
-   "visto": "2026-12-05T00:20:15.000Z"
+   "visto": "2026-12-05T02:40:19.000Z"
   }
  },
  "contenidos": {
@@ -1560,6 +1560,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-26_0134_01_junin_recuperan-veh-culos-robados-y-.mp4",
    "volanta": "Operativos policiales en Junín",
    "youtube_url": "https://youtube.com/shorts/op0jhc-VnlA"
+  },
+  "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto": {
+   "categoria": "robo",
+   "descripcion": "Tres hechos delictivos fueron resueltos por la policía en Junín y Saforcada mediante allanamientos y controles. Hay varios aprehendidos y se recuperaron elementos sustraídos.",
+   "distancia_km": 91.2,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-05T02:31:32.000Z",
+   "id": "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto",
+   "localidad": "Junín",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-esclarecieron-tres-hechos-de-robo-y-hurto-tras-diversos-0b6af7",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "La policía desarticuló distintos hechos delictivos en Junín y Saforcada tras una serie de operativos.\n\nHubo allanamientos, aprehensiones y secuestro de elementos robados.\n\nInterviene la fiscalía correspondiente en todas las causas.\n\n📲 Más noticias de Junín en www.diariolacampaña.com.ar\n\n#Junin #Policiales #Seguridad #BuenosAires",
+   "tipo": "video",
+   "titulo": "Esclarecen tres robos y detienen a varias personas tras múltiples operativos en Junín",
+   "urgente": false,
+   "video_bytes": 86758,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-05_0134_04_junin_esclarecen-tres-robos-y-detien.mp4",
+   "volanta": "Operativos policiales en Junín",
+   "youtube_url": "https://youtube.com/shorts/zRxX2-LoLB0"
   },
   "policiales:https://lobos24.com.ar/2026/11/24/informacion-de-prensa-cinco-procedimientos-policiales-en-lobos-demorados-por-robos-violacion-de-domicilio-y-desobediencia/": {
    "categoria": "otro_policial",
@@ -4132,25 +4158,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/por-una-argentina-sin-hambre-la-organizacion-te-ayudo-impulsa-la",
    "volanta": "Por una Argentina sin hambre"
-  },
-  "web:7de0c278-06b2-46a5-b5cf-f664ea3eb882": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Deportivo Colón y Racing Club jugarán la final del Torneo Clausura CHIVILCOY.– Semifinal del Torneo Clausura de Básquet de Primera División: Deportivo Colón venció por 109 a 44 a Bragado Club. De esta manera, Deportivo Colón y Racing Club son los finalistas.",
-   "generado": "2026-11-25T02:20:11.201Z",
-   "id": "web:7de0c278-06b2-46a5-b5cf-f664ea3eb882",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_4953cf75124f41bf8611adaef4ad82e6~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-deportivo-colon-y-racing-club-jugaran-la",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Deportivo Colón y Racing Club jugarán la final del Torneo Clausura",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-deportivo-colon-y-racing-club-jugaran-la",
-   "volanta": "Chivilcoy · Deportes"
   },
   "web:80364ba0-4c1a-45c6-9d40-06eb53d67897": {
    "categoria": "",
@@ -10538,6 +10545,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-26_0134_01_junin_recuperan-veh-culos-robados-y-.mp4",
    "viral": false
   },
+  "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto|x": {
+   "actualizado": "2026-12-05T02:40:17.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto|x",
+   "creado": "2026-12-05T02:40:17.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-05T02:31:32.000Z",
+   "id": "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-esclarecieron-tres-hechos-de-robo-y-hurto-tras-diversos-0b6af7",
+   "noticia": "nota:junin-esclarecieron-tres-hechos-de-robo-y-hurto-tras-diversos-0b6af7",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Esclarecen tres robos y detienen a varias personas tras múltiples operativos en Junín\n\nLa policía resolvió tres hechos en Junín y Saforcada mediante allanamientos y controles. Hay varios aprehendidos y se recuperaron elementos sustraídos.\n\nhttps://www.diariolacampaña.com.ar/n/junin-esclarecieron-tres-hechos-de-robo-y-hurto-tras-diversos-0b6af7",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Esclarecen tres robos y detienen a varias personas tras múltiples operativos en Junín",
+   "urgente": false,
+   "vence": "2026-12-05T04:31:32.000Z",
+   "video_bytes": 86758,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-05_0134_04_junin_esclarecen-tres-robos-y-detien.mp4",
+   "viral": false
+  },
   "policiales:https://lobos24.com.ar/2026/11/24/informacion-de-prensa-cinco-procedimientos-policiales-en-lobos-demorados-por-robos-violacion-de-domicilio-y-desobediencia/|x": {
    "actualizado": "2026-11-25T09:00:37.000Z",
    "buffer_id": "",
@@ -11137,18 +11172,19 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html|x": {
-   "actualizado": "2026-12-05T02:20:16.000Z",
+   "actualizado": "2026-12-05T02:40:19.000Z",
    "buffer_id": "6b1374e0440ea31429525813",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html|x",
    "creado": "2026-12-05T02:20:13.000Z",
    "dueAt": "2026-12-05T02:23:51.000Z",
+   "enviado": "2026-12-05T02:24:03.772Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-05T02:03:18.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129039065651597567",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-bomberos-debieron-acudir-por-un-incendio-registrado-70ea80",
    "noticia": "nota:chacabuco-bomberos-debieron-acudir-por-un-incendio-registrado-70ea80",
    "origen": "policiales",
@@ -14291,33 +14327,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:7de0c278-06b2-46a5-b5cf-f664ea3eb882|x": {
-   "actualizado": "2026-11-25T02:20:19.000Z",
-   "buffer_id": "",
-   "clave": "web:7de0c278-06b2-46a5-b5cf-f664ea3eb882|x",
-   "creado": "2026-11-25T02:20:14.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-25T02:20:11.201Z",
-   "id": "web:7de0c278-06b2-46a5-b5cf-f664ea3eb882",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-deportivo-colon-y-racing-club-jugaran-la",
-   "noticia": "nota:chivilcoy-deportes-chivilcoy-deportivo-colon-y-racing-club-jugaran-la",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Deportivo Colón y Racing Club jugarán la final del Torneo Clausura\n\nDeportivo Colón venció por 109 a 44 a Bragado Club en la semifinal del Torneo Clausura de Básquet de Primera División.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-deportivo-colon-y-racing-club-jugaran-la",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Deportivo Colón y Racing Club jugarán la final del Torneo Clausura",
-   "urgente": false,
-   "vence": "2026-11-25T06:20:11.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:80364ba0-4c1a-45c6-9d40-06eb53d67897|x": {
    "actualizado": "2026-11-27T23:20:18.000Z",
    "buffer_id": "",
@@ -17335,19 +17344,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00362",
-   "cuando": "2026-11-27T19:00:18.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00362|x",
-   "cuando": "2026-11-27T19:00:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "clave": "entrevistas:job00362|tiktok",
    "cuando": "2026-11-27T19:00:20.000Z",
@@ -21493,6 +21489,20 @@
    "cuando": "2026-12-05T02:20:17.000Z",
    "dueAt": "2026-12-05T02:23:51.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto|x",
+   "cuando": "2026-12-05T02:40:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html|x",
+   "cuando": "2026-12-05T02:40:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129039065651597567"
   }
  ],
  "tandas": {
@@ -21530,7 +21540,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-05",
- "ultima_sync": "2026-12-05T00:20:15.000Z",
+ "ultima_sync": "2026-12-05T02:40:19.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -21735,6 +21745,7 @@
   "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto": "2026-11-30T02:20:12.000Z",
   "policiales:https://junin24.com/policiales/esclarecen-un-hurto-tras-un-allanamiento-en-el-barrio-la-celeste-y-atrapan-a-un-sujeto-que-intento-entrar-a-una-casa-con-destornilladores": "2026-11-14T22:40:13.000Z",
   "policiales:https://junin24.com/policiales/operativos-en-junin-recuperaron-una-motocicleta-robada-en-el-barrio-foetra-y-una-bicicleta-sustraida-tras-un-allanamiento": "2026-11-26T02:20:23.000Z",
+  "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto": "2026-12-05T02:40:17.000Z",
   "policiales:https://junin24.com/policiales/rapido-accionar-policial-en-junin-recuperan-una-motocicleta-robada-en-menos-de-dos-horas-tras-seguirla-por-las-camaras-del-com": "2026-11-18T00:40:14.000Z",
   "policiales:https://laopinionline.ar/articulo/salto-secuestraron-una-camioneta-por-graves-infracciones-y-desarticularon-una-fiesta-clandestina": "2026-11-09T23:20:16.000Z",
   "policiales:https://lobos24.com.ar/2026/11/09/policiales-robaron-3-millones-de-una-inmobiliaria-y-un-joven-murio-en-un-siniestro-vial/": "2026-11-09T22:40:14.000Z",
