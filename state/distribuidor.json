@@ -17,7 +17,7 @@
     "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-05T21:20:24.000Z"
+   "visto": "2026-12-05T22:40:24.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,34 +26,13 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 3
+    "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-05T21:20:24.000Z"
+   "visto": "2026-12-05T22:40:24.000Z"
   }
  },
  "contenidos": {
-  "bot:video_matias-zucchi_mwwi0l704484_01.mp4": {
-   "descripcion": "Un delincuente forzó el acceso al local de telefonía celular Plackcell, ubicado en avenida Avellaneda 70, durante la madrugada del 25 de noviembre. Los responsables del comercio descubrieron la situación cerca de las 9, al llegar para abrir sus puertas e iniciar la jornada laboral.\n\nLa secuencia quedó registrada por una cámara de seguridad del establecimiento. Las imágenes captaron a una persona con el rostro cubierto con un casco de moto, quien empujó de forma reiterada la puerta de blindex hasta vencer el mecanismo de la cerradura.\n\nUna vez adentro del salón de ventas, el intruso revisó el sector del mostrador y posteriormente se dio a la fuga. En una primera inspección ocular, los propietarios no constataron faltantes de mercadería, aunque el hecho provocó daños materiales en la abertura de vidrio y en el sistema de cierre.\n\nEs el segundo episodio de estas características que sufre el mismo comercio en lo que va del año. Ante lo sucedido, se radicó la denuncia policial correspondiente y los videos de las cámaras de vigilancia quedaron a disposición de los investigadores para intentar identificar al autor.",
-   "duracion_seg": 31.5,
-   "generado": "2026-11-25T19:37:03.000Z",
-   "id": "bot:video_matias-zucchi_mwwi0l704484_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-forzaron-la-entrada-del-comercio",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Forzaron la entrada del comercio Plackcell por segunda vez en el año",
-   "urgente": false,
-   "video_bytes": 1027557,
-   "video_mb": 1.0,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_dd03ae8cb25ddca6.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/8n_mJd7GchY"
-  },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4": {
    "descripcion": "Un siniestro vial se produjo en la intersección de la avenida Urquiza y calle Rivadavia, a la altura del Parque Infantil.\n\nEn el lugar colisionaron una motocicleta y una camioneta Renault Kangoo. A raíz del impacto, se convocó al servicio de emergencias médicas.\n\nUna ambulancia se presentó en el sitio para asistir y trasladar al conductor del rodado menor. Según se informó, no se reportaron personas con heridas de gravedad.",
    "duracion_seg": 9.3,
@@ -473,69 +452,6 @@
    "video_mb": 27.6,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00349.mp4",
    "youtube_url": "https://youtu.be/1Ze4yGliA2k"
-  },
-  "entrevistas:job00350": {
-   "descripcion": "En Chivilcoy, Chechu del proyecto Laberintoh explicó cómo se relacionan el dolor, el placer y el consentimiento en las prácticas íntimas.",
-   "duracion_seg": null,
-   "entrevistado": "Chechu",
-   "generado": "2026-11-25T19:40:15.000Z",
-   "id": "entrevistas:job00350",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Chechu de Laberintoh explica el dolor y el placer",
-   "urgente": false,
-   "video_bytes": 31076295,
-   "video_mb": 29.6,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00350.mp4",
-   "youtube_url": "https://youtu.be/VpRnl6u9Tx0"
-  },
-  "entrevistas:job00351": {
-   "descripcion": "En Chivilcoy, la médica dermatóloga Romina Serrano explicó la relevancia de la vitamina D y su déficit en enfermedades inflamatorias como la psoriasis. Conocé por qué es clave reponerla por vía oral.",
-   "duracion_seg": null,
-   "entrevistado": "Romina Serrano",
-   "generado": "2026-11-25T20:20:15.000Z",
-   "id": "entrevistas:job00351",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Romina Serrano: la vitamina D funciona como una hormona",
-   "urgente": false,
-   "video_bytes": 39092077,
-   "video_mb": 37.3,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00351.mp4",
-   "youtube_url": "https://youtu.be/9uX07FNNcRA"
-  },
-  "entrevistas:job00352": {
-   "descripcion": "El profesor Joaquín Gardella contó cómo avanza en Chivilcoy la campaña comunitaria para comprar un nuevo piano para el Conservatorio Alberto Williams a través del valor simbólico de sus 88 teclas.",
-   "duracion_seg": null,
-   "entrevistado": "Joaquín Gardella",
-   "generado": "2026-11-25T21:00:19.000Z",
-   "id": "entrevistas:job00352",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Joaquín Gardella: colecta para el piano del Conservatorio",
-   "urgente": false,
-   "video_bytes": 23317991,
-   "video_mb": 22.2,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00352.mp4",
-   "youtube_url": "https://youtu.be/c_Jma3dTl5k"
   },
   "entrevistas:job00353": {
    "descripcion": "Esteban Fitzsimons, responsable comercial de Ril Store en Chivilcoy, reveló el verdadero origen de marcas reconocidas de yerba como Canarias y Baldo. Explicó por qué se las asocia con Uruguay a pesar de producirse en Brasil.",
@@ -4556,25 +4472,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/salud-publica-chivilcoy-florencia-mesplet-analizo-la-situacion-del",
    "volanta": "Salud Pública"
   },
-  "web:b0b9173e-bae3-4c9c-a326-c2f824151b29": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Allanaron una vivienda y secuestraron elementos por un hurto en un auto Personal de la Estación de Policía Comunal y de la SubDDI Chivilcoy llevó adelante un allanamiento en el marco de una investigación por un hurto denunciado durante la jornada de este miércoles 25 de noviembre. La denuncia fue radicada por un vecino, quien constató el faltante de varios elementos del interior de su automóvil Volkswagen Gol, que se encontraba estacionado frente a su domicilio, ubicado en la calle...",
-   "generado": "2026-11-25T22:29:14.061Z",
-   "id": "web:b0b9173e-bae3-4c9c-a326-c2f824151b29",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_7a7bd9a46ce546dca92dc249c84b5517~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-allanaron-una-vivienda-y-secuestraron",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Allanaron una vivienda y secuestraron elementos por un hurto en un auto",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-allanaron-una-vivienda-y-secuestraron",
-   "volanta": "Chivilcoy · Policiales"
-  },
   "web:b0c4567c-9a3c-445c-89b9-0994cd239b90": {
    "categoria": "",
    "descripcion": "Chivilcoy: Torneo Clausura de Primera División: Quedaron programados los octavos de final del Clausura, se juegan entre sábado y domingo CHIVILCOY.– La nueva instancia eliminatoria se disputará entre el sábado 28 y el domingo 29 de noviembre. Los equipos mejor ubicados en la fase regular tendrán ventaja de localía, pero en caso de empate habrá definición por penales. Concluyó la etapa regular y el Torneo Clausura de Primera División ingresa en su recta decisiva con la disputa de los octavos...",
@@ -5560,45 +5457,6 @@
   }
  },
  "publicaciones": {
-  "bot:video_matias-zucchi_mwwi0l704484_01.mp4|tiktok": {
-   "actualizado": "2026-11-25T22:20:22.000Z",
-   "buffer_id": "6b074c68209be591e2e0aeab",
-   "categoria": "",
-   "clave": "bot:video_matias-zucchi_mwwi0l704484_01.mp4|tiktok",
-   "creado": "2026-11-25T19:40:15.000Z",
-   "dueAt": "2026-11-25T21:03:03.000Z",
-   "enviado": "2026-11-25T21:05:28.741Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T19:37:03.000Z",
-   "id": "bot:video_matias-zucchi_mwwi0l704484_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7712217741104598290",
-   "metricas": {
-    "averageTimeWatched": 5.02,
-    "comments": 1,
-    "engagementRate": 1.05,
-    "reach": 112,
-    "reactions": 4,
-    "shares": 0,
-    "totalTimeWatched": 75.28,
-    "views": 474
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-forzaron-la-entrada-del-comercio",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Forzaron la entrada del comercio Plackcell por segunda vez en el año\n\nUn delincuente con casco de moto forzó la puerta de blindex del local durante la madrugada, revisó el mostrador y escapó. Los propietarios no constataron faltantes de mercadería en una primera inspección, aunque el hecho causó daños materiales.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-forzaron-la-entrada-del-comercio\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Forzaron la entrada del comercio Plackcell por segunda vez en el año",
-   "urgente": false,
-   "vence": "2026-11-27T19:37:03.000Z",
-   "video_bytes": 1027557,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_dd03ae8cb25ddca6.mp4",
-   "viral": false
-  },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|tiktok": {
    "actualizado": "2026-11-26T01:00:19.000Z",
    "buffer_id": "6b077696d4eda4b659bfb8a9",
@@ -6814,18 +6672,19 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x": {
-   "actualizado": "2026-12-05T22:00:27.000Z",
+   "actualizado": "2026-12-05T22:40:24.000Z",
    "buffer_id": "6b14897c1835e1e9e9edbef1",
    "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x",
    "creado": "2026-12-05T22:00:19.000Z",
    "dueAt": "2026-12-05T22:02:59.000Z",
+   "enviado": "2026-12-05T22:03:08.405Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-05T21:41:21.000Z",
    "id": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129335790098354653",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
    "noticia": "nota:chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
    "origen": "bot",
@@ -6956,160 +6815,6 @@
    "vence": "2026-11-27T19:00:22.000Z",
    "video_bytes": 28981315,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00349.mp4",
-   "viral": false
-  },
-  "entrevistas:job00350|tiktok": {
-   "actualizado": "2026-11-25T22:20:22.000Z",
-   "buffer_id": "6b074c6ab39ac731b6fdcacf",
-   "categoria": "",
-   "clave": "entrevistas:job00350|tiktok",
-   "creado": "2026-11-25T19:40:15.000Z",
-   "dueAt": "2026-11-25T22:03:41.000Z",
-   "enviado": "2026-11-25T22:05:28.551Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T19:40:15.000Z",
-   "id": "entrevistas:job00350",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7712233231059406101",
-   "metricas": {
-    "averageTimeWatched": 4.15,
-    "comments": 0,
-    "engagementRate": 1.31,
-    "reach": 13,
-    "reactions": 2,
-    "shares": 0,
-    "totalTimeWatched": 12.57,
-    "views": 153
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Chechu de Laberintoh explica el dolor y el placer\n\nEn Chivilcoy, Chechu del proyecto Laberintoh explicó cómo se relacionan el dolor, el placer y el consentimiento en las prácticas íntimas.\n\nhttps://youtu.be/VpRnl6u9Tx0\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Chechu de Laberintoh explica el dolor y el placer",
-   "urgente": false,
-   "vence": "2026-11-27T19:40:15.000Z",
-   "video_bytes": 31076295,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00350.mp4",
-   "viral": false
-  },
-  "entrevistas:job00351|tiktok": {
-   "actualizado": "2026-11-25T22:20:22.000Z",
-   "buffer_id": "6b074c6abffb0dd073323df3",
-   "categoria": "",
-   "clave": "entrevistas:job00351|tiktok",
-   "creado": "2026-11-25T20:20:15.000Z",
-   "dueAt": "2026-11-25T21:43:12.000Z",
-   "enviado": "2026-11-25T21:44:58.605Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T20:20:15.000Z",
-   "id": "entrevistas:job00351",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7712227904884706566",
-   "metricas": {
-    "averageTimeWatched": 5.13,
-    "comments": 0,
-    "engagementRate": 1.58,
-    "reach": 26,
-    "reactions": 3,
-    "shares": 0,
-    "totalTimeWatched": 20.08,
-    "views": 190
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Romina Serrano: la vitamina D funciona como una hormona\n\nEn Chivilcoy, la médica dermatóloga Romina Serrano explicó la relevancia de la vitamina D y su déficit en enfermedades inflamatorias como la psoriasis. Conocé por qué es clave reponerla por vía oral.\n\nhttps://youtu.be/9uX07FNNcRA\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Romina Serrano: la vitamina D funciona como una hormona",
-   "urgente": false,
-   "vence": "2026-11-27T20:20:15.000Z",
-   "video_bytes": 39092077,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00351.mp4",
-   "viral": false
-  },
-  "entrevistas:job00352|tiktok": {
-   "actualizado": "2026-11-25T22:20:22.000Z",
-   "buffer_id": "6b074c693610f1bc9168ea86",
-   "categoria": "",
-   "clave": "entrevistas:job00352|tiktok",
-   "creado": "2026-11-25T21:00:19.000Z",
-   "dueAt": "2026-11-25T21:23:06.000Z",
-   "enviado": "2026-11-25T21:24:58.549Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T21:00:19.000Z",
-   "id": "entrevistas:job00352",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7712222794179792146",
-   "metricas": {
-    "averageTimeWatched": 5.72,
-    "comments": 0,
-    "engagementRate": 1.41,
-    "reach": 27,
-    "reactions": 2,
-    "shares": 0,
-    "totalTimeWatched": 18.22,
-    "views": 142
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Joaquín Gardella: colecta para el piano del Conservatorio\n\nEl profesor Joaquín Gardella contó cómo avanza en Chivilcoy la campaña comunitaria para comprar un nuevo piano para el Conservatorio Alberto Williams a través del valor simbólico de sus 88 teclas.\n\nhttps://youtu.be/c_Jma3dTl5k\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Joaquín Gardella: colecta para el piano del Conservatorio",
-   "urgente": false,
-   "vence": "2026-11-27T21:00:19.000Z",
-   "video_bytes": 23317991,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00352.mp4",
-   "viral": false
-  },
-  "entrevistas:job00352|x": {
-   "actualizado": "2026-11-25T22:20:22.000Z",
-   "buffer_id": "6b074c67bffb0dd0733237c6",
-   "clave": "entrevistas:job00352|x",
-   "creado": "2026-11-25T21:00:19.000Z",
-   "dueAt": "2026-11-25T21:02:11.000Z",
-   "enviado": "2026-11-25T21:03:53.638Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T21:00:19.000Z",
-   "id": "entrevistas:job00352",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2125697001740214286",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 53,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:colecta-conservatorio-gardella-joaquin-piano",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Joaquín Gardella: colecta para el piano del Conservatorio\n\nEl profesor Joaquín Gardella contó cómo avanza en Chivilcoy la campaña comunitaria para comprar un nuevo piano para el Conservatorio Alberto Williams a través del valor simbólico de sus 88 teclas.\n\nhttps://youtu.be/c_Jma3dTl5k",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Joaquín Gardella: colecta para el piano del Conservatorio",
-   "urgente": false,
-   "vence": "2026-11-25T23:00:19.000Z",
-   "video_bytes": 23317991,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00352.mp4",
    "viral": false
   },
   "entrevistas:job00353|tiktok": {
@@ -14475,33 +14180,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:b0b9173e-bae3-4c9c-a326-c2f824151b29|x": {
-   "actualizado": "2026-11-25T22:40:22.000Z",
-   "buffer_id": "",
-   "clave": "web:b0b9173e-bae3-4c9c-a326-c2f824151b29|x",
-   "creado": "2026-11-25T22:40:20.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-25T22:29:14.061Z",
-   "id": "web:b0b9173e-bae3-4c9c-a326-c2f824151b29",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-allanaron-una-vivienda-y-secuestraron",
-   "noticia": "nota:chivilcoy-policiales-chivilcoy-allanaron-una-vivienda-y-secuestraron",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Allanaron una vivienda y secuestraron elementos por un hurto en un auto\n\nEfectivos policiales realizaron el procedimiento tras la denuncia de un vecino. Constató que le sustrajeron varios elementos del interior de su vehículo estacionado.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-allanaron-una-vivienda-y-secuestraron",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Allanaron una vivienda y secuestraron elementos por un hurto en un auto",
-   "urgente": false,
-   "vence": "2026-11-26T02:29:14.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:b0c4567c-9a3c-445c-89b9-0994cd239b90|x": {
    "actualizado": "2026-11-27T11:40:20.000Z",
    "buffer_id": "6b09595e049983dcfbacd12c",
@@ -16135,14 +15813,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:80364ba0-4c1a-45c6-9d40-06eb53d67897|x",
-   "cuando": "2026-11-27T23:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:58459b5e-c957-4576-9d37-2bf95a3dd6ca|x",
    "cuando": "2026-11-27T23:20:18.000Z",
@@ -20300,6 +19970,12 @@
    "cuando": "2026-12-05T22:00:28.000Z",
    "dueAt": "2026-12-05T22:02:59.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x",
+   "cuando": "2026-12-05T22:40:24.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129335790098354653"
   }
  ],
  "tandas": {
@@ -20337,7 +20013,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-05",
- "ultima_sync": "2026-12-05T21:20:24.000Z",
+ "ultima_sync": "2026-12-05T22:40:24.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20575,7 +20251,6 @@
   "policiales:https://www.bragadoinforma.com.ar/nota/31278/se-incendio-un-auto-en-la-ruta-5-en-el-que-viajaba-la-directora-de-desarrollo-social-junto-a-profesionales-del-area.html": "2026-12-04T02:20:14.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/05/26853-detuvieron-a-un-joven-de-18-anos-acusado-de-robarle-a-una-mujer-de-77": "2026-11-06T00:40:13.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/05/26856-recuperaron-un-celular-robado-en-una-vivienda-y-aprehendieron-a-un-joven-de-18-anos": "2026-11-06T00:40:13.000Z",
-  "policiales:https://www.bragadotv.com.ar/noticias/2026/11/05/26859-asaltaron-una-agencia-de-quiniela-y-detuvieron-a-una-pareja": "2026-11-05T22:40:14.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/06/26895-aprehendieron-a-un-hombre-que-circulaba-en-una-moto-con-pedido-de-secuestro-en-bragado": "2026-11-06T23:40:13.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/13/26984-alerta-naranja-por-tormentas-fuertes-para-bragado-y-la-region": "2026-11-13T22:40:14.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/16/27009-bragado-bajo-alerta-amarilla-por-tormentas-cuando-se-esperan-las-lluvias-mas-intensas": "2026-11-17T00:40:17.000Z",
@@ -20773,7 +20448,6 @@
   "web:3a7b8196-052a-4b18-86a2-e06b57de3d46": "2026-11-13T10:02:41.000Z",
   "web:3b5b0416-a297-4eb9-899d-024bc2f03c5f": "2026-11-10T13:40:15.000Z",
   "web:3bf7ae35-5231-4c00-9dfe-f07b4f90cb35": "2026-11-18T16:00:21.000Z",
-  "web:3c2f1934-c1bb-40bb-9a33-d969e19d76ac": "2026-11-05T22:40:14.000Z",
   "web:3d3373dd-ee69-4fc7-a39d-0aec74b76b6e": "2026-11-12T10:02:44.000Z",
   "web:3d6dd4d6-874c-4845-9393-b40b2650e570": "2026-11-21T00:20:13.000Z",
   "web:3d6e03e9-835c-4aa3-889f-058a5b97bb8c": "2026-11-18T23:20:24.000Z",
