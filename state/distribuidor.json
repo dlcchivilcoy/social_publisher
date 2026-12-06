@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 25,
-    "scheduled": 0,
-    "sent": 1
+    "scheduled": 4,
+    "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-05T23:40:31.000Z"
+   "visto": "2026-12-06T01:00:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 6
+    "sent": 9
    },
    "pausado": false,
-   "visto": "2026-12-05T23:40:31.000Z"
+   "visto": "2026-12-06T01:00:20.000Z"
   }
  },
  "contenidos": {
@@ -158,27 +158,6 @@
    "video_mb": 1.4,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_158c86a78f0cc17b.mp4",
    "youtube_url": "https://www.youtube.com/shorts/OvX7eMfa9Vo"
-  },
-  "bot:video_matias-zucchi_mwwremu73j5t_01.mp4": {
-   "descripcion": "Un siniestro vial se produjo en la intersección de la avenida Urquiza y calle Rivadavia, a la altura del Parque Infantil.\n\nEn el lugar colisionaron una motocicleta y una camioneta Renault Kangoo. A raíz del impacto, se convocó al servicio de emergencias médicas.\n\nUna ambulancia se presentó en el sitio para asistir y trasladar al conductor del rodado menor. Según se informó, no se reportaron personas con heridas de gravedad.",
-   "duracion_seg": 9.3,
-   "generado": "2026-11-25T23:38:33.000Z",
-   "id": "bot:video_matias-zucchi_mwwremu73j5t_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-chocaron-una-camioneta-y-una-moto-en",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Chocaron una camioneta y una moto en Urquiza y Rivadavia",
-   "urgente": false,
-   "video_bytes": 967469,
-   "video_mb": 0.9,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_41d054260cacdb36.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/fmlfHYzvpsQ"
   },
   "bot:video_matias-zucchi_mwy2j2otveye_01.mp4": {
    "descripcion": "Una dotación de bomberos voluntarios acudió a un edificio ubicado en avenida De Tomaso 99, frente a la estación de servicio Shell, tras un alerta por la presencia de humo en las instalaciones.\n\nEl hecho se originó al reportarse una humareda que provenía de uno de los ascensores del inmueble, lo que motivó el llamado a los servicios de emergencia.\n\nEn el lugar trabajó el personal de bomberos para intervenir ante la situación informada y constatar lo sucedido en la estructura.",
@@ -5823,19 +5802,20 @@
    "viral": false
   },
   "bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok": {
-   "actualizado": "2026-12-06T00:00:30.000Z",
+   "actualizado": "2026-12-06T01:00:20.000Z",
    "buffer_id": "6b14a5aeb4760ec00e2a2047",
    "categoria": "",
    "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok",
    "creado": "2026-12-05T23:40:24.000Z",
    "dueAt": "2026-12-06T00:23:17.000Z",
+   "enviado": "2026-12-06T00:24:12.808Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-05T23:39:04.000Z",
    "id": "bot:video_claudia_mxb1e6eigw98_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7715980046309149972",
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5851,18 +5831,19 @@
    "viral": false
   },
   "bot:video_claudia_mxb1e6eigw98_01.mp4|x": {
-   "actualizado": "2026-12-05T23:40:31.000Z",
+   "actualizado": "2026-12-06T01:00:20.000Z",
    "buffer_id": "6b14a0f06f7991d6c5f33fc9",
    "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|x",
    "creado": "2026-12-05T23:40:24.000Z",
    "dueAt": "2026-12-05T23:48:47.000Z",
+   "enviado": "2026-12-05T23:49:05.562Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-05T23:39:04.000Z",
    "id": "bot:video_claudia_mxb1e6eigw98_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129362454098419901",
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
    "noticia": "nota:moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
    "origen": "bot",
@@ -5879,19 +5860,20 @@
    "viral": false
   },
   "bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok": {
-   "actualizado": "2026-12-06T00:00:30.000Z",
+   "actualizado": "2026-12-06T01:00:20.000Z",
    "buffer_id": "6b14a5ac1835e1e9e9faf227",
    "categoria": "",
    "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok",
    "creado": "2026-12-06T00:00:21.000Z",
    "dueAt": "2026-12-06T00:03:26.000Z",
+   "enviado": "2026-12-06T00:05:13.148Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-05T23:54:35.000Z",
    "id": "bot:video_claudia_mxb1weit6dh8_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7715975178815048978",
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5907,18 +5889,19 @@
    "viral": false
   },
   "bot:video_claudia_mxb1weit6dh8_01.mp4|x": {
-   "actualizado": "2026-12-06T00:00:30.000Z",
+   "actualizado": "2026-12-06T01:00:20.000Z",
    "buffer_id": "6b14a5a4917a597feb6e7242",
    "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|x",
    "creado": "2026-12-06T00:00:21.000Z",
    "dueAt": "2026-12-06T00:02:22.000Z",
+   "enviado": "2026-12-06T00:03:13.060Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-05T23:54:35.000Z",
    "id": "bot:video_claudia_mxb1weit6dh8_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129366008628437194",
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
    "noticia": "nota:moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
    "origen": "bot",
@@ -5963,18 +5946,19 @@
    "viral": false
   },
   "bot:video_claudia_mxb2twasap2o_01.mp4|x": {
-   "actualizado": "2026-12-06T00:20:26.000Z",
+   "actualizado": "2026-12-06T01:00:20.000Z",
    "buffer_id": "6b14aa4a1835e1e9e9fd8dce",
    "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|x",
    "creado": "2026-12-06T00:20:23.000Z",
    "dueAt": "2026-12-06T00:22:26.000Z",
+   "enviado": "2026-12-06T00:22:33.465Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-06T00:18:06.000Z",
    "id": "bot:video_claudia_mxb2twasap2o_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129370875681972715",
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
    "noticia": "nota:moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
    "origen": "bot",
@@ -5988,82 +5972,6 @@
    "vence": "2026-12-06T02:18:06.000Z",
    "video_bytes": 1457321,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_158c86a78f0cc17b.mp4",
-   "viral": false
-  },
-  "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|tiktok": {
-   "actualizado": "2026-11-26T01:00:19.000Z",
-   "buffer_id": "6b077696d4eda4b659bfb8a9",
-   "categoria": "",
-   "clave": "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|tiktok",
-   "creado": "2026-11-25T23:40:16.000Z",
-   "dueAt": "2026-11-26T00:03:27.000Z",
-   "enviado": "2026-11-26T00:04:26.185Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T23:38:33.000Z",
-   "id": "bot:video_matias-zucchi_mwwremu73j5t_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7712264163476704513",
-   "metricas": {
-    "averageTimeWatched": 5.62,
-    "comments": 0,
-    "engagementRate": 0.95,
-    "reach": 0,
-    "reactions": 8,
-    "shares": 0,
-    "totalTimeWatched": 123.05,
-    "views": 844
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-chocaron-una-camioneta-y-una-moto-en",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Chocaron una camioneta y una moto en Urquiza y Rivadavia\n\nUn siniestro vial se produjo en la intersección de la avenida Urquiza y calle Rivadavia, a la altura del Parque Infantil. En el lugar colisionaron una motocicleta y una camioneta Renault Kangoo. A raíz del impacto, se convocó al servicio de emergencias médicas. Una ambulancia se presentó en el sitio para asistir y trasladar al conductor del rodado menor. Según se informó, no se reportaron personas con heridas de gravedad.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-chocaron-una-camioneta-y-una-moto-en\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Chocaron una camioneta y una moto en Urquiza y Rivadavia",
-   "urgente": false,
-   "vence": "2026-11-27T23:38:33.000Z",
-   "video_bytes": 967469,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_41d054260cacdb36.mp4",
-   "viral": false
-  },
-  "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|x": {
-   "actualizado": "2026-11-26T01:00:19.000Z",
-   "buffer_id": "6b0771e4a791bea1b2379ece",
-   "clave": "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|x",
-   "creado": "2026-11-25T23:40:16.000Z",
-   "dueAt": "2026-11-25T23:42:45.000Z",
-   "enviado": "2026-11-25T23:42:48.224Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-25T23:38:33.000Z",
-   "id": "bot:video_matias-zucchi_mwwremu73j5t_01.mp4",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2125736992642085294",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 122,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-chocaron-una-camioneta-y-una-moto-en",
-   "noticia": "nota:chivilcoy-accidente-chivilcoy-chocaron-una-camioneta-y-una-moto-en",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Chocaron una camioneta y una moto en Urquiza y Rivadavia\n\nUna ambulancia asistió y trasladó al conductor del rodado menor tras el impacto a la altura del Parque Infantil. Según se informó, no se reportaron personas con heridas de gravedad.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-chocaron-una-camioneta-y-una-moto-en",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Chocaron una camioneta y una moto en Urquiza y Rivadavia",
-   "urgente": false,
-   "vence": "2026-11-26T01:38:33.000Z",
-   "video_bytes": 967469,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_41d054260cacdb36.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mwy2j2otveye_01.mp4|tiktok": {
@@ -7234,19 +7142,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok": {
-   "actualizado": "2026-12-06T00:00:30.000Z",
+   "actualizado": "2026-12-06T01:00:20.000Z",
    "buffer_id": "6b14a5af917a597feb6e8546",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok",
    "creado": "2026-12-05T23:40:24.000Z",
    "dueAt": "2026-12-06T00:43:50.000Z",
+   "enviado": "2026-12-06T00:45:46.393Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-05T23:23:20.000Z",
    "id": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7715984167405767942",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -7262,18 +7171,19 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|x": {
-   "actualizado": "2026-12-05T23:40:31.000Z",
+   "actualizado": "2026-12-06T01:00:20.000Z",
    "buffer_id": "6b14a0f06f7991d6c5f33f76",
    "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|x",
    "creado": "2026-12-05T23:40:24.000Z",
    "dueAt": "2026-12-05T23:42:33.000Z",
+   "enviado": "2026-12-05T23:42:50.427Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-05T23:23:20.000Z",
    "id": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129360880517140962",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
    "noticia": "nota:chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
    "origen": "bot",
@@ -16438,57 +16348,6 @@
  },
  "registro": [
   {
-   "clave": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok",
-   "cuando": "2026-11-29T01:00:32.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:f49e1931-3c9c-43c1-9064-d04bc537fc4b|x",
-   "cuando": "2026-11-29T01:00:32.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b0b793164285fb3374eefe6",
-   "clave": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4|x",
-   "cuando": "2026-11-29T01:00:33.000Z",
-   "dueAt": "2026-11-29T01:02:09.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|x",
-   "cuando": "2026-11-29T02:00:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126839141845418010"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4|x",
-   "cuando": "2026-11-29T02:00:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126844284288524308"
-  },
-  {
-   "clave": "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/|x",
-   "cuando": "2026-11-29T02:20:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.junindigital.com/policiales/2026-11-28-21-14-0-esclarecieron-dos-robos-en-distintos-puntos-de-junin-y-aprehendieron-a-los-autores|x",
-   "cuando": "2026-11-29T02:20:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
    "buffer_id": "6b0b8be85d4376bde3f7e893",
    "clave": "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/|x",
    "cuando": "2026-11-29T02:20:24.000Z",
@@ -20614,6 +20473,48 @@
    "cuando": "2026-12-06T00:20:27.000Z",
    "dueAt": "2026-12-06T00:22:26.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok",
+   "cuando": "2026-12-06T01:00:21.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7715980046309149972"
+  },
+  {
+   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|x",
+   "cuando": "2026-12-06T01:00:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129362454098419901"
+  },
+  {
+   "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok",
+   "cuando": "2026-12-06T01:00:21.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7715975178815048978"
+  },
+  {
+   "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|x",
+   "cuando": "2026-12-06T01:00:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129366008628437194"
+  },
+  {
+   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|x",
+   "cuando": "2026-12-06T01:00:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129370875681972715"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok",
+   "cuando": "2026-12-06T01:00:21.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7715984167405767942"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|x",
+   "cuando": "2026-12-06T01:00:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129360880517140962"
   }
  ],
  "tandas": {
@@ -20651,7 +20552,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-06",
- "ultima_sync": "2026-12-05T23:40:31.000Z",
+ "ultima_sync": "2026-12-06T01:00:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
