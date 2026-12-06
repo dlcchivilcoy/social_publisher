@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 06/12/2026 14:00 (hora AR) · ACTIVO
+Actualizado: 06/12/2026 14:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-06)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -17,7 +17,7 @@ Actualizado: 06/12/2026 14:00 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 36 · likes 0
+- X · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 35 · likes 0
 - X · Reels del bot: 21 con métricas · mediana vistas/impresiones 43 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 54.5 · likes 0
 - X · Notas web: 62 con métricas · mediana vistas/impresiones 28 · likes 0
