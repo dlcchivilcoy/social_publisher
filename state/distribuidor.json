@@ -180,6 +180,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d914ef6bc29685ab.mp4",
    "youtube_url": "https://www.youtube.com/shorts/TMHmR1V1m3U"
   },
+  "bot:video_claudia_mxceqvef1lwn_01.mp4": {
+   "descripcion": "El Torneo Clausura 2026 Banco Nación llega a su definición en las instalaciones del Club La Pampa.\n\nLa competencia deportiva tiene como escenario el campo de golf de la institución, donde los participantes disputan las instancias decisivas del certamen que cuenta con el auspicio de la entidad bancaria.\n\nDe esta manera, la actividad golfística local concentra la atención del fin de semana con la resolución de una de las competencias destacadas de la temporada.",
+   "duracion_seg": 34.6,
+   "generado": "2026-12-06T22:39:48.000Z",
+   "id": "bot:video_claudia_mxceqvef1lwn_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-define-el-torneo-clausura-banco",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Se define el Torneo Clausura Banco Nación en el Club La Pampa",
+   "urgente": false,
+   "video_bytes": 6130193,
+   "video_mb": 5.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_52e404fde79d7b6d.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/6MxOBoQDpVc"
+  },
   "bot:video_matias-zucchi_mwy2j2otveye_01.mp4": {
    "descripcion": "Una dotación de bomberos voluntarios acudió a un edificio ubicado en avenida De Tomaso 99, frente a la estación de servicio Shell, tras un alerta por la presencia de humo en las instalaciones.\n\nEl hecho se originó al reportarse una humareda que provenía de uno de los ascensores del inmueble, lo que motivó el llamado a los servicios de emergencia.\n\nEn el lugar trabajó el personal de bomberos para intervenir ante la situación informada y constatar lo sucedido en la estructura.",
    "duracion_seg": 18.2,
@@ -2649,6 +2670,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/sustraccion-de-ciclomotores-investigan-a-tres-adolescentes-por-el",
    "volanta": "Sustracción de ciclomotores"
+  },
+  "web:0c9c4c04-edf0-4ebc-8eeb-4c868881d0b0": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Se define el Torneo Clausura Banco Nación en el Club La Pampa CHIVILCOY.– Torneo Clausura Banco Nación: en el golf del Club La Pampa se define el certamen.",
+   "generado": "2026-12-06T22:37:32.261Z",
+   "id": "web:0c9c4c04-edf0-4ebc-8eeb-4c868881d0b0",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_2ebbeda2bcb3417c9c434aaad622b4c1~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-define-el-torneo-clausura-banco",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Se define el Torneo Clausura Banco Nación en el Club La Pampa",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-se-define-el-torneo-clausura-banco",
+   "volanta": "Chivilcoy · Deportes"
   },
   "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550": {
    "categoria": "",
@@ -5674,6 +5714,62 @@
    "vence": "2026-12-06T17:50:01.000Z",
    "video_bytes": 18609108,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d914ef6bc29685ab.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxceqvef1lwn_01.mp4|tiktok": {
+   "actualizado": "2026-12-06T22:40:12.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxceqvef1lwn_01.mp4|tiktok",
+   "creado": "2026-12-06T22:40:12.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-06T22:39:48.000Z",
+   "id": "bot:video_claudia_mxceqvef1lwn_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-define-el-torneo-clausura-banco",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Se define el Torneo Clausura Banco Nación en el Club La Pampa\n\nLos participantes disputan las instancias decisivas de la competencia deportiva en el campo de golf de la institución. De esta manera, la actividad local concentra la atención del fin de semana con la resolución de este certamen destacado de la temporada.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-define-el-torneo-clausura-banco\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Se define el Torneo Clausura Banco Nación en el Club La Pampa",
+   "urgente": false,
+   "vence": "2026-12-08T22:39:48.000Z",
+   "video_bytes": 6130193,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_52e404fde79d7b6d.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxceqvef1lwn_01.mp4|x": {
+   "actualizado": "2026-12-06T22:40:16.000Z",
+   "buffer_id": "6b15e451e64ea5ccb4ea1da1",
+   "clave": "bot:video_claudia_mxceqvef1lwn_01.mp4|x",
+   "creado": "2026-12-06T22:40:12.000Z",
+   "dueAt": "2026-12-06T22:42:36.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-06T22:39:48.000Z",
+   "id": "bot:video_claudia_mxceqvef1lwn_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-define-el-torneo-clausura-banco",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-se-define-el-torneo-clausura-banco",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Se define el Torneo Clausura Banco Nación en el Club La Pampa\n\nEl campo de golf de la institución recibe las instancias decisivas de la competencia auspiciada por la entidad bancaria. La actividad local concentra la atención del fin de semana.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-define-el-torneo-clausura-banco",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Se define el Torneo Clausura Banco Nación en el Club La Pampa",
+   "urgente": false,
+   "vence": "2026-12-07T00:39:48.000Z",
+   "video_bytes": 6130193,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_52e404fde79d7b6d.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mwy2j2otveye_01.mp4|tiktok": {
@@ -10915,6 +11011,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:0c9c4c04-edf0-4ebc-8eeb-4c868881d0b0|x": {
+   "actualizado": "2026-12-06T22:40:12.000Z",
+   "buffer_id": "",
+   "clave": "web:0c9c4c04-edf0-4ebc-8eeb-4c868881d0b0|x",
+   "creado": "2026-12-06T22:40:12.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-06T22:37:32.261Z",
+   "id": "web:0c9c4c04-edf0-4ebc-8eeb-4c868881d0b0",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-define-el-torneo-clausura-banco",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-se-define-el-torneo-clausura-banco",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Se define el Torneo Clausura Banco Nación en el Club La Pampa",
+   "urgente": false,
+   "vence": "2026-12-07T02:37:32.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550|x": {
    "actualizado": "2026-12-06T00:20:23.000Z",
    "buffer_id": "",
@@ -15087,30 +15208,6 @@
  },
  "registro": [
   {
-   "clave": "web:1c353424-a81f-47ac-b4fc-e2e07986aa15|x",
-   "cuando": "2026-11-29T14:20:23.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok",
-   "cuando": "2026-11-29T14:20:23.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7713594158950206726"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok",
-   "cuando": "2026-11-29T14:20:23.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7713588640609307911"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok",
-   "cuando": "2026-11-29T14:20:23.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7713583442239180040"
-  },
-  {
    "clave": "web:dd26c1de-1db2-455c-bbfd-932e8bff9491|x",
    "cuando": "2026-11-29T15:00:23.000Z",
    "estado": "pendiente",
@@ -19250,6 +19347,37 @@
    "cuando": "2026-12-06T21:20:14.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7716299749401382152"
+  },
+  {
+   "clave": "bot:video_claudia_mxceqvef1lwn_01.mp4|x",
+   "cuando": "2026-12-06T22:40:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxceqvef1lwn_01.mp4|tiktok",
+   "cuando": "2026-12-06T22:40:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:0c9c4c04-edf0-4ebc-8eeb-4c868881d0b0|x",
+   "cuando": "2026-12-06T22:40:16.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b15e451e64ea5ccb4ea1da1",
+   "clave": "bot:video_claudia_mxceqvef1lwn_01.mp4|x",
+   "cuando": "2026-12-06T22:40:17.000Z",
+   "dueAt": "2026-12-06T22:42:36.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19313,6 +19441,7 @@
   "bot:video_claudia_mxb1weit6dh8_01.mp4": "2026-12-06T00:00:21.000Z",
   "bot:video_claudia_mxb2twasap2o_01.mp4": "2026-12-06T00:20:23.000Z",
   "bot:video_claudia_mxc02kr6up59_01.mp4": "2026-12-06T16:00:28.000Z",
+  "bot:video_claudia_mxceqvef1lwn_01.mp4": "2026-12-06T22:40:12.000Z",
   "bot:video_matias-zucchi_mw6qhfehknag_01.mp4": "2026-11-07T18:40:16.000Z",
   "bot:video_matias-zucchi_mw71kzwe3p1w_01.mp4": "2026-11-08T00:00:16.000Z",
   "bot:video_matias-zucchi_mw82pn1o5mwr_01.mp4": "2026-11-08T17:20:17.000Z",
@@ -19507,7 +19636,6 @@
   "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/": "2026-12-04T02:20:14.000Z",
   "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/": "2026-12-01T02:20:16.000Z",
   "policiales:https://noticiasmercedes.com/policia-de-mercedes-condenado-por-abusos-sexuales-en-su-casa-cobrando-2-364-000/": "2026-11-20T09:00:18.000Z",
-  "policiales:https://semanariodejunin.com.ar/nota/76336/chivilcoy-una-beba-fue-internada-con-signos-de-abuso-y-su-madre-denuncio-al-padre": "2026-11-06T22:40:13.000Z",
   "policiales:https://semanariodejunin.com.ar/nota/76374/un-motociclista-choco-contra-una-camioneta-estacionada-sobre-la-avenida-san-martin": "2026-11-09T00:20:14.000Z",
   "policiales:https://semanariodejunin.com.ar/nota/76483/crimen-en-mechita-una-pista-desde-la-carcel-permitio-esclarecer-el-asesinato": "2026-11-11T22:20:16.000Z",
   "policiales:https://semanariodejunin.com.ar/nota/76536/detuvieron-en-junin-a-un-hombre-de-41-anos-acusado-de-abuso-sexual-contra-una-menor": "2026-11-14T00:20:14.000Z",
@@ -19637,6 +19765,7 @@
   "web:0a15fc2c-0108-44f3-b021-e0f9df166285": "2026-11-23T09:03:47.000Z",
   "web:0a7c727d-6a67-4887-b808-eec9a0e44568": "2026-11-14T00:00:20.000Z",
   "web:0c53570e-6449-450c-8dae-15e079914aec": "2026-11-30T09:07:10.000Z",
+  "web:0c9c4c04-edf0-4ebc-8eeb-4c868881d0b0": "2026-12-06T22:40:12.000Z",
   "web:0d728d16-1d2e-4eb0-a9d3-e4a738b6b357": "2026-11-16T10:03:28.000Z",
   "web:0e615bd0-eb94-46b5-8457-1eff754ee293": "2026-11-25T16:00:25.000Z",
   "web:0e89caf9-daa5-4ac1-af88-e99fc8f4e6b5": "2026-11-16T10:03:28.000Z",
