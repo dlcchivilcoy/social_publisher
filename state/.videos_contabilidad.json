@@ -50282,7 +50282,7 @@
     "tarjetas_fotos": [],
     "draft_id": "eb14ea24-9896-4b8b-929e-6df366469f91",
     "reel_url": "",
-    "estado": "borrador_foto_corr",
+    "estado": "publicado_foto_corr",
     "origen": "corresponsal-whatsapp",
     "corresponsal_nombre": "Claudia",
     "corresponsal_celular": "5492346583515",
@@ -50310,6 +50310,19 @@
       }
     ],
     "carrusel_prev": "https://static.wixstatic.com/media/82cea5_bf487f84c4c24d63907704b805e24f7f~mv2.jpg",
-    "publicacion_directa": true
+    "publicacion_directa": true,
+    "fecha_publicado": "2026-12-06T14:55:14",
+    "estado_canales": {
+      "instagram": "ok",
+      "facebook": "ok",
+      "youtube": "omitido",
+      "wix": "ok"
+    },
+    "post_url": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/palemon-huergo-sociedad-chivilcoy-palemon-huergo-celebra-su-120",
+    "ig_media_id": "18110795072458040",
+    "fb_video_id": "",
+    "ig_historia_id": "",
+    "fb_historia_id": "",
+    "fb_post_id": "1456376377985890_2117666075841684"
   }
 ]
