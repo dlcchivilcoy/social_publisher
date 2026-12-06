@@ -138,6 +138,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9052fc9cdd943edc.mp4",
    "youtube_url": "https://www.youtube.com/shorts/372EBXSUBLs"
   },
+  "bot:video_claudia_mxb2twasap2o_01.mp4": {
+   "descripcion": "Iara Heredia se consagró como la ganadora de la prueba de 10K organizada a beneficio del Hospital de Moquehuá.\n\nLa atleta completó la competencia deportiva logrando el primer lugar en la clasificación general de la carrera local.",
+   "duracion_seg": 10.5,
+   "generado": "2026-12-06T00:18:06.000Z",
+   "id": "bot:video_claudia_mxb2twasap2o_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá",
+   "urgente": false,
+   "video_bytes": 1457321,
+   "video_mb": 1.4,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_158c86a78f0cc17b.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/OvX7eMfa9Vo"
+  },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4": {
    "descripcion": "Un siniestro vial se produjo en la intersección de la avenida Urquiza y calle Rivadavia, a la altura del Parque Infantil.\n\nEn el lugar colisionaron una motocicleta y una camioneta Renault Kangoo. A raíz del impacto, se convocó al servicio de emergencias médicas.\n\nUna ambulancia se presentó en el sitio para asistir y trasladar al conductor del rodado menor. Según se informó, no se reportaron personas con heridas de gravedad.",
    "duracion_seg": 9.3,
@@ -2729,6 +2750,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/sustraccion-de-ciclomotores-investigan-a-tres-adolescentes-por-el",
    "volanta": "Sustracción de ciclomotores"
+  },
+  "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá CHIVILCOY.– Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá.",
+   "generado": "2026-12-06T00:16:24.344Z",
+   "id": "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_a0ee388990ce44489bd377e5ae2a120a~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
+   "volanta": "Moquehuá · Deportes"
   },
   "web:133a1224-1b3f-4601-8de3-810dca5f6820": {
    "categoria": "",
@@ -5892,6 +5932,62 @@
    "vence": "2026-12-06T01:54:35.000Z",
    "video_bytes": 5295264,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9052fc9cdd943edc.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxb2twasap2o_01.mp4|tiktok": {
+   "actualizado": "2026-12-06T00:20:23.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|tiktok",
+   "creado": "2026-12-06T00:20:23.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-06T00:18:06.000Z",
+   "id": "bot:video_claudia_mxb2twasap2o_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá\n\nIara Heredia se consagró como la ganadora de la prueba de 10K organizada a beneficio del Hospital de Moquehuá. La atleta completó la competencia deportiva logrando el primer lugar en la clasificación general de la carrera local.\n\nhttps://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá",
+   "urgente": false,
+   "vence": "2026-12-08T00:18:06.000Z",
+   "video_bytes": 1457321,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_158c86a78f0cc17b.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxb2twasap2o_01.mp4|x": {
+   "actualizado": "2026-12-06T00:20:26.000Z",
+   "buffer_id": "6b14aa4a1835e1e9e9fd8dce",
+   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|x",
+   "creado": "2026-12-06T00:20:23.000Z",
+   "dueAt": "2026-12-06T00:22:26.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-06T00:18:06.000Z",
+   "id": "bot:video_claudia_mxb2twasap2o_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
+   "noticia": "nota:moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá\n\nLa atleta logró el primer lugar en la clasificación general de la carrera local. La prueba deportiva se organizó a beneficio de la institución médica.\n\nhttps://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá",
+   "urgente": false,
+   "vence": "2026-12-06T02:18:06.000Z",
+   "video_bytes": 1457321,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_158c86a78f0cc17b.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|tiktok": {
@@ -11533,6 +11629,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550|x": {
+   "actualizado": "2026-12-06T00:20:23.000Z",
+   "buffer_id": "",
+   "clave": "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550|x",
+   "creado": "2026-12-06T00:20:23.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-06T00:16:24.344Z",
+   "id": "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
+   "noticia": "nota:moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá",
+   "urgente": false,
+   "vence": "2026-12-06T04:16:24.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:133a1224-1b3f-4601-8de3-810dca5f6820|x": {
    "actualizado": "2026-11-30T11:40:13.000Z",
    "buffer_id": "6b0d3fd715035160ec1c2de5",
@@ -16317,35 +16438,6 @@
  },
  "registro": [
   {
-   "clave": "web:5162e6cd-e108-4256-af2d-a246c9d8c866|x",
-   "cuando": "2026-11-29T00:40:24.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|x",
-   "cuando": "2026-11-29T00:40:24.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126834300293120181"
-  },
-  {
-   "buffer_id": "6b0b747864285fb3374d0063",
-   "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|x",
-   "cuando": "2026-11-29T00:40:24.000Z",
-   "dueAt": "2026-11-29T00:42:05.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4|x",
-   "cuando": "2026-11-29T01:00:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
    "clave": "bot:video_matias-zucchi_mx14acv50oyw_01.mp4|tiktok",
    "cuando": "2026-11-29T01:00:32.000Z",
    "estado": "pendiente",
@@ -20491,6 +20583,37 @@
    "cuando": "2026-12-06T00:00:51.000Z",
    "dueAt": "2026-12-06T02:03:50.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|x",
+   "cuando": "2026-12-06T00:20:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|tiktok",
+   "cuando": "2026-12-06T00:20:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550|x",
+   "cuando": "2026-12-06T00:20:26.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b14aa4a1835e1e9e9fd8dce",
+   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|x",
+   "cuando": "2026-12-06T00:20:27.000Z",
+   "dueAt": "2026-12-06T00:22:26.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20554,6 +20677,7 @@
   "bot:video_claudia_mxb0pm001zxl_01.mp4": "2026-12-05T23:20:14.000Z",
   "bot:video_claudia_mxb1e6eigw98_01.mp4": "2026-12-05T23:40:24.000Z",
   "bot:video_claudia_mxb1weit6dh8_01.mp4": "2026-12-06T00:00:21.000Z",
+  "bot:video_claudia_mxb2twasap2o_01.mp4": "2026-12-06T00:20:23.000Z",
   "bot:video_matias-zucchi_mw4ad2q6t68d_01.mp4": "2026-11-06T01:40:13.000Z",
   "bot:video_matias-zucchi_mw6qhfehknag_01.mp4": "2026-11-07T18:40:16.000Z",
   "bot:video_matias-zucchi_mw71kzwe3p1w_01.mp4": "2026-11-08T00:00:16.000Z",
@@ -20891,6 +21015,7 @@
   "web:0ee18e61-d4a2-470e-b13a-cc50e25e5814": "2026-11-09T10:20:14.000Z",
   "web:0f583263-cff5-49e8-af45-ef80b5826e6c": "2026-11-25T09:03:59.000Z",
   "web:0f6add14-9e03-43d4-ad3f-e51c81bdfcd6": "2026-11-14T16:00:17.000Z",
+  "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550": "2026-12-06T00:20:23.000Z",
   "web:133a1224-1b3f-4601-8de3-810dca5f6820": "2026-11-30T09:07:10.000Z",
   "web:1372bd33-a99a-47b1-b638-c6d758a0e99a": "2026-11-30T09:07:10.000Z",
   "web:13973a3b-2171-416a-a98c-8226b8fae8f7": "2026-11-17T10:03:18.000Z",

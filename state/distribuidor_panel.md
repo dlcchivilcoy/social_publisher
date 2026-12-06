@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 05/12/2026 21:00 (hora AR) · ACTIVO
+Actualizado: 05/12/2026 21:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-05)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 4 | 3 | 0 | 0 | 0 | 1 |
-| Reels del bot | TikTok | 20 | 1 | 7 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 4 | 4 | 0 | 0 | 0 | 1 |
+| Reels del bot | TikTok | 20 | 1 | 7 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 10 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 11 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,13 @@ Actualizado: 05/12/2026 21:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Reels del bot · Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-05T23:20 recibido web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d|x la misma noticia ya sale en X (Reels del bot, pendiente)
-- 2026-12-05T23:20 recibido web:482a7726-c434-477d-8e53-5b479264cc3c|x 
-- 2026-12-05T23:20 depurado web:482a7726-c434-477d-8e53-5b479264cc3c|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-05T23:20 programado bot:video_claudia_mxb0pm001zxl_01.mp4|x 
 - 2026-12-05T23:40 recibido bot:video_claudia_mxb1e6eigw98_01.mp4|x 
 - 2026-12-05T23:40 recibido bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok 
 - 2026-12-05T23:40 recibido bot:video_matias-zucchi_mxb17565hl8d_01.mp4|x 
@@ -58,3 +55,7 @@ Actualizado: 05/12/2026 21:00 (hora AR) · ACTIVO
 - 2026-12-06T00:00 programado bot:video_claudia_mxb00upmmrud_01.mp4|tiktok 
 - 2026-12-06T00:00 programado bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok 
 - 2026-12-06T00:00 programado bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok 
+- 2026-12-06T00:20 recibido bot:video_claudia_mxb2twasap2o_01.mp4|x 
+- 2026-12-06T00:20 recibido bot:video_claudia_mxb2twasap2o_01.mp4|tiktok 
+- 2026-12-06T00:20 recibido web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-06T00:20 programado bot:video_claudia_mxb2twasap2o_01.mp4|x 
