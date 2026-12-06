@@ -5012,6 +5012,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-servicios-publicos-chivilcoy-el-municipio-sumo-maquinarias",
    "volanta": "Chivilcoy · Servicios Públicos"
   },
+  "web:eb14ea24-9896-4b8b-929e-6df366469f91": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Palemón Huergo celebra su 120° aniversario fundacional CHIVILCOY.– La localidad se prepara para conmemorar un nuevo aniversario de su fundación, una fecha especial para recordar su historia, sus raíces y el camino recorrido por sus habitantes. Este 6 de diciembre, Palemón Huergo celebra sus 120 años de historia. La localidad conmemora un nuevo aniversario fundacional, poniendo en valor su identidad, sus tradiciones y el sentido de pertenencia de toda su comunidad. A lo largo de...",
+   "generado": "2026-12-06T17:53:53.346Z",
+   "id": "web:eb14ea24-9896-4b8b-929e-6df366469f91",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_77d0341c35ff43b8b8b31a22840ae611~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/palemon-huergo-sociedad-chivilcoy-palemon-huergo-celebra-su-120",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Palemón Huergo celebra su 120° aniversario fundacional",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/palemon-huergo-sociedad-chivilcoy-palemon-huergo-celebra-su-120",
+   "volanta": "Palemón Huergo · Sociedad"
+  },
   "web:f0059e1c-a96f-45e8-925b-77465c0d6ebf": {
    "categoria": "",
    "descripcion": "Chivilcoy: Joaquín Gardella despide el año con un nuevo concierto de cámara: habrá cuarteto de cuerdas, luego se sumará un contrabajo y el piano como solista El pianista y docente del Conservatorio de Música ‘Alberto Williams’ de Chivilcoy, Joaquín Gardella, anunció formalmente la realización de un nuevo concierto de cámara para coronar las actividades del año. La presentación musical se llevará a cabo el próximo domingo 6 de diciembre a las 20 horas en la sala de la Sociedad Francesa,...",
@@ -15095,6 +15114,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:eb14ea24-9896-4b8b-929e-6df366469f91|x": {
+   "actualizado": "2026-12-06T18:00:21.000Z",
+   "buffer_id": "",
+   "clave": "web:eb14ea24-9896-4b8b-929e-6df366469f91|x",
+   "creado": "2026-12-06T18:00:19.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-06T17:53:53.346Z",
+   "id": "web:eb14ea24-9896-4b8b-929e-6df366469f91",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/palemon-huergo-sociedad-chivilcoy-palemon-huergo-celebra-su-120",
+   "noticia": "nota:palemon-huergo-sociedad-chivilcoy-palemon-huergo-celebra-su-120",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Palemón Huergo celebra su 120° aniversario fundacional\n\nEste 6 de diciembre, la localidad conmemora su fundación, poniendo en valor su historia, sus raíces, sus tradiciones y el sentido de pertenencia de toda su comunidad.\n\nhttps://www.diariolacampaña.com.ar/n/palemon-huergo-sociedad-chivilcoy-palemon-huergo-celebra-su-120",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Palemón Huergo celebra su 120° aniversario fundacional",
+   "urgente": false,
+   "vence": "2026-12-06T21:53:53.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:f0059e1c-a96f-45e8-925b-77465c0d6ebf|x": {
    "actualizado": "2026-12-04T10:00:21.000Z",
    "buffer_id": "",
@@ -15411,20 +15457,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x",
-   "cuando": "2026-11-29T13:20:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2127025652817596553"
-  },
-  {
-   "clave": "web:17311e83-a947-4ded-bccf-476490c8666c|x",
-   "cuando": "2026-11-29T14:00:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:17311e83-a947-4ded-bccf-476490c8666c|x",
    "cuando": "2026-11-29T14:00:30.000Z",
@@ -19576,6 +19608,20 @@
    "cuando": "2026-12-06T16:20:14.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2129607982103122291"
+  },
+  {
+   "clave": "web:eb14ea24-9896-4b8b-929e-6df366469f91|x",
+   "cuando": "2026-12-06T18:00:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:eb14ea24-9896-4b8b-929e-6df366469f91|x",
+   "cuando": "2026-12-06T18:00:21.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -19626,7 +19672,6 @@
   "baja:san-andres-de-giles-detuvieron-al-motociclista-que-atropello-a-c38ed2": "2026-12-04T15:00:20.000Z",
   "baja:san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e": "2026-12-04T15:00:20.000Z",
   "baja:solis-ataron-y-robaron-a-marcelo-daniel-tradatti-en-su-casa-e0505d": "2026-12-04T15:00:20.000Z",
-  "bot:corresponsal_2026-11-06_matias-zucchi_mw59mp12wmxh": "2026-11-06T18:00:18.000Z",
   "bot:corresponsal_2026-11-07_matias-zucchi_mw5temp2tz8d": "2026-11-07T09:00:16.000Z",
   "bot:corresponsal_2026-11-07_matias-zucchi_mw71bysj8ui2": "2026-11-07T23:40:13.000Z",
   "bot:corresponsal_2026-11-17_juan-huertas-2284669269_mwkzazs7s9z2": "2026-11-17T18:40:17.000Z",
@@ -20130,7 +20175,6 @@
   "web:60168ccc-c626-4cdc-b170-c86efab84f3d": "2026-11-16T09:00:18.000Z",
   "web:6072f41a-4892-4157-a367-65da7b81369c": "2026-12-04T09:07:13.000Z",
   "web:612c2070-4d65-458b-8dc5-e8ffb611d163": "2026-11-28T15:00:17.000Z",
-  "web:616edca2-10fd-421a-b351-8a958b1e4519": "2026-11-06T18:00:18.000Z",
   "web:62b6ac08-1dae-4a6d-b73b-37323b3b83d6": "2026-11-23T09:03:47.000Z",
   "web:62d60b10-08a0-4e4a-b50b-4faca841dd26": "2026-11-16T10:03:28.000Z",
   "web:62ebb555-db92-4262-86b8-2f76e3982e4b": "2026-11-16T02:40:14.000Z",
@@ -20378,6 +20422,7 @@
   "web:ea501eca-e6aa-48e2-81a7-be44a5f2529a": "2026-11-16T10:03:28.000Z",
   "web:eacc8d49-8717-44c4-bd52-91080cbfae81": "2026-11-07T23:40:13.000Z",
   "web:eafd3864-774e-4c8f-af94-8eabecbba4fa": "2026-11-07T21:00:17.000Z",
+  "web:eb14ea24-9896-4b8b-929e-6df366469f91": "2026-12-06T18:00:19.000Z",
   "web:eb7dd6ce-68b1-4158-924b-cd46e922a21a": "2026-11-20T22:40:15.000Z",
   "web:eb8b75f6-688a-44fd-b4de-4b9bb4386276": "2026-11-20T09:03:47.000Z",
   "web:eb8e0b3b-587b-40aa-8877-dbd82b928a97": "2026-11-18T00:00:18.000Z",

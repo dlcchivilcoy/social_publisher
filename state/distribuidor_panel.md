@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 06/12/2026 14:40 (hora AR) · ACTIVO
+Actualizado: 06/12/2026 15:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-06)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 06/12/2026 14:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -34,8 +34,6 @@ Actualizado: 06/12/2026 14:40 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-06T01:00 enviado bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok 
-- 2026-12-06T01:00 enviado bot:video_claudia_mxb1e6eigw98_01.mp4|x 
 - 2026-12-06T01:00 enviado bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok 
 - 2026-12-06T01:00 enviado bot:video_claudia_mxb1weit6dh8_01.mp4|x 
 - 2026-12-06T01:00 enviado bot:video_claudia_mxb2twasap2o_01.mp4|x 
@@ -59,3 +57,5 @@ Actualizado: 06/12/2026 14:40 (hora AR) · ACTIVO
 - 2026-12-06T16:00 recibido web:dccdfeaa-048b-4164-bbe4-ca81ace4bd05|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-06T16:00 programado bot:video_claudia_mxc02kr6up59_01.mp4|x 
 - 2026-12-06T16:20 enviado bot:video_claudia_mxc02kr6up59_01.mp4|x 
+- 2026-12-06T18:00 recibido web:eb14ea24-9896-4b8b-929e-6df366469f91|x 
+- 2026-12-06T18:00 depurado web:eb14ea24-9896-4b8b-929e-6df366469f91|x de la web, a X solo van las notas del diario de la mañana
