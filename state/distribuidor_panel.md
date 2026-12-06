@@ -1,19 +1,19 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 06/12/2026 13:00 (hora AR) · ACTIVO
+Actualizado: 06/12/2026 13:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-06)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 9 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 10 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -34,7 +34,6 @@ Actualizado: 06/12/2026 13:00 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-06T00:20 programado bot:video_claudia_mxb2twasap2o_01.mp4|x 
 - 2026-12-06T01:00 enviado bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok 
 - 2026-12-06T01:00 enviado bot:video_claudia_mxb1e6eigw98_01.mp4|x 
 - 2026-12-06T01:00 enviado bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok 
@@ -59,3 +58,4 @@ Actualizado: 06/12/2026 13:00 (hora AR) · ACTIVO
 - 2026-12-06T16:00 recibido bot:video_claudia_mxc02kr6up59_01.mp4|tiktok 
 - 2026-12-06T16:00 recibido web:dccdfeaa-048b-4164-bbe4-ca81ace4bd05|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-06T16:00 programado bot:video_claudia_mxc02kr6up59_01.mp4|x 
+- 2026-12-06T16:20 enviado bot:video_claudia_mxc02kr6up59_01.mp4|x 
