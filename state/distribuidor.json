@@ -5239,11 +5239,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 56,
+  "con_metricas": 49,
   "disponible": true,
-  "enviados": 56,
+  "enviados": 49,
   "motivo": "",
-  "visto": "2026-12-05T14:20:14.000Z"
+  "visto": "2026-12-06T14:40:13.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -5269,6 +5269,16 @@
    "id": "bot:video_claudia_mxazz8sbktrk_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7716000720364834055",
+   "metricas": {
+    "averageTimeWatched": 7.82,
+    "comments": 0,
+    "engagementRate": 0.79,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 24.08,
+    "views": 127
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5297,6 +5307,14 @@
    "id": "bot:video_claudia_mxazz8sbktrk_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2129350822106472648",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 3.33,
+    "impressions": 30,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
    "noticia": "nota:moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
    "origen": "bot",
@@ -5327,6 +5345,16 @@
    "id": "bot:video_claudia_mxb00upmmrud_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715995488826199317",
+   "metricas": {
+    "averageTimeWatched": 5.28,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 9.58,
+    "views": 77
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-carlos-prato-y-juan-ignacio-cavagna",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5381,6 +5409,16 @@
    "id": "bot:video_claudia_mxb0pm001zxl_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715990472816102677",
+   "metricas": {
+    "averageTimeWatched": 5.14,
+    "comments": 0,
+    "engagementRate": 6.34,
+    "reach": 0,
+    "reactions": 9,
+    "shares": 0,
+    "totalTimeWatched": 14.8,
+    "views": 142
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5409,6 +5447,14 @@
    "id": "bot:video_claudia_mxb0pm001zxl_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2129355911709794762",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 19,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
    "noticia": "nota:moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
    "origen": "bot",
@@ -5439,6 +5485,16 @@
    "id": "bot:video_claudia_mxb1e6eigw98_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715980046309149972",
+   "metricas": {
+    "averageTimeWatched": 4.63,
+    "comments": 0,
+    "engagementRate": 1.22,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 8.72,
+    "views": 82
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5467,6 +5523,14 @@
    "id": "bot:video_claudia_mxb1e6eigw98_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2129362454098419901",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 4.55,
+    "impressions": 22,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
    "noticia": "nota:moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
    "origen": "bot",
@@ -5497,6 +5561,16 @@
    "id": "bot:video_claudia_mxb1weit6dh8_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715975178815048978",
+   "metricas": {
+    "averageTimeWatched": 5.52,
+    "comments": 0,
+    "engagementRate": 0.66,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 17.65,
+    "views": 151
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5525,6 +5599,14 @@
    "id": "bot:video_claudia_mxb1weit6dh8_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2129366008628437194",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 21,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
    "noticia": "nota:moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
    "origen": "bot",
@@ -5555,6 +5637,16 @@
    "id": "bot:video_claudia_mxb2twasap2o_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7716176438600191253",
+   "metricas": {
+    "averageTimeWatched": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0,
+    "views": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5583,6 +5675,14 @@
    "id": "bot:video_claudia_mxb2twasap2o_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2129370875681972715",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 29,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
    "noticia": "nota:moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
    "origen": "bot",
@@ -6590,14 +6690,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715604428476239125",
    "metricas": {
-    "averageTimeWatched": 7.42,
+    "averageTimeWatched": 7.17,
     "comments": 0,
-    "engagementRate": 1.67,
+    "engagementRate": 2.21,
     "reach": 0,
-    "reactions": 3,
+    "reactions": 5,
     "shares": 0,
-    "totalTimeWatched": 30.4,
-    "views": 180
+    "totalTimeWatched": 37.77,
+    "views": 226
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-presentaron-la-segunda-edicion-del-triatlon",
    "origen": "bot",
@@ -6631,7 +6731,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 13,
+    "impressions": 20,
     "reactions": 0,
     "reposts": 0
    },
@@ -6665,6 +6765,16 @@
    "id": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715928757604732181",
+   "metricas": {
+    "averageTimeWatched": 5.01,
+    "comments": 0,
+    "engagementRate": 0.76,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 14.67,
+    "views": 132
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6693,6 +6803,14 @@
    "id": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2129285382231531744",
+   "metricas": {
+    "clicks": 1,
+    "comments": 0,
+    "engagementRate": 5,
+    "impressions": 40,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
    "noticia": "nota:chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
    "origen": "bot",
@@ -6723,6 +6841,16 @@
    "id": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7716006006139981062",
+   "metricas": {
+    "averageTimeWatched": 3.26,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 2.33,
+    "views": 38
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6751,6 +6879,14 @@
    "id": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2129335790098354653",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 70,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
    "noticia": "nota:chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
    "origen": "bot",
@@ -6781,6 +6917,16 @@
    "id": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715984167405767942",
+   "metricas": {
+    "averageTimeWatched": 3.89,
+    "comments": 0,
+    "engagementRate": 3.33,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 2.52,
+    "views": 30
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6809,6 +6955,14 @@
    "id": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2129360880517140962",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 4.76,
+    "impressions": 21,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
    "noticia": "nota:chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
    "origen": "bot",
@@ -8638,14 +8792,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715207086514146561",
    "metricas": {
-    "averageTimeWatched": 3.46,
+    "averageTimeWatched": 3.43,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 19,
+    "reach": 126,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 9.78,
-    "views": 128
+    "totalTimeWatched": 9.88,
+    "views": 131
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8679,7 +8833,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 21,
+    "impressions": 24,
     "reactions": 0,
     "reposts": 0
    },
@@ -8717,7 +8871,7 @@
     "averageTimeWatched": 3.26,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 32,
+    "reach": 134,
     "reactions": 0,
     "shares": 0,
     "totalTimeWatched": 10.15,
@@ -8754,8 +8908,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 2.94,
-    "impressions": 34,
+    "engagementRate": 2.78,
+    "impressions": 36,
     "reactions": 0,
     "reposts": 1
    },
@@ -8790,14 +8944,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715201934172392705",
    "metricas": {
-    "averageTimeWatched": 3.23,
+    "averageTimeWatched": 3.27,
     "comments": 0,
-    "engagementRate": 1.67,
-    "reach": 23,
+    "engagementRate": 1.63,
+    "reach": 119,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 8.5,
-    "views": 120
+    "totalTimeWatched": 8.77,
+    "views": 123
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8831,7 +8985,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 85,
+    "impressions": 87,
     "reactions": 0,
     "reposts": 0
    },
@@ -8869,7 +9023,7 @@
     "averageTimeWatched": 4.7,
     "comments": 0,
     "engagementRate": 0.84,
-    "reach": 13,
+    "reach": 119,
     "reactions": 0,
     "shares": 1,
     "totalTimeWatched": 11.98,
@@ -8907,7 +9061,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 43,
+    "impressions": 46,
     "reactions": 0,
     "reposts": 0
    },
@@ -8942,14 +9096,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715191495225101589",
    "metricas": {
-    "averageTimeWatched": 6.31,
+    "averageTimeWatched": 6.25,
     "comments": 0,
-    "engagementRate": 2.08,
-    "reach": 28,
+    "engagementRate": 2.01,
+    "reach": 142,
     "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 18.3,
-    "views": 144
+    "totalTimeWatched": 18.43,
+    "views": 149
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8983,7 +9137,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 24,
+    "impressions": 26,
     "reactions": 0,
     "reposts": 0
    },
@@ -9018,14 +9172,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715578247701892353",
    "metricas": {
-    "averageTimeWatched": 3.72,
+    "averageTimeWatched": 3.8,
     "comments": 0,
-    "engagementRate": 2.6,
-    "reach": 0,
+    "engagementRate": 2.06,
+    "reach": 15,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 5.75,
-    "views": 77
+    "totalTimeWatched": 7.33,
+    "views": 97
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9058,8 +9212,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 3.33,
-    "impressions": 30,
+    "engagementRate": 2.7,
+    "impressions": 37,
     "reactions": 0,
     "reposts": 1
    },
@@ -9094,14 +9248,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715573033087323410",
    "metricas": {
-    "averageTimeWatched": 11.7,
+    "averageTimeWatched": 12.76,
     "comments": 0,
-    "engagementRate": 1.01,
-    "reach": 0,
-    "reactions": 7,
+    "engagementRate": 0.94,
+    "reach": 58,
+    "reactions": 15,
     "shares": 2,
-    "totalTimeWatched": 219.77,
-    "views": 891
+    "totalTimeWatched": 475.97,
+    "views": 1811
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9135,7 +9289,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 58,
+    "impressions": 66,
     "reactions": 0,
     "reposts": 0
    },
@@ -9170,14 +9324,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715567691863526676",
    "metricas": {
-    "averageTimeWatched": 10.22,
+    "averageTimeWatched": 11.04,
     "comments": 0,
-    "engagementRate": 1.22,
-    "reach": 0,
+    "engagementRate": 1.05,
+    "reach": 59,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 39.17,
-    "views": 164
+    "totalTimeWatched": 48.58,
+    "views": 191
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9210,10 +9364,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 7.5,
-    "impressions": 40,
-    "reactions": 1,
-    "reposts": 2
+    "engagementRate": 6.58,
+    "impressions": 76,
+    "reactions": 2,
+    "reposts": 3
    },
    "nota_url": "",
    "noticia": "titulo:britos-concesion-critico-guillermo-ruta",
@@ -9246,14 +9400,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715562771575737620",
    "metricas": {
-    "averageTimeWatched": 3.72,
+    "averageTimeWatched": 3.61,
     "comments": 0,
-    "engagementRate": 1.69,
-    "reach": 0,
+    "engagementRate": 1.34,
+    "reach": 35,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 8.73,
-    "views": 118
+    "totalTimeWatched": 10.52,
+    "views": 149
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9286,8 +9440,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5.26,
-    "impressions": 19,
+    "engagementRate": 3.7,
+    "impressions": 27,
     "reactions": 0,
     "reposts": 1
    },
@@ -9322,14 +9476,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715557726935387412",
    "metricas": {
-    "averageTimeWatched": 4,
+    "averageTimeWatched": 4.11,
     "comments": 0,
-    "engagementRate": 4.76,
-    "reach": 0,
+    "engagementRate": 4.49,
+    "reach": 34,
     "reactions": 7,
     "shares": 0,
-    "totalTimeWatched": 12.18,
-    "views": 147
+    "totalTimeWatched": 13.28,
+    "views": 156
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9362,10 +9516,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 21,
+    "engagementRate": 6.06,
+    "impressions": 33,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "",
    "noticia": "titulo:candela-cuesta-queremos-saber-speranza",
@@ -9579,6 +9733,14 @@
    "id": "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2129401455995916545",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 21,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/junin-un-patrullero-y-un-auto-chocaron-en-lavalle-y-sargento-ab8a4f",
    "noticia": "nota:junin-un-patrullero-y-un-auto-chocaron-en-lavalle-y-sargento-ab8a4f",
    "origen": "policiales",
@@ -9935,10 +10097,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 51,
+    "engagementRate": 1.79,
+    "impressions": 56,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e",
    "noticia": "nota:san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e",
@@ -10330,8 +10492,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 2.86,
-    "impressions": 35,
+    "engagementRate": 2.17,
+    "impressions": 46,
     "reactions": 0,
     "reposts": 0
    },
@@ -10927,7 +11089,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 26,
+    "impressions": 29,
     "reactions": 0,
     "reposts": 0
    },
@@ -12549,10 +12711,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 3.03,
-    "impressions": 33,
+    "engagementRate": 5.71,
+    "impressions": 35,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-el-tach-define-a-sus-campeones-del-clausura",
    "noticia": "nota:futbol-amateur-chivilcoy-el-tach-define-a-sus-campeones-del-clausura",
@@ -13047,7 +13209,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 22,
+    "impressions": 23,
     "reactions": 0,
     "reposts": 0
    },
@@ -13267,8 +13429,8 @@
    "metricas": {
     "clicks": 2,
     "comments": 0,
-    "engagementRate": 4.17,
-    "impressions": 48,
+    "engagementRate": 3.85,
+    "impressions": 52,
     "reactions": 0,
     "reposts": 0
    },
@@ -13881,10 +14043,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 4.55,
-    "impressions": 22,
-    "reactions": 0,
-    "reposts": 1
+    "engagementRate": 12,
+    "impressions": 25,
+    "reactions": 1,
+    "reposts": 2
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/san-sebastian-celebra-117-anos-chivilcoy-invitan-a-recorrer-las",
    "noticia": "nota:san-sebastian-celebra-117-anos-chivilcoy-invitan-a-recorrer-las",
@@ -14085,8 +14247,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 6.25,
-    "impressions": 16,
+    "engagementRate": 5.26,
+    "impressions": 19,
     "reactions": 0,
     "reposts": 1
    },
@@ -15249,8 +15411,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 1.56,
-    "impressions": 64,
+    "engagementRate": 1.47,
+    "impressions": 68,
     "reactions": 0,
     "reposts": 1
    },
