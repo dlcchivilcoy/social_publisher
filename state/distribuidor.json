@@ -1956,6 +1956,32 @@
    "volanta": "Incendio en la Ruta 5 en Bragado",
    "youtube_url": "https://youtube.com/shorts/u4K-TsRV3qg"
   },
+  "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html": {
+   "categoria": "accidente_vial",
+   "descripcion": "Una mujer de 69 años perdió el control de su auto cuando intentaba pasar a otros rodados en el tramo entre 25 de Mayo y Bragado.",
+   "distancia_km": 61.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-06T02:32:26.000Z",
+   "id": "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html",
+   "localidad": "25 de Mayo",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/despisto-y-cayo-a-una-cuneta-en-la-ruta-46-una-oficial-de-8309a1",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Una mujer de 69 años protagonizó un despiste automovilístico sobre la Ruta Provincial 46, en el trayecto entre 25 de Mayo y Bragado.\n\nEl coche que manejaba, un Peugeot 207, terminó dentro de una cuneta con agua luego de que ella intentara sobrepasar a otros dos vehículos en plena traza.\n\nLa conductora se desempeña como oficial de enfermería en Bomberos de la Policía Federal y viajaba desde Florencio Varela hacia Carlos Casares.\n\nEn la escena del accidente intervino personal de la Policía Vial junto a dotaciones de Bomberos Voluntarios para asistir en la emergencia.\n\n📲 Más noticias de 25 de Mayo en www.diariolacampaña.com.ar\n\n#25DeMayo #SiniestroVial #Ruta46 #CarlosCasares #BuenosAires",
+   "tipo": "video",
+   "titulo": "Despistó y volcó a la banquina en la Ruta 46 una enfermera de la Federal",
+   "urgente": false,
+   "video_bytes": 184680,
+   "video_mb": 0.2,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-06_0134_06_bragado_despist-y-volc-a-la-banquina-e.mp4",
+   "volanta": "Siniestro vial en Ruta 46",
+   "youtube_url": "https://youtube.com/shorts/OPaoHvKC92w"
+  },
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/27231-intensa-actividad-durante-el-fin-de-semana-tres-incendios-vehiculares-y-focos-en-el-basural": {
    "categoria": "incendio",
    "descripcion": "El cuartel local debió responder a múltiples emergencias durante el fin de semana, incluyendo tres vehículos afectados por las llamas, una casa con principios de incendio y operativos en el predio de disposición de residuos.",
@@ -10635,6 +10661,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-04_0136_05_bragado_se-prendi-fuego-un-auto-de-la-.mp4",
    "viral": false
   },
+  "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html|x": {
+   "actualizado": "2026-12-06T02:40:21.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html|x",
+   "creado": "2026-12-06T02:40:21.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-06T02:32:26.000Z",
+   "id": "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/despisto-y-cayo-a-una-cuneta-en-la-ruta-46-una-oficial-de-8309a1",
+   "noticia": "nota:despisto-y-cayo-a-una-cuneta-en-la-ruta-46-una-oficial-de-8309a1",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Despistó y volcó a la banquina en la Ruta 46 una enfermera de la Federal\n\nUna mujer de 69 años perdió el control de su auto cuando intentaba pasar a otros rodados en el tramo entre 25 de Mayo y Bragado.\n\nhttps://www.diariolacampaña.com.ar/n/despisto-y-cayo-a-una-cuneta-en-la-ruta-46-una-oficial-de-8309a1",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Despistó y volcó a la banquina en la Ruta 46 una enfermera de la Federal",
+   "urgente": false,
+   "vence": "2026-12-06T04:32:26.000Z",
+   "video_bytes": 184680,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-06_0134_06_bragado_despist-y-volc-a-la-banquina-e.mp4",
+   "viral": false
+  },
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/27231-intensa-actividad-durante-el-fin-de-semana-tres-incendios-vehiculares-y-focos-en-el-basural|x": {
    "actualizado": "2026-12-01T09:00:48.000Z",
    "buffer_id": "",
@@ -16460,12 +16514,6 @@
  },
  "registro": [
   {
-   "clave": "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco|x",
-   "cuando": "2026-11-29T09:00:27.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
    "clave": "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/|x",
    "cuando": "2026-11-29T09:00:27.000Z",
    "evento": "enviado",
@@ -20625,6 +20673,14 @@
    "cuando": "2026-12-06T02:20:27.000Z",
    "dueAt": "2026-12-06T02:23:47.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html|x",
+   "cuando": "2026-12-06T02:40:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
   }
  ],
  "tandas": {
@@ -20904,6 +20960,7 @@
   "policiales:https://www.bragadoinforma.com.ar/nota/31250/tercer-auto-incendiado-durante-el-fin-de-semana.html": "2026-11-30T02:40:15.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31263/siniestro-vial-bajo-la-lluvia-en-alem-y-espana-un-motociclista-trasladado-al-hospital.html": "2026-12-02T02:40:15.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31278/se-incendio-un-auto-en-la-ruta-5-en-el-que-viajaba-la-directora-de-desarrollo-social-junto-a-profesionales-del-area.html": "2026-12-04T02:20:14.000Z",
+  "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html": "2026-12-06T02:40:21.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/06/26895-aprehendieron-a-un-hombre-que-circulaba-en-una-moto-con-pedido-de-secuestro-en-bragado": "2026-11-06T23:40:13.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/13/26984-alerta-naranja-por-tormentas-fuertes-para-bragado-y-la-region": "2026-11-13T22:40:14.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/16/27009-bragado-bajo-alerta-amarilla-por-tormentas-cuando-se-esperan-las-lluvias-mas-intensas": "2026-11-17T00:40:17.000Z",

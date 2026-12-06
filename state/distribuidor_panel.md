@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 05/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 05/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-05)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 05/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 8 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 8 | 0 | 1 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 2 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 2 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 11 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,15 @@ Actualizado: 05/12/2026 23:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
 - TikTok · Reels del bot · Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - X · Reels policiales · Volcó un camión con congelados en la rotonda de las rutas 46 y 65 y el chofer fu — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Reels policiales · Despistó y volcó a la banquina en la Ruta 46 una enfermera de la Federal — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-06T00:00 programado bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok 
 - 2026-12-06T00:00 programado bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok 
 - 2026-12-06T00:00 programado bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok 
 - 2026-12-06T00:00 programado bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok 
@@ -60,3 +60,4 @@ Actualizado: 05/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-06T02:20 enviado bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok 
 - 2026-12-06T02:20 enviado bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok 
 - 2026-12-06T02:20 programado policiales:https://junin24.com/locales/colision-entre-un-aut 
+- 2026-12-06T02:40 recibido policiales:https://www.bragadoinforma.com.ar/nota/31289/acci 
