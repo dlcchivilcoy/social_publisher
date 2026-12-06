@@ -117,6 +117,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_64c35f9675e3f77f.mp4",
    "youtube_url": "https://www.youtube.com/shorts/tRzu7d5xfEs"
   },
+  "bot:video_claudia_mxb1weit6dh8_01.mp4": {
+   "descripcion": "Lautaro Fernández se consagró como el ganador de los 10K del Running Solidario, una prueba deportiva llevada adelante a beneficio del Hospital de Moquehuá.\n\nEl atleta se quedó con el primer puesto de la competencia atlética, que convocó a los participantes con el fin solidario de colaborar con la institución de salud de la localidad.",
+   "duracion_seg": 37.1,
+   "generado": "2026-12-05T23:54:35.000Z",
+   "id": "bot:video_claudia_mxb1weit6dh8_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Lautaro Fernández ganó los 10K del Running Solidario",
+   "urgente": false,
+   "video_bytes": 5295264,
+   "video_mb": 5.0,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9052fc9cdd943edc.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/372EBXSUBLs"
+  },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4": {
    "descripcion": "Un siniestro vial se produjo en la intersección de la avenida Urquiza y calle Rivadavia, a la altura del Parque Infantil.\n\nEn el lugar colisionaron una motocicleta y una camioneta Renault Kangoo. A raíz del impacto, se convocó al servicio de emergencias médicas.\n\nUna ambulancia se presentó en el sitio para asistir y trasladar al conductor del rodado menor. Según se informó, no se reportaron personas con heridas de gravedad.",
    "duracion_seg": 9.3,
@@ -5008,6 +5029,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/un-par-con-perdidas-totales-tres-incendios-en-viviendas-en-menos-de",
    "volanta": "Un par con pérdidas totales"
   },
+  "web:d52114a0-5690-4542-9a19-6af2a869a8e7": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Lautaro Fernández ganó los 10K del Running Solidario CHIVILCOY.– Lautaro Fernández fue el ganador de los 10K del Running Solidario a beneficio del Hospital de Moquehuá.",
+   "generado": "2026-12-05T23:52:28.420Z",
+   "id": "web:d52114a0-5690-4542-9a19-6af2a869a8e7",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_64225c5985b141e5b8f96de12a887812~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Lautaro Fernández ganó los 10K del Running Solidario",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
+   "volanta": "Moquehuá · Deportes"
+  },
   "web:d8227d2d-fc78-4fa7-8572-e2873ba15670": {
    "categoria": "",
    "descripcion": "Colectivo por la Memoria de Chivilcoy: Charla del Juez Marcelo Giacoia: baja de la edad de imputabilidad CHIVILCOY.– Se trata de un encuentro abierto a la comunidad, donde además se presentarán jóvenes poetas de nuestra ciudad. Organizado por el Colectivo por la Memoria de Chivilcoy, mañana a las 20 horas, se llevará a cabo, en la Sociedad Francesa de Socorros Mutuos (Moreno 14), el encuentro denominado “Palabra Arte y Justicia”. En esa oportunidad, habrá una exposición a cargo de Marcelo...",
@@ -5576,15 +5616,15 @@
  },
  "publicaciones": {
   "bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok": {
-   "actualizado": "2026-12-05T23:00:19.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-06T00:00:30.000Z",
+   "buffer_id": "6b14a5b28f3fff7d729fa18f",
    "categoria": "",
    "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok",
    "creado": "2026-12-05T23:00:19.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-06T01:43:23.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-05T22:58:21.000Z",
    "id": "bot:video_claudia_mxazz8sbktrk_01.mp4",
    "intentos": 0,
@@ -5633,15 +5673,15 @@
    "viral": false
   },
   "bot:video_claudia_mxb00upmmrud_01.mp4|tiktok": {
-   "actualizado": "2026-12-05T23:20:14.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-06T00:00:30.000Z",
+   "buffer_id": "6b14a5b11c202fc1dc372ee1",
    "categoria": "",
    "clave": "bot:video_claudia_mxb00upmmrud_01.mp4|tiktok",
    "creado": "2026-12-05T23:20:14.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-06T01:23:08.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-05T23:01:29.000Z",
    "id": "bot:video_claudia_mxb00upmmrud_01.mp4",
    "intentos": 0,
@@ -5686,15 +5726,15 @@
    "viral": false
   },
   "bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok": {
-   "actualizado": "2026-12-05T23:20:14.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-06T00:00:30.000Z",
+   "buffer_id": "6b14a5b0917a597feb6e8600",
    "categoria": "",
    "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok",
    "creado": "2026-12-05T23:20:14.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-06T01:03:31.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-05T23:19:02.000Z",
    "id": "bot:video_claudia_mxb0pm001zxl_01.mp4",
    "intentos": 0,
@@ -5743,15 +5783,15 @@
    "viral": false
   },
   "bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok": {
-   "actualizado": "2026-12-05T23:40:24.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-06T00:00:30.000Z",
+   "buffer_id": "6b14a5aeb4760ec00e2a2047",
    "categoria": "",
    "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok",
    "creado": "2026-12-05T23:40:24.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-06T00:23:17.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-05T23:39:04.000Z",
    "id": "bot:video_claudia_mxb1e6eigw98_01.mp4",
    "intentos": 0,
@@ -5796,6 +5836,62 @@
    "vence": "2026-12-06T01:39:04.000Z",
    "video_bytes": 6636215,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_64c35f9675e3f77f.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok": {
+   "actualizado": "2026-12-06T00:00:30.000Z",
+   "buffer_id": "6b14a5ac1835e1e9e9faf227",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok",
+   "creado": "2026-12-06T00:00:21.000Z",
+   "dueAt": "2026-12-06T00:03:26.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-05T23:54:35.000Z",
+   "id": "bot:video_claudia_mxb1weit6dh8_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Lautaro Fernández ganó los 10K del Running Solidario\n\nLautaro Fernández se consagró como el ganador de los 10K del Running Solidario, una prueba deportiva llevada adelante a beneficio del Hospital de Moquehuá. El atleta se quedó con el primer puesto de la competencia atlética, que convocó a los participantes con el fin solidario de colaborar con la institución de salud de la localidad.\n\nhttps://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Lautaro Fernández ganó los 10K del Running Solidario",
+   "urgente": false,
+   "vence": "2026-12-07T23:54:35.000Z",
+   "video_bytes": 5295264,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9052fc9cdd943edc.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxb1weit6dh8_01.mp4|x": {
+   "actualizado": "2026-12-06T00:00:30.000Z",
+   "buffer_id": "6b14a5a4917a597feb6e7242",
+   "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|x",
+   "creado": "2026-12-06T00:00:21.000Z",
+   "dueAt": "2026-12-06T00:02:22.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-05T23:54:35.000Z",
+   "id": "bot:video_claudia_mxb1weit6dh8_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
+   "noticia": "nota:moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Lautaro Fernández ganó los 10K del Running Solidario\n\nLautaro Fernández se consagró como el ganador de los 10K del Running Solidario, una prueba deportiva llevada adelante a beneficio del Hospital de Moquehuá.\n\nhttps://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Lautaro Fernández ganó los 10K del Running Solidario",
+   "urgente": false,
+   "vence": "2026-12-06T01:54:35.000Z",
+   "video_bytes": 5295264,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9052fc9cdd943edc.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4|tiktok": {
@@ -6985,15 +7081,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok": {
-   "actualizado": "2026-12-05T22:00:19.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-06T00:00:30.000Z",
+   "buffer_id": "6b14a5b36f7991d6c5f55520",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok",
    "creado": "2026-12-05T22:00:19.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-06T02:03:50.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-05T21:41:21.000Z",
    "id": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4",
    "intentos": 0,
@@ -7042,15 +7138,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok": {
-   "actualizado": "2026-12-05T23:40:24.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-06T00:00:30.000Z",
+   "buffer_id": "6b14a5af917a597feb6e8546",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok",
    "creado": "2026-12-05T23:40:24.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-06T00:43:50.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-05T23:23:20.000Z",
    "id": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4",
    "intentos": 0,
@@ -15314,6 +15410,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:d52114a0-5690-4542-9a19-6af2a869a8e7|x": {
+   "actualizado": "2026-12-06T00:00:21.000Z",
+   "buffer_id": "",
+   "clave": "web:d52114a0-5690-4542-9a19-6af2a869a8e7|x",
+   "creado": "2026-12-06T00:00:21.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-05T23:52:28.420Z",
+   "id": "web:d52114a0-5690-4542-9a19-6af2a869a8e7",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
+   "noticia": "nota:moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Lautaro Fernández ganó los 10K del Running Solidario",
+   "urgente": false,
+   "vence": "2026-12-06T03:52:28.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:d8227d2d-fc78-4fa7-8572-e2873ba15670|x": {
    "actualizado": "2026-11-27T10:40:16.000Z",
    "buffer_id": "6b0947dd776ce21276010476",
@@ -16195,87 +16316,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:612c2070-4d65-458b-8dc5-e8ffb611d163|x",
-   "cuando": "2026-11-28T15:00:19.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "web:06f07899-0361-4d0d-b724-58d82de72d08|x",
-   "cuando": "2026-11-28T15:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:02bf741b-2c5e-48b2-b69f-4d6511003a0b|x",
-   "cuando": "2026-11-28T15:20:18.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:06f07899-0361-4d0d-b724-58d82de72d08|x",
-   "cuando": "2026-11-28T15:20:18.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "web:02bf741b-2c5e-48b2-b69f-4d6511003a0b|x",
-   "cuando": "2026-11-28T15:20:18.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|x",
-   "cuando": "2026-11-29T00:20:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok",
-   "cuando": "2026-11-29T00:20:17.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:a55e4150-4491-450e-9e82-437500829286|x",
-   "cuando": "2026-11-29T00:20:17.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b0b6fc25e276ead9fe650b4",
-   "clave": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|x",
-   "cuando": "2026-11-29T00:20:18.000Z",
-   "dueAt": "2026-11-29T00:22:46.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|x",
-   "cuando": "2026-11-29T00:40:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx13npcg2h28_01.mp4|tiktok",
-   "cuando": "2026-11-29T00:40:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
   {
    "clave": "web:5162e6cd-e108-4256-af2d-a246c9d8c866|x",
    "cuando": "2026-11-29T00:40:24.000Z",
@@ -20371,11 +20411,90 @@
    "cuando": "2026-12-05T23:40:32.000Z",
    "dueAt": "2026-12-05T23:48:47.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|x",
+   "cuando": "2026-12-06T00:00:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok",
+   "cuando": "2026-12-06T00:00:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:d52114a0-5690-4542-9a19-6af2a869a8e7|x",
+   "cuando": "2026-12-06T00:00:30.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b14a5a4917a597feb6e7242",
+   "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|x",
+   "cuando": "2026-12-06T00:00:51.000Z",
+   "dueAt": "2026-12-06T00:02:22.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b14a5ac1835e1e9e9faf227",
+   "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok",
+   "cuando": "2026-12-06T00:00:51.000Z",
+   "dueAt": "2026-12-06T00:03:26.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b14a5aeb4760ec00e2a2047",
+   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok",
+   "cuando": "2026-12-06T00:00:51.000Z",
+   "dueAt": "2026-12-06T00:23:17.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b14a5af917a597feb6e8546",
+   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok",
+   "cuando": "2026-12-06T00:00:51.000Z",
+   "dueAt": "2026-12-06T00:43:50.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b14a5b0917a597feb6e8600",
+   "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok",
+   "cuando": "2026-12-06T00:00:51.000Z",
+   "dueAt": "2026-12-06T01:03:31.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b14a5b11c202fc1dc372ee1",
+   "clave": "bot:video_claudia_mxb00upmmrud_01.mp4|tiktok",
+   "cuando": "2026-12-06T00:00:51.000Z",
+   "dueAt": "2026-12-06T01:23:08.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b14a5b28f3fff7d729fa18f",
+   "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok",
+   "cuando": "2026-12-06T00:00:51.000Z",
+   "dueAt": "2026-12-06T01:43:23.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b14a5b36f7991d6c5f55520",
+   "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok",
+   "cuando": "2026-12-06T00:00:51.000Z",
+   "dueAt": "2026-12-06T02:03:50.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-11-25 21",
    "2026-11-26 10",
    "2026-11-26 18",
    "2026-11-26 21",
@@ -20404,10 +20523,11 @@
    "2026-12-04 18",
    "2026-12-04 21",
    "2026-12-05 10",
-   "2026-12-05 18"
+   "2026-12-05 18",
+   "2026-12-05 21"
   ]
  },
- "ultima_limpieza_release": "2026-12-05",
+ "ultima_limpieza_release": "2026-12-06",
  "ultima_sync": "2026-12-05T23:40:31.000Z",
  "version": 1,
  "vistos": {
@@ -20433,6 +20553,7 @@
   "bot:video_claudia_mxb00upmmrud_01.mp4": "2026-12-05T23:20:14.000Z",
   "bot:video_claudia_mxb0pm001zxl_01.mp4": "2026-12-05T23:20:14.000Z",
   "bot:video_claudia_mxb1e6eigw98_01.mp4": "2026-12-05T23:40:24.000Z",
+  "bot:video_claudia_mxb1weit6dh8_01.mp4": "2026-12-06T00:00:21.000Z",
   "bot:video_matias-zucchi_mw4ad2q6t68d_01.mp4": "2026-11-06T01:40:13.000Z",
   "bot:video_matias-zucchi_mw6qhfehknag_01.mp4": "2026-11-07T18:40:16.000Z",
   "bot:video_matias-zucchi_mw71kzwe3p1w_01.mp4": "2026-11-08T00:00:16.000Z",
@@ -21147,6 +21268,7 @@
   "web:d45928cf-7fdb-4476-904f-f002db28e6f3": "2026-11-25T09:03:59.000Z",
   "web:d4aa9117-36ae-4f13-b185-0fc7c06de2ed": "2026-11-16T10:03:28.000Z",
   "web:d4bbca93-5c56-43b0-9c5d-9a6d37b7b315": "2026-11-17T12:20:14.000Z",
+  "web:d52114a0-5690-4542-9a19-6af2a869a8e7": "2026-12-06T00:00:21.000Z",
   "web:d5cbb379-f3fd-4f6e-a96e-4dc3636d39ed": "2026-11-16T15:40:14.000Z",
   "web:d74994de-502e-4337-9520-6ed2b5a25bae": "2026-11-25T09:03:59.000Z",
   "web:d7b743b0-decb-4fd8-8f34-dc15c4a2e39c": "2026-11-25T12:40:23.000Z",

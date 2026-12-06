@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 05/12/2026 20:40 (hora AR) · ACTIVO
+Actualizado: 05/12/2026 21:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-05)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 4 | 2 | 0 | 0 | 0 | 1 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 6 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 4 | 3 | 0 | 0 | 0 | 1 |
+| Reels del bot | TikTok | 20 | 1 | 7 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 9 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 10 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,29 +27,12 @@ Actualizado: 05/12/2026 20:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (6 esperando)
-- TikTok · Reels del bot · Melany Santillan ganó los 5K del Running Solidario — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Reels del bot · Se disputó la primera edición de la Copa Ciudad de Chivilcoy a beneficio — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Reels del bot · Edgardo Chironi ganó los 5K del Running Solidario — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Reels del bot · Carlos Prato y Juan Ignacio Cavagna definirán la Copa del Club — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Reels del bot · Comenzó el Running Solidario en beneficio del hospital local — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Reels del bot · Comienza un partido solidario en el Grilon Arena — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-05T22:00 recibido web:081542f6-cb5d-429f-83e4-ddf0146efef7|x la misma noticia ya sale en X (Reels del bot, pendiente)
-- 2026-12-05T22:00 programado bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x 
-- 2026-12-05T22:40 enviado bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x 
-- 2026-12-05T23:00 recibido bot:video_claudia_mxazz8sbktrk_01.mp4|x 
-- 2026-12-05T23:00 recibido bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok 
-- 2026-12-05T23:00 recibido web:5cc6491b-8b43-499d-87aa-bcacd93b61dc|x la misma noticia ya sale en X (Reels del bot, pendiente)
-- 2026-12-05T23:00 programado bot:video_claudia_mxazz8sbktrk_01.mp4|x 
-- 2026-12-05T23:20 recibido bot:video_claudia_mxb00upmmrud_01.mp4|x dura 200 s y X admite 140 s sin suscripción
-- 2026-12-05T23:20 recibido bot:video_claudia_mxb00upmmrud_01.mp4|tiktok 
-- 2026-12-05T23:20 recibido bot:video_claudia_mxb0pm001zxl_01.mp4|x 
-- 2026-12-05T23:20 recibido bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok 
 - 2026-12-05T23:20 recibido web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-05T23:20 recibido web:482a7726-c434-477d-8e53-5b479264cc3c|x 
 - 2026-12-05T23:20 depurado web:482a7726-c434-477d-8e53-5b479264cc3c|x de la web, a X solo van las notas del diario de la mañana
@@ -64,3 +47,14 @@ Actualizado: 05/12/2026 20:40 (hora AR) · ACTIVO
 - 2026-12-05T23:40 enviado bot:video_claudia_mxb0pm001zxl_01.mp4|x 
 - 2026-12-05T23:40 programado bot:video_matias-zucchi_mxb17565hl8d_01.mp4|x 
 - 2026-12-05T23:40 programado bot:video_claudia_mxb1e6eigw98_01.mp4|x 
+- 2026-12-06T00:00 recibido bot:video_claudia_mxb1weit6dh8_01.mp4|x 
+- 2026-12-06T00:00 recibido bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok 
+- 2026-12-06T00:00 recibido web:d52114a0-5690-4542-9a19-6af2a869a8e7|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-06T00:00 programado bot:video_claudia_mxb1weit6dh8_01.mp4|x 
+- 2026-12-06T00:00 programado bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok 
+- 2026-12-06T00:00 programado bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok 
+- 2026-12-06T00:00 programado bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok 
+- 2026-12-06T00:00 programado bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok 
+- 2026-12-06T00:00 programado bot:video_claudia_mxb00upmmrud_01.mp4|tiktok 
+- 2026-12-06T00:00 programado bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok 
+- 2026-12-06T00:00 programado bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok 
