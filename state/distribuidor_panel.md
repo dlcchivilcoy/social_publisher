@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 06/12/2026 17:40 (hora AR) · ACTIVO
+Actualizado: 06/12/2026 18:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-06)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 06/12/2026 17:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -17,7 +17,7 @@ Actualizado: 06/12/2026 17:40 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 35 · likes 0
+- X · Recortes de entrevistas: 29 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 21 con métricas · mediana vistas/impresiones 43 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 54.5 · likes 0
 - X · Notas web: 62 con métricas · mediana vistas/impresiones 28 · likes 0
@@ -27,14 +27,12 @@ Actualizado: 06/12/2026 17:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · Realizaron una bicicleteada solidaria para reactivar actividades acuáticas en At — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-06T01:00 enviado bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok 
 - 2026-12-06T01:00 enviado bot:video_claudia_mxb1weit6dh8_01.mp4|x 
 - 2026-12-06T01:00 enviado bot:video_claudia_mxb2twasap2o_01.mp4|x 
 - 2026-12-06T01:00 enviado bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok 
@@ -59,3 +57,4 @@ Actualizado: 06/12/2026 17:40 (hora AR) · ACTIVO
 - 2026-12-06T16:20 enviado bot:video_claudia_mxc02kr6up59_01.mp4|x 
 - 2026-12-06T18:00 recibido web:eb14ea24-9896-4b8b-929e-6df366469f91|x 
 - 2026-12-06T18:00 depurado web:eb14ea24-9896-4b8b-929e-6df366469f91|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-06T21:00 programado bot:video_claudia_mxc02kr6up59_01.mp4|tiktok 
