@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 25,
     "scheduled": 0,
-    "sent": 8
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-06T02:20:26.000Z"
+   "visto": "2026-12-06T09:00:19.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 9
    },
    "pausado": false,
-   "visto": "2026-12-06T02:20:26.000Z"
+   "visto": "2026-12-06T09:00:19.000Z"
   }
  },
  "contenidos": {
@@ -1436,32 +1436,6 @@
    "volanta": "Violento asalto en Junín",
    "youtube_url": "https://youtube.com/shorts/54CPIHLS_Wo"
   },
-  "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin": {
-   "categoria": "accidente_vial",
-   "descripcion": "Una Ford Ranger volcó este martes tras reventar un neumático cuando sus dos ocupantes regresaban a la ciudad de San Nicolás luego de cumplir tareas laborales en Junín.",
-   "distancia_km": 91.2,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-26T02:17:52.000Z",
-   "id": "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin",
-   "localidad": "Junín",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-volco-una-camioneta-en-la-ruta-188-y-sus-dos-ocupantes-0c9f66",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Dos operarios que regresaban a San Nicolás volcaron con su camioneta sobre la Ruta 188.\n\nEl accidente se produjo luego de que el vehículo sufriera la reventadura de un neumático.\n\nAmbos ocupantes venían de cumplir una jornada laboral en la ciudad de Junín.\n\n📲 Más noticias de Junín en www.diariolacampaña.com.ar\n\n#Junin #SiniestroVial #Ruta188 #BuenosAires",
-   "tipo": "video",
-   "titulo": "Volcó una camioneta en la Ruta 188 y dos operarios terminaron heridos",
-   "urgente": false,
-   "video_bytes": 119587,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-26_0134_04_junin_volc-una-camioneta-en-la-ruta-.mp4",
-   "volanta": "Vuelco en la Ruta 188",
-   "youtube_url": "https://youtube.com/shorts/qnOLTSSG7P0"
-  },
   "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica": {
    "categoria": "otro_policial",
    "descripcion": "El rodado transportaba mercadería desde Mar del Plata hacia Córdoba. El conductor sufrió traumatismos y debió ser internado en el Hospital Piñeyro.",
@@ -1565,32 +1539,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_05_junin_aprehendieron-a-un-menor-por-t.mp4",
    "volanta": "Operativo en Junín",
    "youtube_url": "https://youtube.com/shorts/KM18c1ni_KM"
-  },
-  "policiales:https://junin24.com/policiales/operativos-en-junin-recuperaron-una-motocicleta-robada-en-el-barrio-foetra-y-una-bicicleta-sustraida-tras-un-allanamiento": {
-   "categoria": "robo",
-   "descripcion": "La policía recuperó una moto y una bicicleta en distintos procedimientos. Además, aprehendieron a tres sujetos por tentativa de robo, disturbios e incumplimiento de una medida cautelar.",
-   "distancia_km": 91.2,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-26T02:03:14.000Z",
-   "id": "policiales:https://junin24.com/policiales/operativos-en-junin-recuperaron-una-motocicleta-robada-en-el-barrio-foetra-y-una-bicicleta-sustraida-tras-un-allanamiento",
-   "localidad": "Junín",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-recuperan-vehiculos-robados-y-detienen-a-tres-hombres-en-20503f",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Efectivos de seguridad concretaron múltiples procedimientos que permitieron recuperar una moto y una bicicleta robadas en la ciudad.\n\nEn paralelo, detuvieron a tres hombres por diversos delitos y contravenciones en la vía pública.\n\nLos operativos incluyeron allanamientos de urgencia y la intervención de un efectivo que se encontraba franco de servicio.\n\nLas causas quedaron a disposición de la justicia departamental.\n\n📲 Más noticias de Junín en www.diariolacampaña.com.ar\n\n#Junin #Robo #Inseguridad #BuenosAires",
-   "tipo": "video",
-   "titulo": "Recuperan vehículos robados y arrestan a tres hombres en varios operativos",
-   "urgente": false,
-   "video_bytes": 81502,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-26_0134_01_junin_recuperan-veh-culos-robados-y-.mp4",
-   "volanta": "Operativos policiales en Junín",
-   "youtube_url": "https://youtube.com/shorts/op0jhc-VnlA"
   },
   "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto": {
    "categoria": "robo",
@@ -2111,32 +2059,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_09_chacabuco_dos-choques-y-una-ca-da-de-mot.mp4",
    "volanta": "Choques de motos en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/MB75g_G4shc"
-  },
-  "policiales:https://www.chacabuquero.com.ar/2026/11/mas-datos-de-un-accidente-ocurrido-en.html": {
-   "categoria": "otro_policial",
-   "descripcion": "Una mujer y un menor que circulaban en moto sufrieron lesiones y debieron ser trasladados al Hospital en ambulancia tras caer al pavimento en la esquina de Villegas y Entre Ríos.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-26T02:33:17.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/11/mas-datos-de-un-accidente-ocurrido-en.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-mujer-y-un-nino-heridos-tras-caer-de-una-moto-en-ac67af",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Una mujer y un niño sufrieron heridas al caer de su moto en la esquina de Villegas y Entre Ríos, en Chacabuco.\n\nEl siniestro ocurrió este miércoles por la mañana tras un roce con el auto de un vecino.\n\nAmbos heridos fueron trasladados en ambulancia al Hospital municipal para su atención.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
-   "tipo": "video",
-   "titulo": "Una mujer y un niño en moto cayeron tras rozar con un auto",
-   "urgente": false,
-   "video_bytes": 116788,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-26_0134_08_chacabuco_una-mujer-y-un-ni-o-en-moto-ca.mp4",
-   "volanta": "Accidente en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/p0mBbJPuwI8"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": {
    "categoria": "incendio",
@@ -4480,25 +4402,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/ruta-provincial-51-alerta-por-una-reiterada-seguidilla-de-incendios",
    "volanta": ""
   },
-  "web:a47c8a2a-b376-4038-9b42-02e8ecd93f81": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: APREHENDIERON a un joven tras un allanamiento por un hurto Personal de la Estación de Policía Comunal Chivilcoy y de la Subdelegación Departamental de Investigaciones (SubDDI) esclarecieron un hecho de hurto denunciado este 25 de noviembre. Según se informó, el denunciante constató la sustracción de varios elementos del interior de su automóvil Volkswagen Gol, que se encontraba estacionado en la calle Boquerón 594. A partir de las tareas investigativas y del relevamiento de cámaras...",
-   "generado": "2026-11-26T02:31:34.982Z",
-   "id": "web:a47c8a2a-b376-4038-9b42-02e8ecd93f81",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_d96dde3041ed4f20a5290585e6e075c5~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-joven-tras-un",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: APREHENDIERON a un joven tras un allanamiento por un hurto",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-joven-tras-un",
-   "volanta": "Chivilcoy · Policiales"
-  },
   "web:a55e4150-4491-450e-9e82-437500829286": {
    "categoria": "",
    "descripcion": "Chivilcoy: La Biblioteca Novaro sumó literatura y tango en la Noche de los Museos La Biblioteca Popular Dr. Antonio Novaro participó de la Noche de los Museos de Chivilcoy con lecturas de autores locales, presentaciones de libros y propuestas vinculadas al tango. Marcela Del Río y Susana Fahey destacaron la oportunidad de acercar a la comunidad al patrimonio bibliográfico de la institución. La institución abrió sus puertas durante la jornada con una programación que combinó literatura, tango...",
@@ -4897,25 +4800,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/por-ordenanza-chivilcoy-nuevo-acompanamiento-al-deporte-local-se",
    "volanta": "Por Ordenanza"
-  },
-  "web:c7200b69-c4a4-4390-8574-2b79c3aead55": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Aprehendieron a un hombre y recuperaron elementos sustraídos de un galpón En el marco de un procedimiento realizado este martes 25 de noviembre, personal del Grupo Táctico Operativo (GTO) y de la Estación de Policía Comunal Chivilcoy aprehendió a un hombre de 25 años en la intersección de Rodríguez Peña y Francisco Ramírez. El procedimiento se originó a raíz de un hecho ocurrido en un galpón ubicado en avenida Monseñor De Andrea y Balcarce, de donde el sujeto había sustraído dos...",
-   "generado": "2026-11-26T02:23:22.509Z",
-   "id": "web:c7200b69-c4a4-4390-8574-2b79c3aead55",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_cab11d36806e4537a741049d370ff9f8~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-hombre-y",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Aprehendieron a un hombre y recuperaron elementos sustraídos de un galpón",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-hombre-y",
-   "volanta": "Chivilcoy · Policiales"
   },
   "web:c91bc088-0d49-4f4c-a169-e379e875c3c6": {
    "categoria": "",
@@ -10023,18 +9907,19 @@
    "viral": false
   },
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada|x": {
-   "actualizado": "2026-12-06T02:20:27.000Z",
+   "actualizado": "2026-12-06T09:00:19.000Z",
    "buffer_id": "6b14c66b917a597feb7cf04f",
    "clave": "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada|x",
    "creado": "2026-12-06T02:20:20.000Z",
    "dueAt": "2026-12-06T02:23:47.000Z",
+   "enviado": "2026-12-06T02:24:04.517Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-06T02:01:40.000Z",
    "id": "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129401455995916545",
    "nota_url": "https://www.diariolacampaña.com.ar/n/junin-un-patrullero-y-un-auto-chocaron-en-lavalle-y-sargento-ab8a4f",
    "noticia": "nota:junin-un-patrullero-y-un-auto-chocaron-en-lavalle-y-sargento-ab8a4f",
    "origen": "policiales",
@@ -10078,43 +9963,15 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_03_junin_apu-al-a-un-taxista-en-jun-n-y.mp4",
    "viral": false
   },
-  "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin|x": {
-   "actualizado": "2026-11-26T09:00:20.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin|x",
-   "creado": "2026-11-26T02:20:23.000Z",
-   "dueAt": "",
-   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "vencido",
-   "generado": "2026-11-26T02:17:52.000Z",
-   "id": "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-volco-una-camioneta-en-la-ruta-188-y-sus-dos-ocupantes-0c9f66",
-   "noticia": "nota:junin-volco-una-camioneta-en-la-ruta-188-y-sus-dos-ocupantes-0c9f66",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Volcó una camioneta en la Ruta 188 y dos operarios terminaron heridos\n\nUna Ford Ranger volcó este martes tras reventar un neumático cuando sus dos ocupantes regresaban a la ciudad de San Nicolás luego de cumplir tareas laborales en Junín.\n\nhttps://www.diariolacampaña.com.ar/n/junin-volco-una-camioneta-en-la-ruta-188-y-sus-dos-ocupantes-0c9f66",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Volcó una camioneta en la Ruta 188 y dos operarios terminaron heridos",
-   "urgente": false,
-   "vence": "2026-11-26T04:17:52.000Z",
-   "video_bytes": 119587,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-26_0134_04_junin_volc-una-camioneta-en-la-ruta-.mp4",
-   "viral": false
-  },
   "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica|x": {
-   "actualizado": "2026-12-06T02:20:20.000Z",
+   "actualizado": "2026-12-06T09:00:19.000Z",
    "buffer_id": "",
    "clave": "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica|x",
    "creado": "2026-12-06T02:20:20.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-06T02:17:18.000Z",
    "id": "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica",
    "intentos": 0,
@@ -10224,34 +10081,6 @@
    "vence": "2026-11-30T04:16:13.000Z",
    "video_bytes": 82430,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_05_junin_aprehendieron-a-un-menor-por-t.mp4",
-   "viral": false
-  },
-  "policiales:https://junin24.com/policiales/operativos-en-junin-recuperaron-una-motocicleta-robada-en-el-barrio-foetra-y-una-bicicleta-sustraida-tras-un-allanamiento|x": {
-   "actualizado": "2026-11-26T09:00:20.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://junin24.com/policiales/operativos-en-junin-recuperaron-una-motocicleta-robada-en-el-barrio-foetra-y-una-bicicleta-sustraida-tras-un-allanamiento|x",
-   "creado": "2026-11-26T02:20:23.000Z",
-   "dueAt": "",
-   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "vencido",
-   "generado": "2026-11-26T02:03:14.000Z",
-   "id": "policiales:https://junin24.com/policiales/operativos-en-junin-recuperaron-una-motocicleta-robada-en-el-barrio-foetra-y-una-bicicleta-sustraida-tras-un-allanamiento",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-recuperan-vehiculos-robados-y-detienen-a-tres-hombres-en-20503f",
-   "noticia": "nota:junin-recuperan-vehiculos-robados-y-detienen-a-tres-hombres-en-20503f",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Recuperan vehículos robados y arrestan a tres hombres en varios operativos\n\nLa policía recuperó una moto y una bicicleta. Además, aprehendió a tres sujetos por tentativa de robo, disturbios e incumplimiento de una medida cautelar.\n\nhttps://www.diariolacampaña.com.ar/n/junin-recuperan-vehiculos-robados-y-detienen-a-tres-hombres-en-20503f",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Recuperan vehículos robados y arrestan a tres hombres en varios operativos",
-   "urgente": false,
-   "vence": "2026-11-26T04:03:14.000Z",
-   "video_bytes": 81502,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-26_0134_01_junin_recuperan-veh-culos-robados-y-.mp4",
    "viral": false
   },
   "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto|x": {
@@ -10662,14 +10491,14 @@
    "viral": false
   },
   "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html|x": {
-   "actualizado": "2026-12-06T02:40:21.000Z",
+   "actualizado": "2026-12-06T09:00:19.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html|x",
    "creado": "2026-12-06T02:40:21.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-06T02:32:26.000Z",
    "id": "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html",
    "intentos": 0,
@@ -10823,34 +10652,6 @@
    "vence": "2026-11-30T05:02:48.000Z",
    "video_bytes": 86195,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-30_0132_09_chacabuco_dos-choques-y-una-ca-da-de-mot.mp4",
-   "viral": false
-  },
-  "policiales:https://www.chacabuquero.com.ar/2026/11/mas-datos-de-un-accidente-ocurrido-en.html|x": {
-   "actualizado": "2026-11-26T09:00:20.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/mas-datos-de-un-accidente-ocurrido-en.html|x",
-   "creado": "2026-11-26T02:40:14.000Z",
-   "dueAt": "",
-   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "vencido",
-   "generado": "2026-11-26T02:33:17.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/11/mas-datos-de-un-accidente-ocurrido-en.html",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-mujer-y-un-nino-heridos-tras-caer-de-una-moto-en-ac67af",
-   "noticia": "nota:chacabuco-una-mujer-y-un-nino-heridos-tras-caer-de-una-moto-en-ac67af",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Una mujer y un niño en moto cayeron tras rozar con un auto\n\nUna mujer y un menor que circulaban en moto sufrieron lesiones y debieron ser trasladados al Hospital en ambulancia tras caer al pavimento en la esquina de Villegas y Entre Ríos.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-una-mujer-y-un-nino-heridos-tras-caer-de-una-moto-en-ac67af",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Una mujer y un niño en moto cayeron tras rozar con un auto",
-   "urgente": false,
-   "vence": "2026-11-26T04:33:17.000Z",
-   "video_bytes": 116788,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-26_0134_08_chacabuco_una-mujer-y-un-ni-o-en-moto-ca.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html|x": {
@@ -14483,33 +14284,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:a47c8a2a-b376-4038-9b42-02e8ecd93f81|x": {
-   "actualizado": "2026-11-26T02:40:25.000Z",
-   "buffer_id": "",
-   "clave": "web:a47c8a2a-b376-4038-9b42-02e8ecd93f81|x",
-   "creado": "2026-11-26T02:40:14.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-26T02:31:34.982Z",
-   "id": "web:a47c8a2a-b376-4038-9b42-02e8ecd93f81",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-joven-tras-un",
-   "noticia": "nota:chivilcoy-policiales-chivilcoy-aprehendieron-a-un-joven-tras-un",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: APREHENDIERON a un joven tras un allanamiento por un hurto\n\nPersonal policial esclareció el hurto de elementos del interior de un auto estacionado en la calle Boquerón. La víctima había denunciado el hecho.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-joven-tras-un",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: APREHENDIERON a un joven tras un allanamiento por un hurto",
-   "urgente": false,
-   "vence": "2026-11-26T06:31:34.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:a55e4150-4491-450e-9e82-437500829286|x": {
    "actualizado": "2026-11-29T00:20:13.000Z",
    "buffer_id": "",
@@ -15189,33 +14963,6 @@
    "titulo": "Chivilcoy: Nuevo acompañamiento al deporte local: se realizó la entrega de aportes económicos a 31 instituciones de la ciudad",
    "urgente": false,
    "vence": "2026-11-27T13:02:16.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:c7200b69-c4a4-4390-8574-2b79c3aead55|x": {
-   "actualizado": "2026-11-26T02:40:25.000Z",
-   "buffer_id": "",
-   "clave": "web:c7200b69-c4a4-4390-8574-2b79c3aead55|x",
-   "creado": "2026-11-26T02:40:14.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-26T02:23:22.509Z",
-   "id": "web:c7200b69-c4a4-4390-8574-2b79c3aead55",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-hombre-y",
-   "noticia": "nota:chivilcoy-policiales-chivilcoy-aprehendieron-a-un-hombre-y",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Aprehendieron a un hombre y recuperaron elementos sustraídos de un galpón\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-hombre-y",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Aprehendieron a un hombre y recuperaron elementos sustraídos de un galpón",
-   "urgente": false,
-   "vence": "2026-11-26T06:23:22.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -16513,28 +16260,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/|x",
-   "cuando": "2026-11-29T09:00:27.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2126864547176669462"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|x",
-   "cuando": "2026-11-29T13:00:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx1u0bvbdgfd_01.mp4|tiktok",
-   "cuando": "2026-11-29T13:00:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
   {
    "clave": "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3|x",
    "cuando": "2026-11-29T13:00:25.000Z",
@@ -20681,6 +20406,24 @@
    "evento": "recibido",
    "motivo": "",
    "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica|x",
+   "cuando": "2026-12-06T09:00:19.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html|x",
+   "cuando": "2026-12-06T09:00:19.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada|x",
+   "cuando": "2026-12-06T09:00:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129401455995916545"
   }
  ],
  "tandas": {
@@ -20718,7 +20461,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-06",
- "ultima_sync": "2026-12-06T02:20:26.000Z",
+ "ultima_sync": "2026-12-06T09:00:19.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20731,7 +20474,6 @@
   "baja:san-andres-de-giles-detuvieron-al-motociclista-que-atropello-a-c38ed2": "2026-12-04T15:00:20.000Z",
   "baja:san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e": "2026-12-04T15:00:20.000Z",
   "baja:solis-ataron-y-robaron-a-marcelo-daniel-tradatti-en-su-casa-e0505d": "2026-12-04T15:00:20.000Z",
-  "bot:corresponsal_2026-11-06_matias-zucchi_mw4d4fxd917v": "2026-11-06T09:00:16.000Z",
   "bot:corresponsal_2026-11-06_matias-zucchi_mw59mp12wmxh": "2026-11-06T18:00:18.000Z",
   "bot:corresponsal_2026-11-07_matias-zucchi_mw5temp2tz8d": "2026-11-07T09:00:16.000Z",
   "bot:corresponsal_2026-11-07_matias-zucchi_mw71bysj8ui2": "2026-11-07T23:40:13.000Z",
@@ -21415,7 +21157,6 @@
   "web:bffe1368-85f3-48b9-a81a-a5a472c88afe": "2026-11-27T22:00:18.000Z",
   "web:c011f20f-e2da-44c7-8094-67dad0d37c1d": "2026-11-30T09:07:10.000Z",
   "web:c037c64c-a9fe-4bfe-a737-448c3f8f368f": "2026-11-14T12:20:12.000Z",
-  "web:c111ebae-74fb-4af9-b579-9f53a3522b71": "2026-11-06T09:00:16.000Z",
   "web:c12f83b2-56bb-4449-b6b3-e47b7fa75149": "2026-11-12T21:40:14.000Z",
   "web:c1ca0123-3aeb-47a8-9a4f-e8e40a17be0f": "2026-11-06T10:02:35.000Z",
   "web:c215b26a-1860-4016-8c29-ff480e2f8fcc": "2026-11-19T16:20:14.000Z",
