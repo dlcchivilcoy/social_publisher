@@ -1,12 +1,12 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 06/12/2026 19:40 (hora AR) · ACTIVO
+Actualizado: 06/12/2026 20:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-06)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 3 |
@@ -21,7 +21,7 @@ Actualizado: 06/12/2026 19:40 (hora AR) · ACTIVO
 - X · Reels del bot: 20 con métricas · mediana vistas/impresiones 41.5 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 54.5 · likes 0
 - X · Notas web: 62 con métricas · mediana vistas/impresiones 28 · likes 0
-- TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 136.5 · likes 1
+- TikTok · Recortes de entrevistas: 29 con métricas · mediana vistas/impresiones 136 · likes 1
 - TikTok · Reels del bot: 23 con métricas · mediana vistas/impresiones 132 · likes 2
 
 ## Cuota de la API de Buffer
@@ -34,7 +34,6 @@ Actualizado: 06/12/2026 19:40 (hora AR) · ACTIVO
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-06T02:20 recibido policiales:https://junin24.com/noticias/en-el-cruce-de-las-r 
 - 2026-12-06T02:20 enviado bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok 
 - 2026-12-06T02:20 enviado bot:video_claudia_mxb00upmmrud_01.mp4|tiktok 
 - 2026-12-06T02:20 enviado bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok 
@@ -59,3 +58,4 @@ Actualizado: 06/12/2026 19:40 (hora AR) · ACTIVO
 - 2026-12-06T22:40 recibido bot:video_claudia_mxceqvef1lwn_01.mp4|tiktok 
 - 2026-12-06T22:40 recibido web:0c9c4c04-edf0-4ebc-8eeb-4c868881d0b0|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-06T22:40 programado bot:video_claudia_mxceqvef1lwn_01.mp4|x 
+- 2026-12-06T23:00 enviado bot:video_claudia_mxceqvef1lwn_01.mp4|x 
