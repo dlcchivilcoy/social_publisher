@@ -1188,6 +1188,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00388.mp4",
    "youtube_url": "https://youtu.be/00D9Gw_U7rE"
   },
+  "entrevistas:job00389": {
+   "descripcion": "Fredy Simone, presidente de FACMA, analizó la situación del sector en Chivilcoy y remarcó la falta de créditos accesibles para renovar equipos. Explicó que la baja rentabilidad del productor y la imposibilidad de comprar al contado paralizan las inversiones.",
+   "duracion_seg": null,
+   "entrevistado": "Fredy Simone",
+   "generado": "2026-12-07T18:20:19.000Z",
+   "id": "entrevistas:job00389",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Fredy Simone: por qué se frenó la compra de maquinaria agrícola",
+   "urgente": false,
+   "video_bytes": 15795804,
+   "video_mb": 15.1,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00389.mp4",
+   "youtube_url": "https://youtu.be/4RkEsBjLLNg"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -9152,6 +9173,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00388.mp4",
    "viral": false
   },
+  "entrevistas:job00389|tiktok": {
+   "actualizado": "2026-12-07T18:20:19.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00389|tiktok",
+   "creado": "2026-12-07T18:20:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-07T18:20:19.000Z",
+   "id": "entrevistas:job00389",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Fredy Simone: por qué se frenó la compra de maquinaria agrícola\n\nFredy Simone, presidente de FACMA, analizó la situación del sector en Chivilcoy y remarcó la falta de créditos accesibles para renovar equipos. Explicó que la baja rentabilidad del productor y la imposibilidad de comprar al contado paralizan las inversiones.\n\nhttps://youtu.be/4RkEsBjLLNg\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Fredy Simone: por qué se frenó la compra de maquinaria agrícola",
+   "urgente": false,
+   "vence": "2026-12-09T18:20:19.000Z",
+   "video_bytes": 15795804,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00389.mp4",
+   "viral": false
+  },
+  "entrevistas:job00389|x": {
+   "actualizado": "2026-12-07T18:20:26.000Z",
+   "buffer_id": "6b16f8eb1ce13781daf20427",
+   "clave": "entrevistas:job00389|x",
+   "creado": "2026-12-07T18:20:19.000Z",
+   "dueAt": "2026-12-07T18:22:42.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-07T18:20:19.000Z",
+   "id": "entrevistas:job00389",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:agricola-compra-fredy-freno-maquinaria-simone",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Fredy Simone: por qué se frenó la compra de maquinaria agrícola\n\nFredy Simone, presidente de FACMA, afirmó que la baja rentabilidad, la falta de créditos y la imposibilidad de pagar al contado paralizan la renovación de equipos.\n\nhttps://youtu.be/4RkEsBjLLNg",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Fredy Simone: por qué se frenó la compra de maquinaria agrícola",
+   "urgente": false,
+   "vence": "2026-12-07T20:20:19.000Z",
+   "video_bytes": 15795804,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00389.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -14976,32 +15053,6 @@
  },
  "registro": [
   {
-   "clave": "web:0c53570e-6449-450c-8dae-15e079914aec|x",
-   "cuando": "2026-11-30T10:00:22.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
-   "buffer_id": "6b0d493749e9d725ccd7fab3",
-   "clave": "web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x",
-   "cuando": "2026-11-30T10:00:23.000Z",
-   "dueAt": "2026-11-30T11:26:48.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b0d4de0da19e0c925b4726f",
-   "clave": "web:ad5ed864-9037-483d-bd0f-01d34b36d8ce|x",
-   "cuando": "2026-11-30T10:20:16.000Z",
-   "dueAt": "2026-11-30T11:41:01.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:8e94aac1-21ef-4e76-8fa9-cdb32881da57|x",
-   "cuando": "2026-11-30T10:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2127344896381960482"
-  },
-  {
    "clave": "web:e63d61be-6a29-4641-b312-cb9d4403963a|x",
    "cuando": "2026-11-30T10:40:14.000Z",
    "evento": "enviado",
@@ -19132,6 +19183,34 @@
    "cuando": "2026-12-07T18:00:32.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2129994944085446785"
+  },
+  {
+   "clave": "entrevistas:job00389",
+   "cuando": "2026-12-07T18:20:19.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00389|x",
+   "cuando": "2026-12-07T18:20:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00389|tiktok",
+   "cuando": "2026-12-07T18:20:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b16f8eb1ce13781daf20427",
+   "clave": "entrevistas:job00389|x",
+   "cuando": "2026-12-07T18:20:27.000Z",
+   "dueAt": "2026-12-07T18:22:42.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19342,6 +19421,7 @@
   "entrevistas:job00386": "2026-12-04T19:20:14.000Z",
   "entrevistas:job00387": "2026-12-04T20:20:23.000Z",
   "entrevistas:job00388": "2026-12-07T17:40:13.000Z",
+  "entrevistas:job00389": "2026-12-07T18:20:19.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
