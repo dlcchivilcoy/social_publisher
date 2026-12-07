@@ -17,7 +17,7 @@
     "sent": 3
    },
    "pausado": false,
-   "visto": "2026-12-07T00:20:24.000Z"
+   "visto": "2026-12-07T02:40:24.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 4
+    "sent": 3
    },
    "pausado": false,
-   "visto": "2026-12-07T00:20:24.000Z"
+   "visto": "2026-12-07T02:40:24.000Z"
   }
  },
  "contenidos": {
@@ -1380,32 +1380,6 @@
    "volanta": "Vuelco en Junín",
    "youtube_url": "https://youtube.com/shorts/V4A2o2Ffzic"
   },
-  "policiales:https://junin24.com/noticias/violento-choque-entre-un-camion-y-un-automovil-en-la-ruta-5-dejo-el-saldo-de-una-victima-fatal": {
-   "categoria": "accidente_vial",
-   "descripcion": "Un conductor de 30 años falleció este martes tras un violento impacto frontal contra un camión en la Ruta Nacional 5, a la altura del partido de Nueve de Julio. El camionero resultó sin lesiones y la policía científica trabaja en el lugar para esclarecer el trágico suceso.",
-   "distancia_km": 99.4,
-   "duracion_seg": 13.0,
-   "generado": "2026-11-27T02:01:19.000Z",
-   "id": "policiales:https://junin24.com/noticias/violento-choque-entre-un-camion-y-un-automovil-en-la-ruta-5-dejo-el-saldo-de-una-victima-fatal",
-   "localidad": "Nueve de Julio",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/nueve-de-julio-un-automovilista-de-30-anos-murio-en-un-choque-d3b344",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 9,
-   "radio_ok": true,
-   "texto_tiktok": "Un automovilista de 30 años perdió la vida este martes por la mañana tras chocar contra un camión en la Ruta Nacional 5.\n\nEl fatal siniestro se produjo cerca de las 06:30 a la altura del partido de Nueve de Julio, cuando un transporte de carga invadió el carril contrario por motivos que se investigan.\n\nComo consecuencia del violento impacto frontal contra un Volkswagen Bora gris, el conductor del rodado menor falleció en el acto en el lugar del hecho.\n\nPor su parte, el chofer del camión, oriundo de Río Negro, resultó ileso mientras personal policial y de emergencias realizaba las peritajes correspondientes.\n\n📲 Más noticias de Nueve de Julio en www.diariolacampaña.com.ar\n\n#NueveDeJulio #SiniestroVial #Ruta5 #BuenosAires",
-   "tipo": "video",
-   "titulo": "Nueve de Julio: automovilista de 30 años murió en un violento choque en la Ruta 5",
-   "urgente": false,
-   "video_bytes": 94217,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-27_0132_01_junin_nueve-de-julio-automovilista-d.mp4",
-   "volanta": "Choque en Nueve de Julio",
-   "youtube_url": "https://youtube.com/shorts/zKzY67oHZaQ"
-  },
   "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin": {
    "categoria": "robo",
    "descripcion": "Cayó un sospechoso de 53 años tras un allanamiento en el barrio San Juan. La policía secuestró el acoplado de cuatro toneladas y la camioneta empleada en el hecho. El rodado volvió a manos de su dueño.",
@@ -2133,6 +2107,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_04_chacabuco_robaron-una-moto-yamaha-xtz-bl.mp4",
    "volanta": "Robo en O'Higgins",
    "youtube_url": "https://youtube.com/shorts/P-t50ozjcC8"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html": {
+   "categoria": "robo",
+   "descripcion": "Delincuentes desvalijaron propiedades en zonas alejadas de Chacabuco y se llevaron motores, heladeras y herramientas. En uno de los lugares dejaron un hacha abandonada tras violentar una puerta.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-07T02:33:18.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/robos-en-chacabuco-delincuentes-se-llevaron-heladeras-motores-y-cea41b",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Se registraron robos en viviendas ubicadas lejos del centro de Chacabuco.\n\nEn inmediaciones de Discépolo y Combatientes de Malvinas, delincuentes abrieron un portón y sustrajeron pertenencias como motores y heladeras.\n\nEn otra finca ubicada en 630 continuación, ladrones violentaron un acceso con un hacha para llevarse un motor eléctrico y herramientas.\n\nEfectivos policiales acudieron a ambos lugares tras los avisos de los vecinos damnificados.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Inseguridad #Robo #BuenosAires",
+   "tipo": "video",
+   "titulo": "Robaron motores y heladeras en dos viviendas alejadas del centro de Chacabuco",
+   "urgente": false,
+   "video_bytes": 84887,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_06_chacabuco_robaron-motores-y-heladeras-en.mp4",
+   "volanta": "Robos en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/GBMASIcbVYI"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el-robo-de-una-moto-en-chacabuco.html": {
    "categoria": "robo",
@@ -9430,43 +9430,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-06_0134_02_junin_volc-un-cami-n-con-congelados-.mp4",
    "viral": false
   },
-  "policiales:https://junin24.com/noticias/violento-choque-entre-un-camion-y-un-automovil-en-la-ruta-5-dejo-el-saldo-de-una-victima-fatal|x": {
-   "actualizado": "2026-11-27T02:40:23.000Z",
-   "buffer_id": "6b08e8ea70e2a88e2cecfb85",
-   "clave": "policiales:https://junin24.com/noticias/violento-choque-entre-un-camion-y-un-automovil-en-la-ruta-5-dejo-el-saldo-de-una-victima-fatal|x",
-   "creado": "2026-11-27T02:20:16.000Z",
-   "dueAt": "2026-11-27T02:23:47.000Z",
-   "enviado": "2026-11-27T02:24:08.254Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-27T02:01:19.000Z",
-   "id": "policiales:https://junin24.com/noticias/violento-choque-entre-un-camion-y-un-automovil-en-la-ruta-5-dejo-el-saldo-de-una-victima-fatal",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2126139981609513282",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 75,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/nueve-de-julio-un-automovilista-de-30-anos-murio-en-un-choque-d3b344",
-   "noticia": "nota:nueve-de-julio-un-automovilista-de-30-anos-murio-en-un-choque-d3b344",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 9,
-   "texto": "Nueve de Julio: automovilista de 30 años murió en un violento choque en la Ruta 5\n\nEl impacto frontal fue contra un camión, cuyo chofer resultó ileso.\n\nhttps://www.diariolacampaña.com.ar/n/nueve-de-julio-un-automovilista-de-30-anos-murio-en-un-choque-d3b344",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Nueve de Julio: automovilista de 30 años murió en un violento choque en la Ruta 5",
-   "urgente": false,
-   "vence": "2026-11-27T04:01:19.000Z",
-   "video_bytes": 94217,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-27_0132_01_junin_nueve-de-julio-automovilista-d.mp4",
-   "viral": true
-  },
   "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin|x": {
    "actualizado": "2026-11-30T09:00:24.000Z",
    "buffer_id": "",
@@ -10213,18 +10176,19 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html|x": {
-   "actualizado": "2026-12-07T02:20:26.000Z",
+   "actualizado": "2026-12-07T02:40:24.000Z",
    "buffer_id": "6b1617ebe32eb2caf205bc31",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html|x",
    "creado": "2026-12-07T02:20:14.000Z",
    "dueAt": "2026-12-07T02:23:02.000Z",
+   "enviado": "2026-12-07T02:23:18.104Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-07T02:03:01.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129763649963049454",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-dos-hombres-con-pedidos-de-captura-en-el-665c4d",
    "noticia": "nota:chacabuco-demoraron-a-dos-hombres-con-pedidos-de-captura-en-el-665c4d",
    "origen": "policiales",
@@ -10266,6 +10230,34 @@
    "vence": "2026-12-03T04:31:50.000Z",
    "video_bytes": 80799,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_04_chacabuco_robaron-una-moto-yamaha-xtz-bl.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html|x": {
+   "actualizado": "2026-12-07T02:40:15.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html|x",
+   "creado": "2026-12-07T02:40:15.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-07T02:33:18.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/robos-en-chacabuco-delincuentes-se-llevaron-heladeras-motores-y-cea41b",
+   "noticia": "nota:robos-en-chacabuco-delincuentes-se-llevaron-heladeras-motores-y-cea41b",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Robaron motores y heladeras en dos viviendas alejadas del centro de Chacabuco\n\nDelincuentes se llevaron herramientas tras violentar una puerta.\n\nhttps://www.diariolacampaña.com.ar/n/robos-en-chacabuco-delincuentes-se-llevaron-heladeras-motores-y-cea41b",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Robaron motores y heladeras en dos viviendas alejadas del centro de Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-07T04:33:18.000Z",
+   "video_bytes": 84887,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_06_chacabuco_robaron-motores-y-heladeras-en.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el-robo-de-una-moto-en-chacabuco.html|x": {
@@ -15106,22 +15098,6 @@
  },
  "registro": [
   {
-   "clave": "bot:video_matias-zucchi_mx27ghiddt15_01.mp4|x",
-   "cuando": "2026-11-29T19:20:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok",
-   "cuando": "2026-11-29T19:20:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
    "clave": "web:24ad8d45-84a7-4b12-8b0a-35c9c0cc84d5|x",
    "cuando": "2026-11-29T19:20:21.000Z",
    "estado": "descartado",
@@ -19276,6 +19252,20 @@
    "cuando": "2026-12-07T02:20:27.000Z",
    "dueAt": "2026-12-07T02:23:02.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html|x",
+   "cuando": "2026-12-07T02:40:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html|x",
+   "cuando": "2026-12-07T02:40:24.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129763649963049454"
   }
  ],
  "tandas": {
@@ -19313,7 +19303,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-07",
- "ultima_sync": "2026-12-07T00:20:24.000Z",
+ "ultima_sync": "2026-12-07T02:40:24.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -19589,6 +19579,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": "2026-12-07T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html": "2026-12-07T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": "2026-12-03T02:40:19.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html": "2026-12-07T02:40:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el-robo-de-una-moto-en-chacabuco.html": "2026-12-04T09:00:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/348152-un-fuerte-temporal-provoco-inundaciones-cortes-de": "2026-11-17T23:40:12.000Z",
