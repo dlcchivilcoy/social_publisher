@@ -2056,6 +2056,58 @@
    "volanta": "Choque en la Ruta 46",
    "youtube_url": "https://youtube.com/shorts/dLVeyp9Cdik"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": {
+   "categoria": "incendio",
+   "descripcion": "Una moradora debió ser asistida por el SAME tras registrarse un principio de incendio en la cocina de una finca ubicada en inmediaciones de calles Pringles y Viamonte. Bomberos voluntarios y la Policía trabajaron en el lugar.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-07T02:18:16.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-principio-de-incendio-en-una-vivienda-dejo-una-mujer-3b294d",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 5,
+   "radio_ok": true,
+   "texto_tiktok": "Un principio de incendio se registró en una vivienda ubicada en las inmediaciones de Pringles y Viamonte, en la localidad de Chacabuco.\n\nEl foco ignífugo se originó en la cocina del inmueble durante el mediodía de este domingo.\n\nUna de las moradoras del lugar necesitó asistencia médica y fue atendida por personal del SAME en el sitio del hecho.\n\nBomberos Voluntarios y efectivos de la Policía acudieron al lugar para colaborar con las tareas de prevención y control.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Incendio #BomberosVoluntarios #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Principio de incendio en una vivienda de Chacabuco requirió asistencia médica",
+   "urgente": false,
+   "video_bytes": 84556,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_04_chacabuco_principio-de-incendio-en-una-v.mp4",
+   "volanta": "Principio de incendio en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/L-VJJep9kRg"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Dos personas mayores de edad de sexo masculino fueron demoradas esta tarde en inmediaciones del barrio Ubaldo Martínez tras un operativo policial que constató pedidos de captura vigentes.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-07T02:03:01.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-dos-hombres-con-pedidos-de-captura-en-el-665c4d",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un vecino reconoció partes de su moto robada en una aplicación de fotografías y alertó a las autoridades.\n\nTras el aviso, personal policial interceptó a dos personas mayores de edad de sexo masculino en el barrio Ubaldo Martínez.\n\nLa identificación de ambos permitió constatar que pesaban sobre ellos pedidos de captura emitidos por la Justicia.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Demoraron a dos hombres en el barrio Ubaldo Martínez tras un hallazgo en una app",
+   "urgente": false,
+   "video_bytes": 79464,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_01_chacabuco_demoraron-a-dos-hombres-en-el-.mp4",
+   "volanta": "Operativo en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/Qd4oGngfpZU"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": {
    "categoria": "robo",
    "descripcion": "Sustrajeron un motovehículo propiedad de un vecino conocido como Pichuquín en la localidad de O'Higgins, partido de Chacabuco. Solicitan aportar datos al 911 ante cualquier novedad sobre el rodado.",
@@ -10132,6 +10184,62 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-02_0132_08_chacabuco_choc-contra-una-vaca-en-la-rut.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html|x": {
+   "actualizado": "2026-12-07T02:20:14.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html|x",
+   "creado": "2026-12-07T02:20:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-07T02:18:16.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-principio-de-incendio-en-una-vivienda-dejo-una-mujer-3b294d",
+   "noticia": "nota:chacabuco-principio-de-incendio-en-una-vivienda-dejo-una-mujer-3b294d",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 5,
+   "texto": "Principio de incendio en una vivienda de Chacabuco requirió asistencia médica\n\nUna moradora debió ser asistida por el SAME tras registrarse un principio de incendio en la cocina de una finca ubicada en inmediaciones de calles Pringles y Viamonte.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-principio-de-incendio-en-una-vivienda-dejo-una-mujer-3b294d",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Principio de incendio en una vivienda de Chacabuco requirió asistencia médica",
+   "urgente": false,
+   "vence": "2026-12-07T04:18:16.000Z",
+   "video_bytes": 84556,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_04_chacabuco_principio-de-incendio-en-una-v.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html|x": {
+   "actualizado": "2026-12-07T02:20:26.000Z",
+   "buffer_id": "6b1617ebe32eb2caf205bc31",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html|x",
+   "creado": "2026-12-07T02:20:14.000Z",
+   "dueAt": "2026-12-07T02:23:02.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-07T02:03:01.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-dos-hombres-con-pedidos-de-captura-en-el-665c4d",
+   "noticia": "nota:chacabuco-demoraron-a-dos-hombres-con-pedidos-de-captura-en-el-665c4d",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Demoraron a dos hombres en el barrio Ubaldo Martínez tras un hallazgo en una app\n\nUn operativo policial constató que tenían pedidos de captura vigentes.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-dos-hombres-con-pedidos-de-captura-en-el-665c4d",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Demoraron a dos hombres en el barrio Ubaldo Martínez tras un hallazgo en una app",
+   "urgente": false,
+   "vence": "2026-12-07T04:03:01.000Z",
+   "video_bytes": 79464,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_01_chacabuco_demoraron-a-dos-hombres-en-el-.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html|x": {
    "actualizado": "2026-12-03T09:00:50.000Z",
    "buffer_id": "",
@@ -14998,26 +15106,6 @@
  },
  "registro": [
   {
-   "clave": "web:6b968f59-dc78-440a-b959-dde514b3fd1f|x",
-   "cuando": "2026-11-29T17:40:24.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "web:9bad26bd-7b73-4685-97f7-f5a566251d01|x",
-   "cuando": "2026-11-29T18:00:27.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:9bad26bd-7b73-4685-97f7-f5a566251d01|x",
-   "cuando": "2026-11-29T18:00:27.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
    "clave": "bot:video_matias-zucchi_mx27ghiddt15_01.mp4|x",
    "cuando": "2026-11-29T19:20:19.000Z",
    "estado": "pendiente",
@@ -19165,6 +19253,29 @@
    "cuando": "2026-12-07T00:20:24.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7716346213016079668"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html|x",
+   "cuando": "2026-12-07T02:20:17.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html|x",
+   "cuando": "2026-12-07T02:20:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b1617ebe32eb2caf205bc31",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html|x",
+   "cuando": "2026-12-07T02:20:27.000Z",
+   "dueAt": "2026-12-07T02:23:02.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19475,6 +19586,8 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la-alerta-meteorologica-es-por.html": "2026-12-03T09:00:22.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": "2026-12-02T09:00:18.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": "2026-12-07T02:20:14.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html": "2026-12-07T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": "2026-12-03T02:40:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el-robo-de-una-moto-en-chacabuco.html": "2026-12-04T09:00:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",

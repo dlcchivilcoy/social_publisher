@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 06/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 06/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-06)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 06/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 3 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 0 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,13 @@ Actualizado: 06/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Reels policiales · Principio de incendio en una vivienda de Chacabuco requirió asistencia médica — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-06T02:20 programado policiales:https://junin24.com/locales/colision-entre-un-aut 
-- 2026-12-06T02:40 recibido policiales:https://www.bragadoinforma.com.ar/nota/31289/acci 
-- 2026-12-06T09:00 vencido policiales:https://junin24.com/noticias/en-el-cruce-de-las-r espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-06T09:00 vencido policiales:https://www.bragadoinforma.com.ar/nota/31289/acci espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-06T09:00 enviado policiales:https://junin24.com/locales/colision-entre-un-aut 
 - 2026-12-06T13:00 programado bot:video_claudia_mxb2twasap2o_01.mp4|tiktok 
@@ -58,3 +56,6 @@ Actualizado: 06/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-07T00:20 recibido web:604d16fa-c987-4fc7-847e-04805e6d1172|x 
 - 2026-12-07T00:20 depurado web:604d16fa-c987-4fc7-847e-04805e6d1172|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-07T00:20 enviado bot:video_claudia_mxceqvef1lwn_01.mp4|tiktok 
+- 2026-12-07T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/policiale 
+- 2026-12-07T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/incendio- 
+- 2026-12-07T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/policiale 
