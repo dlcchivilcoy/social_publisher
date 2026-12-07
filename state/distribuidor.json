@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-07T16:20:13.000Z"
+   "visto": "2026-12-07T18:00:31.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 14
+    "sent": 15
    },
    "pausado": false,
-   "visto": "2026-12-07T16:20:13.000Z"
+   "visto": "2026-12-07T18:00:31.000Z"
   }
  },
  "contenidos": {
@@ -7080,43 +7080,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00359.mp4",
    "viral": false
   },
-  "entrevistas:job00359|x": {
-   "actualizado": "2026-11-27T18:00:23.000Z",
-   "buffer_id": "6b09bbce437395ca6eeb1924",
-   "clave": "entrevistas:job00359|x",
-   "creado": "2026-11-27T17:20:13.000Z",
-   "dueAt": "2026-11-27T17:22:56.000Z",
-   "enviado": "2026-11-27T17:23:07.087Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-27T17:20:13.000Z",
-   "id": "entrevistas:job00359",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2126366217275334804",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 21,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:cataldi-dura-maximo-presion-ranking-tenis",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Máximo Cataldi: la dura presión del ranking en el tenis\n\nEl tenista de Chivilcoy Máximo Cataldi contó la exigencia física y mental del circuito internacional, donde parar por enfermedad te hace perder cientos de puestos.\n\nhttps://youtu.be/eupect55WkE",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Máximo Cataldi: la dura presión del ranking en el tenis",
-   "urgente": false,
-   "vence": "2026-11-27T19:20:13.000Z",
-   "video_bytes": 18648731,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00359.mp4",
-   "viral": false
-  },
   "entrevistas:job00360|tiktok": {
    "actualizado": "2026-11-27T22:40:12.000Z",
    "buffer_id": "6b09ef70c02ca0988ab58718",
@@ -7152,43 +7115,6 @@
    "titulo": "Walter Siffer: \"Piazzolla se vende como Charly García\"",
    "urgente": false,
    "vence": "2026-11-29T17:40:15.000Z",
-   "video_bytes": 13891465,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00360.mp4",
-   "viral": false
-  },
-  "entrevistas:job00360|x": {
-   "actualizado": "2026-11-27T18:00:23.000Z",
-   "buffer_id": "6b09c0802b8a129ed815324f",
-   "clave": "entrevistas:job00360|x",
-   "creado": "2026-11-27T17:40:15.000Z",
-   "dueAt": "2026-11-27T17:42:08.000Z",
-   "enviado": "2026-11-27T17:42:21.416Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-27T17:40:15.000Z",
-   "id": "entrevistas:job00360",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2126371059104428297",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 25,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:charly-garcia-piazzolla-siffer-vende-walter",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Walter Siffer: \"Piazzolla se vende como Charly García\"\n\nMirá el video completo para conocer más.\n\nhttps://youtu.be/agJZUpROMg4",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Walter Siffer: \"Piazzolla se vende como Charly García\"",
-   "urgente": false,
-   "vence": "2026-11-27T19:40:15.000Z",
    "video_bytes": 13891465,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00360.mp4",
    "viral": false
@@ -9198,18 +9124,19 @@
    "viral": false
   },
   "entrevistas:job00388|x": {
-   "actualizado": "2026-12-07T17:40:16.000Z",
+   "actualizado": "2026-12-07T18:00:31.000Z",
    "buffer_id": "6b16ef815606304cbb0a62b1",
    "clave": "entrevistas:job00388|x",
    "creado": "2026-12-07T17:40:13.000Z",
    "dueAt": "2026-12-07T17:42:04.000Z",
+   "enviado": "2026-12-07T17:42:23.001Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-07T17:40:13.000Z",
    "id": "entrevistas:job00388",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129994944085446785",
    "nota_url": "",
    "noticia": "titulo:aumento-eduardo-falcone-peaje-polemico-ruta",
    "origen": "entrevistas",
@@ -15049,12 +14976,6 @@
  },
  "registro": [
   {
-   "clave": "web:1dc814db-4e1c-4703-b61e-d69c914c8cd5|x",
-   "cuando": "2026-11-30T10:00:22.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
-  {
    "clave": "web:0c53570e-6449-450c-8dae-15e079914aec|x",
    "cuando": "2026-11-30T10:00:22.000Z",
    "evento": "depurado",
@@ -19205,6 +19126,12 @@
    "cuando": "2026-12-07T17:40:17.000Z",
    "dueAt": "2026-12-07T17:42:04.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00388|x",
+   "cuando": "2026-12-07T18:00:32.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129994944085446785"
   }
  ],
  "tandas": {
@@ -19242,7 +19169,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-07",
- "ultima_sync": "2026-12-07T16:20:13.000Z",
+ "ultima_sync": "2026-12-07T18:00:31.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
