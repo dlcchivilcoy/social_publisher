@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 25,
     "scheduled": 0,
-    "sent": 3
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-07T02:40:24.000Z"
+   "visto": "2026-12-07T09:20:16.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
-    "sent": 3
+    "scheduled": 4,
+    "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-07T02:40:24.000Z"
+   "visto": "2026-12-07T09:20:16.000Z"
   }
  },
  "contenidos": {
@@ -12081,19 +12081,20 @@
    "viral": false
   },
   "web:4b6a8151-8243-4b6e-836e-ef486fc55406|x": {
-   "actualizado": "2026-12-07T09:04:04.000Z",
+   "actualizado": "2026-12-07T09:20:16.000Z",
    "buffer_id": "6b167685a91e37290dd12d51",
    "clave": "web:4b6a8151-8243-4b6e-836e-ef486fc55406|x",
    "creado": "2026-12-07T09:03:19.000Z",
    "dueAt": "2026-12-07T09:08:10.000Z",
+   "enviado": "2026-12-07T09:08:16.051Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-07T09:01:45.244Z",
    "id": "web:4b6a8151-8243-4b6e-836e-ef486fc55406",
    "ig_hora": "2026-12-07T09:08:05.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129865562675196170",
    "nota_url": "https://www.diariolacampaña.com.ar/n/problematica-ambiental-pediran-una-audiencia-con-absa-y-el-juez-por",
    "noticia": "nota:problematica-ambiental-pediran-una-audiencia-con-absa-y-el-juez-por",
    "origen": "web",
@@ -13464,14 +13465,14 @@
    "viral": false
   },
   "web:89c96ed9-c426-472a-871c-1cd0c5575680|x": {
-   "actualizado": "2026-12-07T09:03:19.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-07T09:20:16.000Z",
+   "buffer_id": "6b167a51e5ee3b2311915677",
    "clave": "web:89c96ed9-c426-472a-871c-1cd0c5575680|x",
    "creado": "2026-12-07T09:03:19.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-07T10:38:38.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-07T09:02:17.788Z",
    "id": "web:89c96ed9-c426-472a-871c-1cd0c5575680",
    "ig_hora": "2026-12-07T10:38:05.000Z",
@@ -15624,20 +15625,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31250/tercer-auto-incendiado-durante-el-fin-de-semana.html|x",
-   "cuando": "2026-11-30T02:40:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|x",
-   "cuando": "2026-11-30T02:40:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2127226820223217919"
-  },
   {
    "clave": "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/|x",
    "cuando": "2026-11-30T09:00:22.000Z",
@@ -19797,6 +19784,19 @@
    "cuando": "2026-12-07T09:04:08.000Z",
    "dueAt": "2026-12-07T10:23:50.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:4b6a8151-8243-4b6e-836e-ef486fc55406|x",
+   "cuando": "2026-12-07T09:20:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129865562675196170"
+  },
+  {
+   "buffer_id": "6b167a51e5ee3b2311915677",
+   "clave": "web:89c96ed9-c426-472a-871c-1cd0c5575680|x",
+   "cuando": "2026-12-07T09:20:17.000Z",
+   "dueAt": "2026-12-07T10:38:38.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19834,7 +19834,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-07",
- "ultima_sync": "2026-12-07T02:40:24.000Z",
+ "ultima_sync": "2026-12-07T09:20:16.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
