@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 07/12/2026 15:40 (hora AR) · ACTIVO
+Actualizado: 07/12/2026 16:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-07)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 1 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 07/12/2026 15:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (5 esperando)
+- TikTok · Recortes de entrevistas · Gabriel Pérez: el país que le voló la cabeza en bicicleta — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Biaus celebró la primera edición de la fiesta Biaus al Disco — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Fredy Simone: por qué se frenó la compra de maquinaria agrícola — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Eduardo Falcone: el polémico aumento del peaje en Ruta 5 — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -37,10 +38,6 @@ Actualizado: 07/12/2026 15:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-07T10:40 programado web:5c35f867-6719-4f2d-b0b6-464bcc162d64|x 
-- 2026-12-07T11:40 enviado web:27eb28c4-2751-4c80-b82e-4a577cf9c30e|x 
-- 2026-12-07T11:40 enviado web:7a5b8bd1-c5e1-4d25-a13c-a147fe196e9c|x 
-- 2026-12-07T11:40 enviado web:aeaf2771-216f-427a-8eb8-bbe9e07c9f44|x 
 - 2026-12-07T12:40 enviado web:2b177431-93d8-4716-8736-830dd873870e|x 
 - 2026-12-07T12:40 enviado web:5c35f867-6719-4f2d-b0b6-464bcc162d64|x 
 - 2026-12-07T14:21 recibido bot:video_claudia_mxdc762es7mn_01.mp4|x 
@@ -62,3 +59,7 @@ Actualizado: 07/12/2026 15:40 (hora AR) · ACTIVO
 - 2026-12-07T18:20 recibido entrevistas:job00389|x 
 - 2026-12-07T18:20 recibido entrevistas:job00389|tiktok 
 - 2026-12-07T18:20 programado entrevistas:job00389|x 
+- 2026-12-07T19:00 entrevista_aprobada entrevistas:job00390 
+- 2026-12-07T19:00 recibido entrevistas:job00390|x 
+- 2026-12-07T19:00 recibido entrevistas:job00390|tiktok 
+- 2026-12-07T19:00 programado entrevistas:job00390|x 
