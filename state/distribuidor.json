@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-07T10:40:12.000Z"
+   "visto": "2026-12-07T11:40:13.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 3,
-    "sent": 9
+    "scheduled": 2,
+    "sent": 12
    },
    "pausado": false,
-   "visto": "2026-12-07T10:40:12.000Z"
+   "visto": "2026-12-07T11:40:13.000Z"
   }
  },
  "contenidos": {
@@ -11416,19 +11416,20 @@
    "viral": false
   },
   "web:27eb28c4-2751-4c80-b82e-4a577cf9c30e|x": {
-   "actualizado": "2026-12-07T10:00:20.000Z",
+   "actualizado": "2026-12-07T11:40:13.000Z",
    "buffer_id": "6b1683b56a04f8c95058bfdf",
    "clave": "web:27eb28c4-2751-4c80-b82e-4a577cf9c30e|x",
    "creado": "2026-12-07T09:03:19.000Z",
    "dueAt": "2026-12-07T11:23:40.000Z",
+   "enviado": "2026-12-07T11:23:46.036Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-07T09:02:31.320Z",
    "id": "web:27eb28c4-2751-4c80-b82e-4a577cf9c30e",
    "ig_hora": "2026-12-07T11:23:05.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129899662278553986",
    "nota_url": "https://www.diariolacampaña.com.ar/n/atletismo-chivilcoy-iara-heredia-y-lautaro-fernandez-ganaron-los-10k",
    "noticia": "nota:atletismo-chivilcoy-iara-heredia-y-lautaro-fernandez-ganaron-los-10k",
    "origen": "web",
@@ -12945,19 +12946,20 @@
    "viral": false
   },
   "web:7a5b8bd1-c5e1-4d25-a13c-a147fe196e9c|x": {
-   "actualizado": "2026-12-07T10:20:13.000Z",
+   "actualizado": "2026-12-07T11:40:13.000Z",
    "buffer_id": "6b16885e12d9c240cd3d1132",
    "clave": "web:7a5b8bd1-c5e1-4d25-a13c-a147fe196e9c|x",
    "creado": "2026-12-07T09:03:19.000Z",
    "dueAt": "2026-12-07T11:38:31.000Z",
+   "enviado": "2026-12-07T11:38:46.035Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-07T09:03:01.601Z",
    "id": "web:7a5b8bd1-c5e1-4d25-a13c-a147fe196e9c",
    "ig_hora": "2026-12-07T11:38:05.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129903437168980097",
    "nota_url": "https://www.diariolacampaña.com.ar/n/a-beneficio-emocion-deporte-y-solidaridad-en-la-primera-edicion-de-la",
    "noticia": "nota:a-beneficio-emocion-deporte-y-solidaridad-en-la-primera-edicion-de-la",
    "origen": "web",
@@ -13924,19 +13926,20 @@
    "viral": false
   },
   "web:aeaf2771-216f-427a-8eb8-bbe9e07c9f44|x": {
-   "actualizado": "2026-12-07T09:40:13.000Z",
+   "actualizado": "2026-12-07T11:40:13.000Z",
    "buffer_id": "6b167efe26ab8c0d8dfef283",
    "clave": "web:aeaf2771-216f-427a-8eb8-bbe9e07c9f44|x",
    "creado": "2026-12-07T09:03:19.000Z",
    "dueAt": "2026-12-07T11:08:46.000Z",
+   "enviado": "2026-12-07T11:09:02.547Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-07T09:02:26.810Z",
    "id": "web:aeaf2771-216f-427a-8eb8-bbe9e07c9f44",
    "ig_hora": "2026-12-07T11:08:05.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129895956720091250",
    "nota_url": "https://www.diariolacampaña.com.ar/n/atletismo-chivilcoy-german-vega-subcampeon-sudamericano-de-cross",
    "noticia": "nota:atletismo-chivilcoy-german-vega-subcampeon-sudamericano-de-cross",
    "origen": "web",
@@ -15204,30 +15207,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:d128b94d-3f09-4dd2-a882-e1c4f63737f6|x",
-   "cuando": "2026-11-30T09:07:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:ad5ed864-9037-483d-bd0f-01d34b36d8ce|x",
-   "cuando": "2026-11-30T09:07:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:c91bc088-0d49-4f4c-a169-e379e875c3c6|x",
-   "cuando": "2026-11-30T09:07:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x",
    "cuando": "2026-11-30T09:07:27.000Z",
@@ -19371,6 +19350,24 @@
    "cuando": "2026-12-07T10:40:14.000Z",
    "dueAt": "2026-12-07T12:08:01.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:27eb28c4-2751-4c80-b82e-4a577cf9c30e|x",
+   "cuando": "2026-12-07T11:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129899662278553986"
+  },
+  {
+   "clave": "web:7a5b8bd1-c5e1-4d25-a13c-a147fe196e9c|x",
+   "cuando": "2026-12-07T11:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129903437168980097"
+  },
+  {
+   "clave": "web:aeaf2771-216f-427a-8eb8-bbe9e07c9f44|x",
+   "cuando": "2026-12-07T11:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129895956720091250"
   }
  ],
  "tandas": {
@@ -19408,7 +19405,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-07",
- "ultima_sync": "2026-12-07T10:40:12.000Z",
+ "ultima_sync": "2026-12-07T11:40:13.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
