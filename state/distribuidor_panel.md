@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 07/12/2026 18:00 (hora AR) · ACTIVO
+Actualizado: 07/12/2026 18:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-07)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,21 +7,21 @@ Actualizado: 07/12/2026 18:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 3 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 1 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 2 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
 | Notas web | X | 15 | 11 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
 - X: conectado · Buffer: 17 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 1 enviadas + 4 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 24 con métricas · mediana vistas/impresiones 38.5 · likes 0
 - X · Reels del bot: 22 con métricas · mediana vistas/impresiones 43.5 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 55 · likes 0
 - X · Notas web: 61 con métricas · mediana vistas/impresiones 26 · likes 0
-- TikTok · Recortes de entrevistas: 29 con métricas · mediana vistas/impresiones 136 · likes 1
+- TikTok · Recortes de entrevistas: 28 con métricas · mediana vistas/impresiones 136.5 · likes 1
 - TikTok · Reels del bot: 23 con métricas · mediana vistas/impresiones 138 · likes 2
 
 ## Cuota de la API de Buffer
@@ -33,7 +33,6 @@ Actualizado: 07/12/2026 18:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-07T16:00 recibido bot:video_claudia_mxdfm8jj1bcu_01.mp4|x 
 - 2026-12-07T16:00 recibido bot:video_claudia_mxdfm8jj1bcu_01.mp4|tiktok 
 - 2026-12-07T16:00 recibido web:a6297221-3fa5-4dc9-a0b6-ccc66751f10c|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-07T16:00 programado bot:video_claudia_mxdfm8jj1bcu_01.mp4|x 
@@ -58,3 +57,4 @@ Actualizado: 07/12/2026 18:00 (hora AR) · ACTIVO
 - 2026-12-07T21:00 programado entrevistas:job00390|tiktok 
 - 2026-12-07T21:00 programado entrevistas:job00389|tiktok 
 - 2026-12-07T21:00 programado entrevistas:job00388|tiktok 
+- 2026-12-07T21:20 enviado bot:video_claudia_mxdfm8jj1bcu_01.mp4|tiktok 
