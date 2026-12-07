@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 07/12/2026 07:00 (hora AR) · ACTIVO
+Actualizado: 07/12/2026 07:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-07)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 07/12/2026 07:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 1 | 7 | 3 | 0 | 0 | 1 |
+| Notas web | X | 15 | 1 | 8 | 2 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,14 @@ Actualizado: 07/12/2026 07:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (2 esperando)
 - X · Notas web · Paula Conti y Lucas Bracco destacaron los logros internacionales y el crecimient — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Cosecha repartida en el Área Metropolitana: Racing brilló ante Ferro, — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Emoción, deporte y solidaridad en la primera edición de la Copa Ciudad de Chivil — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - ninguno
 
 ## Últimos movimientos
-- 2026-12-07T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/policiale no hubo lugar antes de su vencimiento
 - 2026-12-07T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/tremendo- no hubo lugar antes de su vencimiento
 - 2026-12-07T09:00 vencido policiales:https://junin24.com/policiales/seis-allanamientos no hubo lugar antes de su vencimiento
 - 2026-12-07T09:03 recibido web:5c35f867-6719-4f2d-b0b6-464bcc162d64|x 
@@ -61,3 +59,4 @@ Actualizado: 07/12/2026 07:00 (hora AR) · ACTIVO
 - 2026-12-07T09:40 programado web:aeaf2771-216f-427a-8eb8-bbe9e07c9f44|x 
 - 2026-12-07T10:00 depurado web:800be62d-e480-4d36-9e09-65200164fb8d|x no está en el carrusel del diario de hoy
 - 2026-12-07T10:00 programado web:27eb28c4-2751-4c80-b82e-4a577cf9c30e|x 
+- 2026-12-07T10:20 programado web:7a5b8bd1-c5e1-4d25-a13c-a147fe196e9c|x 
