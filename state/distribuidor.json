@@ -1167,6 +1167,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00387.mp4",
    "youtube_url": "https://youtu.be/0M3lPePNX8w"
   },
+  "entrevistas:job00388": {
+   "descripcion": "El diputado nacional Eduardo Falcone cuestionó la suba de tarifas en la Ruta 5 hacia Chivilcoy y denunció que se autorizó afirmando falsamente que las obras de bacheo de Corredores Viales estaban terminadas.",
+   "duracion_seg": null,
+   "entrevistado": "Eduardo Falcone",
+   "generado": "2026-12-07T17:40:13.000Z",
+   "id": "entrevistas:job00388",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Eduardo Falcone: el polémico aumento del peaje en Ruta 5",
+   "urgente": false,
+   "video_bytes": 32039389,
+   "video_mb": 30.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00388.mp4",
+   "youtube_url": "https://youtu.be/00D9Gw_U7rE"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": {
    "categoria": "robo",
    "descripcion": "Personal policial logró capturar al sujeto que circulaba en moto y le había robado las pertenencias a una transeúnte en la vía pública.",
@@ -9148,6 +9169,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00387.mp4",
    "viral": false
   },
+  "entrevistas:job00388|tiktok": {
+   "actualizado": "2026-12-07T17:40:13.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00388|tiktok",
+   "creado": "2026-12-07T17:40:13.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-07T17:40:13.000Z",
+   "id": "entrevistas:job00388",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Eduardo Falcone: el polémico aumento del peaje en Ruta 5\n\nEl diputado nacional Eduardo Falcone cuestionó la suba de tarifas en la Ruta 5 hacia Chivilcoy y denunció que se autorizó afirmando falsamente que las obras de bacheo de Corredores Viales estaban terminadas.\n\nhttps://youtu.be/00D9Gw_U7rE\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Eduardo Falcone: el polémico aumento del peaje en Ruta 5",
+   "urgente": false,
+   "vence": "2026-12-09T17:40:13.000Z",
+   "video_bytes": 32039389,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00388.mp4",
+   "viral": false
+  },
+  "entrevistas:job00388|x": {
+   "actualizado": "2026-12-07T17:40:16.000Z",
+   "buffer_id": "6b16ef815606304cbb0a62b1",
+   "clave": "entrevistas:job00388|x",
+   "creado": "2026-12-07T17:40:13.000Z",
+   "dueAt": "2026-12-07T17:42:04.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-07T17:40:13.000Z",
+   "id": "entrevistas:job00388",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:aumento-eduardo-falcone-peaje-polemico-ruta",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Eduardo Falcone: el polémico aumento del peaje en Ruta 5\n\nEl diputado Eduardo Falcone denunció que la suba de tarifas en la Ruta 5 se autorizó afirmando falsamente que las obras de bacheo de Corredores Viales estaban terminadas.\n\nhttps://youtu.be/00D9Gw_U7rE",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Eduardo Falcone: el polémico aumento del peaje en Ruta 5",
+   "urgente": false,
+   "vence": "2026-12-07T19:40:13.000Z",
+   "video_bytes": 32039389,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00388.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html|x": {
    "actualizado": "2026-11-28T09:00:30.000Z",
    "buffer_id": "",
@@ -14972,32 +15049,6 @@
  },
  "registro": [
   {
-   "clave": "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6|x",
-   "cuando": "2026-11-30T09:20:22.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2127329728063217787"
-  },
-  {
-   "buffer_id": "6b0d3fd715035160ec1c2de5",
-   "clave": "web:133a1224-1b3f-4601-8de3-810dca5f6820|x",
-   "cuando": "2026-11-30T09:20:23.000Z",
-   "dueAt": "2026-11-30T10:41:59.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b0d447de88bd9210b3e7a27",
-   "clave": "web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x",
-   "cuando": "2026-11-30T09:40:14.000Z",
-   "dueAt": "2026-11-30T10:56:10.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:1a88d719-afc2-400f-bc73-55e3c2bf38fc|x",
-   "cuando": "2026-11-30T10:00:22.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
-  {
    "clave": "web:1dc814db-4e1c-4703-b61e-d69c914c8cd5|x",
    "cuando": "2026-11-30T10:00:22.000Z",
    "evento": "depurado",
@@ -19126,6 +19177,34 @@
    "cuando": "2026-12-07T16:20:13.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2129971149496865020"
+  },
+  {
+   "clave": "entrevistas:job00388",
+   "cuando": "2026-12-07T17:40:13.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00388|x",
+   "cuando": "2026-12-07T17:40:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00388|tiktok",
+   "cuando": "2026-12-07T17:40:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b16ef815606304cbb0a62b1",
+   "clave": "entrevistas:job00388|x",
+   "cuando": "2026-12-07T17:40:17.000Z",
+   "dueAt": "2026-12-07T17:42:04.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19335,6 +19414,7 @@
   "entrevistas:job00385": "2026-12-04T18:40:15.000Z",
   "entrevistas:job00386": "2026-12-04T19:20:14.000Z",
   "entrevistas:job00387": "2026-12-04T20:20:23.000Z",
+  "entrevistas:job00388": "2026-12-07T17:40:13.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
