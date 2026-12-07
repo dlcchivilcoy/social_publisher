@@ -201,13 +201,13 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_52e404fde79d7b6d.mp4",
    "youtube_url": "https://www.youtube.com/shorts/6MxOBoQDpVc"
   },
-  "bot:video_matias-zucchi_mwywfyb710ld_01.mp4": {
-   "descripcion": "Bomberos Voluntarios de Chivilcoy llevó a cabo el acto protocolar por el pase a reserva de Oscar Gerez.\n\nLa ceremonia formalizó una nueva etapa en la trayectoria del integrante del cuerpo activo local.\n\nDesde la institución se reconoció el camino transitado por Gerez tras su pase a reserva.",
-   "duracion_seg": 170.6,
-   "generado": "2026-11-27T11:37:15.000Z",
-   "id": "bot:video_matias-zucchi_mwywfyb710ld_01.mp4",
+  "bot:video_claudia_mxdc762es7mn_01.mp4": {
+   "descripcion": "El Centro de Formación Profesional N° 401 llevará a cabo su acto de egresados el próximo 17 de diciembre, oportunidad en la que los estudiantes que completaron sus trayectos formativos recibirán sus correspondientes certificaciones.\n\nEn este marco, desde Diario La Campaña y Radio del Centro dialogamos con el director de la institución educativa, Sebastián García, para conocer los detalles organizativos de la jornada y el balance del ciclo lectivo que concluye.",
+   "duracion_seg": 106.4,
+   "generado": "2026-12-07T14:18:32.000Z",
+   "id": "bot:video_claudia_mxdc762es7mn_01.mp4",
    "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-bomberos-voluntarios-realizo-el-pase-a",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
    "origen": "bot",
    "plataformas": [
     "x",
@@ -215,12 +215,12 @@
    ],
    "prioridad": 7,
    "tipo": "video",
-   "titulo": "Bomberos Voluntarios realizó el pase a reserva de Oscar Gerez",
+   "titulo": "El Centro de Formación Profesional 401 realizará su acto de egresados",
    "urgente": false,
-   "video_bytes": 21037714,
-   "video_mb": 20.1,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_4f0f2f6503b7a82f.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/DAOve_Ufojc"
+   "video_bytes": 7466526,
+   "video_mb": 7.1,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_17d77362c460e4cb.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/JwPpytlsEgE"
   },
   "bot:video_matias-zucchi_mwziihamszrj_01.mp4": {
    "descripcion": "Un joven de 25 años fue aprehendido en Chivilcoy acusado de comercializar estupefacientes, luego de un operativo y un allanamiento fiscal realizados durante la noche del martes 24 de noviembre de 2026.\n\nEl procedimiento se inició cuando efectivos de Drogas Ilícitas, coordinados con la Policía Comunal y la Secretaría de Seguridad, realizaban tareas investigativas y detectaron una presunta maniobra de «pasamanos» en la vereda de Luis Mohr al 89, entre Humberto Primo y Viamonte. Uno de los sospechosos ingresó a la vivienda y el otro se retiró en ciclomotor, siendo interceptado a los pocos metros con un envoltorio de clorhidrato de cocaína.\n\nAnte esta situación, el ayudante fiscal Gabriel Courtade, de la UFI N° 7 del Departamento Judicial Mercedes, ordenó el allanamiento del inmueble donde residía José Luis Fernández. En el lugar se incautaron varios envoltorios con cocaína, un celular, recortes de nailon, bicarbonato de sodio, dinero en efectivo y una balanza de precisión. Según se informó, el imputado ya contaba con antecedentes por infracción a la Ley de Drogas tras un hecho previo de violencia de género.\n\nLa fiscalía interviniente avaló las actuaciones y dispuso la aprehensión de Fernández bajo el cargo de tenencia de estupefacientes con fines de comercialización fraccionados directamente para el consumidor. El acusado fue trasladado a sede judicial el miércoles 25 a primera hora, mientras se aguardan nuevas pericias sobre el teléfono secuestrado.",
@@ -4467,6 +4467,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/inclusion-y-memoria-dino-bercellini-detallo-el-trabajo-del-programa",
    "volanta": "Inclusión y Memoria"
   },
+  "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: El Centro de Formación Profesional 401 realizará su acto de egresados CHIVILCOY.– El Centro de Formación Profesional N° 401 llevará a cabo su acto de egresados el próximo 17 de diciembre. En este marco, dialogamos con su director, Sebastián García.",
+   "generado": "2026-12-07T14:17:29.863Z",
+   "id": "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_baa8d4a5b7f7427f9a226b29ef19dee2~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El Centro de Formación Profesional 401 realizará su acto de egresados",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
+   "volanta": "Chivilcoy · Educación"
+  },
   "web:bffe1368-85f3-48b9-a81a-a5a472c88afe": {
    "categoria": "",
    "descripcion": "Chivilcoy: Un hombre fue aprehendido tras un allanamiento por venta de drogas En horas de la noche del martes 24 de noviembre de 2026, personal de DROGAS ILICITAS CHIVILCOY, a cargo del comisario DONATO RAFAEL PITETTI, en conjunto con la POLICIA COMUNAL CHIVILCOY y la SECRETARIA de SEGURIDAD CHIVILCOY, a cargo de NESTOR DABI, llevó a cabo un procedimiento policial seguido de una orden de allanamiento fiscal en un domicilio de la ciudad de CHIVILCOY, en el marco de una investigación por...",
@@ -5651,43 +5670,60 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_52e404fde79d7b6d.mp4",
    "viral": false
   },
-  "bot:video_matias-zucchi_mwywfyb710ld_01.mp4|tiktok": {
-   "actualizado": "2026-11-27T14:00:21.000Z",
-   "buffer_id": "6b097ee7e94385a8fda6a320",
+  "bot:video_claudia_mxdc762es7mn_01.mp4|tiktok": {
+   "actualizado": "2026-12-07T14:20:14.000Z",
+   "buffer_id": "",
    "categoria": "",
-   "clave": "bot:video_matias-zucchi_mwywfyb710ld_01.mp4|tiktok",
-   "creado": "2026-11-27T11:40:19.000Z",
-   "dueAt": "2026-11-27T13:03:32.000Z",
-   "enviado": "2026-11-27T13:11:08.891Z",
+   "clave": "bot:video_claudia_mxdc762es7mn_01.mp4|tiktok",
+   "creado": "2026-12-07T14:20:14.000Z",
+   "dueAt": "",
    "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-27T11:37:15.000Z",
-   "id": "bot:video_matias-zucchi_mwywfyb710ld_01.mp4",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-07T14:18:32.000Z",
+   "id": "bot:video_claudia_mxdc762es7mn_01.mp4",
    "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7712837639698664725",
-   "metricas": {
-    "averageTimeWatched": 11.7,
-    "comments": 0,
-    "engagementRate": 2.74,
-    "reach": 192,
-    "reactions": 6,
-    "shares": 0,
-    "totalTimeWatched": 60.45,
-    "views": 219
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-bomberos-voluntarios-realizo-el-pase-a",
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
    "origen": "bot",
    "plataforma": "tiktok",
    "prioridad": 7,
-   "texto": "Bomberos Voluntarios realizó el pase a reserva de Oscar Gerez\n\nBomberos Voluntarios de Chivilcoy llevó a cabo el acto protocolar por el pase a reserva de Oscar Gerez. La ceremonia formalizó una nueva etapa en la trayectoria del integrante del cuerpo activo local. Desde la institución se reconoció el camino transitado por Gerez tras su pase a reserva.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-bomberos-voluntarios-realizo-el-pase-a\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto": "El Centro de Formación Profesional 401 realizará su acto de egresados\n\nLos estudiantes que completaron sus trayectos formativos recibirán sus correspondientes certificaciones el próximo 17 de diciembre. El director de la institución educativa, Sebastián García, dialogó con Diario La Campaña y Radio del Centro para brindar los detalles organizativos y el balance del ciclo lectivo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401\n\n#chivilcoy #diariolacampaña #radiodelcentro",
    "texto_v": 2,
    "tipo": "video",
-   "titulo": "Bomberos Voluntarios realizó el pase a reserva de Oscar Gerez",
+   "titulo": "El Centro de Formación Profesional 401 realizará su acto de egresados",
    "urgente": false,
-   "vence": "2026-11-29T11:37:15.000Z",
-   "video_bytes": 21037714,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_4f0f2f6503b7a82f.mp4",
+   "vence": "2026-12-09T14:18:32.000Z",
+   "video_bytes": 7466526,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_17d77362c460e4cb.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxdc762es7mn_01.mp4|x": {
+   "actualizado": "2026-12-07T14:21:10.000Z",
+   "buffer_id": "6b16c0d7aa2934106ff34578",
+   "clave": "bot:video_claudia_mxdc762es7mn_01.mp4|x",
+   "creado": "2026-12-07T14:20:14.000Z",
+   "dueAt": "2026-12-07T14:23:23.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-07T14:18:32.000Z",
+   "id": "bot:video_claudia_mxdc762es7mn_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
+   "noticia": "nota:chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "El Centro de Formación Profesional 401 realizará su acto de egresados\n\nEl próximo 17 de diciembre los estudiantes recibirán sus certificaciones. El director de la institución educativa brindó detalles sobre la jornada y el balance del ciclo lectivo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "El Centro de Formación Profesional 401 realizará su acto de egresados",
+   "urgente": false,
+   "vence": "2026-12-07T16:18:32.000Z",
+   "video_bytes": 7466526,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_17d77362c460e4cb.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mwziihamszrj_01.mp4|tiktok": {
@@ -13766,6 +13802,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547|x": {
+   "actualizado": "2026-12-07T14:20:14.000Z",
+   "buffer_id": "",
+   "clave": "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547|x",
+   "creado": "2026-12-07T14:20:14.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-07T14:17:29.863Z",
+   "id": "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
+   "noticia": "nota:chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El Centro de Formación Profesional 401 realizará su acto de egresados",
+   "urgente": false,
+   "vence": "2026-12-07T18:17:29.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:bffe1368-85f3-48b9-a81a-a5a472c88afe|x": {
    "actualizado": "2026-11-27T22:00:18.000Z",
    "buffer_id": "",
@@ -14738,38 +14799,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:1dc814db-4e1c-4703-b61e-d69c914c8cd5|x",
-   "cuando": "2026-11-30T09:07:50.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:8e94aac1-21ef-4e76-8fa9-cdb32881da57|x",
-   "cuando": "2026-11-30T09:08:00.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:1a88d719-afc2-400f-bc73-55e3c2bf38fc|x",
-   "cuando": "2026-11-30T09:08:09.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:0c53570e-6449-450c-8dae-15e079914aec|x",
-   "cuando": "2026-11-30T09:08:12.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:e63d61be-6a29-4641-b312-cb9d4403963a|x",
    "cuando": "2026-11-30T09:08:21.000Z",
@@ -18895,6 +18924,37 @@
    "cuando": "2026-12-07T12:40:13.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2129910861510627344"
+  },
+  {
+   "clave": "bot:video_claudia_mxdc762es7mn_01.mp4|x",
+   "cuando": "2026-12-07T14:21:06.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxdc762es7mn_01.mp4|tiktok",
+   "cuando": "2026-12-07T14:21:10.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547|x",
+   "cuando": "2026-12-07T14:21:10.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b16c0d7aa2934106ff34578",
+   "clave": "bot:video_claudia_mxdc762es7mn_01.mp4|x",
+   "cuando": "2026-12-07T14:21:11.000Z",
+   "dueAt": "2026-12-07T14:23:23.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18957,6 +19017,7 @@
   "bot:video_claudia_mxb2twasap2o_01.mp4": "2026-12-06T00:20:23.000Z",
   "bot:video_claudia_mxc02kr6up59_01.mp4": "2026-12-06T16:00:28.000Z",
   "bot:video_claudia_mxceqvef1lwn_01.mp4": "2026-12-06T22:40:12.000Z",
+  "bot:video_claudia_mxdc762es7mn_01.mp4": "2026-12-07T14:20:14.000Z",
   "bot:video_matias-zucchi_mw6qhfehknag_01.mp4": "2026-11-07T18:40:16.000Z",
   "bot:video_matias-zucchi_mw71kzwe3p1w_01.mp4": "2026-11-08T00:00:16.000Z",
   "bot:video_matias-zucchi_mw82pn1o5mwr_01.mp4": "2026-11-08T17:20:17.000Z",
@@ -19617,6 +19678,7 @@
   "web:bc053d4c-ad46-498a-b851-acfc5e417338": "2026-11-11T14:00:18.000Z",
   "web:be164541-87a8-46ba-bfc0-d7351086d27e": "2026-11-24T16:00:19.000Z",
   "web:be6e81ab-17b2-4338-80bd-01f750a85d0f": "2026-11-27T09:04:17.000Z",
+  "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547": "2026-12-07T14:20:14.000Z",
   "web:bff9dfc7-873a-4a8d-a3de-da24428245eb": "2026-11-15T17:40:14.000Z",
   "web:bffe1368-85f3-48b9-a81a-a5a472c88afe": "2026-11-27T22:00:18.000Z",
   "web:c011f20f-e2da-44c7-8094-67dad0d37c1d": "2026-11-30T09:07:10.000Z",
