@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-07T11:40:13.000Z"
+   "visto": "2026-12-07T12:40:13.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 2,
-    "sent": 12
+    "scheduled": 0,
+    "sent": 14
    },
    "pausado": false,
-   "visto": "2026-12-07T11:40:13.000Z"
+   "visto": "2026-12-07T12:40:13.000Z"
   }
  },
  "contenidos": {
@@ -11335,19 +11335,20 @@
    "viral": false
   },
   "web:2b177431-93d8-4716-8736-830dd873870e|x": {
-   "actualizado": "2026-12-07T10:40:13.000Z",
+   "actualizado": "2026-12-07T12:40:13.000Z",
    "buffer_id": "6b168d0db3c8e8b86bb6a6d1",
    "clave": "web:2b177431-93d8-4716-8736-830dd873870e|x",
    "creado": "2026-12-07T09:03:19.000Z",
    "dueAt": "2026-12-07T11:53:08.000Z",
+   "enviado": "2026-12-07T11:53:16.107Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-07T09:03:07.050Z",
    "id": "web:2b177431-93d8-4716-8736-830dd873870e",
    "ig_hora": "2026-12-07T11:53:05.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129907086389559658",
    "nota_url": "https://www.diariolacampaña.com.ar/n/liga-nacional-de-basquet-chivilcoy-cosecha-repartida-en-el-area",
    "noticia": "nota:liga-nacional-de-basquet-chivilcoy-cosecha-repartida-en-el-area",
    "origen": "web",
@@ -12276,19 +12277,20 @@
    "viral": false
   },
   "web:5c35f867-6719-4f2d-b0b6-464bcc162d64|x": {
-   "actualizado": "2026-12-07T10:40:13.000Z",
+   "actualizado": "2026-12-07T12:40:13.000Z",
    "buffer_id": "6b168d0eb3c8e8b86bb6a731",
    "clave": "web:5c35f867-6719-4f2d-b0b6-464bcc162d64|x",
    "creado": "2026-12-07T09:03:19.000Z",
    "dueAt": "2026-12-07T12:08:01.000Z",
+   "enviado": "2026-12-07T12:08:16.160Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-07T09:03:12.598Z",
    "id": "web:5c35f867-6719-4f2d-b0b6-464bcc162d64",
    "ig_hora": "2026-12-07T12:08:05.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129910861510627344",
    "nota_url": "https://www.diariolacampaña.com.ar/n/artes-marciales-mixtas-paula-conti-y-lucas-bracco-destacaron-los",
    "noticia": "nota:artes-marciales-mixtas-paula-conti-y-lucas-bracco-destacaron-los",
    "origen": "web",
@@ -14964,22 +14966,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:c011f20f-e2da-44c7-8094-67dad0d37c1d|x",
-   "cuando": "2026-11-30T09:07:27.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:133a1224-1b3f-4601-8de3-810dca5f6820|x",
-   "cuando": "2026-11-30T09:07:37.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:1dc814db-4e1c-4703-b61e-d69c914c8cd5|x",
    "cuando": "2026-11-30T09:07:50.000Z",
@@ -19125,6 +19111,18 @@
    "cuando": "2026-12-07T11:40:14.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2129895956720091250"
+  },
+  {
+   "clave": "web:2b177431-93d8-4716-8736-830dd873870e|x",
+   "cuando": "2026-12-07T12:40:13.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129907086389559658"
+  },
+  {
+   "clave": "web:5c35f867-6719-4f2d-b0b6-464bcc162d64|x",
+   "cuando": "2026-12-07T12:40:13.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129910861510627344"
   }
  ],
  "tandas": {
@@ -19162,7 +19160,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-07",
- "ultima_sync": "2026-12-07T11:40:13.000Z",
+ "ultima_sync": "2026-12-07T12:40:13.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
