@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-07T14:40:13.000Z"
+   "visto": "2026-12-07T16:20:13.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 14
    },
    "pausado": false,
-   "visto": "2026-12-07T14:40:13.000Z"
+   "visto": "2026-12-07T16:20:13.000Z"
   }
  },
  "contenidos": {
@@ -5813,18 +5813,19 @@
    "viral": false
   },
   "bot:video_claudia_mxdfm8jj1bcu_01.mp4|x": {
-   "actualizado": "2026-12-07T16:00:28.000Z",
+   "actualizado": "2026-12-07T16:20:13.000Z",
    "buffer_id": "6b16d821d2b93f464ce20ab3",
    "clave": "bot:video_claudia_mxdfm8jj1bcu_01.mp4|x",
    "creado": "2026-12-07T16:00:23.000Z",
    "dueAt": "2026-12-07T16:02:57.000Z",
+   "enviado": "2026-12-07T16:07:49.915Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-07T15:51:55.000Z",
    "id": "bot:video_claudia_mxdfm8jj1bcu_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2129971149496865020",
    "nota_url": "https://www.diariolacampaña.com.ar/n/biaus-sociedad-biaus-celebro-la-primera-edicion-de-la-fiesta-biaus-al",
    "noticia": "nota:biaus-sociedad-biaus-celebro-la-primera-edicion-de-la-fiesta-biaus-al",
    "origen": "bot",
@@ -15008,13 +15009,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b0d3d1039c644af429de42b",
-   "clave": "web:0c53570e-6449-450c-8dae-15e079914aec|x",
-   "cuando": "2026-11-30T09:08:32.000Z",
-   "dueAt": "2026-11-30T10:26:11.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6|x",
    "cuando": "2026-11-30T09:20:22.000Z",
    "evento": "enviado",
@@ -19163,6 +19157,12 @@
    "cuando": "2026-12-07T16:00:35.000Z",
    "dueAt": "2026-12-07T16:02:57.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxdfm8jj1bcu_01.mp4|x",
+   "cuando": "2026-12-07T16:20:13.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2129971149496865020"
   }
  ],
  "tandas": {
@@ -19200,7 +19200,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-07",
- "ultima_sync": "2026-12-07T14:40:13.000Z",
+ "ultima_sync": "2026-12-07T16:20:13.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
