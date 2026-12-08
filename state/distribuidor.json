@@ -12070,14 +12070,14 @@
    "viral": false
   },
   "web:589d13f5-5995-4fe9-ab48-beed09ce7376|x": {
-   "actualizado": "2026-12-08T09:20:17.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-08T10:00:27.000Z",
+   "buffer_id": "6b17d53b4f35e057210aca6f",
    "clave": "web:589d13f5-5995-4fe9-ab48-beed09ce7376|x",
    "creado": "2026-12-08T09:20:17.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-08T11:24:35.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-08T09:04:57.071Z",
    "id": "web:589d13f5-5995-4fe9-ab48-beed09ce7376",
    "ig_hora": "2026-12-08T11:24:07.000Z",
@@ -13863,14 +13863,14 @@
    "viral": false
   },
   "web:b7ae6cba-8251-4584-abbb-48395f7752f4|x": {
-   "actualizado": "2026-12-08T09:40:14.000Z",
+   "actualizado": "2026-12-08T10:00:26.000Z",
    "buffer_id": "6b17d07fbd0c3ba47c0c00c0",
    "clave": "web:b7ae6cba-8251-4584-abbb-48395f7752f4|x",
    "creado": "2026-12-08T09:20:17.000Z",
    "dueAt": "2026-12-08T11:09:41.000Z",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy (sacado de Buffer)",
    "espera": "",
-   "estado": "programado",
+   "estado": "descartado",
    "generado": "2026-12-08T09:04:34.616Z",
    "id": "web:b7ae6cba-8251-4584-abbb-48395f7752f4",
    "intentos": 0,
@@ -14906,19 +14906,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b0de3f155997774a9a29c23",
-   "clave": "entrevistas:job00363|tiktok",
-   "cuando": "2026-11-30T21:00:34.000Z",
-   "dueAt": "2026-11-30T22:23:22.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00366|tiktok",
-   "cuando": "2026-11-30T21:40:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7714073167106526471"
-  },
   {
    "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok",
    "cuando": "2026-11-30T23:00:22.000Z",
@@ -19080,6 +19067,19 @@
    "clave": "web:b7ae6cba-8251-4584-abbb-48395f7752f4|x",
    "cuando": "2026-12-08T09:40:15.000Z",
    "dueAt": "2026-12-08T11:09:41.000Z",
+   "evento": "programado"
+  },
+  {
+   "clave": "web:b7ae6cba-8251-4584-abbb-48395f7752f4|x",
+   "cuando": "2026-12-08T10:00:27.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
+  },
+  {
+   "buffer_id": "6b17d53b4f35e057210aca6f",
+   "clave": "web:589d13f5-5995-4fe9-ab48-beed09ce7376|x",
+   "cuando": "2026-12-08T10:00:27.000Z",
+   "dueAt": "2026-12-08T11:24:35.000Z",
    "evento": "programado"
   }
  ],
