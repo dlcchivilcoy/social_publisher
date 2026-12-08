@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 08/12/2026 06:00 (hora AR) · ACTIVO
+Actualizado: 08/12/2026 06:04 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-08)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 08/12/2026 06:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 2 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -33,10 +33,6 @@ Actualizado: 08/12/2026 06:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-07T19:00 entrevista_aprobada entrevistas:job00390 
-- 2026-12-07T19:00 recibido entrevistas:job00390|x 
-- 2026-12-07T19:00 recibido entrevistas:job00390|tiktok 
-- 2026-12-07T19:00 programado entrevistas:job00390|x 
 - 2026-12-07T19:40 enviado entrevistas:job00389|x 
 - 2026-12-07T19:40 enviado entrevistas:job00390|x 
 - 2026-12-07T21:00 programado bot:video_claudia_mxdfm8jj1bcu_01.mp4|tiktok 
@@ -58,3 +54,7 @@ Actualizado: 08/12/2026 06:00 (hora AR) · ACTIVO
 - 2026-12-08T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/07/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-08T09:00 vencido policiales:https://www.junindigital.com/policiales/2026-12-7 espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-08T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/madrugada no hubo lugar antes de su vencimiento
+- 2026-12-08T09:04 recibido web:93b1d182-73cf-487a-a073-090281118317|x 
+- 2026-12-08T09:04 recibido web:68dff8f4-cf01-4bea-83c1-4f563d1a0095|x 
+- 2026-12-08T09:04 programado web:68dff8f4-cf01-4bea-83c1-4f563d1a0095|x 
+- 2026-12-08T09:04 programado web:93b1d182-73cf-487a-a073-090281118317|x 
