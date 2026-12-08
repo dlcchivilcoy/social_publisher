@@ -1988,6 +1988,32 @@
    "volanta": "Alerta meteorológica en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/csEuahg8JMw"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Las autoridades sanitarias advierten sobre un incremento de casos en la provincia de Buenos Aires. Se reportaron 148 notificaciones, incluyendo 4 positivos importados con antecedentes de viajes al exterior y múltiples muestras sospechosas.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-08T02:03:09.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/alerta-por-dengue-en-chacabuco-reportan-148-casos-en-la-7ebc32",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 8,
+   "radio_ok": true,
+   "texto_tiktok": "El Ministerio de Salud bonaerense emitió una alerta sanitaria debido al aumento de casos compatibles con dengue en la región impulsado por las condiciones climáticas del fenómeno El Niño.\n\nHasta el 14 de noviembre se contabilizaron 148 notificaciones en total, entre las cuales figuran 54 casos sospechosos, 89 con resultados negativos y 4 confirmados con antecedentes de viaje.\n\nLos contagios confirmados corresponden a personas que visitaron el nordeste de Brasil, Ecuador y México, identificándose los serotipos DEN 3 y DEN 2 en los análisis clínicos realizados.\n\nAnte este escenario, se recuerda la importancia de eliminar los recipientes que acumulen agua y se difunden los síntomas principales como fiebre alta, dolores corporales y sarpullidos.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #AlertaSanitaria #Dengue #SaludPublica #BuenosAires",
+   "tipo": "video",
+   "titulo": "Alerta en Chacabuco por dengue: ya se notificaron 148 casos en territorio bonaerense",
+   "urgente": false,
+   "video_bytes": 81312,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-08_0133_04_chacabuco_alerta-en-chacabuco-por-dengue.mp4",
+   "volanta": "Alerta sanitaria en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/cgDL-fjjryE"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": {
    "categoria": "otro_policial",
    "descripcion": "Una familia oriunda de Baigorrita protagonizó un fuerte siniestro vial al impactar contra un animal suelto en cercanías de 25 de Mayo. A pesar de los importantes daños materiales en el vehículo, no se registraron heridos de gravedad.",
@@ -2377,6 +2403,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-29_0132_03_junin_dos-detenidos-y-secuestros-tra.mp4",
    "volanta": "Operativos policiales en Junín",
    "youtube_url": "https://youtube.com/shorts/bO0Ww_d57A4"
+  },
+  "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales": {
+   "categoria": "operativo_policial",
+   "descripcion": "La policía concretó múltiples procedimientos que derivaron en la captura de sospechosos por disparos, robos, hurto, encubrimiento y violencia de género.",
+   "distancia_km": 91.2,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-08T02:16:34.000Z",
+   "id": "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales",
+   "localidad": "Junín",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-serie-de-procedimientos-policiales-con-varios-40032b",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "La policía llevó adelante múltiples procedimientos en Junín que permitieron resolver distintos hechos delictivos.\n\nEntre los casos destacan la captura de un sospechoso por disparos, el arresto de un joven por una moto robada y operativos por robo y violencia de género.\n\nLas medidas contaron con la participación de la DDI, el Comando de Patrullas y comisarías locales, quedando los implicados a disposición de la Justicia.\n\n📲 Más noticias de Junín en www.diariolacampaña.com.ar\n\n#Junin #Operativo #Policia #BuenosAires",
+   "tipo": "video",
+   "titulo": "Junín: varios detenidos y secuestros tras una serie de operativos policiales",
+   "urgente": false,
+   "video_bytes": 80652,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-08_0133_06_junin_jun-n-varios-detenidos-y-secue.mp4",
+   "volanta": "Operativos policiales en Junín",
+   "youtube_url": "https://youtube.com/shorts/WjV9s29rREU"
   },
   "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/": {
    "categoria": "incendio",
@@ -9721,6 +9773,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_08_chacabuco_emiten-alerta-meteorol-gica-po.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html|x": {
+   "actualizado": "2026-12-08T02:20:24.000Z",
+   "buffer_id": "6b1769692b7208a76138363e",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html|x",
+   "creado": "2026-12-08T02:20:15.000Z",
+   "dueAt": "2026-12-08T02:23:07.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-08T02:03:09.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/alerta-por-dengue-en-chacabuco-reportan-148-casos-en-la-7ebc32",
+   "noticia": "nota:alerta-por-dengue-en-chacabuco-reportan-148-casos-en-la-7ebc32",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 8,
+   "texto": "Alerta en Chacabuco por dengue: ya se notificaron 148 casos en territorio bonaerense\n\nLas autoridades sanitarias advierten sobre un incremento de casos bonaerenses, con 4 positivos importados y muestras sospechosas.\n\nhttps://www.diariolacampaña.com.ar/n/alerta-por-dengue-en-chacabuco-reportan-148-casos-en-la-7ebc32",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Alerta en Chacabuco por dengue: ya se notificaron 148 casos en territorio bonaerense",
+   "urgente": false,
+   "vence": "2026-12-08T04:03:09.000Z",
+   "video_bytes": 81312,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-08_0133_04_chacabuco_alerta-en-chacabuco-por-dengue.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html|x": {
    "actualizado": "2026-12-02T09:00:23.000Z",
    "buffer_id": "",
@@ -10151,6 +10231,34 @@
    "vence": "2026-11-29T04:18:23.000Z",
    "video_bytes": 81940,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-11-29_0132_03_junin_dos-detenidos-y-secuestros-tra.mp4",
+   "viral": false
+  },
+  "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales|x": {
+   "actualizado": "2026-12-08T02:20:15.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales|x",
+   "creado": "2026-12-08T02:20:15.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-08T02:16:34.000Z",
+   "id": "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-serie-de-procedimientos-policiales-con-varios-40032b",
+   "noticia": "nota:junin-serie-de-procedimientos-policiales-con-varios-40032b",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Junín: varios detenidos y secuestros tras una serie de operativos policiales\n\nLa policía concretó múltiples procedimientos que derivaron en la captura de sospechosos por disparos, robos, hurto, encubrimiento y violencia de género.\n\nhttps://www.diariolacampaña.com.ar/n/junin-serie-de-procedimientos-policiales-con-varios-40032b",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Junín: varios detenidos y secuestros tras una serie de operativos policiales",
+   "urgente": false,
+   "vence": "2026-12-08T04:16:34.000Z",
+   "video_bytes": 80652,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-08_0133_06_junin_jun-n-varios-detenidos-y-secue.mp4",
    "viral": false
   },
   "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/|x": {
@@ -14392,24 +14500,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b0da6f9ddc952e725034991",
-   "clave": "entrevistas:job00363|x",
-   "cuando": "2026-11-30T16:40:25.000Z",
-   "dueAt": "2026-11-30T16:42:18.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00363|x",
-   "cuando": "2026-11-30T17:00:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2127443224822202774"
-  },
-  {
-   "clave": "entrevistas:job00364",
-   "cuando": "2026-11-30T17:40:22.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00364|x",
    "cuando": "2026-11-30T17:40:22.000Z",
    "estado": "pendiente",
@@ -18552,6 +18642,29 @@
    "cuando": "2026-12-07T22:40:13.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7716680967578029332"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html|x",
+   "cuando": "2026-12-08T02:20:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales|x",
+   "cuando": "2026-12-08T02:20:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b1769692b7208a76138363e",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html|x",
+   "cuando": "2026-12-08T02:20:25.000Z",
+   "dueAt": "2026-12-08T02:23:07.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18859,6 +18972,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/tragedia-en-una-obra-en-construccion-en.html": "2026-11-22T02:20:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la-alerta-meteorologica-es-por.html": "2026-12-03T09:00:22.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html": "2026-12-08T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": "2026-12-02T09:00:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": "2026-12-07T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html": "2026-12-07T02:20:14.000Z",
@@ -18891,6 +19005,7 @@
   "policiales:https://www.junindigital.com/policiales/2026-11-28-21-14-0-esclarecieron-dos-robos-en-distintos-puntos-de-junin-y-aprehendieron-a-los-autores": "2026-11-29T02:20:12.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-8-10-1-0-una-estafa-de-11-7-millones-por-whatsapp-termino-con-allanamientos-y-el-dinero-llego-a-presos-de-junin": "2026-11-08T23:20:14.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-8-10-37-0-violencia-escolar-en-junin-atacaron-en-patota-a-una-adolescente-y-aprehendieron-a-una-menor-de-15-anos": "2026-11-08T22:20:12.000Z",
+  "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales": "2026-12-08T02:20:15.000Z",
   "policiales:https://www.lamanana.com.ar/buscan-a-joven-que-habria-sido-asesinado-en-un-ajuste-de-cuentas/": "2026-11-09T22:20:15.000Z",
   "policiales:https://www.lamanana.com.ar/detuvieron-a-un-hombre-por-violencia-de-genero-reiterada/": "2026-11-19T02:20:21.000Z",
   "policiales:https://www.lamanana.com.ar/perdidas-totales-tras-el-incendio-de-una-vivienda/": "2026-11-20T02:20:19.000Z",
