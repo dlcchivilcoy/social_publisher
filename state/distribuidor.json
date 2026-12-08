@@ -264,6 +264,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_abbc3e8485253a50.mp4",
    "youtube_url": "https://www.youtube.com/shorts/LT27hYVieFI"
   },
+  "bot:video_claudia_mxerpyppuiny_01.mp4": {
+   "descripcion": "Se realizó la tradicional procesión en el marco del Día de la Inmaculada Concepción de la Virgen María.\n\nLa comunidad religiosa y los fieles se congregaron para conmemorar esta festividad mariana, recorriendo las calles en una muestra de devoción y encuentro.",
+   "duracion_seg": 80.7,
+   "generado": "2026-12-08T14:20:26.000Z",
+   "id": "bot:video_claudia_mxerpyppuiny_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-realizan-la-procesion-por-el-dia-de-la",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Realizan la procesión por el Día de la Inmaculada Concepción",
+   "urgente": false,
+   "video_bytes": 23177795,
+   "video_mb": 22.1,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_37fdb03084329064.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/0LY-53dQyNI"
+  },
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4": {
    "descripcion": "La Biblioteca Popular Dr. Antonio Novaro formó parte de la Noche de los Museos en Chivilcoy con una variada propuesta que combinó literatura, tango y recorridos por sus instalaciones. La iniciativa permitió que los vecinos se acercaran en un horario especial a conocer tanto las actividades culturales como el valioso patrimonio que resguarda la institución.\n\nDurante la jornada se realizaron lecturas de autores locales, la presentación de tres libros y una exhibición de baile a cargo del grupo Amigos del Tango. Marcela Del Río y Susana Fahey explicaron que las salas de lectura permanecieron abiertas al público para difundir la variedad de ejemplares disponibles y recordar los servicios de consulta y préstamo para socios.\n\nUno de los anuncios principales fue la recepción en guarda de la biblioteca de tango perteneciente a la confitería La Perla. Se trata de 83 libros, programas de espectáculos y folletos, con firmas y dedicatorias vinculadas a referentes locales del género. El acuerdo establece una custodia inicial por tres años, período en el cual el material podrá consultarse exclusivamente en sala.\n\nFinalmente, las referentes valoraron la disposición de colectivos para conectar los distintos espacios y plantearon la posibilidad de que se implementen circuitos similares de forma periódica.",
    "duracion_seg": 62.9,
@@ -5193,11 +5214,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 47,
+  "con_metricas": 56,
   "disponible": true,
-  "enviados": 47,
+  "enviados": 56,
   "motivo": "",
-  "visto": "2026-12-07T14:40:13.000Z"
+  "visto": "2026-12-08T14:40:34.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -5224,14 +5245,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7716000720364834055",
    "metricas": {
-    "averageTimeWatched": 8.68,
+    "averageTimeWatched": 8.84,
     "comments": 0,
-    "engagementRate": 0.95,
+    "engagementRate": 0.92,
     "reach": 0,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 43.83,
-    "views": 210
+    "totalTimeWatched": 46.57,
+    "views": 217
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-comenzo-el-running-solidario-en-beneficio",
    "origen": "bot",
@@ -5300,14 +5321,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715995488826199317",
    "metricas": {
-    "averageTimeWatched": 5.26,
+    "averageTimeWatched": 5.19,
     "comments": 0,
     "engagementRate": 0,
     "reach": 0,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 16.67,
-    "views": 135
+    "totalTimeWatched": 16.87,
+    "views": 137
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-carlos-prato-y-juan-ignacio-cavagna",
    "origen": "bot",
@@ -5364,14 +5385,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715990472816102677",
    "metricas": {
-    "averageTimeWatched": 5.7,
+    "averageTimeWatched": 5.62,
     "comments": 0,
-    "engagementRate": 5.52,
+    "engagementRate": 5.39,
     "reach": 0,
     "reactions": 9,
     "shares": 0,
-    "totalTimeWatched": 18.6,
-    "views": 163
+    "totalTimeWatched": 19,
+    "views": 167
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
    "origen": "bot",
@@ -5440,14 +5461,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715980046309149972",
    "metricas": {
-    "averageTimeWatched": 4.68,
+    "averageTimeWatched": 4.62,
     "comments": 0,
-    "engagementRate": 0.87,
+    "engagementRate": 0.85,
     "reach": 0,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 12.8,
-    "views": 115
+    "totalTimeWatched": 12.87,
+    "views": 117
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-melany-santillan-gano-los-5k-del-running",
    "origen": "bot",
@@ -5516,14 +5537,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715975178815048978",
    "metricas": {
-    "averageTimeWatched": 5.77,
+    "averageTimeWatched": 5.73,
     "comments": 0,
     "engagementRate": 0.6,
     "reach": 0,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 20,
-    "views": 166
+    "totalTimeWatched": 20.05,
+    "views": 167
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-lautaro-fernandez-gano-los-10k-del",
    "origen": "bot",
@@ -5592,14 +5613,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7716176438600191253",
    "metricas": {
-    "averageTimeWatched": 5.09,
+    "averageTimeWatched": 5.03,
     "comments": 0,
     "engagementRate": 0,
     "reach": 0,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 20.88,
-    "views": 188
+    "totalTimeWatched": 21.3,
+    "views": 194
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
    "origen": "bot",
@@ -5632,8 +5653,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 4,
-    "impressions": 50,
+    "engagementRate": 3.85,
+    "impressions": 52,
     "reactions": 1,
     "reposts": 1
    },
@@ -5668,14 +5689,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7716299749401382152",
    "metricas": {
-    "averageTimeWatched": 4.96,
+    "averageTimeWatched": 4.89,
     "comments": 0,
-    "engagementRate": 1.19,
+    "engagementRate": 1.08,
     "reach": 0,
     "reactions": 5,
     "shares": 0,
-    "totalTimeWatched": 43.23,
-    "views": 421
+    "totalTimeWatched": 46.02,
+    "views": 463
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-realizaron-una-bicicleteada-solidaria",
    "origen": "bot",
@@ -5708,8 +5729,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5,
-    "impressions": 20,
+    "engagementRate": 4.76,
+    "impressions": 21,
     "reactions": 0,
     "reposts": 1
    },
@@ -5744,14 +5765,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7716346213016079668",
    "metricas": {
-    "averageTimeWatched": 3.97,
+    "averageTimeWatched": 3.52,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 1.63,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 7,
     "shares": 0,
-    "totalTimeWatched": 10.58,
-    "views": 129
+    "totalTimeWatched": 30.52,
+    "views": 429
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-define-el-torneo-clausura-banco",
    "origen": "bot",
@@ -5784,8 +5805,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 2.33,
-    "impressions": 43,
+    "engagementRate": 1.75,
+    "impressions": 57,
     "reactions": 0,
     "reposts": 1
    },
@@ -5819,6 +5840,16 @@
    "id": "bot:video_claudia_mxdc762es7mn_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7716675906013629717",
+   "metricas": {
+    "averageTimeWatched": 2.48,
+    "comments": 0,
+    "engagementRate": 1.06,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 4.45,
+    "views": 94
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5877,6 +5908,16 @@
    "id": "bot:video_claudia_mxdfm8jj1bcu_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7716670355296865588",
+   "metricas": {
+    "averageTimeWatched": 3.64,
+    "comments": 0,
+    "engagementRate": 0.36,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 20.42,
+    "views": 274
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/biaus-sociedad-biaus-celebro-la-primera-edicion-de-la-fiesta-biaus-al",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5905,6 +5946,14 @@
    "id": "bot:video_claudia_mxdfm8jj1bcu_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2129971149496865020",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 4.17,
+    "impressions": 24,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/biaus-sociedad-biaus-celebro-la-primera-edicion-de-la-fiesta-biaus-al",
    "noticia": "nota:biaus-sociedad-biaus-celebro-la-primera-edicion-de-la-fiesta-biaus-al",
    "origen": "bot",
@@ -5971,6 +6020,62 @@
    "vence": "2026-12-08T15:52:17.000Z",
    "video_bytes": 17397580,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_abbc3e8485253a50.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxerpyppuiny_01.mp4|tiktok": {
+   "actualizado": "2026-12-08T14:40:25.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxerpyppuiny_01.mp4|tiktok",
+   "creado": "2026-12-08T14:40:25.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-08T14:20:26.000Z",
+   "id": "bot:video_claudia_mxerpyppuiny_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-realizan-la-procesion-por-el-dia-de-la",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Realizan la procesión por el Día de la Inmaculada Concepción\n\nSe realizó la tradicional procesión en el marco del Día de la Inmaculada Concepción de la Virgen María. La comunidad religiosa y los fieles se congregaron para conmemorar esta festividad mariana, recorriendo las calles en una muestra de devoción y encuentro.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-realizan-la-procesion-por-el-dia-de-la\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Realizan la procesión por el Día de la Inmaculada Concepción",
+   "urgente": false,
+   "vence": "2026-12-10T14:20:26.000Z",
+   "video_bytes": 23177795,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_37fdb03084329064.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxerpyppuiny_01.mp4|x": {
+   "actualizado": "2026-12-08T14:40:34.000Z",
+   "buffer_id": "6b1816e3b32ddca86f4c1726",
+   "clave": "bot:video_claudia_mxerpyppuiny_01.mp4|x",
+   "creado": "2026-12-08T14:40:25.000Z",
+   "dueAt": "2026-12-08T14:42:49.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-08T14:20:26.000Z",
+   "id": "bot:video_claudia_mxerpyppuiny_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-realizan-la-procesion-por-el-dia-de-la",
+   "noticia": "nota:chivilcoy-sociedad-chivilcoy-realizan-la-procesion-por-el-dia-de-la",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Realizan la procesión por el Día de la Inmaculada Concepción\n\nSe realizó la tradicional procesión en el marco del Día de la Inmaculada Concepción de la Virgen María.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-realizan-la-procesion-por-el-dia-de-la",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Realizan la procesión por el Día de la Inmaculada Concepción",
+   "urgente": false,
+   "vence": "2026-12-08T16:20:26.000Z",
+   "video_bytes": 23177795,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_37fdb03084329064.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok": {
@@ -6825,14 +6930,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7715928757604732181",
    "metricas": {
-    "averageTimeWatched": 4.94,
+    "averageTimeWatched": 4.93,
     "comments": 0,
-    "engagementRate": 0.7,
+    "engagementRate": 0.69,
     "reach": 105,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 15.63,
-    "views": 143
+    "totalTimeWatched": 15.68,
+    "views": 144
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-cristina-bracco-advirtio-sobre-problemas-de",
    "origen": "bot",
@@ -7017,8 +7122,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 3.13,
-    "impressions": 32,
+    "engagementRate": 3.03,
+    "impressions": 33,
     "reactions": 0,
     "reposts": 1
    },
@@ -8876,6 +8981,16 @@
    "id": "entrevistas:job00388",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7716691471096646920",
+   "metricas": {
+    "averageTimeWatched": 12.42,
+    "comments": 1,
+    "engagementRate": 1.47,
+    "reach": 0,
+    "reactions": 8,
+    "shares": 0,
+    "totalTimeWatched": 197.05,
+    "views": 614
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -8904,6 +9019,14 @@
    "id": "entrevistas:job00388",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2129994944085446785",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 79,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:aumento-eduardo-falcone-peaje-polemico-ruta",
    "origen": "entrevistas",
@@ -8934,6 +9057,16 @@
    "id": "entrevistas:job00389",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7716686377617820929",
+   "metricas": {
+    "averageTimeWatched": 4.33,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 7.07,
+    "views": 59
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -8962,6 +9095,14 @@
    "id": "entrevistas:job00389",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130005127058628937",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 51,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:agricola-compra-fredy-freno-maquinaria-simone",
    "origen": "entrevistas",
@@ -8992,6 +9133,16 @@
    "id": "entrevistas:job00390",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7716680967578029332",
+   "metricas": {
+    "averageTimeWatched": 4.04,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 7.87,
+    "views": 86
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9020,6 +9171,14 @@
    "id": "entrevistas:job00390",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130016395010142365",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 12,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:bicicleta-cabeza-gabriel-pais-perez-volo",
    "origen": "entrevistas",
@@ -9181,7 +9340,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 54,
+    "impressions": 58,
     "reactions": 0,
     "reposts": 0
    },
@@ -9905,6 +10064,14 @@
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130126038910800370",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 20,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/alerta-por-dengue-en-chacabuco-reportan-148-casos-en-la-7ebc32",
    "noticia": "nota:alerta-por-dengue-en-chacabuco-reportan-148-casos-en-la-7ebc32",
    "origen": "policiales",
@@ -10020,7 +10187,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 112,
+    "impressions": 130,
     "reactions": 0,
     "reposts": 0
    },
@@ -10988,10 +11155,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 15.38,
+    "impressions": 13,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-tratamos-de-ser-visibles-para-que-sepan-que-nosotros",
    "noticia": "nota:chivilcoy-tratamos-de-ser-visibles-para-que-sepan-que-nosotros",
@@ -11182,10 +11349,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 3.23,
+    "impressions": 31,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/atletismo-chivilcoy-iara-heredia-y-lautaro-fernandez-ganaron-los-10k",
    "noticia": "nota:atletismo-chivilcoy-iara-heredia-y-lautaro-fernandez-ganaron-los-10k",
@@ -11249,7 +11416,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 29,
     "reactions": 0,
     "reposts": 0
    },
@@ -11401,6 +11568,14 @@
    "ig_hora": "2026-12-08T10:54:07.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130254626712690896",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/parroquia-del-carmen-actividades-parroquiales-de-diciembre-adviento",
    "noticia": "nota:parroquia-del-carmen-actividades-parroquiales-de-diciembre-adviento",
    "origen": "web",
@@ -11693,10 +11868,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 5,
+    "engagementRate": 8,
+    "impressions": 25,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/problematica-ambiental-pediran-una-audiencia-con-absa-y-el-juez-por",
    "noticia": "nota:problematica-ambiental-pediran-una-audiencia-con-absa-y-el-juez-por",
@@ -11880,6 +12055,14 @@
    "ig_hora": "2026-12-08T10:09:07.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130243301584392268",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/fiesta-patronal-y-procesion-la-capilla-virgen-de-lujan-prepara-las",
    "noticia": "nota:fiesta-patronal-y-procesion-la-capilla-virgen-de-lujan-prepara-las",
    "origen": "web",
@@ -12198,6 +12381,14 @@
    "ig_hora": "2026-12-08T11:24:07.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130262301626298460",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
    "noticia": "nota:epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
    "origen": "web",
@@ -12256,8 +12447,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 3.03,
+    "impressions": 33,
     "reactions": 0,
     "reposts": 0
    },
@@ -12525,6 +12716,14 @@
    "ig_hora": "2026-12-08T09:09:07.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130228264836673860",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 3,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/preocupacion-en-el-sector-alerta-entre-choferes-de-uber-en-chivilcoy",
    "noticia": "nota:preocupacion-en-el-sector-alerta-entre-choferes-de-uber-en-chivilcoy",
    "origen": "web",
@@ -12729,6 +12928,14 @@
    "id": "web:76d78df8-82db-4fc0-a620-c4cf336c4400",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130303125785293212",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
    "noticia": "nota:chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
    "origen": "web",
@@ -12789,10 +12996,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 20,
+    "impressions": 15,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/a-beneficio-emocion-deporte-y-solidaridad-en-la-primera-edicion-de-la",
    "noticia": "nota:a-beneficio-emocion-deporte-y-solidaridad-en-la-primera-edicion-de-la",
@@ -12969,10 +13176,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 3,
+    "engagementRate": 5.26,
+    "impressions": 19,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/celebracion-chivilcoy-la-localidad-de-san-sebastian-conmemoro-el-117",
    "noticia": "nota:celebracion-chivilcoy-la-localidad-de-san-sebastian-conmemoro-el-117",
@@ -13004,6 +13211,14 @@
    "ig_hora": "2026-12-08T12:39:07.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130281261813927937",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/divisiones-formativas-quilmes-cerro-el-ano-con-triple-podio-en-la",
    "noticia": "nota:divisiones-formativas-quilmes-cerro-el-ano-con-triple-podio-en-la",
    "origen": "web",
@@ -13104,7 +13319,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 24,
     "reactions": 0,
     "reposts": 0
    },
@@ -13342,6 +13557,14 @@
    "ig_hora": "2026-12-08T09:24:07.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130232103107182872",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/fortalecer-la-emergencia-bomberos-recibieron-un-equipo-desfibrilador",
    "noticia": "nota:fortalecer-la-emergencia-bomberos-recibieron-un-equipo-desfibrilador",
    "origen": "web",
@@ -13561,10 +13784,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 5,
+    "engagementRate": 4.35,
+    "impressions": 23,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/educacion-suteba-chivilcoy-con-acciones-concretas-sobre-la-defensa",
    "noticia": "nota:educacion-suteba-chivilcoy-con-acciones-concretas-sobre-la-defensa",
@@ -13715,10 +13938,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 15,
+    "engagementRate": 2.94,
+    "impressions": 34,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/musica-al-aire-libre-hernan-chueco-figueroa-anticipo-la-2-de-folklore",
    "noticia": "nota:musica-al-aire-libre-hernan-chueco-figueroa-anticipo-la-2-de-folklore",
@@ -13856,10 +14079,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 5.26,
+    "impressions": 19,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/atletismo-chivilcoy-german-vega-subcampeon-sudamericano-de-cross",
    "noticia": "nota:atletismo-chivilcoy-german-vega-subcampeon-sudamericano-de-cross",
@@ -13929,6 +14152,14 @@
    "ig_hora": "2026-12-08T12:09:07.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130273627530543151",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-pelusa-fc-grito-campeon-en-la-copa-de-oro",
    "noticia": "nota:futbol-amateur-chivilcoy-pelusa-fc-grito-campeon-en-la-copa-de-oro",
    "origen": "web",
@@ -13997,6 +14228,14 @@
    "ig_hora": "2026-12-08T09:39:07.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130235751656817001",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/reclamos-y-debate-parlamentario-chivilcoy-eduardo-falcone-la",
    "noticia": "nota:reclamos-y-debate-parlamentario-chivilcoy-eduardo-falcone-la",
    "origen": "web",
@@ -14461,6 +14700,14 @@
    "ig_hora": "2026-12-08T12:24:07.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130277338432614690",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-desarrollo-doble-traspie-en-la-gira",
    "noticia": "nota:basquet-chivilcoy-liga-desarrollo-doble-traspie-en-la-gira",
    "origen": "web",
@@ -14676,6 +14923,14 @@
    "ig_hora": "2026-12-08T10:39:07.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130250914162201009",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/certificaciones-y-nuevo-ciclo-lectivo-el-cfp-n-401-de-chivilcoy",
    "noticia": "nota:certificaciones-y-nuevo-ciclo-lectivo-el-cfp-n-401-de-chivilcoy",
    "origen": "web",
@@ -14938,6 +15193,14 @@
    "ig_hora": "2026-12-08T11:54:07.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2130269725745639588",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-el-guino-del-lobo-al-campeon-de-la-copa-argentina-el-emotivo",
    "noticia": "nota:futbol-el-guino-del-lobo-al-campeon-de-la-copa-argentina-el-emotivo",
    "origen": "web",
@@ -15084,30 +15347,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:50a068ec-ce2e-41c7-8252-887d0753db9e|x",
-   "cuando": "2026-12-01T09:09:40.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:841d00fd-b214-46ee-a3f1-d72cef071a33|x",
-   "cuando": "2026-12-01T09:09:51.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:98c6aa30-50a4-45b7-aefd-39480932606f|x",
-   "cuando": "2026-12-01T09:09:58.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:f226a0a5-934a-41e4-b499-b6370eb728a6|x",
    "cuando": "2026-12-01T09:10:00.000Z",
@@ -19251,6 +19490,29 @@
    "cuando": "2026-12-08T14:20:16.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2130303125785293212"
+  },
+  {
+   "clave": "bot:video_claudia_mxerpyppuiny_01.mp4|x",
+   "cuando": "2026-12-08T14:40:34.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxerpyppuiny_01.mp4|tiktok",
+   "cuando": "2026-12-08T14:40:34.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "buffer_id": "6b1816e3b32ddca86f4c1726",
+   "clave": "bot:video_claudia_mxerpyppuiny_01.mp4|x",
+   "cuando": "2026-12-08T14:40:35.000Z",
+   "dueAt": "2026-12-08T14:42:49.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19315,6 +19577,7 @@
   "bot:video_claudia_mxdc762es7mn_01.mp4": "2026-12-07T14:20:14.000Z",
   "bot:video_claudia_mxdfm8jj1bcu_01.mp4": "2026-12-07T16:00:23.000Z",
   "bot:video_claudia_mxeqraiit8gj_01.mp4": "2026-12-08T14:00:34.000Z",
+  "bot:video_claudia_mxerpyppuiny_01.mp4": "2026-12-08T14:40:25.000Z",
   "bot:video_matias-zucchi_mw82pn1o5mwr_01.mp4": "2026-11-08T17:20:17.000Z",
   "bot:video_matias-zucchi_mw8ab8809a8f_01.mp4": "2026-11-08T20:40:12.000Z",
   "bot:video_matias-zucchi_mw8fk9waas5j_01.mp4": "2026-11-08T23:00:17.000Z",
