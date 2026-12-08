@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 08/12/2026 08:20 (hora AR) · ACTIVO
+Actualizado: 08/12/2026 08:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-08)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 08/12/2026 08:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 5 | 6 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 7 | 4 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 15 enviadas + 1 programadas de 100 por día
+- X: conectado · Buffer: 12 enviadas + 4 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -33,8 +33,6 @@ Actualizado: 08/12/2026 08:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-08T09:20 recibido web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x 
-- 2026-12-08T09:20 recibido web:f2eb3720-6173-420a-8256-bd257ae2da32|x 
 - 2026-12-08T09:20 recibido web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12|x la misma noticia ya sale en X (Notas web, enviado)
 - 2026-12-08T09:20 recibido web:589d13f5-5995-4fe9-ab48-beed09ce7376|x 
 - 2026-12-08T09:20 recibido web:31d0859a-ccd1-4159-841c-9c76cdf9347e|x 
@@ -58,3 +56,5 @@ Actualizado: 08/12/2026 08:20 (hora AR) · ACTIVO
 - 2026-12-08T10:40 programado web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x 
 - 2026-12-08T11:00 programado web:d5012b9b-5925-490b-847f-67db73646be7|x 
 - 2026-12-08T11:20 programado web:8359030b-e332-4b77-ad36-62370dbcff72|x 
+- 2026-12-08T11:40 enviado web:31d0859a-ccd1-4159-841c-9c76cdf9347e|x 
+- 2026-12-08T11:40 enviado web:589d13f5-5995-4fe9-ab48-beed09ce7376|x 
