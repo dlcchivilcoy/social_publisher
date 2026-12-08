@@ -2092,6 +2092,32 @@
    "volanta": "Principio de incendio en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/L-VJJep9kRg"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Un hombre terminó lesionado tras una gresca en el barrio Obrero y otra persona fue trasladada al hospital luego de caer de su moto en el acceso Hipólito Yrigoyen.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-08T02:46:34.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-un-herido-en-una-pelea-callejera-y-una-motociclista-39838e",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 5,
+   "radio_ok": true,
+   "texto_tiktok": "Una pelea callejera entre dos hombres dejó a uno de ellos lesionado durante la madrugada en el barrio Obrero de Chacabuco.\n\nEl herido llamó a la policía tras la gresca, mientras que el otro involucrado escapó antes de la llegada del patrullero.\n\nEn un hecho aparte, una mujer que circulaba en moto debió ser trasladada en ambulancia al hospital tras sufrir una caída en el acceso Hipólito Yrigoyen.\n\nLas autoridades investigan ambos sucesos ocurridos en distintos puntos de la ciudad.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Una pelea callejera dejó un herido y una motociclista hospitalizada en Chacabuco",
+   "urgente": false,
+   "video_bytes": 112725,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-08_0133_08_chacabuco_una-pelea-callejera-dej-un-her.mp4",
+   "volanta": "Madrugada violenta en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/3vLEdf_7dRk"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html": {
    "categoria": "otro_policial",
    "descripcion": "Dos personas mayores de edad de sexo masculino fueron demoradas esta tarde en inmediaciones del barrio Ubaldo Martínez tras un operativo policial que constató pedidos de captura vigentes.",
@@ -9654,14 +9680,14 @@
    "viral": false
   },
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/07/27365-fuerte-choque-entre-una-moto-y-una-camioneta-en-catamarca-y-lavalle|x": {
-   "actualizado": "2026-12-08T02:40:13.000Z",
+   "actualizado": "2026-12-08T09:00:22.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/07/27365-fuerte-choque-entre-una-moto-y-una-camioneta-en-catamarca-y-lavalle|x",
    "creado": "2026-12-08T02:40:13.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-08T02:32:17.000Z",
    "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/07/27365-fuerte-choque-entre-una-moto-y-una-camioneta-en-catamarca-y-lavalle",
    "intentos": 0,
@@ -9909,6 +9935,33 @@
    "vence": "2026-12-07T04:18:16.000Z",
    "video_bytes": 84556,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_04_chacabuco_principio-de-incendio-en-una-v.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html|x": {
+   "actualizado": "2026-12-08T09:00:22.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html|x",
+   "creado": "2026-12-08T09:00:21.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-08T02:46:34.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-un-herido-en-una-pelea-callejera-y-una-motociclista-39838e",
+   "noticia": "nota:chacabuco-un-herido-en-una-pelea-callejera-y-una-motociclista-39838e",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 5,
+   "texto": "Una pelea callejera dejó un herido y una motociclista hospitalizada en Chacabuco\n\nUn hombre terminó lesionado tras una gresca en el barrio Obrero y otra persona fue trasladada al hospital luego de caer de su moto en el acceso Hipólito Yrigoyen.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-un-herido-en-una-pelea-callejera-y-una-motociclista-39838e",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Una pelea callejera dejó un herido y una motociclista hospitalizada en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-08T04:46:34.000Z",
+   "video_bytes": 112725,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-08_0133_08_chacabuco_una-pelea-callejera-dej-un-her.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html|x": {
@@ -10289,14 +10342,14 @@
    "viral": false
   },
   "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales|x": {
-   "actualizado": "2026-12-08T02:20:15.000Z",
+   "actualizado": "2026-12-08T09:00:22.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales|x",
    "creado": "2026-12-08T02:20:15.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-08T02:16:34.000Z",
    "id": "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales",
    "intentos": 0,
@@ -14555,32 +14608,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b0db50771b2629fee31fffa",
-   "clave": "entrevistas:job00364|x",
-   "cuando": "2026-11-30T17:40:23.000Z",
-   "dueAt": "2026-11-30T17:42:22.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00364|x",
-   "cuando": "2026-11-30T18:00:26.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2127458288010666174"
-  },
-  {
-   "clave": "entrevistas:job00365",
-   "cuando": "2026-11-30T18:20:16.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00365|x",
-   "cuando": "2026-11-30T18:20:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00365|tiktok",
    "cuando": "2026-11-30T18:20:26.000Z",
    "estado": "pendiente",
@@ -18718,6 +18745,32 @@
    "cuando": "2026-12-08T02:40:17.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2130126038910800370"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html|x",
+   "cuando": "2026-12-08T09:00:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/07/27365-fuerte-choque-entre-una-moto-y-una-camioneta-en-catamarca-y-lavalle|x",
+   "cuando": "2026-12-08T09:00:22.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales|x",
+   "cuando": "2026-12-08T09:00:22.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html|x",
+   "cuando": "2026-12-08T09:00:22.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
   }
  ],
  "tandas": {
@@ -19029,6 +19082,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html": "2026-12-08T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": "2026-12-02T09:00:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": "2026-12-07T02:20:14.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html": "2026-12-08T09:00:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html": "2026-12-07T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-violencia-de-genero.html": "2026-12-07T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": "2026-12-03T02:40:19.000Z",
