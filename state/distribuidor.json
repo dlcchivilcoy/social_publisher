@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-08T13:00:23.000Z"
+   "visto": "2026-12-08T14:20:16.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 16
+    "sent": 17
    },
    "pausado": false,
-   "visto": "2026-12-08T13:00:23.000Z"
+   "visto": "2026-12-08T14:20:16.000Z"
   }
  },
  "contenidos": {
@@ -4241,6 +4241,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/vedia-politica-la-juventud-radical-realizo-una-jornada-con-debate",
    "volanta": "Vedia · Política"
+  },
+  "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Realizan la procesión por el Día de la Inmaculada Concepción CHIVILCOY.– Procesión por el Día de la Inmaculada Concepción de la Virgen María.",
+   "generado": "2026-12-08T14:19:40.321Z",
+   "id": "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_d025ac6529e24d18b465c352d4401ab1~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-realizan-la-procesion-por-el-dia-de-la",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Realizan la procesión por el Día de la Inmaculada Concepción",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-sociedad-chivilcoy-realizan-la-procesion-por-el-dia-de-la",
+   "volanta": "Chivilcoy · Sociedad"
   },
   "web:a4823f3c-46dd-4a8c-9a71-501999b7f1fe": {
    "categoria": "",
@@ -12697,18 +12716,19 @@
    "viral": false
   },
   "web:76d78df8-82db-4fc0-a620-c4cf336c4400|x": {
-   "actualizado": "2026-12-08T14:00:46.000Z",
+   "actualizado": "2026-12-08T14:20:16.000Z",
    "buffer_id": "6b180daa022e03f3ab79cf69",
    "clave": "web:76d78df8-82db-4fc0-a620-c4cf336c4400|x",
    "creado": "2026-12-08T14:00:34.000Z",
    "dueAt": "2026-12-08T14:03:15.000Z",
+   "enviado": "2026-12-08T14:06:59.237Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T13:51:07.696Z",
    "id": "web:76d78df8-82db-4fc0-a620-c4cf336c4400",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130303125785293212",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
    "noticia": "nota:chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
    "origen": "web",
@@ -13492,6 +13512,33 @@
    "titulo": "La Juventud Radical realizó una jornada con debate sobre bullying",
    "urgente": false,
    "vence": "2026-11-29T21:46:16.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae|x": {
+   "actualizado": "2026-12-08T14:20:16.000Z",
+   "buffer_id": "",
+   "clave": "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae|x",
+   "creado": "2026-12-08T14:20:16.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-08T14:19:40.321Z",
+   "id": "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-realizan-la-procesion-por-el-dia-de-la",
+   "noticia": "nota:chivilcoy-sociedad-chivilcoy-realizan-la-procesion-por-el-dia-de-la",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Realizan la procesión por el Día de la Inmaculada Concepción\n\nCHIVILCOY.– Procesión por el Día de la Inmaculada Concepción de la Virgen María.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-realizan-la-procesion-por-el-dia-de-la",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Realizan la procesión por el Día de la Inmaculada Concepción",
+   "urgente": false,
+   "vence": "2026-12-08T18:19:40.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -15037,30 +15084,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:a8efed3e-26d8-41cf-b61d-b8d1e1523f81|x",
-   "cuando": "2026-12-01T09:09:28.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:c94c219a-302d-43fc-9a48-5e822e4abc0a|x",
-   "cuando": "2026-12-01T09:09:31.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:4c928ce6-99d8-4045-8cd8-51c24e84d0fe|x",
-   "cuando": "2026-12-01T09:09:34.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:50a068ec-ce2e-41c7-8252-887d0753db9e|x",
    "cuando": "2026-12-01T09:09:40.000Z",
@@ -19208,6 +19231,26 @@
    "cuando": "2026-12-08T14:01:15.000Z",
    "dueAt": "2026-12-08T14:03:15.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae|x",
+   "cuando": "2026-12-08T14:20:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae|x",
+   "cuando": "2026-12-08T14:20:16.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:76d78df8-82db-4fc0-a620-c4cf336c4400|x",
+   "cuando": "2026-12-08T14:20:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130303125785293212"
   }
  ],
  "tandas": {
@@ -19245,7 +19288,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-08",
- "ultima_sync": "2026-12-08T13:00:23.000Z",
+ "ultima_sync": "2026-12-08T14:20:16.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -19886,6 +19929,7 @@
   "web:9ffa156e-f7e0-46db-b1d7-f1547bc03cf8": "2026-11-08T23:00:17.000Z",
   "web:a1327fb9-b591-4f76-841c-f71a579fcd51": "2026-11-12T10:02:44.000Z",
   "web:a13517b3-e29e-4a98-b0bc-d2fa2f109778": "2026-11-15T14:40:13.000Z",
+  "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae": "2026-12-08T14:20:16.000Z",
   "web:a3d42149-dee5-45b1-afa6-b20f9760d616": "2026-11-26T22:40:15.000Z",
   "web:a422d85e-f533-4299-ac23-3caa379ec2ad": "2026-11-26T09:06:23.000Z",
   "web:a47c8a2a-b376-4038-9b42-02e8ecd93f81": "2026-11-26T02:40:14.000Z",

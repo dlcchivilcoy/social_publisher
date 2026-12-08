@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 08/12/2026 11:01 (hora AR) · ACTIVO
+Actualizado: 08/12/2026 11:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-08)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 08/12/2026 11:01 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 11 | 1 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 17 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -34,9 +34,6 @@ Actualizado: 08/12/2026 11:01 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-08T09:21 programado web:b3e5a36c-affa-475d-aa49-87dbc303c50d|x 
-- 2026-12-08T09:21 programado web:511e9c0b-07ca-4333-a4ca-99c6b8d75551|x 
-- 2026-12-08T09:21 programado web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a|x 
 - 2026-12-08T09:40 programado web:31d0859a-ccd1-4159-841c-9c76cdf9347e|x 
 - 2026-12-08T09:40 programado web:b7ae6cba-8251-4584-abbb-48395f7752f4|x 
 - 2026-12-08T10:00 depurado web:b7ae6cba-8251-4584-abbb-48395f7752f4|x no está en el carrusel del diario de hoy (sacado de Buffer)
@@ -59,3 +56,6 @@ Actualizado: 08/12/2026 11:01 (hora AR) · ACTIVO
 - 2026-12-08T14:00 recibido bot:video_claudia_mxeqraiit8gj_01.mp4|tiktok 
 - 2026-12-08T14:00 recibido web:76d78df8-82db-4fc0-a620-c4cf336c4400|x 
 - 2026-12-08T14:01 programado web:76d78df8-82db-4fc0-a620-c4cf336c4400|x 
+- 2026-12-08T14:20 recibido web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae|x 
+- 2026-12-08T14:20 depurado web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-08T14:20 enviado web:76d78df8-82db-4fc0-a620-c4cf336c4400|x 
