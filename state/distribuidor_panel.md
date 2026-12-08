@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 08/12/2026 14:40 (hora AR) · ACTIVO
+Actualizado: 08/12/2026 15:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-08)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 08/12/2026 14:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (4 esperando)
+- TikTok · Recortes de entrevistas · Samanta Gallo y el desafío de nadar de noche en aguas abiertas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Jimena Villar: el oscuro origen del cuento de La Cenicienta — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Realizan la procesión por el Día de la Inmaculada Concepción — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Procesión y misa por la Inmaculada Concepción en la Parroquia del Carmen — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -36,10 +37,6 @@ Actualizado: 08/12/2026 14:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-08T10:40 programado web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x 
-- 2026-12-08T11:00 programado web:d5012b9b-5925-490b-847f-67db73646be7|x 
-- 2026-12-08T11:20 programado web:8359030b-e332-4b77-ad36-62370dbcff72|x 
-- 2026-12-08T11:40 enviado web:31d0859a-ccd1-4159-841c-9c76cdf9347e|x 
 - 2026-12-08T11:40 enviado web:589d13f5-5995-4fe9-ab48-beed09ce7376|x 
 - 2026-12-08T13:00 enviado web:8359030b-e332-4b77-ad36-62370dbcff72|x 
 - 2026-12-08T13:00 enviado web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x 
@@ -61,3 +58,7 @@ Actualizado: 08/12/2026 14:40 (hora AR) · ACTIVO
 - 2026-12-08T17:00 recibido entrevistas:job00391|tiktok 
 - 2026-12-08T17:00 programado entrevistas:job00391|x 
 - 2026-12-08T17:20 enviado entrevistas:job00391|x 
+- 2026-12-08T18:00 entrevista_aprobada entrevistas:job00392 
+- 2026-12-08T18:00 recibido entrevistas:job00392|x 
+- 2026-12-08T18:00 recibido entrevistas:job00392|tiktok 
+- 2026-12-08T18:00 programado entrevistas:job00392|x 
