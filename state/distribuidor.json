@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 25,
-    "scheduled": 3,
-    "sent": 4
+    "scheduled": 0,
+    "sent": 7
    },
    "pausado": false,
-   "visto": "2026-12-08T22:20:25.000Z"
+   "visto": "2026-12-08T23:40:15.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 19
    },
    "pausado": false,
-   "visto": "2026-12-08T22:20:25.000Z"
+   "visto": "2026-12-08T23:40:15.000Z"
   }
  },
  "contenidos": {
@@ -9246,19 +9246,20 @@
    "viral": false
   },
   "entrevistas:job00391|tiktok": {
-   "actualizado": "2026-12-08T21:00:20.000Z",
+   "actualizado": "2026-12-08T23:40:15.000Z",
    "buffer_id": "6b186ff7dd3a6b538fc3a818",
    "categoria": "",
    "clave": "entrevistas:job00391|tiktok",
    "creado": "2026-12-08T17:00:22.000Z",
    "dueAt": "2026-12-08T23:03:34.000Z",
+   "enviado": "2026-12-08T23:06:01.902Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T17:00:22.000Z",
    "id": "entrevistas:job00391",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7717072939815865601",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9303,19 +9304,20 @@
    "viral": false
   },
   "entrevistas:job00392|tiktok": {
-   "actualizado": "2026-12-08T21:00:20.000Z",
+   "actualizado": "2026-12-08T23:40:15.000Z",
    "buffer_id": "6b186ff6f9df6c0f0aa455ed",
    "categoria": "",
    "clave": "entrevistas:job00392|tiktok",
    "creado": "2026-12-08T18:00:22.000Z",
    "dueAt": "2026-12-08T22:43:16.000Z",
+   "enviado": "2026-12-08T22:45:13.416Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T18:00:22.000Z",
    "id": "entrevistas:job00392",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7717067380534430982",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9360,19 +9362,20 @@
    "viral": false
   },
   "entrevistas:job00393|tiktok": {
-   "actualizado": "2026-12-08T21:00:20.000Z",
+   "actualizado": "2026-12-08T23:40:15.000Z",
    "buffer_id": "6b186ff5e675fd7b1e5704d9",
    "categoria": "",
    "clave": "entrevistas:job00393|tiktok",
    "creado": "2026-12-08T18:40:17.000Z",
    "dueAt": "2026-12-08T22:23:22.000Z",
+   "enviado": "2026-12-08T22:25:13.611Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T18:40:17.000Z",
    "id": "entrevistas:job00393",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7717062400687607048",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -15605,27 +15608,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00370",
-   "cuando": "2026-12-01T19:20:16.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00370|x",
-   "cuando": "2026-12-01T19:20:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00370|tiktok",
-   "cuando": "2026-12-01T19:20:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "buffer_id": "6b0f1dfd9167db00b23afc8b",
    "clave": "entrevistas:job00370|x",
    "cuando": "2026-12-01T19:20:29.000Z",
@@ -19769,6 +19751,24 @@
    "cuando": "2026-12-08T22:20:25.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7717052074097216786"
+  },
+  {
+   "clave": "entrevistas:job00391|tiktok",
+   "cuando": "2026-12-08T23:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7717072939815865601"
+  },
+  {
+   "clave": "entrevistas:job00392|tiktok",
+   "cuando": "2026-12-08T23:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7717067380534430982"
+  },
+  {
+   "clave": "entrevistas:job00393|tiktok",
+   "cuando": "2026-12-08T23:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7717062400687607048"
   }
  ],
  "tandas": {
@@ -19806,7 +19806,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-08",
- "ultima_sync": "2026-12-08T22:20:25.000Z",
+ "ultima_sync": "2026-12-08T23:40:15.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20062,7 +20062,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/dos-salidas-de-bomberos-por-emergencias.html": "2026-11-28T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/emergencia-y-choque-en-chacabuco.html": "2026-11-22T09:00:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/hallazgo-en-un-descampado-de-chacabuco.html": "2026-11-22T02:20:21.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/11/incendio-de-un-vehiculo-en-la-autopista.html": "2026-11-08T23:40:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/incidente-con-demorados-entre-chacabuco.html": "2026-11-19T02:20:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/ladrones-en-fuga-en-la-noche-de.html": "2026-11-13T00:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/le-robaron-temprano-en-chacabuco.html": "2026-11-21T09:00:22.000Z",

@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 08/12/2026 20:20 (hora AR) · ACTIVO
+Actualizado: 08/12/2026 20:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-08)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 2 | 3 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -14,7 +14,7 @@ Actualizado: 08/12/2026 20:20 (hora AR) · ACTIVO
 
 ## Canales
 - X: conectado · Buffer: 19 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 4 enviadas + 3 programadas de 25 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 7 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 27 con métricas · mediana vistas/impresiones 39 · likes 0
@@ -33,9 +33,6 @@ Actualizado: 08/12/2026 20:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-08T18:40 recibido entrevistas:job00393|tiktok 
-- 2026-12-08T18:40 enviado entrevistas:job00392|x 
-- 2026-12-08T18:40 programado entrevistas:job00393|x 
 - 2026-12-08T19:20 entrevista_aprobada entrevistas:job00394 
 - 2026-12-08T19:20 recibido entrevistas:job00394|x 
 - 2026-12-08T19:20 recibido entrevistas:job00394|tiktok 
@@ -58,3 +55,6 @@ Actualizado: 08/12/2026 20:20 (hora AR) · ACTIVO
 - 2026-12-08T22:20 enviado bot:video_claudia_mxeqraiit8gj_01.mp4|tiktok 
 - 2026-12-08T22:20 enviado entrevistas:job00394|tiktok 
 - 2026-12-08T22:20 enviado entrevistas:job00395|tiktok 
+- 2026-12-08T23:40 enviado entrevistas:job00391|tiktok 
+- 2026-12-08T23:40 enviado entrevistas:job00392|tiktok 
+- 2026-12-08T23:40 enviado entrevistas:job00393|tiktok 
