@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 07/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 07/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-07)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,12 +8,12 @@ Actualizado: 07/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 1 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 2 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 3 | 0 |
+| Reels policiales | X | 6 | 1 | 0 | 2 | 0 | 3 | 0 |
 | Notas web | X | 15 | 11 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 17 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 5 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,15 +27,14 @@ Actualizado: 07/12/2026 23:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
 - X · Reels policiales · Junín: varios detenidos y secuestros tras una serie de operativos policiales — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Reels policiales · Motociclista hospitalizado tras violento choque contra una camioneta en Bragado — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-07T17:40 programado entrevistas:job00388|x 
-- 2026-12-07T18:00 enviado entrevistas:job00388|x 
 - 2026-12-07T18:20 entrevista_aprobada entrevistas:job00389 
 - 2026-12-07T18:20 recibido entrevistas:job00389|x 
 - 2026-12-07T18:20 recibido entrevistas:job00389|tiktok 
@@ -59,3 +58,5 @@ Actualizado: 07/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-08T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/alerta-po 
 - 2026-12-08T02:20 recibido policiales:https://www.junindigital.com/policiales/2026-12-7 
 - 2026-12-08T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/alerta-po 
+- 2026-12-08T02:40 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/07/ 
+- 2026-12-08T02:40 enviado policiales:https://www.chacabuquero.com.ar/2026/12/alerta-po 
