@@ -14275,14 +14275,14 @@
    "viral": false
   },
   "web:d5012b9b-5925-490b-847f-67db73646be7|x": {
-   "actualizado": "2026-12-08T09:20:17.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-08T11:00:23.000Z",
+   "buffer_id": "6b17e34e8d4c04cb21eec11e",
    "clave": "web:d5012b9b-5925-490b-847f-67db73646be7|x",
    "creado": "2026-12-08T09:20:17.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-08T12:24:22.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-08T09:05:14.586Z",
    "id": "web:d5012b9b-5925-490b-847f-67db73646be7",
    "ig_hora": "2026-12-08T12:24:07.000Z",
@@ -14910,13 +14910,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b0e2eea96b3c445a8b189d0",
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h|x",
-   "cuando": "2026-12-01T02:20:26.000Z",
-   "dueAt": "2026-12-01T02:23:39.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-con-operativos-policiales-en-lobos-secuestraron-10-motos-dos-policias-resultaron-heridos-y-hubo-dos-aprehendidos/|x",
    "cuando": "2026-12-01T02:40:29.000Z",
@@ -19082,6 +19075,13 @@
    "clave": "web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x",
    "cuando": "2026-12-08T10:40:17.000Z",
    "dueAt": "2026-12-08T12:09:36.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b17e34e8d4c04cb21eec11e",
+   "clave": "web:d5012b9b-5925-490b-847f-67db73646be7|x",
+   "cuando": "2026-12-08T11:00:35.000Z",
+   "dueAt": "2026-12-08T12:24:22.000Z",
    "evento": "programado"
   }
  ],
