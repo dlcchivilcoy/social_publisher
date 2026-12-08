@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 08/12/2026 13:40 (hora AR) · ACTIVO
+Actualizado: 08/12/2026 14:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-08)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 08/12/2026 13:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
+- TikTok · Recortes de entrevistas · Jimena Villar: el oscuro origen del cuento de La Cenicienta — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Realizan la procesión por el Día de la Inmaculada Concepción — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Procesión y misa por la Inmaculada Concepción en la Parroquia del Carmen — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -35,10 +36,6 @@ Actualizado: 08/12/2026 13:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-08T10:40 enviado web:511e9c0b-07ca-4333-a4ca-99c6b8d75551|x 
-- 2026-12-08T10:40 enviado web:93b1d182-73cf-487a-a073-090281118317|x 
-- 2026-12-08T10:40 enviado web:b3e5a36c-affa-475d-aa49-87dbc303c50d|x 
-- 2026-12-08T10:40 enviado web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a|x 
 - 2026-12-08T10:40 programado web:f2eb3720-6173-420a-8256-bd257ae2da32|x 
 - 2026-12-08T10:40 programado web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x 
 - 2026-12-08T11:00 programado web:d5012b9b-5925-490b-847f-67db73646be7|x 
@@ -60,3 +57,7 @@ Actualizado: 08/12/2026 13:40 (hora AR) · ACTIVO
 - 2026-12-08T14:40 recibido bot:video_claudia_mxerpyppuiny_01.mp4|tiktok 
 - 2026-12-08T14:40 programado bot:video_claudia_mxerpyppuiny_01.mp4|x 
 - 2026-12-08T15:20 enviado bot:video_claudia_mxerpyppuiny_01.mp4|x 
+- 2026-12-08T17:00 entrevista_aprobada entrevistas:job00391 
+- 2026-12-08T17:00 recibido entrevistas:job00391|x 
+- 2026-12-08T17:00 recibido entrevistas:job00391|tiktok 
+- 2026-12-08T17:00 programado entrevistas:job00391|x 
