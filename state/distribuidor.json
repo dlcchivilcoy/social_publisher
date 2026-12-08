@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-08T09:21:00.000Z"
+   "visto": "2026-12-08T10:40:15.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 1,
-    "sent": 16
+    "sent": 15
    },
    "pausado": false,
-   "visto": "2026-12-08T09:21:00.000Z"
+   "visto": "2026-12-08T10:40:15.000Z"
   }
  },
  "contenidos": {
@@ -11753,19 +11753,20 @@
    "viral": false
   },
   "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551|x": {
-   "actualizado": "2026-12-08T09:21:01.000Z",
+   "actualizado": "2026-12-08T10:40:15.000Z",
    "buffer_id": "6b17cbfe6e225e329e10639a",
    "clave": "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551|x",
    "creado": "2026-12-08T09:20:17.000Z",
    "dueAt": "2026-12-08T10:09:12.000Z",
+   "enviado": "2026-12-08T10:09:16.047Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T09:04:28.535Z",
    "id": "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551",
    "ig_hora": "2026-12-08T10:09:07.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130243301584392268",
    "nota_url": "https://www.diariolacampaña.com.ar/n/fiesta-patronal-y-procesion-la-capilla-virgen-de-lujan-prepara-las",
    "noticia": "nota:fiesta-patronal-y-procesion-la-capilla-virgen-de-lujan-prepara-las",
    "origen": "web",
@@ -13183,19 +13184,20 @@
    "viral": false
   },
   "web:93b1d182-73cf-487a-a073-090281118317|x": {
-   "actualizado": "2026-12-08T09:04:28.000Z",
+   "actualizado": "2026-12-08T10:40:15.000Z",
    "buffer_id": "6b17c81d0d89778d6202d96c",
    "clave": "web:93b1d182-73cf-487a-a073-090281118317|x",
    "creado": "2026-12-08T09:04:18.000Z",
    "dueAt": "2026-12-08T09:24:32.000Z",
+   "enviado": "2026-12-08T09:24:46.143Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T09:04:14.557Z",
    "id": "web:93b1d182-73cf-487a-a073-090281118317",
    "ig_hora": "2026-12-08T09:24:07.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130232103107182872",
    "nota_url": "https://www.diariolacampaña.com.ar/n/fortalecer-la-emergencia-bomberos-recibieron-un-equipo-desfibrilador",
    "noticia": "nota:fortalecer-la-emergencia-bomberos-recibieron-un-equipo-desfibrilador",
    "origen": "web",
@@ -13742,14 +13744,14 @@
    "viral": false
   },
   "web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x": {
-   "actualizado": "2026-12-08T09:20:17.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-08T10:40:15.000Z",
+   "buffer_id": "6b17de90f8ddceb224c24558",
    "clave": "web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x",
    "creado": "2026-12-08T09:20:17.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-08T12:09:36.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-08T09:05:09.793Z",
    "id": "web:b2f0fefd-42b4-4258-814d-1251544b3cb5",
    "ig_hora": "2026-12-08T12:09:07.000Z",
@@ -13809,19 +13811,20 @@
    "viral": false
   },
   "web:b3e5a36c-affa-475d-aa49-87dbc303c50d|x": {
-   "actualizado": "2026-12-08T09:21:01.000Z",
+   "actualizado": "2026-12-08T10:40:15.000Z",
    "buffer_id": "6b17cbfd413a550e6a1e7f09",
    "clave": "web:b3e5a36c-affa-475d-aa49-87dbc303c50d|x",
    "creado": "2026-12-08T09:20:17.000Z",
    "dueAt": "2026-12-08T09:39:01.000Z",
+   "enviado": "2026-12-08T09:39:15.998Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T09:04:20.132Z",
    "id": "web:b3e5a36c-affa-475d-aa49-87dbc303c50d",
    "ig_hora": "2026-12-08T09:39:07.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130235751656817001",
    "nota_url": "https://www.diariolacampaña.com.ar/n/reclamos-y-debate-parlamentario-chivilcoy-eduardo-falcone-la",
    "noticia": "nota:reclamos-y-debate-parlamentario-chivilcoy-eduardo-falcone-la",
    "origen": "web",
@@ -14486,19 +14489,20 @@
    "viral": false
   },
   "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a|x": {
-   "actualizado": "2026-12-08T09:21:01.000Z",
+   "actualizado": "2026-12-08T10:40:15.000Z",
    "buffer_id": "6b17cbfecdd08555a8e44b86",
    "clave": "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a|x",
    "creado": "2026-12-08T09:20:17.000Z",
    "dueAt": "2026-12-08T10:39:29.000Z",
+   "enviado": "2026-12-08T10:39:31.117Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T09:04:39.319Z",
    "id": "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a",
    "ig_hora": "2026-12-08T10:39:07.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130250914162201009",
    "nota_url": "https://www.diariolacampaña.com.ar/n/certificaciones-y-nuevo-ciclo-lectivo-el-cfp-n-401-de-chivilcoy",
    "noticia": "nota:certificaciones-y-nuevo-ciclo-lectivo-el-cfp-n-401-de-chivilcoy",
    "origen": "web",
@@ -14747,14 +14751,14 @@
    "viral": false
   },
   "web:f2eb3720-6173-420a-8256-bd257ae2da32|x": {
-   "actualizado": "2026-12-08T09:20:17.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-08T10:40:15.000Z",
+   "buffer_id": "6b17de902ad9763be732dd23",
    "clave": "web:f2eb3720-6173-420a-8256-bd257ae2da32|x",
    "creado": "2026-12-08T09:20:17.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-08T11:54:04.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-08T09:05:05.422Z",
    "id": "web:f2eb3720-6173-420a-8256-bd257ae2da32",
    "ig_hora": "2026-12-08T11:54:07.000Z",
@@ -14906,46 +14910,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok",
-   "cuando": "2026-11-30T23:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7714081036631624978"
-  },
-  {
-   "clave": "entrevistas:job00363|tiktok",
-   "cuando": "2026-11-30T23:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7714093750196112661"
-  },
-  {
-   "clave": "entrevistas:job00364|tiktok",
-   "cuando": "2026-11-30T23:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7714088527104937224"
-  },
-  {
-   "clave": "entrevistas:job00365|tiktok",
-   "cuando": "2026-11-30T23:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7714082038717992198"
-  },
-  {
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h|x",
-   "cuando": "2026-12-01T02:20:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/|x",
-   "cuando": "2026-12-01T02:20:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
   {
    "buffer_id": "6b0e2eea96b3c445a8b189d0",
    "clave": "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h|x",
@@ -19081,6 +19045,44 @@
    "cuando": "2026-12-08T10:00:27.000Z",
    "dueAt": "2026-12-08T11:24:35.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551|x",
+   "cuando": "2026-12-08T10:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130243301584392268"
+  },
+  {
+   "clave": "web:93b1d182-73cf-487a-a073-090281118317|x",
+   "cuando": "2026-12-08T10:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130232103107182872"
+  },
+  {
+   "clave": "web:b3e5a36c-affa-475d-aa49-87dbc303c50d|x",
+   "cuando": "2026-12-08T10:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130235751656817001"
+  },
+  {
+   "clave": "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a|x",
+   "cuando": "2026-12-08T10:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130250914162201009"
+  },
+  {
+   "buffer_id": "6b17de902ad9763be732dd23",
+   "clave": "web:f2eb3720-6173-420a-8256-bd257ae2da32|x",
+   "cuando": "2026-12-08T10:40:17.000Z",
+   "dueAt": "2026-12-08T11:54:04.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b17de90f8ddceb224c24558",
+   "clave": "web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x",
+   "cuando": "2026-12-08T10:40:17.000Z",
+   "dueAt": "2026-12-08T12:09:36.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19118,7 +19120,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-08",
- "ultima_sync": "2026-12-08T09:21:00.000Z",
+ "ultima_sync": "2026-12-08T10:40:15.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",

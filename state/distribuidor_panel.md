@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 08/12/2026 07:20 (hora AR) · ACTIVO
+Actualizado: 08/12/2026 07:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-08)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 08/12/2026 07:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 1 | 6 | 4 | 0 | 0 | 2 |
+| Notas web | X | 15 | 5 | 4 | 2 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 16 enviadas + 1 programadas de 100 por día
+- X: conectado · Buffer: 15 enviadas + 1 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,22 +27,14 @@ Actualizado: 08/12/2026 07:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (2 esperando)
 - X · Notas web · Quilmes cerró el año con triple podio en la Asociación Chivilcoyana de Básquetbo — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Liga Desarrollo: Doble traspié en la gira metropolitana para los pibe — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Pelusa FC gritó campeón en la Copa de Oro del TACH y se metió en la s — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · El guiño del "Lobo" al campeón de la Copa Argentina: el emotivo mensaje de Gimna — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-08T09:00 vencido policiales:https://www.junindigital.com/policiales/2026-12-7 espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- 2026-12-08T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/madrugada no hubo lugar antes de su vencimiento
-- 2026-12-08T09:04 recibido web:93b1d182-73cf-487a-a073-090281118317|x 
-- 2026-12-08T09:04 recibido web:68dff8f4-cf01-4bea-83c1-4f563d1a0095|x 
-- 2026-12-08T09:04 programado web:68dff8f4-cf01-4bea-83c1-4f563d1a0095|x 
-- 2026-12-08T09:04 programado web:93b1d182-73cf-487a-a073-090281118317|x 
 - 2026-12-08T09:20 recibido web:8359030b-e332-4b77-ad36-62370dbcff72|x 
 - 2026-12-08T09:20 recibido web:d5012b9b-5925-490b-847f-67db73646be7|x 
 - 2026-12-08T09:20 recibido web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x 
@@ -62,3 +54,9 @@ Actualizado: 08/12/2026 07:20 (hora AR) · ACTIVO
 - 2026-12-08T09:40 programado web:b7ae6cba-8251-4584-abbb-48395f7752f4|x 
 - 2026-12-08T10:00 depurado web:b7ae6cba-8251-4584-abbb-48395f7752f4|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-08T10:00 programado web:589d13f5-5995-4fe9-ab48-beed09ce7376|x 
+- 2026-12-08T10:40 enviado web:511e9c0b-07ca-4333-a4ca-99c6b8d75551|x 
+- 2026-12-08T10:40 enviado web:93b1d182-73cf-487a-a073-090281118317|x 
+- 2026-12-08T10:40 enviado web:b3e5a36c-affa-475d-aa49-87dbc303c50d|x 
+- 2026-12-08T10:40 enviado web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a|x 
+- 2026-12-08T10:40 programado web:f2eb3720-6173-420a-8256-bd257ae2da32|x 
+- 2026-12-08T10:40 programado web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x 
