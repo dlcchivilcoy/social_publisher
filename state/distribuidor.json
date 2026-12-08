@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 25,
     "scheduled": 0,
-    "sent": 5
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-08T02:40:16.000Z"
+   "visto": "2026-12-08T09:21:00.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
+    "scheduled": 1,
     "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-08T02:40:16.000Z"
+   "visto": "2026-12-08T09:21:00.000Z"
   }
  },
  "contenidos": {
@@ -2948,6 +2948,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/turismo-y-gastronomia-rural-chivilcoy-paula-ares-brindo-los-detalles",
    "volanta": "Turismo y Gastronomía Rural"
   },
+  "web:31d0859a-ccd1-4159-841c-9c76cdf9347e": {
+   "categoria": "",
+   "descripcion": "Actividades parroquiales de diciembre: Adviento, celebraciones y cena de despedida de año En el marco del tiempo de Adviento, la comunidad parroquial dio a conocer el cronograma de celebraciones litúrgicas, actividades comunitarias y propuestas recreativas previstas para el mes de diciembre, con el objetivo de acompañar la preparación hacia la Navidad y recaudar fondos para refacciones en el templo. Durante la entrevista, el padre Federico Lagoa destacó que la liturgia invita a transitar este...",
+   "generado": "2026-12-08T09:04:48.400Z",
+   "id": "web:31d0859a-ccd1-4159-841c-9c76cdf9347e",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_d784f56578eb4cb8ba98a69d14fe1423~mv2.jpeg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/parroquia-del-carmen-actividades-parroquiales-de-diciembre-adviento",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Actividades parroquiales de diciembre: Adviento, celebraciones y cena de despedida de año",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/parroquia-del-carmen-actividades-parroquiales-de-diciembre-adviento",
+   "volanta": "Parroquia del Carmen"
+  },
   "web:40370f15-69bb-4609-9a65-1d78bdc86e28": {
    "categoria": "",
    "descripcion": "Chivilcoy: Limpiaron más de mil metros de canal para prevenir anegamientos Con el objetivo de reforzar la prevención ante los pronósticos de tormentas intensas y fenómenos climáticos adversos como El Niño, el Municipio intensificó las tareas de mantenimiento hídrico en las localidades rurales del partido de Chivilcoy. En Palemón Huergo se concretó una profunda limpieza y despeje en 1.100 metros del canal principal del pueblo, replicando en la zona rural el mismo plan preventivo que se ejecuta...",
@@ -3081,6 +3100,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/atletismo-chivilcoy-marina-romero-se-quedo-con-los-12k-de-cross",
    "volanta": "Atletismo"
   },
+  "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Lautaro Fernández se impuso en los 10K del running solidario en Moquehuá CHIVILCOY.– En una jornada exigente marcada por el calor y un circuito con tramos de piedra, el atleta del grupo Límite Cero celebró la victoria en la competencia benéfica y ya proyecta su participación en la tradicional Maratón de Reyes. Lautaro Fernández se consagró ganador de la prueba de 10 kilómetros disputada en el marco del running solidario realizado en Moquehuá. Tras cruzar la meta, el corredor...",
+   "generado": "2026-12-08T09:05:01.376Z",
+   "id": "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_a57cb8119d9d4dc9ac3178ac71376c6f~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/atletismo-chivilcoy-lautaro-fernandez-se-impuso-en-los-10k-del",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Lautaro Fernández se impuso en los 10K del running solidario en Moquehuá",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/atletismo-chivilcoy-lautaro-fernandez-se-impuso-en-los-10k-del",
+   "volanta": "Atletismo"
+  },
   "web:4b6a8151-8243-4b6e-836e-ef486fc55406": {
    "categoria": "",
    "descripcion": "Pedirán una audiencia con ABSA y el juez por la calidad del agua en Chivilcoy CHIVILCOY.– El concejal de Fuerza Patria informó que la comisión fiscalizadora trabajó junto al abogado patrocinante de los amparistas para exigir obras pendientes y agua segura. Además, advirtió sobre denuncias por fumigaciones y celebró la aprobación de la ordenanza de recategorización municipal. El concejal del bloque Fuerza Patria, Ezequiel Caselles, adelantó que la comisión fiscalizadora solicitará una...",
@@ -3175,6 +3213,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-chivilcoy-racing-gano-en-la-vuelta-y-este-martes-en-el-oscar",
    "volanta": "Básquet"
+  },
+  "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551": {
+   "categoria": "",
+   "descripcion": "La Capilla Virgen de Luján prepara las celebraciones litúrgicas y recreativas para este martes 8 de diciembre Integrantes de la comunidad de la Capilla Virgen de Luján, perteneciente a la Parroquia Cristo Obrero y emplazada en la intersección de calle 86 y Guido, dieron a conocer el nutrido cronograma de actividades litúrgicas, comunitarias y recreativas programadas para el próximo martes 8 de diciembre. La propuesta tiene como propósito primordial convocar tanto a los vecinos del barrio como...",
+   "generado": "2026-12-08T09:04:28.535Z",
+   "id": "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_9fab7d2be6de437e9c166ae132f21bbf~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/fiesta-patronal-y-procesion-la-capilla-virgen-de-lujan-prepara-las",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "La Capilla Virgen de Luján prepara las celebraciones litúrgicas y recreativas para este martes 8 de diciembre",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/fiesta-patronal-y-procesion-la-capilla-virgen-de-lujan-prepara-las",
+   "volanta": "Fiesta Patronal y Procesión"
   },
   "web:5162e6cd-e108-4256-af2d-a246c9d8c866": {
    "categoria": "",
@@ -3365,6 +3422,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-una-motociclista-y-un-ciclista-fueron",
    "volanta": "Chivilcoy · Accidente"
+  },
+  "web:589d13f5-5995-4fe9-ab48-beed09ce7376": {
+   "categoria": "",
+   "descripcion": "Segunda edición del Triatlón Ciudad de Chivilcoy: los organizadores destacaron el crecimiento y el espíritu participativo Con epicentro en las instalaciones del Club Racing, se realizó la presentación oficial de la segunda edición del Triatlón Ciudad de Chivilcoy, que se disputará el próximo domingo 13 de diciembre desde las 8:00 de la mañana. La propuesta vuelve a reunir el trabajo conjunto del Club Racing en natación, el Círculo de Atletas en atletismo y el Club Ciclista Chivilcoy en...",
+   "generado": "2026-12-08T09:04:57.071Z",
+   "id": "web:589d13f5-5995-4fe9-ab48-beed09ce7376",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_4f82d2305fa642f983e06f0ca97d06ac~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Segunda edición del Triatlón Ciudad de Chivilcoy: los organizadores destacaron el crecimiento y el espíritu participativo",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
+   "volanta": "Epicentro en Club Racing"
   },
   "web:5aada20c-d99e-4653-98ee-bb06a636ad80": {
    "categoria": "",
@@ -3821,6 +3897,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/celebracion-chivilcoy-la-localidad-de-san-sebastian-conmemoro-el-117",
    "volanta": "Celebración"
+  },
+  "web:8359030b-e332-4b77-ad36-62370dbcff72": {
+   "categoria": "",
+   "descripcion": "Quilmes cerró el año con triple podio en la Asociación Chivilcoyana de Básquetbol En la mañana del último domingo 29, el Club Quilmes volvió a tener acción oficial en el cierre de la temporada de la Asociación Chivilcoyana de Básquetbol (ABCh). Ante un gran marco de público y con el acompañamiento de las familias en el gimnasio “Rolo” Cardinal, el “Cervecero” recibió a Gimnasia y Esgrima de Chivilcoy en el duelo correspondiente al tercer puesto de la Copa de Oro en la división U11. Desde el...",
+   "generado": "2026-12-08T09:05:18.779Z",
+   "id": "web:8359030b-e332-4b77-ad36-62370dbcff72",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_eb339afaab7745b1bc9ca61759da934f~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/divisiones-formativas-quilmes-cerro-el-ano-con-triple-podio-en-la",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Quilmes cerró el año con triple podio en la Asociación Chivilcoyana de Básquetbol",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/divisiones-formativas-quilmes-cerro-el-ano-con-triple-podio-en-la",
+   "volanta": "Divisiones formativas"
   },
   "web:841d00fd-b214-46ee-a3f1-d72cef071a33": {
    "categoria": "",
@@ -4316,6 +4411,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/salud-publica-chivilcoy-florencia-mesplet-analizo-la-situacion-del",
    "volanta": "Salud Pública"
   },
+  "web:b2f0fefd-42b4-4258-814d-1251544b3cb5": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Pelusa FC gritó campeón en la Copa de Oro del TACH y se metió en la superfinal anual CHIVILCOY.– El conjunto de Pelusa venció 1-0 a Imaco en el estadio \"Chifu\" Fernández de Florencio Varela, se quedó con el Clausura 2026 y alcanzó su segundo título. Unión Rawsense se llevó la Copa de Plata ante Ramón Biaus en una jornada cargada de emoción y homenajes. Pelusa FC se consagró campeón de la Copa de Oro del Torneo Clausura 2026 del TACH tras imponerse por 1-0 frente a Imaco, en una...",
+   "generado": "2026-12-08T09:05:09.793Z",
+   "id": "web:b2f0fefd-42b4-4258-814d-1251544b3cb5",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_7bdf4377334f4d388bd9ddaad34bafa0~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-pelusa-fc-grito-campeon-en-la-copa-de-oro",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Pelusa FC gritó campeón en la Copa de Oro del TACH y se metió en la superfinal anual",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-amateur-chivilcoy-pelusa-fc-grito-campeon-en-la-copa-de-oro",
+   "volanta": "Fútbol Amateur"
+  },
   "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf": {
    "categoria": "",
    "descripcion": "DIA DEL EUSKERA Mañana, 3 de diciembre, celebramos el Día del Euskera, Euskararen Eguna. El euskera es una lengua única en el mundo. No viene del latín ni se parece a ninguna otra. Es la lengua que trajeron nuestros abuelos cuando llegaron a Chivilcoy, y que seguimos cuidando en el Centro Vasco. Si hay algo que lo representa bien, es el txantxangorri, el petirrojo. Ese pajarito chiquito, de pecho rojo, que canta aunque haga frío. El txantxangorri fue elegido como símbolo del euskera porque,...",
@@ -4335,6 +4449,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/pedido-de-publicacion-dia-del-euskera",
    "volanta": "Pedido de Publicación"
   },
+  "web:b3e5a36c-affa-475d-aa49-87dbc303c50d": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Eduardo Falcone: la reactivación de la Ruta 5 y la situación del peaje sobre la misma traza vial El diputado nacional Eduardo Falcone (MID) visitó los estudios de Radio del Centro durante su paso por Chivilcoy y ofreció un extenso panorama sobre el estado de las obras viales en la Ruta Nacional 5, las gestiones legislativas vinculadas al Presupuesto nacional y diversos proyectos clave que forman parte de la agenda parlamentaria. En relación con las obras en la Ruta 5, Falcone...",
+   "generado": "2026-12-08T09:04:20.132Z",
+   "id": "web:b3e5a36c-affa-475d-aa49-87dbc303c50d",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_b24900be21c84124b51ae6a090ccd847~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/reclamos-y-debate-parlamentario-chivilcoy-eduardo-falcone-la",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Eduardo Falcone: la reactivación de la Ruta 5 y la situación del peaje sobre la misma traza vial",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/reclamos-y-debate-parlamentario-chivilcoy-eduardo-falcone-la",
+   "volanta": "Reclamos y debate parlamentario"
+  },
   "web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d": {
    "categoria": "",
    "descripcion": "Chivilcoy: Edgardo Chironi ganó los 5K del Running Solidario CHIVILCOY.– Edgardo Chironi, de Norberto de la Riestra, fue el ganador de los 5K en el Running Solidario por el Hospital de Moquehuá.",
@@ -4353,6 +4486,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/moquehua-deportes-chivilcoy-edgardo-chironi-gano-los-5k-del-running",
    "volanta": "Moquehuá · Deportes"
+  },
+  "web:b7ae6cba-8251-4584-abbb-48395f7752f4": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: “Claramente nos permite ser más eficientes y vamos a tener al final menos costo operativo con mejores prestaciones”, señaló el Dr. José Luis Neme Durante una recorrida por las instalaciones del Hospital Municipal “Dr. Santiago Fornos”, autoridades municipales y sanitarias presentaron el avance de distintas obras de modernización, reorganización administrativa y ampliación de prestaciones, junto con proyectos estratégicos para Chivilcoy y la localidad de Moquehuá. La jornada contó...",
+   "generado": "2026-12-08T09:04:34.616Z",
+   "id": "web:b7ae6cba-8251-4584-abbb-48395f7752f4",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_35f85376226b421ab5e43584f9b2ed61~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/nueva-admision-centralizacion-chivilcoy-claramente-nos-permite-ser",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: “Claramente nos permite ser más eficientes y vamos a tener al final menos costo operativo con mejores prestaciones”, señaló el Dr. José Luis Neme",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/nueva-admision-centralizacion-chivilcoy-claramente-nos-permite-ser",
+   "volanta": "Nueva admisión centralización"
   },
   "web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab": {
    "categoria": "",
@@ -4563,6 +4715,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/un-par-con-perdidas-totales-tres-incendios-en-viviendas-en-menos-de",
    "volanta": "Un par con pérdidas totales"
   },
+  "web:d5012b9b-5925-490b-847f-67db73646be7": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Liga Desarrollo: Doble traspié en la gira metropolitana para los pibes de Racing El equipo chivilcoyano cayó de manera consecutiva ante Ferro Carril Oeste y Platense por la Liga de Desarrollo. Tras un duro golpe en Caballito, la Academia mostró una mejor cara en Vicente López, donde dominó la primera mitad pero no pudo sostener el ritmo en el cierre. La gira por el Área Metropolitana de Buenos Aires dejó un saldo adverso para el plantel de Liga de Desarrollo de Racing de Chivilcoy,...",
+   "generado": "2026-12-08T09:05:14.586Z",
+   "id": "web:d5012b9b-5925-490b-847f-67db73646be7",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_3118a781b2e9469388af2b8ae09a98ec~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-desarrollo-doble-traspie-en-la-gira",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Liga Desarrollo: Doble traspié en la gira metropolitana para los pibes de Racing",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-chivilcoy-liga-desarrollo-doble-traspie-en-la-gira",
+   "volanta": "Básquet"
+  },
   "web:d52114a0-5690-4542-9a19-6af2a869a8e7": {
    "categoria": "",
    "descripcion": "Chivilcoy: Lautaro Fernández ganó los 10K del Running Solidario CHIVILCOY.– Lautaro Fernández fue el ganador de los 10K del Running Solidario a beneficio del Hospital de Moquehuá.",
@@ -4696,6 +4867,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-se-disputo-la-primera-edicion-de-la-copa-ciudad-de",
    "volanta": "Chivilcoy · Deportes"
   },
+  "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a": {
+   "categoria": "",
+   "descripcion": "El CFP Nº 401 de Chivilcoy prepara su acto de cierre anual y abre la preinscripción para 2027 El Centro de Formación Profesional (CFP) Nº 401 de Chivilcoy se prepara para celebrar su tradicional acto de cierre de ciclo lectivo y entrega de certificaciones, en una jornada que reunirá a egresados, familias, docentes y miembros de la comunidad. La ceremonia está prevista para el jueves 17 de diciembre a las 19:00 en la sede de la institución, ubicada en Avenida Sarmiento 282, con el objetivo de...",
+   "generado": "2026-12-08T09:04:39.319Z",
+   "id": "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_34164e87068b4171ac45ac131083615d~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/certificaciones-y-nuevo-ciclo-lectivo-el-cfp-n-401-de-chivilcoy",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "El CFP Nº 401 de Chivilcoy prepara su acto de cierre anual y abre la preinscripción para 2027",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/certificaciones-y-nuevo-ciclo-lectivo-el-cfp-n-401-de-chivilcoy",
+   "volanta": "Certificaciones y nuevo ciclo lectivo"
+  },
   "web:e5050785-ce1d-47e8-992a-27a70bf846fb": {
    "categoria": "",
    "descripcion": "Chivilcoy: Deportivo Colón se consagró campeón del Torneo Clausura de Primera División CHIVILCOY.– Deportivo Colón se consagró campeón del Torneo Clausura de Primera División local. Superó en el partido definitorio a Racing Club por 63 a 58.",
@@ -4828,6 +5018,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/gastronomia-y-comercio-local-q-pizza-festeja-sus-21-anos-con",
    "volanta": "Gastronomía y Comercio Local"
+  },
+  "web:f2eb3720-6173-420a-8256-bd257ae2da32": {
+   "categoria": "",
+   "descripcion": "El guiño del \"Lobo\" al campeón de la Copa Argentina: el emotivo mensaje de Gimnasia de Chivilcoy tras la consagración de Boca Luego de que el equipo de Rodolfo Arruabarrena levantara la Copa Argentina 2026 en Santiago del Estero, la institución chivilcoyana recordó en sus redes sociales el histórico cruce de 32avos de final disputado en febrero en Salta, el punto de partida de la campaña xeneize. Tras la consagración de Boca Juniors en la Copa Argentina 2026 —sellada con una contundente...",
+   "generado": "2026-12-08T09:05:05.422Z",
+   "id": "web:f2eb3720-6173-420a-8256-bd257ae2da32",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_1ae2e92943894020a234a4a6fc15ebaf~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-el-guino-del-lobo-al-campeon-de-la-copa-argentina-el-emotivo",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "El guiño del \"Lobo\" al campeón de la Copa Argentina: el emotivo mensaje de Gimnasia de Chivilcoy tras la consagración de Boca",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-el-guino-del-lobo-al-campeon-de-la-copa-argentina-el-emotivo",
+   "volanta": "Fútbol"
   },
   "web:f2f7bd40-8af6-4abd-8bc6-d1a688d41ac8": {
    "categoria": "",
@@ -11065,6 +11274,35 @@
    "video_url": "",
    "viral": false
   },
+  "web:31d0859a-ccd1-4159-841c-9c76cdf9347e|x": {
+   "actualizado": "2026-12-08T09:20:17.000Z",
+   "buffer_id": "",
+   "clave": "web:31d0859a-ccd1-4159-841c-9c76cdf9347e|x",
+   "creado": "2026-12-08T09:20:17.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-08T09:04:48.400Z",
+   "id": "web:31d0859a-ccd1-4159-841c-9c76cdf9347e",
+   "ig_hora": "2026-12-08T10:54:07.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/parroquia-del-carmen-actividades-parroquiales-de-diciembre-adviento",
+   "noticia": "nota:parroquia-del-carmen-actividades-parroquiales-de-diciembre-adviento",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Actividades parroquiales de diciembre: Adviento, celebraciones y cena de despedida de año\n\nhttps://www.diariolacampaña.com.ar/n/parroquia-del-carmen-actividades-parroquiales-de-diciembre-adviento",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Actividades parroquiales de diciembre: Adviento, celebraciones y cena de despedida de año",
+   "urgente": false,
+   "vence": "2026-12-08T13:04:48.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:40370f15-69bb-4609-9a65-1d78bdc86e28|x": {
    "actualizado": "2026-12-02T17:20:25.000Z",
    "buffer_id": "",
@@ -11299,6 +11537,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12|x": {
+   "actualizado": "2026-12-08T09:20:17.000Z",
+   "buffer_id": "",
+   "clave": "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12|x",
+   "creado": "2026-12-08T09:20:17.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Notas web, enviado)",
+   "estado": "descartado",
+   "generado": "2026-12-08T09:05:01.376Z",
+   "id": "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/atletismo-chivilcoy-lautaro-fernandez-se-impuso-en-los-10k-del",
+   "noticia": "nota:atletismo-chivilcoy-lautaro-fernandez-se-impuso-en-los-10k-del",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Lautaro Fernández se impuso en los 10K del running solidario en Moquehuá",
+   "urgente": false,
+   "vence": "2026-12-08T13:05:01.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:4b6a8151-8243-4b6e-836e-ef486fc55406|x": {
    "actualizado": "2026-12-07T09:20:16.000Z",
    "buffer_id": "6b167685a91e37290dd12d51",
@@ -11485,6 +11748,35 @@
    "titulo": "Chivilcoy: Racing ganó en la vuelta y este martes en el ‘Oscar y Alfredo Barca’, el Clausura tendrá campeón",
    "urgente": false,
    "vence": "2026-12-01T13:02:19.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551|x": {
+   "actualizado": "2026-12-08T09:21:01.000Z",
+   "buffer_id": "6b17cbfe6e225e329e10639a",
+   "clave": "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551|x",
+   "creado": "2026-12-08T09:20:17.000Z",
+   "dueAt": "2026-12-08T10:09:12.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-08T09:04:28.535Z",
+   "id": "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551",
+   "ig_hora": "2026-12-08T10:09:07.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/fiesta-patronal-y-procesion-la-capilla-virgen-de-lujan-prepara-las",
+   "noticia": "nota:fiesta-patronal-y-procesion-la-capilla-virgen-de-lujan-prepara-las",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "La Capilla Virgen de Luján prepara las celebraciones litúrgicas y recreativas para este martes 8 de diciembre\n\nhttps://www.diariolacampaña.com.ar/n/fiesta-patronal-y-procesion-la-capilla-virgen-de-lujan-prepara-las",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "La Capilla Virgen de Luján prepara las celebraciones litúrgicas y recreativas para este martes 8 de diciembre",
+   "urgente": false,
+   "vence": "2026-12-08T13:04:28.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -11773,6 +12065,35 @@
    "titulo": "Chivilcoy: Una motociclista y un ciclista fueron hospitalizados tras un choque",
    "urgente": false,
    "vence": "2026-12-05T14:57:01.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:589d13f5-5995-4fe9-ab48-beed09ce7376|x": {
+   "actualizado": "2026-12-08T09:20:17.000Z",
+   "buffer_id": "",
+   "clave": "web:589d13f5-5995-4fe9-ab48-beed09ce7376|x",
+   "creado": "2026-12-08T09:20:17.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-08T09:04:57.071Z",
+   "id": "web:589d13f5-5995-4fe9-ab48-beed09ce7376",
+   "ig_hora": "2026-12-08T11:24:07.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
+   "noticia": "nota:epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Segunda edición del Triatlón Ciudad de Chivilcoy: los organizadores destacaron el crecimiento y el espíritu participativo\n\nSe presentó el evento en el Club Racing. La prueba reunirá el trabajo conjunto de tres entidades deportivas locales.\n\nhttps://www.diariolacampaña.com.ar/n/epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Segunda edición del Triatlón Ciudad de Chivilcoy: los organizadores destacaron el crecimiento y el espíritu participativo",
+   "urgente": false,
+   "vence": "2026-12-08T13:04:57.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -12075,19 +12396,20 @@
    "viral": false
   },
   "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095|x": {
-   "actualizado": "2026-12-08T09:04:28.000Z",
+   "actualizado": "2026-12-08T09:21:00.000Z",
    "buffer_id": "6b17c81dba8b7883dc95cb71",
    "clave": "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095|x",
    "creado": "2026-12-08T09:04:18.000Z",
    "dueAt": "2026-12-08T09:09:17.000Z",
+   "enviado": "2026-12-08T09:09:30.999Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T09:04:07.644Z",
    "id": "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095",
    "ig_hora": "2026-12-08T09:09:07.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130228264836673860",
    "nota_url": "https://www.diariolacampaña.com.ar/n/preocupacion-en-el-sector-alerta-entre-choferes-de-uber-en-chivilcoy",
    "noticia": "nota:preocupacion-en-el-sector-alerta-entre-choferes-de-uber-en-chivilcoy",
    "origen": "web",
@@ -12519,6 +12841,35 @@
    "titulo": "Chivilcoy: La localidad de San Sebastián conmemoró el 117° aniversario de su fundación",
    "urgente": false,
    "vence": "2026-12-07T13:02:09.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:8359030b-e332-4b77-ad36-62370dbcff72|x": {
+   "actualizado": "2026-12-08T09:20:17.000Z",
+   "buffer_id": "",
+   "clave": "web:8359030b-e332-4b77-ad36-62370dbcff72|x",
+   "creado": "2026-12-08T09:20:17.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-08T09:05:18.779Z",
+   "id": "web:8359030b-e332-4b77-ad36-62370dbcff72",
+   "ig_hora": "2026-12-08T12:39:07.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/divisiones-formativas-quilmes-cerro-el-ano-con-triple-podio-en-la",
+   "noticia": "nota:divisiones-formativas-quilmes-cerro-el-ano-con-triple-podio-en-la",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Quilmes cerró el año con triple podio en la Asociación Chivilcoyana de Básquetbol\n\nEn la mañana del último domingo 29, el Club Quilmes volvió a tener acción oficial en el cierre de la temporada de la Asociación Chivilcoyana de Básquetbol (ABCh).\n\nhttps://www.diariolacampaña.com.ar/n/divisiones-formativas-quilmes-cerro-el-ano-con-triple-podio-en-la",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Quilmes cerró el año con triple podio en la Asociación Chivilcoyana de Básquetbol",
+   "urgente": false,
+   "vence": "2026-12-08T13:39:07.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -13390,6 +13741,35 @@
    "video_url": "",
    "viral": false
   },
+  "web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x": {
+   "actualizado": "2026-12-08T09:20:17.000Z",
+   "buffer_id": "",
+   "clave": "web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x",
+   "creado": "2026-12-08T09:20:17.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-08T09:05:09.793Z",
+   "id": "web:b2f0fefd-42b4-4258-814d-1251544b3cb5",
+   "ig_hora": "2026-12-08T12:09:07.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-pelusa-fc-grito-campeon-en-la-copa-de-oro",
+   "noticia": "nota:futbol-amateur-chivilcoy-pelusa-fc-grito-campeon-en-la-copa-de-oro",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Pelusa FC gritó campeón en la Copa de Oro del TACH y se metió en la superfinal anual\n\nEl conjunto de Pelusa venció 1-0 a Imaco y alcanzó su segundo título. Unión Rawsense se llevó la Copa de Plata ante Ramón Biaus.\n\nhttps://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-pelusa-fc-grito-campeon-en-la-copa-de-oro",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Pelusa FC gritó campeón en la Copa de Oro del TACH y se metió en la superfinal anual",
+   "urgente": false,
+   "vence": "2026-12-08T13:09:07.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x": {
    "actualizado": "2026-12-03T12:00:31.000Z",
    "buffer_id": "6b113db6866f0719aa47e61a",
@@ -13428,6 +13808,35 @@
    "video_url": "",
    "viral": false
   },
+  "web:b3e5a36c-affa-475d-aa49-87dbc303c50d|x": {
+   "actualizado": "2026-12-08T09:21:01.000Z",
+   "buffer_id": "6b17cbfd413a550e6a1e7f09",
+   "clave": "web:b3e5a36c-affa-475d-aa49-87dbc303c50d|x",
+   "creado": "2026-12-08T09:20:17.000Z",
+   "dueAt": "2026-12-08T09:39:01.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-08T09:04:20.132Z",
+   "id": "web:b3e5a36c-affa-475d-aa49-87dbc303c50d",
+   "ig_hora": "2026-12-08T09:39:07.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/reclamos-y-debate-parlamentario-chivilcoy-eduardo-falcone-la",
+   "noticia": "nota:reclamos-y-debate-parlamentario-chivilcoy-eduardo-falcone-la",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Eduardo Falcone: la reactivación de la Ruta 5 y la situación del peaje sobre la misma traza vial\n\nEduardo Falcone habló sobre las obras en la Ruta 5, el Presupuesto y proyectos clave de la agenda legislativa.\n\nhttps://www.diariolacampaña.com.ar/n/reclamos-y-debate-parlamentario-chivilcoy-eduardo-falcone-la",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Eduardo Falcone: la reactivación de la Ruta 5 y la situación del peaje sobre la misma traza vial",
+   "urgente": false,
+   "vence": "2026-12-08T13:04:20.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d|x": {
    "actualizado": "2026-12-05T23:20:14.000Z",
    "buffer_id": "",
@@ -13449,6 +13858,34 @@
    "titulo": "Chivilcoy: Edgardo Chironi ganó los 5K del Running Solidario",
    "urgente": false,
    "vence": "2026-12-06T03:17:30.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:b7ae6cba-8251-4584-abbb-48395f7752f4|x": {
+   "actualizado": "2026-12-08T09:20:17.000Z",
+   "buffer_id": "",
+   "clave": "web:b7ae6cba-8251-4584-abbb-48395f7752f4|x",
+   "creado": "2026-12-08T09:20:17.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-08T09:04:34.616Z",
+   "id": "web:b7ae6cba-8251-4584-abbb-48395f7752f4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/nueva-admision-centralizacion-chivilcoy-claramente-nos-permite-ser",
+   "noticia": "nota:nueva-admision-centralizacion-chivilcoy-claramente-nos-permite-ser",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: “Claramente nos permite ser más eficientes y vamos a tener al final menos costo operativo con mejores prestaciones”, señaló el Dr. José Luis Neme\n\nAutoridades presentaron obras de modernización en el Hospital Municipal.\n\nhttps://www.diariolacampaña.com.ar/n/nueva-admision-centralizacion-chivilcoy-claramente-nos-permite-ser",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: “Claramente nos permite ser más eficientes y vamos a tener al final menos costo operativo con mejores prestaciones”, señaló el Dr. José Luis Neme",
+   "urgente": false,
+   "vence": "2026-12-08T13:04:34.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -13834,6 +14271,35 @@
    "video_url": "",
    "viral": false
   },
+  "web:d5012b9b-5925-490b-847f-67db73646be7|x": {
+   "actualizado": "2026-12-08T09:20:17.000Z",
+   "buffer_id": "",
+   "clave": "web:d5012b9b-5925-490b-847f-67db73646be7|x",
+   "creado": "2026-12-08T09:20:17.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-08T09:05:14.586Z",
+   "id": "web:d5012b9b-5925-490b-847f-67db73646be7",
+   "ig_hora": "2026-12-08T12:24:07.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-desarrollo-doble-traspie-en-la-gira",
+   "noticia": "nota:basquet-chivilcoy-liga-desarrollo-doble-traspie-en-la-gira",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Liga Desarrollo: Doble traspié en la gira metropolitana para los pibes de Racing\n\nEl equipo chivilcoyano cayó de manera consecutiva ante Ferro Carril Oeste y Platense por la Liga de Desarrollo. La gira dejó un saldo adverso para el plantel.\n\nhttps://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-desarrollo-doble-traspie-en-la-gira",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Liga Desarrollo: Doble traspié en la gira metropolitana para los pibes de Racing",
+   "urgente": false,
+   "vence": "2026-12-08T13:24:07.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:d52114a0-5690-4542-9a19-6af2a869a8e7|x": {
    "actualizado": "2026-12-06T00:00:21.000Z",
    "buffer_id": "",
@@ -14015,6 +14481,35 @@
    "titulo": "Se disputó la primera edición de la Copa Ciudad de Chivilcoy a beneficio",
    "urgente": false,
    "vence": "2026-12-06T03:22:36.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a|x": {
+   "actualizado": "2026-12-08T09:21:01.000Z",
+   "buffer_id": "6b17cbfecdd08555a8e44b86",
+   "clave": "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a|x",
+   "creado": "2026-12-08T09:20:17.000Z",
+   "dueAt": "2026-12-08T10:39:29.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-08T09:04:39.319Z",
+   "id": "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a",
+   "ig_hora": "2026-12-08T10:39:07.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/certificaciones-y-nuevo-ciclo-lectivo-el-cfp-n-401-de-chivilcoy",
+   "noticia": "nota:certificaciones-y-nuevo-ciclo-lectivo-el-cfp-n-401-de-chivilcoy",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "El CFP Nº 401 de Chivilcoy prepara su acto de cierre anual y abre la preinscripción para 2027\n\nLa institución entregará certificaciones en su sede el 17 de diciembre a las 19:00 horas. El evento reunirá a egresados, familias y docentes.\n\nhttps://www.diariolacampaña.com.ar/n/certificaciones-y-nuevo-ciclo-lectivo-el-cfp-n-401-de-chivilcoy",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "El CFP Nº 401 de Chivilcoy prepara su acto de cierre anual y abre la preinscripción para 2027",
+   "urgente": false,
+   "vence": "2026-12-08T13:04:39.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -14251,6 +14746,35 @@
    "video_url": "",
    "viral": false
   },
+  "web:f2eb3720-6173-420a-8256-bd257ae2da32|x": {
+   "actualizado": "2026-12-08T09:20:17.000Z",
+   "buffer_id": "",
+   "clave": "web:f2eb3720-6173-420a-8256-bd257ae2da32|x",
+   "creado": "2026-12-08T09:20:17.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-08T09:05:05.422Z",
+   "id": "web:f2eb3720-6173-420a-8256-bd257ae2da32",
+   "ig_hora": "2026-12-08T11:54:07.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-el-guino-del-lobo-al-campeon-de-la-copa-argentina-el-emotivo",
+   "noticia": "nota:futbol-el-guino-del-lobo-al-campeon-de-la-copa-argentina-el-emotivo",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "El guiño del \"Lobo\" al campeón de la Copa Argentina: el emotivo mensaje de Gimnasia de Chivilcoy tras la consagración de Boca\n\nGimnasia recordó en sus redes el cruce de 32avos disputado en Salta. Fue tras la consagración de Boca.\n\nhttps://www.diariolacampaña.com.ar/n/futbol-el-guino-del-lobo-al-campeon-de-la-copa-argentina-el-emotivo",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "El guiño del \"Lobo\" al campeón de la Copa Argentina: el emotivo mensaje de Gimnasia de Chivilcoy tras la consagración de Boca",
+   "urgente": false,
+   "vence": "2026-12-08T13:05:05.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:f2f7bd40-8af6-4abd-8bc6-d1a688d41ac8|x": {
    "actualizado": "2026-12-02T10:00:20.000Z",
    "buffer_id": "6b0fe782de0025f0b926704e",
@@ -14382,110 +14906,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:5fcb6c3f-6141-41de-8dba-5433430e53e8|x",
-   "cuando": "2026-11-30T18:20:31.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "buffer_id": "6b0dbe709cd074c7ff7d1a0d",
-   "clave": "entrevistas:job00365|x",
-   "cuando": "2026-11-30T18:20:32.000Z",
-   "dueAt": "2026-11-30T18:22:43.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x",
-   "cuando": "2026-11-30T18:40:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok",
-   "cuando": "2026-11-30T18:40:17.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:5435be82-97d9-475e-81eb-78651627db55|x",
-   "cuando": "2026-11-30T18:40:17.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b0dc312e95f5aeeb39c3773",
-   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x",
-   "cuando": "2026-11-30T18:40:18.000Z",
-   "dueAt": "2026-11-30T18:42:15.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00366",
-   "cuando": "2026-11-30T19:00:18.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00366|x",
-   "cuando": "2026-11-30T19:00:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00366|tiktok",
-   "cuando": "2026-11-30T19:00:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|x",
-   "cuando": "2026-11-30T19:00:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2127473326037565557"
-  },
-  {
-   "clave": "entrevistas:job00365|x",
-   "cuando": "2026-11-30T19:00:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2127468431775584433"
-  },
-  {
-   "buffer_id": "6b0dc7ca21460d3566529f98",
-   "clave": "entrevistas:job00366|x",
-   "cuando": "2026-11-30T19:00:26.000Z",
-   "dueAt": "2026-11-30T19:02:09.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00366|x",
-   "cuando": "2026-11-30T20:20:17.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2127479421464363049"
-  },
-  {
-   "buffer_id": "6b0de3e6484a0c306af291ee",
-   "clave": "entrevistas:job00366|tiktok",
-   "cuando": "2026-11-30T21:00:34.000Z",
-   "dueAt": "2026-11-30T21:03:44.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b0de3ea55997774a9a29232",
-   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok",
-   "cuando": "2026-11-30T21:00:34.000Z",
-   "dueAt": "2026-11-30T21:23:04.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b0de3ec484a0c306af29b3f",
    "clave": "entrevistas:job00365|tiktok",
@@ -18546,6 +18966,121 @@
    "cuando": "2026-12-08T09:04:29.000Z",
    "dueAt": "2026-12-08T09:24:32.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:8359030b-e332-4b77-ad36-62370dbcff72|x",
+   "cuando": "2026-12-08T09:20:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:d5012b9b-5925-490b-847f-67db73646be7|x",
+   "cuando": "2026-12-08T09:20:27.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x",
+   "cuando": "2026-12-08T09:20:29.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:f2eb3720-6173-420a-8256-bd257ae2da32|x",
+   "cuando": "2026-12-08T09:20:33.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12|x",
+   "cuando": "2026-12-08T09:20:33.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Notas web, enviado)",
+   "origen": "web"
+  },
+  {
+   "clave": "web:589d13f5-5995-4fe9-ab48-beed09ce7376|x",
+   "cuando": "2026-12-08T09:20:36.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:31d0859a-ccd1-4159-841c-9c76cdf9347e|x",
+   "cuando": "2026-12-08T09:20:45.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a|x",
+   "cuando": "2026-12-08T09:20:47.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:b7ae6cba-8251-4584-abbb-48395f7752f4|x",
+   "cuando": "2026-12-08T09:20:49.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551|x",
+   "cuando": "2026-12-08T09:20:58.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:b3e5a36c-affa-475d-aa49-87dbc303c50d|x",
+   "cuando": "2026-12-08T09:21:00.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095|x",
+   "cuando": "2026-12-08T09:21:01.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130228264836673860"
+  },
+  {
+   "buffer_id": "6b17cbfd413a550e6a1e7f09",
+   "clave": "web:b3e5a36c-affa-475d-aa49-87dbc303c50d|x",
+   "cuando": "2026-12-08T09:21:03.000Z",
+   "dueAt": "2026-12-08T09:39:01.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b17cbfe6e225e329e10639a",
+   "clave": "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551|x",
+   "cuando": "2026-12-08T09:21:03.000Z",
+   "dueAt": "2026-12-08T10:09:12.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b17cbfecdd08555a8e44b86",
+   "clave": "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a|x",
+   "cuando": "2026-12-08T09:21:03.000Z",
+   "dueAt": "2026-12-08T10:39:29.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18583,7 +19118,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-08",
- "ultima_sync": "2026-12-08T02:40:16.000Z",
+ "ultima_sync": "2026-12-08T09:21:00.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -19003,6 +19538,7 @@
   "web:3152e3e1-24a5-4688-ae91-1ed413d97c72": "2026-12-03T09:14:26.000Z",
   "web:3173f704-43ae-47b8-9c31-154e6d44e402": "2026-11-13T01:40:14.000Z",
   "web:31c0e74b-478b-4404-9a91-90590ed6b0b4": "2026-11-19T14:00:20.000Z",
+  "web:31d0859a-ccd1-4159-841c-9c76cdf9347e": "2026-12-08T09:20:17.000Z",
   "web:32285d1a-8731-4ac5-bc68-d2258419ed2b": "2026-11-18T10:02:51.000Z",
   "web:3246d50f-9aeb-4fa0-a07c-74aa4db5bef2": "2026-11-14T16:40:14.000Z",
   "web:33a866e0-a7fe-4701-ac8b-885a55855c7e": "2026-11-23T09:03:47.000Z",
@@ -19047,6 +19583,7 @@
   "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7": "2026-12-03T09:14:26.000Z",
   "web:4b0f4902-985a-4fed-8824-779dfe151dbb": "2026-11-13T10:02:41.000Z",
   "web:4b476f07-db25-4822-9855-43803cb938df": "2026-11-11T15:40:16.000Z",
+  "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12": "2026-12-08T09:20:17.000Z",
   "web:4b6a8151-8243-4b6e-836e-ef486fc55406": "2026-12-07T09:03:19.000Z",
   "web:4b894c99-4b3e-4cec-9703-086eaee6d5d4": "2026-11-17T00:40:17.000Z",
   "web:4bec2eeb-a652-4343-a2bb-2b08277fdbe3": "2026-11-12T00:20:13.000Z",
@@ -19061,6 +19598,7 @@
   "web:4fb94b58-2605-4cbb-bc3e-7533aa38482b": "2026-12-02T09:19:27.000Z",
   "web:50a068ec-ce2e-41c7-8252-887d0753db9e": "2026-12-01T09:09:13.000Z",
   "web:50ef56fd-4c47-4dfd-b6a7-6c243fec43e7": "2026-11-22T02:00:23.000Z",
+  "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551": "2026-12-08T09:20:17.000Z",
   "web:51250292-3f3e-4b65-8aa7-227449825ad0": "2026-11-25T23:40:16.000Z",
   "web:512d8f8c-4b67-478b-90a4-9a8f2c6c2110": "2026-11-20T13:40:15.000Z",
   "web:5162e6cd-e108-4256-af2d-a246c9d8c866": "2026-11-29T00:40:13.000Z",
@@ -19083,6 +19621,7 @@
   "web:57ce77f4-620f-458a-bf27-3a9cfba99984": "2026-11-24T09:20:14.000Z",
   "web:58459b5e-c957-4576-9d37-2bf95a3dd6ca": "2026-11-27T23:20:14.000Z",
   "web:589aada5-2294-49ca-8ee9-5c71fc761177": "2026-11-10T10:02:42.000Z",
+  "web:589d13f5-5995-4fe9-ab48-beed09ce7376": "2026-12-08T09:20:17.000Z",
   "web:58e141af-ad69-4845-a7f9-40c71d9349cb": "2026-11-16T10:03:28.000Z",
   "web:5a6c08d8-92f3-47b6-b140-8d1beb340fd1": "2026-11-23T12:00:31.000Z",
   "web:5aada20c-d99e-4653-98ee-bb06a636ad80": "2026-11-29T20:20:15.000Z",
@@ -19164,6 +19703,7 @@
   "web:814123f9-8cc0-4123-a5ec-ff7775c42341": "2026-11-12T10:02:44.000Z",
   "web:8162da88-01db-46d7-87fa-726c1c5296b5": "2026-12-07T09:03:19.000Z",
   "web:82c6f999-2e95-44a6-8a0a-611e9c4d8d0e": "2026-11-20T09:03:47.000Z",
+  "web:8359030b-e332-4b77-ad36-62370dbcff72": "2026-12-08T09:20:17.000Z",
   "web:841d00fd-b214-46ee-a3f1-d72cef071a33": "2026-12-01T09:09:13.000Z",
   "web:868253ea-6fff-430f-9c52-5fc4be2a67dc": "2026-12-02T09:19:27.000Z",
   "web:86d44e99-7320-4ee4-bcfb-52ce147d042c": "2026-11-25T19:20:14.000Z",
@@ -19251,12 +19791,15 @@
   "web:b13a4343-1c5f-4791-894f-bb286876e7d0": "2026-11-16T15:20:14.000Z",
   "web:b2362383-962e-4ad2-84de-0eca6f2eb26f": "2026-11-27T19:40:12.000Z",
   "web:b25195a6-8663-4776-9925-1b3d65850489": "2026-11-19T09:05:46.000Z",
+  "web:b2f0fefd-42b4-4258-814d-1251544b3cb5": "2026-12-08T09:20:17.000Z",
   "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf": "2026-12-03T09:14:26.000Z",
+  "web:b3e5a36c-affa-475d-aa49-87dbc303c50d": "2026-12-08T09:20:17.000Z",
   "web:b4b8df92-6a44-497e-bfda-6b94b8414a97": "2026-11-16T10:03:28.000Z",
   "web:b569c879-d38b-4d24-9658-e00056ee70e7": "2026-11-21T16:40:12.000Z",
   "web:b6c2adf2-4be5-445c-aa35-6be8ff3fb6f6": "2026-11-09T10:02:37.000Z",
   "web:b6eeb454-27ba-4f49-9a61-9cc5824a1ca7": "2026-11-13T10:02:41.000Z",
   "web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d": "2026-12-05T23:20:14.000Z",
+  "web:b7ae6cba-8251-4584-abbb-48395f7752f4": "2026-12-08T09:20:17.000Z",
   "web:b7ed9672-3521-445f-a1f0-54fa7ba3e5dd": "2026-11-25T19:40:15.000Z",
   "web:b7f2a88a-c904-4dbd-acd5-c3ae4b30af0b": "2026-11-19T09:05:46.000Z",
   "web:b8356399-c1a9-4319-bdf3-d449371f55e1": "2026-11-12T10:02:44.000Z",
@@ -19316,6 +19859,7 @@
   "web:d45928cf-7fdb-4476-904f-f002db28e6f3": "2026-11-25T09:03:59.000Z",
   "web:d4aa9117-36ae-4f13-b185-0fc7c06de2ed": "2026-11-16T10:03:28.000Z",
   "web:d4bbca93-5c56-43b0-9c5d-9a6d37b7b315": "2026-11-17T12:20:14.000Z",
+  "web:d5012b9b-5925-490b-847f-67db73646be7": "2026-12-08T09:20:17.000Z",
   "web:d52114a0-5690-4542-9a19-6af2a869a8e7": "2026-12-06T00:00:21.000Z",
   "web:d5cbb379-f3fd-4f6e-a96e-4dc3636d39ed": "2026-11-16T15:40:14.000Z",
   "web:d74994de-502e-4337-9520-6ed2b5a25bae": "2026-11-25T09:03:59.000Z",
@@ -19341,6 +19885,7 @@
   "web:e0188ef8-b817-4a46-87c8-21c64ca78416": "2026-12-05T23:40:24.000Z",
   "web:e09c5f60-c7ea-4314-b2f8-d99f1c806132": "2026-11-13T10:02:41.000Z",
   "web:e0d6be2b-ab30-47c7-9857-ff090fd4e45b": "2026-11-19T09:05:46.000Z",
+  "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a": "2026-12-08T09:20:17.000Z",
   "web:e3c0a836-b40d-420b-b76b-e8a9f383a162": "2026-11-19T09:05:46.000Z",
   "web:e4274fd1-053f-4ac0-8b14-aefcffccd755": "2026-11-23T09:03:47.000Z",
   "web:e5050785-ce1d-47e8-992a-27a70bf846fb": "2026-12-02T12:00:22.000Z",
@@ -19370,6 +19915,7 @@
   "web:f1f5b74d-dab6-4cbf-b460-011968d98b30": "2026-11-24T09:20:14.000Z",
   "web:f226a0a5-934a-41e4-b499-b6370eb728a6": "2026-12-01T09:09:13.000Z",
   "web:f29282a3-153c-48df-bcfd-f74e206f03a3": "2026-11-26T09:06:23.000Z",
+  "web:f2eb3720-6173-420a-8256-bd257ae2da32": "2026-12-08T09:20:17.000Z",
   "web:f2f7bd40-8af6-4abd-8bc6-d1a688d41ac8": "2026-12-02T09:19:27.000Z",
   "web:f37c1e1a-513a-464b-8229-1909fefa7fc9": "2026-11-28T00:40:14.000Z",
   "web:f43c1af9-49ed-4cde-ae35-d9f81087c717": "2026-11-26T09:06:23.000Z",
