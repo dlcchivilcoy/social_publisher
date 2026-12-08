@@ -4958,25 +4958,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/entidades-beneficiadas-banco-credicoop-filial-chivilcoy-entrego-su",
    "volanta": "Entidades beneficiadas"
-  },
-  "web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Acordaron obras gratuitas de gas natural para varios barrios A partir de las gestiones realizadas por la Municipalidad de Chivilcoy ante Camuzzi Gas Pampeana, se concretó el avance de nueve proyectos de extensión de la red de gas natural en distintos sectores de la ciudad. Las obras no tendrán ningún costo para los vecinos alcanzados por esta iniciativa. Esta primera etapa contempla la instalación de aproximadamente 665 metros de nuevas cañerías, que permitirán llegar a 33...",
-   "generado": "2026-11-27T23:57:19.169Z",
-   "id": "web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_43e1ba41608247d0b9bf6dd30e2e7bbb~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-servicios-chivilcoy-acordaron-obras-gratuitas-de-gas",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Acordaron obras gratuitas de gas natural para varios barrios",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-servicios-chivilcoy-acordaron-obras-gratuitas-de-gas",
-   "volanta": "Chivilcoy · Servicios"
   }
  },
  "cuota": {
@@ -14513,33 +14494,6 @@
    "video_bytes": 0,
    "video_url": "",
    "viral": false
-  },
-  "web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d|x": {
-   "actualizado": "2026-11-28T00:00:22.000Z",
-   "buffer_id": "",
-   "clave": "web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d|x",
-   "creado": "2026-11-28T00:00:20.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-27T23:57:19.169Z",
-   "id": "web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-servicios-chivilcoy-acordaron-obras-gratuitas-de-gas",
-   "noticia": "nota:chivilcoy-servicios-chivilcoy-acordaron-obras-gratuitas-de-gas",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Acordaron obras gratuitas de gas natural para varios barrios\n\nLa Municipalidad de Chivilcoy gestionó ante Camuzzi nueve proyectos para extender la red de gas natural. Los trabajos no tendrán costo para los vecinos alcanzados.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-servicios-chivilcoy-acordaron-obras-gratuitas-de-gas",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Acordaron obras gratuitas de gas natural para varios barrios",
-   "urgente": false,
-   "vence": "2026-11-28T03:57:19.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
   }
  },
  "registro": [
@@ -18708,7 +18662,6 @@
  ],
  "tandas": {
   "tiktok": [
-   "2026-11-27 21",
    "2026-11-28 10",
    "2026-11-28 18",
    "2026-11-28 21",
@@ -18737,10 +18690,11 @@
    "2026-12-06 18",
    "2026-12-06 21",
    "2026-12-07 10",
-   "2026-12-07 18"
+   "2026-12-07 18",
+   "2026-12-07 21"
   ]
  },
- "ultima_limpieza_release": "2026-12-07",
+ "ultima_limpieza_release": "2026-12-08",
  "ultima_sync": "2026-12-07T22:40:13.000Z",
  "version": 1,
  "vistos": {
@@ -18767,7 +18721,6 @@
   "bot:video_claudia_mxceqvef1lwn_01.mp4": "2026-12-06T22:40:12.000Z",
   "bot:video_claudia_mxdc762es7mn_01.mp4": "2026-12-07T14:20:14.000Z",
   "bot:video_claudia_mxdfm8jj1bcu_01.mp4": "2026-12-07T16:00:23.000Z",
-  "bot:video_matias-zucchi_mw71kzwe3p1w_01.mp4": "2026-11-08T00:00:16.000Z",
   "bot:video_matias-zucchi_mw82pn1o5mwr_01.mp4": "2026-11-08T17:20:17.000Z",
   "bot:video_matias-zucchi_mw8ab8809a8f_01.mp4": "2026-11-08T20:40:12.000Z",
   "bot:video_matias-zucchi_mw8fk9waas5j_01.mp4": "2026-11-08T23:00:17.000Z",
