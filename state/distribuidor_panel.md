@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 08/12/2026 16:00 (hora AR) · ACTIVO
+Actualizado: 08/12/2026 16:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-08)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 08/12/2026 16:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (6 esperando)
+- TikTok · Recortes de entrevistas · Mario Beccaria: restauraron la sede de Coleccionistas en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Mario Clavin: la química en el teatro y divertir al público — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Samanta Gallo y el desafío de nadar de noche en aguas abiertas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Jimena Villar: el oscuro origen del cuento de La Cenicienta — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -38,10 +39,6 @@ Actualizado: 08/12/2026 16:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-08T14:00 recibido bot:video_claudia_mxeqraiit8gj_01.mp4|x dura 177 s y X admite 140 s sin suscripción
-- 2026-12-08T14:00 recibido bot:video_claudia_mxeqraiit8gj_01.mp4|tiktok 
-- 2026-12-08T14:00 recibido web:76d78df8-82db-4fc0-a620-c4cf336c4400|x 
-- 2026-12-08T14:01 programado web:76d78df8-82db-4fc0-a620-c4cf336c4400|x 
 - 2026-12-08T14:20 recibido web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae|x 
 - 2026-12-08T14:20 depurado web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-08T14:20 enviado web:76d78df8-82db-4fc0-a620-c4cf336c4400|x 
@@ -63,3 +60,7 @@ Actualizado: 08/12/2026 16:00 (hora AR) · ACTIVO
 - 2026-12-08T18:40 recibido entrevistas:job00393|tiktok 
 - 2026-12-08T18:40 enviado entrevistas:job00392|x 
 - 2026-12-08T18:40 programado entrevistas:job00393|x 
+- 2026-12-08T19:20 entrevista_aprobada entrevistas:job00394 
+- 2026-12-08T19:20 recibido entrevistas:job00394|x 
+- 2026-12-08T19:20 recibido entrevistas:job00394|tiktok 
+- 2026-12-08T19:20 programado entrevistas:job00394|x 
