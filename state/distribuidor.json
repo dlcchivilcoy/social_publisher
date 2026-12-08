@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-08T11:40:17.000Z"
+   "visto": "2026-12-08T13:00:23.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 4,
-    "sent": 12
+    "scheduled": 0,
+    "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-08T11:40:17.000Z"
+   "visto": "2026-12-08T13:00:23.000Z"
   }
  },
  "contenidos": {
@@ -12849,19 +12849,20 @@
    "viral": false
   },
   "web:8359030b-e332-4b77-ad36-62370dbcff72|x": {
-   "actualizado": "2026-12-08T11:20:15.000Z",
+   "actualizado": "2026-12-08T13:00:23.000Z",
    "buffer_id": "6b17e7f007c0aaa851db3a0f",
    "clave": "web:8359030b-e332-4b77-ad36-62370dbcff72|x",
    "creado": "2026-12-08T09:20:17.000Z",
    "dueAt": "2026-12-08T12:39:48.000Z",
+   "enviado": "2026-12-08T12:40:06.445Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T09:05:18.779Z",
    "id": "web:8359030b-e332-4b77-ad36-62370dbcff72",
    "ig_hora": "2026-12-08T12:39:07.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130281261813927937",
    "nota_url": "https://www.diariolacampaña.com.ar/n/divisiones-formativas-quilmes-cerro-el-ano-con-triple-podio-en-la",
    "noticia": "nota:divisiones-formativas-quilmes-cerro-el-ano-con-triple-podio-en-la",
    "origen": "web",
@@ -13746,19 +13747,20 @@
    "viral": false
   },
   "web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x": {
-   "actualizado": "2026-12-08T10:40:15.000Z",
+   "actualizado": "2026-12-08T13:00:23.000Z",
    "buffer_id": "6b17de90f8ddceb224c24558",
    "clave": "web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x",
    "creado": "2026-12-08T09:20:17.000Z",
    "dueAt": "2026-12-08T12:09:36.000Z",
+   "enviado": "2026-12-08T12:09:46.339Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T09:05:09.793Z",
    "id": "web:b2f0fefd-42b4-4258-814d-1251544b3cb5",
    "ig_hora": "2026-12-08T12:09:07.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130273627530543151",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-pelusa-fc-grito-campeon-en-la-copa-de-oro",
    "noticia": "nota:futbol-amateur-chivilcoy-pelusa-fc-grito-campeon-en-la-copa-de-oro",
    "origen": "web",
@@ -14277,19 +14279,20 @@
    "viral": false
   },
   "web:d5012b9b-5925-490b-847f-67db73646be7|x": {
-   "actualizado": "2026-12-08T11:00:23.000Z",
+   "actualizado": "2026-12-08T13:00:23.000Z",
    "buffer_id": "6b17e34e8d4c04cb21eec11e",
    "clave": "web:d5012b9b-5925-490b-847f-67db73646be7|x",
    "creado": "2026-12-08T09:20:17.000Z",
    "dueAt": "2026-12-08T12:24:22.000Z",
+   "enviado": "2026-12-08T12:24:31.073Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T09:05:14.586Z",
    "id": "web:d5012b9b-5925-490b-847f-67db73646be7",
    "ig_hora": "2026-12-08T12:24:07.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130277338432614690",
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-desarrollo-doble-traspie-en-la-gira",
    "noticia": "nota:basquet-chivilcoy-liga-desarrollo-doble-traspie-en-la-gira",
    "origen": "web",
@@ -14753,19 +14756,20 @@
    "viral": false
   },
   "web:f2eb3720-6173-420a-8256-bd257ae2da32|x": {
-   "actualizado": "2026-12-08T10:40:15.000Z",
+   "actualizado": "2026-12-08T13:00:23.000Z",
    "buffer_id": "6b17de902ad9763be732dd23",
    "clave": "web:f2eb3720-6173-420a-8256-bd257ae2da32|x",
    "creado": "2026-12-08T09:20:17.000Z",
    "dueAt": "2026-12-08T11:54:04.000Z",
+   "enviado": "2026-12-08T11:54:16.040Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-08T09:05:05.422Z",
    "id": "web:f2eb3720-6173-420a-8256-bd257ae2da32",
    "ig_hora": "2026-12-08T11:54:07.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130269725745639588",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-el-guino-del-lobo-al-campeon-de-la-copa-argentina-el-emotivo",
    "noticia": "nota:futbol-el-guino-del-lobo-al-campeon-de-la-copa-argentina-el-emotivo",
    "origen": "web",
@@ -14912,34 +14916,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/27231-intensa-actividad-durante-el-fin-de-semana-tres-incendios-vehiculares-y-focos-en-el-basural|x",
-   "cuando": "2026-12-01T09:00:39.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html|x",
-   "cuando": "2026-12-01T09:00:48.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-con-operativos-policiales-en-lobos-secuestraron-10-motos-dos-policias-resultaron-heridos-y-hubo-dos-aprehendidos/|x",
-   "cuando": "2026-12-01T09:00:48.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/|x",
-   "cuando": "2026-12-01T09:00:48.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
   {
    "clave": "policiales:https://noticiasgilenses.com.ar/preocupan-los-robos-de-herramientas-de-trabajo-en-obras-en-construccion/|x",
    "cuando": "2026-12-01T09:00:48.000Z",
@@ -19082,11 +19058,34 @@
    "cuando": "2026-12-08T11:40:17.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2130262301626298460"
+  },
+  {
+   "clave": "web:8359030b-e332-4b77-ad36-62370dbcff72|x",
+   "cuando": "2026-12-08T13:00:24.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130281261813927937"
+  },
+  {
+   "clave": "web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x",
+   "cuando": "2026-12-08T13:00:24.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130273627530543151"
+  },
+  {
+   "clave": "web:d5012b9b-5925-490b-847f-67db73646be7|x",
+   "cuando": "2026-12-08T13:00:24.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130277338432614690"
+  },
+  {
+   "clave": "web:f2eb3720-6173-420a-8256-bd257ae2da32|x",
+   "cuando": "2026-12-08T13:00:24.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130269725745639588"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-11-28 10",
    "2026-11-28 18",
    "2026-11-28 21",
    "2026-11-29 10",
@@ -19115,11 +19114,12 @@
    "2026-12-06 21",
    "2026-12-07 10",
    "2026-12-07 18",
-   "2026-12-07 21"
+   "2026-12-07 21",
+   "2026-12-08 10"
   ]
  },
  "ultima_limpieza_release": "2026-12-08",
- "ultima_sync": "2026-12-08T11:40:17.000Z",
+ "ultima_sync": "2026-12-08T13:00:23.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
