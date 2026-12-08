@@ -243,6 +243,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_0b3ee8d319cd8070.mp4",
    "youtube_url": "https://www.youtube.com/shorts/WYPr-bxIRoo"
   },
+  "bot:video_claudia_mxeqraiit8gj_01.mp4": {
+   "descripcion": "La comunidad de la Parroquia Nuestra Señora del Carmen se prepara para celebrar el Día de la Inmaculada Concepción de la Virgen María con una serie de actividades religiosas programadas para este martes 8 de diciembre.\n\nSegún se informó, la jornada comenzará con la tradicional procesión por las inmediaciones del templo, para dar paso luego a la celebración de la Santa Misa.\n\nLas ceremonias estarán a cargo del párroco Federico Lagoa, quien encabezará los oficios religiosos junto a los fieles y vecinos que se acerquen a participar de esta festividad litúrgica.",
+   "duracion_seg": 176.7,
+   "generado": "2026-12-08T13:52:17.000Z",
+   "id": "bot:video_claudia_mxeqraiit8gj_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Procesión y misa por la Inmaculada Concepción en la Parroquia del Carmen",
+   "urgente": false,
+   "video_bytes": 17397580,
+   "video_mb": 16.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_abbc3e8485253a50.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/LT27hYVieFI"
+  },
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4": {
    "descripcion": "La Biblioteca Popular Dr. Antonio Novaro formó parte de la Noche de los Museos en Chivilcoy con una variada propuesta que combinó literatura, tango y recorridos por sus instalaciones. La iniciativa permitió que los vecinos se acercaran en un horario especial a conocer tanto las actividades culturales como el valioso patrimonio que resguarda la institución.\n\nDurante la jornada se realizaron lecturas de autores locales, la presentación de tres libros y una exhibición de baile a cargo del grupo Amigos del Tango. Marcela Del Río y Susana Fahey explicaron que las salas de lectura permanecieron abiertas al público para difundir la variedad de ejemplares disponibles y recordar los servicios de consulta y préstamo para socios.\n\nUno de los anuncios principales fue la recepción en guarda de la biblioteca de tango perteneciente a la confitería La Perla. Se trata de 83 libros, programas de espectáculos y folletos, con firmas y dedicatorias vinculadas a referentes locales del género. El acuerdo establece una custodia inicial por tres años, período en el cual el material podrá consultarse exclusivamente en sala.\n\nFinalmente, las referentes valoraron la disposición de colectivos para conectar los distintos espacios y plantearon la posibilidad de que se implementen circuitos similares de forma periódica.",
    "duracion_seg": 62.9,
@@ -3765,6 +3786,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/tenis-internacional-chivilcoy-cataldi-sudamerica-me-esta-quedando",
    "volanta": "Tenis Internacional"
   },
+  "web:76d78df8-82db-4fc0-a620-c4cf336c4400": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Procesión y misa por la Inmaculada Concepción en la Parroquia del Carmen CHIVILCOY.– En minutos se va a realizar una procesión y luego misa en el Día de la Inmaculada Concepción de la Virgen María en la Parroquia del Carmen, a cargo del padre Federico Lagoa.",
+   "generado": "2026-12-08T13:51:07.696Z",
+   "id": "web:76d78df8-82db-4fc0-a620-c4cf336c4400",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_14a669f175eb4e5fbc3648dcc591726a~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Procesión y misa por la Inmaculada Concepción en la Parroquia del Carmen",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
+   "volanta": "Chivilcoy · Sociedad"
+  },
   "web:78758a0a-b45c-4590-9c84-2c39814beefc": {
    "categoria": "",
    "descripcion": "Chivilcoy: Una ciclista de 17 años fue hospitalizada tras chocar con un auto CHIVILCOY.– La adolescente fue asistida por el SAME y trasladada al Hospital Municipal para una evaluación médica. En el siniestro estuvo involucrado un Toyota Etios. Una adolescente de 17 años que circulaba en bicicleta fue trasladada al Hospital Municipal luego de protagonizar una colisión con un automóvil este miércoles 2 de diciembre, en la esquina de Lavalle y Las Heras, en Chivilcoy. Por circunstancias que...",
@@ -5859,6 +5899,59 @@
    "vence": "2026-12-07T17:51:55.000Z",
    "video_bytes": 5393200,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_0b3ee8d319cd8070.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxeqraiit8gj_01.mp4|tiktok": {
+   "actualizado": "2026-12-08T14:00:34.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxeqraiit8gj_01.mp4|tiktok",
+   "creado": "2026-12-08T14:00:34.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-08T13:52:17.000Z",
+   "id": "bot:video_claudia_mxeqraiit8gj_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Procesión y misa por la Inmaculada Concepción en la Parroquia del Carmen\n\nLa comunidad de la Parroquia Nuestra Señora del Carmen realizará actividades religiosas este martes 8 de diciembre. Según se informó, la jornada incluirá una procesión por las inmediaciones del templo y la Santa Misa, que estará a cargo del párroco Federico Lagoa.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Procesión y misa por la Inmaculada Concepción en la Parroquia del Carmen",
+   "urgente": false,
+   "vence": "2026-12-10T13:52:17.000Z",
+   "video_bytes": 17397580,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_abbc3e8485253a50.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxeqraiit8gj_01.mp4|x": {
+   "actualizado": "2026-12-08T14:00:34.000Z",
+   "buffer_id": "",
+   "clave": "bot:video_claudia_mxeqraiit8gj_01.mp4|x",
+   "creado": "2026-12-08T14:00:34.000Z",
+   "dueAt": "",
+   "error": "dura 177 s y X admite 140 s sin suscripción",
+   "estado": "descartado",
+   "generado": "2026-12-08T13:52:17.000Z",
+   "id": "bot:video_claudia_mxeqraiit8gj_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
+   "noticia": "nota:chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Procesión y misa por la Inmaculada Concepción en la Parroquia del Carmen",
+   "urgente": false,
+   "vence": "2026-12-08T15:52:17.000Z",
+   "video_bytes": 17397580,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_abbc3e8485253a50.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok": {
@@ -12603,6 +12696,34 @@
    "video_url": "",
    "viral": false
   },
+  "web:76d78df8-82db-4fc0-a620-c4cf336c4400|x": {
+   "actualizado": "2026-12-08T14:00:46.000Z",
+   "buffer_id": "6b180daa022e03f3ab79cf69",
+   "clave": "web:76d78df8-82db-4fc0-a620-c4cf336c4400|x",
+   "creado": "2026-12-08T14:00:34.000Z",
+   "dueAt": "2026-12-08T14:03:15.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-08T13:51:07.696Z",
+   "id": "web:76d78df8-82db-4fc0-a620-c4cf336c4400",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
+   "noticia": "nota:chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Procesión y misa por la Inmaculada Concepción en la Parroquia del Carmen\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Procesión y misa por la Inmaculada Concepción en la Parroquia del Carmen",
+   "urgente": false,
+   "vence": "2026-12-08T17:51:07.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:78758a0a-b45c-4590-9c84-2c39814beefc|x": {
    "actualizado": "2026-12-02T19:20:24.000Z",
    "buffer_id": "",
@@ -14916,32 +15037,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://noticiasgilenses.com.ar/preocupan-los-robos-de-herramientas-de-trabajo-en-obras-en-construccion/|x",
-   "cuando": "2026-12-01T09:00:48.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/27231-intensa-actividad-durante-el-fin-de-semana-tres-incendios-vehiculares-y-focos-en-el-basural|x",
-   "cuando": "2026-12-01T09:00:48.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html|x",
-   "cuando": "2026-12-01T09:00:48.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "web:65dc5971-2872-4586-a497-7768525735bc|x",
-   "cuando": "2026-12-01T09:09:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:a8efed3e-26d8-41cf-b61d-b8d1e1523f81|x",
    "cuando": "2026-12-01T09:09:28.000Z",
@@ -19082,6 +19177,37 @@
    "cuando": "2026-12-08T13:00:24.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2130269725745639588"
+  },
+  {
+   "clave": "bot:video_claudia_mxeqraiit8gj_01.mp4|x",
+   "cuando": "2026-12-08T14:00:34.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "dura 177 s y X admite 140 s sin suscripción",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxeqraiit8gj_01.mp4|tiktok",
+   "cuando": "2026-12-08T14:00:36.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:76d78df8-82db-4fc0-a620-c4cf336c4400|x",
+   "cuando": "2026-12-08T14:00:46.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b180daa022e03f3ab79cf69",
+   "clave": "web:76d78df8-82db-4fc0-a620-c4cf336c4400|x",
+   "cuando": "2026-12-08T14:01:15.000Z",
+   "dueAt": "2026-12-08T14:03:15.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19145,6 +19271,7 @@
   "bot:video_claudia_mxceqvef1lwn_01.mp4": "2026-12-06T22:40:12.000Z",
   "bot:video_claudia_mxdc762es7mn_01.mp4": "2026-12-07T14:20:14.000Z",
   "bot:video_claudia_mxdfm8jj1bcu_01.mp4": "2026-12-07T16:00:23.000Z",
+  "bot:video_claudia_mxeqraiit8gj_01.mp4": "2026-12-08T14:00:34.000Z",
   "bot:video_matias-zucchi_mw82pn1o5mwr_01.mp4": "2026-11-08T17:20:17.000Z",
   "bot:video_matias-zucchi_mw8ab8809a8f_01.mp4": "2026-11-08T20:40:12.000Z",
   "bot:video_matias-zucchi_mw8fk9waas5j_01.mp4": "2026-11-08T23:00:17.000Z",
@@ -19678,6 +19805,7 @@
   "web:747d5ae9-2756-46ee-8d93-309ec883e498": "2026-11-18T10:02:51.000Z",
   "web:761944f8-e1c1-436a-9ef1-bf5df2286672": "2026-11-15T01:20:17.000Z",
   "web:764b2539-78a7-4f05-92a1-20413bf6f24b": "2026-11-15T18:00:17.000Z",
+  "web:76d78df8-82db-4fc0-a620-c4cf336c4400": "2026-12-08T14:00:34.000Z",
   "web:78758a0a-b45c-4590-9c84-2c39814beefc": "2026-12-02T19:20:17.000Z",
   "web:794daf57-3bf9-4a6f-b86f-2619bcbbdf44": "2026-11-26T09:06:23.000Z",
   "web:79b2a1c9-ea02-4daf-9e3e-3dd29dd81958": "2026-11-16T10:03:28.000Z",
