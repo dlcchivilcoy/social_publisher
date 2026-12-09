@@ -1314,6 +1314,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00399.mp4",
    "youtube_url": "https://youtu.be/3DmFs8c56WQ"
   },
+  "entrevistas:job00401": {
+   "descripcion": "En Chivilcoy, el referente de la Juventud de La Libertad Avanza Nicolás Felice destacó el congelamiento de sueldos a funcionarios y empleados públicos. Remarcó que la medida busca terminar con los privilegios para que la política sea por convicción.",
+   "duracion_seg": null,
+   "entrevistado": "Nicolás Felice",
+   "generado": "2026-12-09T21:00:19.000Z",
+   "id": "entrevistas:job00401",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Nicolás Felice: sueldos congelados a funcionarios",
+   "urgente": false,
+   "video_bytes": 33350265,
+   "video_mb": 31.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00401.mp4",
+   "youtube_url": "https://youtu.be/eeW7tsNA6oE"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": {
    "categoria": "otro_policial",
    "descripcion": "Un camión que transportaba frutas volcó sobre la Autopista 7 a la altura de Luján. El tránsito en la zona se vio afectado por el accidente.",
@@ -6480,15 +6501,15 @@
    "viral": false
   },
   "bot:video_claudia_mxghmhab7jkz_01.mp4|tiktok": {
-   "actualizado": "2026-12-09T19:20:25.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-09T21:00:29.000Z",
+   "buffer_id": "6b19c171a7edc30928c4ce46",
    "categoria": "",
    "clave": "bot:video_claudia_mxghmhab7jkz_01.mp4|tiktok",
    "creado": "2026-12-09T19:20:25.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-09T21:03:01.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-09T19:13:21.000Z",
    "id": "bot:video_claudia_mxghmhab7jkz_01.mp4",
    "intentos": 0,
@@ -6610,43 +6631,6 @@
    "titulo": "Se juega el triangular final de Cadetes en básquet femenino",
    "urgente": false,
    "vence": "2026-12-01T20:12:42.000Z",
-   "video_bytes": 10127110,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_ae7e4772b4ec4db5.mp4",
-   "viral": false
-  },
-  "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|x": {
-   "actualizado": "2026-11-29T20:40:15.000Z",
-   "buffer_id": "6b0c890329c771e720d439cb",
-   "clave": "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|x",
-   "creado": "2026-11-29T20:20:15.000Z",
-   "dueAt": "2026-11-29T20:22:42.000Z",
-   "enviado": "2026-11-29T20:23:01.213Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-29T20:12:42.000Z",
-   "id": "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2127136266772779074",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 2.86,
-    "impressions": 35,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
-   "noticia": "nota:chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Se juega el triangular final de Cadetes en básquet femenino\n\nEl Club Argentino de Chivilcoy, El Linqueño y Los Indios de Junín compiten por el título del certamen. Tres importantes equipos de la región buscan la consagración.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Se juega el triangular final de Cadetes en básquet femenino",
-   "urgente": false,
-   "vence": "2026-11-29T22:12:42.000Z",
    "video_bytes": 10127110,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_ae7e4772b4ec4db5.mp4",
    "viral": false
@@ -9692,15 +9676,15 @@
    "viral": false
   },
   "entrevistas:job00396|tiktok": {
-   "actualizado": "2026-12-09T17:20:12.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-09T21:00:29.000Z",
+   "buffer_id": "6b19c1780fc1e806a4799bca",
    "categoria": "",
    "clave": "entrevistas:job00396|tiktok",
    "creado": "2026-12-09T17:20:12.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-09T22:43:25.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-09T17:20:12.000Z",
    "id": "entrevistas:job00396",
    "intentos": 0,
@@ -9749,15 +9733,15 @@
    "viral": false
   },
   "entrevistas:job00397|tiktok": {
-   "actualizado": "2026-12-09T17:40:15.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-09T21:00:29.000Z",
+   "buffer_id": "6b19c1770fc1e806a4799ac5",
    "categoria": "",
    "clave": "entrevistas:job00397|tiktok",
    "creado": "2026-12-09T17:40:15.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-09T22:23:45.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-09T17:40:15.000Z",
    "id": "entrevistas:job00397",
    "intentos": 0,
@@ -9806,15 +9790,15 @@
    "viral": false
   },
   "entrevistas:job00398|tiktok": {
-   "actualizado": "2026-12-09T18:40:16.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-09T21:00:29.000Z",
+   "buffer_id": "6b19c1760bc8ffd6c695b999",
    "categoria": "",
    "clave": "entrevistas:job00398|tiktok",
    "creado": "2026-12-09T18:40:16.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-09T22:03:03.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-09T18:40:16.000Z",
    "id": "entrevistas:job00398",
    "intentos": 0,
@@ -9863,15 +9847,15 @@
    "viral": false
   },
   "entrevistas:job00399|tiktok": {
-   "actualizado": "2026-12-09T19:20:25.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-09T21:00:29.000Z",
+   "buffer_id": "6b19c175b612582ec321c972",
    "categoria": "",
    "clave": "entrevistas:job00399|tiktok",
    "creado": "2026-12-09T19:20:25.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-09T21:43:15.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-09T19:20:25.000Z",
    "id": "entrevistas:job00399",
    "intentos": 0,
@@ -9917,6 +9901,62 @@
    "vence": "2026-12-09T21:20:25.000Z",
    "video_bytes": 33535280,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00399.mp4",
+   "viral": false
+  },
+  "entrevistas:job00401|tiktok": {
+   "actualizado": "2026-12-09T21:00:29.000Z",
+   "buffer_id": "6b19c173a7edc30928c4d098",
+   "categoria": "",
+   "clave": "entrevistas:job00401|tiktok",
+   "creado": "2026-12-09T21:00:19.000Z",
+   "dueAt": "2026-12-09T21:23:24.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-09T21:00:19.000Z",
+   "id": "entrevistas:job00401",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Nicolás Felice: sueldos congelados a funcionarios\n\nEn Chivilcoy, el referente de la Juventud de La Libertad Avanza Nicolás Felice destacó el congelamiento de sueldos a funcionarios y empleados públicos. Remarcó que la medida busca terminar con los privilegios para que la política sea por convicción.\n\nhttps://youtu.be/eeW7tsNA6oE\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Nicolás Felice: sueldos congelados a funcionarios",
+   "urgente": false,
+   "vence": "2026-12-11T21:00:19.000Z",
+   "video_bytes": 33350265,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00401.mp4",
+   "viral": false
+  },
+  "entrevistas:job00401|x": {
+   "actualizado": "2026-12-09T21:00:29.000Z",
+   "buffer_id": "6b19c170b612582ec321c5a5",
+   "clave": "entrevistas:job00401|x",
+   "creado": "2026-12-09T21:00:19.000Z",
+   "dueAt": "2026-12-09T21:02:39.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-09T21:00:19.000Z",
+   "id": "entrevistas:job00401",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:congelados-felice-funcionarios-nicolas-sueldos",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Nicolás Felice: sueldos congelados a funcionarios\n\nEn Chivilcoy, el referente de la Juventud de La Libertad Avanza Nicolás Felice destacó el congelamiento de sueldos a funcionarios y empleados públicos.\n\nhttps://youtu.be/eeW7tsNA6oE",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Nicolás Felice: sueldos congelados a funcionarios",
+   "urgente": false,
+   "vence": "2026-12-09T23:00:19.000Z",
+   "video_bytes": 33350265,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00401.mp4",
    "viral": false
   },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html|x": {
@@ -16296,75 +16336,6 @@
  },
  "registro": [
   {
-   "clave": "web:01b8a14c-ac34-4cda-a89d-0648a99b03b6|x",
-   "cuando": "2026-12-02T18:20:21.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "entrevistas:job00374",
-   "cuando": "2026-12-02T18:40:15.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00374|x",
-   "cuando": "2026-12-02T18:40:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00374|tiktok",
-   "cuando": "2026-12-02T18:40:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00373|x",
-   "cuando": "2026-12-02T18:40:24.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128183127201690028"
-  },
-  {
-   "buffer_id": "6b10661aed0bd03a811dc6e6",
-   "clave": "entrevistas:job00374|x",
-   "cuando": "2026-12-02T18:40:26.000Z",
-   "dueAt": "2026-12-02T18:42:06.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00375",
-   "cuando": "2026-12-02T19:20:17.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00375|x",
-   "cuando": "2026-12-02T19:20:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00375|tiktok",
-   "cuando": "2026-12-02T19:20:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "web:78758a0a-b45c-4590-9c84-2c39814beefc|x",
-   "cuando": "2026-12-02T19:20:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:78758a0a-b45c-4590-9c84-2c39814beefc|x",
    "cuando": "2026-12-02T19:20:24.000Z",
    "evento": "depurado",
@@ -20464,11 +20435,80 @@
    "cuando": "2026-12-09T20:00:21.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2130746588058239297"
+  },
+  {
+   "clave": "entrevistas:job00401",
+   "cuando": "2026-12-09T21:00:19.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00401|x",
+   "cuando": "2026-12-09T21:00:29.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00401|tiktok",
+   "cuando": "2026-12-09T21:00:29.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b19c170b612582ec321c5a5",
+   "clave": "entrevistas:job00401|x",
+   "cuando": "2026-12-09T21:00:40.000Z",
+   "dueAt": "2026-12-09T21:02:39.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b19c171a7edc30928c4ce46",
+   "clave": "bot:video_claudia_mxghmhab7jkz_01.mp4|tiktok",
+   "cuando": "2026-12-09T21:00:40.000Z",
+   "dueAt": "2026-12-09T21:03:01.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b19c173a7edc30928c4d098",
+   "clave": "entrevistas:job00401|tiktok",
+   "cuando": "2026-12-09T21:00:40.000Z",
+   "dueAt": "2026-12-09T21:23:24.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b19c175b612582ec321c972",
+   "clave": "entrevistas:job00399|tiktok",
+   "cuando": "2026-12-09T21:00:40.000Z",
+   "dueAt": "2026-12-09T21:43:15.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b19c1760bc8ffd6c695b999",
+   "clave": "entrevistas:job00398|tiktok",
+   "cuando": "2026-12-09T21:00:40.000Z",
+   "dueAt": "2026-12-09T22:03:03.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b19c1770fc1e806a4799ac5",
+   "clave": "entrevistas:job00397|tiktok",
+   "cuando": "2026-12-09T21:00:40.000Z",
+   "dueAt": "2026-12-09T22:23:45.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b19c1780fc1e806a4799bca",
+   "clave": "entrevistas:job00396|tiktok",
+   "cuando": "2026-12-09T21:00:40.000Z",
+   "dueAt": "2026-12-09T22:43:25.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-11-29 18",
    "2026-11-29 21",
    "2026-11-30 10",
    "2026-11-30 18",
@@ -20497,7 +20537,8 @@
    "2026-12-08 10",
    "2026-12-08 18",
    "2026-12-08 21",
-   "2026-12-09 10"
+   "2026-12-09 10",
+   "2026-12-09 18"
   ]
  },
  "ultima_limpieza_release": "2026-12-09",
@@ -20570,7 +20611,6 @@
   "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4": "2026-12-05T18:40:16.000Z",
   "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4": "2026-12-05T22:00:19.000Z",
   "bot:video_matias-zucchi_mxb17565hl8d_01.mp4": "2026-12-05T23:40:24.000Z",
-  "entrevistas:job00293": "2026-11-09T21:00:19.000Z",
   "entrevistas:job00294": "2026-11-10T17:00:19.000Z",
   "entrevistas:job00295": "2026-11-10T17:40:15.000Z",
   "entrevistas:job00296": "2026-11-10T18:20:16.000Z",
@@ -20679,6 +20719,7 @@
   "entrevistas:job00397": "2026-12-09T17:40:15.000Z",
   "entrevistas:job00398": "2026-12-09T18:40:16.000Z",
   "entrevistas:job00399": "2026-12-09T19:20:25.000Z",
+  "entrevistas:job00401": "2026-12-09T21:00:19.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
