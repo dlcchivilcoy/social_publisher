@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 09/12/2026 14:00 (hora AR) · ACTIVO
+Actualizado: 09/12/2026 14:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-09)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,16 +27,13 @@ Actualizado: 09/12/2026 14:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Recortes de entrevistas · Federico Molina: "La depresión se disfraza en una sonrisa" — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-09T10:00 depurado web:d46d1181-9d0f-4477-92f2-936c635aea62|x no está en el carrusel del diario de hoy
-- 2026-12-09T10:20 recibido web:a25794ab-a67b-4158-92c9-041e59f45209|x 
-- 2026-12-09T10:20 enviado web:30b82f39-37ea-4d69-9d56-cc18bc8d476a|x 
-- 2026-12-09T10:20 enviado web:7f2feee8-bf6a-4cf3-8a68-ccefb826d554|x 
 - 2026-12-09T10:20 enviado web:e637af0c-af94-4ac1-a847-ba7c70244d69|x 
 - 2026-12-09T10:20 programado web:6bb0e954-68a6-4c77-8d29-6fd347a3026f|x 
 - 2026-12-09T10:40 programado web:6aa3fc75-ed7f-4100-b099-6b11426478f3|x 
@@ -58,3 +55,7 @@ Actualizado: 09/12/2026 14:00 (hora AR) · ACTIVO
 - 2026-12-09T14:00 enviado bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok 
 - 2026-12-09T14:00 enviado bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok 
 - 2026-12-09T14:00 enviado web:a3de0060-ca99-49da-81b3-d1332d640333|x 
+- 2026-12-09T17:20 entrevista_aprobada entrevistas:job00396 
+- 2026-12-09T17:20 recibido entrevistas:job00396|x 
+- 2026-12-09T17:20 recibido entrevistas:job00396|tiktok 
+- 2026-12-09T17:20 programado entrevistas:job00396|x 
