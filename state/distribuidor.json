@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 25,
     "scheduled": 0,
-    "sent": 7
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-09T02:00:28.000Z"
+   "visto": "2026-12-09T09:00:22.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 21
    },
    "pausado": false,
-   "visto": "2026-12-09T02:00:28.000Z"
+   "visto": "2026-12-09T09:00:22.000Z"
   }
  },
  "contenidos": {
@@ -2644,6 +2644,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_09_9-de-julio_buscan-una-moto-robada-en-el-b.mp4",
    "volanta": "Robo en 9 de Julio",
    "youtube_url": "https://youtube.com/shorts/SGe6VK12bZs"
+  },
+  "policiales:https://www.latrochadigital.com.ar/2026/12/08/principio-de-incendio-en-ruta-5/": {
+   "categoria": "incendio",
+   "descripcion": "Las llamas destruyeron un galpón lindero a una vivienda situada en el kilómetro 263. La dueña requirió asistencia médica tras sufrir una descompensación.",
+   "distancia_km": 99.4,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-09T02:46:32.000Z",
+   "id": "policiales:https://www.latrochadigital.com.ar/2026/12/08/principio-de-incendio-en-ruta-5/",
+   "localidad": "9 de Julio",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/9-de-julio-incendio-destruyo-un-galpon-en-la-ruta-5-y-2553f4",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un incendio afectó por completo un galpón auxiliar situado en una finca cercana a la Ruta Nacional 5.\n\nLas llamas destruyeron un lavarropas y diversos elementos guardados en ese sector del inmueble.\n\nLa propietaria experimentó una descompensación por presión alta y una ambulancia la llevó al hospital.\n\nBomberos, policía vial y personal comunal trabajaron en el lugar para controlar la situación.\n\n📲 Más noticias de 9 de Julio en www.diariolacampaña.com.ar\n\n#9DeJulio #Incendio #BomberosVoluntarios #BuenosAires",
+   "tipo": "video",
+   "titulo": "Fuego en un galpón sobre la Ruta 5 y una mujer asistida",
+   "urgente": false,
+   "video_bytes": 90588,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-09_0135_06_9-de-julio_fuego-en-un-galp-n-sobre-la-ru.mp4",
+   "volanta": "Incendio en 9 de Julio",
+   "youtube_url": "https://youtube.com/shorts/wkqLwAd0jdA"
   },
   "web:002bd711-2877-44db-bef8-805119ff70eb": {
    "categoria": "",
@@ -9833,14 +9859,14 @@
    "viral": false
   },
   "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7|x": {
-   "actualizado": "2026-12-09T02:20:16.000Z",
+   "actualizado": "2026-12-09T09:00:22.000Z",
    "buffer_id": "",
    "clave": "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7|x",
    "creado": "2026-12-09T02:20:16.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-09T02:16:42.000Z",
    "id": "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7",
    "intentos": 0,
@@ -10406,14 +10432,14 @@
    "viral": false
   },
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil|x": {
-   "actualizado": "2026-12-09T02:40:14.000Z",
+   "actualizado": "2026-12-09T09:00:22.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil|x",
    "creado": "2026-12-09T02:40:14.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-09T02:32:08.000Z",
    "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil",
    "intentos": 0,
@@ -10644,18 +10670,19 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html|x": {
-   "actualizado": "2026-12-09T02:20:16.000Z",
+   "actualizado": "2026-12-09T09:00:22.000Z",
    "buffer_id": "6b18bae103621d50715a9cdb",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html|x",
    "creado": "2026-12-09T02:20:16.000Z",
    "dueAt": "2026-12-09T02:23:10.000Z",
+   "enviado": "2026-12-09T02:23:18.322Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T02:01:10.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130488426428354880",
    "nota_url": "",
    "noticia": "titulo:auto-chacabuco-chocaron-estacionado",
    "origen": "policiales",
@@ -11155,6 +11182,33 @@
    "vence": "2026-12-03T05:17:02.000Z",
    "video_bytes": 155541,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_09_9-de-julio_buscan-una-moto-robada-en-el-b.mp4",
+   "viral": false
+  },
+  "policiales:https://www.latrochadigital.com.ar/2026/12/08/principio-de-incendio-en-ruta-5/|x": {
+   "actualizado": "2026-12-09T09:00:22.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.latrochadigital.com.ar/2026/12/08/principio-de-incendio-en-ruta-5/|x",
+   "creado": "2026-12-09T09:00:22.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-09T02:46:32.000Z",
+   "id": "policiales:https://www.latrochadigital.com.ar/2026/12/08/principio-de-incendio-en-ruta-5/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/9-de-julio-incendio-destruyo-un-galpon-en-la-ruta-5-y-2553f4",
+   "noticia": "nota:9-de-julio-incendio-destruyo-un-galpon-en-la-ruta-5-y-2553f4",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Fuego en un galpón sobre la Ruta 5 y una mujer asistida\n\nLas llamas destruyeron un galpón lindero a una vivienda situada en el kilómetro 263. La dueña requirió asistencia médica tras sufrir una descompensación.\n\nhttps://www.diariolacampaña.com.ar/n/9-de-julio-incendio-destruyo-un-galpon-en-la-ruta-5-y-2553f4",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Fuego en un galpón sobre la Ruta 5 y una mujer asistida",
+   "urgente": false,
+   "vence": "2026-12-09T04:46:32.000Z",
+   "video_bytes": 90588,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-09_0135_06_9-de-julio_fuego-en-un-galp-n-sobre-la-ru.mp4",
    "viral": false
   },
   "web:002bd711-2877-44db-bef8-805119ff70eb|x": {
@@ -15771,38 +15825,6 @@
  },
  "registro": [
   {
-   "clave": "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95|x",
-   "cuando": "2026-12-01T21:41:03.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95|x",
-   "cuando": "2026-12-01T21:41:03.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "entrevistas:job00367|tiktok",
-   "cuando": "2026-12-01T22:40:17.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7714464900265020693"
-  },
-  {
-   "clave": "entrevistas:job00368|tiktok",
-   "cuando": "2026-12-01T22:40:17.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7714459710212050184"
-  },
-  {
-   "clave": "entrevistas:job00369|tiktok",
-   "cuando": "2026-12-01T22:40:17.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7714454591835819282"
-  },
-  {
    "clave": "entrevistas:job00370|tiktok",
    "cuando": "2026-12-01T22:40:17.000Z",
    "evento": "enviado",
@@ -19943,6 +19965,38 @@
    "evento": "recibido",
    "motivo": "",
    "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.latrochadigital.com.ar/2026/12/08/principio-de-incendio-en-ruta-5/|x",
+   "cuando": "2026-12-09T09:00:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7|x",
+   "cuando": "2026-12-09T09:00:22.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil|x",
+   "cuando": "2026-12-09T09:00:22.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.latrochadigital.com.ar/2026/12/08/principio-de-incendio-en-ruta-5/|x",
+   "cuando": "2026-12-09T09:00:22.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html|x",
+   "cuando": "2026-12-09T09:00:24.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130488426428354880"
   }
  ],
  "tandas": {
@@ -19980,7 +20034,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-09",
- "ultima_sync": "2026-12-09T02:00:28.000Z",
+ "ultima_sync": "2026-12-09T09:00:22.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20301,6 +20355,7 @@
   "policiales:https://www.latrochadigital.com.ar/2026/11/23/incendio-de-un-automovil-en-la-ruta-5-a-la-altura-de-9-de-julio/": "2026-11-24T09:00:22.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/": "2026-11-30T09:00:17.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/12/02/continua-la-busqueda-de-una-motocicleta-robada-en-el-barrio-alborada-2/": "2026-12-03T09:00:22.000Z",
+  "policiales:https://www.latrochadigital.com.ar/2026/12/08/principio-de-incendio-en-ruta-5/": "2026-12-09T09:00:22.000Z",
   "policiales:https://www.roqueperezhoy.com.ar/noticias/2026/11/24/252-operativos-en-roque-prez-recuperaron-motos-robadas-y-aprehendieron-a-dos-personas": "2026-11-25T02:20:14.000Z",
   "web:002bd711-2877-44db-bef8-805119ff70eb": "2026-12-02T22:40:15.000Z",
   "web:00fdccfd-78ef-4101-badf-d0dc1e19b3a0": "2026-11-11T10:02:35.000Z",
@@ -20627,7 +20682,6 @@
   "web:a422d85e-f533-4299-ac23-3caa379ec2ad": "2026-11-26T09:06:23.000Z",
   "web:a47c8a2a-b376-4038-9b42-02e8ecd93f81": "2026-11-26T02:40:14.000Z",
   "web:a4823f3c-46dd-4a8c-9a71-501999b7f1fe": "2026-12-07T09:03:19.000Z",
-  "web:a4af8e93-1494-4e38-bc38-5764b271088c": "2026-11-09T09:00:17.000Z",
   "web:a4e25ed5-1c88-4302-98e1-8c2d3b25eb57": "2026-12-04T15:00:20.000Z",
   "web:a55e4150-4491-450e-9e82-437500829286": "2026-11-29T00:20:13.000Z",
   "web:a6297221-3fa5-4dc9-a0b6-ccc66751f10c": "2026-12-07T16:00:23.000Z",
