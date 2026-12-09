@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 09/12/2026 16:00 (hora AR) · ACTIVO
+Actualizado: 09/12/2026 16:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-09)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 2 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 4 |
+| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,7 +27,9 @@ Actualizado: 09/12/2026 16:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (5 esperando)
+- TikTok · Reels del bot · Verónica Salinas presentó sus libros en Encuentro por las Artes — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- TikTok · Recortes de entrevistas · Pablo Poggi: Estoy de acuerdo con eliminar el Senado bonaerense — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Antonella Petrucelli: La clave para vender en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Martín Etcheverría: "El que rompe paga" en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Federico Molina: "La depresión se disfraza en una sonrisa" — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -36,14 +38,6 @@ Actualizado: 09/12/2026 16:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-09T11:40 enviado web:d0822ed1-e51c-4d9f-a6c4-dae7d13dd7c5|x 
-- 2026-12-09T11:40 enviado web:ebf5b9f8-f9b6-4fdb-9590-b83843460bc0|x 
-- 2026-12-09T11:40 programado web:a3de0060-ca99-49da-81b3-d1332d640333|x 
-- 2026-12-09T12:40 enviado web:23622070-b721-4bb0-aa56-f1510c128486|x 
-- 2026-12-09T12:40 enviado web:6aa3fc75-ed7f-4100-b099-6b11426478f3|x 
-- 2026-12-09T12:40 enviado web:cba812cc-7041-41f2-a53e-c09fc784237a|x 
-- 2026-12-09T13:00 programado bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok 
-- 2026-12-09T13:00 programado bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok 
 - 2026-12-09T14:00 enviado bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok 
 - 2026-12-09T14:00 enviado bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok 
 - 2026-12-09T14:00 enviado web:a3de0060-ca99-49da-81b3-d1332d640333|x 
@@ -61,3 +55,11 @@ Actualizado: 09/12/2026 16:00 (hora AR) · ACTIVO
 - 2026-12-09T18:40 recibido entrevistas:job00398|tiktok 
 - 2026-12-09T18:40 enviado entrevistas:job00397|x 
 - 2026-12-09T18:40 programado entrevistas:job00398|x 
+- 2026-12-09T19:20 entrevista_aprobada entrevistas:job00399 
+- 2026-12-09T19:20 recibido bot:video_claudia_mxghmhab7jkz_01.mp4|x 
+- 2026-12-09T19:20 recibido bot:video_claudia_mxghmhab7jkz_01.mp4|tiktok 
+- 2026-12-09T19:20 recibido entrevistas:job00399|x 
+- 2026-12-09T19:20 recibido entrevistas:job00399|tiktok 
+- 2026-12-09T19:20 recibido web:1997c0d8-0f86-41c8-81bd-221df186a57e|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-09T19:20 programado bot:video_claudia_mxghmhab7jkz_01.mp4|x 
+- 2026-12-09T19:20 programado entrevistas:job00399|x 
