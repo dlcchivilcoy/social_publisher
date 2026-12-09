@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 25,
     "scheduled": 0,
-    "sent": 0
+    "sent": 2
    },
    "pausado": false,
-   "visto": "2026-12-09T12:40:23.000Z"
+   "visto": "2026-12-09T14:00:23.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 1,
-    "sent": 21
+    "scheduled": 0,
+    "sent": 22
    },
    "pausado": false,
-   "visto": "2026-12-09T12:40:23.000Z"
+   "visto": "2026-12-09T14:00:23.000Z"
   }
  },
  "contenidos": {
@@ -6391,19 +6391,20 @@
    "viral": false
   },
   "bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok": {
-   "actualizado": "2026-12-09T13:00:33.000Z",
+   "actualizado": "2026-12-09T14:00:23.000Z",
    "buffer_id": "6b195105ceb57c9fba4d59b6",
    "categoria": "",
    "clave": "bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok",
    "creado": "2026-12-09T00:40:14.000Z",
    "dueAt": "2026-12-09T13:23:19.000Z",
+   "enviado": "2026-12-09T13:26:15.032Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T00:27:56.000Z",
    "id": "bot:video_claudia_mxfdgzzzvc4n_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7717294366347250950",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6448,19 +6449,20 @@
    "viral": false
   },
   "bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok": {
-   "actualizado": "2026-12-09T13:00:33.000Z",
+   "actualizado": "2026-12-09T14:00:23.000Z",
    "buffer_id": "6b1950fe458ff35f2f6ae724",
    "categoria": "",
    "clave": "bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok",
    "creado": "2026-12-09T01:00:18.000Z",
    "dueAt": "2026-12-09T13:03:34.000Z",
+   "enviado": "2026-12-09T13:08:28.088Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T00:51:26.000Z",
    "id": "bot:video_claudia_mxfeafrsk8ov_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7717290206461709586",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-comercio-chivilcoy-chacinados-el-pato-inauguro-su-nuevo",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -14449,19 +14451,20 @@
    "viral": false
   },
   "web:a3de0060-ca99-49da-81b3-d1332d640333|x": {
-   "actualizado": "2026-12-09T11:40:16.000Z",
+   "actualizado": "2026-12-09T14:00:23.000Z",
    "buffer_id": "6b193e216d02bc7ff1314e65",
    "clave": "web:a3de0060-ca99-49da-81b3-d1332d640333|x",
    "creado": "2026-12-09T09:04:06.000Z",
    "dueAt": "2026-12-09T12:53:03.000Z",
+   "enviado": "2026-12-09T12:53:16.263Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T09:03:07.306Z",
    "id": "web:a3de0060-ca99-49da-81b3-d1332d640333",
    "ig_hora": "2026-12-09T12:53:41.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130646962189803584",
    "nota_url": "https://www.diariolacampaña.com.ar/n/golf-copa-de-club-definiciones-al-limite-y-una-final-entre-amigos-a",
    "noticia": "nota:golf-copa-de-club-definiciones-al-limite-y-una-final-entre-amigos-a",
    "origen": "web",
@@ -16181,29 +16184,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b1003a436ff560ac7a6c1d9",
-   "clave": "web:558f0d94-273c-4721-81b6-81b89b26deeb|x",
-   "cuando": "2026-12-02T11:40:20.000Z",
-   "dueAt": "2026-12-02T13:09:30.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4|x",
-   "cuando": "2026-12-02T12:00:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4|tiktok",
-   "cuando": "2026-12-02T12:00:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
   {
    "clave": "web:e5050785-ce1d-47e8-992a-27a70bf846fb|x",
    "cuando": "2026-12-02T12:00:30.000Z",
@@ -20350,6 +20330,24 @@
    "cuando": "2026-12-09T13:00:55.000Z",
    "dueAt": "2026-12-09T13:23:19.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok",
+   "cuando": "2026-12-09T14:00:26.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7717294366347250950"
+  },
+  {
+   "clave": "bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok",
+   "cuando": "2026-12-09T14:00:26.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7717290206461709586"
+  },
+  {
+   "clave": "web:a3de0060-ca99-49da-81b3-d1332d640333|x",
+   "cuando": "2026-12-09T14:00:26.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130646962189803584"
   }
  ],
  "tandas": {
@@ -20387,7 +20385,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-09",
- "ultima_sync": "2026-12-09T12:40:23.000Z",
+ "ultima_sync": "2026-12-09T14:00:23.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",

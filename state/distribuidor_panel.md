@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 09/12/2026 10:40 (hora AR) · ACTIVO
+Actualizado: 09/12/2026 11:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-09)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,14 +7,14 @@ Actualizado: 09/12/2026 10:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 2 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 11 | 1 | 0 | 0 | 0 | 4 |
+| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 21 enviadas + 1 programadas de 100 por día
-- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 22 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 2 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 27 con métricas · mediana vistas/impresiones 39 · likes 0
@@ -33,9 +33,6 @@ Actualizado: 09/12/2026 10:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-09T09:40 programado web:d0822ed1-e51c-4d9f-a6c4-dae7d13dd7c5|x 
-- 2026-12-09T10:00 depurado web:3d70f17c-b05e-4872-8c59-16896900e2d9|x no está en el carrusel del diario de hoy
-- 2026-12-09T10:00 depurado web:9bd74783-75ab-4e9b-b9aa-6277f1586f55|x no está en el carrusel del diario de hoy
 - 2026-12-09T10:00 depurado web:d46d1181-9d0f-4477-92f2-936c635aea62|x no está en el carrusel del diario de hoy
 - 2026-12-09T10:20 recibido web:a25794ab-a67b-4158-92c9-041e59f45209|x 
 - 2026-12-09T10:20 enviado web:30b82f39-37ea-4d69-9d56-cc18bc8d476a|x 
@@ -58,3 +55,6 @@ Actualizado: 09/12/2026 10:40 (hora AR) · ACTIVO
 - 2026-12-09T12:40 enviado web:cba812cc-7041-41f2-a53e-c09fc784237a|x 
 - 2026-12-09T13:00 programado bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok 
 - 2026-12-09T13:00 programado bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok 
+- 2026-12-09T14:00 enviado bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok 
+- 2026-12-09T14:00 enviado bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok 
+- 2026-12-09T14:00 enviado web:a3de0060-ca99-49da-81b3-d1332d640333|x 
