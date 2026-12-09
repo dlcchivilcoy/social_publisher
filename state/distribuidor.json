@@ -3700,25 +3700,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-amateur-chivilcoy-el-tach-define-a-sus-campeones-del-clausura",
    "volanta": "Fútbol Amateur"
   },
-  "web:65309b1d-d9d0-4b46-b399-b42821150c35": {
-   "categoria": "",
-   "descripcion": "El equipo femenino de Cadetes de Argentino se consagró bicampeón El equipo femenino de Cadetes del Club Argentino se consagró bicampeón del torneo organizado por la Asociación Juninense de Básquet.",
-   "generado": "2026-11-29T22:05:34.530Z",
-   "id": "web:65309b1d-d9d0-4b46-b399-b42821150c35",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_9081708cae794f74a4a9bb6905346a43~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-deportes-el-equipo-femenino-de-cadetes-de-argentino-se-consagro",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "El equipo femenino de Cadetes de Argentino se consagró bicampeón",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/junin-deportes-el-equipo-femenino-de-cadetes-de-argentino-se-consagro",
-   "volanta": "Junín · Deportes"
-  },
   "web:65dc5971-2872-4586-a497-7768525735bc": {
    "categoria": "",
    "descripcion": "Chivilcoy: El Olimpo se quedó con la Súper Final y cerró un Clausura a pura gloria El conjunto campeón de la fase regular superó 3-1 a Súper Moli en Benítez, se tomó revancha de la definición por penales de la liguilla y ratificó su vigencia en la Liga Chivilcoyana de Fútbol Amateur (Li.Ch.F.A.). El Olimpo volvió a levantar el trofeo mayor. El último sábado, en la localidad de Benítez, el equipo que había dominado la fase regular se consagró campeón del Torneo Clausura de la Liga Chivilcoyana...",
@@ -13275,31 +13256,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:65309b1d-d9d0-4b46-b399-b42821150c35|x": {
-   "actualizado": "2026-11-29T22:20:22.000Z",
-   "buffer_id": "",
-   "clave": "web:65309b1d-d9d0-4b46-b399-b42821150c35|x",
-   "creado": "2026-11-29T22:20:22.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-11-29T22:05:34.530Z",
-   "id": "web:65309b1d-d9d0-4b46-b399-b42821150c35",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-deportes-el-equipo-femenino-de-cadetes-de-argentino-se-consagro",
-   "noticia": "nota:junin-deportes-el-equipo-femenino-de-cadetes-de-argentino-se-consagro",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "El equipo femenino de Cadetes de Argentino se consagró bicampeón",
-   "urgente": false,
-   "vence": "2026-11-30T02:05:34.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:65dc5971-2872-4586-a497-7768525735bc|x": {
    "actualizado": "2026-12-01T12:40:16.000Z",
    "buffer_id": "6b0e9f6560becb60f747913c",
@@ -20780,7 +20736,6 @@
   "policiales:https://junin24.com/policiales/rapido-accionar-policial-en-junin-recuperan-una-motocicleta-robada-en-menos-de-dos-horas-tras-seguirla-por-las-camaras-del-com": "2026-11-18T00:40:14.000Z",
   "policiales:https://junin24.com/policiales/seis-allanamientos-en-junin-por-un-robo-secuestraron-cinco-celulares-y-aprehendieron-a-un-sospechoso": "2026-12-07T09:00:20.000Z",
   "policiales:https://laopinionline.ar/articulo/salto-secuestraron-una-camioneta-por-graves-infracciones-y-desarticularon-una-fiesta-clandestina": "2026-11-09T23:20:16.000Z",
-  "policiales:https://lobos24.com.ar/2026/11/09/policiales-robaron-3-millones-de-una-inmobiliaria-y-un-joven-murio-en-un-siniestro-vial/": "2026-11-09T22:40:14.000Z",
   "policiales:https://lobos24.com.ar/2026/11/24/informacion-de-prensa-cinco-procedimientos-policiales-en-lobos-demorados-por-robos-violacion-de-domicilio-y-desobediencia/": "2026-11-25T09:00:19.000Z",
   "policiales:https://lobos24.com.ar/2026/11/27/tres-sujetos-del-conurbano-aprehendidos-en-lobos-las-investigan-por-el-robo-de-ruedas-de-auxilio/": "2026-11-28T02:40:14.000Z",
   "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/": "2026-11-29T02:20:12.000Z",
