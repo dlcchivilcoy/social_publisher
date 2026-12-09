@@ -1,20 +1,20 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 09/12/2026 19:00 (hora AR) · ACTIVO
+Actualizado: 09/12/2026 19:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-09)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 5 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 3 | 2 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 5 |
+| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
 - X: conectado · Buffer: 21 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 3 enviadas + 5 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 6 enviadas + 2 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 38.5 · likes 0
@@ -22,7 +22,7 @@ Actualizado: 09/12/2026 19:00 (hora AR) · ACTIVO
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 53 · likes 0
 - X · Notas web: 85 con métricas · mediana vistas/impresiones 26 · likes 0
 - TikTok · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 136 · likes 1
-- TikTok · Reels del bot: 24 con métricas · mediana vistas/impresiones 162 · likes 1.5
+- TikTok · Reels del bot: 22 con métricas · mediana vistas/impresiones 167 · likes 2
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
@@ -33,15 +33,6 @@ Actualizado: 09/12/2026 19:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-09T18:40 enviado entrevistas:job00397|x 
-- 2026-12-09T18:40 programado entrevistas:job00398|x 
-- 2026-12-09T19:20 entrevista_aprobada entrevistas:job00399 
-- 2026-12-09T19:20 recibido bot:video_claudia_mxghmhab7jkz_01.mp4|x 
-- 2026-12-09T19:20 recibido bot:video_claudia_mxghmhab7jkz_01.mp4|tiktok 
-- 2026-12-09T19:20 recibido entrevistas:job00399|x 
-- 2026-12-09T19:20 recibido entrevistas:job00399|tiktok 
-- 2026-12-09T19:20 recibido web:1997c0d8-0f86-41c8-81bd-221df186a57e|x la misma noticia ya sale en X (Reels del bot, pendiente)
-- 2026-12-09T19:20 programado bot:video_claudia_mxghmhab7jkz_01.mp4|x 
 - 2026-12-09T19:20 programado entrevistas:job00399|x 
 - 2026-12-09T20:00 enviado bot:video_claudia_mxghmhab7jkz_01.mp4|x 
 - 2026-12-09T20:00 enviado entrevistas:job00398|x 
@@ -58,3 +49,12 @@ Actualizado: 09/12/2026 19:00 (hora AR) · ACTIVO
 - 2026-12-09T21:00 programado entrevistas:job00396|tiktok 
 - 2026-12-09T21:20 enviado bot:video_claudia_mxghmhab7jkz_01.mp4|tiktok 
 - 2026-12-09T21:20 enviado entrevistas:job00401|x 
+- 2026-12-09T22:20 recibido web:d29243eb-bc20-4d2a-90b5-01b8568b80b5|x 
+- 2026-12-09T22:20 recibido web:690fdd49-f2bd-4b38-9d66-e67ab27981a4|x 
+- 2026-12-09T22:20 recibido web:66d1e82c-c78e-4993-b4b1-c51a57b49009|x 
+- 2026-12-09T22:20 depurado web:d29243eb-bc20-4d2a-90b5-01b8568b80b5|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-09T22:20 depurado web:690fdd49-f2bd-4b38-9d66-e67ab27981a4|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-09T22:20 depurado web:66d1e82c-c78e-4993-b4b1-c51a57b49009|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-09T22:20 enviado entrevistas:job00398|tiktok 
+- 2026-12-09T22:20 enviado entrevistas:job00399|tiktok 
+- 2026-12-09T22:20 enviado entrevistas:job00401|tiktok 

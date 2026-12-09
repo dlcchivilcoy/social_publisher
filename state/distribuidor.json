@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 5,
-    "sent": 3
+    "scheduled": 2,
+    "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-09T21:20:14.000Z"
+   "visto": "2026-12-09T22:20:17.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 21
    },
    "pausado": false,
-   "visto": "2026-12-09T21:20:14.000Z"
+   "visto": "2026-12-09T22:20:17.000Z"
   }
  },
  "contenidos": {
@@ -347,48 +347,6 @@
    "video_mb": 7.9,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_8a1f0ba8a1083787.mp4",
    "youtube_url": "https://www.youtube.com/shorts/yzlyUzsqpKE"
-  },
-  "bot:video_matias-zucchi_mx27ghiddt15_01.mp4": {
-   "descripcion": "Se disputan las instancias decisivas del torneo local de Newcom, certamen que reúne a los mejores equipos de la ciudad en las instalaciones del Grilon Arena.\n\nLa competencia definió el desarrollo de los cruces finales correspondientes a las categorías +40 y +50, en una jornada deportiva centrada en la definición de ambas divisiones.\n\nEl torneo avanza en el mencionado recinto a la espera de conocer a los conjuntos consagrados en cada una de las categorías participantes.",
-   "duracion_seg": 95.4,
-   "generado": "2026-11-29T19:08:00.000Z",
-   "id": "bot:video_matias-zucchi_mx27ghiddt15_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-disputan-las-finales-del-torneo-local",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Se disputan las finales del torneo local de Newcom",
-   "urgente": false,
-   "video_bytes": 16516603,
-   "video_mb": 15.8,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1ea8407c60b7fdff.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/k5ATzMXCUm0"
-  },
-  "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4": {
-   "descripcion": "Se disputa la definición del básquet femenino en la categoría Cadetes con un triangular final que reúne a tres importantes equipos de la región.\n\nEn esta instancia decisiva compiten el Club Argentino de Chivilcoy, El Linqueño y Los Indios de Junín, quienes buscarán quedarse con el título del certamen.",
-   "duracion_seg": 89.6,
-   "generado": "2026-11-29T20:12:42.000Z",
-   "id": "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Se juega el triangular final de Cadetes en básquet femenino",
-   "urgente": false,
-   "video_bytes": 10127110,
-   "video_mb": 9.7,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_ae7e4772b4ec4db5.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/2kRWJV3ePTM"
   },
   "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4": {
    "descripcion": "El equipo femenino de Cadetes del Club Argentino logró coronarse bicampeón del certamen organizado por la Asociación Juninense de Básquet.\n\nDe esta manera, el conjunto de la institución sumó un nuevo título oficial a su palmarés en la competencia regional.\n\nEl logro reafirma el presente deportivo de la categoría en el marco del torneo que nuclea a los clubes de la mencionada asociación.",
@@ -3780,6 +3738,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-amateur-chivilcoy-el-olimpo-se-quedo-con-la-super-final-y",
    "volanta": "Fútbol Amateur"
   },
+  "web:66d1e82c-c78e-4993-b4b1-c51a57b49009": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Racing se consagró bicampeón en la categoría Juveniles CHIVILCOY.– Racing se consagró bicampeón de la categoría Juveniles tras triunfar ante San Lorenzo por 71 a 60, en un Estadio Norte colmado de gente. De esta manera, se coronó campeón del Torneo Apertura y del Clausura. Felicitaciones a todos, por más finales como esta.",
+   "generado": "2026-12-09T22:07:27.854Z",
+   "id": "web:66d1e82c-c78e-4993-b4b1-c51a57b49009",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_265ff3754a6b4ed7b462cb5f6ad53ea8~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-se-consagro-bicampeon-en-la-1",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Racing se consagró bicampeón en la categoría Juveniles",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-racing-se-consagro-bicampeon-en-la-1",
+   "volanta": "Chivilcoy · Deportes"
+  },
   "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095": {
    "categoria": "",
    "descripcion": "Alerta entre choferes de Uber en Chivilcoy tras reiterados intentos de robo CHIVILCOY.– Dos episodios ocurridos en las últimas semanas —uno en horario vespertino sobre la avenida 3 de Febrero y otro durante la madrugada en el barrio Fonavi— encendieron las alarmas entre conductores de aplicaciones y remiseros locales, quienes advierten sobre distintas modalidades delictivas y piden extremar precauciones. La denuncia de una ciudadana en las últimas horas se suma a otra que se conoció a fines...",
@@ -3798,6 +3775,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/preocupacion-en-el-sector-alerta-entre-choferes-de-uber-en-chivilcoy",
    "volanta": "Preocupación en el sector"
+  },
+  "web:690fdd49-f2bd-4b38-9d66-e67ab27981a4": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Gimnasia se consagró campeón del Torneo de Maxibásquet CHIVILCOY.– Gimnasia se consagró campeón del Torneo de Maxibásquet tras vencer a Mariano Moreno por 64 a 58, en un partido emotivo y bien jugado. Felicitaciones a todos.",
+   "generado": "2026-12-09T22:09:39.777Z",
+   "id": "web:690fdd49-f2bd-4b38-9d66-e67ab27981a4",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_49fcfcab20a44a7fa0235bd86462cd64~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-gimnasia-se-consagro-campeon-del-torneo",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Gimnasia se consagró campeón del Torneo de Maxibásquet",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-gimnasia-se-consagro-campeon-del-torneo",
+   "volanta": "Chivilcoy · Deportes"
   },
   "web:6aa3fc75-ed7f-4100-b099-6b11426478f3": {
    "categoria": "",
@@ -4995,6 +4991,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-formativo-argentino-de-chivilcoy-es-subcampeon-en-cadetes-y",
    "volanta": "Básquet formativo"
+  },
+  "web:d29243eb-bc20-4d2a-90b5-01b8568b80b5": {
+   "categoria": "",
+   "descripcion": "Lobos venció a Atlético 9 de Julio y logró el tercer puesto Por el torneo de Maxibásquet, Lobos logró la tercera posición tras vencer a Atlético 9 de Julio por 54 a 44. Felicitaciones.",
+   "generado": "2026-12-09T22:12:18.823Z",
+   "id": "web:d29243eb-bc20-4d2a-90b5-01b8568b80b5",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_9ff29e2313c541ab98fbb3f020f151e4~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-lobos-vencio-a-atletico-9-de-julio-y-logro-el",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Lobos venció a Atlético 9 de Julio y logró el tercer puesto",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-lobos-vencio-a-atletico-9-de-julio-y-logro-el",
+   "volanta": "Chivilcoy · Deportes"
   },
   "web:d36fb9a2-42cf-48b6-8d6b-12a9d36b1aa5": {
    "categoria": "",
@@ -6556,84 +6571,6 @@
    "vence": "2026-12-09T21:13:21.000Z",
    "video_bytes": 8282036,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_8a1f0ba8a1083787.mp4",
-   "viral": false
-  },
-  "bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T22:00:29.000Z",
-   "buffer_id": "6b0c92687409e3e862afd5b3",
-   "categoria": "",
-   "clave": "bot:video_matias-zucchi_mx27ghiddt15_01.mp4|tiktok",
-   "creado": "2026-11-29T19:20:13.000Z",
-   "dueAt": "2026-11-29T21:23:24.000Z",
-   "enviado": "2026-11-29T21:24:13.282Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-29T19:08:00.000Z",
-   "id": "bot:video_matias-zucchi_mx27ghiddt15_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7713707164052868353",
-   "metricas": {
-    "averageTimeWatched": 3.3,
-    "comments": 0,
-    "engagementRate": 0,
-    "reach": 57,
-    "reactions": 0,
-    "shares": 0,
-    "totalTimeWatched": 9.47,
-    "views": 133
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-disputan-las-finales-del-torneo-local",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Se disputan las finales del torneo local de Newcom\n\nLos mejores equipos de la ciudad definen los cruces decisivos de las categorías +40 y +50 en las instalaciones del Grilon Arena. La jornada deportiva avanza en dicho recinto a la espera de conocer a los conjuntos consagrados del certamen.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-disputan-las-finales-del-torneo-local\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Se disputan las finales del torneo local de Newcom",
-   "urgente": false,
-   "vence": "2026-12-01T19:08:00.000Z",
-   "video_bytes": 16516603,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1ea8407c60b7fdff.mp4",
-   "viral": false
-  },
-  "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|tiktok": {
-   "actualizado": "2026-11-29T22:00:29.000Z",
-   "buffer_id": "6b0c9265ccd88670282ce551",
-   "categoria": "",
-   "clave": "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4|tiktok",
-   "creado": "2026-11-29T20:20:15.000Z",
-   "dueAt": "2026-11-29T21:03:02.000Z",
-   "enviado": "2026-11-29T21:04:58.880Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-29T20:12:42.000Z",
-   "id": "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7713701458218175745",
-   "metricas": {
-    "averageTimeWatched": 3.08,
-    "comments": 0,
-    "engagementRate": 0.85,
-    "reach": 32,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 7.38,
-    "views": 118
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Se juega el triangular final de Cadetes en básquet femenino\n\nSe disputa la definición del básquet femenino en la categoría Cadetes con un triangular final que reúne a tres importantes equipos de la región. En esta instancia decisiva compiten el Club Argentino de Chivilcoy, El Linqueño y Los Indios de Junín, quienes buscarán quedarse con el título del certamen.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Se juega el triangular final de Cadetes en básquet femenino",
-   "urgente": false,
-   "vence": "2026-12-01T20:12:42.000Z",
-   "video_bytes": 10127110,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_ae7e4772b4ec4db5.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok": {
@@ -9791,19 +9728,20 @@
    "viral": false
   },
   "entrevistas:job00398|tiktok": {
-   "actualizado": "2026-12-09T21:00:29.000Z",
+   "actualizado": "2026-12-09T22:20:17.000Z",
    "buffer_id": "6b19c1760bc8ffd6c695b999",
    "categoria": "",
    "clave": "entrevistas:job00398|tiktok",
    "creado": "2026-12-09T18:40:16.000Z",
    "dueAt": "2026-12-09T22:03:03.000Z",
+   "enviado": "2026-12-09T22:05:35.383Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T18:40:16.000Z",
    "id": "entrevistas:job00398",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7717428460821417236",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9848,19 +9786,20 @@
    "viral": false
   },
   "entrevistas:job00399|tiktok": {
-   "actualizado": "2026-12-09T21:00:29.000Z",
+   "actualizado": "2026-12-09T22:20:17.000Z",
    "buffer_id": "6b19c175b612582ec321c972",
    "categoria": "",
    "clave": "entrevistas:job00399|tiktok",
    "creado": "2026-12-09T19:20:25.000Z",
    "dueAt": "2026-12-09T21:43:15.000Z",
+   "enviado": "2026-12-09T21:44:58.723Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T19:20:25.000Z",
    "id": "entrevistas:job00399",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7717423129240325384",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9905,19 +9844,20 @@
    "viral": false
   },
   "entrevistas:job00401|tiktok": {
-   "actualizado": "2026-12-09T21:00:29.000Z",
+   "actualizado": "2026-12-09T22:20:17.000Z",
    "buffer_id": "6b19c173a7edc30928c4d098",
    "categoria": "",
    "clave": "entrevistas:job00401|tiktok",
    "creado": "2026-12-09T21:00:19.000Z",
    "dueAt": "2026-12-09T21:23:24.000Z",
+   "enviado": "2026-12-09T21:25:13.550Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T21:00:19.000Z",
    "id": "entrevistas:job00401",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7717418058460957973",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -13398,6 +13338,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:66d1e82c-c78e-4993-b4b1-c51a57b49009|x": {
+   "actualizado": "2026-12-09T22:20:17.000Z",
+   "buffer_id": "",
+   "clave": "web:66d1e82c-c78e-4993-b4b1-c51a57b49009|x",
+   "creado": "2026-12-09T22:20:14.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-09T22:07:27.854Z",
+   "id": "web:66d1e82c-c78e-4993-b4b1-c51a57b49009",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-se-consagro-bicampeon-en-la-1",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-racing-se-consagro-bicampeon-en-la-1",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Racing se consagró bicampeón en la categoría Juveniles\n\nEl equipo venció a San Lorenzo por 71 a 60 en un Estadio Norte colmado. De esta manera, se coronó campeón del Torneo Apertura y del Clausura.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-se-consagro-bicampeon-en-la-1",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Racing se consagró bicampeón en la categoría Juveniles",
+   "urgente": false,
+   "vence": "2026-12-10T02:07:27.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095|x": {
    "actualizado": "2026-12-08T09:21:00.000Z",
    "buffer_id": "6b17c81dba8b7883dc95cb71",
@@ -13432,6 +13399,33 @@
    "titulo": "Alerta entre choferes de Uber en Chivilcoy tras reiterados intentos de robo",
    "urgente": false,
    "vence": "2026-12-08T13:04:07.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:690fdd49-f2bd-4b38-9d66-e67ab27981a4|x": {
+   "actualizado": "2026-12-09T22:20:17.000Z",
+   "buffer_id": "",
+   "clave": "web:690fdd49-f2bd-4b38-9d66-e67ab27981a4|x",
+   "creado": "2026-12-09T22:20:14.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-09T22:09:39.777Z",
+   "id": "web:690fdd49-f2bd-4b38-9d66-e67ab27981a4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-gimnasia-se-consagro-campeon-del-torneo",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-gimnasia-se-consagro-campeon-del-torneo",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Gimnasia se consagró campeón del Torneo de Maxibásquet\n\nCHIVILCOY.– Gimnasia se consagró campeón del Torneo de Maxibásquet tras vencer a Mariano Moreno por 64 a 58, en un partido emotivo y bien jugado. Felicitaciones a todos.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-gimnasia-se-consagro-campeon-del-torneo",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Gimnasia se consagró campeón del Torneo de Maxibásquet",
+   "urgente": false,
+   "vence": "2026-12-10T02:09:39.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -15585,6 +15579,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:d29243eb-bc20-4d2a-90b5-01b8568b80b5|x": {
+   "actualizado": "2026-12-09T22:20:17.000Z",
+   "buffer_id": "",
+   "clave": "web:d29243eb-bc20-4d2a-90b5-01b8568b80b5|x",
+   "creado": "2026-12-09T22:20:14.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-09T22:12:18.823Z",
+   "id": "web:d29243eb-bc20-4d2a-90b5-01b8568b80b5",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-lobos-vencio-a-atletico-9-de-julio-y-logro-el",
+   "noticia": "nota:chivilcoy-deportes-lobos-vencio-a-atletico-9-de-julio-y-logro-el",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Lobos venció a Atlético 9 de Julio y logró el tercer puesto\n\nPor el torneo de Maxibásquet, Lobos logró la tercera posición tras vencer a Atlético 9 de Julio por 54 a 44. Felicitaciones.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-lobos-vencio-a-atletico-9-de-julio-y-logro-el",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Lobos venció a Atlético 9 de Julio y logró el tercer puesto",
+   "urgente": false,
+   "vence": "2026-12-10T02:12:18.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:d36fb9a2-42cf-48b6-8d6b-12a9d36b1aa5|x": {
    "actualizado": "2026-12-01T09:20:20.000Z",
    "buffer_id": "6b0e8efcf3f7339c64955575",
@@ -16337,66 +16358,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00376",
-   "cuando": "2026-12-02T19:40:23.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00376|x",
-   "cuando": "2026-12-02T19:40:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00376|tiktok",
-   "cuando": "2026-12-02T19:40:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00374|x",
-   "cuando": "2026-12-02T19:40:31.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128198105233248543"
-  },
-  {
-   "clave": "entrevistas:job00375|x",
-   "cuando": "2026-12-02T19:40:31.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128208162469626248"
-  },
-  {
-   "buffer_id": "6b10742fab56a3562a3065f4",
-   "clave": "entrevistas:job00376|x",
-   "cuando": "2026-12-02T19:40:31.000Z",
-   "dueAt": "2026-12-02T19:42:40.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00376|x",
-   "cuando": "2026-12-02T21:00:40.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128213363398230333"
-  },
-  {
-   "buffer_id": "6b1086fb47f2388f26465cc8",
-   "clave": "entrevistas:job00376|tiktok",
-   "cuando": "2026-12-02T21:01:20.000Z",
-   "dueAt": "2026-12-02T21:03:31.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b10870d06e10dd98ffc4bf6",
-   "clave": "entrevistas:job00375|tiktok",
-   "cuando": "2026-12-02T21:01:20.000Z",
-   "dueAt": "2026-12-02T21:23:45.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b1087149850d5cafe688ccb",
    "clave": "entrevistas:job00374|tiktok",
@@ -20506,6 +20467,66 @@
    "cuando": "2026-12-09T21:20:14.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2130770472652480513"
+  },
+  {
+   "clave": "web:d29243eb-bc20-4d2a-90b5-01b8568b80b5|x",
+   "cuando": "2026-12-09T22:20:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:690fdd49-f2bd-4b38-9d66-e67ab27981a4|x",
+   "cuando": "2026-12-09T22:20:15.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:66d1e82c-c78e-4993-b4b1-c51a57b49009|x",
+   "cuando": "2026-12-09T22:20:17.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:d29243eb-bc20-4d2a-90b5-01b8568b80b5|x",
+   "cuando": "2026-12-09T22:20:17.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:690fdd49-f2bd-4b38-9d66-e67ab27981a4|x",
+   "cuando": "2026-12-09T22:20:17.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:66d1e82c-c78e-4993-b4b1-c51a57b49009|x",
+   "cuando": "2026-12-09T22:20:17.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "entrevistas:job00398|tiktok",
+   "cuando": "2026-12-09T22:20:17.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7717428460821417236"
+  },
+  {
+   "clave": "entrevistas:job00399|tiktok",
+   "cuando": "2026-12-09T22:20:17.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7717423129240325384"
+  },
+  {
+   "clave": "entrevistas:job00401|tiktok",
+   "cuando": "2026-12-09T22:20:17.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7717418058460957973"
   }
  ],
  "tandas": {
@@ -20543,7 +20564,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-09",
- "ultima_sync": "2026-12-09T21:20:14.000Z",
+ "ultima_sync": "2026-12-09T22:20:17.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20853,7 +20874,6 @@
   "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco": "2026-11-29T09:00:17.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-28-21-14-0-esclarecieron-dos-robos-en-distintos-puntos-de-junin-y-aprehendieron-a-los-autores": "2026-11-29T02:20:12.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales": "2026-12-08T02:20:15.000Z",
-  "policiales:https://www.lamanana.com.ar/buscan-a-joven-que-habria-sido-asesinado-en-un-ajuste-de-cuentas/": "2026-11-09T22:20:15.000Z",
   "policiales:https://www.lamanana.com.ar/detuvieron-a-un-hombre-por-violencia-de-genero-reiterada/": "2026-11-19T02:20:21.000Z",
   "policiales:https://www.lamanana.com.ar/perdidas-totales-tras-el-incendio-de-una-vivienda/": "2026-11-20T02:20:19.000Z",
   "policiales:https://www.lamanana.com.ar/secuestraron-seis-vehiculos-y-detectaron-un-caso-de-alcoholemia-en-operativos-de-transito/": "2026-11-13T22:20:13.000Z",
@@ -21079,7 +21099,9 @@
   "web:65309b1d-d9d0-4b46-b399-b42821150c35": "2026-11-29T22:20:22.000Z",
   "web:65dc5971-2872-4586-a497-7768525735bc": "2026-12-01T09:09:13.000Z",
   "web:6660aa77-72e5-4b87-ac3a-0c96160d4930": "2026-11-15T01:00:17.000Z",
+  "web:66d1e82c-c78e-4993-b4b1-c51a57b49009": "2026-12-09T22:20:14.000Z",
   "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095": "2026-12-08T09:04:18.000Z",
+  "web:690fdd49-f2bd-4b38-9d66-e67ab27981a4": "2026-12-09T22:20:14.000Z",
   "web:692034a6-2c77-4c88-827a-99bbd456a36c": "2026-11-18T10:02:51.000Z",
   "web:69649be8-12b5-49fe-a08e-169906bb6799": "2026-11-19T09:05:46.000Z",
   "web:69c39de9-a005-4224-84c8-d634ead4dc59": "2026-11-12T10:02:44.000Z",
@@ -21284,6 +21306,7 @@
   "web:d1ebd2a7-949f-44a4-aa1c-fc5c477ac5f9": "2026-11-10T15:00:21.000Z",
   "web:d1ed8261-7eab-4e57-97b0-fe69b793a107": "2026-11-16T10:03:28.000Z",
   "web:d26cf0c8-ecfc-4aac-a8d9-6f44e56b77d5": "2026-11-26T09:06:23.000Z",
+  "web:d29243eb-bc20-4d2a-90b5-01b8568b80b5": "2026-12-09T22:20:14.000Z",
   "web:d29b119d-8f9b-47c4-8582-f320c151dbba": "2026-11-23T09:03:47.000Z",
   "web:d36fb9a2-42cf-48b6-8d6b-12a9d36b1aa5": "2026-12-01T09:09:13.000Z",
   "web:d45928cf-7fdb-4476-904f-f002db28e6f3": "2026-11-25T09:03:59.000Z",
