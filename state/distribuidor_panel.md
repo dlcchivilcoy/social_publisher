@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 09/12/2026 15:20 (hora AR) · ACTIVO
+Actualizado: 09/12/2026 15:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-09)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -14,7 +14,7 @@ Actualizado: 09/12/2026 15:20 (hora AR) · ACTIVO
 
 ## Canales
 - X: conectado · Buffer: 20 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 2 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 2 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 38.5 · likes 0
@@ -27,7 +27,8 @@ Actualizado: 09/12/2026 15:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
+- TikTok · Recortes de entrevistas · Antonella Petrucelli: La clave para vender en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Martín Etcheverría: "El que rompe paga" en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Federico Molina: "La depresión se disfraza en una sonrisa" — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -35,11 +36,6 @@ Actualizado: 09/12/2026 15:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-09T11:00 programado web:23622070-b721-4bb0-aa56-f1510c128486|x 
-- 2026-12-09T11:20 programado web:cba812cc-7041-41f2-a53e-c09fc784237a|x 
-- 2026-12-09T11:40 enviado web:1d49eafd-6690-44ac-b4a0-e128d4c2f898|x 
-- 2026-12-09T11:40 enviado web:6bb0e954-68a6-4c77-8d29-6fd347a3026f|x 
-- 2026-12-09T11:40 enviado web:9fdeaafc-25af-4a45-9acb-9ac2147ac796|x 
 - 2026-12-09T11:40 enviado web:d0822ed1-e51c-4d9f-a6c4-dae7d13dd7c5|x 
 - 2026-12-09T11:40 enviado web:ebf5b9f8-f9b6-4fdb-9590-b83843460bc0|x 
 - 2026-12-09T11:40 programado web:a3de0060-ca99-49da-81b3-d1332d640333|x 
@@ -60,3 +56,8 @@ Actualizado: 09/12/2026 15:20 (hora AR) · ACTIVO
 - 2026-12-09T17:40 recibido entrevistas:job00397|tiktok 
 - 2026-12-09T17:40 enviado entrevistas:job00396|x 
 - 2026-12-09T17:40 programado entrevistas:job00397|x 
+- 2026-12-09T18:40 entrevista_aprobada entrevistas:job00398 
+- 2026-12-09T18:40 recibido entrevistas:job00398|x 
+- 2026-12-09T18:40 recibido entrevistas:job00398|tiktok 
+- 2026-12-09T18:40 enviado entrevistas:job00397|x 
+- 2026-12-09T18:40 programado entrevistas:job00398|x 

@@ -12,12 +12,12 @@
    "limite_buffer": {
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
-    "limit": 25,
+    "limit": 30,
     "scheduled": 0,
     "sent": 2
    },
    "pausado": false,
-   "visto": "2026-12-09T17:40:17.000Z"
+   "visto": "2026-12-09T18:40:18.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-09T17:40:17.000Z"
+   "visto": "2026-12-09T18:40:18.000Z"
   }
  },
  "contenidos": {
@@ -1250,6 +1250,27 @@
    "video_mb": 25.3,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00397.mp4",
    "youtube_url": "https://youtu.be/sVLxba2QPZg"
+  },
+  "entrevistas:job00398": {
+   "descripcion": "Antonella Petrucelli, de Desprender para Aprender en Chivilcoy, explica por qué mostrarse genuino y trabajar la confianza interna es fundamental para lograr ventas. Compartió sus reflexiones en la previa del cierre de talleres y la feria en el Anfiteatro Municipal.",
+   "duracion_seg": null,
+   "entrevistado": "Vanesa Gómez",
+   "generado": "2026-12-09T18:40:16.000Z",
+   "id": "entrevistas:job00398",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Antonella Petrucelli: La clave para vender en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 39085540,
+   "video_mb": 37.3,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00398.mp4",
+   "youtube_url": "https://youtu.be/k5e7Y-IT6gI"
   },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": {
    "categoria": "otro_policial",
@@ -9713,18 +9734,19 @@
    "viral": false
   },
   "entrevistas:job00397|x": {
-   "actualizado": "2026-12-09T17:40:18.000Z",
+   "actualizado": "2026-12-09T18:40:18.000Z",
    "buffer_id": "6b199283ee6f990f2eb87ed9",
    "clave": "entrevistas:job00397|x",
    "creado": "2026-12-09T17:40:15.000Z",
    "dueAt": "2026-12-09T17:42:57.000Z",
+   "enviado": "2026-12-09T17:43:08.502Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T17:40:15.000Z",
    "id": "entrevistas:job00397",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130719910884004308",
    "nota_url": "",
    "noticia": "titulo:chivilcoy-etcheverria-martin-paga-rompe",
    "origen": "entrevistas",
@@ -9738,6 +9760,62 @@
    "vence": "2026-12-09T19:40:15.000Z",
    "video_bytes": 26512733,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00397.mp4",
+   "viral": false
+  },
+  "entrevistas:job00398|tiktok": {
+   "actualizado": "2026-12-09T18:40:16.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00398|tiktok",
+   "creado": "2026-12-09T18:40:16.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-09T18:40:16.000Z",
+   "id": "entrevistas:job00398",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Antonella Petrucelli: La clave para vender en Chivilcoy\n\nAntonella Petrucelli, de Desprender para Aprender en Chivilcoy, explica por qué mostrarse genuino y trabajar la confianza interna es fundamental para lograr ventas. Compartió sus reflexiones en la previa del cierre de talleres y la feria en el Anfiteatro Municipal.\n\nhttps://youtu.be/k5e7Y-IT6gI\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Antonella Petrucelli: La clave para vender en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-11T18:40:16.000Z",
+   "video_bytes": 39085540,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00398.mp4",
+   "viral": false
+  },
+  "entrevistas:job00398|x": {
+   "actualizado": "2026-12-09T18:40:19.000Z",
+   "buffer_id": "6b19a094061574e6b2e0483f",
+   "clave": "entrevistas:job00398|x",
+   "creado": "2026-12-09T18:40:16.000Z",
+   "dueAt": "2026-12-09T18:42:24.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-09T18:40:16.000Z",
+   "id": "entrevistas:job00398",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:antonella-chivilcoy-clave-petrucelli-vender",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Antonella Petrucelli: La clave para vender en Chivilcoy\n\nAntonella Petrucelli, de Desprender para Aprender, explicó que mostrarse genuino y trabajar la confianza interna es clave para lograr ventas. Lo hizo antes del cierre de talleres y la feria.\n\nhttps://youtu.be/k5e7Y-IT6gI",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Antonella Petrucelli: La clave para vender en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-09T20:40:16.000Z",
+   "video_bytes": 39085540,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00398.mp4",
    "viral": false
   },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html|x": {
@@ -16142,39 +16220,6 @@
  },
  "registro": [
   {
-   "clave": "web:8fb46c64-5502-4908-980a-45e39acb4f77|x",
-   "cuando": "2026-12-02T13:20:20.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128099299518980140"
-  },
-  {
-   "clave": "web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297|x",
-   "cuando": "2026-12-02T13:20:20.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128106849257890192"
-  },
-  {
-   "clave": "entrevistas:job00372",
-   "cuando": "2026-12-02T17:00:22.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00372|x",
-   "cuando": "2026-12-02T17:00:27.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00372|tiktok",
-   "cuando": "2026-12-02T17:00:27.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "buffer_id": "6b104eb626f83a23d9d0ed08",
    "clave": "entrevistas:job00372|x",
    "cuando": "2026-12-02T17:00:39.000Z",
@@ -20309,6 +20354,40 @@
    "cuando": "2026-12-09T17:40:20.000Z",
    "dueAt": "2026-12-09T17:42:57.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00398",
+   "cuando": "2026-12-09T18:40:16.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00398|x",
+   "cuando": "2026-12-09T18:40:18.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00398|tiktok",
+   "cuando": "2026-12-09T18:40:18.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00397|x",
+   "cuando": "2026-12-09T18:40:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130719910884004308"
+  },
+  {
+   "buffer_id": "6b19a094061574e6b2e0483f",
+   "clave": "entrevistas:job00398|x",
+   "cuando": "2026-12-09T18:40:20.000Z",
+   "dueAt": "2026-12-09T18:42:24.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20346,7 +20425,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-09",
- "ultima_sync": "2026-12-09T17:40:17.000Z",
+ "ultima_sync": "2026-12-09T18:40:18.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20414,7 +20493,6 @@
   "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4": "2026-12-05T18:40:16.000Z",
   "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4": "2026-12-05T22:00:19.000Z",
   "bot:video_matias-zucchi_mxb17565hl8d_01.mp4": "2026-12-05T23:40:24.000Z",
-  "entrevistas:job00292": "2026-11-09T18:40:17.000Z",
   "entrevistas:job00293": "2026-11-09T21:00:19.000Z",
   "entrevistas:job00294": "2026-11-10T17:00:19.000Z",
   "entrevistas:job00295": "2026-11-10T17:40:15.000Z",
@@ -20522,6 +20600,7 @@
   "entrevistas:job00395": "2026-12-08T20:00:21.000Z",
   "entrevistas:job00396": "2026-12-09T17:20:12.000Z",
   "entrevistas:job00397": "2026-12-09T17:40:15.000Z",
+  "entrevistas:job00398": "2026-12-09T18:40:16.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
