@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 09/12/2026 08:00 (hora AR) · ACTIVO
+Actualizado: 09/12/2026 08:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-09)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 09/12/2026 08:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 3 | 7 | 2 | 0 | 0 | 4 |
+| Notas web | X | 15 | 3 | 8 | 1 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,9 +27,8 @@ Actualizado: 09/12/2026 08:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (3 esperando)
 - X · Notas web · Copa de Club: definiciones al límite y una final entre amigos a 36 hoyos — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Ariel Sívori conquistó el 102° Criterium de Apertura en Mercedes — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · Chacinados El Pato inauguró su nuevo local en la avenida Colón — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Racing y San Lorenzo disputan la final de Juveniles — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -37,7 +36,6 @@ Actualizado: 09/12/2026 08:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-09T09:04 recibido web:1d49eafd-6690-44ac-b4a0-e128d4c2f898|x 
 - 2026-12-09T09:04 recibido web:3d70f17c-b05e-4872-8c59-16896900e2d9|x 
 - 2026-12-09T09:04 recibido web:7f2feee8-bf6a-4cf3-8a68-ccefb826d554|x 
 - 2026-12-09T09:05 recibido web:9bd74783-75ab-4e9b-b9aa-6277f1586f55|x 
@@ -62,3 +60,4 @@ Actualizado: 09/12/2026 08:00 (hora AR) · ACTIVO
 - 2026-12-09T10:40 programado web:a25794ab-a67b-4158-92c9-041e59f45209|x 
 - 2026-12-09T11:00 depurado web:a25794ab-a67b-4158-92c9-041e59f45209|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-09T11:00 programado web:23622070-b721-4bb0-aa56-f1510c128486|x 
+- 2026-12-09T11:20 programado web:cba812cc-7041-41f2-a53e-c09fc784237a|x 
