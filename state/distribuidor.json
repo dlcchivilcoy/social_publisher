@@ -3035,25 +3035,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/liga-nacional-de-basquet-chivilcoy-cosecha-repartida-en-el-area",
    "volanta": "Liga Nacional de Básquet"
   },
-  "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Comenzó la primera edición del Cross Country en el Club La Pampa CHIVILCOY.– Comenzó la primera edición del Cross Country en el Club La Pampa. Se corren 6 y 12 kilómetros y se realiza una caminata.",
-   "generado": "2026-11-29T12:49:15.037Z",
-   "id": "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_b7be004c5bc944fa89442c262ab0ce46~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Comenzó la primera edición del Cross Country en el Club La Pampa",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
-   "volanta": "Chivilcoy · Deportes"
-  },
   "web:2c11593b-0cdf-42ad-9906-1320e44772ea": {
    "categoria": "",
    "descripcion": "Chivilcoy: Dos personas resultaron heridas tras un choque de motos Dos motocicletas colisionaron este jueves 3 de diciembre por la tarde en la intersección de la avenida Bernardo de Irigoyen y la calle Pueyrredón, en Chivilcoy. Una mujer que circulaba en uno de los rodados recibió asistencia del SAME y fue trasladada de urgencia al Hospital Municipal; la información preliminar indica que presentaba una fractura expuesta. Por su parte, el conductor de la otra moto, un joven, habría sufrido...",
@@ -6431,15 +6412,15 @@
    "viral": false
   },
   "bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok": {
-   "actualizado": "2026-12-09T00:40:14.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-09T13:00:33.000Z",
+   "buffer_id": "6b195105ceb57c9fba4d59b6",
    "categoria": "",
    "clave": "bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok",
    "creado": "2026-12-09T00:40:14.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-09T13:23:19.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-09T00:27:56.000Z",
    "id": "bot:video_claudia_mxfdgzzzvc4n_01.mp4",
    "intentos": 0,
@@ -6488,15 +6469,15 @@
    "viral": false
   },
   "bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok": {
-   "actualizado": "2026-12-09T01:00:18.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-09T13:00:33.000Z",
+   "buffer_id": "6b1950fe458ff35f2f6ae724",
    "categoria": "",
    "clave": "bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok",
    "creado": "2026-12-09T01:00:18.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-09T13:03:34.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-09T00:51:26.000Z",
    "id": "bot:video_claudia_mxfeafrsk8ov_01.mp4",
    "intentos": 0,
@@ -12051,31 +12032,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3|x": {
-   "actualizado": "2026-11-29T13:00:22.000Z",
-   "buffer_id": "",
-   "clave": "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3|x",
-   "creado": "2026-11-29T13:00:22.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-11-29T12:49:15.037Z",
-   "id": "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
-   "noticia": "nota:chivilcoy-deportes-chivilcoy-comenzo-la-primera-edicion-del-cross",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Comenzó la primera edición del Cross Country en el Club La Pampa",
-   "urgente": false,
-   "vence": "2026-11-29T16:49:15.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:2c11593b-0cdf-42ad-9906-1320e44772ea|x": {
    "actualizado": "2026-12-03T20:40:30.000Z",
    "buffer_id": "",
@@ -16323,20 +16279,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b0ffef036ff560ac7a4ab25",
-   "clave": "web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297|x",
-   "cuando": "2026-12-02T11:20:16.000Z",
-   "dueAt": "2026-12-02T12:39:38.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1003a4d81ea3f70eb799c3",
-   "clave": "web:2505286e-937a-470b-a348-9e73015a10fd|x",
-   "cuando": "2026-12-02T11:40:20.000Z",
-   "dueAt": "2026-12-02T12:54:31.000Z",
-   "evento": "programado"
-  },
-  {
    "buffer_id": "6b1003a436ff560ac7a6c1d9",
    "clave": "web:558f0d94-273c-4721-81b6-81b89b26deeb|x",
    "cuando": "2026-12-02T11:40:20.000Z",
@@ -20491,11 +20433,24 @@
    "cuando": "2026-12-09T12:40:23.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2130643383769092254"
+  },
+  {
+   "buffer_id": "6b1950fe458ff35f2f6ae724",
+   "clave": "bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok",
+   "cuando": "2026-12-09T13:00:55.000Z",
+   "dueAt": "2026-12-09T13:03:34.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b195105ceb57c9fba4d59b6",
+   "clave": "bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok",
+   "cuando": "2026-12-09T13:00:55.000Z",
+   "dueAt": "2026-12-09T13:23:19.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-11-29 10",
    "2026-11-29 18",
    "2026-11-29 21",
    "2026-11-30 10",
@@ -20524,7 +20479,8 @@
    "2026-12-07 21",
    "2026-12-08 10",
    "2026-12-08 18",
-   "2026-12-08 21"
+   "2026-12-08 21",
+   "2026-12-09 10"
   ]
  },
  "ultima_limpieza_release": "2026-12-09",
