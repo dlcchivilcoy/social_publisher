@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-09T11:40:16.000Z"
+   "visto": "2026-12-09T12:40:23.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 1,
-    "sent": 22
+    "sent": 21
    },
    "pausado": false,
-   "visto": "2026-12-09T11:40:16.000Z"
+   "visto": "2026-12-09T12:40:23.000Z"
   }
  },
  "contenidos": {
@@ -11855,19 +11855,20 @@
    "viral": false
   },
   "web:23622070-b721-4bb0-aa56-f1510c128486|x": {
-   "actualizado": "2026-12-09T11:00:26.000Z",
+   "actualizado": "2026-12-09T12:40:23.000Z",
    "buffer_id": "6b1934d00c15b9308664bd16",
    "clave": "web:23622070-b721-4bb0-aa56-f1510c128486|x",
    "creado": "2026-12-09T09:04:06.000Z",
    "dueAt": "2026-12-09T12:23:03.000Z",
+   "enviado": "2026-12-09T12:23:15.960Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T09:02:57.059Z",
    "id": "web:23622070-b721-4bb0-aa56-f1510c128486",
    "ig_hora": "2026-12-09T12:23:41.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130639411406581984",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-todo-listo-para-las-semifinales-de-la",
    "noticia": "nota:futbol-amateur-chivilcoy-todo-listo-para-las-semifinales-de-la",
    "origen": "web",
@@ -13386,19 +13387,20 @@
    "viral": false
   },
   "web:6aa3fc75-ed7f-4100-b099-6b11426478f3|x": {
-   "actualizado": "2026-12-09T10:40:23.000Z",
+   "actualizado": "2026-12-09T12:40:23.000Z",
    "buffer_id": "6b193018eb5b90a482048705",
    "clave": "web:6aa3fc75-ed7f-4100-b099-6b11426478f3|x",
    "creado": "2026-12-09T09:04:06.000Z",
    "dueAt": "2026-12-09T11:53:24.000Z",
+   "enviado": "2026-12-09T11:53:31.136Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T09:02:49.363Z",
    "id": "web:6aa3fc75-ed7f-4100-b099-6b11426478f3",
    "ig_hora": "2026-12-09T11:53:41.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130631925454803147",
    "nota_url": "https://www.diariolacampaña.com.ar/n/padel-chivilcoy-gran-actuacion-de-francisco-britos-y-nicolas-de-marco",
    "noticia": "nota:padel-chivilcoy-gran-actuacion-de-francisco-britos-y-nicolas-de-marco",
    "origen": "web",
@@ -15384,19 +15386,20 @@
    "viral": false
   },
   "web:cba812cc-7041-41f2-a53e-c09fc784237a|x": {
-   "actualizado": "2026-12-09T11:20:13.000Z",
+   "actualizado": "2026-12-09T12:40:23.000Z",
    "buffer_id": "6b19396d9ed241940f4fd11c",
    "clave": "web:cba812cc-7041-41f2-a53e-c09fc784237a|x",
    "creado": "2026-12-09T09:04:06.000Z",
    "dueAt": "2026-12-09T12:38:54.000Z",
+   "enviado": "2026-12-09T12:39:03.316Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T09:03:01.095Z",
    "id": "web:cba812cc-7041-41f2-a53e-c09fc784237a",
    "ig_hora": "2026-12-09T12:38:41.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130643383769092254",
    "nota_url": "https://www.diariolacampaña.com.ar/n/ciclismo-chivilcoy-ariel-sivori-conquisto-el-102-criterium-de",
    "noticia": "nota:ciclismo-chivilcoy-ariel-sivori-conquisto-el-102-criterium-de",
    "origen": "web",
@@ -16319,25 +16322,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:96abf834-8713-4342-84e2-e2457f8b7222|x",
-   "cuando": "2026-12-02T11:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128072875307339782"
-  },
-  {
-   "clave": "web:b08b37b4-7904-45da-9512-3f9ee96490cd|x",
-   "cuando": "2026-12-02T11:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128065262708560321"
-  },
-  {
-   "buffer_id": "6b0ffa4c35fbc47cf96c0f24",
-   "clave": "web:4df76dac-c10e-4473-82f5-03f3255f7eb3|x",
-   "cuando": "2026-12-02T11:00:30.000Z",
-   "dueAt": "2026-12-02T12:24:15.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b0ffef036ff560ac7a4ab25",
    "clave": "web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297|x",
@@ -20489,6 +20473,24 @@
    "cuando": "2026-12-09T11:40:17.000Z",
    "dueAt": "2026-12-09T12:53:03.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:23622070-b721-4bb0-aa56-f1510c128486|x",
+   "cuando": "2026-12-09T12:40:23.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130639411406581984"
+  },
+  {
+   "clave": "web:6aa3fc75-ed7f-4100-b099-6b11426478f3|x",
+   "cuando": "2026-12-09T12:40:23.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130631925454803147"
+  },
+  {
+   "clave": "web:cba812cc-7041-41f2-a53e-c09fc784237a|x",
+   "cuando": "2026-12-09T12:40:23.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130643383769092254"
   }
  ],
  "tandas": {
@@ -20526,7 +20528,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-09",
- "ultima_sync": "2026-12-09T11:40:16.000Z",
+ "ultima_sync": "2026-12-09T12:40:23.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
