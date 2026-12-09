@@ -285,6 +285,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_37fdb03084329064.mp4",
    "youtube_url": "https://www.youtube.com/shorts/0LY-53dQyNI"
   },
+  "bot:video_claudia_mxfdgzzzvc4n_01.mp4": {
+   "descripcion": "Se disputa la final de la categoría Juveniles entre Racing y San Lorenzo.\n\nEl encuentro decisivo tiene como escenario las instalaciones del Estadio Julio Nicieza, donde ambos equipos definen el título de la división.",
+   "duracion_seg": 67.4,
+   "generado": "2026-12-09T00:27:56.000Z",
+   "id": "bot:video_claudia_mxfdgzzzvc4n_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Racing y San Lorenzo disputan la final de Juveniles",
+   "urgente": false,
+   "video_bytes": 15280162,
+   "video_mb": 14.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_6cfeb75af7a22e22.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/DqG903YTpTY"
+  },
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4": {
    "descripcion": "La Biblioteca Popular Dr. Antonio Novaro formó parte de la Noche de los Museos en Chivilcoy con una variada propuesta que combinó literatura, tango y recorridos por sus instalaciones. La iniciativa permitió que los vecinos se acercaran en un horario especial a conocer tanto las actividades culturales como el valioso patrimonio que resguarda la institución.\n\nDurante la jornada se realizaron lecturas de autores locales, la presentación de tres libros y una exhibición de baile a cargo del grupo Amigos del Tango. Marcela Del Río y Susana Fahey explicaron que las salas de lectura permanecieron abiertas al público para difundir la variedad de ejemplares disponibles y recordar los servicios de consulta y préstamo para socios.\n\nUno de los anuncios principales fue la recepción en guarda de la biblioteca de tango perteneciente a la confitería La Perla. Se trata de 83 libros, programas de espectáculos y folletos, con firmas y dedicatorias vinculadas a referentes locales del género. El acuerdo establece una custodia inicial por tres años, período en el cual el material podrá consultarse exclusivamente en sala.\n\nFinalmente, las referentes valoraron la disposición de colectivos para conectar los distintos espacios y plantearon la posibilidad de que se implementen circuitos similares de forma periódica.",
    "duracion_seg": 62.9,
@@ -3095,6 +3116,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/palemon-huergo-sociedad-chivilcoy-limpiaron-mas-de-mil-metros-de",
    "volanta": "Palemón Huergo · Sociedad"
   },
+  "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Racing y San Lorenzo disputan la final de Juveniles CHIVILCOY.– Se está jugando la final de Juveniles entre Racing y San Lorenzo en el Estadio Julio Nicieza.",
+   "generado": "2026-12-09T00:27:22.571Z",
+   "id": "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_fdde322efe1b458997edc1fe3f42a609~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Racing y San Lorenzo disputan la final de Juveniles",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
+   "volanta": "Chivilcoy · Deportes"
+  },
   "web:42bd7769-5460-458b-8eab-12e2169bc94b": {
    "categoria": "",
    "descripcion": "Jóvenes en el delito: Varios detenidos y hechos esclarecidos en Chivilcoy en comercios, viviendas, vehículos Una serie de procedimientos policiales y resoluciones judiciales registrados en Chivilcoy entre el 24 de noviembre y los primeros días de diciembre expone un patrón común: delitos contra la propiedad —en especial robos y hurtos en comercios, vehículos y depósitos— protagonizados por personas menores de 30 años, en varios casos con antecedentes o reincidencia. El trabajo conjunto de la...",
@@ -3341,25 +3381,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/fiesta-patronal-y-procesion-la-capilla-virgen-de-lujan-prepara-las",
    "volanta": "Fiesta Patronal y Procesión"
-  },
-  "web:5162e6cd-e108-4256-af2d-a246c9d8c866": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro CHIVILCOY.– La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Popular Novaro. La colección “Gaspar Astarita”, formada con aportes de clientes y colaboradores de la cafetería, tendrá resguardo en la institución de Chivilcoy. La iniciativa busca preservar libros y documentos vinculados con la historia del tango. La Biblioteca de Tango “Gaspar Astarita”, que funcionaba en Cafetería La...",
-   "generado": "2026-11-29T00:32:08.628Z",
-   "id": "web:5162e6cd-e108-4256-af2d-a246c9d8c866",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_e33fe718a9ec40bfb2f629254b816a95~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
-   "volanta": "Chivilcoy · Cultura"
   },
   "web:51e4667e-1986-423e-8932-f7602daaa319": {
    "categoria": "",
@@ -6110,6 +6131,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_37fdb03084329064.mp4",
    "viral": false
   },
+  "bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok": {
+   "actualizado": "2026-12-09T00:40:14.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok",
+   "creado": "2026-12-09T00:40:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-09T00:27:56.000Z",
+   "id": "bot:video_claudia_mxfdgzzzvc4n_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Racing y San Lorenzo disputan la final de Juveniles\n\nSe disputa la final de la categoría Juveniles entre Racing y San Lorenzo. El encuentro decisivo tiene como escenario las instalaciones del Estadio Julio Nicieza, donde ambos equipos definen el título de la división.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Racing y San Lorenzo disputan la final de Juveniles",
+   "urgente": false,
+   "vence": "2026-12-11T00:27:56.000Z",
+   "video_bytes": 15280162,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_6cfeb75af7a22e22.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxfdgzzzvc4n_01.mp4|x": {
+   "actualizado": "2026-12-09T00:40:23.000Z",
+   "buffer_id": "6b18a379c3b2b8bca20686ac",
+   "clave": "bot:video_claudia_mxfdgzzzvc4n_01.mp4|x",
+   "creado": "2026-12-09T00:40:14.000Z",
+   "dueAt": "2026-12-09T00:42:10.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-09T00:27:56.000Z",
+   "id": "bot:video_claudia_mxfdgzzzvc4n_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Racing y San Lorenzo disputan la final de Juveniles\n\nSe disputa la final de la categoría Juveniles entre Racing y San Lorenzo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Racing y San Lorenzo disputan la final de Juveniles",
+   "urgente": false,
+   "vence": "2026-12-09T02:27:56.000Z",
+   "video_bytes": 15280162,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_6cfeb75af7a22e22.mp4",
+   "viral": false
+  },
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|tiktok": {
    "actualizado": "2026-11-29T14:20:23.000Z",
    "buffer_id": "6b0c21f2b0c89c1e602dffe1",
@@ -6145,43 +6222,6 @@
    "titulo": "La Biblioteca Novaro sumó literatura y tango en la Noche de los Museos",
    "urgente": false,
    "vence": "2026-12-01T00:15:16.000Z",
-   "video_bytes": 7885763,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_98dfc54f303672b9.mp4",
-   "viral": false
-  },
-  "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|x": {
-   "actualizado": "2026-11-29T00:40:24.000Z",
-   "buffer_id": "6b0b6fc25e276ead9fe650b4",
-   "clave": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4|x",
-   "creado": "2026-11-29T00:20:13.000Z",
-   "dueAt": "2026-11-29T00:22:46.000Z",
-   "enviado": "2026-11-29T00:23:06.730Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-29T00:15:16.000Z",
-   "id": "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2126834300293120181",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 1.16,
-    "impressions": 86,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-novaro-sumo-literatura-y",
-   "noticia": "nota:chivilcoy-cultura-chivilcoy-la-biblioteca-novaro-sumo-literatura-y",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "La Biblioteca Novaro sumó literatura y tango en la Noche de los Museos\n\nLa institución ofreció lecturas, la presentación de tres libros y baile en Chivilcoy. Además, recibió en custodia la biblioteca de tango de la confitería La Perla por tres años.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-novaro-sumo-literatura-y",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "La Biblioteca Novaro sumó literatura y tango en la Noche de los Museos",
-   "urgente": false,
-   "vence": "2026-11-29T02:15:16.000Z",
    "video_bytes": 7885763,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_98dfc54f303672b9.mp4",
    "viral": false
@@ -11886,6 +11926,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3|x": {
+   "actualizado": "2026-12-09T00:40:14.000Z",
+   "buffer_id": "",
+   "clave": "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3|x",
+   "creado": "2026-12-09T00:40:14.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-09T00:27:22.571Z",
+   "id": "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Racing y San Lorenzo disputan la final de Juveniles",
+   "urgente": false,
+   "vence": "2026-12-09T04:27:22.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:42bd7769-5460-458b-8eab-12e2169bc94b|x": {
    "actualizado": "2026-12-03T09:40:26.000Z",
    "buffer_id": "6b1133750490384cf8044768",
@@ -12342,31 +12407,6 @@
    "titulo": "La Capilla Virgen de Luján prepara las celebraciones litúrgicas y recreativas para este martes 8 de diciembre",
    "urgente": false,
    "vence": "2026-12-08T13:04:28.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:5162e6cd-e108-4256-af2d-a246c9d8c866|x": {
-   "actualizado": "2026-11-29T00:40:13.000Z",
-   "buffer_id": "",
-   "clave": "web:5162e6cd-e108-4256-af2d-a246c9d8c866|x",
-   "creado": "2026-11-29T00:40:13.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-11-29T00:32:08.628Z",
-   "id": "web:5162e6cd-e108-4256-af2d-a246c9d8c866",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
-   "noticia": "nota:chivilcoy-cultura-chivilcoy-la-biblioteca-de-tango-de-la-perla",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: La Biblioteca de Tango de La Perla quedará en guarda en la Biblioteca Novaro",
-   "urgente": false,
-   "vence": "2026-11-29T04:32:08.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -15563,34 +15603,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b0f1dfd9167db00b23afc8b",
-   "clave": "entrevistas:job00370|x",
-   "cuando": "2026-12-01T19:20:29.000Z",
-   "dueAt": "2026-12-01T19:22:17.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00371",
-   "cuando": "2026-12-01T20:00:20.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00371|x",
-   "cuando": "2026-12-01T20:00:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00371|tiktok",
-   "cuando": "2026-12-01T20:00:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "clave": "entrevistas:job00369|x",
    "cuando": "2026-12-01T20:00:31.000Z",
@@ -19725,6 +19737,37 @@
    "cuando": "2026-12-08T23:40:15.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7717062400687607048"
+  },
+  {
+   "clave": "bot:video_claudia_mxfdgzzzvc4n_01.mp4|x",
+   "cuando": "2026-12-09T00:40:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok",
+   "cuando": "2026-12-09T00:40:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3|x",
+   "cuando": "2026-12-09T00:40:23.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b18a379c3b2b8bca20686ac",
+   "clave": "bot:video_claudia_mxfdgzzzvc4n_01.mp4|x",
+   "cuando": "2026-12-09T00:40:25.000Z",
+   "dueAt": "2026-12-09T00:42:10.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19790,6 +19833,7 @@
   "bot:video_claudia_mxdfm8jj1bcu_01.mp4": "2026-12-07T16:00:23.000Z",
   "bot:video_claudia_mxeqraiit8gj_01.mp4": "2026-12-08T14:00:34.000Z",
   "bot:video_claudia_mxerpyppuiny_01.mp4": "2026-12-08T14:40:25.000Z",
+  "bot:video_claudia_mxfdgzzzvc4n_01.mp4": "2026-12-09T00:40:14.000Z",
   "bot:video_matias-zucchi_mwbc2nun3eiz_03.mp4": "2026-11-11T00:00:21.000Z",
   "bot:video_matias-zucchi_mwc6kfvj1lpf_01.mp4": "2026-11-11T14:20:16.000Z",
   "bot:video_matias-zucchi_mwcs68wcmi9a_01.mp4": "2026-11-12T00:20:13.000Z",
@@ -20203,6 +20247,7 @@
   "web:3eafe838-318c-4ddb-95e3-9d06fd8cab1c": "2026-11-15T01:20:17.000Z",
   "web:3f8887ff-4fa1-4011-9138-62d2d037d36b": "2026-11-23T09:03:47.000Z",
   "web:40370f15-69bb-4609-9a65-1d78bdc86e28": "2026-12-02T17:20:13.000Z",
+  "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3": "2026-12-09T00:40:14.000Z",
   "web:418d89ff-d0d5-4393-a00a-aa5a186423df": "2026-11-24T09:03:24.000Z",
   "web:41ee3e32-bcc0-459d-bd54-85372c380544": "2026-11-17T09:00:20.000Z",
   "web:42bd7769-5460-458b-8eab-12e2169bc94b": "2026-12-03T09:14:26.000Z",
