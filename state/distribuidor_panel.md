@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 09/12/2026 06:05 (hora AR) · ACTIVO
+Actualizado: 09/12/2026 06:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-09)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 09/12/2026 06:05 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 0 | 4 | 11 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 5 | 10 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,7 +27,7 @@ Actualizado: 09/12/2026 06:05 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (13 esperando)
+## Cola propia (12 esperando)
 - X · Notas web · Copa de Club: definiciones al límite y una final entre amigos a 36 hoyos — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Ariel Sívori conquistó el 102° Criterium de Apertura en Mercedes — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Todo listo para las semifinales de la Supercopa LICHFA 2026 “Agustín  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -36,7 +36,6 @@ Actualizado: 09/12/2026 06:05 (hora AR) · ACTIVO
 - X · Notas web · ‘Los Tiburones Chivilcoyanos’ consolidan su crecimiento en varias competencias d — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Los Coros Municipales celebraron el cierre de año en una noche de mús — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · ALCEC Chivilcoy organiza una peña y baile a beneficio en el Club 22 de Octubre — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Egresaron las estudiantes del curso de Diseño de Indumentaria aplicad — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: “En diciembre de 2022 pudimos consolidar la primera feria. A partir d — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Marcelo Beccaría: la Asociación de Coleccionistas se prepara para la  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · Chacinados El Pato inauguró su nuevo local en la avenida Colón — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -46,7 +45,6 @@ Actualizado: 09/12/2026 06:05 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-09T02:40 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/ 
 - 2026-12-09T09:00 recibido policiales:https://www.latrochadigital.com.ar/2026/12/08/pri 
 - 2026-12-09T09:00 vencido policiales:https://junin24.com/noticias/carmen-de-areco-cuat espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-09T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -71,3 +69,4 @@ Actualizado: 09/12/2026 06:05 (hora AR) · ACTIVO
 - 2026-12-09T09:05 programado web:30b82f39-37ea-4d69-9d56-cc18bc8d476a|x 
 - 2026-12-09T09:05 programado web:7f2feee8-bf6a-4cf3-8a68-ccefb826d554|x 
 - 2026-12-09T09:05 programado web:1d49eafd-6690-44ac-b4a0-e128d4c2f898|x 
+- 2026-12-09T09:20 programado web:9fdeaafc-25af-4a45-9acb-9ac2147ac796|x 
