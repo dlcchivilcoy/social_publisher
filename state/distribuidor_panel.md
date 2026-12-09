@@ -1,19 +1,19 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 08/12/2026 21:40 (hora AR) · ACTIVO
+Actualizado: 08/12/2026 22:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-08)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 1 | 0 | 0 | 0 | 1 |
-| Reels del bot | TikTok | 20 | 2 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 2 | 1 | 0 | 0 | 0 | 1 |
+| Reels del bot | TikTok | 20 | 2 | 0 | 2 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 4 |
+| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 19 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 20 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 7 enviadas + 0 programadas de 25 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,18 +27,14 @@ Actualizado: 08/12/2026 21:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- TikTok · Reels del bot · Chacinados El Pato inauguró su nuevo local en la avenida Colón — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Racing y San Lorenzo disputan la final de Juveniles — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-08T20:00 entrevista_aprobada entrevistas:job00395 
-- 2026-12-08T20:00 recibido entrevistas:job00395|x 
-- 2026-12-08T20:00 recibido entrevistas:job00395|tiktok 
-- 2026-12-08T20:00 enviado entrevistas:job00393|x 
-- 2026-12-08T20:00 enviado entrevistas:job00394|x 
 - 2026-12-08T20:00 programado entrevistas:job00395|x 
 - 2026-12-08T21:00 programado bot:video_claudia_mxerpyppuiny_01.mp4|tiktok 
 - 2026-12-08T21:00 programado bot:video_claudia_mxeqraiit8gj_01.mp4|tiktok 
@@ -59,3 +55,8 @@ Actualizado: 08/12/2026 21:40 (hora AR) · ACTIVO
 - 2026-12-09T00:40 recibido bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok 
 - 2026-12-09T00:40 recibido web:40dd11f0-44b6-42d3-afb9-fa2c961368e3|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-09T00:40 programado bot:video_claudia_mxfdgzzzvc4n_01.mp4|x 
+- 2026-12-09T01:00 recibido bot:video_claudia_mxfeafrsk8ov_01.mp4|x 
+- 2026-12-09T01:00 recibido bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok 
+- 2026-12-09T01:00 recibido web:a779061d-2d5c-497e-8041-c0aa8dea937b|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-09T01:00 enviado bot:video_claudia_mxfdgzzzvc4n_01.mp4|x 
+- 2026-12-09T01:00 programado bot:video_claudia_mxfeafrsk8ov_01.mp4|x 
