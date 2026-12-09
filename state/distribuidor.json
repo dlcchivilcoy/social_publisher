@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-09T10:20:15.000Z"
+   "visto": "2026-12-09T11:40:16.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 2,
-    "sent": 20
+    "scheduled": 1,
+    "sent": 22
    },
    "pausado": false,
-   "visto": "2026-12-09T10:20:15.000Z"
+   "visto": "2026-12-09T11:40:16.000Z"
   }
  },
  "contenidos": {
@@ -11759,19 +11759,20 @@
    "viral": false
   },
   "web:1d49eafd-6690-44ac-b4a0-e128d4c2f898|x": {
-   "actualizado": "2026-12-09T09:05:11.000Z",
+   "actualizado": "2026-12-09T11:40:16.000Z",
    "buffer_id": "6b1919ca96abc2fa6e8408ed",
    "clave": "web:1d49eafd-6690-44ac-b4a0-e128d4c2f898|x",
    "creado": "2026-12-09T09:04:06.000Z",
    "dueAt": "2026-12-09T10:23:33.000Z",
+   "enviado": "2026-12-09T10:23:46.081Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T09:02:19.419Z",
    "id": "web:1d49eafd-6690-44ac-b4a0-e128d4c2f898",
    "ig_hora": "2026-12-09T10:23:41.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130609338695704963",
    "nota_url": "https://www.diariolacampaña.com.ar/n/salud-y-seguridad-laboral-chivilcoy-erardo-spinelli-analizo-el",
    "noticia": "nota:salud-y-seguridad-laboral-chivilcoy-erardo-spinelli-analizo-el",
    "origen": "web",
@@ -13441,19 +13442,20 @@
    "viral": false
   },
   "web:6bb0e954-68a6-4c77-8d29-6fd347a3026f|x": {
-   "actualizado": "2026-12-09T10:20:15.000Z",
+   "actualizado": "2026-12-09T11:40:16.000Z",
    "buffer_id": "6b192b5f0f245079dc35d468",
    "clave": "web:6bb0e954-68a6-4c77-8d29-6fd347a3026f|x",
    "creado": "2026-12-09T09:04:06.000Z",
    "dueAt": "2026-12-09T11:38:22.000Z",
+   "enviado": "2026-12-09T11:38:31.260Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T09:02:43.518Z",
    "id": "web:6bb0e954-68a6-4c77-8d29-6fd347a3026f",
    "ig_hora": "2026-12-09T11:38:41.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130628150581182516",
    "nota_url": "https://www.diariolacampaña.com.ar/n/natacion-los-tiburones-chivilcoyanos-consolidan-su-crecimiento-en",
    "noticia": "nota:natacion-los-tiburones-chivilcoyanos-consolidan-su-crecimiento-en",
    "origen": "web",
@@ -14501,19 +14503,20 @@
    "viral": false
   },
   "web:9fdeaafc-25af-4a45-9acb-9ac2147ac796|x": {
-   "actualizado": "2026-12-09T09:20:17.000Z",
+   "actualizado": "2026-12-09T11:40:16.000Z",
    "buffer_id": "6b191d511e49d3608508abdb",
    "clave": "web:9fdeaafc-25af-4a45-9acb-9ac2147ac796|x",
    "creado": "2026-12-09T09:04:06.000Z",
    "dueAt": "2026-12-09T10:38:28.000Z",
+   "enviado": "2026-12-09T10:38:31.285Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T09:02:23.623Z",
    "id": "web:9fdeaafc-25af-4a45-9acb-9ac2147ac796",
    "ig_hora": "2026-12-09T10:38:41.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130613051434893498",
    "nota_url": "https://www.diariolacampaña.com.ar/n/cuch-chivilcoy-egresaron-las-estudiantes-del-curso-de-diseno-de",
    "noticia": "nota:cuch-chivilcoy-egresaron-las-estudiantes-del-curso-de-diseno-de",
    "origen": "web",
@@ -14585,14 +14588,14 @@
    "viral": false
   },
   "web:a3de0060-ca99-49da-81b3-d1332d640333|x": {
-   "actualizado": "2026-12-09T09:04:06.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-09T11:40:16.000Z",
+   "buffer_id": "6b193e216d02bc7ff1314e65",
    "clave": "web:a3de0060-ca99-49da-81b3-d1332d640333|x",
    "creado": "2026-12-09T09:04:06.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-09T12:53:03.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-09T09:03:07.306Z",
    "id": "web:a3de0060-ca99-49da-81b3-d1332d640333",
    "ig_hora": "2026-12-09T12:53:41.000Z",
@@ -15448,19 +15451,20 @@
    "viral": false
   },
   "web:d0822ed1-e51c-4d9f-a6c4-dae7d13dd7c5|x": {
-   "actualizado": "2026-12-09T09:40:23.000Z",
+   "actualizado": "2026-12-09T11:40:16.000Z",
    "buffer_id": "6b1922081b4dbff9ed72a920",
    "clave": "web:d0822ed1-e51c-4d9f-a6c4-dae7d13dd7c5|x",
    "creado": "2026-12-09T09:04:06.000Z",
    "dueAt": "2026-12-09T11:08:42.000Z",
+   "enviado": "2026-12-09T11:08:46.052Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T09:02:31.605Z",
    "id": "web:d0822ed1-e51c-4d9f-a6c4-dae7d13dd7c5",
    "ig_hora": "2026-12-09T11:08:41.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130620663094296802",
    "nota_url": "https://www.diariolacampaña.com.ar/n/museo-pompeo-boggio-chivilcoy-los-coros-municipales-celebraron-el",
    "noticia": "nota:museo-pompeo-boggio-chivilcoy-los-coros-municipales-celebraron-el",
    "origen": "web",
@@ -16038,19 +16042,20 @@
    "viral": false
   },
   "web:ebf5b9f8-f9b6-4fdb-9590-b83843460bc0|x": {
-   "actualizado": "2026-12-09T09:40:23.000Z",
+   "actualizado": "2026-12-09T11:40:16.000Z",
    "buffer_id": "6b19220844d8c152cea9399d",
    "clave": "web:ebf5b9f8-f9b6-4fdb-9590-b83843460bc0|x",
    "creado": "2026-12-09T09:04:06.000Z",
    "dueAt": "2026-12-09T10:53:16.000Z",
+   "enviado": "2026-12-09T10:53:31.223Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T09:02:27.544Z",
    "id": "web:ebf5b9f8-f9b6-4fdb-9590-b83843460bc0",
    "ig_hora": "2026-12-09T10:53:41.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130616825947820539",
    "nota_url": "https://www.diariolacampaña.com.ar/n/musica-y-danza-alcec-chivilcoy-organiza-una-pena-y-baile-a-beneficio",
    "noticia": "nota:musica-y-danza-alcec-chivilcoy-organiza-una-pena-y-baile-a-beneficio",
    "origen": "web",
@@ -16314,44 +16319,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:2de17341-2c23-447c-ab90-f15b4a861b18|x",
-   "cuando": "2026-12-02T10:00:22.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
-   "clave": "web:f2f7bd40-8af6-4abd-8bc6-d1a688d41ac8|x",
-   "cuando": "2026-12-02T10:00:22.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
-   "buffer_id": "6b0ff58e8d0b249d43c0ed1d",
-   "clave": "web:868253ea-6fff-430f-9c52-5fc4be2a67dc|x",
-   "cuando": "2026-12-02T10:40:15.000Z",
-   "dueAt": "2026-12-02T11:54:33.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b0ff58f8029845c565f3f9b",
-   "clave": "web:8fb46c64-5502-4908-980a-45e39acb4f77|x",
-   "cuando": "2026-12-02T10:40:15.000Z",
-   "dueAt": "2026-12-02T12:09:36.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:1bf7a42d-9d2b-4806-909d-650e1fa63bf7|x",
-   "cuando": "2026-12-02T11:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128069037900882249"
-  },
-  {
-   "clave": "web:56be9cc2-da3b-4a4a-a37c-91f42a7190f5|x",
-   "cuando": "2026-12-02T11:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128080424555401239"
-  },
   {
    "clave": "web:96abf834-8713-4342-84e2-e2457f8b7222|x",
    "cuando": "2026-12-02T11:00:22.000Z",
@@ -20485,6 +20452,43 @@
    "cuando": "2026-12-09T11:20:13.000Z",
    "dueAt": "2026-12-09T12:38:54.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:1d49eafd-6690-44ac-b4a0-e128d4c2f898|x",
+   "cuando": "2026-12-09T11:40:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130609338695704963"
+  },
+  {
+   "clave": "web:6bb0e954-68a6-4c77-8d29-6fd347a3026f|x",
+   "cuando": "2026-12-09T11:40:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130628150581182516"
+  },
+  {
+   "clave": "web:9fdeaafc-25af-4a45-9acb-9ac2147ac796|x",
+   "cuando": "2026-12-09T11:40:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130613051434893498"
+  },
+  {
+   "clave": "web:d0822ed1-e51c-4d9f-a6c4-dae7d13dd7c5|x",
+   "cuando": "2026-12-09T11:40:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130620663094296802"
+  },
+  {
+   "clave": "web:ebf5b9f8-f9b6-4fdb-9590-b83843460bc0|x",
+   "cuando": "2026-12-09T11:40:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130616825947820539"
+  },
+  {
+   "buffer_id": "6b193e216d02bc7ff1314e65",
+   "clave": "web:a3de0060-ca99-49da-81b3-d1332d640333|x",
+   "cuando": "2026-12-09T11:40:17.000Z",
+   "dueAt": "2026-12-09T12:53:03.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20522,7 +20526,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-09",
- "ultima_sync": "2026-12-09T10:20:15.000Z",
+ "ultima_sync": "2026-12-09T11:40:16.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
