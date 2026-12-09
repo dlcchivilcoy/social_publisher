@@ -12216,14 +12216,14 @@
    "viral": false
   },
   "web:3d70f17c-b05e-4872-8c59-16896900e2d9|x": {
-   "actualizado": "2026-12-09T09:04:06.000Z",
+   "actualizado": "2026-12-09T10:00:20.000Z",
    "buffer_id": "",
    "clave": "web:3d70f17c-b05e-4872-8c59-16896900e2d9|x",
    "creado": "2026-12-09T09:04:06.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-09T09:02:15.426Z",
    "id": "web:3d70f17c-b05e-4872-8c59-16896900e2d9",
    "intentos": 0,
@@ -14452,14 +14452,14 @@
    "viral": false
   },
   "web:9bd74783-75ab-4e9b-b9aa-6277f1586f55|x": {
-   "actualizado": "2026-12-09T09:04:06.000Z",
+   "actualizado": "2026-12-09T10:00:20.000Z",
    "buffer_id": "",
    "clave": "web:9bd74783-75ab-4e9b-b9aa-6277f1586f55|x",
    "creado": "2026-12-09T09:04:06.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-09T09:01:58.596Z",
    "id": "web:9bd74783-75ab-4e9b-b9aa-6277f1586f55",
    "intentos": 0,
@@ -15542,14 +15542,14 @@
    "viral": false
   },
   "web:d46d1181-9d0f-4477-92f2-936c635aea62|x": {
-   "actualizado": "2026-12-09T09:04:06.000Z",
+   "actualizado": "2026-12-09T10:00:20.000Z",
    "buffer_id": "",
    "clave": "web:d46d1181-9d0f-4477-92f2-936c635aea62|x",
    "creado": "2026-12-09T09:04:06.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-09T09:02:53.299Z",
    "id": "web:d46d1181-9d0f-4477-92f2-936c635aea62",
    "intentos": 0,
@@ -16264,30 +16264,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:b08b37b4-7904-45da-9512-3f9ee96490cd|x",
-   "cuando": "2026-12-02T09:21:00.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:2de17341-2c23-447c-ab90-f15b4a861b18|x",
-   "cuando": "2026-12-02T09:21:04.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:4fb94b58-2605-4cbb-bc3e-7533aa38482b|x",
-   "cuando": "2026-12-02T09:21:09.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "buffer_id": "6b0fe3060ce02d2e2966de28",
    "clave": "web:4fb94b58-2605-4cbb-bc3e-7533aa38482b|x",
@@ -20441,6 +20417,24 @@
    "cuando": "2026-12-09T09:40:24.000Z",
    "dueAt": "2026-12-09T11:08:42.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:3d70f17c-b05e-4872-8c59-16896900e2d9|x",
+   "cuando": "2026-12-09T10:00:20.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:9bd74783-75ab-4e9b-b9aa-6277f1586f55|x",
+   "cuando": "2026-12-09T10:00:20.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:d46d1181-9d0f-4477-92f2-936c635aea62|x",
+   "cuando": "2026-12-09T10:00:20.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
   }
  ],
  "tandas": {
