@@ -4304,25 +4304,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-una-pelea-con-machetes-y-palas-dejo",
    "volanta": "Chivilcoy · Policiales"
   },
-  "web:9bad26bd-7b73-4685-97f7-f5a566251d01": {
-   "categoria": "",
-   "descripcion": "La Juventud Radical realizó una jornada con debate sobre bullying Referentes y militantes de la Juventud Radical de la Cuarta Sección realizaron una jornada en Vedia que combinó recorridas por el distrito, diálogo con vecinos y un cine-debate para reflexionar sobre problemáticas que atraviesan a los jóvenes. Este sábado 28 de noviembre, la Juventud Radical de la Cuarta Sección Electoral llevó adelante una jornada de militancia y participación en Vedia, distrito de la senadora provincial...",
-   "generado": "2026-11-29T17:46:16.937Z",
-   "id": "web:9bad26bd-7b73-4685-97f7-f5a566251d01",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_feee86712c824031b108c49838b0d250~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/vedia-politica-la-juventud-radical-realizo-una-jornada-con-debate",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "La Juventud Radical realizó una jornada con debate sobre bullying",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/vedia-politica-la-juventud-radical-realizo-una-jornada-con-debate",
-   "volanta": "Vedia · Política"
-  },
   "web:9bd74783-75ab-4e9b-b9aa-6277f1586f55": {
    "categoria": "",
    "descripcion": "Chivilcoy: Marcelo Beccaría: la Asociación de Coleccionistas se prepara para la inauguración formal de su flamante sede social La Asociación Civil de Coleccionistas de Chivilcoy se prepara para vivir una jornada trascendental con la inauguración formal de su flamante sede social, un amplio espacio recuperado y puesto en valor tras intensos meses de labores edilicias. El presidente de la comisión directiva de la entidad, Marcelo Beccaría, visitó los estudios de Radio del Centro para repasar...",
@@ -14292,33 +14273,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:9bad26bd-7b73-4685-97f7-f5a566251d01|x": {
-   "actualizado": "2026-11-29T18:00:27.000Z",
-   "buffer_id": "",
-   "clave": "web:9bad26bd-7b73-4685-97f7-f5a566251d01|x",
-   "creado": "2026-11-29T18:00:26.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-11-29T17:46:16.937Z",
-   "id": "web:9bad26bd-7b73-4685-97f7-f5a566251d01",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/vedia-politica-la-juventud-radical-realizo-una-jornada-con-debate",
-   "noticia": "nota:vedia-politica-la-juventud-radical-realizo-una-jornada-con-debate",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "La Juventud Radical realizó una jornada con debate sobre bullying\n\nMilitantes de la Cuarta Sección realizaron una jornada en Vedia con recorridas y diálogo vecinal. Incluyó un cine-debate sobre problemáticas juveniles.\n\nhttps://www.diariolacampaña.com.ar/n/vedia-politica-la-juventud-radical-realizo-una-jornada-con-debate",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "La Juventud Radical realizó una jornada con debate sobre bullying",
-   "urgente": false,
-   "vence": "2026-11-29T21:46:16.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:9bd74783-75ab-4e9b-b9aa-6277f1586f55|x": {
    "actualizado": "2026-12-09T10:00:20.000Z",
    "buffer_id": "",
@@ -20460,7 +20414,6 @@
   "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4": "2026-12-05T18:40:16.000Z",
   "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4": "2026-12-05T22:00:19.000Z",
   "bot:video_matias-zucchi_mxb17565hl8d_01.mp4": "2026-12-05T23:40:24.000Z",
-  "entrevistas:job00291": "2026-11-09T18:00:21.000Z",
   "entrevistas:job00292": "2026-11-09T18:40:17.000Z",
   "entrevistas:job00293": "2026-11-09T21:00:19.000Z",
   "entrevistas:job00294": "2026-11-10T17:00:19.000Z",
