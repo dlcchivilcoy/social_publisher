@@ -1969,6 +1969,32 @@
    "volanta": "Choque en Bragado",
    "youtube_url": "https://youtube.com/shorts/RqbmaqC-57c"
   },
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil": {
+   "categoria": "accidente_vial",
+   "descripcion": "Omar Bussi, de 67 años, pelea por su vida en el hospital local luego de colisionar la moto que manejaba contra un Ford Ka. Ocurrió en la esquina de Maestros Argentinos y Los Nogales.",
+   "distancia_km": 49.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-09T02:32:08.000Z",
+   "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil",
+   "localidad": "Bragado",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-motociclista-de-67-anos-grave-tras-chocar-contra-un-117a2f",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 8,
+   "radio_ok": true,
+   "texto_tiktok": "El accidente ocurrió el domingo 6 de diciembre en la intersección de Maestros Argentinos y Los Nogales, cuando colisionaron un automóvil y una motocicleta.\n\nEl conductor del rodado menor, identificado como Omar Bussi, de 67 años, sufrió heridas de extrema gravedad y debió ser trasladado de urgencia por el servicio de emergencias.\n\nActualmente permanece internado en el centro asistencial con asistencia médica especializada y pronóstico reservado, mientras la Justicia investiga las responsabilidades del hecho.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #SiniestroVial #Transito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Bragado: un motociclista de 67 años está grave tras chocar contra un auto",
+   "urgente": false,
+   "video_bytes": 87648,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-09_0135_05_bragado_bragado-un-motociclista-de-67-.mp4",
+   "volanta": "Siniestro vial en Bragado",
+   "youtube_url": "https://youtube.com/shorts/3eejo7_7l04"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": {
    "categoria": "accidente_vial",
    "descripcion": "Un utilitario Renault Kangoo y una camioneta Ford Raptor protagonizaron un violento choque que terminó con el vuelco de uno de los rodados en la intersección de las calles Olavarría y Sargento Cabral. Hubo heridos trasladados al hospital y asistidos por el SAME.",
@@ -10379,6 +10405,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-08_0133_07_bragado_motociclista-hospitalizado-tra.mp4",
    "viral": false
   },
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil|x": {
+   "actualizado": "2026-12-09T02:40:14.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil|x",
+   "creado": "2026-12-09T02:40:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-09T02:32:08.000Z",
+   "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-motociclista-de-67-anos-grave-tras-chocar-contra-un-117a2f",
+   "noticia": "nota:bragado-un-motociclista-de-67-anos-grave-tras-chocar-contra-un-117a2f",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 8,
+   "texto": "Bragado: un motociclista de 67 años está grave tras chocar contra un auto\n\nOmar Bussi pelea por su vida en el hospital local tras chocar en su moto contra un Ford Ka. Ocurrió en la esquina de Maestros Argentinos y Los Nogales.\n\nhttps://www.diariolacampaña.com.ar/n/bragado-un-motociclista-de-67-anos-grave-tras-chocar-contra-un-117a2f",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Bragado: un motociclista de 67 años está grave tras chocar contra un auto",
+   "urgente": false,
+   "vence": "2026-12-09T04:32:08.000Z",
+   "video_bytes": 87648,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-09_0135_05_bragado_bragado-un-motociclista-de-67-.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html|x": {
    "actualizado": "2026-12-01T09:00:48.000Z",
    "buffer_id": "",
@@ -15717,12 +15771,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00371|x",
-   "cuando": "2026-12-01T21:20:19.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2127856451506860293"
-  },
-  {
    "clave": "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95|x",
    "cuando": "2026-12-01T21:41:03.000Z",
    "estado": "pendiente",
@@ -19887,6 +19935,14 @@
    "cuando": "2026-12-09T02:20:17.000Z",
    "dueAt": "2026-12-09T02:23:10.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil|x",
+   "cuando": "2026-12-09T02:40:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
   }
  ],
  "tandas": {
@@ -20172,6 +20228,7 @@
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/27231-intensa-actividad-durante-el-fin-de-semana-tres-incendios-vehiculares-y-focos-en-el-basural": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/04/27323-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-cometer-una-estafa-en-bragado": "2026-12-05T09:00:20.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/07/27365-fuerte-choque-entre-una-moto-y-una-camioneta-en-catamarca-y-lavalle": "2026-12-08T02:40:13.000Z",
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil": "2026-12-09T02:40:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/choque-en-el-centro-de-chacabuco.html": "2026-11-12T23:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/choque-entre-autos-en-chacabuco.html": "2026-11-23T02:20:14.000Z",
