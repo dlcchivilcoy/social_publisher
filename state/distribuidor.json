@@ -3607,25 +3607,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
    "volanta": "Epicentro en Club Racing"
   },
-  "web:5aada20c-d99e-4653-98ee-bb06a636ad80": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Se juega el triangular final de Cadetes en básquet femenino Básquet femenino: triangular final de Cadetes con la participación de Argentino de Chivilcoy, El Linqueño y Los Indios de Junín.",
-   "generado": "2026-11-29T20:12:10.820Z",
-   "id": "web:5aada20c-d99e-4653-98ee-bb06a636ad80",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_89747215d0c94de89d89892ff8b82ca9~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Se juega el triangular final de Cadetes en básquet femenino",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
-   "volanta": "Chivilcoy · Deportes"
-  },
   "web:5c35f867-6719-4f2d-b0b6-464bcc162d64": {
    "categoria": "",
    "descripcion": "Paula Conti y Lucas Bracco destacaron los logros internacionales y el crecimiento del jiu-jitsu en Chivilcoy Los referentes del Club Deportivo TATAME BUSHIDO de Chivilcoy, Paula Conti y Lucas Bracco, visitaron los estudios de Radio del Centro para dialogar sobre la actualidad de la institución, el sostenido crecimiento de los deportes de combate en la comunidad, la experiencia en certámenes internacionales tras la reciente consagración mundialista de la atleta local en Brasil y los desafíos...",
@@ -13126,31 +13107,6 @@
    "titulo": "Segunda edición del Triatlón Ciudad de Chivilcoy: los organizadores destacaron el crecimiento y el espíritu participativo",
    "urgente": false,
    "vence": "2026-12-08T13:04:57.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:5aada20c-d99e-4653-98ee-bb06a636ad80|x": {
-   "actualizado": "2026-11-29T20:20:15.000Z",
-   "buffer_id": "",
-   "clave": "web:5aada20c-d99e-4653-98ee-bb06a636ad80|x",
-   "creado": "2026-11-29T20:20:15.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-11-29T20:12:10.820Z",
-   "id": "web:5aada20c-d99e-4653-98ee-bb06a636ad80",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
-   "noticia": "nota:chivilcoy-deportes-chivilcoy-se-juega-el-triangular-final-de-cadetes",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Se juega el triangular final de Cadetes en básquet femenino",
-   "urgente": false,
-   "vence": "2026-11-30T00:12:10.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
