@@ -1449,6 +1449,32 @@
    "volanta": "Violento asalto en Junín",
    "youtube_url": "https://youtube.com/shorts/54CPIHLS_Wo"
   },
+  "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7": {
+   "categoria": "accidente_vial",
+   "descripcion": "Cuatro personas terminaron heridas tras un violento choque entre dos camiones, uno con cereal y otro con pollos, y una camioneta en el cruce de las rutas 7 y 51.",
+   "distancia_km": 60.6,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-09T02:16:42.000Z",
+   "id": "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7",
+   "localidad": "Carmen de Areco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/carmen-de-areco-cuatro-heridos-en-un-choque-entre-dos-camiones-0f0f1d",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento choque entre dos camiones y una camioneta en el cruce de las rutas 7 y 51 dejó un saldo de cuatro personas heridas.\n\nEl siniestro vial ocurrió alrededor de las 3 de la madrugada e involucró a dos vehículos de carga, uno que transportaba cereal y otro que trasladaba pollos, además de un rodado menor.\n\nLos heridos fueron asistidos en el lugar y derivados de urgencia al Hospital Nuestra Señora del Carmen para su atención médica.\n\nTrabajaron en las tareas de rescate y asistencia personal del servicio de emergencias SAME y dotaciones de Bomberos Voluntarios.\n\n📲 Más noticias de Carmen de Areco en www.diariolacampaña.com.ar\n\n#CarmenDeAreco #SiniestroVial #Ruta7 #BuenosAires",
+   "tipo": "video",
+   "titulo": "Choque entre dos camiones y una camioneta en la ruta 7 dejó cuatro heridos",
+   "urgente": false,
+   "video_bytes": 74127,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-09_0135_03_junin_choque-entre-dos-camiones-y-un.mp4",
+   "volanta": "Carmen de Areco",
+   "youtube_url": "https://youtube.com/shorts/ueQ31v1g2LA"
+  },
   "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica": {
    "categoria": "otro_policial",
    "descripcion": "El rodado transportaba mercadería desde Mar del Plata hacia Córdoba. El conductor sufrió traumatismos y debió ser internado en el Hospital Piñeyro.",
@@ -2124,6 +2150,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_04_chacabuco_principio-de-incendio-en-una-v.mp4",
    "volanta": "Principio de incendio en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/L-VJJep9kRg"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html": {
+   "categoria": "accidente_vial",
+   "descripcion": "Un vehículo que se encontraba estacionado en la vía pública fue impactado por otro automóvil durante la tarde noche del martes. Solo se registraron daños materiales y el propietario dio aviso a la policía.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-09T02:01:10.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html",
+   "localidad": "Chacabuco",
+   "nota_url": "",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 3,
+   "radio_ok": true,
+   "texto_tiktok": "Un choque entre dos vehículos se produjo en la tarde noche del martes en la ciudad de Chacabuco.\n\nEl impacto ocurrió sobre la calle Pinto, entre las arterias Sarmiento e Italia.\n\nUn automóvil marca Toyota que se hallaba detenido en el lugar fue colisionado por un Peugeot.\n\nA raíz del episodio solo se constataron daños materiales, sin personas heridas, aunque el dueño del rodado afectado solicitó la presencia policial.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #Choque #BuenosAires",
+   "tipo": "video",
+   "titulo": "Chocaron a un auto estacionado en Chacabuco",
+   "urgente": false,
+   "video_bytes": 96961,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-09_0135_02_chacabuco_chocaron-a-un-auto-estacionado.mp4",
+   "volanta": "Siniestro vial en Chacabuco",
+   "youtube_url": ""
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html": {
    "categoria": "otro_policial",
@@ -9754,6 +9806,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_03_junin_apu-al-a-un-taxista-en-jun-n-y.mp4",
    "viral": false
   },
+  "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7|x": {
+   "actualizado": "2026-12-09T02:20:16.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7|x",
+   "creado": "2026-12-09T02:20:16.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-09T02:16:42.000Z",
+   "id": "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/carmen-de-areco-cuatro-heridos-en-un-choque-entre-dos-camiones-0f0f1d",
+   "noticia": "nota:carmen-de-areco-cuatro-heridos-en-un-choque-entre-dos-camiones-0f0f1d",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Choque entre dos camiones y una camioneta en la ruta 7 dejó cuatro heridos\n\nCuatro personas terminaron heridas tras un violento choque entre dos camiones, uno con cereal y otro con pollos, y una camioneta en el cruce de las rutas 7 y 51.\n\nhttps://www.diariolacampaña.com.ar/n/carmen-de-areco-cuatro-heridos-en-un-choque-entre-dos-camiones-0f0f1d",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Choque entre dos camiones y una camioneta en la ruta 7 dejó cuatro heridos",
+   "urgente": false,
+   "vence": "2026-12-09T04:16:42.000Z",
+   "video_bytes": 74127,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-09_0135_03_junin_choque-entre-dos-camiones-y-un.mp4",
+   "viral": false
+  },
   "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica|x": {
    "actualizado": "2026-12-06T09:00:19.000Z",
    "buffer_id": "",
@@ -10507,6 +10587,34 @@
    "vence": "2026-12-07T04:18:16.000Z",
    "video_bytes": 84556,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_04_chacabuco_principio-de-incendio-en-una-v.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html|x": {
+   "actualizado": "2026-12-09T02:20:16.000Z",
+   "buffer_id": "6b18bae103621d50715a9cdb",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html|x",
+   "creado": "2026-12-09T02:20:16.000Z",
+   "dueAt": "2026-12-09T02:23:10.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-09T02:01:10.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:auto-chacabuco-chocaron-estacionado",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 3,
+   "texto": "Chocaron a un auto estacionado en Chacabuco\n\nUn vehículo que se encontraba estacionado en la vía pública fue impactado por otro automóvil durante la tarde noche del martes. Solo se registraron daños materiales y el propietario dio aviso a la policía.",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Chocaron a un auto estacionado en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-09T04:01:10.000Z",
+   "video_bytes": 96961,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-09_0135_02_chacabuco_chocaron-a-un-auto-estacionado.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html|x": {
@@ -15609,26 +15717,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b0f3578c6467e3909b9c73d",
-   "clave": "entrevistas:job00368|tiktok",
-   "cuando": "2026-12-01T21:00:53.000Z",
-   "dueAt": "2026-12-01T22:03:07.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b0f35830b3f9a512eff6222",
-   "clave": "entrevistas:job00367|tiktok",
-   "cuando": "2026-12-01T21:00:53.000Z",
-   "dueAt": "2026-12-01T22:23:42.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00371|tiktok",
-   "cuando": "2026-12-01T21:20:19.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7714444253279161601"
-  },
-  {
    "clave": "entrevistas:job00371|x",
    "cuando": "2026-12-01T21:20:19.000Z",
    "evento": "enviado",
@@ -19776,6 +19864,29 @@
    "cuando": "2026-12-09T02:00:28.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2130468595620557154"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html|x",
+   "cuando": "2026-12-09T02:20:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7|x",
+   "cuando": "2026-12-09T02:20:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b18bae103621d50715a9cdb",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html|x",
+   "cuando": "2026-12-09T02:20:17.000Z",
+   "dueAt": "2026-12-09T02:23:10.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20016,6 +20127,7 @@
   "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos": "2026-11-25T02:20:14.000Z",
   "policiales:https://junin24.com/locales/tratan-de-recuperar-una-bicicleta-robada": "2026-11-24T09:00:22.000Z",
   "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin": "2026-11-26T02:20:23.000Z",
+  "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7": "2026-12-09T02:20:16.000Z",
   "policiales:https://junin24.com/noticias/chivilcoy-un-joven-de-22-anos-murio-tras-un-choque-entre-dos-motocicletas": "2026-11-15T23:20:14.000Z",
   "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica": "2026-12-06T02:20:20.000Z",
   "policiales:https://junin24.com/noticias/violento-choque-entre-un-camion-y-un-automovil-en-la-ruta-5-dejo-el-saldo-de-una-victima-fatal": "2026-11-27T02:20:16.000Z",
@@ -20089,6 +20201,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html": "2026-12-08T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": "2026-12-02T09:00:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": "2026-12-07T02:20:14.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html": "2026-12-09T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html": "2026-12-08T09:00:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html": "2026-12-07T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-violencia-de-genero.html": "2026-12-07T09:00:20.000Z",

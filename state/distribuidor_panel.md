@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 08/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 08/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-08)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 08/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 3 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 2 | 0 | 2 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 1 | 0 |
 | Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,17 +27,15 @@ Actualizado: 08/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
 - TikTok · Reels del bot · Chacinados El Pato inauguró su nuevo local en la avenida Colón — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Racing y San Lorenzo disputan la final de Juveniles — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- X · Reels policiales · Choque entre dos camiones y una camioneta en la ruta 7 dejó cuatro heridos — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-08T21:00 programado bot:video_claudia_mxerpyppuiny_01.mp4|tiktok 
-- 2026-12-08T21:00 programado bot:video_claudia_mxeqraiit8gj_01.mp4|tiktok 
-- 2026-12-08T21:00 programado entrevistas:job00395|tiktok 
 - 2026-12-08T21:00 programado entrevistas:job00394|tiktok 
 - 2026-12-08T21:00 programado entrevistas:job00393|tiktok 
 - 2026-12-08T21:00 programado entrevistas:job00392|tiktok 
@@ -60,3 +58,6 @@ Actualizado: 08/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-09T01:00 enviado bot:video_claudia_mxfdgzzzvc4n_01.mp4|x 
 - 2026-12-09T01:00 programado bot:video_claudia_mxfeafrsk8ov_01.mp4|x 
 - 2026-12-09T02:00 enviado bot:video_claudia_mxfeafrsk8ov_01.mp4|x 
+- 2026-12-09T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/le-chocar 
+- 2026-12-09T02:20 recibido policiales:https://junin24.com/noticias/carmen-de-areco-cuat 
+- 2026-12-09T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/le-chocar 
