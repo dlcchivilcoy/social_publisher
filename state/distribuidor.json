@@ -4349,25 +4349,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/educacion-suteba-chivilcoy-con-acciones-concretas-sobre-la-defensa",
    "volanta": "Educación"
   },
-  "web:a55e4150-4491-450e-9e82-437500829286": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: La Biblioteca Novaro sumó literatura y tango en la Noche de los Museos La Biblioteca Popular Dr. Antonio Novaro participó de la Noche de los Museos de Chivilcoy con lecturas de autores locales, presentaciones de libros y propuestas vinculadas al tango. Marcela Del Río y Susana Fahey destacaron la oportunidad de acercar a la comunidad al patrimonio bibliográfico de la institución. La institución abrió sus puertas durante la jornada con una programación que combinó literatura, tango...",
-   "generado": "2026-11-29T00:14:34.695Z",
-   "id": "web:a55e4150-4491-450e-9e82-437500829286",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_f36f550d34f942609df6369f7652913c~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-novaro-sumo-literatura-y",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: La Biblioteca Novaro sumó literatura y tango en la Noche de los Museos",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-la-biblioteca-novaro-sumo-literatura-y",
-   "volanta": "Chivilcoy · Cultura"
-  },
   "web:a6297221-3fa5-4dc9-a0b6-ccc66751f10c": {
    "categoria": "",
    "descripcion": "Biaus celebró la primera edición de la fiesta Biaus al Disco La localidad de Biaus vivió una jornada a pura celebración con la primera edición de «Biaus al Disco», una propuesta organizada por la propia comunidad del pueblo que contó con un gran acompañamiento del público y un clima que también se sumó a la fiesta. La actividad ofreció una variada agenda para disfrutar en familia: exposición de autos y motos clásicas, concurso de comidas al disco, puestos de artesanías y gastronomía, además...",
@@ -14064,31 +14045,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:a55e4150-4491-450e-9e82-437500829286|x": {
-   "actualizado": "2026-11-29T00:20:13.000Z",
-   "buffer_id": "",
-   "clave": "web:a55e4150-4491-450e-9e82-437500829286|x",
-   "creado": "2026-11-29T00:20:13.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-11-29T00:14:34.695Z",
-   "id": "web:a55e4150-4491-450e-9e82-437500829286",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-la-biblioteca-novaro-sumo-literatura-y",
-   "noticia": "nota:chivilcoy-cultura-chivilcoy-la-biblioteca-novaro-sumo-literatura-y",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: La Biblioteca Novaro sumó literatura y tango en la Noche de los Museos",
-   "urgente": false,
-   "vence": "2026-11-29T04:14:34.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:a6297221-3fa5-4dc9-a0b6-ccc66751f10c|x": {
    "actualizado": "2026-12-07T16:00:23.000Z",
    "buffer_id": "",
@@ -20031,7 +19987,6 @@
   "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/": "2026-12-04T02:20:14.000Z",
   "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/": "2026-12-01T02:20:16.000Z",
   "policiales:https://noticiasmercedes.com/policia-de-mercedes-condenado-por-abusos-sexuales-en-su-casa-cobrando-2-364-000/": "2026-11-20T09:00:18.000Z",
-  "policiales:https://semanariodejunin.com.ar/nota/76374/un-motociclista-choco-contra-una-camioneta-estacionada-sobre-la-avenida-san-martin": "2026-11-09T00:20:14.000Z",
   "policiales:https://semanariodejunin.com.ar/nota/76483/crimen-en-mechita-una-pista-desde-la-carcel-permitio-esclarecer-el-asesinato": "2026-11-11T22:20:16.000Z",
   "policiales:https://semanariodejunin.com.ar/nota/76536/detuvieron-en-junin-a-un-hombre-de-41-anos-acusado-de-abuso-sexual-contra-una-menor": "2026-11-14T00:20:14.000Z",
   "policiales:https://semanariodejunin.com.ar/nota/76579/feroz-intento-de-robo-a-un-delivery-en-junin-se-resistio-a-golpes-y-evito-el-asalto": "2026-11-15T23:40:13.000Z",
