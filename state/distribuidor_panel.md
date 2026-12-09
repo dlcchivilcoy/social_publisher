@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 09/12/2026 07:40 (hora AR) · ACTIVO
+Actualizado: 09/12/2026 08:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-09)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 09/12/2026 07:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 3 | 7 | 3 | 0 | 0 | 3 |
+| Notas web | X | 15 | 3 | 7 | 2 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,10 +27,9 @@ Actualizado: 09/12/2026 07:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (4 esperando)
 - X · Notas web · Copa de Club: definiciones al límite y una final entre amigos a 36 hoyos — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Ariel Sívori conquistó el 102° Criterium de Apertura en Mercedes — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Todo listo para las semifinales de la Supercopa LICHFA 2026 “Agustín  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · Chacinados El Pato inauguró su nuevo local en la avenida Colón — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Racing y San Lorenzo disputan la final de Juveniles — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -38,8 +37,6 @@ Actualizado: 09/12/2026 07:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-09T09:04 recibido web:ebf5b9f8-f9b6-4fdb-9590-b83843460bc0|x 
-- 2026-12-09T09:04 recibido web:9fdeaafc-25af-4a45-9acb-9ac2147ac796|x 
 - 2026-12-09T09:04 recibido web:1d49eafd-6690-44ac-b4a0-e128d4c2f898|x 
 - 2026-12-09T09:04 recibido web:3d70f17c-b05e-4872-8c59-16896900e2d9|x 
 - 2026-12-09T09:04 recibido web:7f2feee8-bf6a-4cf3-8a68-ccefb826d554|x 
@@ -63,3 +60,5 @@ Actualizado: 09/12/2026 07:40 (hora AR) · ACTIVO
 - 2026-12-09T10:20 programado web:6bb0e954-68a6-4c77-8d29-6fd347a3026f|x 
 - 2026-12-09T10:40 programado web:6aa3fc75-ed7f-4100-b099-6b11426478f3|x 
 - 2026-12-09T10:40 programado web:a25794ab-a67b-4158-92c9-041e59f45209|x 
+- 2026-12-09T11:00 depurado web:a25794ab-a67b-4158-92c9-041e59f45209|x no está en el carrusel del diario de hoy (sacado de Buffer)
+- 2026-12-09T11:00 programado web:23622070-b721-4bb0-aa56-f1510c128486|x 
