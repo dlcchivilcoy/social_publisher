@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 09/12/2026 23:40 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 06:00 (hora AR) · ACTIVO
 
-## Hoy (2026-12-09)
+## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 4 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 1 | 0 | 2 | 0 | 1 | 0 |
-| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 9 |
+| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -18,7 +18,7 @@ Actualizado: 09/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 38.5 · likes 0
-- X · Reels del bot: 18 con métricas · mediana vistas/impresiones 36.5 · likes 0
+- X · Reels del bot: 17 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 53 · likes 0
 - X · Notas web: 85 con métricas · mediana vistas/impresiones 26 · likes 0
 - TikTok · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 136 · likes 1
@@ -27,22 +27,12 @@ Actualizado: 09/12/2026 23:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
-- X · Reels policiales · Enfermero drogado intentó apuñalar a su compañera en un hospital de Mercedes — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Reels policiales · Choque y vuelco de una combi en el kilómetro 240 de la Ruta 5 — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-09T21:20 enviado bot:video_claudia_mxghmhab7jkz_01.mp4|tiktok 
-- 2026-12-09T21:20 enviado entrevistas:job00401|x 
-- 2026-12-09T22:20 recibido web:d29243eb-bc20-4d2a-90b5-01b8568b80b5|x 
-- 2026-12-09T22:20 recibido web:690fdd49-f2bd-4b38-9d66-e67ab27981a4|x 
-- 2026-12-09T22:20 recibido web:66d1e82c-c78e-4993-b4b1-c51a57b49009|x 
-- 2026-12-09T22:20 depurado web:d29243eb-bc20-4d2a-90b5-01b8568b80b5|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-09T22:20 depurado web:690fdd49-f2bd-4b38-9d66-e67ab27981a4|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-09T22:20 depurado web:66d1e82c-c78e-4993-b4b1-c51a57b49009|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-09T22:20 enviado entrevistas:job00398|tiktok 
 - 2026-12-09T22:20 enviado entrevistas:job00399|tiktok 
 - 2026-12-09T22:20 enviado entrevistas:job00401|tiktok 
@@ -60,3 +50,11 @@ Actualizado: 09/12/2026 23:40 (hora AR) · ACTIVO
 - 2026-12-10T02:20 programado policiales:https://www.diariodemocracia.com/policiales/34919 
 - 2026-12-10T02:40 recibido policiales:https://noticiasmercedes.com/mercedes-enfermero-d 
 - 2026-12-10T02:40 enviado policiales:https://www.diariodemocracia.com/policiales/34919 
+- 2026-12-10T09:00 recibido policiales:https://www.chacabuquero.com.ar/2026/12/se-evito- 
+- 2026-12-10T09:00 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/09/ 
+- 2026-12-10T09:00 recibido policiales:https://www.latrochadigital.com.ar/2026/12/09/ale 
+- 2026-12-10T09:00 vencido policiales:https://noticiasmercedes.com/mercedes-enfermero-d espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-10T09:00 vencido policiales:https://www.latrochadigital.com.ar/2026/12/09/una espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-10T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/se-evito- no hubo lugar antes de su vencimiento
+- 2026-12-10T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/09/ no hubo lugar antes de su vencimiento
+- 2026-12-10T09:00 vencido policiales:https://www.latrochadigital.com.ar/2026/12/09/ale no hubo lugar antes de su vencimiento
