@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 2,
-    "sent": 4
+    "scheduled": 0,
+    "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-10T22:20:23.000Z"
+   "visto": "2026-12-10T23:20:24.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 21
    },
    "pausado": false,
-   "visto": "2026-12-10T22:20:23.000Z"
+   "visto": "2026-12-10T23:20:24.000Z"
   }
  },
  "contenidos": {
@@ -390,27 +390,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f470e87f74bca9d1.mp4",
    "youtube_url": "https://www.youtube.com/shorts/2SU3yw0FJgk"
   },
-  "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": {
-   "descripcion": "Un joven barbero de Chivilcoy sufrió un importante robo en su local comercial, luego de que delincuentes forzaran el acceso y se llevaran la totalidad de sus herramientas de trabajo.\n\nEl hecho ocurrió en el comercio Barber Shop Bascaran, ubicado en Alem 123, en la zona céntrica de la ciudad. El propietario constató lo sucedido en la mañana del lunes 30 de noviembre, al llegar al establecimiento y advertir que la puerta de blindex había sido violentada.\n\nAl ingresar, descubrió que los autores del ilícito sustrajeron prácticamente todas las máquinas y elementos que utilizaba a diario para desarrollar su actividad laboral, adquiridos con esfuerzo e inversión personal.\n\nFrente a este episodio que afecta de manera directa su fuente de sustento, el damnificado solicitó a la comunidad que, ante la eventual oferta de herramientas o máquinas de barbería de dudosa procedencia, eviten comprarlas y envíen un mensaje para aportar información.",
-   "duracion_seg": 37.3,
-   "generado": "2026-11-30T18:30:25.000Z",
-   "id": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Le robaron todas las herramientas de trabajo a un joven barbero",
-   "urgente": false,
-   "video_bytes": 8196764,
-   "video_mb": 7.8,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_5efe0143c71e5f1a.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/0OLBVv2pc9Y"
-  },
   "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4": {
    "descripcion": "Deportivo Colón se consagró campeón del Torneo Clausura de Primera División del básquet local.\n\nEn el partido definitorio del certamen, el conjunto rojinegro superó a Racing Club por un ajustado marcador de 63 a 58.\n\nCon este resultado final, el equipo celebró la obtención del título en el cierre de la temporada oficial.",
    "duracion_seg": 98.2,
@@ -515,69 +494,6 @@
    "video_mb": 11.4,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_77bc7875a27134ee.mp4",
    "youtube_url": "https://www.youtube.com/shorts/KSHDkDfmnKU"
-  },
-  "entrevistas:job00363": {
-   "descripcion": "En diálogo con Radio del Centro, el especialista de INTA Marcos Juárez, Enrique Alberione, advirtió sobre el impacto sanitario en los cultivos. Explicó cómo la roya del tallo y la roya amarilla pueden provocar caídas de rendimiento críticas.",
-   "duracion_seg": null,
-   "entrevistado": "Enrique Alberione",
-   "generado": "2026-11-30T16:40:15.000Z",
-   "id": "entrevistas:job00363",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Enrique Alberione: pérdidas de hasta el 80% por roya",
-   "urgente": false,
-   "video_bytes": 16738347,
-   "video_mb": 16.0,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00363.mp4",
-   "youtube_url": "https://youtu.be/MILCR3BWHPo"
-  },
-  "entrevistas:job00364": {
-   "descripcion": "Sebastián Grandinetti, referente de Q Pizza en Chivilcoy, explica por qué la combinación de pollo al verdeo sobre la masa funciona tan bien. Mirá su defensa de este polémico y exitoso sabor.",
-   "duracion_seg": null,
-   "entrevistado": "Cristian Clavio",
-   "generado": "2026-11-30T17:40:22.000Z",
-   "id": "entrevistas:job00364",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Sebastián Grandinetti: ¿Pollo al verdeo en la pizza?",
-   "urgente": false,
-   "video_bytes": 16229388,
-   "video_mb": 15.5,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00364.mp4",
-   "youtube_url": "https://youtu.be/FryBGRXj_qU"
-  },
-  "entrevistas:job00365": {
-   "descripcion": "Diego Vercelli, titular de Pampero en Chivilcoy y Chacabuco, detalló cómo las redes sociales acercaron la marca al público joven para regalos y uso urbano. Conocé más sobre el crecimiento de la franquicia.",
-   "duracion_seg": null,
-   "entrevistado": "Diego Vercelli",
-   "generado": "2026-11-30T18:20:15.000Z",
-   "id": "entrevistas:job00365",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Diego Vercelli: El público joven elige Pampero Chivilcoy",
-   "urgente": false,
-   "video_bytes": 14081352,
-   "video_mb": 13.4,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00365.mp4",
-   "youtube_url": "https://youtu.be/KUqrQXydHWE"
   },
   "entrevistas:job00367": {
    "descripcion": "El economista Ramón Biaus Sanguineti analizó las cuentas públicas en Chivilcoy y advirtió que la ciudad no puede costear carreras universitarias sin radicar empresas grandes.",
@@ -6884,45 +6800,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f470e87f74bca9d1.mp4",
    "viral": false
   },
-  "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok": {
-   "actualizado": "2026-11-30T23:00:21.000Z",
-   "buffer_id": "6b0de3ea55997774a9a29232",
-   "categoria": "",
-   "clave": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4|tiktok",
-   "creado": "2026-11-30T18:40:13.000Z",
-   "dueAt": "2026-11-30T21:23:04.000Z",
-   "enviado": "2026-11-30T21:43:00.198Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-30T18:30:25.000Z",
-   "id": "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7714081036631624978",
-   "metricas": {
-    "averageTimeWatched": 16.65,
-    "comments": 54,
-    "engagementRate": 6.63,
-    "reach": 136,
-    "reactions": 5498,
-    "shares": 77,
-    "totalTimeWatched": 30570.53,
-    "views": 84927
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Le robaron todas las herramientas de trabajo a un joven barbero\n\nDelincuentes forzaron el acceso a un local comercial céntrico de Chivilcoy y se llevaron la totalidad de los elementos de trabajo. Ante la pérdida de su fuente de sustento, el damnificado solicitó a la comunidad evitar comprar máquinas de dudosa procedencia y aportar información.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-le-robaron-todas-las-herramientas-de\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Le robaron todas las herramientas de trabajo a un joven barbero",
-   "urgente": false,
-   "vence": "2026-12-02T18:30:25.000Z",
-   "video_bytes": 8196764,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_5efe0143c71e5f1a.mp4",
-   "viral": false
-  },
   "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4|tiktok": {
    "actualizado": "2026-12-02T13:20:20.000Z",
    "buffer_id": "6b10166cec24354a478d88d6",
@@ -7301,123 +7178,6 @@
    "vence": "2026-12-06T01:23:20.000Z",
    "video_bytes": 11953213,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_77bc7875a27134ee.mp4",
-   "viral": false
-  },
-  "entrevistas:job00363|tiktok": {
-   "actualizado": "2026-11-30T23:00:21.000Z",
-   "buffer_id": "6b0de3f155997774a9a29c23",
-   "categoria": "",
-   "clave": "entrevistas:job00363|tiktok",
-   "creado": "2026-11-30T16:40:15.000Z",
-   "dueAt": "2026-11-30T22:23:22.000Z",
-   "enviado": "2026-11-30T22:24:13.846Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-30T16:40:15.000Z",
-   "id": "entrevistas:job00363",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7714093750196112661",
-   "metricas": {
-    "averageTimeWatched": 2.8,
-    "comments": 0,
-    "engagementRate": 0.81,
-    "reach": 23,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 7.6,
-    "views": 123
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Enrique Alberione: pérdidas de hasta el 80% por roya\n\nEn diálogo con Radio del Centro, el especialista de INTA Marcos Juárez, Enrique Alberione, advirtió sobre el impacto sanitario en los cultivos. Explicó cómo la roya del tallo y la roya amarilla pueden provocar caídas de rendimiento críticas.\n\nhttps://youtu.be/MILCR3BWHPo\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Enrique Alberione: pérdidas de hasta el 80% por roya",
-   "urgente": false,
-   "vence": "2026-12-02T16:40:15.000Z",
-   "video_bytes": 16738347,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00363.mp4",
-   "viral": false
-  },
-  "entrevistas:job00364|tiktok": {
-   "actualizado": "2026-11-30T23:00:21.000Z",
-   "buffer_id": "6b0de3ee99f1e23e9350055a",
-   "categoria": "",
-   "clave": "entrevistas:job00364|tiktok",
-   "creado": "2026-11-30T17:40:22.000Z",
-   "dueAt": "2026-11-30T22:03:12.000Z",
-   "enviado": "2026-11-30T22:05:07.644Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-30T17:40:22.000Z",
-   "id": "entrevistas:job00364",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7714088527104937224",
-   "metricas": {
-    "averageTimeWatched": 5.9,
-    "comments": 0,
-    "engagementRate": 0,
-    "reach": 33,
-    "reactions": 0,
-    "shares": 0,
-    "totalTimeWatched": 27.35,
-    "views": 205
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Sebastián Grandinetti: ¿Pollo al verdeo en la pizza?\n\nSebastián Grandinetti, referente de Q Pizza en Chivilcoy, explica por qué la combinación de pollo al verdeo sobre la masa funciona tan bien. Mirá su defensa de este polémico y exitoso sabor.\n\nhttps://youtu.be/FryBGRXj_qU\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Sebastián Grandinetti: ¿Pollo al verdeo en la pizza?",
-   "urgente": false,
-   "vence": "2026-12-02T17:40:22.000Z",
-   "video_bytes": 16229388,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00364.mp4",
-   "viral": false
-  },
-  "entrevistas:job00365|tiktok": {
-   "actualizado": "2026-11-30T23:00:21.000Z",
-   "buffer_id": "6b0de3ec484a0c306af29b3f",
-   "categoria": "",
-   "clave": "entrevistas:job00365|tiktok",
-   "creado": "2026-11-30T18:20:15.000Z",
-   "dueAt": "2026-11-30T21:43:03.000Z",
-   "enviado": "2026-11-30T21:44:58.243Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-30T18:20:15.000Z",
-   "id": "entrevistas:job00365",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7714082038717992198",
-   "metricas": {
-    "averageTimeWatched": 5.41,
-    "comments": 0,
-    "engagementRate": 0.54,
-    "reach": 27,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 23.45,
-    "views": 184
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Diego Vercelli: El público joven elige Pampero Chivilcoy\n\nDiego Vercelli, titular de Pampero en Chivilcoy y Chacabuco, detalló cómo las redes sociales acercaron la marca al público joven para regalos y uso urbano. Conocé más sobre el crecimiento de la franquicia.\n\nhttps://youtu.be/KUqrQXydHWE\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Diego Vercelli: El público joven elige Pampero Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-02T18:20:15.000Z",
-   "video_bytes": 14081352,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00365.mp4",
    "viral": false
   },
   "entrevistas:job00367|tiktok": {
@@ -9987,19 +9747,20 @@
    "viral": false
   },
   "entrevistas:job00402-r1|tiktok": {
-   "actualizado": "2026-12-10T21:00:20.000Z",
+   "actualizado": "2026-12-10T23:20:24.000Z",
    "buffer_id": "6b1b12f387a8e6ef897291bf",
    "categoria": "",
    "clave": "entrevistas:job00402-r1|tiktok",
    "creado": "2026-12-10T18:00:23.000Z",
    "dueAt": "2026-12-10T22:23:44.000Z",
+   "enviado": "2026-12-10T22:24:27.936Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-10T18:00:23.000Z",
    "id": "entrevistas:job00402-r1",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7717804609938443538",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -10097,19 +9858,20 @@
    "viral": false
   },
   "entrevistas:job00403|tiktok": {
-   "actualizado": "2026-12-10T21:00:20.000Z",
+   "actualizado": "2026-12-10T23:20:24.000Z",
    "buffer_id": "6b1b12f4ca5a90a286caa691",
    "categoria": "",
    "clave": "entrevistas:job00403|tiktok",
    "creado": "2026-12-10T17:40:15.000Z",
    "dueAt": "2026-12-10T22:43:58.000Z",
+   "enviado": "2026-12-10T22:45:45.032Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-10T17:40:15.000Z",
    "id": "entrevistas:job00403",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7717809842554981640",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -16879,22 +16641,6 @@
  },
  "registro": [
   {
-   "clave": "web:7d10824b-4783-4a19-b5af-6f7e216929c2|x",
-   "cuando": "2026-12-04T09:07:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:dff2919f-87e9-412c-b3c3-1059030baf2e|x",
-   "cuando": "2026-12-04T09:07:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:6072f41a-4892-4157-a367-65da7b81369c|x",
    "cuando": "2026-12-04T09:07:33.000Z",
    "estado": "pendiente",
@@ -21053,6 +20799,18 @@
    "cuando": "2026-12-10T22:20:24.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7717789323097050389"
+  },
+  {
+   "clave": "entrevistas:job00402-r1|tiktok",
+   "cuando": "2026-12-10T23:20:25.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7717804609938443538"
+  },
+  {
+   "clave": "entrevistas:job00403|tiktok",
+   "cuando": "2026-12-10T23:20:25.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7717809842554981640"
   }
  ],
  "tandas": {
@@ -21090,7 +20848,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-10",
- "ultima_sync": "2026-12-10T22:20:23.000Z",
+ "ultima_sync": "2026-12-10T23:20:24.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -21407,7 +21165,6 @@
   "policiales:https://www.lamanana.com.ar/perdidas-totales-tras-el-incendio-de-una-vivienda/": "2026-11-20T02:20:19.000Z",
   "policiales:https://www.lamanana.com.ar/secuestraron-seis-vehiculos-y-detectaron-un-caso-de-alcoholemia-en-operativos-de-transito/": "2026-11-13T22:20:13.000Z",
   "policiales:https://www.lamanana.com.ar/unos-35-efectivos-policiales-fueron-parte-del-operativo-de-seguridad-en-lujan/": "2026-11-11T22:40:16.000Z",
-  "policiales:https://www.latrochadigital.com.ar/2026/11/10/mechita-conmocionada-encontraron-un-cadaver-desmembrado/": "2026-11-10T23:20:14.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/18/un-hombre-murio-en-un-violento-accidente-sobre-la-ruta-5/": "2026-11-19T09:00:19.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/20/felipe-fort-protagonizo-un-accidente-en-la-ruta-5/": "2026-11-21T09:00:22.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/22/insolito-robaron-la-moto-del-globo-de-la-muerte-de-un-circo/": "2026-11-23T09:00:30.000Z",
