@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 11:40 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 12:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -17,12 +17,12 @@ Actualizado: 10/12/2026 11:40 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 38.5 · likes 0
-- X · Reels del bot: 17 con métricas · mediana vistas/impresiones 36 · likes 0
-- X · Reels policiales: 9 con métricas · mediana vistas/impresiones 53 · likes 0
-- X · Notas web: 75 con métricas · mediana vistas/impresiones 25 · likes 0
-- TikTok · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 136 · likes 1
-- TikTok · Reels del bot: 20 con métricas · mediana vistas/impresiones 167 · likes 1.5
+- X · Recortes de entrevistas: 37 con métricas · mediana vistas/impresiones 36 · likes 0
+- X · Reels del bot: 19 con métricas · mediana vistas/impresiones 38 · likes 0
+- X · Reels policiales: 10 con métricas · mediana vistas/impresiones 54.5 · likes 0
+- X · Notas web: 88 con métricas · mediana vistas/impresiones 25 · likes 0
+- TikTok · Recortes de entrevistas: 37 con métricas · mediana vistas/impresiones 151 · likes 1
+- TikTok · Reels del bot: 22 con métricas · mediana vistas/impresiones 205.5 · likes 2
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
