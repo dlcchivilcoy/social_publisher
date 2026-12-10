@@ -1,20 +1,20 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 19:00 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 19:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 6 | 0 | 0 | 0 | 0 | 1 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 6 | 0 | 0 | 0 | 1 |
+| Recortes de entrevistas | TikTok | 10 | 4 | 2 | 0 | 0 | 0 | 1 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 5 |
+| Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 22 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 21 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 4 enviadas + 2 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 36 · likes 0
@@ -34,12 +34,6 @@ Actualizado: 10/12/2026 19:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-10T19:00 recibido entrevistas:job00405|tiktok 
-- 2026-12-10T19:00 programado entrevistas:job00405|x 
-- 2026-12-10T19:40 entrevista_aprobada entrevistas:job00406 
-- 2026-12-10T19:40 recibido entrevistas:job00406|x 
-- 2026-12-10T19:40 recibido entrevistas:job00406|tiktok 
-- 2026-12-10T19:40 enviado entrevistas:job00404|x 
 - 2026-12-10T19:40 enviado entrevistas:job00405|x 
 - 2026-12-10T19:40 programado entrevistas:job00406|x 
 - 2026-12-10T20:40 entrevista_aprobada entrevistas:job00400 
@@ -59,3 +53,9 @@ Actualizado: 10/12/2026 19:00 (hora AR) · ACTIVO
 - 2026-12-10T21:40 recibido web:9d32eff7-194e-46c8-8ce8-b4d200a5e608|x 
 - 2026-12-10T21:40 depurado web:69b468b2-aac1-43b0-aba0-22fa6ad9ea59|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-10T21:40 depurado web:9d32eff7-194e-46c8-8ce8-b4d200a5e608|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-10T22:20 recibido web:bccbedfe-ebb3-467a-9b0f-edf1e9890d46|x 
+- 2026-12-10T22:20 depurado web:bccbedfe-ebb3-467a-9b0f-edf1e9890d46|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-10T22:20 enviado entrevistas:job00400|tiktok 
+- 2026-12-10T22:20 enviado entrevistas:job00404|tiktok 
+- 2026-12-10T22:20 enviado entrevistas:job00405|tiktok 
+- 2026-12-10T22:20 enviado entrevistas:job00406|tiktok 
