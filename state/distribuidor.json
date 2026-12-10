@@ -1314,6 +1314,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00402.mp4",
    "youtube_url": "https://youtu.be/1rJ5faIfnuY"
   },
+  "entrevistas:job00402-r1": {
+   "descripcion": "María Molina, presidenta de la ONG Corazón Carmesí, expuso en Chivilcoy la falta de un equipo de ayuda psicológica integral y cuestionó la ausencia del Estado local. Afirmó que la organización nació ante estas carencias y en agradecimiento por no haber atravesado esa situación.",
+   "duracion_seg": 41.7,
+   "entrevistado": "María Molina",
+   "generado": "2026-12-10T18:00:23.000Z",
+   "id": "entrevistas:job00402-r1",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "María Molina: reclamo al Municipio de Chivilcoy",
+   "urgente": false,
+   "video_bytes": 19799950,
+   "video_mb": 18.9,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00402_r1.mp4",
+   "youtube_url": "https://youtu.be/1rJ5faIfnuY"
+  },
   "entrevistas:job00403": {
    "descripcion": "En Chivilcoy, el psicólogo y abogado Juan José Pérez Aré, integrante de APRE Chivilcoy, analiza los consumos problemáticos y explica por qué el rol del Estado debe centrarse en regular y no solo en prohibir. Mirá su reflexión sobre el acceso a las sustancias y las adicciones.",
    "duracion_seg": null,
@@ -7334,43 +7355,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00364.mp4",
    "viral": false
   },
-  "entrevistas:job00364|x": {
-   "actualizado": "2026-11-30T18:00:23.000Z",
-   "buffer_id": "6b0db50771b2629fee31fffa",
-   "clave": "entrevistas:job00364|x",
-   "creado": "2026-11-30T17:40:22.000Z",
-   "dueAt": "2026-11-30T17:42:22.000Z",
-   "enviado": "2026-11-30T17:42:36.995Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-30T17:40:22.000Z",
-   "id": "entrevistas:job00364",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2127458288010666174",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 48,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:grandinetti-pizza-pollo-sebastian-verdeo",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Sebastián Grandinetti: ¿Pollo al verdeo en la pizza?\n\nSebastián Grandinetti, referente de Q Pizza en Chivilcoy, explica por qué la combinación de pollo al verdeo sobre la masa funciona tan bien. Mirá su defensa de este polémico y exitoso sabor.\n\nhttps://youtu.be/FryBGRXj_qU",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Sebastián Grandinetti: ¿Pollo al verdeo en la pizza?",
-   "urgente": false,
-   "vence": "2026-11-30T19:40:22.000Z",
-   "video_bytes": 16229388,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00364.mp4",
-   "viral": false
-  },
   "entrevistas:job00365|tiktok": {
    "actualizado": "2026-11-30T23:00:21.000Z",
    "buffer_id": "6b0de3ec484a0c306af29b3f",
@@ -10029,6 +10013,59 @@
    "vence": "2026-12-09T23:00:19.000Z",
    "video_bytes": 33350265,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00401.mp4",
+   "viral": false
+  },
+  "entrevistas:job00402-r1|tiktok": {
+   "actualizado": "2026-12-10T18:00:23.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00402-r1|tiktok",
+   "creado": "2026-12-10T18:00:23.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-10T18:00:23.000Z",
+   "id": "entrevistas:job00402-r1",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "María Molina: reclamo al Municipio de Chivilcoy\n\nMaría Molina, presidenta de la ONG Corazón Carmesí, expuso en Chivilcoy la falta de un equipo de ayuda psicológica integral y cuestionó la ausencia del Estado local. Afirmó que la organización nació ante estas carencias y en agradecimiento por no haber atravesado esa situación.\n\nhttps://youtu.be/1rJ5faIfnuY\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "María Molina: reclamo al Municipio de Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-12T18:00:23.000Z",
+   "video_bytes": 19799950,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00402_r1.mp4",
+   "viral": false
+  },
+  "entrevistas:job00402-r1|x": {
+   "actualizado": "2026-12-10T18:00:23.000Z",
+   "buffer_id": "",
+   "clave": "entrevistas:job00402-r1|x",
+   "creado": "2026-12-10T18:00:23.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Recortes de entrevistas, enviado)",
+   "estado": "descartado",
+   "generado": "2026-12-10T18:00:23.000Z",
+   "id": "entrevistas:job00402-r1",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:chivilcoy-maria-molina-municipio-reclamo",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "María Molina: reclamo al Municipio de Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-10T20:00:23.000Z",
+   "video_bytes": 19799950,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00402_r1.mp4",
    "viral": false
   },
   "entrevistas:job00402|tiktok": {
@@ -16694,26 +16731,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00379|tiktok",
-   "cuando": "2026-12-03T17:40:18.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b11a982b6816803d7fde416",
-   "clave": "entrevistas:job00379|x",
-   "cuando": "2026-12-03T17:40:19.000Z",
-   "dueAt": "2026-12-03T17:42:10.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00380",
-   "cuando": "2026-12-03T18:20:19.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00380|x",
    "cuando": "2026-12-03T18:20:39.000Z",
    "estado": "pendiente",
@@ -20870,6 +20887,27 @@
    "cuando": "2026-12-10T17:40:22.000Z",
    "dueAt": "2026-12-10T17:42:35.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00402-r1",
+   "cuando": "2026-12-10T18:00:23.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00402-r1|x",
+   "cuando": "2026-12-10T18:00:23.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Recortes de entrevistas, enviado)",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00402-r1|tiktok",
+   "cuando": "2026-12-10T18:00:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
   }
  ],
  "tandas": {
@@ -21086,6 +21124,7 @@
   "entrevistas:job00399": "2026-12-09T19:20:25.000Z",
   "entrevistas:job00401": "2026-12-09T21:00:19.000Z",
   "entrevistas:job00402": "2026-12-10T17:00:20.000Z",
+  "entrevistas:job00402-r1": "2026-12-10T18:00:23.000Z",
   "entrevistas:job00403": "2026-12-10T17:40:15.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
