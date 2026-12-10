@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 18:00 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 18:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -28,7 +28,7 @@ Actualizado: 10/12/2026 18:00 (hora AR) · ACTIVO
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
 ## Cola propia (1 esperando)
-- TikTok · Reels del bot · Convenio entre el Municipio y Cardiovascular Chivilcoy — no entró entre las 7 más virales de la tanda 18 h
+- TikTok · Reels del bot · Convenio entre el Municipio y Cardiovascular Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
