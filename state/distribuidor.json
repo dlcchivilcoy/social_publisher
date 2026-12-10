@@ -17,7 +17,7 @@
     "sent": 9
    },
    "pausado": false,
-   "visto": "2026-12-10T01:00:24.000Z"
+   "visto": "2026-12-10T02:40:17.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 21
+    "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-10T01:00:24.000Z"
+   "visto": "2026-12-10T02:40:17.000Z"
   }
  },
  "contenidos": {
@@ -1708,6 +1708,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-04_0136_03_san-andres-de-giles_san-andr-s-de-giles-muri-un-mo.mp4",
    "volanta": "Siniestro vial fatal en San Andrés de Giles",
    "youtube_url": "https://youtube.com/shorts/lE5BinBz50A"
+  },
+  "policiales:https://noticiasmercedes.com/mercedes-enfermero-del-hospital-blas-dubarry-intento-apunalar-a-su-companera/": {
+   "categoria": "homicidio",
+   "descripcion": "Un enfermero bajo los efectos de la cocaína intentó apuñalar en el cuello a una compañera de trabajo dentro del Hospital Blas L. Dubarry en Mercedes. El agresor estuvo esposado horas y se retiró por sus propios medios sin intervención de la dirección.",
+   "distancia_km": 60.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-10T02:31:49.000Z",
+   "id": "policiales:https://noticiasmercedes.com/mercedes-enfermero-del-hospital-blas-dubarry-intento-apunalar-a-su-companera/",
+   "localidad": "Mercedes",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-enfermero-drogado-intento-apunalar-a-una-companera-en-ffab48",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 9,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento episodio ocurrió en el Hospital Blas L.\n\nDubarry de Mercedes cuando un enfermero intentó agredir a una compañera con un tenedor.\n\nEl atacante, identificado como Darío Fernández, ingresó alterado bajo los efectos de la cocaína y amenazó al personal del nosocomio.\n\nTras ser reducido con la ayuda de un civil, el agresor permaneció esposado pero luego se retiró del lugar por sus propios medios.\n\nLa causa quedó radicada en la UFI N 5 a cargo del fiscal Luis Baraldo Victorica mientras investigan lo sucedido.\n\n📲 Más noticias de Mercedes en www.diariolacampaña.com.ar\n\n#Mercedes #Policiales #Homicidio #BuenosAires",
+   "tipo": "video",
+   "titulo": "Enfermero drogado intentó apuñalar a su compañera en un hospital de Mercedes",
+   "urgente": false,
+   "video_bytes": 85345,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-10_0133_04_mercedes_enfermero-drogado-intent-apu-a.mp4",
+   "volanta": "Ataque en el Hospital Blas Dubarry en Mercedes",
+   "youtube_url": "https://youtube.com/shorts/deOn3QXoBXg"
   },
   "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/": {
    "categoria": "otro_policial",
@@ -10397,6 +10423,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-04_0136_03_san-andres-de-giles_san-andr-s-de-giles-muri-un-mo.mp4",
    "viral": false
   },
+  "policiales:https://noticiasmercedes.com/mercedes-enfermero-del-hospital-blas-dubarry-intento-apunalar-a-su-companera/|x": {
+   "actualizado": "2026-12-10T02:40:15.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://noticiasmercedes.com/mercedes-enfermero-del-hospital-blas-dubarry-intento-apunalar-a-su-companera/|x",
+   "creado": "2026-12-10T02:40:15.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-10T02:31:49.000Z",
+   "id": "policiales:https://noticiasmercedes.com/mercedes-enfermero-del-hospital-blas-dubarry-intento-apunalar-a-su-companera/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-enfermero-drogado-intento-apunalar-a-una-companera-en-ffab48",
+   "noticia": "nota:mercedes-enfermero-drogado-intento-apunalar-a-una-companera-en-ffab48",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 9,
+   "texto": "Enfermero drogado intentó apuñalar a su compañera en un hospital de Mercedes\n\nEl agresor atacó en el cuello a su compañera bajo los efectos de la cocaína. Estuvo esposado horas y luego se fue por sus propios medios sin intervención de la dirección.\n\nhttps://www.diariolacampaña.com.ar/n/mercedes-enfermero-drogado-intento-apunalar-a-una-companera-en-ffab48",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Enfermero drogado intentó apuñalar a su compañera en un hospital de Mercedes",
+   "urgente": false,
+   "vence": "2026-12-10T04:31:49.000Z",
+   "video_bytes": 85345,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-10_0133_04_mercedes_enfermero-drogado-intent-apu-a.mp4",
+   "viral": true
+  },
   "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/|x": {
    "actualizado": "2026-12-01T09:00:48.000Z",
    "buffer_id": "",
@@ -11217,18 +11271,19 @@
    "viral": false
   },
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob|x": {
-   "actualizado": "2026-12-10T02:20:15.000Z",
+   "actualizado": "2026-12-10T02:40:17.000Z",
    "buffer_id": "6b1a0c606abdeab52f57d781",
    "clave": "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob|x",
    "creado": "2026-12-10T02:20:15.000Z",
    "dueAt": "2026-12-10T02:23:12.000Z",
+   "enviado": "2026-12-10T02:28:28.411Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-10T02:03:21.000Z",
    "id": "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130852114867855494",
    "nota_url": "https://www.diariolacampaña.com.ar/n/junin-dos-policias-heridos-y-un-menor-aprehendido-tras-un-72e4b8",
    "noticia": "nota:junin-dos-policias-heridos-y-un-menor-aprehendido-tras-un-72e4b8",
    "origen": "policiales",
@@ -16407,21 +16462,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b10d1ea5b599d9cea9cf2e2",
-   "clave": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/|x",
-   "cuando": "2026-12-03T02:20:26.000Z",
-   "dueAt": "2026-12-03T02:23:20.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html|x",
-   "cuando": "2026-12-03T02:40:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
    "clave": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/|x",
    "cuando": "2026-12-03T02:40:26.000Z",
    "evento": "enviado",
@@ -20579,6 +20619,20 @@
    "cuando": "2026-12-10T02:20:16.000Z",
    "dueAt": "2026-12-10T02:23:12.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://noticiasmercedes.com/mercedes-enfermero-del-hospital-blas-dubarry-intento-apunalar-a-su-companera/|x",
+   "cuando": "2026-12-10T02:40:17.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob|x",
+   "cuando": "2026-12-10T02:40:17.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130852114867855494"
   }
  ],
  "tandas": {
@@ -20616,7 +20670,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-10",
- "ultima_sync": "2026-12-10T01:00:24.000Z",
+ "ultima_sync": "2026-12-10T02:40:17.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20842,6 +20896,7 @@
   "policiales:https://noticiasgilenses.com.ar/otra-muerte-que-desnuda-un-problema-al-que-las-autoridades-no-le-encuentran-solucion/": "2026-11-17T00:20:16.000Z",
   "policiales:https://noticiasgilenses.com.ar/preocupan-los-robos-de-herramientas-de-trabajo-en-obras-en-construccion/": "2026-12-01T09:00:20.000Z",
   "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/": "2026-12-04T02:20:14.000Z",
+  "policiales:https://noticiasmercedes.com/mercedes-enfermero-del-hospital-blas-dubarry-intento-apunalar-a-su-companera/": "2026-12-10T02:40:15.000Z",
   "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/": "2026-12-01T02:20:16.000Z",
   "policiales:https://noticiasmercedes.com/policia-de-mercedes-condenado-por-abusos-sexuales-en-su-casa-cobrando-2-364-000/": "2026-11-20T09:00:18.000Z",
   "policiales:https://semanariodejunin.com.ar/nota/76483/crimen-en-mechita-una-pista-desde-la-carcel-permitio-esclarecer-el-asesinato": "2026-11-11T22:20:16.000Z",
