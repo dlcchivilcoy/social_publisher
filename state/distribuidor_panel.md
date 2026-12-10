@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 07:20 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 07:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 10/12/2026 07:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 4 | 5 | 2 | 0 | 0 | 2 |
+| Notas web | X | 15 | 4 | 6 | 1 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,22 +20,20 @@ Actualizado: 10/12/2026 07:20 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 38.5 · likes 0
 - X · Reels del bot: 17 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 53 · likes 0
-- X · Notas web: 84 con métricas · mediana vistas/impresiones 25.5 · likes 0
+- X · Notas web: 82 con métricas · mediana vistas/impresiones 25 · likes 0
 - TikTok · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 136 · likes 1
 - TikTok · Reels del bot: 21 con métricas · mediana vistas/impresiones 167 · likes 2
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (1 esperando)
 - X · Notas web · Chivilcoy: Máximo Cataldi reafirma su gran presente con una seguidilla de título — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Exitoso cierre de la Escuela Municipal de Patín de Chivilcoy en su primera tempo — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-10T09:03 recibido web:520eabe9-f8c9-493b-b0b4-4f475e8379da|x 
 - 2026-12-10T09:03 recibido web:3745346c-5e61-4135-9ebe-b643c95cb550|x 
 - 2026-12-10T09:04 recibido web:fc4b805b-a926-4c0b-b136-316a613a45ee|x 
 - 2026-12-10T09:04 recibido web:18312bee-8e95-4449-9a91-442acb194d17|x 
@@ -60,3 +58,4 @@ Actualizado: 10/12/2026 07:20 (hora AR) · ACTIVO
 - 2026-12-10T10:20 enviado web:c4bc0d19-3885-4c18-8cca-46fefe1a76e6|x 
 - 2026-12-10T10:20 enviado web:e47dbd70-9724-402c-9335-9662f887e219|x 
 - 2026-12-10T10:20 programado web:3745346c-5e61-4135-9ebe-b643c95cb550|x 
+- 2026-12-10T10:40 programado web:071b513d-38b2-4f8a-9355-9f9c682ed960|x 
