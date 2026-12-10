@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 15:00 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 15:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 1 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 1 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -13,7 +13,7 @@ Actualizado: 10/12/2026 15:00 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 22 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 21 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,8 +27,9 @@ Actualizado: 10/12/2026 15:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (5 esperando)
 - TikTok · Reels del bot · Convenio entre el Municipio y Cardiovascular Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- TikTok · Recortes de entrevistas · Rubén Lisanti: el duro entrenamiento en Japón — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · María Molina: reclamo al Municipio de Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Juan José Pérez Aré: Eliminar la droga es una batalla perdida — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · María Molina: reclamo al Municipio de Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -37,11 +38,6 @@ Actualizado: 10/12/2026 15:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-10T12:40 enviado web:0c7c907d-8ae2-4ab7-9ca1-65a413c763a6|x 
-- 2026-12-10T12:40 enviado web:3745346c-5e61-4135-9ebe-b643c95cb550|x 
-- 2026-12-10T12:40 enviado web:fc4b805b-a926-4c0b-b136-316a613a45ee|x 
-- 2026-12-10T13:20 recibido web:3fee8411-5d50-47b5-96b3-cbd99103bc59|x 
-- 2026-12-10T13:20 recibido web:f1795120-00de-4124-b4c2-164e5c49e42e|x 
 - 2026-12-10T13:20 programado web:f1795120-00de-4124-b4c2-164e5c49e42e|x 
 - 2026-12-10T13:20 programado web:3fee8411-5d50-47b5-96b3-cbd99103bc59|x 
 - 2026-12-10T13:40 enviado web:3fee8411-5d50-47b5-96b3-cbd99103bc59|x 
@@ -62,3 +58,8 @@ Actualizado: 10/12/2026 15:00 (hora AR) · ACTIVO
 - 2026-12-10T18:00 entrevista_aprobada entrevistas:job00402-r1 
 - 2026-12-10T18:00 recibido entrevistas:job00402-r1|x la misma noticia ya sale en X (Recortes de entrevistas, enviado)
 - 2026-12-10T18:00 recibido entrevistas:job00402-r1|tiktok 
+- 2026-12-10T18:20 entrevista_aprobada entrevistas:job00404 
+- 2026-12-10T18:20 recibido entrevistas:job00404|x 
+- 2026-12-10T18:20 recibido entrevistas:job00404|tiktok 
+- 2026-12-10T18:20 enviado entrevistas:job00403|x 
+- 2026-12-10T18:20 programado entrevistas:job00404|x 
