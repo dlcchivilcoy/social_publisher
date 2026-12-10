@@ -968,7 +968,9 @@ def correr(dry: bool = False, dia: date | None = None, forzar: bool = False, sal
             except Exception as e:  # noqa: BLE001 — Facebook no frena la de Instagram
                 informe["facebook"] = f"falló: {str(e)[:160]}"
                 logger.warning(f"[facebook] historia de los entrevistados: {e}")
-        if (get("HIST_ENTREVISTADOS_REEL") or "1").strip() != "0":
+        # 10/12/2026 (el editor: «desactivar reels que se arman en el feed y dejar historias»): solo la historia;
+        # HIST_ENTREVISTADOS_REEL=1 vuelve el reel.
+        if (get("HIST_ENTREVISTADOS_REEL") or "0").strip() == "1":
             texto = texto_reel(nombres, semanal)
             tl = linea_de_tiempo(paginas, semanal)
             portada_ms = int(min(tl["total"] - 0.6, tl["t_fin_tipeo"] + 0.4) * 1000)
