@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-10T10:20:21.000Z"
+   "visto": "2026-12-10T11:20:25.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 1,
-    "sent": 21
+    "scheduled": 2,
+    "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-10T10:20:21.000Z"
+   "visto": "2026-12-10T11:20:25.000Z"
   }
  },
  "contenidos": {
@@ -11763,19 +11763,20 @@
    "viral": false
   },
   "web:18312bee-8e95-4449-9a91-442acb194d17|x": {
-   "actualizado": "2026-12-10T09:40:14.000Z",
+   "actualizado": "2026-12-10T11:20:25.000Z",
    "buffer_id": "6b1a737f5249862a54949ce7",
    "clave": "web:18312bee-8e95-4449-9a91-442acb194d17|x",
    "creado": "2026-12-10T09:03:36.000Z",
    "dueAt": "2026-12-10T11:08:59.000Z",
+   "enviado": "2026-12-10T11:09:02.609Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-10T09:01:48.944Z",
    "id": "web:18312bee-8e95-4449-9a91-442acb194d17",
    "ig_hora": "2026-12-10T11:08:23.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130983120346210534",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-torneo-clausura-de-primera-division-sanciones-del",
    "noticia": "nota:futbol-chivilcoy-torneo-clausura-de-primera-division-sanciones-del",
    "origen": "web",
@@ -13428,19 +13429,20 @@
    "viral": false
   },
   "web:62354e60-856e-4e73-bcc1-89f4d67f65a2|x": {
-   "actualizado": "2026-12-10T09:04:24.000Z",
+   "actualizado": "2026-12-10T11:20:25.000Z",
    "buffer_id": "6b1a6b1cededef7c06ee194b",
    "clave": "web:62354e60-856e-4e73-bcc1-89f4d67f65a2|x",
    "creado": "2026-12-10T09:03:36.000Z",
    "dueAt": "2026-12-10T10:23:06.000Z",
+   "enviado": "2026-12-10T10:23:16.280Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-10T09:01:31.353Z",
    "id": "web:62354e60-856e-4e73-bcc1-89f4d67f65a2",
    "ig_hora": "2026-12-10T10:23:23.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130971601311084616",
    "nota_url": "https://www.diariolacampaña.com.ar/n/encuentro-por-las-artes-club-de-lectura-veronica-salinas-presento-sus",
    "noticia": "nota:encuentro-por-las-artes-club-de-lectura-veronica-salinas-presento-sus",
    "origen": "web",
@@ -14195,19 +14197,20 @@
    "viral": false
   },
   "web:8618db60-e502-410b-87ae-9eef650d1c8c|x": {
-   "actualizado": "2026-12-10T09:20:14.000Z",
+   "actualizado": "2026-12-10T11:20:25.000Z",
    "buffer_id": "6b1a6ece65cd15da035473ea",
    "clave": "web:8618db60-e502-410b-87ae-9eef650d1c8c|x",
    "creado": "2026-12-10T09:03:36.000Z",
    "dueAt": "2026-12-10T10:38:32.000Z",
+   "enviado": "2026-12-10T10:38:46.207Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-10T09:01:39.609Z",
    "id": "web:8618db60-e502-410b-87ae-9eef650d1c8c",
    "ig_hora": "2026-12-10T10:38:23.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130975501938258282",
    "nota_url": "https://www.diariolacampaña.com.ar/n/literatura-y-cultura-popular-jimena-villar-presenta-sus-dos-libros-de",
    "noticia": "nota:literatura-y-cultura-popular-jimena-villar-presenta-sus-dos-libros-de",
    "origen": "web",
@@ -16573,24 +16576,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:3152e3e1-24a5-4688-ae91-1ed413d97c72|x",
-   "cuando": "2026-12-03T11:00:24.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128433941476450623"
-  },
-  {
-   "clave": "web:4330a4a0-3576-46f8-82d6-d81ac326d09f|x",
-   "cuando": "2026-12-03T11:00:24.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128437592525824258"
-  },
-  {
-   "clave": "web:450a8b6a-e575-4358-a6b9-e8276d08b077|x",
-   "cuando": "2026-12-03T11:00:24.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128430297263784007"
-  },
   {
    "clave": "web:7d3b7492-563b-442e-b806-babd17f89020|x",
    "cuando": "2026-12-03T11:00:24.000Z",
@@ -20743,6 +20728,24 @@
    "cuando": "2026-12-10T11:00:25.000Z",
    "dueAt": "2026-12-10T12:23:57.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:18312bee-8e95-4449-9a91-442acb194d17|x",
+   "cuando": "2026-12-10T11:20:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130983120346210534"
+  },
+  {
+   "clave": "web:62354e60-856e-4e73-bcc1-89f4d67f65a2|x",
+   "cuando": "2026-12-10T11:20:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130971601311084616"
+  },
+  {
+   "clave": "web:8618db60-e502-410b-87ae-9eef650d1c8c|x",
+   "cuando": "2026-12-10T11:20:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130975501938258282"
   }
  ],
  "tandas": {
@@ -20780,7 +20783,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-10",
- "ultima_sync": "2026-12-10T10:20:21.000Z",
+ "ultima_sync": "2026-12-10T11:20:25.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
