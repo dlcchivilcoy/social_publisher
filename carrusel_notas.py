@@ -199,8 +199,11 @@ FB_REELS_TECHO_DEFECTO = 27
 FB_REEL_EN_FOTO = ("policiales", "clima")
 
 
+# 10/12/2026 (informe del 30/11 al 6/12: en Facebook las notas de la mañana en reel rindieron ~200 vistas contra
+# 800 a 1.800 en foto, y los 5 peores posteos de la semana fueron esos reels): APAGADO, todas vuelven a FOTO con
+# link. NOTAS_FB_REEL=1 vuelve el reel.
 def _fb_reel_activo() -> bool:
-    return str(get("NOTAS_FB_REEL") or "1").strip().lower() in ("1", "true", "si", "sí", "on")
+    return str(get("NOTAS_FB_REEL") or "0").strip().lower() in ("1", "true", "si", "sí", "on")
 
 
 def _fb_reels_techo() -> int:

@@ -34,7 +34,11 @@ chequear("22 notas: se achica el paso y la última sale antes de las 11:40",
          _paso < 20 * 60 and A_LAS_6.timestamp() + _paso * (_n - 1) <= A_LAS_6.replace(hour=11, minute=40).timestamp())
 
 # --- qué va en reel ---------------------------------------------------------------------------------------
-chequear("una nota de cultura va en reel",
+os.environ.pop("NOTAS_FB_REEL", None)
+chequear("10/12: de fábrica todo en foto (el reel rendía 5 veces menos)",
+         not CN._fb_va_en_reel("Teatro", "Se presenta la obra en el teatro municipal", ["Habrá música y una muestra."]))
+os.environ["NOTAS_FB_REEL"] = "1"
+chequear("con NOTAS_FB_REEL=1, una nota de cultura va en reel",
          CN._fb_va_en_reel("Teatro", "Se presenta la obra en el teatro municipal", ["Habrá música y una muestra."]))
 chequear("un policial sigue en foto (en Facebook la foto le rinde el triple)",
          not CN._fb_va_en_reel("", "Detuvieron a un hombre tras un robo en el centro", ["La policía lo aprehendió."]))
@@ -42,7 +46,7 @@ chequear("el clima sigue en foto",
          not CN._fb_va_en_reel("", "Alerta amarilla por tormenta y granizo", ["El pronóstico del SMN."]))
 os.environ["NOTAS_FB_REEL"] = "0"
 chequear("NOTAS_FB_REEL=0: todo en foto", not CN._fb_va_en_reel("Teatro", "Obra en el teatro", ["Música."]))
-os.environ.pop("NOTAS_FB_REEL")
+os.environ["NOTAS_FB_REEL"] = "1"
 
 # --- el lugar en la página (30 reels por API cada 24 h) -----------------------------------------------------
 chequear("con 10 reels en 24 h hay lugar", CN._fb_hay_lugar_reel(lambda: 10))
