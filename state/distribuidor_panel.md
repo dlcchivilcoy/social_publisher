@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 16:20 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 16:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 2 | 0 | 0 | 0 | 1 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 4 | 1 | 0 | 0 | 0 | 1 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 6 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -13,7 +13,7 @@ Actualizado: 10/12/2026 16:20 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 21 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 20 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,7 +27,8 @@ Actualizado: 10/12/2026 16:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (6 esperando)
+## Cola propia (7 esperando)
+- TikTok · Recortes de entrevistas · Mariana Lobianco: "Muchas veces actuamos por la mirada del otro" — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Convenio entre el Municipio y Cardiovascular Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Heber Lemme y el futuro de Chacinados El Pato en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Rubén Lisanti: el duro entrenamiento en Japón — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -39,12 +40,6 @@ Actualizado: 10/12/2026 16:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-10T17:00 entrevista_aprobada entrevistas:job00402 
-- 2026-12-10T17:00 recibido bot:video_claudia_mxhsbt7wcu89_01.mp4|x dura 146 s y X admite 140 s sin suscripción
-- 2026-12-10T17:00 recibido bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok 
-- 2026-12-10T17:00 recibido entrevistas:job00402|x 
-- 2026-12-10T17:00 recibido entrevistas:job00402|tiktok 
-- 2026-12-10T17:00 recibido web:dfac3d90-bb0d-4d04-98c0-a2f1d2137d00|x 
 - 2026-12-10T17:00 depurado web:dfac3d90-bb0d-4d04-98c0-a2f1d2137d00|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-10T17:00 programado entrevistas:job00402|x 
 - 2026-12-10T17:20 enviado entrevistas:job00402|x 
@@ -64,3 +59,9 @@ Actualizado: 10/12/2026 16:20 (hora AR) · ACTIVO
 - 2026-12-10T19:00 recibido entrevistas:job00405|x 
 - 2026-12-10T19:00 recibido entrevistas:job00405|tiktok 
 - 2026-12-10T19:00 programado entrevistas:job00405|x 
+- 2026-12-10T19:40 entrevista_aprobada entrevistas:job00406 
+- 2026-12-10T19:40 recibido entrevistas:job00406|x 
+- 2026-12-10T19:40 recibido entrevistas:job00406|tiktok 
+- 2026-12-10T19:40 enviado entrevistas:job00404|x 
+- 2026-12-10T19:40 enviado entrevistas:job00405|x 
+- 2026-12-10T19:40 programado entrevistas:job00406|x 
