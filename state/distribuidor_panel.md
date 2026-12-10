@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 09/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 09/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-09)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 09/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 4 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 1 | 0 |
 | Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 9 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,13 @@ Actualizado: 09/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Reels policiales · Choque y vuelco de una combi en el kilómetro 240 de la Ruta 5 — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-09T21:00 programado entrevistas:job00401|tiktok 
-- 2026-12-09T21:00 programado entrevistas:job00399|tiktok 
-- 2026-12-09T21:00 programado entrevistas:job00398|tiktok 
 - 2026-12-09T21:00 programado entrevistas:job00397|tiktok 
 - 2026-12-09T21:00 programado entrevistas:job00396|tiktok 
 - 2026-12-09T21:20 enviado bot:video_claudia_mxghmhab7jkz_01.mp4|tiktok 
@@ -58,3 +56,6 @@ Actualizado: 09/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-10T00:00 programado bot:video_claudia_mxgqvzfqgykp_01.mp4|tiktok 
 - 2026-12-10T01:00 enviado bot:video_claudia_mxgqvzfqgykp_01.mp4|tiktok 
 - 2026-12-10T01:00 enviado bot:video_claudia_mxgqvzfqgykp_01.mp4|x 
+- 2026-12-10T02:20 recibido policiales:https://www.diariodemocracia.com/policiales/34919 
+- 2026-12-10T02:20 recibido policiales:https://www.latrochadigital.com.ar/2026/12/09/una 
+- 2026-12-10T02:20 programado policiales:https://www.diariodemocracia.com/policiales/34919 
