@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 09/12/2026 20:40 (hora AR) · ACTIVO
+Actualizado: 09/12/2026 21:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-09)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 09/12/2026 20:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 3 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 3 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 9 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,14 +27,12 @@ Actualizado: 09/12/2026 20:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · Las imágenes que dejó la tormenta del 9 de diciembre — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-09T21:00 recibido entrevistas:job00401|tiktok 
 - 2026-12-09T21:00 programado entrevistas:job00401|x 
 - 2026-12-09T21:00 programado bot:video_claudia_mxghmhab7jkz_01.mp4|tiktok 
 - 2026-12-09T21:00 programado entrevistas:job00401|tiktok 
@@ -59,3 +57,4 @@ Actualizado: 09/12/2026 20:40 (hora AR) · ACTIVO
 - 2026-12-09T23:40 enviado entrevistas:job00396|tiktok 
 - 2026-12-09T23:40 enviado entrevistas:job00397|tiktok 
 - 2026-12-09T23:40 programado bot:video_claudia_mxgqvzfqgykp_01.mp4|x 
+- 2026-12-10T00:00 programado bot:video_claudia_mxgqvzfqgykp_01.mp4|tiktok 
