@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 18:20 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 18:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 10/12/2026 18:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 3 |
+| Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -34,10 +34,6 @@ Actualizado: 10/12/2026 18:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-10T18:20 enviado entrevistas:job00403|x 
-- 2026-12-10T18:20 programado entrevistas:job00404|x 
-- 2026-12-10T19:00 entrevista_aprobada entrevistas:job00405 
-- 2026-12-10T19:00 recibido entrevistas:job00405|x 
 - 2026-12-10T19:00 recibido entrevistas:job00405|tiktok 
 - 2026-12-10T19:00 programado entrevistas:job00405|x 
 - 2026-12-10T19:40 entrevista_aprobada entrevistas:job00406 
@@ -59,3 +55,7 @@ Actualizado: 10/12/2026 18:20 (hora AR) · ACTIVO
 - 2026-12-10T21:00 programado entrevistas:job00404|tiktok 
 - 2026-12-10T21:00 programado entrevistas:job00402-r1|tiktok 
 - 2026-12-10T21:00 programado entrevistas:job00403|tiktok 
+- 2026-12-10T21:40 recibido web:69b468b2-aac1-43b0-aba0-22fa6ad9ea59|x 
+- 2026-12-10T21:40 recibido web:9d32eff7-194e-46c8-8ce8-b4d200a5e608|x 
+- 2026-12-10T21:40 depurado web:69b468b2-aac1-43b0-aba0-22fa6ad9ea59|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-10T21:40 depurado web:9d32eff7-194e-46c8-8ce8-b4d200a5e608|x de la web, a X solo van las notas del diario de la mañana
