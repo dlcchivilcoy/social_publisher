@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 06:00 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 06:04 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 10/12/2026 06:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 5 | 7 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,30 +27,19 @@ Actualizado: 10/12/2026 06:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (7 esperando)
+- X · Notas web · Chivilcoy: Máximo Cataldi reafirma su gran presente con una seguidilla de título — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Notas web · Exitoso cierre de la Escuela Municipal de Patín de Chivilcoy en su primera tempo — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Notas web · Asociación Básquetbol Chivilcoy: Argentino felicitó al plantel masculino campeón — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Notas web · Chivilcoy: El handball de Independiente pisa fuerte en Asambal: clasificó a 7 de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Notas web · Chivilcoy: Pelusa FC se llevó todos los premios importantes en el Clausura del T — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Notas web · Chivilcoy: Torneo Clausura de Primera División: Sanciones del Tribunal de Penas  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Notas web · Jimena Villar presenta sus dos libros de ‘historias inquietantes de Argentina’ e — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-09T22:20 enviado entrevistas:job00398|tiktok 
-- 2026-12-09T22:20 enviado entrevistas:job00399|tiktok 
-- 2026-12-09T22:20 enviado entrevistas:job00401|tiktok 
-- 2026-12-09T23:40 recibido bot:video_claudia_mxgqvzfqgykp_01.mp4|x 
-- 2026-12-09T23:40 recibido bot:video_claudia_mxgqvzfqgykp_01.mp4|tiktok 
-- 2026-12-09T23:40 recibido web:abab9aaf-7706-49ab-b5cb-87d09ca14447|x la misma noticia ya sale en X (Reels del bot, pendiente)
-- 2026-12-09T23:40 enviado entrevistas:job00396|tiktok 
-- 2026-12-09T23:40 enviado entrevistas:job00397|tiktok 
-- 2026-12-09T23:40 programado bot:video_claudia_mxgqvzfqgykp_01.mp4|x 
-- 2026-12-10T00:00 programado bot:video_claudia_mxgqvzfqgykp_01.mp4|tiktok 
-- 2026-12-10T01:00 enviado bot:video_claudia_mxgqvzfqgykp_01.mp4|tiktok 
-- 2026-12-10T01:00 enviado bot:video_claudia_mxgqvzfqgykp_01.mp4|x 
-- 2026-12-10T02:20 recibido policiales:https://www.diariodemocracia.com/policiales/34919 
-- 2026-12-10T02:20 recibido policiales:https://www.latrochadigital.com.ar/2026/12/09/una 
-- 2026-12-10T02:20 programado policiales:https://www.diariodemocracia.com/policiales/34919 
-- 2026-12-10T02:40 recibido policiales:https://noticiasmercedes.com/mercedes-enfermero-d 
-- 2026-12-10T02:40 enviado policiales:https://www.diariodemocracia.com/policiales/34919 
-- 2026-12-10T09:00 recibido policiales:https://www.chacabuquero.com.ar/2026/12/se-evito- 
 - 2026-12-10T09:00 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/09/ 
 - 2026-12-10T09:00 recibido policiales:https://www.latrochadigital.com.ar/2026/12/09/ale 
 - 2026-12-10T09:00 vencido policiales:https://noticiasmercedes.com/mercedes-enfermero-d espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -58,3 +47,21 @@ Actualizado: 10/12/2026 06:00 (hora AR) · ACTIVO
 - 2026-12-10T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/se-evito- no hubo lugar antes de su vencimiento
 - 2026-12-10T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/09/ no hubo lugar antes de su vencimiento
 - 2026-12-10T09:00 vencido policiales:https://www.latrochadigital.com.ar/2026/12/09/ale no hubo lugar antes de su vencimiento
+- 2026-12-10T09:03 recibido web:0c7c907d-8ae2-4ab7-9ca1-65a413c763a6|x 
+- 2026-12-10T09:03 recibido web:071b513d-38b2-4f8a-9355-9f9c682ed960|x 
+- 2026-12-10T09:03 recibido web:520eabe9-f8c9-493b-b0b4-4f475e8379da|x 
+- 2026-12-10T09:03 recibido web:3745346c-5e61-4135-9ebe-b643c95cb550|x 
+- 2026-12-10T09:04 recibido web:fc4b805b-a926-4c0b-b136-316a613a45ee|x 
+- 2026-12-10T09:04 recibido web:18312bee-8e95-4449-9a91-442acb194d17|x 
+- 2026-12-10T09:04 recibido web:8618db60-e502-410b-87ae-9eef650d1c8c|x 
+- 2026-12-10T09:04 recibido web:62354e60-856e-4e73-bcc1-89f4d67f65a2|x 
+- 2026-12-10T09:04 recibido web:c4bc0d19-3885-4c18-8cca-46fefe1a76e6|x 
+- 2026-12-10T09:04 recibido web:213f0b67-9225-483e-9955-002a3a275af6|x 
+- 2026-12-10T09:04 recibido web:7d771fdc-4aca-4a6a-918c-20da0ea3f76a|x la misma noticia ya sale en X (Reels del bot, enviado)
+- 2026-12-10T09:04 recibido web:e47dbd70-9724-402c-9335-9662f887e219|x 
+- 2026-12-10T09:04 recibido web:bb173b68-43bb-4728-b2d1-d290a4033829|x 
+- 2026-12-10T09:04 programado web:bb173b68-43bb-4728-b2d1-d290a4033829|x 
+- 2026-12-10T09:04 programado web:e47dbd70-9724-402c-9335-9662f887e219|x 
+- 2026-12-10T09:04 programado web:213f0b67-9225-483e-9955-002a3a275af6|x 
+- 2026-12-10T09:04 programado web:c4bc0d19-3885-4c18-8cca-46fefe1a76e6|x 
+- 2026-12-10T09:04 programado web:62354e60-856e-4e73-bcc1-89f4d67f65a2|x 
