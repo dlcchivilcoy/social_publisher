@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 8
+    "sent": 9
    },
    "pausado": false,
-   "visto": "2026-12-09T23:40:18.000Z"
+   "visto": "2026-12-10T01:00:24.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 21
    },
    "pausado": false,
-   "visto": "2026-12-09T23:40:18.000Z"
+   "visto": "2026-12-10T01:00:24.000Z"
   }
  },
  "contenidos": {
@@ -368,27 +368,6 @@
    "video_mb": 9.9,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_e77ae27abbf107ad.mp4",
    "youtube_url": "https://www.youtube.com/shorts/r-8f5P6tM20"
-  },
-  "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4": {
-   "descripcion": "El equipo femenino de Cadetes del Club Argentino logró coronarse bicampeón del certamen organizado por la Asociación Juninense de Básquet.\n\nDe esta manera, el conjunto de la institución sumó un nuevo título oficial a su palmarés en la competencia regional.\n\nEl logro reafirma el presente deportivo de la categoría en el marco del torneo que nuclea a los clubes de la mencionada asociación.",
-   "duracion_seg": 92.9,
-   "generado": "2026-11-29T22:06:20.000Z",
-   "id": "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-deportes-el-equipo-femenino-de-cadetes-de-argentino-se-consagro",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "El equipo femenino de Cadetes de Argentino se consagró bicampeón",
-   "urgente": false,
-   "video_bytes": 16970441,
-   "video_mb": 16.2,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_08c3d893fb897cf3.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/c4hWryYmjJE"
   },
   "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": {
    "descripcion": "Un incendio provocó daños totales en dos ambientes de una vivienda ubicada en calle Brandsen al 280, durante la noche del domingo 29 de noviembre.\n\nHéctor Alagia, integrante del cuerpo de Bomberos Voluntarios de Chivilcoy, detalló que al arribar al lugar constataron que el fuego afectaba de forma generalizada a una dependencia situada en el fondo de la propiedad. Según explicó, existía además riesgo de propagación hacia un tercer ambiente contiguo.\n\nEl accionar de la dotación permitió controlar las llamas y evitar que continuaran avanzando sobre la estructura. Pese a la intervención, los dos espacios alcanzados sufrieron destrucción total, mientras que el tercer ambiente resultó afectado por el humo y las altas temperaturas, aunque sin llegar a ser tomado por el fuego.\n\nFinalmente, los bomberos completaron las tareas de enfriamiento y verificaron que el siniestro no se hubiera extendido hacia la vivienda lindera, logrando dejar la situación plenamente controlada.",
@@ -6595,19 +6574,20 @@
    "viral": false
   },
   "bot:video_claudia_mxgqvzfqgykp_01.mp4|tiktok": {
-   "actualizado": "2026-12-10T00:00:20.000Z",
+   "actualizado": "2026-12-10T01:00:24.000Z",
    "buffer_id": "6b19eb98e0c82bff34fbd648",
    "categoria": "",
    "clave": "bot:video_claudia_mxgqvzfqgykp_01.mp4|tiktok",
    "creado": "2026-12-09T23:40:15.000Z",
    "dueAt": "2026-12-10T00:03:19.000Z",
+   "enviado": "2026-12-10T00:06:16.910Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T23:31:22.000Z",
    "id": "bot:video_claudia_mxgqvzfqgykp_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7717459756222287124",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-clima-chivilcoy-las-imagenes-que-dejo-la-tormenta-del-9-de",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6623,18 +6603,19 @@
    "viral": false
   },
   "bot:video_claudia_mxgqvzfqgykp_01.mp4|x": {
-   "actualizado": "2026-12-09T23:40:19.000Z",
+   "actualizado": "2026-12-10T01:00:24.000Z",
    "buffer_id": "6b19e6e4e0c82bff34fab245",
    "clave": "bot:video_claudia_mxgqvzfqgykp_01.mp4|x",
    "creado": "2026-12-09T23:40:15.000Z",
    "dueAt": "2026-12-09T23:42:48.000Z",
+   "enviado": "2026-12-09T23:43:05.972Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-09T23:31:22.000Z",
    "id": "bot:video_claudia_mxgqvzfqgykp_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2130810497293340947",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-clima-chivilcoy-las-imagenes-que-dejo-la-tormenta-del-9-de",
    "noticia": "nota:chivilcoy-clima-chivilcoy-las-imagenes-que-dejo-la-tormenta-del-9-de",
    "origen": "bot",
@@ -6648,45 +6629,6 @@
    "vence": "2026-12-10T01:31:22.000Z",
    "video_bytes": 10430168,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_e77ae27abbf107ad.mp4",
-   "viral": false
-  },
-  "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok": {
-   "actualizado": "2026-11-30T00:40:15.000Z",
-   "buffer_id": "6b0cbc9bfdca5b489415735a",
-   "categoria": "",
-   "clave": "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4|tiktok",
-   "creado": "2026-11-29T22:20:22.000Z",
-   "dueAt": "2026-11-30T00:03:46.000Z",
-   "enviado": "2026-11-30T00:05:44.960Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-29T22:06:20.000Z",
-   "id": "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7713748563146165512",
-   "metricas": {
-    "averageTimeWatched": 3.32,
-    "comments": 0,
-    "engagementRate": 2.29,
-    "reach": 0,
-    "reactions": 3,
-    "shares": 0,
-    "totalTimeWatched": 9.25,
-    "views": 131
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-deportes-el-equipo-femenino-de-cadetes-de-argentino-se-consagro",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "El equipo femenino de Cadetes de Argentino se consagró bicampeón\n\nEl equipo femenino de Cadetes del Club Argentino logró coronarse bicampeón del certamen organizado por la Asociación Juninense de Básquet. De esta manera, el conjunto de la institución sumó un nuevo título oficial a su palmarés en la competencia regional. El logro reafirma el presente deportivo de la categoría en el marco del torneo que nuclea a los clubes de la mencionada asociación.\n\nhttps://www.diariolacampaña.com.ar/n/junin-deportes-el-equipo-femenino-de-cadetes-de-argentino-se-consagro\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "El equipo femenino de Cadetes de Argentino se consagró bicampeón",
-   "urgente": false,
-   "vence": "2026-12-01T22:06:20.000Z",
-   "video_bytes": 16970441,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_08c3d893fb897cf3.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4|tiktok": {
@@ -16401,18 +16343,6 @@
  },
  "registro": [
   {
-   "clave": "web:002bd711-2877-44db-bef8-805119ff70eb|x",
-   "cuando": "2026-12-02T22:40:17.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "entrevistas:job00372|tiktok",
-   "cuando": "2026-12-02T23:00:21.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7714835805235236103"
-  },
-  {
    "clave": "entrevistas:job00373|tiktok",
    "cuando": "2026-12-02T23:00:21.000Z",
    "evento": "enviado",
@@ -20572,6 +20502,18 @@
    "cuando": "2026-12-10T00:00:26.000Z",
    "dueAt": "2026-12-10T00:03:19.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxgqvzfqgykp_01.mp4|tiktok",
+   "cuando": "2026-12-10T01:00:25.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7717459756222287124"
+  },
+  {
+   "clave": "bot:video_claudia_mxgqvzfqgykp_01.mp4|x",
+   "cuando": "2026-12-10T01:00:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2130810497293340947"
   }
  ],
  "tandas": {
@@ -20609,7 +20551,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-10",
- "ultima_sync": "2026-12-09T23:40:18.000Z",
+ "ultima_sync": "2026-12-10T01:00:24.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
