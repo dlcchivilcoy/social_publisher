@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 09:20 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 09:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 10/12/2026 09:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 7 | 4 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 11 | 0 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 20 enviadas + 2 programadas de 100 por día
+- X: conectado · Buffer: 20 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -33,10 +33,6 @@ Actualizado: 10/12/2026 09:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-10T09:04 recibido web:62354e60-856e-4e73-bcc1-89f4d67f65a2|x 
-- 2026-12-10T09:04 recibido web:c4bc0d19-3885-4c18-8cca-46fefe1a76e6|x 
-- 2026-12-10T09:04 recibido web:213f0b67-9225-483e-9955-002a3a275af6|x 
-- 2026-12-10T09:04 recibido web:7d771fdc-4aca-4a6a-918c-20da0ea3f76a|x la misma noticia ya sale en X (Reels del bot, enviado)
 - 2026-12-10T09:04 recibido web:e47dbd70-9724-402c-9335-9662f887e219|x 
 - 2026-12-10T09:04 recibido web:bb173b68-43bb-4728-b2d1-d290a4033829|x 
 - 2026-12-10T09:04 programado web:bb173b68-43bb-4728-b2d1-d290a4033829|x 
@@ -58,3 +54,7 @@ Actualizado: 10/12/2026 09:20 (hora AR) · ACTIVO
 - 2026-12-10T11:20 enviado web:18312bee-8e95-4449-9a91-442acb194d17|x 
 - 2026-12-10T11:20 enviado web:62354e60-856e-4e73-bcc1-89f4d67f65a2|x 
 - 2026-12-10T11:20 enviado web:8618db60-e502-410b-87ae-9eef650d1c8c|x 
+- 2026-12-10T12:40 enviado web:071b513d-38b2-4f8a-9355-9f9c682ed960|x 
+- 2026-12-10T12:40 enviado web:0c7c907d-8ae2-4ab7-9ca1-65a413c763a6|x 
+- 2026-12-10T12:40 enviado web:3745346c-5e61-4135-9ebe-b643c95cb550|x 
+- 2026-12-10T12:40 enviado web:fc4b805b-a926-4c0b-b136-316a613a45ee|x 
