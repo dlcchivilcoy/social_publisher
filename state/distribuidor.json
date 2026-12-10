@@ -3092,6 +3092,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/mercados-bonaerenses-chivilcoy-en-diciembre-de-2022-pudimos",
    "volanta": "Mercados Bonaerenses"
   },
+  "web:3fee8411-5d50-47b5-96b3-cbd99103bc59": {
+   "categoria": "",
+   "descripcion": "Los peajes de la Ruta 5 dejarán de cobrar en efectivo desde enero Ruta 5: desde enero de 2027 los peajes dejarán de aceptar efectivo. El cambio regirá desde el 1.º de enero en Olivera, 9 de Julio y Trenque Lauquen. Se podrá pagar con TelePASE, tarjetas y billeteras virtuales, aunque habrá diferencias de tarifa según la modalidad elegida. Los conductores que circulen por la Ruta Nacional 5 deberán utilizar medios electrónicos para abonar los peajes a partir del 1.º de enero de 2027. La...",
+   "generado": "2026-12-10T13:14:55.030Z",
+   "id": "web:3fee8411-5d50-47b5-96b3-cbd99103bc59",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_32aa913e6c3c479784f2d8b050dd0df1~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/ruta-5-transito-los-peajes-de-la-ruta-5-dejaran-de-cobrar-en-efectivo",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Los peajes de la Ruta 5 dejarán de cobrar en efectivo desde enero",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/ruta-5-transito-los-peajes-de-la-ruta-5-dejaran-de-cobrar-en-efectivo",
+   "volanta": "Ruta 5 · Tránsito"
+  },
   "web:40370f15-69bb-4609-9a65-1d78bdc86e28": {
    "categoria": "",
    "descripcion": "Chivilcoy: Limpiaron más de mil metros de canal para prevenir anegamientos Con el objetivo de reforzar la prevención ante los pronósticos de tormentas intensas y fenómenos climáticos adversos como El Niño, el Municipio intensificó las tareas de mantenimiento hídrico en las localidades rurales del partido de Chivilcoy. En Palemón Huergo se concretó una profunda limpieza y despeje en 1.100 metros del canal principal del pueblo, replicando en la zona rural el mismo plan preventivo que se ejecuta...",
@@ -5314,6 +5333,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-primera-division-cuartos-de-final-en-suspenso-en-la-liga",
    "volanta": "Fútbol"
+  },
+  "web:f1795120-00de-4124-b4c2-164e5c49e42e": {
+   "categoria": "",
+   "descripcion": "Volcó un camión cargado con hierro y el chofer resultó ileso Un camión que transportaba hierro despistó y volcó este jueves 10 de diciembre en el kilómetro 143 de la Ruta Nacional 5. Su conductor, identificado como Jorge Bulacio, de 39 años y oriundo de Bragado, resultó ileso. El transporte estaba compuesto por un Mercedes-Benz, dominio AH229CE, y un semirremolque, patente AF337YA. De acuerdo con la información preliminar, una maniobra habría provocado la salida de la calzada y el posterior...",
+   "generado": "2026-12-10T13:09:45.755Z",
+   "id": "web:f1795120-00de-4124-b4c2-164e5c49e42e",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_32875bfd7b484e1a8a8c92106c8020f4~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/ruta-5-accidente-volco-un-camion-cargado-con-hierro-y-el-chofer",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Volcó un camión cargado con hierro y el chofer resultó ileso",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/ruta-5-accidente-volco-un-camion-cargado-con-hierro-y-el-chofer",
+   "volanta": "Ruta 5 · Accidente"
   },
   "web:f226a0a5-934a-41e4-b499-b6370eb728a6": {
    "categoria": "",
@@ -12161,6 +12199,34 @@
    "video_url": "",
    "viral": false
   },
+  "web:3fee8411-5d50-47b5-96b3-cbd99103bc59|x": {
+   "actualizado": "2026-12-10T13:20:24.000Z",
+   "buffer_id": "6b1aa71a38deec51eebbfc0f",
+   "clave": "web:3fee8411-5d50-47b5-96b3-cbd99103bc59|x",
+   "creado": "2026-12-10T13:20:15.000Z",
+   "dueAt": "2026-12-10T13:38:44.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-10T13:14:55.030Z",
+   "id": "web:3fee8411-5d50-47b5-96b3-cbd99103bc59",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/ruta-5-transito-los-peajes-de-la-ruta-5-dejaran-de-cobrar-en-efectivo",
+   "noticia": "nota:ruta-5-transito-los-peajes-de-la-ruta-5-dejaran-de-cobrar-en-efectivo",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Los peajes de la Ruta 5 dejarán de cobrar en efectivo desde enero\n\nEl cambio regirá en Olivera, 9 de Julio y Trenque Lauquen. Se podrá pagar con TelePASE, tarjetas y billeteras virtuales, con diferencias de tarifa según la modalidad elegida.\n\nhttps://www.diariolacampaña.com.ar/n/ruta-5-transito-los-peajes-de-la-ruta-5-dejaran-de-cobrar-en-efectivo",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Los peajes de la Ruta 5 dejarán de cobrar en efectivo desde enero",
+   "urgente": false,
+   "vence": "2026-12-10T17:14:55.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:40370f15-69bb-4609-9a65-1d78bdc86e28|x": {
    "actualizado": "2026-12-02T17:20:25.000Z",
    "buffer_id": "",
@@ -15969,6 +16035,34 @@
    "video_url": "",
    "viral": false
   },
+  "web:f1795120-00de-4124-b4c2-164e5c49e42e|x": {
+   "actualizado": "2026-12-10T13:20:24.000Z",
+   "buffer_id": "6b1aa71938deec51eebbfc0e",
+   "clave": "web:f1795120-00de-4124-b4c2-164e5c49e42e|x",
+   "creado": "2026-12-10T13:20:15.000Z",
+   "dueAt": "2026-12-10T13:23:43.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-10T13:09:45.755Z",
+   "id": "web:f1795120-00de-4124-b4c2-164e5c49e42e",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/ruta-5-accidente-volco-un-camion-cargado-con-hierro-y-el-chofer",
+   "noticia": "nota:ruta-5-accidente-volco-un-camion-cargado-con-hierro-y-el-chofer",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Volcó un camión cargado con hierro y el chofer resultó ileso\n\nEl hecho ocurrió en el kilómetro 143 de la Ruta Nacional 5. De acuerdo con la información preliminar, una maniobra habría provocado la salida de la calzada.\n\nhttps://www.diariolacampaña.com.ar/n/ruta-5-accidente-volco-un-camion-cargado-con-hierro-y-el-chofer",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Volcó un camión cargado con hierro y el chofer resultó ileso",
+   "urgente": false,
+   "vence": "2026-12-10T17:09:45.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:f226a0a5-934a-41e4-b499-b6370eb728a6|x": {
    "actualizado": "2026-12-01T10:20:20.000Z",
    "buffer_id": "6b0e8efdf3f7339c649555ec",
@@ -16181,34 +16275,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:9b3ba8fc-222c-4440-b34f-dc5f9a0db4db|x",
-   "cuando": "2026-12-03T12:00:28.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757|x",
-   "cuando": "2026-12-03T12:00:31.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x",
-   "cuando": "2026-12-03T12:00:37.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128445266650952034"
-  },
-  {
-   "clave": "web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c|x",
-   "cuando": "2026-12-03T12:00:37.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128456727464919523"
-  },
   {
    "clave": "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x",
    "cuando": "2026-12-03T12:00:37.000Z",
@@ -20348,6 +20414,36 @@
    "cuando": "2026-12-10T12:40:14.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2130986699748413495"
+  },
+  {
+   "clave": "web:3fee8411-5d50-47b5-96b3-cbd99103bc59|x",
+   "cuando": "2026-12-10T13:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:f1795120-00de-4124-b4c2-164e5c49e42e|x",
+   "cuando": "2026-12-10T13:20:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b1aa71938deec51eebbfc0e",
+   "clave": "web:f1795120-00de-4124-b4c2-164e5c49e42e|x",
+   "cuando": "2026-12-10T13:20:26.000Z",
+   "dueAt": "2026-12-10T13:23:43.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b1aa71a38deec51eebbfc0f",
+   "clave": "web:3fee8411-5d50-47b5-96b3-cbd99103bc59|x",
+   "cuando": "2026-12-10T13:20:26.000Z",
+   "dueAt": "2026-12-10T13:38:44.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20771,7 +20867,6 @@
   "web:1c353424-a81f-47ac-b4fc-e2e07986aa15": "2026-11-29T14:20:12.000Z",
   "web:1c5322d0-2568-4a34-90d1-f120402f4197": "2026-11-13T10:02:41.000Z",
   "web:1cd196f2-3537-4e49-be39-a657b9945fa4": "2026-11-17T10:03:18.000Z",
-  "web:1cf6c8dd-ef97-4a6d-9e47-0aa93f5612ec": "2026-11-10T13:20:13.000Z",
   "web:1d49eafd-6690-44ac-b4a0-e128d4c2f898": "2026-12-09T09:04:06.000Z",
   "web:1dabe361-4070-447e-9807-fa91aa19b74e": "2026-11-12T10:02:44.000Z",
   "web:1dc814db-4e1c-4703-b61e-d69c914c8cd5": "2026-11-30T09:07:10.000Z",
@@ -20838,6 +20933,7 @@
   "web:3e764d05-c40e-4a27-9a3a-b330f6736f0a": "2026-11-24T12:20:17.000Z",
   "web:3eafe838-318c-4ddb-95e3-9d06fd8cab1c": "2026-11-15T01:20:17.000Z",
   "web:3f8887ff-4fa1-4011-9138-62d2d037d36b": "2026-11-23T09:03:47.000Z",
+  "web:3fee8411-5d50-47b5-96b3-cbd99103bc59": "2026-12-10T13:20:15.000Z",
   "web:40370f15-69bb-4609-9a65-1d78bdc86e28": "2026-12-02T17:20:13.000Z",
   "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3": "2026-12-09T00:40:14.000Z",
   "web:418d89ff-d0d5-4393-a00a-aa5a186423df": "2026-11-24T09:03:24.000Z",
@@ -20940,7 +21036,6 @@
   "web:6b968f59-dc78-440a-b959-dde514b3fd1f": "2026-11-29T17:40:14.000Z",
   "web:6bb0e954-68a6-4c77-8d29-6fd347a3026f": "2026-12-09T09:04:06.000Z",
   "web:6c255ce3-f88b-47c8-9a1e-06e44460903d": "2026-12-03T09:14:26.000Z",
-  "web:6c408fc2-8757-49c7-81fb-32d1d39afb67": "2026-11-10T13:20:13.000Z",
   "web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9": "2026-12-04T15:20:19.000Z",
   "web:6d05ce9c-c561-4117-8261-a57d0b738f32": "2026-11-26T21:40:15.000Z",
   "web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376": "2026-12-04T09:07:13.000Z",
@@ -21188,6 +21283,7 @@
   "web:f07dc3c5-2972-481e-9f8b-2126f7299a34": "2026-12-03T09:14:26.000Z",
   "web:f0f64009-e880-45a2-9552-b15ed75817f2": "2026-11-11T10:02:35.000Z",
   "web:f12ef051-6163-4424-8626-4ff7b049b205": "2026-11-13T10:02:41.000Z",
+  "web:f1795120-00de-4124-b4c2-164e5c49e42e": "2026-12-10T13:20:15.000Z",
   "web:f1a20b87-1804-430d-9961-2598fe26d092": "2026-11-16T20:00:18.000Z",
   "web:f1f5b74d-dab6-4cbf-b460-011968d98b30": "2026-11-24T09:20:14.000Z",
   "web:f226a0a5-934a-41e4-b499-b6370eb728a6": "2026-12-01T09:09:13.000Z",
