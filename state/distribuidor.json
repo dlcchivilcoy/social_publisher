@@ -1314,6 +1314,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00402.mp4",
    "youtube_url": "https://youtu.be/1rJ5faIfnuY"
   },
+  "entrevistas:job00403": {
+   "descripcion": "En Chivilcoy, el psicólogo y abogado Juan José Pérez Aré, integrante de APRE Chivilcoy, analiza los consumos problemáticos y explica por qué el rol del Estado debe centrarse en regular y no solo en prohibir. Mirá su reflexión sobre el acceso a las sustancias y las adicciones.",
+   "duracion_seg": null,
+   "entrevistado": "Juan José Pérez Aré",
+   "generado": "2026-12-10T17:40:15.000Z",
+   "id": "entrevistas:job00403",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Juan José Pérez Aré: Eliminar la droga es una batalla perdida",
+   "urgente": false,
+   "video_bytes": 40816357,
+   "video_mb": 38.9,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00403.mp4",
+   "youtube_url": "https://youtu.be/klQAtVn1sZo"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": {
    "categoria": "otro_policial",
    "descripcion": "Un camión que transportaba frutas volcó sobre la Autopista 7 a la altura de Luján. El tránsito en la zona se vio afectado por el accidente.",
@@ -10067,6 +10088,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00402.mp4",
    "viral": false
   },
+  "entrevistas:job00403|tiktok": {
+   "actualizado": "2026-12-10T17:40:15.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00403|tiktok",
+   "creado": "2026-12-10T17:40:15.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-10T17:40:15.000Z",
+   "id": "entrevistas:job00403",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Juan José Pérez Aré: Eliminar la droga es una batalla perdida\n\nEn Chivilcoy, el psicólogo y abogado Juan José Pérez Aré, integrante de APRE Chivilcoy, analiza los consumos problemáticos y explica por qué el rol del Estado debe centrarse en regular y no solo en prohibir. Mirá su reflexión sobre el acceso a las sustancias y las adicciones.\n\nhttps://youtu.be/klQAtVn1sZo\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Juan José Pérez Aré: Eliminar la droga es una batalla perdida",
+   "urgente": false,
+   "vence": "2026-12-12T17:40:15.000Z",
+   "video_bytes": 40816357,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00403.mp4",
+   "viral": false
+  },
+  "entrevistas:job00403|x": {
+   "actualizado": "2026-12-10T17:40:21.000Z",
+   "buffer_id": "6b1ae406a8eead81fabecf80",
+   "clave": "entrevistas:job00403|x",
+   "creado": "2026-12-10T17:40:15.000Z",
+   "dueAt": "2026-12-10T17:42:35.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-10T17:40:15.000Z",
+   "id": "entrevistas:job00403",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:batalla-droga-eliminar-jose-juan-perdida-perez",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Juan José Pérez Aré: Eliminar la droga es una batalla perdida\n\nEl psicólogo y abogado Juan José Pérez Aré analiza los consumos problemáticos. Señala que el Estado debe regular y no solo prohibir.\n\nhttps://youtu.be/klQAtVn1sZo",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Juan José Pérez Aré: Eliminar la droga es una batalla perdida",
+   "urgente": false,
+   "vence": "2026-12-10T19:40:15.000Z",
+   "video_bytes": 40816357,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00403.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html|x": {
    "actualizado": "2026-12-05T09:00:20.000Z",
    "buffer_id": "",
@@ -16617,32 +16694,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b11a02a615a08b78b40c227",
-   "clave": "entrevistas:job00377|x",
-   "cuando": "2026-12-03T17:00:27.000Z",
-   "dueAt": "2026-12-03T17:02:25.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00377|x",
-   "cuando": "2026-12-03T17:20:16.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128537360061075890"
-  },
-  {
-   "clave": "entrevistas:job00379",
-   "cuando": "2026-12-03T17:40:15.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00379|x",
-   "cuando": "2026-12-03T17:40:18.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00379|tiktok",
    "cuando": "2026-12-03T17:40:18.000Z",
    "estado": "pendiente",
@@ -20791,6 +20842,34 @@
    "cuando": "2026-12-10T17:20:19.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2131074622602813675"
+  },
+  {
+   "clave": "entrevistas:job00403",
+   "cuando": "2026-12-10T17:40:16.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00403|x",
+   "cuando": "2026-12-10T17:40:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00403|tiktok",
+   "cuando": "2026-12-10T17:40:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b1ae406a8eead81fabecf80",
+   "clave": "entrevistas:job00403|x",
+   "cuando": "2026-12-10T17:40:22.000Z",
+   "dueAt": "2026-12-10T17:42:35.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20899,7 +20978,6 @@
   "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4": "2026-12-05T18:40:16.000Z",
   "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4": "2026-12-05T22:00:19.000Z",
   "bot:video_matias-zucchi_mxb17565hl8d_01.mp4": "2026-12-05T23:40:24.000Z",
-  "entrevistas:job00295": "2026-11-10T17:40:15.000Z",
   "entrevistas:job00296": "2026-11-10T18:20:16.000Z",
   "entrevistas:job00297": "2026-11-10T18:40:15.000Z",
   "entrevistas:job00298": "2026-11-10T19:20:16.000Z",
@@ -21008,6 +21086,7 @@
   "entrevistas:job00399": "2026-12-09T19:20:25.000Z",
   "entrevistas:job00401": "2026-12-09T21:00:19.000Z",
   "entrevistas:job00402": "2026-12-10T17:00:20.000Z",
+  "entrevistas:job00403": "2026-12-10T17:40:15.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
