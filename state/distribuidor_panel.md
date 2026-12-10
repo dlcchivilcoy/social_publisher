@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 07:00 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 07:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 10/12/2026 07:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 1 | 7 | 3 | 0 | 0 | 2 |
+| Notas web | X | 15 | 4 | 5 | 2 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 18 enviadas + 4 programadas de 100 por día
+- X: conectado · Buffer: 21 enviadas + 1 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,19 +27,14 @@ Actualizado: 10/12/2026 07:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (2 esperando)
 - X · Notas web · Chivilcoy: Máximo Cataldi reafirma su gran presente con una seguidilla de título — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Exitoso cierre de la Escuela Municipal de Patín de Chivilcoy en su primera tempo — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: El handball de Independiente pisa fuerte en Asambal: clasificó a 7 de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-10T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/09/ no hubo lugar antes de su vencimiento
-- 2026-12-10T09:00 vencido policiales:https://www.latrochadigital.com.ar/2026/12/09/ale no hubo lugar antes de su vencimiento
-- 2026-12-10T09:03 recibido web:0c7c907d-8ae2-4ab7-9ca1-65a413c763a6|x 
-- 2026-12-10T09:03 recibido web:071b513d-38b2-4f8a-9355-9f9c682ed960|x 
 - 2026-12-10T09:03 recibido web:520eabe9-f8c9-493b-b0b4-4f475e8379da|x 
 - 2026-12-10T09:03 recibido web:3745346c-5e61-4135-9ebe-b643c95cb550|x 
 - 2026-12-10T09:04 recibido web:fc4b805b-a926-4c0b-b136-316a613a45ee|x 
@@ -61,3 +56,7 @@ Actualizado: 10/12/2026 07:00 (hora AR) · ACTIVO
 - 2026-12-10T09:40 programado web:18312bee-8e95-4449-9a91-442acb194d17|x 
 - 2026-12-10T10:00 depurado web:520eabe9-f8c9-493b-b0b4-4f475e8379da|x no está en el carrusel del diario de hoy
 - 2026-12-10T10:00 programado web:fc4b805b-a926-4c0b-b136-316a613a45ee|x 
+- 2026-12-10T10:20 enviado web:213f0b67-9225-483e-9955-002a3a275af6|x 
+- 2026-12-10T10:20 enviado web:c4bc0d19-3885-4c18-8cca-46fefe1a76e6|x 
+- 2026-12-10T10:20 enviado web:e47dbd70-9724-402c-9335-9662f887e219|x 
+- 2026-12-10T10:20 programado web:3745346c-5e61-4135-9ebe-b643c95cb550|x 
