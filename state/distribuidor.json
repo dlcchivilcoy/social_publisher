@@ -5467,25 +5467,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/a-pie-por-la-provincia-chivilcoy-si-no-hay-un-cambio-en-el",
    "volanta": "A pie por la Provincia"
   },
-  "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: la lucha vecinal por el derecho humano al agua potable abre camino a una licitación en 2027 La Provincia de Buenos Aires podría llamar a licitación en 2027 para adecuar definitivamente la planta potabilizadora de Chivilcoy. El plan del BID prevé iniciar el trámite el 15 de febrero de 2027. Es una perspectiva concreta para una obra que los vecinos y vecinas llevan años reclamando en la Justicia y cuyo cumplimiento volvieron a exigir este año, con análisis de agua que la propia...",
-   "generado": "2026-11-30T09:00:53.887Z",
-   "id": "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_96da327eafc04fec8ae5d8669a78b2fe~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/planta-potabilizadora-chivilcoy-la-lucha-vecinal-por-el-derecho",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: la lucha vecinal por el derecho humano al agua potable abre camino a una licitación en 2027",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/planta-potabilizadora-chivilcoy-la-lucha-vecinal-por-el-derecho",
-   "volanta": "Planta Potabilizadora"
-  },
   "web:eb14ea24-9896-4b8b-929e-6df366469f91": {
    "categoria": "",
    "descripcion": "Chivilcoy: Palemón Huergo celebra su 120° aniversario fundacional CHIVILCOY.– La localidad se prepara para conmemorar un nuevo aniversario de su fundación, una fecha especial para recordar su historia, sus raíces y el camino recorrido por sus habitantes. Este 6 de diciembre, Palemón Huergo celebra sus 120 años de historia. La localidad conmemora un nuevo aniversario fundacional, poniendo en valor su identidad, sus tradiciones y el sentido de pertenencia de toda su comunidad. A lo largo de...",
@@ -11905,14 +11886,14 @@
    "viral": false
   },
   "web:18312bee-8e95-4449-9a91-442acb194d17|x": {
-   "actualizado": "2026-12-10T09:03:36.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-10T09:40:14.000Z",
+   "buffer_id": "6b1a737f5249862a54949ce7",
    "clave": "web:18312bee-8e95-4449-9a91-442acb194d17|x",
    "creado": "2026-12-10T09:03:36.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-10T11:08:59.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-10T09:01:48.944Z",
    "id": "web:18312bee-8e95-4449-9a91-442acb194d17",
    "ig_hora": "2026-12-10T11:08:23.000Z",
@@ -16502,44 +16483,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6|x": {
-   "actualizado": "2026-11-30T09:20:22.000Z",
-   "buffer_id": "6b0d3d0ee88bd9210b3aa08d",
-   "clave": "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6|x",
-   "creado": "2026-11-30T09:07:10.000Z",
-   "dueAt": "2026-11-30T09:11:38.000Z",
-   "enviado": "2026-11-30T09:11:45.937Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-11-30T09:00:53.887Z",
-   "id": "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6",
-   "ig_hora": "2026-11-30T09:11:59.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2127329728063217787",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 2.63,
-    "impressions": 38,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/planta-potabilizadora-chivilcoy-la-lucha-vecinal-por-el-derecho",
-   "noticia": "nota:planta-potabilizadora-chivilcoy-la-lucha-vecinal-por-el-derecho",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: la lucha vecinal por el derecho humano al agua potable abre camino a una licitación en 2027\n\nLa Provincia podría licitar la adecuación de la planta de agua tras años de reclamos vecinales en la Justicia.\n\nhttps://www.diariolacampaña.com.ar/n/planta-potabilizadora-chivilcoy-la-lucha-vecinal-por-el-derecho",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: la lucha vecinal por el derecho humano al agua potable abre camino a una licitación en 2027",
-   "urgente": false,
-   "vence": "2026-11-30T13:00:53.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:eb14ea24-9896-4b8b-929e-6df366469f91|x": {
    "actualizado": "2026-12-06T18:00:21.000Z",
    "buffer_id": "",
@@ -16882,13 +16825,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b113377e4c8a096b45ca8dd",
-   "clave": "web:4330a4a0-3576-46f8-82d6-d81ac326d09f|x",
-   "cuando": "2026-12-03T09:16:39.000Z",
-   "dueAt": "2026-12-03T10:34:00.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b113451b0294ced7984b16e",
    "clave": "web:05ebdbf7-74f4-44f0-a9f1-12c174a3471d|x",
@@ -21052,6 +20988,13 @@
    "clave": "web:8618db60-e502-410b-87ae-9eef650d1c8c|x",
    "cuando": "2026-12-10T09:20:15.000Z",
    "dueAt": "2026-12-10T10:38:32.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b1a737f5249862a54949ce7",
+   "clave": "web:18312bee-8e95-4449-9a91-442acb194d17|x",
+   "cuando": "2026-12-10T09:40:15.000Z",
+   "dueAt": "2026-12-10T11:08:59.000Z",
    "evento": "programado"
   }
  ],

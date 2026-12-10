@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 06:20 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 06:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 10/12/2026 06:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 1 | 5 | 6 | 0 | 0 | 1 |
+| Notas web | X | 15 | 1 | 6 | 5 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,26 +20,24 @@ Actualizado: 10/12/2026 06:20 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 38.5 · likes 0
 - X · Reels del bot: 17 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 53 · likes 0
-- X · Notas web: 85 con métricas · mediana vistas/impresiones 26 · likes 0
+- X · Notas web: 84 con métricas · mediana vistas/impresiones 25.5 · likes 0
 - TikTok · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 136 · likes 1
 - TikTok · Reels del bot: 21 con métricas · mediana vistas/impresiones 167 · likes 2
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (6 esperando)
+## Cola propia (5 esperando)
 - X · Notas web · Chivilcoy: Máximo Cataldi reafirma su gran presente con una seguidilla de título — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Exitoso cierre de la Escuela Municipal de Patín de Chivilcoy en su primera tempo — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Asociación Básquetbol Chivilcoy: Argentino felicitó al plantel masculino campeón — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: El handball de Independiente pisa fuerte en Asambal: clasificó a 7 de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Pelusa FC se llevó todos los premios importantes en el Clausura del T — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Torneo Clausura de Primera División: Sanciones del Tribunal de Penas  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-10T09:00 vencido policiales:https://noticiasmercedes.com/mercedes-enfermero-d espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-10T09:00 vencido policiales:https://www.latrochadigital.com.ar/2026/12/09/una espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-10T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/se-evito- no hubo lugar antes de su vencimiento
 - 2026-12-10T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/09/ no hubo lugar antes de su vencimiento
@@ -64,3 +62,4 @@ Actualizado: 10/12/2026 06:20 (hora AR) · ACTIVO
 - 2026-12-10T09:04 programado web:62354e60-856e-4e73-bcc1-89f4d67f65a2|x 
 - 2026-12-10T09:20 enviado web:bb173b68-43bb-4728-b2d1-d290a4033829|x 
 - 2026-12-10T09:20 programado web:8618db60-e502-410b-87ae-9eef650d1c8c|x 
+- 2026-12-10T09:40 programado web:18312bee-8e95-4449-9a91-442acb194d17|x 
