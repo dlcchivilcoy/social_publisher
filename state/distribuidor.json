@@ -6748,15 +6748,15 @@
    "viral": false
   },
   "bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok": {
-   "actualizado": "2026-12-10T17:00:20.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-11T00:00:31.000Z",
+   "buffer_id": "6b1b3d2103cb1d9c11a7fb44",
    "categoria": "",
    "clave": "bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok",
    "creado": "2026-12-10T17:00:20.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-11T00:03:39.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-10T16:59:39.000Z",
    "id": "bot:video_claudia_mxhsbt7wcu89_01.mp4",
    "intentos": 0,
@@ -16641,14 +16641,6 @@
  },
  "registro": [
   {
-   "clave": "web:6072f41a-4892-4157-a367-65da7b81369c|x",
-   "cuando": "2026-12-04T09:07:33.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:d94a4a39-4f31-49c6-bde6-f77839cb3d1f|x",
    "cuando": "2026-12-04T09:07:42.000Z",
    "estado": "pendiente",
@@ -20811,11 +20803,17 @@
    "cuando": "2026-12-10T23:20:25.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7717809842554981640"
+  },
+  {
+   "buffer_id": "6b1b3d2103cb1d9c11a7fb44",
+   "clave": "bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok",
+   "cuando": "2026-12-11T00:00:34.000Z",
+   "dueAt": "2026-12-11T00:03:39.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-11-30 21",
    "2026-12-01 10",
    "2026-12-01 18",
    "2026-12-01 21",
@@ -20844,10 +20842,11 @@
    "2026-12-09 18",
    "2026-12-09 21",
    "2026-12-10 10",
-   "2026-12-10 18"
+   "2026-12-10 18",
+   "2026-12-10 21"
   ]
  },
- "ultima_limpieza_release": "2026-12-10",
+ "ultima_limpieza_release": "2026-12-11",
  "ultima_sync": "2026-12-10T23:20:24.000Z",
  "version": 1,
  "vistos": {
@@ -20881,7 +20880,6 @@
   "bot:video_claudia_mxghmhab7jkz_01.mp4": "2026-12-09T19:20:25.000Z",
   "bot:video_claudia_mxgqvzfqgykp_01.mp4": "2026-12-09T23:40:15.000Z",
   "bot:video_claudia_mxhsbt7wcu89_01.mp4": "2026-12-10T17:00:20.000Z",
-  "bot:video_matias-zucchi_mwbc2nun3eiz_03.mp4": "2026-11-11T00:00:21.000Z",
   "bot:video_matias-zucchi_mwc6kfvj1lpf_01.mp4": "2026-11-11T14:20:16.000Z",
   "bot:video_matias-zucchi_mwcs68wcmi9a_01.mp4": "2026-11-12T00:20:13.000Z",
   "bot:video_matias-zucchi_mwec5iom0isb_01.mp4": "2026-11-13T02:20:15.000Z",
@@ -21520,7 +21518,6 @@
   "web:acddc0ea-365f-4fd8-a6ff-85ede5935e71": "2026-11-27T09:04:17.000Z",
   "web:ad51dbec-66aa-42b6-9fcd-3649b1bf9d7f": "2026-11-11T10:02:35.000Z",
   "web:ad5ed864-9037-483d-bd0f-01d34b36d8ce": "2026-11-30T09:07:10.000Z",
-  "web:ad88cc96-5c59-46c7-ae00-26c4333f393e": "2026-11-11T00:00:21.000Z",
   "web:ae2cc361-ac91-4047-8296-141462a46c0a": "2026-12-04T09:07:13.000Z",
   "web:aeaa7a07-6288-4ea2-b267-58dc03a2b6c0": "2026-12-04T15:00:20.000Z",
   "web:aeaf2771-216f-427a-8eb8-bbe9e07c9f44": "2026-12-07T09:03:19.000Z",
