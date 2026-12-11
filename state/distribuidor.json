@@ -17,7 +17,7 @@
     "sent": 7
    },
    "pausado": false,
-   "visto": "2026-12-11T00:40:15.000Z"
+   "visto": "2026-12-11T02:40:13.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-11T00:40:15.000Z"
+   "visto": "2026-12-11T02:40:13.000Z"
   }
  },
  "contenidos": {
@@ -10567,18 +10567,19 @@
    "viral": false
   },
   "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/|x": {
-   "actualizado": "2026-12-11T02:20:33.000Z",
+   "actualizado": "2026-12-11T02:40:13.000Z",
    "buffer_id": "6b1b5df2ac1d802c2be8a252",
    "clave": "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/|x",
    "creado": "2026-12-11T02:20:15.000Z",
    "dueAt": "2026-12-11T02:23:40.000Z",
+   "enviado": "2026-12-11T02:23:48.344Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-11T02:01:46.000Z",
    "id": "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2131213327850254607",
    "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-denuncio-que-le-robaron-su-gato-para-castrarlo-sin-7529e8",
    "noticia": "nota:mercedes-denuncio-que-le-robaron-su-gato-para-castrarlo-sin-7529e8",
    "origen": "policiales",
@@ -16750,14 +16751,6 @@
  },
  "registro": [
   {
-   "clave": "web:fa35a155-46da-4d7d-addc-e13920928906|x",
-   "cuando": "2026-12-04T09:07:50.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x",
    "cuando": "2026-12-04T09:07:52.000Z",
    "estado": "pendiente",
@@ -20916,6 +20909,12 @@
    "cuando": "2026-12-11T02:20:34.000Z",
    "dueAt": "2026-12-11T02:23:40.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/|x",
+   "cuando": "2026-12-11T02:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2131213327850254607"
   }
  ],
  "tandas": {
@@ -20953,7 +20952,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-11",
- "ultima_sync": "2026-12-11T00:40:15.000Z",
+ "ultima_sync": "2026-12-11T02:40:13.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",

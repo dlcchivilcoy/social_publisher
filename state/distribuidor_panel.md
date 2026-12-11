@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 10/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-10)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 10/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 6 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 3 | 0 |
+| Reels policiales | X | 6 | 1 | 0 | 1 | 0 | 3 | 0 |
 | Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -34,7 +34,6 @@ Actualizado: 10/12/2026 23:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-10T21:00 enviado entrevistas:job00406|x 
 - 2026-12-10T21:00 video_cambiado entrevistas:job00402|tiktok el video cambió desde que se encoló
 - 2026-12-10T21:00 programado entrevistas:job00400|tiktok 
 - 2026-12-10T21:00 programado entrevistas:job00406|tiktok 
@@ -59,3 +58,4 @@ Actualizado: 10/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-11T02:20 recibido policiales:https://noticiasmercedes.com/mercedes-denuncia-qu 
 - 2026-12-11T02:20 recibido policiales:https://www.abcsaladillo.com.ar/la-region/25-de-m 
 - 2026-12-11T02:20 programado policiales:https://noticiasmercedes.com/mercedes-denuncia-qu 
+- 2026-12-11T02:40 enviado policiales:https://noticiasmercedes.com/mercedes-denuncia-qu 
