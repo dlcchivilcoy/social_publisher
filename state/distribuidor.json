@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 2,
-    "sent": 4
+    "scheduled": 0,
+    "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-11T22:20:14.000Z"
+   "visto": "2026-12-11T23:20:21.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 19
+    "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-11T22:20:14.000Z"
+   "visto": "2026-12-11T23:20:21.000Z"
   }
  },
  "contenidos": {
@@ -4307,6 +4307,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/opinion-no-son-normales",
    "volanta": "Opinión"
   },
+  "web:8bbf23b4-5c1c-4478-b259-6705abf3f859": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Una motociclista chocó contra una palmera en avenida De Tomaso Una motociclista fue asistida por el SAME tras perder el control de su vehículo e impactar contra una palmera del bulevar central de la avenida De Tomaso, en la intersección con la calle 558, en Chivilcoy. La conductora fue identificada como Yésica Lema, quien circulaba en una Corven de 110 centímetros cúbicos, dominio A069JYT. No se informó la participación de otros vehículos en el episodio. Al lugar acudieron...",
+   "generado": "2026-12-11T23:01:19.441Z",
+   "id": "web:8bbf23b4-5c1c-4478-b259-6705abf3f859",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_6eedb3c0de584cc591a96f823c81fe64~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-motociclista-choco-contra-una",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Una motociclista chocó contra una palmera en avenida De Tomaso",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-una-motociclista-choco-contra-una",
+   "volanta": "Chivilcoy · Accidente"
+  },
   "web:8d0902cb-44f2-4202-b988-6300f381ff53": {
    "categoria": "",
    "descripcion": "Chivilcoy: Jornada accidentada en las rutas 5 y 30: un choque por alcance y fuego en un vehículo oficial Dos episodios viales movilizaron a los servicios de emergencia en distintos puntos de la zona. En la Ruta Provincial 30, un vecino de Chivilcoy colisionó contra una camioneta vinculada a un circo; mientras que en la Ruta Nacional 5, una comitiva municipal de Bragado logró escapar ilesa luego de que su auto tomara fuego. Dos incidentes viales registrados en corredores clave de la región...",
@@ -7310,18 +7329,19 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|x": {
-   "actualizado": "2026-12-11T22:40:18.000Z",
+   "actualizado": "2026-12-11T23:20:21.000Z",
    "buffer_id": "6b1c7bd32db604a508a7f5fb",
    "clave": "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|x",
    "creado": "2026-12-11T22:40:14.000Z",
    "dueAt": "2026-12-11T22:42:47.000Z",
+   "enviado": "2026-12-11T22:43:05.456Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-11T22:38:01.000Z",
    "id": "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2131520171420393724",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-bomberos-voluntarios-acudieron-por-un",
    "noticia": "nota:chivilcoy-bomberos-chivilcoy-bomberos-voluntarios-acudieron-por-un",
    "origen": "bot",
@@ -9975,19 +9995,20 @@
    "viral": false
   },
   "entrevistas:job00408|tiktok": {
-   "actualizado": "2026-12-11T21:00:23.000Z",
+   "actualizado": "2026-12-11T23:20:21.000Z",
    "buffer_id": "6b1c6470a005c256b611c266",
    "categoria": "",
    "clave": "entrevistas:job00408|tiktok",
    "creado": "2026-12-11T17:20:25.000Z",
    "dueAt": "2026-12-11T22:43:39.000Z",
+   "enviado": "2026-12-11T22:44:28.203Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-11T17:20:25.000Z",
    "id": "entrevistas:job00408",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7718180850025663796",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -10032,19 +10053,20 @@
    "viral": false
   },
   "entrevistas:job00409|tiktok": {
-   "actualizado": "2026-12-11T21:00:23.000Z",
+   "actualizado": "2026-12-11T23:20:21.000Z",
    "buffer_id": "6b1c646ff0acc85bade33463",
    "categoria": "",
    "clave": "entrevistas:job00409|tiktok",
    "creado": "2026-12-11T18:00:19.000Z",
    "dueAt": "2026-12-11T22:23:50.000Z",
+   "enviado": "2026-12-11T22:25:44.992Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-11T18:00:19.000Z",
    "id": "entrevistas:job00409",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7718175774053797138",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -14747,6 +14769,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:8bbf23b4-5c1c-4478-b259-6705abf3f859|x": {
+   "actualizado": "2026-12-11T23:20:21.000Z",
+   "buffer_id": "",
+   "clave": "web:8bbf23b4-5c1c-4478-b259-6705abf3f859|x",
+   "creado": "2026-12-11T23:20:16.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-11T23:01:19.441Z",
+   "id": "web:8bbf23b4-5c1c-4478-b259-6705abf3f859",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-motociclista-choco-contra-una",
+   "noticia": "nota:chivilcoy-accidente-chivilcoy-una-motociclista-choco-contra-una",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Una motociclista chocó contra una palmera en avenida De Tomaso\n\nUna conductora perdió el control de su moto e impactó contra el bulevar central. Fue asistida por el SAME y no hubo otros vehículos involucrados.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-motociclista-choco-contra-una",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Una motociclista chocó contra una palmera en avenida De Tomaso",
+   "urgente": false,
+   "vence": "2026-12-12T03:01:19.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:8d0902cb-44f2-4202-b988-6300f381ff53|x": {
    "actualizado": "2026-12-04T10:20:25.000Z",
    "buffer_id": "6b1283064176f049f219af8d",
@@ -17018,44 +17067,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:57565f30-4eb3-43a5-b3d0-939c5025f470|x",
-   "cuando": "2026-12-05T17:00:27.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:57565f30-4eb3-43a5-b3d0-939c5025f470|x",
-   "cuando": "2026-12-05T17:00:27.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|x",
-   "cuando": "2026-12-05T18:40:18.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|tiktok",
-   "cuando": "2026-12-05T18:40:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:09e9d4fd-267f-4983-a272-05da5d274de9|x",
-   "cuando": "2026-12-05T18:40:20.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
   {
    "buffer_id": "6b145a95917a597feb49122b",
    "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|x",
@@ -21193,6 +21204,38 @@
    "cuando": "2026-12-11T23:00:20.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:8bbf23b4-5c1c-4478-b259-6705abf3f859|x",
+   "cuando": "2026-12-11T23:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:8bbf23b4-5c1c-4478-b259-6705abf3f859|x",
+   "cuando": "2026-12-11T23:20:21.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|x",
+   "cuando": "2026-12-11T23:20:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2131520171420393724"
+  },
+  {
+   "clave": "entrevistas:job00408|tiktok",
+   "cuando": "2026-12-11T23:20:21.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7718180850025663796"
+  },
+  {
+   "clave": "entrevistas:job00409|tiktok",
+   "cuando": "2026-12-11T23:20:21.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7718175774053797138"
   }
  ],
  "tandas": {
@@ -21230,7 +21273,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-11",
- "ultima_sync": "2026-12-11T22:20:14.000Z",
+ "ultima_sync": "2026-12-11T23:20:21.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -21538,7 +21581,6 @@
   "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob": "2026-12-10T02:20:15.000Z",
   "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171": "2026-11-29T09:00:17.000Z",
-  "policiales:https://www.junindigital.com/policiales/2026-11-11-10-17-0-junin-persecucion-tras-una-fuga-en-la-ruta-188-y-recuperan-una-moto-robada-que-conducia-un-menor": "2026-11-11T23:20:14.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-19-10-15-0-junin-dos-hombres-aprehendidos-tras-esclarecer-un-robo-a-un-comercio": "2026-11-20T09:00:18.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-20-11-53-0-secuestraron-un-volkswagen-gol-trend-y-aprehendieron-a-un-joven-en-junin": "2026-11-21T02:20:13.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco": "2026-11-29T09:00:17.000Z",
@@ -21843,6 +21885,7 @@
   "web:89c96ed9-c426-472a-871c-1cd0c5575680": "2026-12-07T09:03:19.000Z",
   "web:8b10d292-9c09-4b23-af31-8a3268e37c10": "2026-11-25T12:40:23.000Z",
   "web:8bab1cce-2b2a-4883-99b7-a4921e1c962f": "2026-11-27T09:00:20.000Z",
+  "web:8bbf23b4-5c1c-4478-b259-6705abf3f859": "2026-12-11T23:20:16.000Z",
   "web:8c537a20-d0e0-4569-8ba7-49c06cec01ee": "2026-11-30T02:20:12.000Z",
   "web:8d0902cb-44f2-4202-b988-6300f381ff53": "2026-12-04T09:07:13.000Z",
   "web:8d685a3e-55db-42df-bf39-d5595b1bafe9": "2026-11-19T22:00:18.000Z",
