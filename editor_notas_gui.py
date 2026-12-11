@@ -20,6 +20,12 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 
+try:  # (11/12/2026) certificados de Windows: en la notebook el antivirus mete los suyos, requests no los
+    import truststore  # conocía y TODA consulta a Wix fallaba (el «Borrar TODO» decía «no encontré nada»)
+    truststore.inject_into_ssl()
+except ImportError:
+    pass
+
 from utils.config import load_config
 from platforms import wix
 import avisos_web

@@ -686,7 +686,12 @@ def borrar_post(post_id: str) -> dict:
     Se usa para el botón «Borrar de la web» de las notas para web."""
     headers = _headers()
     slug = _slug_de_post(post_id)  # antes de borrar: después ya no se puede consultar
-    r = _delete(f"{DRAFT_POSTS_URL}/{post_id}", headers=headers, timeout=30)
+    # (11/12/2026) Una nota PUBLICADA se borra por posts/: por draft-posts/ Wix contesta 404 «Post not found»
+    # aunque la nota esté en la web (así falló el «Borrar TODO» del panel). draft-posts/ queda para un
+    # borrador que nunca se publicó.
+    r = _delete(f"https://www.wixapis.com/blog/v3/posts/{post_id}", headers=headers, timeout=30)
+    if r.status_code == 404:
+        r = _delete(f"{DRAFT_POSTS_URL}/{post_id}", headers=headers, timeout=30)
     _raise_for_status(r, "borrar post")
     logger.info(f"Post borrado de Wix: {post_id}")
     web_revalidar(slug)  # que la web deje de mostrarla ya, no en 6 horas

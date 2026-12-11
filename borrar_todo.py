@@ -25,7 +25,8 @@ import json
 import re
 import subprocess
 import sys
-from datetime import datetime, timezone
+import unicodedata
+from datetime import datetime, timedelta, timezone
 from urllib.parse import unquote
 
 import requests
@@ -63,21 +64,33 @@ def _bajar_estado(nombre: str, defecto):
 
 # ───────────────────────────────────────────────────────────────────────────── 1. el plan
 def buscar(link: str, nota: dict | None = None, ledger: list | None = None,
-           dist: dict | None = None) -> dict:
-    """Junta todo lo publicado de esa nota. NO borra nada."""
+           dist: dict | None = None, redes: list | None = None) -> dict:
+    """Junta todo lo publicado de esa nota. NO borra nada.
+
+    `redes`: lo que salió en el muro de Facebook/Instagram; si no se pasa, se busca ahí mismo por el titular
+    (`buscar_en_redes`). Sin eso el plan salía con la web y X nada más: los posteos y carruseles de las notas
+    del diario no quedan en ningún registro con su id (11/12/2026)."""
     from platforms import wix
     slug = norm_slug(link)
     if not slug:
         raise ValueError("Pegá el link de la nota.")
+    avisos = []
     if nota is None:
         try:
             nota = wix.cargar_nota(link)
-        except Exception:  # noqa: BLE001 — ya borrada de la web: igual se buscan las redes
+        except LookupError:  # ya borrada de la web: igual se buscan las redes
             nota = {}
+        except Exception as e:  # noqa: BLE001 — sin conexión NO es «no hay nada»: se avisa
+            nota = {}
+            avisos.append(f"No pude consultar la web ({type(e).__name__}): si la nota sigue publicada, "
+                          "no aparece en este plan. Probá de nuevo en un rato.")
     ledger = _bajar_estado(".videos_contabilidad.json", []) if ledger is None else ledger
     dist = _bajar_estado("distribuidor.json", {}) if dist is None else dist
 
     filas = [f for f in ledger if f.get("post_url") and norm_slug(f["post_url"]) == slug]
+    titulo = (nota or {}).get("title") or next((f.get("titulo") for f in filas if f.get("titulo")), "") or next(
+        (p.get("titulo") for p in (dist.get("publicaciones") or {}).values()
+         if p.get("titulo") and norm_slug(p.get("nota_url") or "") == slug), "")
     ig_puede = ig_puede_borrar()
     items = []
     wix_id = (nota or {}).get("id") or next((f.get("draft_id") for f in filas if f.get("draft_id")), "")
@@ -115,9 +128,132 @@ def buscar(link: str, nota: dict | None = None, ledger: list | None = None,
                               else "ya publicado",
                               id=p.get("buffer_id", ""), link=p.get("link", ""),
                               accion=BORRAR if red == "x" else A_MANO))
-    return {"link": link, "slug": slug, "titulo": (nota or {}).get("title") or next(
-                (f.get("titulo") for f in filas if f.get("titulo")), ""),
-            "ids": sorted(ids), "items": items, "filas": len(filas)}
+
+    if redes is None:
+        redes = buscar_en_redes(titulo, slug, avisos)
+    for r in redes:
+        if any(_mismo_id(i.get("id", ""), r["id"]) for i in items if i.get("tipo") == r["tipo"]):
+            continue
+        r = dict(r)
+        if r["tipo"] == "ig" and not ig_puede:
+            r["accion"], r["que"] = A_MANO, f"{r['que']} (al token le falta el permiso para borrar)"
+        items.append(r)
+    return {"link": link, "slug": slug, "titulo": titulo, "ids": sorted(ids), "items": items,
+            "filas": len(filas), "avisos": avisos}
+
+
+# ─── lo que salió en el muro de Facebook e Instagram, buscado en las propias cuentas
+DIAS_REDES = 45          # más atrás no se busca (las notas se borran en el día o a los pocos días)
+MIN_FRASE = 25           # un titular más corto que esto podría aparecer en otra nota: no se usa solo
+
+
+def _norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", s).split())
+
+
+def _frases(titulo: str) -> list:
+    """Lo que tiene que aparecer en el texto del posteo: el titular (sin la volanta) y el título entero."""
+    partes = re.split(r"\s+[—–-]\s+", titulo or "", maxsplit=1)
+    cand = [partes[-1], titulo]
+    return [f for f in dict.fromkeys(_norm(c) for c in cand) if len(f) >= MIN_FRASE]
+
+
+def menciona(texto: str, frases: list, slug: str) -> bool:
+    """¿Este posteo es de esa nota? Por el titular o por el link de la nota."""
+    if slug and len(slug) >= 12 and slug in unquote(texto or "").lower():
+        return True
+    t = _norm(texto)
+    return any(f in t for f in frases)
+
+
+def _mismo_id(a: str, b: str) -> bool:
+    """FB: el posteo es `pagina_posteo` y a veces se guarda solo `posteo`."""
+    a, b = str(a or ""), str(b or "")
+    return bool(a) and bool(b) and (a == b or a.rsplit("_", 1)[-1] == b.rsplit("_", 1)[-1])
+
+
+def _graph_lista(url: str, params: dict, campo_fecha: str, desde: datetime, max_paginas: int = 10) -> list:
+    """Lista paginada de la Graph API, hasta llegar a `desde`. Un error se levanta (lo avisa quien llama)."""
+    out = []
+    for _ in range(max_paginas):
+        r = requests.get(url, params=params, timeout=60)
+        d = r.json() if r.content else {}
+        if not r.ok or "error" in d:
+            raise RuntimeError(_error_graph(r))
+        datos = d.get("data") or []
+        out += datos
+        viejo = False
+        for x in datos:
+            try:
+                f = datetime.strptime(x.get(campo_fecha, ""), "%Y-%m-%dT%H:%M:%S%z")
+                viejo = viejo or f < desde
+            except ValueError:
+                pass
+        url, params = ((d.get("paging") or {}).get("next"), {})
+        if viejo or not url:
+            break
+    return out
+
+
+def _traer_redes(desde: datetime) -> dict:
+    """{fuente: [publicaciones]} del muro de Facebook (posteos y videos) y de Instagram."""
+    ftok, pid = get("FACEBOOK_PAGE_ACCESS_TOKEN"), get("FACEBOOK_PAGE_ID")
+    itok, iid = get("INSTAGRAM_ACCESS_TOKEN"), get("INSTAGRAM_USER_ID")
+    salida = {}
+    for fuente, url, params, campo in (
+            ("Facebook", f"{GRAPH}/{pid}/posts",
+             {"fields": "id,message,created_time,permalink_url", "limit": 100, "access_token": ftok},
+             "created_time"),
+            ("Facebook (videos)", f"{GRAPH}/{pid}/videos",
+             # de a 25: con 100 Facebook contesta «Please reduce the amount of data»
+             {"fields": "id,description,title,created_time,permalink_url", "limit": 25, "access_token": ftok},
+             "created_time"),
+            ("Instagram", f"{GRAPH}/{iid}/media",
+             {"fields": "id,caption,timestamp,permalink,media_type,media_product_type", "limit": 100,
+              "access_token": itok}, "timestamp")):
+        try:
+            salida[fuente] = _graph_lista(url, params, campo, desde)
+        except Exception as e:  # noqa: BLE001 — una red que falla no frena a la otra
+            salida[fuente] = e
+    return salida
+
+
+def buscar_en_redes(titulo: str, slug: str, avisos: list | None = None, traer=None) -> list:
+    """Los posteos de FB y los posteos/carruseles/reels de IG que hablan de esa nota (por titular o link).
+    Las historias no entran: no tienen texto para reconocerlas, y duran 24 h."""
+    avisos = [] if avisos is None else avisos
+    frases = _frases(titulo)
+    if not frases and len(slug or "") < 12:
+        return []                    # sin titular ni link reconocible, cualquier cosa coincidiría
+    desde = datetime.now(timezone.utc) - timedelta(days=DIAS_REDES)
+    datos = (traer or _traer_redes)(desde)
+    items = []
+    for fuente, lista in datos.items():
+        if isinstance(lista, Exception):
+            avisos.append(f"No pude revisar {fuente} ({str(lista)[:120]}): lo de ahí no aparece en este plan.")
+            continue
+        for x in lista:
+            if fuente == "Instagram":
+                texto = x.get("caption") or ""
+                tipo, red = "ig", "Instagram"
+                que = {"REELS": "el reel", "STORY": "la historia"}.get(x.get("media_product_type"), "") or (
+                    "el carrusel" if x.get("media_type") == "CAROUSEL_ALBUM" else "el posteo")
+                link = x.get("permalink", "")
+            else:
+                texto = " ".join(filter(None, (x.get("message"), x.get("title"), x.get("description"))))
+                tipo, red = "fb", "Facebook"
+                que = "el video" if "videos" in fuente else "el posteo"
+                link = x.get("permalink_url", "")
+                if link.startswith("/"):
+                    link = "https://www.facebook.com" + link
+            if not menciona(texto, frases, slug):
+                continue
+            if any(_mismo_id(i["id"], x["id"]) for i in items if i["tipo"] == tipo):
+                continue
+            items.append({"red": red, "que": f"{que} del {_hora(x.get('created_time') or x.get('timestamp'))}",
+                          "tipo": tipo, "id": str(x["id"]), "accion": BORRAR, "link": link})
+    return items
 
 
 def ig_puede_borrar() -> bool:
@@ -132,7 +268,8 @@ def ig_puede_borrar() -> bool:
 
 def _hora(iso: str) -> str:
     try:
-        d = datetime.fromisoformat((iso or "").replace("Z", "+00:00"))
+        # Graph API escribe «+0000»: se pasa a «+00:00» para que lo lea cualquier Python
+        d = datetime.fromisoformat(re.sub(r"([+-]\d\d)(\d\d)$", r"\1:\2", (iso or "").replace("Z", "+00:00")))
         from zoneinfo import ZoneInfo
         return d.astimezone(ZoneInfo("America/Argentina/Buenos_Aires")).strftime("%d/%m %H:%M")
     except (ValueError, ImportError):
@@ -152,7 +289,9 @@ def texto_plan(plan: dict) -> str:
     if grupos[A_MANO]:
         partes += ["No se puede borrar por API (te dejo el link para hacerlo a mano):"] + grupos[A_MANO] + [""]
     if not plan["items"]:
-        partes.append("No encontré nada publicado de esta nota.")
+        partes += ["No encontré nada publicado de esta nota.", ""]
+    if plan.get("avisos"):
+        partes += ["⚠️ Ojo:"] + [f"   • {a}" for a in plan["avisos"]]
     return "\n".join(partes).rstrip()
 
 
@@ -199,9 +338,11 @@ def _ig(i):
     link = (p.json() or {}).get("permalink", "") if p.ok else ""
     if not p.ok and i["que"] == "la historia":
         return True, "ya no está (las historias duran 24 h)", ""
+    if not p.ok and "does not exist" in _error_graph(p).lower():
+        return True, "ya no estaba", ""
     if "permission" in msg.lower() or "permiso" in msg.lower() or r.status_code == 403:
         msg = "al token de Instagram le falta el permiso instagram_manage_contents"
-    return False, msg, link or PERFIL["instagram"]
+    return False, msg, link or i.get("link") or PERFIL["instagram"]
 
 
 def _fb(i):
@@ -212,7 +353,7 @@ def _fb(i):
     msg = _error_graph(r)
     if "does not exist" in msg.lower() or "no existe" in msg.lower():
         return True, "ya no estaba", ""
-    return False, msg, f"https://www.facebook.com/{i['id']}"
+    return False, msg, i.get("link") or f"https://www.facebook.com/{i['id']}"
 
 
 def _yt(i):
@@ -332,6 +473,11 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Uso: python borrar_todo.py <link de la nota>")
         sys.exit(1)
+    try:  # certificados de Windows (en la notebook el antivirus mete los suyos y requests no los conoce)
+        import truststore
+        truststore.inject_into_ssl()
+    except ImportError:
+        pass
     from utils.config import load_config
     load_config()
     p = buscar(sys.argv[1])

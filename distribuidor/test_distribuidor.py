@@ -969,10 +969,48 @@ def prueba_bajas_editor():
             "bot:f1|x": {"clave": "bot:f1|x", "id": "bot:f1", "plataforma": "x", "estado": "enviado",
                          "link": "https://x.com/diarioyradio/status/1"},
             "bot:f1|tiktok": {"clave": "bot:f1|tiktok", "id": "bot:f1", "plataforma": "tiktok",
-                              "estado": "programado", "buffer_id": "B2", "dueAt": ""}}})
+                              "estado": "programado", "buffer_id": "B2", "dueAt": ""}}}, redes=[])
     tipos = sorted(i["tipo"] for i in plan["items"])
     chequear("el plan junta web, IG, FB, YouTube y X/TikTok de esa nota (y nada de otra)",
              tipos == ["buffer", "fb", "ig", "wix", "x", "yt"] and plan["ids"] == ["bot:f1", "web:W1"], tipos)
+
+    # 11/12/2026: los posteos y carruseles de las notas del diario no quedan registrados con su id → se buscan
+    # en las propias cuentas por el titular. Antes el plan salía con la web y X nada más.
+    titulo = "Orden Judicial — Podrían embargar a la Liga Chivilcoyana de Fútbol por una millonaria deuda"
+    slug = "orden-judicial-podrian-embargar-a-la-liga-chivilcoyana-de-futbol-por"
+    muro = {
+        "Facebook": [
+            {"id": "P_1", "created_time": "2026-12-11T12:03:13+0000", "permalink_url": "https://fb/1",
+             "message": "📰 Orden Judicial — Podrían embargar a la Liga Chivilcoyana de Fútbol por una millonaria "
+                        "deuda\n\n🔗 https://www.diariolacampaña.com.ar/single-post/" + slug},
+            {"id": "P_2", "created_time": "2026-12-11T12:00:00+0000", "message": "La Liga Chivilcoyana de Fútbol "
+                                                                                 "presentó el fixture"}],
+        "Facebook (videos)": RuntimeError("se cortó"),
+        "Instagram": [
+            {"id": "I9", "timestamp": "2026-12-11T11:27:30+0000", "permalink": "https://ig/p/1",
+             "media_type": "CAROUSEL_ALBUM", "media_product_type": "FEED",
+             "caption": "ORDEN JUDICIAL 📰 PODRÍAN EMBARGAR A LA LIGA CHIVILCOYANA DE FÚTBOL POR UNA MILLONARIA "
+                        "DEUDA\n\nMás en diariolacampaña.com.ar"},
+            {"id": "I8", "timestamp": "2026-12-11T11:00:00+0000", "media_type": "IMAGE",
+             "media_product_type": "FEED", "caption": "Embargo a la liga de otra ciudad"}],
+    }
+    avisos = []
+    redes = borrar_todo.buscar_en_redes(titulo, slug, avisos, traer=lambda _desde: muro)
+    chequear("en las redes encuentra el posteo de FB y el carrusel de IG de esa nota, y nada más",
+             [(r["tipo"], r["id"]) for r in redes] == [("fb", "P_1"), ("ig", "I9")], redes)
+    chequear("dice qué es cada cosa y deja el link", redes[1]["que"].startswith("el carrusel del 11/12")
+             and redes[0]["link"] == "https://fb/1", redes)
+    chequear("una red que no responde queda avisada (no se calla)",
+             len(avisos) == 1 and "Facebook (videos)" in avisos[0], avisos)
+    chequear("un titular corto no alcanza para reconocer una nota (sería cualquiera)",
+             borrar_todo.buscar_en_redes("Fútbol — Ganó Gimnasia", "", [], traer=lambda _d: muro) == [])
+    plan = borrar_todo.buscar("https://x/single-post/" + slug, nota={"id": "W7", "title": titulo, "url": "u"},
+                              ledger=[], dist={}, redes=redes + [dict(redes[0], id="1")])  # el mismo posteo sin el id de página
+    chequear("el plan suma lo de las redes sin repetir",
+             sorted((i["tipo"], i["id"]) for i in plan["items"]) == [("fb", "P_1"), ("ig", "I9"), ("wix", "W7")],
+             plan["items"])
+    plan["avisos"] = ["No pude consultar la web (SSLError): …"]
+    chequear("si no pudo consultar algo, el cartel lo dice", "No pude consultar la web" in borrar_todo.texto_plan(plan))
 
 
 if __name__ == "__main__":
