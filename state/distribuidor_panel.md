@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 14:00 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 14:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,16 +27,13 @@ Actualizado: 11/12/2026 14:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Recortes de entrevistas · Vanesa Vitale: la contención en clubes de Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T09:07 programado web:0970e23e-fff5-4897-9c21-0c4016895083|x 
-- 2026-12-11T09:20 programado web:565bc5df-2d81-4f88-8763-020f7d07c59b|x 
-- 2026-12-11T09:40 enviado web:97ea8126-ad19-46e9-97b9-f08954e6e086|x 
-- 2026-12-11T09:40 programado web:3812d180-9a3a-414e-98ab-56c81459279b|x 
 - 2026-12-11T10:00 depurado web:03076410-c9d0-4185-a637-d3d96b7f908e|x no está en el carrusel del diario de hoy
 - 2026-12-11T10:00 depurado web:f4974b1b-63d3-4590-a919-d0eb02921e94|x no está en el carrusel del diario de hoy
 - 2026-12-11T10:00 programado web:4c583b40-1cf8-4839-a9b2-41d60284389f|x 
@@ -58,3 +55,7 @@ Actualizado: 11/12/2026 14:00 (hora AR) · ACTIVO
 - 2026-12-11T13:00 enviado web:d49317bd-83ce-4615-ad07-f4481ff0335f|x 
 - 2026-12-11T15:40 recibido web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c|x 
 - 2026-12-11T15:40 depurado web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-11T17:20 entrevista_aprobada entrevistas:job00408 
+- 2026-12-11T17:20 recibido entrevistas:job00408|x 
+- 2026-12-11T17:20 recibido entrevistas:job00408|tiktok 
+- 2026-12-11T17:20 programado entrevistas:job00408|x 

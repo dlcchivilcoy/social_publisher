@@ -1335,6 +1335,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00406.mp4",
    "youtube_url": "https://youtu.be/C2zzUhgzmAU"
   },
+  "entrevistas:job00408": {
+   "descripcion": "Vanesa Vitale, presidenta del Rotary Club Satélite Puente, visibilizó la dura realidad que atraviesan muchos chicos en los clubes de Chivilcoy y el compromiso de la institución para acompañarlos.",
+   "duracion_seg": null,
+   "entrevistado": "Vanesa Vitale",
+   "generado": "2026-12-11T17:20:25.000Z",
+   "id": "entrevistas:job00408",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Vanesa Vitale: la contención en clubes de Chivilcoy",
+   "urgente": false,
+   "video_bytes": 25445480,
+   "video_mb": 24.3,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00408.mp4",
+   "youtube_url": "https://youtu.be/kj75u663WrE"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": {
    "categoria": "otro_policial",
    "descripcion": "Un camión que transportaba frutas volcó sobre la Autopista 7 a la altura de Luján. El tránsito en la zona se vio afectado por el accidente.",
@@ -10199,6 +10220,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00406.mp4",
    "viral": false
   },
+  "entrevistas:job00408|tiktok": {
+   "actualizado": "2026-12-11T17:20:25.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00408|tiktok",
+   "creado": "2026-12-11T17:20:25.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-11T17:20:25.000Z",
+   "id": "entrevistas:job00408",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Vanesa Vitale: la contención en clubes de Chivilcoy\n\nVanesa Vitale, presidenta del Rotary Club Satélite Puente, visibilizó la dura realidad que atraviesan muchos chicos en los clubes de Chivilcoy y el compromiso de la institución para acompañarlos.\n\nhttps://youtu.be/kj75u663WrE\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Vanesa Vitale: la contención en clubes de Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-13T17:20:25.000Z",
+   "video_bytes": 25445480,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00408.mp4",
+   "viral": false
+  },
+  "entrevistas:job00408|x": {
+   "actualizado": "2026-12-11T17:20:25.000Z",
+   "buffer_id": "6b1c30daa005c256b602cb6d",
+   "clave": "entrevistas:job00408|x",
+   "creado": "2026-12-11T17:20:25.000Z",
+   "dueAt": "2026-12-11T17:22:24.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-11T17:20:25.000Z",
+   "id": "entrevistas:job00408",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:chivilcoy-clubes-contencion-vanesa-vitale",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Vanesa Vitale: la contención en clubes de Chivilcoy\n\nVanesa Vitale, presidenta del Rotary Club Satélite Puente, visibilizó la dura realidad que atraviesan muchos chicos en los clubes de Chivilcoy y el compromiso de la institución para acompañarlos.\n\nhttps://youtu.be/kj75u663WrE",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Vanesa Vitale: la contención en clubes de Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-11T19:20:25.000Z",
+   "video_bytes": 25445480,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00408.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html|x": {
    "actualizado": "2026-12-05T09:00:20.000Z",
    "buffer_id": "",
@@ -16821,34 +16898,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00385",
-   "cuando": "2026-12-04T18:40:15.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00385|x",
-   "cuando": "2026-12-04T18:40:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00385|tiktok",
-   "cuando": "2026-12-04T18:40:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b1309108375ebce2d7178ad",
-   "clave": "entrevistas:job00385|x",
-   "cuando": "2026-12-04T18:40:16.000Z",
-   "dueAt": "2026-12-04T18:42:23.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "entrevistas:job00386",
    "cuando": "2026-12-04T19:20:14.000Z",
    "evento": "entrevista_aprobada"
@@ -20994,6 +21043,34 @@
    "cuando": "2026-12-11T15:40:28.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "entrevistas:job00408",
+   "cuando": "2026-12-11T17:20:25.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00408|x",
+   "cuando": "2026-12-11T17:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00408|tiktok",
+   "cuando": "2026-12-11T17:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b1c30daa005c256b602cb6d",
+   "clave": "entrevistas:job00408|x",
+   "cuando": "2026-12-11T17:20:26.000Z",
+   "dueAt": "2026-12-11T17:22:24.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21101,8 +21178,6 @@
   "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4": "2026-12-05T18:40:16.000Z",
   "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4": "2026-12-05T22:00:19.000Z",
   "bot:video_matias-zucchi_mxb17565hl8d_01.mp4": "2026-12-05T23:40:24.000Z",
-  "entrevistas:job00299": "2026-11-11T17:00:21.000Z",
-  "entrevistas:job00300": "2026-11-11T17:20:14.000Z",
   "entrevistas:job00301": "2026-11-11T18:20:17.000Z",
   "entrevistas:job00302": "2026-11-11T18:40:15.000Z",
   "entrevistas:job00303": "2026-11-11T19:20:15.000Z",
@@ -21212,6 +21287,7 @@
   "entrevistas:job00404": "2026-12-10T18:20:25.000Z",
   "entrevistas:job00405": "2026-12-10T19:00:21.000Z",
   "entrevistas:job00406": "2026-12-10T19:40:23.000Z",
+  "entrevistas:job00408": "2026-12-11T17:20:25.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
