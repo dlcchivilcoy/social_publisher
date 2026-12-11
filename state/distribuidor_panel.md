@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 07:00 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 07:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 11/12/2026 07:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 1 | 6 | 5 | 0 | 0 | 2 |
+| Notas web | X | 15 | 1 | 7 | 4 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,18 +27,16 @@ Actualizado: 11/12/2026 07:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (4 esperando)
 - X · Notas web · Independiente Campeón en Infantiles varones en el Súper 4 de Olavarría — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Judo inclusivo: preparan un encuentro abierto para este sábado en el  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Racing se consagró bicampeón en Juveniles y Gino Gramaglia celebró un — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Con presentes opuestos, Racing de Chivilcoy visita este sábado a Independiente d — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · FÚTBOL LOCAL: TORNEO CLAUSURA DE PRIMERA DIVISIÓNQuedaron programados los cuarto — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T09:00 vencido policiales:https://www.abcsaladillo.com.ar/la-region/25-de-m espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-11T09:06 recibido web:44017885-e5f4-4282-bf4c-1b53b4401717|x 
 - 2026-12-11T09:06 recibido web:d49317bd-83ce-4615-ad07-f4481ff0335f|x 
 - 2026-12-11T09:06 recibido web:78d967db-93b1-436b-8e8e-157a6458870f|x 
@@ -63,3 +61,4 @@ Actualizado: 11/12/2026 07:00 (hora AR) · ACTIVO
 - 2026-12-11T10:00 depurado web:03076410-c9d0-4185-a637-d3d96b7f908e|x no está en el carrusel del diario de hoy
 - 2026-12-11T10:00 depurado web:f4974b1b-63d3-4590-a919-d0eb02921e94|x no está en el carrusel del diario de hoy
 - 2026-12-11T10:00 programado web:4c583b40-1cf8-4839-a9b2-41d60284389f|x 
+- 2026-12-11T10:20 programado web:95eded41-832a-488d-b158-b1cdbf628bae|x 
