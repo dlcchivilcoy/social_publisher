@@ -2427,32 +2427,6 @@
    "volanta": "Operativo antidrogas en Junín",
    "youtube_url": "https://youtube.com/shorts/1ffirThekXE"
   },
-  "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h": {
-   "categoria": "homicidio",
-   "descripcion": "Cayeron dos sospechosos por un ataque a balazos y cuchillazos ocurrido en la madrugada del sábado 30 de noviembre de 2026 en Junín. Hay un herido internado y buscan al tercer implicado.",
-   "distancia_km": 91.2,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-01T02:01:43.000Z",
-   "id": "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h",
-   "localidad": "Junín",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-detuvieron-a-dos-acusados-de-intento-de-homicidio-tras-267966",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 9,
-   "radio_ok": true,
-   "texto_tiktok": "Dos personas fueron arrestadas en el marco de una causa caratulada como homicidio en grado de tentativa.\n\nEl violento episodio se desató en la madrugada del sábado 30 de noviembre de 2026 en las inmediaciones de las calles Juan B.\n\nJusto y Drago.\n\nComo saldo del enfrentamiento, un hombre de 37 años terminó internado en terapia intensiva del Hospital Abraham Piñeyro con una herida de bala.\n\nLa investigación continúa para dar con el tercer sospechoso, señalado como el autor material de los disparos.\n\n📲 Más noticias de Junín en www.diariolacampaña.com.ar\n\n#Junin #Policiales #Homicidio #BuenosAires",
-   "tipo": "video",
-   "titulo": "Dos detenidos tras una pelea con herido de bala y un prófugo en Junín",
-   "urgente": false,
-   "video_bytes": 73187,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-01_0133_02_chacabuco_dos-detenidos-tras-una-pelea-c.mp4",
-   "volanta": "Siniestro en Junín",
-   "youtube_url": "https://youtube.com/shorts/EuRy-kFEq8k"
-  },
   "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c": {
    "categoria": "narcotrafico",
    "descripcion": "Un sospechoso de 19 años que era buscado por la Justicia fue atrapado por personal policial en la esquina de Luis María Drago y J. B. Justo. Incautaron dosis de estupefacientes y un teléfono celular.",
@@ -10652,14 +10626,14 @@
    "viral": false
   },
   "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/|x": {
-   "actualizado": "2026-12-11T02:20:15.000Z",
+   "actualizado": "2026-12-11T09:00:22.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/|x",
    "creado": "2026-12-11T02:20:15.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-11T02:16:49.000Z",
    "id": "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/",
    "intentos": 0,
@@ -11375,43 +11349,6 @@
    "video_bytes": 131171,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-04_0136_06_chacabuco_demoraron-a-un-joven-de-26-a-o.mp4",
    "viral": false
-  },
-  "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h|x": {
-   "actualizado": "2026-12-01T02:40:29.000Z",
-   "buffer_id": "6b0e2eea96b3c445a8b189d0",
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h|x",
-   "creado": "2026-12-01T02:20:16.000Z",
-   "dueAt": "2026-12-01T02:23:39.000Z",
-   "enviado": "2026-12-01T02:23:48.262Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-01T02:01:43.000Z",
-   "id": "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2127589449215197290",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 60,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/junin-detuvieron-a-dos-acusados-de-intento-de-homicidio-tras-267966",
-   "noticia": "nota:junin-detuvieron-a-dos-acusados-de-intento-de-homicidio-tras-267966",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 9,
-   "texto": "Dos detenidos tras una pelea con herido de bala y un prófugo en Junín\n\nCayeron dos sospechosos por un ataque a balazos y cuchillazos ocurrido en la madrugada del sábado 30 de noviembre de 2026 en Junín.\n\nhttps://www.diariolacampaña.com.ar/n/junin-detuvieron-a-dos-acusados-de-intento-de-homicidio-tras-267966",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Dos detenidos tras una pelea con herido de bala y un prófugo en Junín",
-   "urgente": false,
-   "vence": "2026-12-01T04:01:43.000Z",
-   "video_bytes": 73187,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-01_0133_02_chacabuco_dos-detenidos-tras-una-pelea-c.mp4",
-   "viral": true
   },
   "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c|x": {
    "actualizado": "2026-12-05T09:00:20.000Z",
@@ -16751,14 +16688,6 @@
  },
  "registro": [
   {
-   "clave": "web:b8af0f34-82cc-4a43-a925-f15bacf0b4ab|x",
-   "cuando": "2026-12-04T09:07:52.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:2af0724f-13b2-43a2-8180-7c20c131e37e|x",
    "cuando": "2026-12-04T09:07:59.000Z",
    "estado": "pendiente",
@@ -20915,6 +20844,12 @@
    "cuando": "2026-12-11T02:40:14.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2131213327850254607"
+  },
+  {
+   "clave": "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/|x",
+   "cuando": "2026-12-11T09:00:22.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
   }
  ],
  "tandas": {

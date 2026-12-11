@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 10/12/2026 23:40 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 06:00 (hora AR) · ACTIVO
 
-## Hoy (2026-12-10)
+## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 6 | 0 | 0 | 0 | 0 | 1 |
-| Recortes de entrevistas | TikTok | 10 | 6 | 0 | 0 | 0 | 0 | 1 |
-| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 1 | 0 | 1 | 0 | 3 | 0 |
-| Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 6 |
+| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -19,7 +19,7 @@ Actualizado: 10/12/2026 23:40 (hora AR) · ACTIVO
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 18 con métricas · mediana vistas/impresiones 37.5 · likes 0
-- X · Reels policiales: 10 con métricas · mediana vistas/impresiones 54.5 · likes 0
+- X · Reels policiales: 9 con métricas · mediana vistas/impresiones 53 · likes 0
 - X · Notas web: 88 con métricas · mediana vistas/impresiones 25 · likes 0
 - TikTok · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 149 · likes 1
 - TikTok · Reels del bot: 21 con métricas · mediana vistas/impresiones 194 · likes 2
@@ -27,14 +27,12 @@ Actualizado: 10/12/2026 23:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- X · Reels policiales · Secuestraron 12 motos en controles de tránsito durante el fin de semana en 25 de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-10T21:00 video_cambiado entrevistas:job00402|tiktok el video cambió desde que se encoló
 - 2026-12-10T21:00 programado entrevistas:job00400|tiktok 
 - 2026-12-10T21:00 programado entrevistas:job00406|tiktok 
 - 2026-12-10T21:00 programado entrevistas:job00405|tiktok 
@@ -59,3 +57,4 @@ Actualizado: 10/12/2026 23:40 (hora AR) · ACTIVO
 - 2026-12-11T02:20 recibido policiales:https://www.abcsaladillo.com.ar/la-region/25-de-m 
 - 2026-12-11T02:20 programado policiales:https://noticiasmercedes.com/mercedes-denuncia-qu 
 - 2026-12-11T02:40 enviado policiales:https://noticiasmercedes.com/mercedes-denuncia-qu 
+- 2026-12-11T09:00 vencido policiales:https://www.abcsaladillo.com.ar/la-region/25-de-m espera su momento (se programa cerca de la hora en que sale en las otras redes)
