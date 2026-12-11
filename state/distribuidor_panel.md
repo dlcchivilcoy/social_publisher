@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 08:20 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 08:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,18 +9,18 @@ Actualizado: 11/12/2026 08:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 4 | 8 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 7 | 5 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 18 enviadas + 2 programadas de 100 por día
+- X: conectado · Buffer: 16 enviadas + 5 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 18 con métricas · mediana vistas/impresiones 37.5 · likes 0
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 53 · likes 0
-- X · Notas web: 84 con métricas · mediana vistas/impresiones 25 · likes 0
+- X · Notas web: 81 con métricas · mediana vistas/impresiones 25 · likes 0
 - TikTok · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 149 · likes 1
 - TikTok · Reels del bot: 21 con métricas · mediana vistas/impresiones 194 · likes 2
 
@@ -33,9 +33,6 @@ Actualizado: 11/12/2026 08:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T09:06 recibido web:565bc5df-2d81-4f88-8763-020f7d07c59b|x 
-- 2026-12-11T09:07 recibido web:0970e23e-fff5-4897-9c21-0c4016895083|x 
-- 2026-12-11T09:07 recibido web:0fcd7fc9-6854-4958-a99f-3e5c5f79535c|x 
 - 2026-12-11T09:07 recibido web:b09fe892-e7b2-4bfb-b7d3-ae13ccb5553a|x 
 - 2026-12-11T09:07 recibido web:f4974b1b-63d3-4590-a919-d0eb02921e94|x 
 - 2026-12-11T09:07 recibido web:97ea8126-ad19-46e9-97b9-f08954e6e086|x 
@@ -58,3 +55,6 @@ Actualizado: 11/12/2026 08:20 (hora AR) · ACTIVO
 - 2026-12-11T11:00 programado web:78d967db-93b1-436b-8e8e-157a6458870f|x 
 - 2026-12-11T11:00 programado web:d49317bd-83ce-4615-ad07-f4481ff0335f|x 
 - 2026-12-11T11:20 programado web:44017885-e5f4-4282-bf4c-1b53b4401717|x 
+- 2026-12-11T11:40 enviado web:3812d180-9a3a-414e-98ab-56c81459279b|x 
+- 2026-12-11T11:40 enviado web:4c583b40-1cf8-4839-a9b2-41d60284389f|x 
+- 2026-12-11T11:40 enviado web:565bc5df-2d81-4f88-8763-020f7d07c59b|x 
