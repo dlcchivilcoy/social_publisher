@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 17:40 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 18:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 4 | 2 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 6 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 6 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 6 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -13,7 +13,7 @@ Actualizado: 11/12/2026 17:40 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 18 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 19 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,26 +27,12 @@ Actualizado: 11/12/2026 17:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (6 esperando)
-- TikTok · Recortes de entrevistas · Federico Blanco: cirugías cardíacas con alta en 24 horas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Macarena Rienzo: injusticias y logros al competir afuera — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Florencia Salinardi: vacío legal en difusión de imágenes íntimas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Adrián Salvatori: El mito de levantar pesas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Betiana Jaureguy: El impacto del Plan FINES en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Vanesa Vitale: la contención en clubes de Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T18:00 recibido entrevistas:job00409|x 
-- 2026-12-11T18:00 recibido entrevistas:job00409|tiktok 
-- 2026-12-11T18:00 recibido web:6d283061-6416-49a8-a193-4a05990f948d|x 
-- 2026-12-11T18:00 depurado web:6d283061-6416-49a8-a193-4a05990f948d|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-11T18:00 programado entrevistas:job00409|x 
-- 2026-12-11T18:40 entrevista_aprobada entrevistas:job00410 
-- 2026-12-11T18:40 recibido entrevistas:job00410|x 
-- 2026-12-11T18:40 recibido entrevistas:job00410|tiktok 
 - 2026-12-11T18:40 enviado entrevistas:job00409|x 
 - 2026-12-11T18:40 programado entrevistas:job00410|x 
 - 2026-12-11T19:40 entrevista_aprobada entrevistas:job00412 
@@ -64,3 +50,11 @@ Actualizado: 11/12/2026 17:40 (hora AR) · ACTIVO
 - 2026-12-11T20:40 recibido entrevistas:job00411|x 
 - 2026-12-11T20:40 recibido entrevistas:job00411|tiktok 
 - 2026-12-11T20:40 programado entrevistas:job00411|x 
+- 2026-12-11T21:00 enviado entrevistas:job00411|x 
+- 2026-12-11T21:00 enviado entrevistas:job00413|x 
+- 2026-12-11T21:00 programado entrevistas:job00411|tiktok 
+- 2026-12-11T21:00 programado entrevistas:job00413|tiktok 
+- 2026-12-11T21:00 programado entrevistas:job00412|tiktok 
+- 2026-12-11T21:00 programado entrevistas:job00410|tiktok 
+- 2026-12-11T21:00 programado entrevistas:job00409|tiktok 
+- 2026-12-11T21:00 programado entrevistas:job00408|tiktok 
