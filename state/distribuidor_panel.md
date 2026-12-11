@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 06:07 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 06:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 11/12/2026 06:07 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 0 | 4 | 10 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 5 | 9 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,7 +27,7 @@ Actualizado: 11/12/2026 06:07 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (10 esperando)
+## Cola propia (9 esperando)
 - X · Notas web · Independiente Campeón en Infantiles varones en el Súper 4 de Olavarría — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Judo inclusivo: preparan un encuentro abierto para este sábado en el  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Racing se consagró bicampeón en Juveniles y Gino Gramaglia celebró un — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -35,7 +35,6 @@ Actualizado: 11/12/2026 06:07 (hora AR) · ACTIVO
 - X · Notas web · FÚTBOL LOCAL: TORNEO CLAUSURA DE PRIMERA DIVISIÓNQuedaron programados los cuarto — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Podrían embargar a la Liga Chivilcoyana de Fútbol por una millonaria deuda — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: El clásico ‘Terapia’ vuelve al Teatro La Cueva con dos funciones a be — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Propuesta escénica integral: Llega el estreno de la obra “Misterix, el otro que  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Convenio para la construcción, instalación y funcionamiento de un Ser — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: “Desde el Poder Judicial llega un oficio y generalmente es por adicci — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
@@ -43,7 +42,6 @@ Actualizado: 11/12/2026 06:07 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T00:00 programado bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok 
 - 2026-12-11T00:40 enviado bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok 
 - 2026-12-11T02:20 recibido policiales:https://noticiasmercedes.com/mercedes-denuncia-qu 
 - 2026-12-11T02:20 recibido policiales:https://www.abcsaladillo.com.ar/la-region/25-de-m 
@@ -68,3 +66,4 @@ Actualizado: 11/12/2026 06:07 (hora AR) · ACTIVO
 - 2026-12-11T09:07 programado web:b09fe892-e7b2-4bfb-b7d3-ae13ccb5553a|x 
 - 2026-12-11T09:07 programado web:0fcd7fc9-6854-4958-a99f-3e5c5f79535c|x 
 - 2026-12-11T09:07 programado web:0970e23e-fff5-4897-9c21-0c4016895083|x 
+- 2026-12-11T09:20 programado web:565bc5df-2d81-4f88-8763-020f7d07c59b|x 
