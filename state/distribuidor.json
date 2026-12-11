@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 6
+    "sent": 7
    },
    "pausado": false,
-   "visto": "2026-12-10T23:20:24.000Z"
+   "visto": "2026-12-11T00:40:15.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 21
+    "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-10T23:20:24.000Z"
+   "visto": "2026-12-11T00:40:15.000Z"
   }
  },
  "contenidos": {
@@ -6748,19 +6748,20 @@
    "viral": false
   },
   "bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok": {
-   "actualizado": "2026-12-11T00:00:31.000Z",
+   "actualizado": "2026-12-11T00:40:15.000Z",
    "buffer_id": "6b1b3d2103cb1d9c11a7fb44",
    "categoria": "",
    "clave": "bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok",
    "creado": "2026-12-10T17:00:20.000Z",
    "dueAt": "2026-12-11T00:03:39.000Z",
+   "enviado": "2026-12-11T00:05:53.106Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-10T16:59:39.000Z",
    "id": "bot:video_claudia_mxhsbt7wcu89_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7717830740242648338",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -16641,14 +16642,6 @@
  },
  "registro": [
   {
-   "clave": "web:d94a4a39-4f31-49c6-bde6-f77839cb3d1f|x",
-   "cuando": "2026-12-04T09:07:42.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:727e6776-f95c-4ca6-9bc9-7a49983b5c25|x",
    "cuando": "2026-12-04T09:07:44.000Z",
    "estado": "pendiente",
@@ -20810,6 +20803,12 @@
    "cuando": "2026-12-11T00:00:34.000Z",
    "dueAt": "2026-12-11T00:03:39.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok",
+   "cuando": "2026-12-11T00:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7717830740242648338"
   }
  ],
  "tandas": {
@@ -20847,7 +20846,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-11",
- "ultima_sync": "2026-12-10T23:20:24.000Z",
+ "ultima_sync": "2026-12-11T00:40:15.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
