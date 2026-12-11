@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 7
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-11T02:40:13.000Z"
+   "visto": "2026-12-11T09:40:15.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 20
+    "sent": 19
    },
    "pausado": false,
-   "visto": "2026-12-11T02:40:13.000Z"
+   "visto": "2026-12-11T09:40:15.000Z"
   }
  },
  "contenidos": {
@@ -5176,25 +5176,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-lobos-vencio-a-atletico-9-de-julio-y-logro-el",
    "volanta": "Chivilcoy · Deportes"
-  },
-  "web:d36fb9a2-42cf-48b6-8d6b-12a9d36b1aa5": {
-   "categoria": "",
-   "descripcion": "Tres incendios en viviendas en menos de 24 horas movilizaron a los Bomberos Voluntarios de Chivilcoy CHIVILCOY.– Entre la jornada del domingo y el mediodía de este lunes, distintas dotaciones debieron intervenir en siniestros ocurridos en calles 105, Brandsen y avenida 84. En dos de los casos se registraron pérdidas totales, aunque afortunadamente no hubo personas lesionadas. Una intensa actividad tuvieron los Bomberos Voluntarios de Chivilcoy durante las últimas horas tras registrarse tres...",
-   "generado": "2026-12-01T09:01:51.253Z",
-   "id": "web:d36fb9a2-42cf-48b6-8d6b-12a9d36b1aa5",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_e3c3e7e7c3cb43d7913a3b8d339ea895~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/un-par-con-perdidas-totales-tres-incendios-en-viviendas-en-menos-de",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Tres incendios en viviendas en menos de 24 horas movilizaron a los Bomberos Voluntarios de Chivilcoy",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/un-par-con-perdidas-totales-tres-incendios-en-viviendas-en-menos-de",
-   "volanta": "Un par con pérdidas totales"
   },
   "web:d46d1181-9d0f-4477-92f2-936c635aea62": {
    "categoria": "",
@@ -12574,14 +12555,14 @@
    "viral": false
   },
   "web:3812d180-9a3a-414e-98ab-56c81459279b|x": {
-   "actualizado": "2026-12-11T09:06:32.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-11T09:40:15.000Z",
+   "buffer_id": "6b1bc5001b2fd3a98abbdc8c",
    "clave": "web:3812d180-9a3a-414e-98ab-56c81459279b|x",
    "creado": "2026-12-11T09:06:32.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-11T10:56:49.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-11T09:01:45.418Z",
    "id": "web:3812d180-9a3a-414e-98ab-56c81459279b",
    "ig_hora": "2026-12-11T10:56:20.000Z",
@@ -14975,19 +14956,20 @@
    "viral": false
   },
   "web:97ea8126-ad19-46e9-97b9-f08954e6e086|x": {
-   "actualizado": "2026-12-11T09:07:31.000Z",
+   "actualizado": "2026-12-11T09:40:15.000Z",
    "buffer_id": "6b1bbd53e7ce130975e61f8c",
    "clave": "web:97ea8126-ad19-46e9-97b9-f08954e6e086|x",
    "creado": "2026-12-11T09:06:32.000Z",
    "dueAt": "2026-12-11T09:26:40.000Z",
+   "enviado": "2026-12-11T09:26:46.365Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-11T09:01:09.285Z",
    "id": "web:97ea8126-ad19-46e9-97b9-f08954e6e086",
    "ig_hora": "2026-12-11T09:26:20.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2131319770607657186",
    "nota_url": "https://www.diariolacampaña.com.ar/n/tras-dos-allanamientos-chivilcoy-un-hurto-fue-esclarecido",
    "noticia": "nota:tras-dos-allanamientos-chivilcoy-un-hurto-fue-esclarecido",
    "origen": "web",
@@ -16217,44 +16199,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:d36fb9a2-42cf-48b6-8d6b-12a9d36b1aa5|x": {
-   "actualizado": "2026-12-01T09:20:20.000Z",
-   "buffer_id": "6b0e8efcf3f7339c64955575",
-   "clave": "web:d36fb9a2-42cf-48b6-8d6b-12a9d36b1aa5|x",
-   "creado": "2026-12-01T09:09:13.000Z",
-   "dueAt": "2026-12-01T09:13:09.000Z",
-   "enviado": "2026-12-01T09:13:15.927Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-01T09:01:51.253Z",
-   "id": "web:d36fb9a2-42cf-48b6-8d6b-12a9d36b1aa5",
-   "ig_hora": "2026-12-01T09:13:58.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2127692493101658598",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 2.7,
-    "impressions": 37,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/un-par-con-perdidas-totales-tres-incendios-en-viviendas-en-menos-de",
-   "noticia": "nota:un-par-con-perdidas-totales-tres-incendios-en-viviendas-en-menos-de",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Tres incendios en viviendas en menos de 24 horas movilizaron a los Bomberos Voluntarios de Chivilcoy\n\nhttps://www.diariolacampaña.com.ar/n/un-par-con-perdidas-totales-tres-incendios-en-viviendas-en-menos-de",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Tres incendios en viviendas en menos de 24 horas movilizaron a los Bomberos Voluntarios de Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-01T13:01:51.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:d46d1181-9d0f-4477-92f2-936c635aea62|x": {
    "actualizado": "2026-12-09T10:00:20.000Z",
    "buffer_id": "",
@@ -17090,20 +17034,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:96d85e09-8f23-403a-86f7-10166fdcbddb|x",
-   "cuando": "2026-12-04T10:20:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:8d0902cb-44f2-4202-b988-6300f381ff53|x",
-   "cuando": "2026-12-04T10:20:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128783054353191136"
-  },
   {
    "buffer_id": "6b1293ea12ffb28ae13a1c94",
    "clave": "web:96d85e09-8f23-403a-86f7-10166fdcbddb|x",
@@ -21270,6 +21200,19 @@
    "cuando": "2026-12-11T09:20:15.000Z",
    "dueAt": "2026-12-11T10:41:24.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:97ea8126-ad19-46e9-97b9-f08954e6e086|x",
+   "cuando": "2026-12-11T09:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2131319770607657186"
+  },
+  {
+   "buffer_id": "6b1bc5001b2fd3a98abbdc8c",
+   "clave": "web:3812d180-9a3a-414e-98ab-56c81459279b|x",
+   "cuando": "2026-12-11T09:40:16.000Z",
+   "dueAt": "2026-12-11T10:56:49.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21307,7 +21250,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-11",
- "ultima_sync": "2026-12-11T02:40:13.000Z",
+ "ultima_sync": "2026-12-11T09:40:15.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
