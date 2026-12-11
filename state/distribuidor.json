@@ -2973,6 +2973,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-dos-personas-resultaron-heridas-tras-un",
    "volanta": "Chivilcoy · Accidente"
   },
+  "web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: La Mesa de Prevención de Delitos Rurales proyectó nuevas medidas En la sede de la Coordinación Zonal de Seguridad Rural de Chivilcoy se llevó adelante un nuevo encuentro de la Mesa de Prevención de Delitos Rurales, con la participación de autoridades municipales, representantes de la Patrulla Rural e instituciones vinculadas al sector agropecuario. Durante la reunión se evaluaron las acciones desarrolladas a lo largo del año y se analizaron nuevas herramientas para fortalecer la...",
+   "generado": "2026-12-11T15:29:32.385Z",
+   "id": "web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_af27a37abc8b4ce6977a4237977937c8~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-seguridad-chivilcoy-la-mesa-de-prevencion-de-delitos",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: La Mesa de Prevención de Delitos Rurales proyectó nuevas medidas",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-seguridad-chivilcoy-la-mesa-de-prevencion-de-delitos",
+   "volanta": "Chivilcoy · Seguridad"
+  },
   "web:2de17341-2c23-447c-ab90-f15b4a861b18": {
    "categoria": "",
    "descripcion": "Chivilcoy: Reunión de trabajo destinada a la organización del tradicional Último Último Día (UUD) de los estudiantes del nivel secundario Reunión de planificación para garantizar un Último Último Día (UUD) seguro y cuidado en las escuelas secundarias de Chivilcoy. El encuentro tuvo lugar en la Escuela de Educación Secundaria Técnica N° 1 y fue encabezado por el secretario de Seguridad, Néstor Dabi, y la inspectora jefa distrital, Liliana Varela, junto a directivos escolares, salud, fuerzas...",
@@ -12347,6 +12366,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c|x": {
+   "actualizado": "2026-12-11T15:40:28.000Z",
+   "buffer_id": "",
+   "clave": "web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c|x",
+   "creado": "2026-12-11T15:40:26.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-11T15:29:32.385Z",
+   "id": "web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-seguridad-chivilcoy-la-mesa-de-prevencion-de-delitos",
+   "noticia": "nota:chivilcoy-seguridad-chivilcoy-la-mesa-de-prevencion-de-delitos",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: La Mesa de Prevención de Delitos Rurales proyectó nuevas medidas\n\nAutoridades municipales, la Patrulla Rural y entidades del sector agropecuario se reunieron en Chivilcoy para evaluar acciones y analizar herramientas de seguridad.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-seguridad-chivilcoy-la-mesa-de-prevencion-de-delitos",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: La Mesa de Prevención de Delitos Rurales proyectó nuevas medidas",
+   "urgente": false,
+   "vence": "2026-12-11T19:29:32.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:2de17341-2c23-447c-ab90-f15b4a861b18|x": {
    "actualizado": "2026-12-02T10:00:20.000Z",
    "buffer_id": "6b0fe307e026c1e1e2a57825",
@@ -16775,19 +16821,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b12ffc188def3dc6eb72701",
-   "clave": "entrevistas:job00384|x",
-   "cuando": "2026-12-04T18:00:38.000Z",
-   "dueAt": "2026-12-04T18:02:10.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00384|x",
-   "cuando": "2026-12-04T18:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128914504188612825"
-  },
-  {
    "clave": "entrevistas:job00385",
    "cuando": "2026-12-04T18:40:15.000Z",
    "evento": "entrevista_aprobada"
@@ -20947,6 +20980,20 @@
    "cuando": "2026-12-11T13:00:23.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2131365005945651395"
+  },
+  {
+   "clave": "web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c|x",
+   "cuando": "2026-12-11T15:40:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c|x",
+   "cuando": "2026-12-11T15:40:28.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -20992,6 +21039,7 @@
   "baja:chivilcoy-policiales-chivilcoy-denuncian-un-intento-de-asalto-a-un": "2026-11-29T21:00:19.000Z",
   "baja:chivilcoy-salud-chivilcoy-guillermo-britos-advirtio-que-el-sanatorio": "2026-11-21T12:00:17.000Z",
   "baja:chivilcoy-servicios-chivilcoy-baja-presion-de-agua-por-una-falla": "2026-11-18T00:00:18.000Z",
+  "baja:orden-judicial-podrian-embargar-a-la-liga-chivilcoyana-de-futbol-por": "2026-12-11T15:40:26.000Z",
   "baja:san-andres-de-giles-crece-la-preocupacion-por-robos-de-9a2cba": "2026-12-04T16:00:22.000Z",
   "baja:san-andres-de-giles-detuvieron-al-motociclista-que-atropello-a-c38ed2": "2026-12-04T15:00:20.000Z",
   "baja:san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e": "2026-12-04T15:00:20.000Z",
@@ -21403,6 +21451,7 @@
   "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3": "2026-11-29T13:00:22.000Z",
   "web:2c11593b-0cdf-42ad-9906-1320e44772ea": "2026-12-03T20:40:27.000Z",
   "web:2c8c4ee8-0fd4-4a9f-ab59-ace34d375557": "2026-11-12T10:02:44.000Z",
+  "web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c": "2026-12-11T15:40:26.000Z",
   "web:2de17341-2c23-447c-ab90-f15b4a861b18": "2026-12-02T09:19:27.000Z",
   "web:2e1f463d-cd94-4055-a6a9-a12845b09bf8": "2026-11-25T09:03:59.000Z",
   "web:2ecb73c4-da12-40da-975d-8e154064d700": "2026-11-26T09:06:23.000Z",
@@ -21459,12 +21508,11 @@
   "web:49e62895-3650-40a4-96b0-255e389c9fe6": "2026-11-19T09:05:46.000Z",
   "web:4a6a2e71-2524-4cfd-ac63-a9b182ad36b7": "2026-12-03T09:14:26.000Z",
   "web:4b0f4902-985a-4fed-8824-779dfe151dbb": "2026-11-13T10:02:41.000Z",
-  "web:4b476f07-db25-4822-9855-43803cb938df": "2026-11-11T15:40:16.000Z",
   "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12": "2026-12-08T09:20:17.000Z",
   "web:4b6a8151-8243-4b6e-836e-ef486fc55406": "2026-12-07T09:03:19.000Z",
   "web:4b894c99-4b3e-4cec-9703-086eaee6d5d4": "2026-11-17T00:40:17.000Z",
   "web:4bec2eeb-a652-4343-a2bb-2b08277fdbe3": "2026-11-12T00:20:13.000Z",
-  "web:4c583b40-1cf8-4839-a9b2-41d60284389f": "2026-12-11T09:06:32.000Z",
+  "web:4c583b40-1cf8-4839-a9b2-41d60284389f": "2026-12-11T15:40:26.000Z",
   "web:4c928ce6-99d8-4045-8cd8-51c24e84d0fe": "2026-12-01T09:09:13.000Z",
   "web:4d3b3336-0196-4573-bc56-16f0ccee22a4": "2026-12-04T15:00:20.000Z",
   "web:4d5d9406-be42-46a8-b22f-c157c62f6e29": "2026-11-14T12:20:12.000Z",
