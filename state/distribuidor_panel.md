@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 15:20 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 15:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -13,7 +13,7 @@ Actualizado: 11/12/2026 15:20 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 19 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 18 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,7 +27,8 @@ Actualizado: 11/12/2026 15:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
+- TikTok · Recortes de entrevistas · Adrián Salvatori: El mito de levantar pesas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Betiana Jaureguy: El impacto del Plan FINES en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Vanesa Vitale: la contención en clubes de Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -35,11 +36,6 @@ Actualizado: 11/12/2026 15:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T10:40 programado web:5eca9e99-8906-43d2-b754-18f3b9ab60e9|x 
-- 2026-12-11T11:00 programado web:78d967db-93b1-436b-8e8e-157a6458870f|x 
-- 2026-12-11T11:00 programado web:d49317bd-83ce-4615-ad07-f4481ff0335f|x 
-- 2026-12-11T11:20 programado web:44017885-e5f4-4282-bf4c-1b53b4401717|x 
-- 2026-12-11T11:40 enviado web:3812d180-9a3a-414e-98ab-56c81459279b|x 
 - 2026-12-11T11:40 enviado web:4c583b40-1cf8-4839-a9b2-41d60284389f|x 
 - 2026-12-11T11:40 enviado web:565bc5df-2d81-4f88-8763-020f7d07c59b|x 
 - 2026-12-11T13:00 enviado web:44017885-e5f4-4282-bf4c-1b53b4401717|x 
@@ -60,3 +56,8 @@ Actualizado: 11/12/2026 15:20 (hora AR) · ACTIVO
 - 2026-12-11T18:00 recibido web:6d283061-6416-49a8-a193-4a05990f948d|x 
 - 2026-12-11T18:00 depurado web:6d283061-6416-49a8-a193-4a05990f948d|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-11T18:00 programado entrevistas:job00409|x 
+- 2026-12-11T18:40 entrevista_aprobada entrevistas:job00410 
+- 2026-12-11T18:40 recibido entrevistas:job00410|x 
+- 2026-12-11T18:40 recibido entrevistas:job00410|tiktok 
+- 2026-12-11T18:40 enviado entrevistas:job00409|x 
+- 2026-12-11T18:40 programado entrevistas:job00410|x 
