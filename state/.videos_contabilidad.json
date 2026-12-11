@@ -51465,7 +51465,7 @@
     "tarjetas_fotos": [],
     "draft_id": "0cee2204-a41c-4843-8f0c-cdd5b07dc09a",
     "reel_url": "",
-    "estado": "borrador_foto_corr",
+    "estado": "publicado_foto_corr",
     "origen": "corresponsal-whatsapp",
     "corresponsal_nombre": "Claudia",
     "corresponsal_celular": "5492346583515",
@@ -51493,6 +51493,19 @@
       }
     ],
     "carrusel_prev": "https://static.wixstatic.com/media/82cea5_9cca0cafc6b04fc1894601a8b3d11fde~mv2.jpg",
-    "publicacion_directa": true
+    "publicacion_directa": true,
+    "fecha_publicado": "2026-12-11T16:55:29",
+    "estado_canales": {
+      "instagram": "ok",
+      "facebook": "ok",
+      "youtube": "omitido",
+      "wix": "ok"
+    },
+    "post_url": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-podrian-embargar-a-la-liga-chivilcoyana-de-futbol",
+    "ig_media_id": "17888128758529103",
+    "fb_video_id": "",
+    "ig_historia_id": "",
+    "fb_historia_id": "",
+    "fb_post_id": "1456376377985890_2123650831909875"
   }
 ]
