@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 06:40 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 07:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 11/12/2026 06:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 1 | 5 | 8 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 6 | 5 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,23 +27,17 @@ Actualizado: 11/12/2026 06:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (8 esperando)
+## Cola propia (5 esperando)
 - X · Notas web · Independiente Campeón en Infantiles varones en el Súper 4 de Olavarría — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Judo inclusivo: preparan un encuentro abierto para este sábado en el  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Racing se consagró bicampeón en Juveniles y Gino Gramaglia celebró un — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Con presentes opuestos, Racing de Chivilcoy visita este sábado a Independiente d — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · FÚTBOL LOCAL: TORNEO CLAUSURA DE PRIMERA DIVISIÓNQuedaron programados los cuarto — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Podrían embargar a la Liga Chivilcoyana de Fútbol por una millonaria deuda — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Convenio para la construcción, instalación y funcionamiento de un Ser — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: “Desde el Poder Judicial llega un oficio y generalmente es por adicci — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T02:20 recibido policiales:https://www.abcsaladillo.com.ar/la-region/25-de-m 
-- 2026-12-11T02:20 programado policiales:https://noticiasmercedes.com/mercedes-denuncia-qu 
-- 2026-12-11T02:40 enviado policiales:https://noticiasmercedes.com/mercedes-denuncia-qu 
 - 2026-12-11T09:00 vencido policiales:https://www.abcsaladillo.com.ar/la-region/25-de-m espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-11T09:06 recibido web:44017885-e5f4-4282-bf4c-1b53b4401717|x 
 - 2026-12-11T09:06 recibido web:d49317bd-83ce-4615-ad07-f4481ff0335f|x 
@@ -66,3 +60,6 @@ Actualizado: 11/12/2026 06:40 (hora AR) · ACTIVO
 - 2026-12-11T09:20 programado web:565bc5df-2d81-4f88-8763-020f7d07c59b|x 
 - 2026-12-11T09:40 enviado web:97ea8126-ad19-46e9-97b9-f08954e6e086|x 
 - 2026-12-11T09:40 programado web:3812d180-9a3a-414e-98ab-56c81459279b|x 
+- 2026-12-11T10:00 depurado web:03076410-c9d0-4185-a637-d3d96b7f908e|x no está en el carrusel del diario de hoy
+- 2026-12-11T10:00 depurado web:f4974b1b-63d3-4590-a919-d0eb02921e94|x no está en el carrusel del diario de hoy
+- 2026-12-11T10:00 programado web:4c583b40-1cf8-4839-a9b2-41d60284389f|x 
