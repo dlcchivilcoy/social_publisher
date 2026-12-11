@@ -12684,14 +12684,14 @@
    "viral": false
   },
   "web:44017885-e5f4-4282-bf4c-1b53b4401717|x": {
-   "actualizado": "2026-12-11T09:06:32.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-11T11:20:13.000Z",
+   "buffer_id": "6b1bdc6e94a7ff696d730d25",
    "clave": "web:44017885-e5f4-4282-bf4c-1b53b4401717|x",
    "creado": "2026-12-11T09:06:32.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-11T12:41:12.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-11T09:02:17.581Z",
    "id": "web:44017885-e5f4-4282-bf4c-1b53b4401717",
    "ig_hora": "2026-12-11T12:41:20.000Z",
@@ -16772,12 +16772,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9|x",
-   "cuando": "2026-12-04T15:20:27.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
   {
    "clave": "entrevistas:job00383",
    "cuando": "2026-12-04T17:00:21.000Z",
@@ -20950,6 +20944,13 @@
    "clave": "web:d49317bd-83ce-4615-ad07-f4481ff0335f|x",
    "cuando": "2026-12-11T11:00:26.000Z",
    "dueAt": "2026-12-11T12:26:18.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b1bdc6e94a7ff696d730d25",
+   "clave": "web:44017885-e5f4-4282-bf4c-1b53b4401717|x",
+   "cuando": "2026-12-11T11:20:14.000Z",
+   "dueAt": "2026-12-11T12:41:12.000Z",
    "evento": "programado"
   }
  ],

@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 08:00 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 08:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 11/12/2026 08:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 4 | 7 | 1 | 0 | 0 | 2 |
+| Notas web | X | 15 | 4 | 8 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,14 +27,12 @@ Actualizado: 11/12/2026 08:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- X · Notas web · Independiente Campeón en Infantiles varones en el Súper 4 de Olavarría — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T09:06 recibido web:3812d180-9a3a-414e-98ab-56c81459279b|x 
 - 2026-12-11T09:06 recibido web:565bc5df-2d81-4f88-8763-020f7d07c59b|x 
 - 2026-12-11T09:07 recibido web:0970e23e-fff5-4897-9c21-0c4016895083|x 
 - 2026-12-11T09:07 recibido web:0fcd7fc9-6854-4958-a99f-3e5c5f79535c|x 
@@ -59,3 +57,4 @@ Actualizado: 11/12/2026 08:00 (hora AR) · ACTIVO
 - 2026-12-11T10:40 programado web:5eca9e99-8906-43d2-b754-18f3b9ab60e9|x 
 - 2026-12-11T11:00 programado web:78d967db-93b1-436b-8e8e-157a6458870f|x 
 - 2026-12-11T11:00 programado web:d49317bd-83ce-4615-ad07-f4481ff0335f|x 
+- 2026-12-11T11:20 programado web:44017885-e5f4-4282-bf4c-1b53b4401717|x 
