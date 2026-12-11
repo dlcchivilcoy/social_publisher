@@ -1356,6 +1356,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00408.mp4",
    "youtube_url": "https://youtu.be/kj75u663WrE"
   },
+  "entrevistas:job00409": {
+   "descripcion": "Betiana Jaureguy, referente del Plan FINES en Chivilcoy, reflexiona sobre el valor de terminar el secundario de adulto y destaca que graduarse representa un verdadero logro colectivo para toda la familia.",
+   "duracion_seg": null,
+   "entrevistado": "Betiana Jaureguy",
+   "generado": "2026-12-11T18:00:19.000Z",
+   "id": "entrevistas:job00409",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Betiana Jaureguy: El impacto del Plan FINES en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 25871580,
+   "video_mb": 24.7,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00409.mp4",
+   "youtube_url": "https://youtu.be/uMXseK2oirc"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": {
    "categoria": "otro_policial",
    "descripcion": "Un camión que transportaba frutas volcó sobre la Autopista 7 a la altura de Luján. El tránsito en la zona se vio afectado por el accidente.",
@@ -3943,6 +3964,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-hallaron-sin-vida-a-un-hombre-en-una",
    "volanta": "Chivilcoy · Policiales"
+  },
+  "web:6d283061-6416-49a8-a193-4a05990f948d": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Una motociclista fue trasladada al Hospital tras un choque en Moreno y Pringles Una mujer fue trasladada al Hospital Municipal tras una colisión entre una motocicleta y una camioneta registrada este viernes 11 de diciembre, minutos antes de las 7, en la esquina de Moreno y Pringles, en Chivilcoy. Los vehículos involucrados fueron una Volkswagen Saveiro, dominio GNY 102, conducida por Jonatan Emanuel Manzzini, y una motocicleta Siam al mando de Erica Bianchi. Tras el impacto,...",
+   "generado": "2026-12-11T17:41:34.285Z",
+   "id": "web:6d283061-6416-49a8-a193-4a05990f948d",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_2e0c448c6f1a4e50aa5f72bd26a4ed23~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-motociclista-fue-trasladada-al",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Una motociclista fue trasladada al Hospital tras un choque en Moreno y Pringles",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-una-motociclista-fue-trasladada-al",
+   "volanta": "Chivilcoy · Accidente"
   },
   "web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376": {
    "categoria": "",
@@ -7242,43 +7282,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00367.mp4",
    "viral": false
   },
-  "entrevistas:job00367|x": {
-   "actualizado": "2026-12-01T17:40:18.000Z",
-   "buffer_id": "6b0f01d1b59e03885bff9d3b",
-   "clave": "entrevistas:job00367|x",
-   "creado": "2026-12-01T17:20:16.000Z",
-   "dueAt": "2026-12-01T17:22:25.000Z",
-   "enviado": "2026-12-01T17:22:47.895Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-01T17:20:16.000Z",
-   "id": "entrevistas:job00367",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2127815688144236764",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 2.78,
-    "impressions": 36,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "",
-   "noticia": "titulo:biaus-chivilcoy-financiar-puede-ramon-sanguineti-universidad",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Ramón Biaus Sanguineti: ¿Chivilcoy puede financiar una universidad?\n\nEl economista Ramón Biaus Sanguineti analizó las cuentas públicas en Chivilcoy y advirtió que la ciudad no puede costear carreras universitarias sin radicar empresas grandes.\n\nhttps://youtu.be/nDmLIIa2hmE",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Ramón Biaus Sanguineti: ¿Chivilcoy puede financiar una universidad?",
-   "urgente": false,
-   "vence": "2026-12-01T19:20:16.000Z",
-   "video_bytes": 35858520,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00367.mp4",
-   "viral": false
-  },
   "entrevistas:job00368|tiktok": {
    "actualizado": "2026-12-01T22:40:17.000Z",
    "buffer_id": "6b0f3578c6467e3909b9c73d",
@@ -10275,6 +10278,62 @@
    "vence": "2026-12-11T19:20:25.000Z",
    "video_bytes": 25445480,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00408.mp4",
+   "viral": false
+  },
+  "entrevistas:job00409|tiktok": {
+   "actualizado": "2026-12-11T18:00:19.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00409|tiktok",
+   "creado": "2026-12-11T18:00:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-11T18:00:19.000Z",
+   "id": "entrevistas:job00409",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Betiana Jaureguy: El impacto del Plan FINES en Chivilcoy\n\nBetiana Jaureguy, referente del Plan FINES en Chivilcoy, reflexiona sobre el valor de terminar el secundario de adulto y destaca que graduarse representa un verdadero logro colectivo para toda la familia.\n\nhttps://youtu.be/uMXseK2oirc\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Betiana Jaureguy: El impacto del Plan FINES en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-13T18:00:19.000Z",
+   "video_bytes": 25871580,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00409.mp4",
+   "viral": false
+  },
+  "entrevistas:job00409|x": {
+   "actualizado": "2026-12-11T18:00:30.000Z",
+   "buffer_id": "6b1c3a402db604a508941bf4",
+   "clave": "entrevistas:job00409|x",
+   "creado": "2026-12-11T18:00:19.000Z",
+   "dueAt": "2026-12-11T18:02:17.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-11T18:00:19.000Z",
+   "id": "entrevistas:job00409",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:betiana-chivilcoy-fines-impacto-jaureguy-plan",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Betiana Jaureguy: El impacto del Plan FINES en Chivilcoy\n\nhttps://youtu.be/uMXseK2oirc",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Betiana Jaureguy: El impacto del Plan FINES en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-11T20:00:19.000Z",
+   "video_bytes": 25871580,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00409.mp4",
    "viral": false
   },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html|x": {
@@ -14099,6 +14158,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:6d283061-6416-49a8-a193-4a05990f948d|x": {
+   "actualizado": "2026-12-11T18:00:30.000Z",
+   "buffer_id": "",
+   "clave": "web:6d283061-6416-49a8-a193-4a05990f948d|x",
+   "creado": "2026-12-11T18:00:19.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-11T17:41:34.285Z",
+   "id": "web:6d283061-6416-49a8-a193-4a05990f948d",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-motociclista-fue-trasladada-al",
+   "noticia": "nota:chivilcoy-accidente-chivilcoy-una-motociclista-fue-trasladada-al",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Una motociclista fue trasladada al Hospital tras un choque en Moreno y Pringles\n\nUna mujer fue derivada al Hospital Municipal tras la colisión entre una moto y una camioneta Saveiro. Ocurrió este viernes a la mañana.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-motociclista-fue-trasladada-al",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Una motociclista fue trasladada al Hospital tras un choque en Moreno y Pringles",
+   "urgente": false,
+   "vence": "2026-12-11T21:41:34.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376|x": {
    "actualizado": "2026-12-04T10:00:21.000Z",
    "buffer_id": "",
@@ -16898,48 +16984,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00386|x",
-   "cuando": "2026-12-04T19:20:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00386|tiktok",
-   "cuando": "2026-12-04T19:20:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00385|x",
-   "cuando": "2026-12-04T19:20:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128922942058688578"
-  },
-  {
-   "buffer_id": "6b131278d295acd338313278",
-   "clave": "entrevistas:job00386|x",
-   "cuando": "2026-12-04T19:20:24.000Z",
-   "dueAt": "2026-12-04T19:22:49.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00387",
-   "cuando": "2026-12-04T20:20:24.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00387|x",
-   "cuando": "2026-12-04T20:20:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "clave": "entrevistas:job00387|tiktok",
    "cuando": "2026-12-04T20:20:24.000Z",
@@ -21073,6 +21117,48 @@
    "cuando": "2026-12-11T17:40:15.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2131439527273115825"
+  },
+  {
+   "clave": "entrevistas:job00409",
+   "cuando": "2026-12-11T18:00:19.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00409|x",
+   "cuando": "2026-12-11T18:00:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00409|tiktok",
+   "cuando": "2026-12-11T18:00:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "web:6d283061-6416-49a8-a193-4a05990f948d|x",
+   "cuando": "2026-12-11T18:00:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:6d283061-6416-49a8-a193-4a05990f948d|x",
+   "cuando": "2026-12-11T18:00:30.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "buffer_id": "6b1c3a402db604a508941bf4",
+   "clave": "entrevistas:job00409|x",
+   "cuando": "2026-12-11T18:00:32.000Z",
+   "dueAt": "2026-12-11T18:02:17.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21290,6 +21376,7 @@
   "entrevistas:job00405": "2026-12-10T19:00:21.000Z",
   "entrevistas:job00406": "2026-12-10T19:40:23.000Z",
   "entrevistas:job00408": "2026-12-11T17:20:25.000Z",
+  "entrevistas:job00409": "2026-12-11T18:00:19.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
@@ -21669,6 +21756,7 @@
   "web:6c255ce3-f88b-47c8-9a1e-06e44460903d": "2026-12-03T09:14:26.000Z",
   "web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9": "2026-12-04T15:20:19.000Z",
   "web:6d05ce9c-c561-4117-8261-a57d0b738f32": "2026-11-26T21:40:15.000Z",
+  "web:6d283061-6416-49a8-a193-4a05990f948d": "2026-12-11T18:00:19.000Z",
   "web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376": "2026-12-04T09:07:13.000Z",
   "web:6f1c27db-98fb-45a0-b31a-9079360edfc6": "2026-11-21T23:00:20.000Z",
   "web:706eae81-2a51-4d9e-98d8-0d5709170bd0": "2026-11-27T11:40:19.000Z",
