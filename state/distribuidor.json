@@ -1419,6 +1419,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00412.mp4",
    "youtube_url": "https://youtu.be/DFw0hYxTvSw"
   },
+  "entrevistas:job00413": {
+   "descripcion": "Macarena Rienzo, directora de Pies Descalzos Danzas Árabes en Chivilcoy, reflexionó sobre los fallos difíciles en torneos y celebró haber llevado a su delegación a competir a Chile.",
+   "duracion_seg": null,
+   "entrevistado": "Macarena Rienzo",
+   "generado": "2026-12-11T20:20:13.000Z",
+   "id": "entrevistas:job00413",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Macarena Rienzo: injusticias y logros al competir afuera",
+   "urgente": false,
+   "video_bytes": 35187385,
+   "video_mb": 33.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00413.mp4",
+   "youtube_url": "https://youtu.be/hb0YgeNMZds"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": {
    "categoria": "otro_policial",
    "descripcion": "Un camión que transportaba frutas volcó sobre la Autopista 7 a la altura de Luján. El tránsito en la zona se vio afectado por el accidente.",
@@ -7421,43 +7442,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00369.mp4",
    "viral": false
   },
-  "entrevistas:job00369|x": {
-   "actualizado": "2026-12-01T20:00:30.000Z",
-   "buffer_id": "6b0f14a2beceb189cf8505fb",
-   "clave": "entrevistas:job00369|x",
-   "creado": "2026-12-01T18:40:18.000Z",
-   "dueAt": "2026-12-01T18:42:45.000Z",
-   "enviado": "2026-12-01T18:43:01.164Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-01T18:40:18.000Z",
-   "id": "entrevistas:job00369",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2127835876591808972",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0.77,
-    "impressions": 130,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "",
-   "noticia": "titulo:chivilcoy-chueco-figueroa-folklore-viejos",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Chueco Figueroa en Chivilcoy: El folklore no es para viejos\n\nHernán 'Chueco' Figueroa, organizador del evento Folklore Sunset en Chivilcoy, destacó cómo la juventud transformó el baile en peñas y festivales.\n\nhttps://youtu.be/kmntlR6-x2Q",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Chueco Figueroa en Chivilcoy: El folklore no es para viejos",
-   "urgente": false,
-   "vence": "2026-12-01T20:40:18.000Z",
-   "video_bytes": 38918512,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00369.mp4",
-   "viral": false
-  },
   "entrevistas:job00370|tiktok": {
    "actualizado": "2026-12-01T22:40:17.000Z",
    "buffer_id": "6b0f35700b3f9a512eff49d3",
@@ -7493,43 +7477,6 @@
    "titulo": "Norberto Améndola: apoyo a elencos en Teatro La Cueva",
    "urgente": false,
    "vence": "2026-12-03T19:20:15.000Z",
-   "video_bytes": 30700024,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00370.mp4",
-   "viral": false
-  },
-  "entrevistas:job00370|x": {
-   "actualizado": "2026-12-01T20:00:30.000Z",
-   "buffer_id": "6b0f1dfd9167db00b23afc8b",
-   "clave": "entrevistas:job00370|x",
-   "creado": "2026-12-01T19:20:15.000Z",
-   "dueAt": "2026-12-01T19:22:17.000Z",
-   "enviado": "2026-12-01T19:22:44.995Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-01T19:20:15.000Z",
-   "id": "entrevistas:job00370",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2127845875217006726",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0.81,
-    "impressions": 124,
-    "reactions": 1,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:amendola-apoyo-cueva-elencos-norberto-teatro",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Norberto Améndola: apoyo a elencos en Teatro La Cueva\n\nNorberto Améndola explicó que el esquema a porcentaje permite estrenar obras a producciones independientes sin costos fijos inalcanzables.\n\nhttps://youtu.be/zNlD8M8n0Rc",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Norberto Améndola: apoyo a elencos en Teatro La Cueva",
-   "urgente": false,
-   "vence": "2026-12-01T21:20:15.000Z",
    "video_bytes": 30700024,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00370.mp4",
    "viral": false
@@ -10473,6 +10420,62 @@
    "vence": "2026-12-11T21:40:13.000Z",
    "video_bytes": 10607869,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00412.mp4",
+   "viral": false
+  },
+  "entrevistas:job00413|tiktok": {
+   "actualizado": "2026-12-11T20:20:13.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00413|tiktok",
+   "creado": "2026-12-11T20:20:13.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-11T20:20:13.000Z",
+   "id": "entrevistas:job00413",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Macarena Rienzo: injusticias y logros al competir afuera\n\nMacarena Rienzo, directora de Pies Descalzos Danzas Árabes en Chivilcoy, reflexionó sobre los fallos difíciles en torneos y celebró haber llevado a su delegación a competir a Chile.\n\nhttps://youtu.be/hb0YgeNMZds\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Macarena Rienzo: injusticias y logros al competir afuera",
+   "urgente": false,
+   "vence": "2026-12-13T20:20:13.000Z",
+   "video_bytes": 35187385,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00413.mp4",
+   "viral": false
+  },
+  "entrevistas:job00413|x": {
+   "actualizado": "2026-12-11T20:20:14.000Z",
+   "buffer_id": "6b1c5affb64bd9c0f1e4e7c9",
+   "clave": "entrevistas:job00413|x",
+   "creado": "2026-12-11T20:20:13.000Z",
+   "dueAt": "2026-12-11T20:22:28.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-11T20:20:13.000Z",
+   "id": "entrevistas:job00413",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:afuera-competir-injusticias-logros-macarena-rienzo",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Macarena Rienzo: injusticias y logros al competir afuera\n\nMacarena Rienzo, directora de Pies Descalzos Danzas Árabes en Chivilcoy, reflexionó sobre los fallos difíciles en torneos y celebró haber llevado a su delegación a competir a Chile.\n\nhttps://youtu.be/hb0YgeNMZds",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Macarena Rienzo: injusticias y logros al competir afuera",
+   "urgente": false,
+   "vence": "2026-12-11T22:20:13.000Z",
+   "video_bytes": 35187385,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00413.mp4",
    "viral": false
   },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html|x": {
@@ -17149,32 +17152,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00387|x",
-   "cuando": "2026-12-04T21:40:16.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2128948045391839437"
-  },
-  {
-   "clave": "web:92f4ad99-193f-454c-a3a7-3bea882f4111|x",
-   "cuando": "2026-12-04T22:00:28.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:92f4ad99-193f-454c-a3a7-3bea882f4111|x",
-   "cuando": "2026-12-04T22:00:28.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "entrevistas:job00383|tiktok",
-   "cuando": "2026-12-04T23:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7715578247701892353"
-  },
-  {
    "clave": "entrevistas:job00384|tiktok",
    "cuando": "2026-12-04T23:00:22.000Z",
    "evento": "enviado",
@@ -21323,6 +21300,34 @@
    "cuando": "2026-12-11T20:00:21.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2131474688622670265"
+  },
+  {
+   "clave": "entrevistas:job00413",
+   "cuando": "2026-12-11T20:20:13.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00413|x",
+   "cuando": "2026-12-11T20:20:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00413|tiktok",
+   "cuando": "2026-12-11T20:20:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b1c5affb64bd9c0f1e4e7c9",
+   "clave": "entrevistas:job00413|x",
+   "cuando": "2026-12-11T20:20:15.000Z",
+   "dueAt": "2026-12-11T20:22:28.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21539,6 +21544,7 @@
   "entrevistas:job00409": "2026-12-11T18:00:19.000Z",
   "entrevistas:job00410": "2026-12-11T18:40:15.000Z",
   "entrevistas:job00412": "2026-12-11T19:40:13.000Z",
+  "entrevistas:job00413": "2026-12-11T20:20:13.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",

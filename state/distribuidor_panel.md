@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 17:00 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 17:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 4 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 4 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -17,7 +17,7 @@ Actualizado: 11/12/2026 17:00 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 37 con métricas · mediana vistas/impresiones 35 · likes 0
+- X · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 34 · likes 0
 - X · Reels del bot: 18 con métricas · mediana vistas/impresiones 39 · likes 0
 - X · Reels policiales: 10 con métricas · mediana vistas/impresiones 50.5 · likes 0
 - X · Notas web: 92 con métricas · mediana vistas/impresiones 25 · likes 0
@@ -27,7 +27,8 @@ Actualizado: 11/12/2026 17:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (5 esperando)
+- TikTok · Recortes de entrevistas · Macarena Rienzo: injusticias y logros al competir afuera — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Florencia Salinardi: vacío legal en difusión de imágenes íntimas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Adrián Salvatori: El mito de levantar pesas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Betiana Jaureguy: El impacto del Plan FINES en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -37,10 +38,6 @@ Actualizado: 11/12/2026 17:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T15:40 recibido web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c|x 
-- 2026-12-11T15:40 depurado web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-11T17:20 entrevista_aprobada entrevistas:job00408 
-- 2026-12-11T17:20 recibido entrevistas:job00408|x 
 - 2026-12-11T17:20 recibido entrevistas:job00408|tiktok 
 - 2026-12-11T17:20 programado entrevistas:job00408|x 
 - 2026-12-11T17:40 enviado entrevistas:job00408|x 
@@ -62,3 +59,7 @@ Actualizado: 11/12/2026 17:00 (hora AR) · ACTIVO
 - 2026-12-11T20:00 recibido web:0cee2204-a41c-4843-8f0c-cdd5b07dc09a|x la misma noticia ya sale en X (Notas web, enviado)
 - 2026-12-11T20:00 enviado entrevistas:job00410|x 
 - 2026-12-11T20:00 enviado entrevistas:job00412|x 
+- 2026-12-11T20:20 entrevista_aprobada entrevistas:job00413 
+- 2026-12-11T20:20 recibido entrevistas:job00413|x 
+- 2026-12-11T20:20 recibido entrevistas:job00413|tiktok 
+- 2026-12-11T20:20 programado entrevistas:job00413|x 
