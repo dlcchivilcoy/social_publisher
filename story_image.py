@@ -1387,6 +1387,7 @@ def _tope_lamina(canvas, volanta: str, titulo: str, texto: str, ancho: int) -> i
 
 
 CARRUSEL_MARGEN = 60
+CARRUSEL_LOGO_ANCHO = 280       # logo «La Campaña / RADIO DEL CENTRO» arriba a la izquierda (era 350)
 NARANJA_MARCA = (247, 127, 0)   # el naranja de la web (--naranja)
 
 TEMAS_CARRUSEL = {
@@ -1740,10 +1741,13 @@ def _cabecera_carrusel(canvas, iso_blanco: bool = False) -> int:
     if not iso_blanco:
         _grad_overlay(canvas, 0, 280, (0, 0, 0), 170, 0, gamma=1.2)
     m, y = CARRUSEL_MARGEN, 46
-    lock = _lockup_marca(350)
-    _con_sombra(canvas, lock, m, y)
+    # 11/12/2026, pedido del usuario: el logo de arriba a la izquierda un poco más chico (350 → 280).
+    # El isologo de la derecha y el espacio de la cabecera quedan como antes (medidos con el de 350),
+    # y el logo se centra a la altura del isologo.
+    alto = _lockup_marca(350).height
+    lock = _lockup_marca(CARRUSEL_LOGO_ANCHO)
+    _con_sombra(canvas, lock, m, y + (alto - lock.height) // 2)
     iso = _iso(not iso_blanco)
-    alto = lock.height
     if iso:
         ih = round(alto * 1.2)
         iw = max(1, round(iso.width * ih / iso.height))
