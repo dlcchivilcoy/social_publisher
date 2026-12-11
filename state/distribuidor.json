@@ -4022,6 +4022,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/tenis-internacional-chivilcoy-cataldi-sudamerica-me-esta-quedando",
    "volanta": "Tenis Internacional"
   },
+  "web:75b023f6-c43a-4d27-a6f5-07531931f0fa": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Dos hombres fueron hospitalizados tras chocar una moto y una bicicleta Dos hombres fueron trasladados al Hospital Municipal tras un choque entre una motocicleta y una bicicleta ocurrido en la intersección de la avenida Güemes y la calle Belgrano, en Chivilcoy. Según la información policial, uno de los vehículos involucrados fue una motocicleta Honda XR de 150 centímetros cúbicos, dominio 178 LMZ. Las identidades del motociclista y del ciclista no fueron difundidas. Una ambulancia...",
+   "generado": "2026-12-11T22:58:24.241Z",
+   "id": "web:75b023f6-c43a-4d27-a6f5-07531931f0fa",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_2064da279c8444a987c7b8dffb169170~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-dos-hombres-fueron-hospitalizados-tras",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Dos hombres fueron hospitalizados tras chocar una moto y una bicicleta",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-dos-hombres-fueron-hospitalizados-tras",
+   "volanta": "Chivilcoy · Accidente"
+  },
   "web:76d78df8-82db-4fc0-a620-c4cf336c4400": {
    "categoria": "",
    "descripcion": "Chivilcoy: Procesión y misa por la Inmaculada Concepción en la Parroquia del Carmen CHIVILCOY.– En minutos se va a realizar una procesión y luego misa en el Día de la Inmaculada Concepción de la Virgen María en la Parroquia del Carmen, a cargo del padre Federico Lagoa.",
@@ -14204,6 +14223,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:75b023f6-c43a-4d27-a6f5-07531931f0fa|x": {
+   "actualizado": "2026-12-11T23:00:20.000Z",
+   "buffer_id": "",
+   "clave": "web:75b023f6-c43a-4d27-a6f5-07531931f0fa|x",
+   "creado": "2026-12-11T23:00:18.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-11T22:58:24.241Z",
+   "id": "web:75b023f6-c43a-4d27-a6f5-07531931f0fa",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-dos-hombres-fueron-hospitalizados-tras",
+   "noticia": "nota:chivilcoy-accidente-chivilcoy-dos-hombres-fueron-hospitalizados-tras",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Dos hombres fueron hospitalizados tras chocar una moto y una bicicleta\n\nEl choque ocurrió en la avenida Güemes y la calle Belgrano. Una motocicleta Honda XR de 150 centímetros cúbicos estuvo involucrada, según la información policial.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-dos-hombres-fueron-hospitalizados-tras",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Dos hombres fueron hospitalizados tras chocar una moto y una bicicleta",
+   "urgente": false,
+   "vence": "2026-12-12T02:58:24.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:76d78df8-82db-4fc0-a620-c4cf336c4400|x": {
    "actualizado": "2026-12-08T14:20:16.000Z",
    "buffer_id": "6b180daa022e03f3ab79cf69",
@@ -16972,20 +17018,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:57c0508c-3594-45c6-b844-ff3ce1998562|x",
-   "cuando": "2026-12-05T11:00:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:57c0508c-3594-45c6-b844-ff3ce1998562|x",
-   "cuando": "2026-12-05T11:00:20.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
   {
    "clave": "web:57565f30-4eb3-43a5-b3d0-939c5025f470|x",
    "cuando": "2026-12-05T17:00:27.000Z",
@@ -21147,6 +21179,20 @@
    "cuando": "2026-12-11T22:40:19.000Z",
    "dueAt": "2026-12-11T22:42:47.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:75b023f6-c43a-4d27-a6f5-07531931f0fa|x",
+   "cuando": "2026-12-11T23:00:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:75b023f6-c43a-4d27-a6f5-07531931f0fa|x",
+   "cuando": "2026-12-11T23:00:20.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -21755,6 +21801,7 @@
   "web:72962c62-5965-4c6f-846b-7ccd90b6b31b": "2026-11-18T10:02:51.000Z",
   "web:7363be41-1ea0-41ce-bd34-f99c8ec33ac2": "2026-11-13T10:02:41.000Z",
   "web:747d5ae9-2756-46ee-8d93-309ec883e498": "2026-11-18T10:02:51.000Z",
+  "web:75b023f6-c43a-4d27-a6f5-07531931f0fa": "2026-12-11T23:00:18.000Z",
   "web:761944f8-e1c1-436a-9ef1-bf5df2286672": "2026-11-15T01:20:17.000Z",
   "web:764b2539-78a7-4f05-92a1-20413bf6f24b": "2026-11-15T18:00:17.000Z",
   "web:76d78df8-82db-4fc0-a620-c4cf336c4400": "2026-12-08T14:00:34.000Z",
