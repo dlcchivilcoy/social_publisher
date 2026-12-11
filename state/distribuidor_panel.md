@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 17:20 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 17:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 4 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 4 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 6 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 11/12/2026 17:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (6 esperando)
+- TikTok · Recortes de entrevistas · Federico Blanco: cirugías cardíacas con alta en 24 horas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Macarena Rienzo: injusticias y logros al competir afuera — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Florencia Salinardi: vacío legal en difusión de imágenes íntimas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Adrián Salvatori: El mito de levantar pesas — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -38,10 +39,6 @@ Actualizado: 11/12/2026 17:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T17:20 recibido entrevistas:job00408|tiktok 
-- 2026-12-11T17:20 programado entrevistas:job00408|x 
-- 2026-12-11T17:40 enviado entrevistas:job00408|x 
-- 2026-12-11T18:00 entrevista_aprobada entrevistas:job00409 
 - 2026-12-11T18:00 recibido entrevistas:job00409|x 
 - 2026-12-11T18:00 recibido entrevistas:job00409|tiktok 
 - 2026-12-11T18:00 recibido web:6d283061-6416-49a8-a193-4a05990f948d|x 
@@ -63,3 +60,7 @@ Actualizado: 11/12/2026 17:20 (hora AR) · ACTIVO
 - 2026-12-11T20:20 recibido entrevistas:job00413|x 
 - 2026-12-11T20:20 recibido entrevistas:job00413|tiktok 
 - 2026-12-11T20:20 programado entrevistas:job00413|x 
+- 2026-12-11T20:40 entrevista_aprobada entrevistas:job00411 
+- 2026-12-11T20:40 recibido entrevistas:job00411|x 
+- 2026-12-11T20:40 recibido entrevistas:job00411|tiktok 
+- 2026-12-11T20:40 programado entrevistas:job00411|x 

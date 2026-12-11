@@ -1398,6 +1398,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00410.mp4",
    "youtube_url": "https://youtu.be/KUvOt7Dx9h4"
   },
+  "entrevistas:job00411": {
+   "descripcion": "El cardiólogo Federico Blanco destacó que en Chivilcoy realizan intervenciones cardiovasculares de alta complejidad que permiten el alta médica en 24 a 36 horas. Además, explicó cómo este nivel de atención se suma al Hospital Municipal.",
+   "duracion_seg": null,
+   "entrevistado": "Federico Blanco",
+   "generado": "2026-12-11T20:40:26.000Z",
+   "id": "entrevistas:job00411",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Federico Blanco: cirugías cardíacas con alta en 24 horas",
+   "urgente": false,
+   "video_bytes": 16245747,
+   "video_mb": 15.5,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00411.mp4",
+   "youtube_url": "https://youtu.be/gZLIi_5eGWY"
+  },
   "entrevistas:job00412": {
    "descripcion": "La directora de Género de Chivilcoy, Florencia Salinardi, advirtió sobre el vacío legal en el Código Penal ante la difusión no consentida de imágenes íntimas. Remarcó que hoy no existe una pena judicial para quienes viralizan o reproducen este tipo de contenidos.",
    "duracion_seg": null,
@@ -10365,6 +10386,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00410.mp4",
    "viral": false
   },
+  "entrevistas:job00411|tiktok": {
+   "actualizado": "2026-12-11T20:40:26.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00411|tiktok",
+   "creado": "2026-12-11T20:40:26.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-11T20:40:26.000Z",
+   "id": "entrevistas:job00411",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Federico Blanco: cirugías cardíacas con alta en 24 horas\n\nEl cardiólogo Federico Blanco destacó que en Chivilcoy realizan intervenciones cardiovasculares de alta complejidad que permiten el alta médica en 24 a 36 horas. Además, explicó cómo este nivel de atención se suma al Hospital Municipal.\n\nhttps://youtu.be/gZLIi_5eGWY\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Federico Blanco: cirugías cardíacas con alta en 24 horas",
+   "urgente": false,
+   "vence": "2026-12-13T20:40:26.000Z",
+   "video_bytes": 16245747,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00411.mp4",
+   "viral": false
+  },
+  "entrevistas:job00411|x": {
+   "actualizado": "2026-12-11T20:40:35.000Z",
+   "buffer_id": "6b1c5fc4b64bd9c0f1e62ef0",
+   "clave": "entrevistas:job00411|x",
+   "creado": "2026-12-11T20:40:26.000Z",
+   "dueAt": "2026-12-11T20:42:54.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-11T20:40:26.000Z",
+   "id": "entrevistas:job00411",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:alta-blanco-cardiacas-cirugias-federico-horas",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Federico Blanco: cirugías cardíacas con alta en 24 horas\n\nEl cardiólogo Federico Blanco destacó que en Chivilcoy realizan intervenciones cardiovasculares de alta complejidad que permiten el alta médica en 24 a 36 horas.\n\nhttps://youtu.be/gZLIi_5eGWY",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Federico Blanco: cirugías cardíacas con alta en 24 horas",
+   "urgente": false,
+   "vence": "2026-12-11T22:40:26.000Z",
+   "video_bytes": 16245747,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00411.mp4",
+   "viral": false
+  },
   "entrevistas:job00412|tiktok": {
    "actualizado": "2026-12-11T19:40:13.000Z",
    "buffer_id": "",
@@ -17152,34 +17229,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00384|tiktok",
-   "cuando": "2026-12-04T23:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7715573033087323410"
-  },
-  {
-   "clave": "entrevistas:job00385|tiktok",
-   "cuando": "2026-12-04T23:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7715567691863526676"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx9mofcg5y81_01.mp4|x",
-   "cuando": "2026-12-05T00:00:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mx9mofcg5y81_01.mp4|tiktok",
-   "cuando": "2026-12-05T00:00:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
    "clave": "web:560c35a9-e513-4d0e-8c1d-2d0990bc98d1|x",
    "cuando": "2026-12-05T00:00:24.000Z",
    "estado": "descartado",
@@ -21328,6 +21377,34 @@
    "cuando": "2026-12-11T20:20:15.000Z",
    "dueAt": "2026-12-11T20:22:28.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00411",
+   "cuando": "2026-12-11T20:40:26.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00411|x",
+   "cuando": "2026-12-11T20:40:35.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00411|tiktok",
+   "cuando": "2026-12-11T20:40:35.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b1c5fc4b64bd9c0f1e62ef0",
+   "clave": "entrevistas:job00411|x",
+   "cuando": "2026-12-11T20:40:36.000Z",
+   "dueAt": "2026-12-11T20:42:54.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21543,6 +21620,7 @@
   "entrevistas:job00408": "2026-12-11T17:20:25.000Z",
   "entrevistas:job00409": "2026-12-11T18:00:19.000Z",
   "entrevistas:job00410": "2026-12-11T18:40:15.000Z",
+  "entrevistas:job00411": "2026-12-11T20:40:26.000Z",
   "entrevistas:job00412": "2026-12-11T19:40:13.000Z",
   "entrevistas:job00413": "2026-12-11T20:20:13.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
