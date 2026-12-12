@@ -2406,25 +2406,6 @@
    "volanta": "Siniestro vial en Ruta 5",
    "youtube_url": "https://youtube.com/shorts/mnU_5DjMwpY"
   },
-  "web:002bd711-2877-44db-bef8-805119ff70eb": {
-   "categoria": "",
-   "descripcion": "Guillermo Britos participó del tercer encuentro regional de intendentes El intendente Guillermo Britos participó del 3° Encuentro del Foro Regional de Intendentes para el Crecimiento y el Desarrollo (FRICDe), donde se reclamó la coparticipación total de los fondos del proyecto de Ley de Ludopatía. Se trata de un espacio de intercambio y trabajo conjunto entre municipios del interior bonaerense, que en esta oportunidad abordó la modernización y la innovación en la gestión local, además de...",
-   "generado": "2026-12-02T22:21:51.063Z",
-   "id": "web:002bd711-2877-44db-bef8-805119ff70eb",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_6c26a5899335479481a4ec6c0de8032a~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/general-alvear-politica-guillermo-britos-participo-del-tercer",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Guillermo Britos participó del tercer encuentro regional de intendentes",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/general-alvear-politica-guillermo-britos-participo-del-tercer",
-   "volanta": "General Alvear · Política"
-  },
   "web:03076410-c9d0-4185-a637-d3d96b7f908e": {
    "categoria": "",
    "descripcion": "Chivilcoy: “Desde el Poder Judicial llega un oficio y generalmente es por adicciones, pero estamos enmarcados dentro de salud mental y atendemos cualquier problemática”, sostuvo Pérez Aré El psicólogo y abogado Juan José Pérez Aré, integrante del equipo de APRE Chivilcoy, visitó los estudios de Radio del Centro para detallar el funcionamiento actual del dispositivo y reflexionar acerca de los desafíos que plantean la salud mental, los consumos problemáticos y los marcos regulatorios vigentes....",
@@ -10960,33 +10941,6 @@
    "vence": "2026-12-10T04:17:53.000Z",
    "video_bytes": 154928,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-10_0133_03_9-de-julio_choque-y-vuelco-de-una-combi-e.mp4",
-   "viral": false
-  },
-  "web:002bd711-2877-44db-bef8-805119ff70eb|x": {
-   "actualizado": "2026-12-02T22:40:17.000Z",
-   "buffer_id": "",
-   "clave": "web:002bd711-2877-44db-bef8-805119ff70eb|x",
-   "creado": "2026-12-02T22:40:15.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-12-02T22:21:51.063Z",
-   "id": "web:002bd711-2877-44db-bef8-805119ff70eb",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/general-alvear-politica-guillermo-britos-participo-del-tercer",
-   "noticia": "nota:general-alvear-politica-guillermo-britos-participo-del-tercer",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Guillermo Britos participó del tercer encuentro regional de intendentes\n\nEn el Foro Regional de Intendentes se reclamó la coparticipación total de los fondos del proyecto de Ley de Ludopatía. Además, se abordó la modernización en la gestión local.\n\nhttps://www.diariolacampaña.com.ar/n/general-alvear-politica-guillermo-britos-participo-del-tercer",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Guillermo Britos participó del tercer encuentro regional de intendentes",
-   "urgente": false,
-   "vence": "2026-12-03T02:21:51.000Z",
-   "video_bytes": 0,
-   "video_url": "",
    "viral": false
   },
   "web:03076410-c9d0-4185-a637-d3d96b7f908e|x": {
@@ -20256,7 +20210,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco.html": "2026-12-07T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/348152-un-fuerte-temporal-provoco-inundaciones-cortes-de": "2026-11-17T23:40:12.000Z",
-  "policiales:https://www.diariodemocracia.com/policiales/347937-ataque-a-punaladas-en-el-parque-borchex-de-junin-h": "2026-11-12T22:40:23.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348057-detenido-e-imputado-por-comercializar-sustancias-p": "2026-11-15T22:20:14.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348086-detuvieron-a-un-hombre-tras-un-allanamiento-por-un": "2026-11-16T23:40:19.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348139-ruta-65-interceptaron-a-un-hombre-de-45-anos-que-r": "2026-11-16T22:20:13.000Z",
