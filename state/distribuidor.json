@@ -17,7 +17,7 @@
     "sent": 7
    },
    "pausado": false,
-   "visto": "2026-12-12T00:20:27.000Z"
+   "visto": "2026-12-12T02:40:14.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 20
+    "sent": 21
    },
    "pausado": false,
-   "visto": "2026-12-12T00:20:27.000Z"
+   "visto": "2026-12-12T02:40:14.000Z"
   }
  },
  "contenidos": {
@@ -7498,18 +7498,19 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|x": {
-   "actualizado": "2026-12-12T02:20:32.000Z",
+   "actualizado": "2026-12-12T02:40:14.000Z",
    "buffer_id": "6b1caf71669944ad5facba35",
    "clave": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|x",
    "creado": "2026-12-12T02:20:12.000Z",
    "dueAt": "2026-12-12T02:22:10.000Z",
+   "enviado": "2026-12-12T02:22:18.820Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-12T02:15:02.000Z",
    "id": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2131575340598214740",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
    "noticia": "nota:chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
    "origen": "bot",
@@ -11424,18 +11425,19 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html|x": {
-   "actualizado": "2026-12-12T02:20:32.000Z",
+   "actualizado": "2026-12-12T02:40:14.000Z",
    "buffer_id": "6b1caf71f30f22d7069f9d19",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html|x",
    "creado": "2026-12-12T02:20:12.000Z",
    "dueAt": "2026-12-12T02:27:31.000Z",
+   "enviado": "2026-12-12T02:27:48.867Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-12T02:01:20.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2131576723967799353",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-un-jubilado-de-87-anos-murio-tras-ser-atacado-por-077725",
    "noticia": "nota:chacabuco-un-jubilado-de-87-anos-murio-tras-ser-atacado-por-077725",
    "origen": "policiales",
@@ -17344,21 +17346,6 @@
  },
  "registro": [
   {
-   "clave": "web:5cc6491b-8b43-499d-87aa-bcacd93b61dc|x",
-   "cuando": "2026-12-05T23:00:23.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b14978e1835e1e9e9f41d17",
-   "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|x",
-   "cuando": "2026-12-05T23:00:31.000Z",
-   "dueAt": "2026-12-05T23:02:09.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "bot:video_claudia_mxb00upmmrud_01.mp4|x",
    "cuando": "2026-12-05T23:20:14.000Z",
    "estado": "descartado",
@@ -21514,6 +21501,18 @@
    "cuando": "2026-12-12T02:20:33.000Z",
    "dueAt": "2026-12-12T02:27:31.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|x",
+   "cuando": "2026-12-12T02:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2131575340598214740"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html|x",
+   "cuando": "2026-12-12T02:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2131576723967799353"
   }
  ],
  "tandas": {
@@ -21551,7 +21550,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-12",
- "ultima_sync": "2026-12-12T00:20:27.000Z",
+ "ultima_sync": "2026-12-12T02:40:14.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
