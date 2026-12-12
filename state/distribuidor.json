@@ -5339,11 +5339,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 83,
+  "con_metricas": 71,
   "disponible": true,
-  "enviados": 83,
+  "enviados": 71,
   "motivo": "",
-  "visto": "2026-12-11T15:20:15.000Z"
+  "visto": "2026-12-12T15:20:17.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -6402,14 +6402,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717413182511336711",
    "metricas": {
-    "averageTimeWatched": 2.79,
+    "averageTimeWatched": 2.78,
     "comments": 0,
     "engagementRate": 1.04,
-    "reach": 0,
+    "reach": 191,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 11.2,
-    "views": 192
+    "totalTimeWatched": 11.22,
+    "views": 193
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-veronica-salinas-presento-sus-libros-en",
    "origen": "bot",
@@ -6443,7 +6443,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 41,
+    "impressions": 43,
     "reactions": 0,
     "reposts": 0
    },
@@ -6478,14 +6478,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717459756222287124",
    "metricas": {
-    "averageTimeWatched": 11.63,
+    "averageTimeWatched": 11.5,
     "comments": 1,
-    "engagementRate": 2.35,
+    "engagementRate": 2.3,
     "reach": 0,
     "reactions": 13,
     "shares": 0,
-    "totalTimeWatched": 153.48,
-    "views": 595
+    "totalTimeWatched": 155.28,
+    "views": 609
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-clima-chivilcoy-las-imagenes-que-dejo-la-tormenta-del-9-de",
    "origen": "bot",
@@ -6519,7 +6519,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 58,
+    "impressions": 60,
     "reactions": 0,
     "reposts": 0
    },
@@ -6554,14 +6554,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717830740242648338",
    "metricas": {
-    "averageTimeWatched": 8.61,
+    "averageTimeWatched": 7.28,
     "comments": 0,
-    "engagementRate": 0.97,
+    "engagementRate": 1.18,
     "reach": 0,
-    "reactions": 1,
+    "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 25.67,
-    "views": 103
+    "totalTimeWatched": 49.22,
+    "views": 254
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy",
    "origen": "bot",
@@ -6921,6 +6921,16 @@
    "id": "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718201779912985862",
+   "metricas": {
+    "averageTimeWatched": 6.61,
+    "comments": 0,
+    "engagementRate": 1.92,
+    "reach": 0,
+    "reactions": 9,
+    "shares": 0,
+    "totalTimeWatched": 45.5,
+    "views": 469
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-bomberos-voluntarios-acudieron-por-un",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6949,6 +6959,14 @@
    "id": "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2131520171420393724",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 35,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-bomberos-voluntarios-acudieron-por-un",
    "noticia": "nota:chivilcoy-bomberos-chivilcoy-bomberos-voluntarios-acudieron-por-un",
    "origen": "bot",
@@ -6979,6 +6997,16 @@
    "id": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718403068232043777",
+   "metricas": {
+    "averageTimeWatched": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0,
+    "views": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -7007,6 +7035,14 @@
    "id": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2131575340598214740",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 5.56,
+    "impressions": 18,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
    "noticia": "nota:chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
    "origen": "bot",
@@ -8786,14 +8822,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717438676891962625",
    "metricas": {
-    "averageTimeWatched": 3.54,
+    "averageTimeWatched": 3.51,
     "comments": 0,
-    "engagementRate": 1.48,
-    "reach": 0,
+    "engagementRate": 1.45,
+    "reach": 193,
     "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 14.45,
-    "views": 203
+    "totalTimeWatched": 14.5,
+    "views": 207
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8827,7 +8863,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 39,
+    "impressions": 40,
     "reactions": 0,
     "reposts": 0
    },
@@ -8862,14 +8898,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717433567541873927",
    "metricas": {
-    "averageTimeWatched": 5.07,
+    "averageTimeWatched": 5.15,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 40,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 34.03,
-    "views": 252
+    "totalTimeWatched": 34.82,
+    "views": 253
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8903,7 +8939,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 31,
+    "impressions": 33,
     "reactions": 0,
     "reposts": 0
    },
@@ -8938,14 +8974,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717428460821417236",
    "metricas": {
-    "averageTimeWatched": 4.9,
+    "averageTimeWatched": 4.89,
     "comments": 0,
     "engagementRate": 0.92,
-    "reach": 0,
+    "reach": 431,
     "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 40.45,
-    "views": 435
+    "totalTimeWatched": 40.47,
+    "views": 436
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8979,7 +9015,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 35,
+    "impressions": 39,
     "reactions": 0,
     "reposts": 0
    },
@@ -9014,14 +9050,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717423129240325384",
    "metricas": {
-    "averageTimeWatched": 6.13,
+    "averageTimeWatched": 6.12,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 22,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 24.83,
-    "views": 184
+    "totalTimeWatched": 24.87,
+    "views": 185
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9055,7 +9091,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 51,
+    "impressions": 53,
     "reactions": 0,
     "reposts": 0
    },
@@ -9090,14 +9126,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717784201780546837",
    "metricas": {
-    "averageTimeWatched": 2.88,
+    "averageTimeWatched": 2.74,
     "comments": 0,
-    "engagementRate": 0.78,
+    "engagementRate": 0.92,
     "reach": 0,
-    "reactions": 1,
+    "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 7.33,
-    "views": 129
+    "totalTimeWatched": 11.28,
+    "views": 218
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9131,7 +9167,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 23,
+    "impressions": 31,
     "reactions": 0,
     "reposts": 0
    },
@@ -9166,14 +9202,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717418058460957973",
    "metricas": {
-    "averageTimeWatched": 17.56,
+    "averageTimeWatched": 17.36,
     "comments": 0,
-    "engagementRate": 1.84,
-    "reach": 0,
+    "engagementRate": 1.79,
+    "reach": 41,
     "reactions": 8,
     "shares": 0,
-    "totalTimeWatched": 146.63,
-    "views": 435
+    "totalTimeWatched": 147.55,
+    "views": 446
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9207,7 +9243,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 31,
+    "impressions": 32,
     "reactions": 0,
     "reposts": 0
    },
@@ -9242,14 +9278,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717804609938443538",
    "metricas": {
-    "averageTimeWatched": 5.87,
+    "averageTimeWatched": 4.83,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 0.56,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 11.63,
-    "views": 83
+    "totalTimeWatched": 18.12,
+    "views": 177
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9336,7 +9372,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 29,
+    "impressions": 36,
     "reactions": 0,
     "reposts": 0
    },
@@ -9371,14 +9407,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717809842554981640",
    "metricas": {
-    "averageTimeWatched": 4.86,
+    "averageTimeWatched": 5.82,
     "comments": 0,
-    "engagementRate": 0,
-    "reach": 0,
-    "reactions": 0,
+    "engagementRate": 0.27,
+    "reach": 19,
+    "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 8.42,
-    "views": 65
+    "totalTimeWatched": 43.13,
+    "views": 365
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9412,7 +9448,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 10,
+    "impressions": 13,
     "reactions": 0,
     "reposts": 0
    },
@@ -9447,14 +9483,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717799421571878162",
    "metricas": {
-    "averageTimeWatched": 5.94,
+    "averageTimeWatched": 6.5,
     "comments": 0,
-    "engagementRate": 1,
+    "engagementRate": 1.43,
     "reach": 0,
-    "reactions": 1,
+    "reactions": 5,
     "shares": 0,
-    "totalTimeWatched": 15.13,
-    "views": 100
+    "totalTimeWatched": 52.72,
+    "views": 349
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9488,7 +9524,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 20,
+    "impressions": 25,
     "reactions": 0,
     "reposts": 0
    },
@@ -9523,14 +9559,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717794236325711125",
    "metricas": {
-    "averageTimeWatched": 4.35,
+    "averageTimeWatched": 5.43,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 22,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 18.27,
-    "views": 182
+    "totalTimeWatched": 46.28,
+    "views": 363
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9564,7 +9600,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 34,
+    "impressions": 45,
     "reactions": 0,
     "reposts": 0
    },
@@ -9599,14 +9635,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717789323097050389",
    "metricas": {
-    "averageTimeWatched": 5.73,
+    "averageTimeWatched": 5.87,
     "comments": 0,
-    "engagementRate": 0.63,
-    "reach": 0,
-    "reactions": 1,
+    "engagementRate": 1.17,
+    "reach": 20,
+    "reactions": 5,
     "shares": 0,
-    "totalTimeWatched": 19.77,
-    "views": 159
+    "totalTimeWatched": 49.78,
+    "views": 427
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9640,7 +9676,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 31,
+    "impressions": 36,
     "reactions": 0,
     "reposts": 0
    },
@@ -9674,6 +9710,16 @@
    "id": "entrevistas:job00408",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718180850025663796",
+   "metricas": {
+    "averageTimeWatched": 3.86,
+    "comments": 0,
+    "engagementRate": 2.74,
+    "reach": 0,
+    "reactions": 2,
+    "shares": 0,
+    "totalTimeWatched": 4.57,
+    "views": 73
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9702,6 +9748,14 @@
    "id": "entrevistas:job00408",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2131439527273115825",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 15,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:chivilcoy-clubes-contencion-vanesa-vitale",
    "origen": "entrevistas",
@@ -9732,6 +9786,16 @@
    "id": "entrevistas:job00409",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718175774053797138",
+   "metricas": {
+    "averageTimeWatched": 6.4,
+    "comments": 0,
+    "engagementRate": 4.3,
+    "reach": 0,
+    "reactions": 4,
+    "shares": 0,
+    "totalTimeWatched": 11.08,
+    "views": 93
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9760,6 +9824,14 @@
    "id": "entrevistas:job00409",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2131451265016099187",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 31,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:betiana-chivilcoy-fines-impacto-jaureguy-plan",
    "origen": "entrevistas",
@@ -9790,6 +9862,16 @@
    "id": "entrevistas:job00410",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718170586316279060",
+   "metricas": {
+    "averageTimeWatched": 5.64,
+    "comments": 0,
+    "engagementRate": 1.61,
+    "reach": 0,
+    "reactions": 3,
+    "shares": 0,
+    "totalTimeWatched": 12.58,
+    "views": 186
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9818,6 +9900,14 @@
    "id": "entrevistas:job00410",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2131459655645741281",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 29,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:adrian-levantar-mito-pesas-salvatori",
    "origen": "entrevistas",
@@ -9848,6 +9938,16 @@
    "id": "entrevistas:job00411",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718155211792977172",
+   "metricas": {
+    "averageTimeWatched": 4.21,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 8.05,
+    "views": 88
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9876,6 +9976,14 @@
    "id": "entrevistas:job00411",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2131489975736717807",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 4.17,
+    "impressions": 24,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "",
    "noticia": "titulo:alta-blanco-cardiacas-cirugias-federico-horas",
    "origen": "entrevistas",
@@ -9906,6 +10014,16 @@
    "id": "entrevistas:job00412",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718165490727685397",
+   "metricas": {
+    "averageTimeWatched": 3.94,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 7.6,
+    "views": 163
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9934,6 +10052,14 @@
    "id": "entrevistas:job00412",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2131474688622670265",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 40,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:difusion-florencia-imagenes-intimas-legal-salinardi-vacio",
    "origen": "entrevistas",
@@ -9964,6 +10090,16 @@
    "id": "entrevistas:job00413",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718160153899584786",
+   "metricas": {
+    "averageTimeWatched": 4.01,
+    "comments": 0,
+    "engagementRate": 1.16,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 5.62,
+    "views": 86
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9992,6 +10128,14 @@
    "id": "entrevistas:job00413",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2131484822556008907",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 33,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:afuera-competir-injusticias-logros-macarena-rienzo",
    "origen": "entrevistas",
@@ -10329,7 +10473,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 28,
+    "impressions": 44,
     "reactions": 0,
     "reposts": 0
    },
@@ -10814,6 +10958,14 @@
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2131576723967799353",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 19,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-un-jubilado-de-87-anos-murio-tras-ser-atacado-por-077725",
    "noticia": "nota:chacabuco-un-jubilado-de-87-anos-murio-tras-ser-atacado-por-077725",
    "origen": "policiales",
@@ -11066,8 +11218,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 2.56,
-    "impressions": 39,
+    "engagementRate": 2.27,
+    "impressions": 44,
     "reactions": 1,
     "reposts": 0
    },
@@ -11427,8 +11579,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 23.08,
-    "impressions": 13,
+    "engagementRate": 20,
+    "impressions": 15,
     "reactions": 1,
     "reposts": 2
    },
@@ -11488,12 +11640,12 @@
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2131334743211769954",
    "metricas": {
-    "clicks": 0,
+    "clicks": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 20,
+    "impressions": 20,
+    "reactions": 1,
+    "reposts": 2
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/38-anos-chivilcoy-nuevo-aniversario-de-la-escuela-de-educacion",
    "noticia": "nota:38-anos-chivilcoy-nuevo-aniversario-de-la-escuela-de-educacion",
@@ -11554,7 +11706,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 32,
+    "impressions": 37,
     "reactions": 0,
     "reposts": 0
    },
@@ -11666,10 +11818,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 10.71,
+    "impressions": 56,
+    "reactions": 2,
+    "reposts": 3
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/nuevo-equipo-interdisciplinario-chivilcoy-puso-en-marcha-una-segunda",
    "noticia": "nota:nuevo-equipo-interdisciplinario-chivilcoy-puso-en-marcha-una-segunda",
@@ -11731,8 +11883,8 @@
    "metricas": {
     "clicks": 2,
     "comments": 0,
-    "engagementRate": 6.45,
-    "impressions": 31,
+    "engagementRate": 5.71,
+    "impressions": 35,
     "reactions": 0,
     "reposts": 0
    },
@@ -11871,7 +12023,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 20,
+    "impressions": 22,
     "reactions": 0,
     "reposts": 0
    },
@@ -12218,8 +12370,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5.26,
-    "impressions": 19,
+    "engagementRate": 4.76,
+    "impressions": 21,
     "reactions": 0,
     "reposts": 0
    },
@@ -12256,10 +12408,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 5.88,
+    "impressions": 17,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/arte-y-solidaridad-chivilcoy-el-clasico-terapia-vuelve-al-teatro-la",
    "noticia": "nota:arte-y-solidaridad-chivilcoy-el-clasico-terapia-vuelve-al-teatro-la",
@@ -12322,7 +12474,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 24,
+    "impressions": 30,
     "reactions": 0,
     "reposts": 0
    },
@@ -12488,7 +12640,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 23,
     "reactions": 0,
     "reposts": 0
    },
@@ -12719,8 +12871,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 3.13,
+    "impressions": 32,
     "reactions": 0,
     "reposts": 0
    },
@@ -12875,10 +13027,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 5.88,
+    "impressions": 17,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/teatro-el-chasqui-propuesta-escenica-integral-llega-el-estreno-de-la",
    "noticia": "nota:teatro-el-chasqui-propuesta-escenica-integral-llega-el-estreno-de-la",
@@ -13097,7 +13249,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 23,
     "reactions": 0,
     "reposts": 0
    },
@@ -13199,8 +13351,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5,
-    "impressions": 20,
+    "engagementRate": 4.55,
+    "impressions": 22,
     "reactions": 0,
     "reposts": 1
    },
@@ -13671,8 +13823,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 3.23,
+    "impressions": 31,
     "reactions": 0,
     "reposts": 0
    },
@@ -13990,8 +14142,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 2.17,
-    "impressions": 46,
+    "engagementRate": 1.25,
+    "impressions": 80,
     "reactions": 0,
     "reposts": 1
    },
@@ -14234,8 +14386,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 6.67,
+    "impressions": 15,
     "reactions": 0,
     "reposts": 0
    },
@@ -14301,7 +14453,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 37,
     "reactions": 0,
     "reposts": 0
    },
@@ -14843,7 +14995,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 23,
     "reactions": 0,
     "reposts": 0
    },
@@ -15086,7 +15238,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 25,
+    "impressions": 26,
     "reactions": 0,
     "reposts": 0
    },
@@ -15226,7 +15378,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 26,
+    "impressions": 27,
     "reactions": 0,
     "reposts": 0
    },
@@ -15459,8 +15611,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 8.33,
+    "impressions": 24,
     "reactions": 0,
     "reposts": 0
    },
@@ -15759,7 +15911,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 24,
+    "impressions": 26,
     "reactions": 0,
     "reposts": 0
    },
@@ -15964,8 +16116,8 @@
    "metricas": {
     "clicks": 1,
     "comments": 0,
-    "engagementRate": 2.56,
-    "impressions": 39,
+    "engagementRate": 2.22,
+    "impressions": 45,
     "reactions": 0,
     "reposts": 0
    },
@@ -16144,8 +16296,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 3.33,
-    "impressions": 30,
+    "engagementRate": 3.13,
+    "impressions": 32,
     "reactions": 0,
     "reposts": 0
    },
