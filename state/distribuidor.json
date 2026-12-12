@@ -7301,15 +7301,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|tiktok": {
-   "actualizado": "2026-12-11T22:40:14.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-12T00:00:28.000Z",
+   "buffer_id": "6b1c8e9ebc9ba00e3238488b",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|tiktok",
    "creado": "2026-12-11T22:40:14.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-12T00:03:27.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-11T22:38:01.000Z",
    "id": "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4",
    "intentos": 0,
@@ -17068,13 +17068,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b145a95917a597feb49122b",
-   "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|x",
-   "cuando": "2026-12-05T18:40:21.000Z",
-   "dueAt": "2026-12-05T18:42:34.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "bot:video_matias-zucchi_mxaqlo74t5jh_01.mp4|x",
    "cuando": "2026-12-05T19:00:17.000Z",
    "evento": "enviado",
@@ -21236,11 +21229,17 @@
    "cuando": "2026-12-11T23:20:21.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7718175774053797138"
+  },
+  {
+   "buffer_id": "6b1c8e9ebc9ba00e3238488b",
+   "clave": "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|tiktok",
+   "cuando": "2026-12-12T00:00:30.000Z",
+   "dueAt": "2026-12-12T00:03:27.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-01 21",
    "2026-12-02 10",
    "2026-12-02 18",
    "2026-12-02 21",
@@ -21269,10 +21268,11 @@
    "2026-12-10 18",
    "2026-12-10 21",
    "2026-12-11 10",
-   "2026-12-11 18"
+   "2026-12-11 18",
+   "2026-12-11 21"
   ]
  },
- "ultima_limpieza_release": "2026-12-11",
+ "ultima_limpieza_release": "2026-12-12",
  "ultima_sync": "2026-12-11T23:20:21.000Z",
  "version": 1,
  "vistos": {

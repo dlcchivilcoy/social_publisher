@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 20:40 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 21:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 11/12/2026 20:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 6 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 6 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,14 +27,12 @@ Actualizado: 11/12/2026 20:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · Bomberos Voluntarios acudieron por un incendio de vivienda en Balcarce y Boqueró — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T20:40 recibido entrevistas:job00411|tiktok 
 - 2026-12-11T20:40 programado entrevistas:job00411|x 
 - 2026-12-11T21:00 enviado entrevistas:job00411|x 
 - 2026-12-11T21:00 enviado entrevistas:job00413|x 
@@ -59,3 +57,4 @@ Actualizado: 11/12/2026 20:40 (hora AR) · ACTIVO
 - 2026-12-11T23:20 enviado bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|x 
 - 2026-12-11T23:20 enviado entrevistas:job00408|tiktok 
 - 2026-12-11T23:20 enviado entrevistas:job00409|tiktok 
+- 2026-12-12T00:00 programado bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|tiktok 
