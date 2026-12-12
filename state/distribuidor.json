@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 7
+    "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-12T02:40:14.000Z"
+   "visto": "2026-12-12T13:20:15.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 21
+    "sent": 9
    },
    "pausado": false,
-   "visto": "2026-12-12T02:40:14.000Z"
+   "visto": "2026-12-12T13:20:15.000Z"
   }
  },
  "contenidos": {
@@ -7157,19 +7157,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|tiktok": {
-   "actualizado": "2026-12-12T13:00:19.000Z",
+   "actualizado": "2026-12-12T13:20:15.000Z",
    "buffer_id": "6b1d45666424bceeb2193243",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|tiktok",
    "creado": "2026-12-12T02:20:12.000Z",
    "dueAt": "2026-12-12T13:03:34.000Z",
+   "enviado": "2026-12-12T13:07:50.497Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-12T02:15:02.000Z",
    "id": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7718403068232043777",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -16548,14 +16549,6 @@
  },
  "registro": [
   {
-   "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|x",
-   "cuando": "2026-12-05T23:20:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
    "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok",
    "cuando": "2026-12-05T23:20:21.000Z",
    "estado": "pendiente",
@@ -20712,6 +20705,12 @@
    "cuando": "2026-12-12T13:00:22.000Z",
    "dueAt": "2026-12-12T13:03:34.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|tiktok",
+   "cuando": "2026-12-12T13:20:15.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7718403068232043777"
   }
  ],
  "tandas": {
@@ -20749,7 +20748,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-12",
- "ultima_sync": "2026-12-12T02:40:14.000Z",
+ "ultima_sync": "2026-12-12T13:20:15.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
