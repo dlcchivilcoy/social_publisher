@@ -3799,25 +3799,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-sociedad-chivilcoy-procesion-y-misa-por-la-inmaculada",
    "volanta": "Chivilcoy · Sociedad"
   },
-  "web:78758a0a-b45c-4590-9c84-2c39814beefc": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Una ciclista de 17 años fue hospitalizada tras chocar con un auto CHIVILCOY.– La adolescente fue asistida por el SAME y trasladada al Hospital Municipal para una evaluación médica. En el siniestro estuvo involucrado un Toyota Etios. Una adolescente de 17 años que circulaba en bicicleta fue trasladada al Hospital Municipal luego de protagonizar una colisión con un automóvil este miércoles 2 de diciembre, en la esquina de Lavalle y Las Heras, en Chivilcoy. Por circunstancias que...",
-   "generado": "2026-12-02T19:17:09.884Z",
-   "id": "web:78758a0a-b45c-4590-9c84-2c39814beefc",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_220d9bb019cc42d0841bc2b69a3949e5~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-ciclista-de-17-anos-fue",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Una ciclista de 17 años fue hospitalizada tras chocar con un auto",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-una-ciclista-de-17-anos-fue",
-   "volanta": "Chivilcoy · Accidente"
-  },
   "web:78d967db-93b1-436b-8e8e-157a6458870f": {
    "categoria": "",
    "descripcion": "Chivilcoy: Racing se consagró bicampeón en Juveniles y Gino Gramaglia celebró un cierre de etapa inolvidable CHIVILCOY.– Con un triunfo 71 a 60 frente a San Lorenzo en un Estadio Norte colmado de público, Racing cerró una temporada consagratoria al quedarse con el bicampeonato en la categoría Juveniles (U17), coronándose tanto en el Torneo Apertura como en el Torneo Clausura. El logro reflejó el trabajo, el compromiso y la unión de un grupo que volvió a situarse en lo más alto tras un año de...",
@@ -13566,33 +13547,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:78758a0a-b45c-4590-9c84-2c39814beefc|x": {
-   "actualizado": "2026-12-02T19:20:24.000Z",
-   "buffer_id": "",
-   "clave": "web:78758a0a-b45c-4590-9c84-2c39814beefc|x",
-   "creado": "2026-12-02T19:20:17.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-12-02T19:17:09.884Z",
-   "id": "web:78758a0a-b45c-4590-9c84-2c39814beefc",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-ciclista-de-17-anos-fue",
-   "noticia": "nota:chivilcoy-accidente-chivilcoy-una-ciclista-de-17-anos-fue",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Una ciclista de 17 años fue hospitalizada tras chocar con un auto\n\nLa joven fue asistida por el SAME y trasladada al Hospital Municipal para una evaluación médica. En el siniestro estuvo involucrado un Toyota Etios.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-una-ciclista-de-17-anos-fue",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Una ciclista de 17 años fue hospitalizada tras chocar con un auto",
-   "urgente": false,
-   "vence": "2026-12-02T23:17:09.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:78d967db-93b1-436b-8e8e-157a6458870f|x": {
    "actualizado": "2026-12-11T13:00:20.000Z",
    "buffer_id": "6b1bd7c594a7ff696d716933",
@@ -20377,7 +20331,6 @@
   "bot:video_matias-zucchi_mxb17565hl8d_01.mp4": "2026-12-05T23:40:24.000Z",
   "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4": "2026-12-11T22:40:14.000Z",
   "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4": "2026-12-12T02:20:12.000Z",
-  "entrevistas:job00308": "2026-11-12T19:20:13.000Z",
   "entrevistas:job00309": "2026-11-13T17:40:25.000Z",
   "entrevistas:job00310": "2026-11-13T18:20:13.000Z",
   "entrevistas:job00310-r1": "2026-11-13T21:40:17.000Z",
