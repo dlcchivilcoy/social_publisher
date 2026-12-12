@@ -7177,43 +7177,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00376.mp4",
    "viral": false
   },
-  "entrevistas:job00376|x": {
-   "actualizado": "2026-12-02T21:00:20.000Z",
-   "buffer_id": "6b10742fab56a3562a3065f4",
-   "clave": "entrevistas:job00376|x",
-   "creado": "2026-12-02T19:40:23.000Z",
-   "dueAt": "2026-12-02T19:42:40.000Z",
-   "enviado": "2026-12-02T19:43:01.004Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-02T19:40:23.000Z",
-   "id": "entrevistas:job00376",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2128213363398230333",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 2.63,
-    "impressions": 38,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "",
-   "noticia": "titulo:andres-campeon-chivilcoy-colon-rolandelli",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Andrés Rolandelli: campeón con Colón en Chivilcoy\n\nAndrés Rolandelli, basquetbolista del Club Colón de Chivilcoy, celebró la consagración en el Torneo Clausura y dedicó el logro a su familia y a la hinchada rojinegra.\n\nhttps://youtu.be/jYZGfDk_GJs",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Andrés Rolandelli: campeón con Colón en Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-02T21:40:23.000Z",
-   "video_bytes": 19252324,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00376.mp4",
-   "viral": false
-  },
   "entrevistas:job00377|tiktok": {
    "actualizado": "2026-12-03T23:20:15.000Z",
    "buffer_id": "6b11d8903cf01cc43cb6adce",
@@ -20153,7 +20116,6 @@
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-02 18",
    "2026-12-02 21",
    "2026-12-03 10",
    "2026-12-03 18",
@@ -20182,7 +20144,8 @@
    "2026-12-11 10",
    "2026-12-11 18",
    "2026-12-11 21",
-   "2026-12-12 10"
+   "2026-12-12 10",
+   "2026-12-12 18"
   ]
  },
  "ultima_limpieza_release": "2026-12-12",
