@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 12/12/2026 09:40 (hora AR) · ACTIVO
+Actualizado: 12/12/2026 10:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-12)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 12/12/2026 09:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,14 +27,12 @@ Actualizado: 12/12/2026 09:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T22:40 recibido bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|x 
 - 2026-12-11T22:40 recibido bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|tiktok 
 - 2026-12-11T22:40 recibido web:aa1591d3-179b-41d0-b144-8e0ae205ba1d|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-11T22:40 programado bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|x 
@@ -59,3 +57,4 @@ Actualizado: 12/12/2026 09:40 (hora AR) · ACTIVO
 - 2026-12-12T02:40 enviado bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|x 
 - 2026-12-12T02:40 enviado policiales:https://www.chacabuquero.com.ar/2026/12/policiale 
 - 2026-12-12T09:00 vencido policiales:https://www.diariodemocracia.com/policiales/34924 espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-12T13:00 programado bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|tiktok 
