@@ -1450,32 +1450,6 @@
    "volanta": "Siniestro vial en Alberti",
    "youtube_url": "https://youtube.com/shorts/lc3pOEllcco"
   },
-  "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/": {
-   "categoria": "alerta_meteorologica",
-   "descripcion": "Rige un alerta meteorológico amarillo por vientos intensos y ráfagas que podrían superar los 70 km/h en Mercedes y la región.",
-   "distancia_km": 60.3,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-02T02:01:36.000Z",
-   "id": "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/",
-   "localidad": "Mercedes",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-emiten-alerta-amarilla-por-vientos-intensos-y-rafagas-d922a1",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 8,
-   "radio_ok": true,
-   "texto_tiktok": "El Servicio Meteorológico Nacional emitió un alerta meteorológico de nivel amarillo por vientos intensos que afectará a Mercedes durante la jornada del miércoles 2 de diciembre.\n\nEl fenómeno comenzará en la madrugada y se extenderá hasta la tarde, con vientos del sector sur que alcanzarán velocidades de entre 30 y 45 km/h, acompañados por ráfagas que superarían localmente los 70 km/h.\n\nEl parte oficial fue difundido el martes a las 18:13 por la cartera de seguridad provincial basándose en datos del organismo nacional, advirtiendo sobre el impacto en el interior bonaerense.\n\nRecomiendan seguir los canales oficiales y tener a mano los números de emergencia como el 911, 100 de bomberos, 103 de defensa civil y 107 de salud.\n\n📲 Más noticias de Mercedes en www.diariolacampaña.com.ar\n\n#Mercedes #AlertaMeteorologica #Clima #BuenosAires",
-   "tipo": "video",
-   "titulo": "Emiten alerta amarilla por vientos fuertes con ráfagas de hasta 70 km/h en Mercedes",
-   "urgente": false,
-   "video_bytes": 138609,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-02_0132_02_mercedes_emiten-alerta-amarilla-por-vie.mp4",
-   "volanta": "Alerta meteorológica en Mercedes",
-   "youtube_url": "https://youtube.com/shorts/9gPyHieM1Iw"
-  },
   "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/": {
    "categoria": "accidente_vial",
    "descripcion": "Un hombre resultó con heridas de gravedad este martes tras colisionar frontalmente con su vehículo de transporte de pasajeros contra un rodado de gran porte en el Acceso San Martín.",
@@ -10565,43 +10539,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_06_alberti_alberti-volc-con-su-auto-en-un.mp4",
    "viral": false
   },
-  "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/|x": {
-   "actualizado": "2026-12-02T02:40:25.000Z",
-   "buffer_id": "6b0f805f667b9591ec00e8ce",
-   "clave": "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/|x",
-   "creado": "2026-12-02T02:20:14.000Z",
-   "dueAt": "2026-12-02T02:23:38.000Z",
-   "enviado": "2026-12-02T02:23:48.461Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-02T02:01:36.000Z",
-   "id": "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2127951837848301585",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 29,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-emiten-alerta-amarilla-por-vientos-intensos-y-rafagas-d922a1",
-   "noticia": "nota:mercedes-emiten-alerta-amarilla-por-vientos-intensos-y-rafagas-d922a1",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 8,
-   "texto": "Emiten alerta amarilla por vientos fuertes con ráfagas de hasta 70 km/h en Mercedes\n\nRige un alerta meteorológico amarillo por vientos intensos y ráfagas que podrían superar los 70 km/h en Mercedes y la región.\n\nhttps://www.diariolacampaña.com.ar/n/mercedes-emiten-alerta-amarilla-por-vientos-intensos-y-rafagas-d922a1",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Emiten alerta amarilla por vientos fuertes con ráfagas de hasta 70 km/h en Mercedes",
-   "urgente": false,
-   "vence": "2026-12-02T04:01:36.000Z",
-   "video_bytes": 138609,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-02_0132_02_mercedes_emiten-alerta-amarilla-por-vie.mp4",
-   "viral": false
-  },
   "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/|x": {
    "actualizado": "2026-12-03T02:40:26.000Z",
    "buffer_id": "6b10d1ea5b599d9cea9cf2e2",
@@ -11711,14 +11648,14 @@
    "viral": true
   },
   "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel|x": {
-   "actualizado": "2026-12-12T02:20:12.000Z",
+   "actualizado": "2026-12-12T09:00:19.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel|x",
    "creado": "2026-12-12T02:20:12.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-12T02:18:19.000Z",
    "id": "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel",
    "intentos": 0,
@@ -17346,14 +17283,6 @@
  },
  "registro": [
   {
-   "clave": "bot:video_claudia_mxb00upmmrud_01.mp4|x",
-   "cuando": "2026-12-05T23:20:14.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "dura 200 s y X admite 140 s sin suscripción",
-   "origen": "bot"
-  },
-  {
    "clave": "bot:video_claudia_mxb00upmmrud_01.mp4|tiktok",
    "cuando": "2026-12-05T23:20:14.000Z",
    "estado": "pendiente",
@@ -21513,6 +21442,12 @@
    "cuando": "2026-12-12T02:40:14.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2131576723967799353"
+  },
+  {
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel|x",
+   "cuando": "2026-12-12T09:00:19.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
   }
  ],
  "tandas": {
