@@ -516,6 +516,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_91061d14372cb563.mp4",
    "youtube_url": "https://www.youtube.com/shorts/L9dkcUDvpeA"
   },
+  "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4": {
+   "descripcion": "La Asociación Civil Coleccionistas de Chivilcoy inauguró formalmente su nueva sede en avenida Avellaneda 118. El nuevo espacio permitirá ampliar sus actividades y continuar promoviendo el coleccionismo, la cultura y la preservación de objetos que forman parte de la historia.\n\nDurante el acto, el presidente de la entidad, Marcelo Beccaria, repasó la trayectoria de la institución desde los primeros encuentros y muestras organizadas en 1998, la conformación como Asociación Civil en 2017 y la apertura de su primera sede en 2022, ubicada en Yapeyú 156.\n\nEn su mensaje, Beccaria destacó el constante apoyo de los socios, la comisión directiva, las familias y las instituciones. A su vez, agradeció al Municipio, al intendente Guillermo Britos, al secretario de Gobierno, Ezequiel Pinotti, y a la jefa de Gabinete, Viviana Lemme, por las gestiones para concretar el nuevo inmueble.\n\nPor su parte, la jefa de Gabinete, Viviana Lemme, resaltó la labor sostenida de la asociación y el acompañamiento municipal a las entidades que fortalecen la cultura y la identidad local. Como parte de la inauguración, se presentó una muestra con piezas pertenecientes a socios y nuevos coleccionistas.",
+   "duracion_seg": 34.7,
+   "generado": "2026-12-12T02:15:02.000Z",
+   "id": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda",
+   "urgente": false,
+   "video_bytes": 6190544,
+   "video_mb": 5.9,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1de961049eadffd8.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/HQT-fl8qisY"
+  },
   "entrevistas:job00372": {
    "descripcion": "Dino Bercellini, docente del Programa Envión en Chivilcoy, detalló la investigación juvenil sobre el tratamiento de femicidios en la prensa local. Las jóvenes consultaron el archivo de la biblioteca popular y dialogaron con Ni Una Menos.",
    "duracion_seg": null,
@@ -2157,6 +2178,32 @@
    "volanta": "Operativo en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/Qd4oGngfpZU"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Ciro Enríquez Rodríguez fue hallado sin vida en una vivienda de Castelli y Azcuénaga. La autopsia confirmó que falleció a causa de las mordeduras de los canes, que pertenecían a su nieto y fueron trasladados al Refugio Canino municipal.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-12T02:01:20.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-un-jubilado-de-87-anos-murio-tras-ser-atacado-por-077725",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 9,
+   "radio_ok": true,
+   "texto_tiktok": "Un vecino de 87 años identificado como Ciro Enríquez Rodríguez fue hallado sin vida en una vivienda ubicada en las inmediaciones de las calles Castelli y Azcuénaga, en la localidad de Chacabuco.\n\nLa autopsia realizada al cuerpo confirmó que la causa del fallecimiento fueron las graves mordeduras provocadas por tres perros de raza pitbull que pertenecían a su nieto.\n\nTras el hecho, personal especializado trasladó a los animales al Refugio Canino de la Municipalidad, donde serán separados, mientras se programó la inhumación de los restos del jubilado para el sábado por la mañana en el cementerio local.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Un jubilado de 87 años murió tras ser atacado por tres perros pitbull en Chacabuco",
+   "urgente": false,
+   "video_bytes": 77703,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-12_0136_02_chacabuco_un-jubilado-de-87-a-os-muri-tr.mp4",
+   "volanta": "Tragedia en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/xNVTiUkgzyA"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-violencia-de-genero.html": {
    "categoria": "violencia_genero",
    "descripcion": "Una vecina acusó a su ex pareja de haberla agredido durante la madrugada en la zona de la calle San Juan continuación. Tras el llamado de auxilio, efectivos policiales intervinieron en el lugar y la trasladaron hasta la dependencia especializada para radicar la denuncia.",
@@ -2390,6 +2437,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-10_0133_01_chacabuco_dos-polic-as-heridos-y-un-meno.mp4",
    "volanta": "Intento de robo en Junín",
    "youtube_url": "https://youtube.com/shorts/fuSZr1yMNIA"
+  },
+  "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel": {
+   "categoria": "judicial",
+   "descripcion": "Durante los alegatos de clausura del juicio por el fallecimiento de Ramiro Albornoz, ocurrido en febrero de 2024, la fiscalía y la querella solicitaron la pena efectiva y una década de inhabilitación para conducir.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-12T02:18:19.000Z",
+   "id": "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-piden-seis-anos-de-carcel-en-el-juicio-por-la-muerte-aa4b88",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 8,
+   "radio_ok": true,
+   "texto_tiktok": "El juicio llegó a su etapa de alegatos este jueves 11 de diciembre de 2026 en Chacabuco.\n\nLa fiscalía y la querella solicitaron seis años de prisión para el acusado por la muerte de un joven de 19 años.\n\nEl veredicto se conocerá la próxima semana.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Justicia #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Piden seis años de prisión para Francisco Stechina por la muerte de Ramiro Albornoz",
+   "urgente": false,
+   "video_bytes": 94208,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-12_0136_03_chacabuco_piden-seis-a-os-de-prisi-n-par.mp4",
+   "volanta": "Juicio en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/iLi080QQb64"
   },
   "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales": {
    "categoria": "operativo_policial",
@@ -5010,6 +5083,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-menor-tras-dos",
    "volanta": "Chivilcoy · Policiales"
   },
+  "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6": {
+   "categoria": "",
+   "descripcion": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda La Asociación Civil Coleccionistas de Chivilcoy inauguró su nueva sede, ubicada en avenida Avellaneda 118, un espacio que permitirá ampliar sus actividades y continuar promoviendo el coleccionismo, la cultura y la preservación de objetos que forman parte de la historia. Durante el acto, el presidente de la institución, Marcelo Beccaria, repasó el camino recorrido desde los primeros encuentros y muestras organizadas en...",
+   "generado": "2026-12-12T02:12:53.473Z",
+   "id": "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_71ac2731958e4b608afef058c1a8e05a~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
+   "volanta": "Chivilcoy · Cultura"
+  },
   "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547": {
    "categoria": "",
    "descripcion": "Chivilcoy: El Centro de Formación Profesional 401 realizará su acto de egresados CHIVILCOY.– El Centro de Formación Profesional N° 401 llevará a cabo su acto de egresados el próximo 17 de diciembre. En este marco, dialogamos con su director, Sebastián García.",
@@ -7375,6 +7467,62 @@
    "vence": "2026-12-12T00:38:01.000Z",
    "video_bytes": 4326505,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_91061d14372cb563.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|tiktok": {
+   "actualizado": "2026-12-12T02:20:12.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|tiktok",
+   "creado": "2026-12-12T02:20:12.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-12T02:15:02.000Z",
+   "id": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda\n\nLa Asociación Civil Coleccionistas de Chivilcoy formalizó la apertura del espacio ubicado en avenida Avellaneda 118, el cual permitirá ampliar actividades y continuar promoviendo el coleccionismo, la cultura y la preservación histórica. Durante el acto se presentó una muestra con piezas de socios y nuevos coleccionistas, mientras que las autoridades destacaron el acompañamiento municipal a las entidades que fortalecen la identidad local.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda",
+   "urgente": false,
+   "vence": "2026-12-14T02:15:02.000Z",
+   "video_bytes": 6190544,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1de961049eadffd8.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|x": {
+   "actualizado": "2026-12-12T02:20:32.000Z",
+   "buffer_id": "6b1caf71669944ad5facba35",
+   "clave": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|x",
+   "creado": "2026-12-12T02:20:12.000Z",
+   "dueAt": "2026-12-12T02:22:10.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-12T02:15:02.000Z",
+   "id": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
+   "noticia": "nota:chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda\n\nEl espacio permitirá ampliar actividades y promover la cultura. Además, durante el acto se presentó una muestra con piezas pertenecientes a coleccionistas.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda",
+   "urgente": false,
+   "vence": "2026-12-12T04:15:02.000Z",
+   "video_bytes": 6190544,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1de961049eadffd8.mp4",
    "viral": false
   },
   "entrevistas:job00372|tiktok": {
@@ -11275,6 +11423,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_01_chacabuco_demoraron-a-dos-hombres-en-el-.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html|x": {
+   "actualizado": "2026-12-12T02:20:32.000Z",
+   "buffer_id": "6b1caf71f30f22d7069f9d19",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html|x",
+   "creado": "2026-12-12T02:20:12.000Z",
+   "dueAt": "2026-12-12T02:27:31.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-12T02:01:20.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-un-jubilado-de-87-anos-murio-tras-ser-atacado-por-077725",
+   "noticia": "nota:chacabuco-un-jubilado-de-87-anos-murio-tras-ser-atacado-por-077725",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 9,
+   "texto": "Un jubilado de 87 años murió tras ser atacado por tres perros pitbull en Chacabuco\n\nCiro Enríquez Rodríguez fue hallado sin vida en una vivienda de Castelli y Azcuénaga.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-un-jubilado-de-87-anos-murio-tras-ser-atacado-por-077725",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Un jubilado de 87 años murió tras ser atacado por tres perros pitbull en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-12T04:01:20.000Z",
+   "video_bytes": 77703,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-12_0136_02_chacabuco_un-jubilado-de-87-a-os-muri-tr.mp4",
+   "viral": true
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-violencia-de-genero.html|x": {
    "actualizado": "2026-12-07T09:00:46.000Z",
    "buffer_id": "",
@@ -11531,6 +11707,34 @@
    "video_bytes": 88565,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-10_0133_01_chacabuco_dos-polic-as-heridos-y-un-meno.mp4",
    "viral": true
+  },
+  "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel|x": {
+   "actualizado": "2026-12-12T02:20:12.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel|x",
+   "creado": "2026-12-12T02:20:12.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-12T02:18:19.000Z",
+   "id": "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-piden-seis-anos-de-carcel-en-el-juicio-por-la-muerte-aa4b88",
+   "noticia": "nota:chacabuco-piden-seis-anos-de-carcel-en-el-juicio-por-la-muerte-aa4b88",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 8,
+   "texto": "Piden seis años de prisión para Francisco Stechina por la muerte de Ramiro Albornoz\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-piden-seis-anos-de-carcel-en-el-juicio-por-la-muerte-aa4b88",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Piden seis años de prisión para Francisco Stechina por la muerte de Ramiro Albornoz",
+   "urgente": false,
+   "vence": "2026-12-12T04:18:19.000Z",
+   "video_bytes": 94208,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-12_0136_03_chacabuco_piden-seis-a-os-de-prisi-n-par.mp4",
+   "viral": false
   },
   "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales|x": {
    "actualizado": "2026-12-08T09:00:22.000Z",
@@ -16014,6 +16218,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6|x": {
+   "actualizado": "2026-12-12T02:20:12.000Z",
+   "buffer_id": "",
+   "clave": "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6|x",
+   "creado": "2026-12-12T02:20:12.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-12T02:12:53.473Z",
+   "id": "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
+   "noticia": "nota:chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda",
+   "urgente": false,
+   "vence": "2026-12-12T06:12:53.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547|x": {
    "actualizado": "2026-12-07T14:20:14.000Z",
    "buffer_id": "",
@@ -17114,59 +17343,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x",
-   "cuando": "2026-12-05T22:00:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok",
-   "cuando": "2026-12-05T22:00:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:081542f6-cb5d-429f-83e4-ddf0146efef7|x",
-   "cuando": "2026-12-05T22:00:27.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b14897c1835e1e9e9edbef1",
-   "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x",
-   "cuando": "2026-12-05T22:00:28.000Z",
-   "dueAt": "2026-12-05T22:02:59.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|x",
-   "cuando": "2026-12-05T22:40:24.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2129335790098354653"
-  },
-  {
-   "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|x",
-   "cuando": "2026-12-05T23:00:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok",
-   "cuando": "2026-12-05T23:00:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
   {
    "clave": "web:5cc6491b-8b43-499d-87aa-bcacd93b61dc|x",
    "cuando": "2026-12-05T23:00:23.000Z",
@@ -21284,6 +21460,60 @@
    "cuando": "2026-12-12T00:20:27.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7718201779912985862"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|x",
+   "cuando": "2026-12-12T02:20:15.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|tiktok",
+   "cuando": "2026-12-12T02:20:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html|x",
+   "cuando": "2026-12-12T02:20:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel|x",
+   "cuando": "2026-12-12T02:20:32.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6|x",
+   "cuando": "2026-12-12T02:20:32.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b1caf71669944ad5facba35",
+   "clave": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|x",
+   "cuando": "2026-12-12T02:20:33.000Z",
+   "dueAt": "2026-12-12T02:22:10.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b1caf71f30f22d7069f9d19",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html|x",
+   "cuando": "2026-12-12T02:20:33.000Z",
+   "dueAt": "2026-12-12T02:27:31.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21391,6 +21621,7 @@
   "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4": "2026-12-05T22:00:19.000Z",
   "bot:video_matias-zucchi_mxb17565hl8d_01.mp4": "2026-12-05T23:40:24.000Z",
   "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4": "2026-12-11T22:40:14.000Z",
+  "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4": "2026-12-12T02:20:12.000Z",
   "entrevistas:job00304": "2026-11-12T17:00:19.000Z",
   "entrevistas:job00305": "2026-11-12T17:40:14.000Z",
   "entrevistas:job00306": "2026-11-12T18:00:18.000Z",
@@ -21604,6 +21835,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html": "2026-12-09T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html": "2026-12-08T09:00:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html": "2026-12-07T02:20:14.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html": "2026-12-12T02:20:12.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-violencia-de-genero.html": "2026-12-07T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": "2026-12-03T02:40:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html": "2026-12-07T02:40:15.000Z",
@@ -21627,6 +21859,7 @@
   "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h": "2026-12-01T02:20:16.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob": "2026-12-10T02:20:15.000Z",
+  "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel": "2026-12-12T02:20:12.000Z",
   "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171": "2026-11-29T09:00:17.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-19-10-15-0-junin-dos-hombres-aprehendidos-tras-esclarecer-un-robo-a-un-comercio": "2026-11-20T09:00:18.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-20-11-53-0-secuestraron-un-volkswagen-gol-trend-y-aprehendieron-a-un-joven-en-junin": "2026-11-21T02:20:13.000Z",
@@ -22027,6 +22260,7 @@
   "web:bccbedfe-ebb3-467a-9b0f-edf1e9890d46": "2026-12-10T22:20:15.000Z",
   "web:be164541-87a8-46ba-bfc0-d7351086d27e": "2026-11-24T16:00:19.000Z",
   "web:be6e81ab-17b2-4338-80bd-01f750a85d0f": "2026-11-27T09:04:17.000Z",
+  "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6": "2026-12-12T02:20:12.000Z",
   "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547": "2026-12-07T14:20:14.000Z",
   "web:bff9dfc7-873a-4a8d-a3de-da24428245eb": "2026-11-15T17:40:14.000Z",
   "web:bffe1368-85f3-48b9-a81a-a5a472c88afe": "2026-11-27T22:00:18.000Z",

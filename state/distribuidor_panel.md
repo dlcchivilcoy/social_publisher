@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 6 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 6 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 9 |
+| Reels del bot | X | 10 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 0 | 0 |
+| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 10 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,19 +27,14 @@ Actualizado: 11/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (2 esperando)
+- TikTok · Reels del bot · Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- X · Reels policiales · Piden seis años de prisión para Francisco Stechina por la muerte de Ramiro Albor — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T21:00 programado entrevistas:job00411|tiktok 
-- 2026-12-11T21:00 programado entrevistas:job00413|tiktok 
-- 2026-12-11T21:00 programado entrevistas:job00412|tiktok 
-- 2026-12-11T21:00 programado entrevistas:job00410|tiktok 
-- 2026-12-11T21:00 programado entrevistas:job00409|tiktok 
-- 2026-12-11T21:00 programado entrevistas:job00408|tiktok 
-- 2026-12-11T22:20 enviado entrevistas:job00410|tiktok 
 - 2026-12-11T22:20 enviado entrevistas:job00411|tiktok 
 - 2026-12-11T22:20 enviado entrevistas:job00412|tiktok 
 - 2026-12-11T22:20 enviado entrevistas:job00413|tiktok 
@@ -58,3 +53,10 @@ Actualizado: 11/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-12T00:20 recibido web:11047192-ea6b-4bfb-85a3-d6669e54f300|x 
 - 2026-12-12T00:20 depurado web:11047192-ea6b-4bfb-85a3-d6669e54f300|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-12T00:20 enviado bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|tiktok 
+- 2026-12-12T02:20 recibido bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|x 
+- 2026-12-12T02:20 recibido bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|tiktok 
+- 2026-12-12T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/policiale 
+- 2026-12-12T02:20 recibido policiales:https://www.diariodemocracia.com/policiales/34924 
+- 2026-12-12T02:20 recibido web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-12T02:20 programado bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|x 
+- 2026-12-12T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/policiale 
