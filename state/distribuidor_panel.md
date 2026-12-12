@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 11/12/2026 21:00 (hora AR) · ACTIVO
+Actualizado: 11/12/2026 21:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-11)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,14 +7,14 @@ Actualizado: 11/12/2026 21:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 6 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 6 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 8 |
+| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 9 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
 - X: conectado · Buffer: 20 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 6 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 7 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 34.5 · likes 0
@@ -33,9 +33,6 @@ Actualizado: 11/12/2026 21:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T20:40 programado entrevistas:job00411|x 
-- 2026-12-11T21:00 enviado entrevistas:job00411|x 
-- 2026-12-11T21:00 enviado entrevistas:job00413|x 
 - 2026-12-11T21:00 programado entrevistas:job00411|tiktok 
 - 2026-12-11T21:00 programado entrevistas:job00413|tiktok 
 - 2026-12-11T21:00 programado entrevistas:job00412|tiktok 
@@ -58,3 +55,6 @@ Actualizado: 11/12/2026 21:00 (hora AR) · ACTIVO
 - 2026-12-11T23:20 enviado entrevistas:job00408|tiktok 
 - 2026-12-11T23:20 enviado entrevistas:job00409|tiktok 
 - 2026-12-12T00:00 programado bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|tiktok 
+- 2026-12-12T00:20 recibido web:11047192-ea6b-4bfb-85a3-d6669e54f300|x 
+- 2026-12-12T00:20 depurado web:11047192-ea6b-4bfb-85a3-d6669e54f300|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-12T00:20 enviado bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4|tiktok 
