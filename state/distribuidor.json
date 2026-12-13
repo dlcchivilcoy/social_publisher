@@ -1766,6 +1766,32 @@
    "volanta": "Mechita",
    "youtube_url": "https://youtube.com/shorts/VTancQRVZCY"
   },
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos": {
+   "categoria": "accidente_vial",
+   "descripcion": "Un Volkswagen Suran chocó a un semirremolque en la Ruta 5, a la altura de Suipacha. A pesar de la violencia del impacto, no se registraron heridos y el tránsito debió ser interrumpido.",
+   "distancia_km": 33.5,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-13T02:17:46.000Z",
+   "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos",
+   "localidad": "Suipacha",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/suipacha-violento-choque-entre-un-camion-y-un-auto-en-la-ruta-5-e90038",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento impacto vial se registró sobre la Ruta Nacional 5, a la altura del kilómetro 138,200 en jurisdicción de Suipacha.\n\nEl episodio sucedió cuando un automóvil colisionó contra el lateral de un semirremolque en plena zona del puente del arroyo Las Saladas.\n\nLos ocupantes de ambos rodados salieron ilesos y el tránsito estuvo interrumpido durante el operativo.\n\n📲 Más noticias de Suipacha en www.diariolacampaña.com.ar\n\n#Suipacha #SiniestroVial #Transito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Choque y corte en la Ruta 5: un auto impactó contra un camión en un puente",
+   "urgente": false,
+   "video_bytes": 93024,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_04_bragado_choque-y-corte-en-la-ruta-5-un.mp4",
+   "volanta": "Siniestro vial en Suipacha",
+   "youtube_url": "https://youtube.com/shorts/RYqf6rEJqK4"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": {
    "categoria": "incendio",
    "descripcion": "El personal del cuartel central debió movilizarse este mediodía tras registrarse un foco ígneo en un sector de la ciudad.",
@@ -2051,6 +2077,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_06_chacabuco_robaron-motores-y-heladeras-en.mp4",
    "volanta": "Robos en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/GBMASIcbVYI"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html": {
+   "categoria": "alerta_meteorologica",
+   "descripcion": "El Servicio Meteorológico Nacional elevó el nivel de advertencia a naranja para la madrugada y amarilla para la mañana. Se esperan precipitaciones abundantes, ráfagas de más de 90 km/h, granizo y actividad eléctrica.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-13T02:01:14.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-rige-una-alerta-naranja-por-tormentas-severas-y-fb4b13",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 9,
+   "radio_ok": true,
+   "texto_tiktok": "El Servicio Meteorológico Nacional elevó a nivel naranja la alerta por tormentas fuertes y severas previstas para la madrugada del domingo en Chacabuco.\n\nPara la mañana del mismo día, el nivel descenderá a amarillo, según informó el organismo oficial.\n\nEl área sufrirá precipitaciones abundantes de entre 60 y 120 milímetros, caída de granizo, ráfagas superiores a los 90 km/h y frecuente actividad eléctrica.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #AlertaMeteorologica #Tormentas #Clima #BuenosAires",
+   "tipo": "video",
+   "titulo": "Emiten alerta naranja por tormentas fuertes para la madrugada del domingo en Chacabuco",
+   "urgente": true,
+   "video_bytes": 74276,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_01_chacabuco_emiten-alerta-naranja-por-torm.mp4",
+   "volanta": "Alerta meteorológica en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/uyksO6yyWhU"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/se-evito-un-dano-mayor.html": {
    "categoria": "otro_policial",
@@ -10134,6 +10186,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-10_0133_08_bragado_hospitalizaron-a-un-motociclis.mp4",
    "viral": false
   },
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos|x": {
+   "actualizado": "2026-12-13T02:20:13.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos|x",
+   "creado": "2026-12-13T02:20:13.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-13T02:17:46.000Z",
+   "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/suipacha-violento-choque-entre-un-camion-y-un-auto-en-la-ruta-5-e90038",
+   "noticia": "nota:suipacha-violento-choque-entre-un-camion-y-un-auto-en-la-ruta-5-e90038",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Choque y corte en la Ruta 5: un auto impactó contra un camión en un puente\n\nUn Volkswagen Suran chocó a un semirremolque a la altura de Suipacha. No hubo heridos y el tránsito debió ser interrumpido.\n\nhttps://www.diariolacampaña.com.ar/n/suipacha-violento-choque-entre-un-camion-y-un-auto-en-la-ruta-5-e90038",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Choque y corte en la Ruta 5: un auto impactó contra un camión en un puente",
+   "urgente": false,
+   "vence": "2026-12-13T04:17:46.000Z",
+   "video_bytes": 93024,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_04_bragado_choque-y-corte-en-la-ruta-5-un.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html|x": {
    "actualizado": "2026-12-05T02:40:19.000Z",
    "buffer_id": "6b1374e0440ea31429525813",
@@ -10483,6 +10563,34 @@
    "video_bytes": 84887,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_06_chacabuco_robaron-motores-y-heladeras-en.mp4",
    "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html|x": {
+   "actualizado": "2026-12-13T02:20:13.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html|x",
+   "creado": "2026-12-13T02:20:13.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-13T02:01:14.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-rige-una-alerta-naranja-por-tormentas-severas-y-fb4b13",
+   "noticia": "nota:chacabuco-rige-una-alerta-naranja-por-tormentas-severas-y-fb4b13",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 9,
+   "texto": "Emiten alerta naranja por tormentas fuertes para la madrugada del domingo en Chacabuco\n\nEl Servicio Meteorológico Nacional elevó el nivel de advertencia a naranja para la madrugada y amarilla para la mañana.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-rige-una-alerta-naranja-por-tormentas-severas-y-fb4b13",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Emiten alerta naranja por tormentas fuertes para la madrugada del domingo en Chacabuco",
+   "urgente": true,
+   "vence": "2026-12-13T04:01:14.000Z",
+   "video_bytes": 74276,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_01_chacabuco_emiten-alerta-naranja-por-torm.mp4",
+   "viral": true
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/se-evito-un-dano-mayor.html|x": {
    "actualizado": "2026-12-10T09:00:36.000Z",
@@ -15604,22 +15712,6 @@
  },
  "registro": [
   {
-   "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok",
-   "cuando": "2026-12-05T23:20:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:b7a30ccf-d679-41e1-8cf0-77d99cb0b83d|x",
-   "cuando": "2026-12-05T23:20:21.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
    "clave": "web:482a7726-c434-477d-8e53-5b479264cc3c|x",
    "cuando": "2026-12-05T23:20:21.000Z",
    "estado": "pendiente",
@@ -19766,6 +19858,22 @@
    "cuando": "2026-12-12T13:20:15.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7718403068232043777"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html|x",
+   "cuando": "2026-12-13T02:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos|x",
+   "cuando": "2026-12-13T02:20:27.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
   }
  ],
  "tandas": {
@@ -19837,7 +19945,6 @@
   "bot:video_claudia_mxghmhab7jkz_01.mp4": "2026-12-09T19:20:25.000Z",
   "bot:video_claudia_mxgqvzfqgykp_01.mp4": "2026-12-09T23:40:15.000Z",
   "bot:video_claudia_mxhsbt7wcu89_01.mp4": "2026-12-10T17:00:20.000Z",
-  "bot:video_matias-zucchi_mwec5iom0isb_01.mp4": "2026-11-13T02:20:15.000Z",
   "bot:video_matias-zucchi_mwfmoy2xhrta_01.mp4": "2026-11-14T00:00:20.000Z",
   "bot:video_matias-zucchi_mwh4j79aklgu_01.mp4": "2026-11-15T01:20:17.000Z",
   "bot:video_matias-zucchi_mwi2eoljergp_01.mp4": "2026-11-15T17:00:25.000Z",
@@ -20050,6 +20157,7 @@
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/07/27365-fuerte-choque-entre-una-moto-y-una-camioneta-en-catamarca-y-lavalle": "2026-12-08T02:40:13.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil": "2026-12-09T02:40:14.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/09/27381-un-motociclista-fue-hospitalizado-tras-colisionar-con-una-camioneta-detenida": "2026-12-10T09:00:26.000Z",
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos": "2026-12-13T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/choque-entre-autos-en-chacabuco.html": "2026-11-23T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/confrontacion-con-un-herido-en-un.html": "2026-11-13T23:20:13.000Z",
@@ -20081,6 +20189,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-violencia-de-genero.html": "2026-12-07T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": "2026-12-03T02:40:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html": "2026-12-07T02:40:15.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html": "2026-12-13T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/se-evito-un-dano-mayor.html": "2026-12-10T09:00:26.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el-robo-de-una-moto-en-chacabuco.html": "2026-12-04T09:00:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco.html": "2026-12-07T09:00:20.000Z",
@@ -20197,7 +20306,6 @@
   "web:2505286e-937a-470b-a348-9e73015a10fd": "2026-12-02T09:19:27.000Z",
   "web:25a7e087-aa0a-4b66-bbc2-f90599ed4a50": "2026-11-20T12:00:20.000Z",
   "web:265a42c3-bd6d-4c58-bb99-66ce3bccf594": "2026-11-20T17:20:12.000Z",
-  "web:268e66c4-69d7-4958-b487-b115fffbc1a1": "2026-11-13T02:20:15.000Z",
   "web:26ada5c9-0420-490f-9b5e-4fe3e7c41ba8": "2026-11-24T09:20:14.000Z",
   "web:27eb28c4-2751-4c80-b82e-4a577cf9c30e": "2026-12-07T09:03:19.000Z",
   "web:28e09b6c-a7a4-4bd9-b5b9-078f1303f3ab": "2026-11-17T10:03:18.000Z",
