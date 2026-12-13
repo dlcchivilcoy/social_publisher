@@ -453,6 +453,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_4343a8b817ae9a66.mp4",
    "youtube_url": "https://www.youtube.com/shorts/iFiSojntOCQ"
   },
+  "bot:video_claudia_mxmfve4mewz4_01.mp4": {
+   "descripcion": "El Club Atlético Argentino se consagró campeón en la categoría femenino Sub-17.\n\nEl equipo local alcanzó el título tras coronar su destacada participación en el certamen de la división formativa.",
+   "duracion_seg": 63.9,
+   "generado": "2026-12-13T23:09:05.000Z",
+   "id": "bot:video_claudia_mxmfve4mewz4_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Argentino se consagró campeón en la categoría femenino Sub-17",
+   "urgente": false,
+   "video_bytes": 13852133,
+   "video_mb": 13.2,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d74b081ddf93127c.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/jjUppMhHzVY"
+  },
   "bot:video_matias-zucchi_mx9mofcg5y81_01.mp4": {
    "descripcion": "Se presentó la segunda edición del Triatlón Chivilcoy, una destacada propuesta deportiva que tendrá lugar el próximo domingo 13 de diciembre a partir de las 8 horas.\n\nLa competencia tendrá su epicentro en las instalaciones del Club Racing, reuniendo a deportistas locales y de la zona para disputar la prueba combinada.\n\nLa organización está a cargo del Club Ciclista Chivilcoy, Racing Natación y el Círculo de Atletas, entidades que trabajan de manera conjunta en el desarrollo del evento.\n\nAsimismo, la iniciativa deportiva cuenta con el acompañamiento de la Municipalidad de Chivilcoy.",
    "duracion_seg": 109.3,
@@ -578,48 +599,6 @@
    "video_mb": 5.9,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1de961049eadffd8.mp4",
    "youtube_url": "https://www.youtube.com/shorts/HQT-fl8qisY"
-  },
-  "entrevistas:job00377": {
-   "descripcion": "Javier Sánchez Wrba convocó a un gran acuerdo entre las fuerzas del cambio bonaerense.",
-   "duracion_seg": null,
-   "entrevistado": "Javier Sánchez Wrba",
-   "generado": "2026-12-03T17:00:21.000Z",
-   "id": "entrevistas:job00377",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Javier Sánchez Wrba pide unión opositora en PBA",
-   "urgente": false,
-   "video_bytes": 15038632,
-   "video_mb": 14.3,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00377.mp4",
-   "youtube_url": "https://youtu.be/Bfh80Twg3Q0"
-  },
-  "entrevistas:job00379": {
-   "descripcion": "Romina de San Celedonio, jefa de la Agencia Local del INTA Chivilcoy, explicó cómo las heladas tardías de septiembre y octubre dañaron los cultivos de trigo. Señaló que se esperan pérdidas de rendimiento y atrasos en la cosecha de la región.",
-   "duracion_seg": null,
-   "entrevistado": "Romina de San Celedonio",
-   "generado": "2026-12-03T17:40:15.000Z",
-   "id": "entrevistas:job00379",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Romina de San Celedonio: heladas y daño en el trigo",
-   "urgente": false,
-   "video_bytes": 17900184,
-   "video_mb": 17.1,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00379.mp4",
-   "youtube_url": "https://youtu.be/uKUGdQqZ6Ow"
   },
   "entrevistas:job00383": {
    "descripcion": "Mariana Cortes, de la Capilla Virgen de Luján en Chivilcoy, invita a frenar la vorágine de fin de año. Destacó la importancia de buscar un momento para conectar con un sentido más profundo, más allá de lo comercial.",
@@ -3611,6 +3590,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/celebracion-chivilcoy-la-localidad-de-san-sebastian-conmemoro-el-117",
    "volanta": "Celebración"
   },
+  "web:821d0dfe-fb75-465b-bef5-2e8d85de6131": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Argentino se consagró campeón en la categoría femenino Sub-17 CHIVILCOY.– Argentino se consagró campeón en la categoría femenino Sub-17.",
+   "generado": "2026-12-13T23:08:34.161Z",
+   "id": "web:821d0dfe-fb75-465b-bef5-2e8d85de6131",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_79e6e1a310274819aa1b3b831f34b3ce~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Argentino se consagró campeón en la categoría femenino Sub-17",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
+   "volanta": "Chivilcoy · Deportes"
+  },
   "web:8359030b-e332-4b77-ad36-62370dbcff72": {
    "categoria": "",
    "descripcion": "Quilmes cerró el año con triple podio en la Asociación Chivilcoyana de Básquetbol En la mañana del último domingo 29, el Club Quilmes volvió a tener acción oficial en el cierre de la temporada de la Asociación Chivilcoyana de Básquetbol (ABCh). Ante un gran marco de público y con el acompañamiento de las familias en el gimnasio “Rolo” Cardinal, el “Cervecero” recibió a Gimnasia y Esgrima de Chivilcoy en el duelo correspondiente al tercer puesto de la Copa de Oro en la división U11. Desde el...",
@@ -6328,6 +6326,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_4343a8b817ae9a66.mp4",
    "viral": false
   },
+  "bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok": {
+   "actualizado": "2026-12-13T23:20:15.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok",
+   "creado": "2026-12-13T23:20:15.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-13T23:09:05.000Z",
+   "id": "bot:video_claudia_mxmfve4mewz4_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Argentino se consagró campeón en la categoría femenino Sub-17\n\nEl Club Atlético Argentino se consagró campeón en la categoría femenino Sub-17. El equipo local alcanzó el título tras coronar su destacada participación en el certamen de la división formativa.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Argentino se consagró campeón en la categoría femenino Sub-17",
+   "urgente": false,
+   "vence": "2026-12-15T23:09:05.000Z",
+   "video_bytes": 13852133,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d74b081ddf93127c.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxmfve4mewz4_01.mp4|x": {
+   "actualizado": "2026-12-13T23:20:17.000Z",
+   "buffer_id": "6b1f28325764005428a85aa4",
+   "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|x",
+   "creado": "2026-12-13T23:20:15.000Z",
+   "dueAt": "2026-12-13T23:22:30.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-13T23:09:05.000Z",
+   "id": "bot:video_claudia_mxmfve4mewz4_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Argentino se consagró campeón en la categoría femenino Sub-17\n\nEl equipo local alcanzó el título tras coronar su destacada participación en el certamen de la división formativa.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Argentino se consagró campeón en la categoría femenino Sub-17",
+   "urgente": false,
+   "vence": "2026-12-14T01:09:05.000Z",
+   "video_bytes": 13852133,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d74b081ddf93127c.mp4",
+   "viral": false
+  },
   "bot:video_matias-zucchi_mx9mofcg5y81_01.mp4|tiktok": {
    "actualizado": "2026-12-05T00:20:15.000Z",
    "buffer_id": "6b13541c7dfe7571aa0f7f64",
@@ -6782,84 +6836,6 @@
    "vence": "2026-12-12T04:15:02.000Z",
    "video_bytes": 6190544,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1de961049eadffd8.mp4",
-   "viral": false
-  },
-  "entrevistas:job00377|tiktok": {
-   "actualizado": "2026-12-03T23:20:15.000Z",
-   "buffer_id": "6b11d8903cf01cc43cb6adce",
-   "categoria": "",
-   "clave": "entrevistas:job00377|tiktok",
-   "creado": "2026-12-03T17:00:21.000Z",
-   "dueAt": "2026-12-03T22:23:47.000Z",
-   "enviado": "2026-12-03T22:24:44.028Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-03T17:00:21.000Z",
-   "id": "entrevistas:job00377",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7715207086514146561",
-   "metricas": {
-    "averageTimeWatched": 3.43,
-    "comments": 0,
-    "engagementRate": 0,
-    "reach": 126,
-    "reactions": 0,
-    "shares": 0,
-    "totalTimeWatched": 9.88,
-    "views": 131
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Javier Sánchez Wrba pide unión opositora en PBA\n\nJavier Sánchez Wrba convocó a un gran acuerdo entre las fuerzas del cambio bonaerense.\n\nhttps://youtu.be/Bfh80Twg3Q0\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Javier Sánchez Wrba pide unión opositora en PBA",
-   "urgente": false,
-   "vence": "2026-12-05T17:00:21.000Z",
-   "video_bytes": 15038632,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00377.mp4",
-   "viral": false
-  },
-  "entrevistas:job00379|tiktok": {
-   "actualizado": "2026-12-03T23:20:15.000Z",
-   "buffer_id": "6b11d886f5181b764b4f0108",
-   "categoria": "",
-   "clave": "entrevistas:job00379|tiktok",
-   "creado": "2026-12-03T17:40:15.000Z",
-   "dueAt": "2026-12-03T22:03:15.000Z",
-   "enviado": "2026-12-03T22:04:55.389Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-03T17:40:15.000Z",
-   "id": "entrevistas:job00379",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7715201934172392705",
-   "metricas": {
-    "averageTimeWatched": 3.27,
-    "comments": 0,
-    "engagementRate": 1.63,
-    "reach": 119,
-    "reactions": 2,
-    "shares": 0,
-    "totalTimeWatched": 8.77,
-    "views": 123
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Romina de San Celedonio: heladas y daño en el trigo\n\nRomina de San Celedonio, jefa de la Agencia Local del INTA Chivilcoy, explicó cómo las heladas tardías de septiembre y octubre dañaron los cultivos de trigo. Señaló que se esperan pérdidas de rendimiento y atrasos en la cosecha de la región.\n\nhttps://youtu.be/uKUGdQqZ6Ow\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Romina de San Celedonio: heladas y daño en el trigo",
-   "urgente": false,
-   "vence": "2026-12-05T17:40:15.000Z",
-   "video_bytes": 17900184,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00379.mp4",
    "viral": false
   },
   "entrevistas:job00383|tiktok": {
@@ -12600,6 +12576,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:821d0dfe-fb75-465b-bef5-2e8d85de6131|x": {
+   "actualizado": "2026-12-13T23:20:15.000Z",
+   "buffer_id": "",
+   "clave": "web:821d0dfe-fb75-465b-bef5-2e8d85de6131|x",
+   "creado": "2026-12-13T23:20:15.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-13T23:08:34.161Z",
+   "id": "web:821d0dfe-fb75-465b-bef5-2e8d85de6131",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Argentino se consagró campeón en la categoría femenino Sub-17",
+   "urgente": false,
+   "vence": "2026-12-14T03:08:34.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:8359030b-e332-4b77-ad36-62370dbcff72|x": {
    "actualizado": "2026-12-08T13:00:23.000Z",
    "buffer_id": "6b17e7f007c0aaa851db3a0f",
@@ -14651,30 +14652,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|x",
-   "cuando": "2026-12-06T01:00:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2129366008628437194"
-  },
-  {
-   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|x",
-   "cuando": "2026-12-06T01:00:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2129370875681972715"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok",
-   "cuando": "2026-12-06T01:00:21.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7715984167405767942"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|x",
-   "cuando": "2026-12-06T01:00:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2129360880517140962"
-  },
   {
    "clave": "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada|x",
    "cuando": "2026-12-06T02:20:26.000Z",
@@ -18808,6 +18785,37 @@
    "cuando": "2026-12-13T21:20:21.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7718897201107324212"
+  },
+  {
+   "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|x",
+   "cuando": "2026-12-13T23:20:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok",
+   "cuando": "2026-12-13T23:20:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:821d0dfe-fb75-465b-bef5-2e8d85de6131|x",
+   "cuando": "2026-12-13T23:20:17.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b1f28325764005428a85aa4",
+   "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|x",
+   "cuando": "2026-12-13T23:20:18.000Z",
+   "dueAt": "2026-12-13T23:22:30.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18882,6 +18890,7 @@
   "bot:video_claudia_mxls9f2dc4xr_01.mp4": "2026-12-13T12:20:20.000Z",
   "bot:video_claudia_mxlt0dwuwr2o_01.mp4": "2026-12-13T12:40:14.000Z",
   "bot:video_claudia_mxlvm25bcxkc_01.mp4": "2026-12-13T14:00:19.000Z",
+  "bot:video_claudia_mxmfve4mewz4_01.mp4": "2026-12-13T23:20:15.000Z",
   "bot:video_matias-zucchi_mwfmoy2xhrta_01.mp4": "2026-11-14T00:00:20.000Z",
   "bot:video_matias-zucchi_mwh4j79aklgu_01.mp4": "2026-11-15T01:20:17.000Z",
   "bot:video_matias-zucchi_mwi2eoljergp_01.mp4": "2026-11-15T17:00:25.000Z",
@@ -19089,7 +19098,6 @@
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos": "2026-12-13T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/choque-entre-autos-en-chacabuco.html": "2026-11-23T02:20:14.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/11/confrontacion-con-un-herido-en-un.html": "2026-11-13T23:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/dano-incendiario-en-la-noche-de.html": "2026-11-23T09:00:30.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/dos-salidas-de-bomberos-por-emergencias.html": "2026-11-28T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/emergencia-y-choque-en-chacabuco.html": "2026-11-22T09:00:16.000Z",
@@ -19412,6 +19420,7 @@
   "web:805ea18c-74c6-4000-b8da-d8365794e47c": "2026-11-16T00:20:15.000Z",
   "web:8137827c-f8be-4605-b572-6f65a9b4bfb3": "2026-11-22T20:20:12.000Z",
   "web:8162da88-01db-46d7-87fa-726c1c5296b5": "2026-12-07T09:03:19.000Z",
+  "web:821d0dfe-fb75-465b-bef5-2e8d85de6131": "2026-12-13T23:20:15.000Z",
   "web:82c6f999-2e95-44a6-8a0a-611e9c4d8d0e": "2026-11-20T09:03:47.000Z",
   "web:8359030b-e332-4b77-ad36-62370dbcff72": "2026-12-08T09:20:17.000Z",
   "web:841d00fd-b214-46ee-a3f1-d72cef071a33": "2026-12-01T09:09:13.000Z",
