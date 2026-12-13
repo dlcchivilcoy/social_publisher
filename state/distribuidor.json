@@ -390,6 +390,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f470e87f74bca9d1.mp4",
    "youtube_url": "https://www.youtube.com/shorts/2SU3yw0FJgk"
   },
+  "bot:video_claudia_mxls9f2dc4xr_01.mp4": {
+   "descripcion": "Se puso en marcha la segunda edición del Triatlón Chivilcoy.\n\nLa competencia deportiva inició formalmente en nuestra ciudad, convocando nuevamente a la actividad vinculada a esta disciplina combinada.",
+   "duracion_seg": 43.6,
+   "generado": "2026-12-13T12:10:23.000Z",
+   "id": "bot:video_claudia_mxls9f2dc4xr_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Comenzó la segunda edición del Triatlon Chivilcoy",
+   "urgente": false,
+   "video_bytes": 14468714,
+   "video_mb": 13.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_828b2865366c7ddc.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/jQgR5ktshgU"
+  },
   "bot:video_matias-zucchi_mx9mofcg5y81_01.mp4": {
    "descripcion": "Se presentó la segunda edición del Triatlón Chivilcoy, una destacada propuesta deportiva que tendrá lugar el próximo domingo 13 de diciembre a partir de las 8 horas.\n\nLa competencia tendrá su epicentro en las instalaciones del Club Racing, reuniendo a deportistas locales y de la zona para disputar la prueba combinada.\n\nLa organización está a cargo del Club Ciclista Chivilcoy, Racing Natación y el Círculo de Atletas, entidades que trabajan de manera conjunta en el desarrollo del evento.\n\nAsimismo, la iniciativa deportiva cuenta con el acompañamiento de la Municipalidad de Chivilcoy.",
    "duracion_seg": 109.3,
@@ -3782,25 +3803,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/colision-e-incendio-chivilcoy-jornada-accidentada-en-las-rutas-5-y-30",
    "volanta": "Colisión e incendio"
   },
-  "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: El Teatro La Cueva cierra el año con obras locales y la visita de Gustavo Garzón CHIVILCOY.– El Teatro La Cueva transita las últimas semanas de su temporada con una cartelera cargada que conjuga las presentaciones finales de sus talleres anuales, la recepción de elencos independientes de la región y la llegada de figuras reconocidas a nivel nacional. En los estudios de Radio del Centro, Carla Tomasini, presidenta de la comisión directiva de la sala de calle Rossetti, y Norberto...",
-   "generado": "2026-12-03T09:02:38.518Z",
-   "id": "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_e8cbcdb1d3b2491fb2b2710690c312ef~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/actividad-de-diciembre-chivilcoy-el-teatro-la-cueva-cierra-el-ano-con",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: El Teatro La Cueva cierra el año con obras locales y la visita de Gustavo Garzón",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/actividad-de-diciembre-chivilcoy-el-teatro-la-cueva-cierra-el-ano-con",
-   "volanta": "Actividad de diciembre"
-  },
   "web:92f4ad99-193f-454c-a3a7-3bea882f4111": {
    "categoria": "",
    "descripcion": "Diario La Campaña y Radio del Centro rectifican la información publicada sobre un supuesto cierre de la empresa. Plantium comunicó a nuestra redacción…",
@@ -4048,6 +4050,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/educacion-suteba-chivilcoy-con-acciones-concretas-sobre-la-defensa",
    "volanta": "Educación"
   },
+  "web:a6073c29-f1db-440f-af8f-bb068a06f874": {
+   "categoria": "",
+   "descripcion": "Comenzó la segunda edición del Triatlon Chivilcoy Comenzó la segunda edición del Triatlon Chivilcoy.",
+   "generado": "2026-12-13T12:07:25.358Z",
+   "id": "web:a6073c29-f1db-440f-af8f-bb068a06f874",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_debcb909f7a346b0b0930413046bf6bf~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Comenzó la segunda edición del Triatlon Chivilcoy",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
+   "volanta": "Chivilcoy · Deportes"
+  },
   "web:a6297221-3fa5-4dc9-a0b6-ccc66751f10c": {
    "categoria": "",
    "descripcion": "Biaus celebró la primera edición de la fiesta Biaus al Disco La localidad de Biaus vivió una jornada a pura celebración con la primera edición de «Biaus al Disco», una propuesta organizada por la propia comunidad del pueblo que contó con un gran acompañamiento del público y un clima que también se sumó a la fiesta. La actividad ofreció una variada agenda para disfrutar en familia: exposición de autos y motos clásicas, concurso de comidas al disco, puestos de artesanías y gastronomía, además...",
@@ -4085,25 +4106,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-comercio-chivilcoy-chacinados-el-pato-inauguro-su-nuevo",
    "volanta": "Chivilcoy · Comercio"
-  },
-  "web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Andrés Rolandelli analizó una nueva consagración de Colón tras quedarse con el Torneo Clausura de Primera El básquetbol chivilcoyano vivió una jornada de festejos con la definición del Torneo Clausura organizado por la Asociación Básquetbol Chivilcoy. En un marco multitudinario, el Club Deportivo Colón volvió a coronarse campeón de la división superior luego de adjudicarse el tercer y definitorio punto de la serie final frente a Racing Club. En el Estadio ‘Oscar y Alfredo Barca’,...",
-   "generado": "2026-12-03T09:02:51.843Z",
-   "id": "web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_00abb41e762c4a1c8f7b9109e27247ad~mv2.jpeg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/basquetbol-chivilcoy-andres-rolandelli-analizo-una-nueva-consagracion",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Andrés Rolandelli analizó una nueva consagración de Colón tras quedarse con el Torneo Clausura de Primera",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquetbol-chivilcoy-andres-rolandelli-analizo-una-nueva-consagracion",
-   "volanta": "Basquetbol"
   },
   "web:a9a8c502-50b1-44b8-b998-3ad610131e32": {
    "categoria": "",
@@ -4237,25 +4239,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-amateur-chivilcoy-pelusa-fc-grito-campeon-en-la-copa-de-oro",
    "volanta": "Fútbol Amateur"
-  },
-  "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf": {
-   "categoria": "",
-   "descripcion": "DIA DEL EUSKERA Mañana, 3 de diciembre, celebramos el Día del Euskera, Euskararen Eguna. El euskera es una lengua única en el mundo. No viene del latín ni se parece a ninguna otra. Es la lengua que trajeron nuestros abuelos cuando llegaron a Chivilcoy, y que seguimos cuidando en el Centro Vasco. Si hay algo que lo representa bien, es el txantxangorri, el petirrojo. Ese pajarito chiquito, de pecho rojo, que canta aunque haga frío. El txantxangorri fue elegido como símbolo del euskera porque,...",
-   "generado": "2026-12-03T09:02:42.556Z",
-   "id": "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_c89e90fca597423c901fedb881b6c926~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/pedido-de-publicacion-dia-del-euskera",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "DIA DEL EUSKERA",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/pedido-de-publicacion-dia-del-euskera",
-   "volanta": "Pedido de Publicación"
   },
   "web:b3e5a36c-affa-475d-aa49-87dbc303c50d": {
    "categoria": "",
@@ -6260,6 +6243,62 @@
    "vence": "2026-12-10T18:59:39.000Z",
    "video_bytes": 16816673,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f470e87f74bca9d1.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok": {
+   "actualizado": "2026-12-13T12:20:20.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok",
+   "creado": "2026-12-13T12:20:20.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-13T12:10:23.000Z",
+   "id": "bot:video_claudia_mxls9f2dc4xr_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Comenzó la segunda edición del Triatlon Chivilcoy\n\nSe puso en marcha la segunda edición del Triatlón Chivilcoy. La competencia deportiva inició formalmente en nuestra ciudad, convocando nuevamente a la actividad vinculada a esta disciplina combinada.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Comenzó la segunda edición del Triatlon Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-15T12:10:23.000Z",
+   "video_bytes": 14468714,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_828b2865366c7ddc.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxls9f2dc4xr_01.mp4|x": {
+   "actualizado": "2026-12-13T12:20:20.000Z",
+   "buffer_id": "6b1e8d854e5641fbccbe2ade",
+   "clave": "bot:video_claudia_mxls9f2dc4xr_01.mp4|x",
+   "creado": "2026-12-13T12:20:20.000Z",
+   "dueAt": "2026-12-13T12:22:05.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-13T12:10:23.000Z",
+   "id": "bot:video_claudia_mxls9f2dc4xr_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
+   "noticia": "nota:chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Comenzó la segunda edición del Triatlon Chivilcoy\n\nSe puso en marcha la segunda edición del Triatlón Chivilcoy. La competencia deportiva inició formalmente en nuestra ciudad, convocando nuevamente a la actividad vinculada a esta disciplina combinada.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Comenzó la segunda edición del Triatlon Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-13T14:10:23.000Z",
+   "video_bytes": 14468714,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_828b2865366c7ddc.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mx9mofcg5y81_01.mp4|tiktok": {
@@ -13146,44 +13185,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x": {
-   "actualizado": "2026-12-03T12:00:31.000Z",
-   "buffer_id": "6b11390baca4f99f4ed6026f",
-   "clave": "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772|x",
-   "creado": "2026-12-03T09:14:26.000Z",
-   "dueAt": "2026-12-03T11:04:29.000Z",
-   "enviado": "2026-12-03T11:04:31.200Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-03T09:02:38.518Z",
-   "id": "web:8e707443-1b8f-4d0f-ad1a-9b1a412e8772",
-   "ig_hora": "2026-12-03T11:04:14.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2128445266650952034",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 24,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/actividad-de-diciembre-chivilcoy-el-teatro-la-cueva-cierra-el-ano-con",
-   "noticia": "nota:actividad-de-diciembre-chivilcoy-el-teatro-la-cueva-cierra-el-ano-con",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: El Teatro La Cueva cierra el año con obras locales y la visita de Gustavo Garzón\n\nEl espacio transita el final de su temporada con muestras de talleres anuales, obras de elencos regionales y la presencia de figuras destacadas a nivel nacional.\n\nhttps://www.diariolacampaña.com.ar/n/actividad-de-diciembre-chivilcoy-el-teatro-la-cueva-cierra-el-ano-con",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: El Teatro La Cueva cierra el año con obras locales y la visita de Gustavo Garzón",
-   "urgente": false,
-   "vence": "2026-12-03T13:02:38.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:92f4ad99-193f-454c-a3a7-3bea882f4111|x": {
    "actualizado": "2026-12-04T22:00:28.000Z",
    "buffer_id": "",
@@ -13605,6 +13606,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:a6073c29-f1db-440f-af8f-bb068a06f874|x": {
+   "actualizado": "2026-12-13T12:20:20.000Z",
+   "buffer_id": "",
+   "clave": "web:a6073c29-f1db-440f-af8f-bb068a06f874|x",
+   "creado": "2026-12-13T12:20:20.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-13T12:07:25.358Z",
+   "id": "web:a6073c29-f1db-440f-af8f-bb068a06f874",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
+   "noticia": "nota:chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Comenzó la segunda edición del Triatlon Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-13T16:07:25.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:a6297221-3fa5-4dc9-a0b6-ccc66751f10c|x": {
    "actualizado": "2026-12-07T16:00:23.000Z",
    "buffer_id": "",
@@ -13651,44 +13677,6 @@
    "titulo": "Chivilcoy: Chacinados El Pato inauguró su nuevo local en la avenida Colón",
    "urgente": false,
    "vence": "2026-12-09T04:49:52.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c|x": {
-   "actualizado": "2026-12-03T12:00:31.000Z",
-   "buffer_id": "6b114261c5c8f57f7ed7bd66",
-   "clave": "web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c|x",
-   "creado": "2026-12-03T09:14:26.000Z",
-   "dueAt": "2026-12-03T11:49:49.000Z",
-   "enviado": "2026-12-03T11:50:03.812Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-03T09:02:51.843Z",
-   "id": "web:a8aa1261-49a1-41e6-aa34-ddfc8f633a2c",
-   "ig_hora": "2026-12-03T11:49:14.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2128456727464919523",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 2.78,
-    "impressions": 36,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/basquetbol-chivilcoy-andres-rolandelli-analizo-una-nueva-consagracion",
-   "noticia": "nota:basquetbol-chivilcoy-andres-rolandelli-analizo-una-nueva-consagracion",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Andrés Rolandelli analizó una nueva consagración de Colón tras quedarse con el Torneo Clausura de Primera\n\nEl Club Deportivo Colón se coronó campeón del Torneo Clausura tras vencer a Racing Club en la serie final.\n\nhttps://www.diariolacampaña.com.ar/n/basquetbol-chivilcoy-andres-rolandelli-analizo-una-nueva-consagracion",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Andrés Rolandelli analizó una nueva consagración de Colón tras quedarse con el Torneo Clausura de Primera",
-   "urgente": false,
-   "vence": "2026-12-03T13:02:51.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -13929,44 +13917,6 @@
    "titulo": "Chivilcoy: Pelusa FC gritó campeón en la Copa de Oro del TACH y se metió en la superfinal anual",
    "urgente": false,
    "vence": "2026-12-08T13:09:07.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x": {
-   "actualizado": "2026-12-03T12:00:31.000Z",
-   "buffer_id": "6b113db6866f0719aa47e61a",
-   "clave": "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf|x",
-   "creado": "2026-12-03T09:14:26.000Z",
-   "dueAt": "2026-12-03T11:19:14.000Z",
-   "enviado": "2026-12-03T11:19:16.057Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-03T09:02:42.556Z",
-   "id": "web:b3d6cc81-bde9-4b17-af9a-2658caa4ebaf",
-   "ig_hora": "2026-12-03T11:19:14.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2128448978500956655",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 16,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/pedido-de-publicacion-dia-del-euskera",
-   "noticia": "nota:pedido-de-publicacion-dia-del-euskera",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "DIA DEL EUSKERA\n\nEl euskera es una lengua única en el mundo que no proviene del latín ni se parece a ninguna otra. En Chivilcoy, el Centro Vasco cuida este idioma que trajeron sus abuelos y que tiene al petirrojo como símbolo.\n\nhttps://www.diariolacampaña.com.ar/n/pedido-de-publicacion-dia-del-euskera",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "DIA DEL EUSKERA",
-   "urgente": false,
-   "vence": "2026-12-03T13:02:42.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -15188,34 +15138,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|x",
-   "cuando": "2026-12-05T23:40:31.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2129355911709794762"
-  },
-  {
-   "buffer_id": "6b14a0f06f7991d6c5f33f76",
-   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|x",
-   "cuando": "2026-12-05T23:40:32.000Z",
-   "dueAt": "2026-12-05T23:42:33.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b14a0f06f7991d6c5f33fc9",
-   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|x",
-   "cuando": "2026-12-05T23:40:32.000Z",
-   "dueAt": "2026-12-05T23:48:47.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|x",
-   "cuando": "2026-12-06T00:00:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
   {
    "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok",
    "cuando": "2026-12-06T00:00:30.000Z",
@@ -19344,6 +19266,37 @@
    "cuando": "2026-12-13T09:00:23.000Z",
    "evento": "vencido",
    "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "bot:video_claudia_mxls9f2dc4xr_01.mp4|x",
+   "cuando": "2026-12-13T12:20:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok",
+   "cuando": "2026-12-13T12:20:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:a6073c29-f1db-440f-af8f-bb068a06f874|x",
+   "cuando": "2026-12-13T12:20:20.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b1e8d854e5641fbccbe2ade",
+   "clave": "bot:video_claudia_mxls9f2dc4xr_01.mp4|x",
+   "cuando": "2026-12-13T12:20:21.000Z",
+   "dueAt": "2026-12-13T12:22:05.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19415,6 +19368,7 @@
   "bot:video_claudia_mxghmhab7jkz_01.mp4": "2026-12-09T19:20:25.000Z",
   "bot:video_claudia_mxgqvzfqgykp_01.mp4": "2026-12-09T23:40:15.000Z",
   "bot:video_claudia_mxhsbt7wcu89_01.mp4": "2026-12-10T17:00:20.000Z",
+  "bot:video_claudia_mxls9f2dc4xr_01.mp4": "2026-12-13T12:20:20.000Z",
   "bot:video_matias-zucchi_mwfmoy2xhrta_01.mp4": "2026-11-14T00:00:20.000Z",
   "bot:video_matias-zucchi_mwh4j79aklgu_01.mp4": "2026-11-15T01:20:17.000Z",
   "bot:video_matias-zucchi_mwi2eoljergp_01.mp4": "2026-11-15T17:00:25.000Z",
@@ -20011,6 +19965,7 @@
   "web:a4823f3c-46dd-4a8c-9a71-501999b7f1fe": "2026-12-07T09:03:19.000Z",
   "web:a4e25ed5-1c88-4302-98e1-8c2d3b25eb57": "2026-12-04T15:00:20.000Z",
   "web:a55e4150-4491-450e-9e82-437500829286": "2026-11-29T00:20:13.000Z",
+  "web:a6073c29-f1db-440f-af8f-bb068a06f874": "2026-12-13T12:20:20.000Z",
   "web:a6297221-3fa5-4dc9-a0b6-ccc66751f10c": "2026-12-07T16:00:23.000Z",
   "web:a7006b82-c26d-419f-8d32-75902a38cfde": "2026-11-25T09:03:59.000Z",
   "web:a779061d-2d5c-497e-8041-c0aa8dea937b": "2026-12-09T01:00:18.000Z",
