@@ -4948,11 +4948,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 71,
+  "con_metricas": 48,
   "disponible": true,
-  "enviados": 71,
+  "enviados": 48,
   "motivo": "",
-  "visto": "2026-12-12T15:20:17.000Z"
+  "visto": "2026-12-13T15:20:23.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -6163,14 +6163,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717830740242648338",
    "metricas": {
-    "averageTimeWatched": 7.28,
+    "averageTimeWatched": 7.22,
     "comments": 0,
-    "engagementRate": 1.18,
-    "reach": 0,
+    "engagementRate": 1.15,
+    "reach": 233,
     "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 49.22,
-    "views": 254
+    "totalTimeWatched": 49.67,
+    "views": 262
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy",
    "origen": "bot",
@@ -6226,6 +6226,16 @@
    "id": "bot:video_claudia_mxls9f2dc4xr_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718778696496139541",
+   "metricas": {
+    "averageTimeWatched": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0,
+    "views": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6254,6 +6264,14 @@
    "id": "bot:video_claudia_mxls9f2dc4xr_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2132088730760474915",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
    "noticia": "nota:chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
    "origen": "bot",
@@ -6284,6 +6302,16 @@
    "id": "bot:video_claudia_mxlt0dwuwr2o_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718774151544065332",
+   "metricas": {
+    "averageTimeWatched": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0,
+    "views": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6312,6 +6340,14 @@
    "id": "bot:video_claudia_mxlt0dwuwr2o_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2132093880916906419",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una",
    "noticia": "nota:chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una",
    "origen": "bot",
@@ -6369,6 +6405,14 @@
    "id": "bot:video_claudia_mxlvm25bcxkc_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2132114514577387685",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
    "noticia": "nota:chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
    "origen": "bot",
@@ -6704,14 +6748,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718201779912985862",
    "metricas": {
-    "averageTimeWatched": 6.61,
+    "averageTimeWatched": 8.4,
     "comments": 0,
-    "engagementRate": 1.92,
+    "engagementRate": 1.85,
     "reach": 0,
-    "reactions": 9,
+    "reactions": 13,
     "shares": 0,
-    "totalTimeWatched": 45.5,
-    "views": 469
+    "totalTimeWatched": 95.58,
+    "views": 702
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-bomberos-voluntarios-acudieron-por-un",
    "origen": "bot",
@@ -6745,7 +6789,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 35,
+    "impressions": 56,
     "reactions": 0,
     "reposts": 0
    },
@@ -6780,14 +6824,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718403068232043777",
    "metricas": {
-    "averageTimeWatched": 0,
+    "averageTimeWatched": 7.36,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 1.63,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 7,
     "shares": 0,
-    "totalTimeWatched": 0,
-    "views": 0
+    "totalTimeWatched": 66.55,
+    "views": 430
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
    "origen": "bot",
@@ -6820,8 +6864,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5.56,
-    "impressions": 18,
+    "engagementRate": 2.56,
+    "impressions": 39,
     "reactions": 0,
     "reposts": 1
    },
@@ -8530,12 +8574,12 @@
    "metricas": {
     "averageTimeWatched": 2.74,
     "comments": 0,
-    "engagementRate": 0.92,
-    "reach": 0,
+    "engagementRate": 0.91,
+    "reach": 217,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 11.28,
-    "views": 218
+    "totalTimeWatched": 11.3,
+    "views": 220
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8569,7 +8613,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 31,
+    "impressions": 34,
     "reactions": 0,
     "reposts": 0
    },
@@ -8680,14 +8724,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717804609938443538",
    "metricas": {
-    "averageTimeWatched": 4.83,
+    "averageTimeWatched": 4.85,
     "comments": 0,
-    "engagementRate": 0.56,
-    "reach": 0,
+    "engagementRate": 0.54,
+    "reach": 32,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 18.12,
-    "views": 177
+    "totalTimeWatched": 18.82,
+    "views": 186
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8809,14 +8853,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717809842554981640",
    "metricas": {
-    "averageTimeWatched": 5.82,
+    "averageTimeWatched": 5.83,
     "comments": 0,
     "engagementRate": 0.27,
     "reach": 19,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 43.13,
-    "views": 365
+    "totalTimeWatched": 43.52,
+    "views": 368
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8850,7 +8894,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 13,
+    "impressions": 14,
     "reactions": 0,
     "reposts": 0
    },
@@ -8885,14 +8929,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717799421571878162",
    "metricas": {
-    "averageTimeWatched": 6.5,
+    "averageTimeWatched": 6.46,
     "comments": 0,
-    "engagementRate": 1.43,
-    "reach": 0,
+    "engagementRate": 1.41,
+    "reach": 18,
     "reactions": 5,
     "shares": 0,
-    "totalTimeWatched": 52.72,
-    "views": 349
+    "totalTimeWatched": 52.92,
+    "views": 354
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8926,7 +8970,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 25,
+    "impressions": 31,
     "reactions": 0,
     "reposts": 0
    },
@@ -8967,8 +9011,8 @@
     "reach": 22,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 46.28,
-    "views": 363
+    "totalTimeWatched": 46.72,
+    "views": 366
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9002,7 +9046,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 45,
+    "impressions": 48,
     "reactions": 0,
     "reposts": 0
    },
@@ -9037,14 +9081,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7717789323097050389",
    "metricas": {
-    "averageTimeWatched": 5.87,
+    "averageTimeWatched": 5.85,
     "comments": 0,
-    "engagementRate": 1.17,
-    "reach": 20,
+    "engagementRate": 1.16,
+    "reach": 426,
     "reactions": 5,
     "shares": 0,
-    "totalTimeWatched": 49.78,
-    "views": 427
+    "totalTimeWatched": 49.83,
+    "views": 430
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9078,7 +9122,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 36,
+    "impressions": 40,
     "reactions": 0,
     "reposts": 0
    },
@@ -9113,14 +9157,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718180850025663796",
    "metricas": {
-    "averageTimeWatched": 3.86,
+    "averageTimeWatched": 4.63,
     "comments": 0,
-    "engagementRate": 2.74,
+    "engagementRate": 1.34,
     "reach": 0,
-    "reactions": 2,
+    "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 4.57,
-    "views": 73
+    "totalTimeWatched": 16.57,
+    "views": 224
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9153,10 +9197,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 15,
+    "engagementRate": 5,
+    "impressions": 20,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "",
    "noticia": "titulo:chivilcoy-clubes-contencion-vanesa-vitale",
@@ -9189,14 +9233,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718175774053797138",
    "metricas": {
-    "averageTimeWatched": 6.4,
+    "averageTimeWatched": 5.13,
     "comments": 0,
-    "engagementRate": 4.3,
-    "reach": 0,
-    "reactions": 4,
+    "engagementRate": 3.13,
+    "reach": 31,
+    "reactions": 7,
     "shares": 0,
-    "totalTimeWatched": 11.08,
-    "views": 93
+    "totalTimeWatched": 19.85,
+    "views": 224
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9230,7 +9274,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 31,
+    "impressions": 35,
     "reactions": 0,
     "reposts": 0
    },
@@ -9265,14 +9309,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718170586316279060",
    "metricas": {
-    "averageTimeWatched": 5.64,
+    "averageTimeWatched": 8.57,
     "comments": 0,
-    "engagementRate": 1.61,
-    "reach": 0,
-    "reactions": 3,
+    "engagementRate": 0.94,
+    "reach": 20,
+    "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 12.58,
-    "views": 186
+    "totalTimeWatched": 51.12,
+    "views": 425
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9305,10 +9349,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 29,
+    "engagementRate": 2.86,
+    "impressions": 35,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "",
    "noticia": "titulo:adrian-levantar-mito-pesas-salvatori",
@@ -9341,14 +9385,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718155211792977172",
    "metricas": {
-    "averageTimeWatched": 4.21,
+    "averageTimeWatched": 4.18,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 29,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 8.05,
-    "views": 88
+    "totalTimeWatched": 13.85,
+    "views": 145
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9381,8 +9425,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 4.17,
-    "impressions": 24,
+    "engagementRate": 2.86,
+    "impressions": 35,
     "reactions": 0,
     "reposts": 1
    },
@@ -9417,14 +9461,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718165490727685397",
    "metricas": {
-    "averageTimeWatched": 3.94,
+    "averageTimeWatched": 3.75,
     "comments": 0,
     "engagementRate": 0,
     "reach": 0,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 7.6,
-    "views": 163
+    "totalTimeWatched": 21.03,
+    "views": 347
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9458,7 +9502,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 40,
+    "impressions": 49,
     "reactions": 0,
     "reposts": 0
    },
@@ -9493,14 +9537,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718160153899584786",
    "metricas": {
-    "averageTimeWatched": 4.01,
+    "averageTimeWatched": 3.39,
     "comments": 0,
-    "engagementRate": 1.16,
+    "engagementRate": 0.64,
     "reach": 0,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 5.62,
-    "views": 86
+    "totalTimeWatched": 7.97,
+    "views": 156
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9533,10 +9577,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 33,
+    "engagementRate": 2.44,
+    "impressions": 41,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "",
    "noticia": "titulo:afuera-competir-injusticias-logros-macarena-rienzo",
@@ -9811,7 +9855,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 44,
+    "impressions": 46,
     "reactions": 0,
     "reposts": 0
    },
@@ -10328,7 +10372,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 19,
+    "impressions": 50,
     "reactions": 0,
     "reposts": 0
    },
@@ -10916,8 +10960,8 @@
    "metricas": {
     "clicks": 1,
     "comments": 0,
-    "engagementRate": 20,
-    "impressions": 20,
+    "engagementRate": 19.05,
+    "impressions": 21,
     "reactions": 1,
     "reposts": 2
    },
@@ -11092,8 +11136,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 10.71,
-    "impressions": 56,
+    "engagementRate": 10.53,
+    "impressions": 57,
     "reactions": 2,
     "reposts": 3
    },
@@ -11772,10 +11816,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 23,
+    "engagementRate": 3.45,
+    "impressions": 29,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/handball-independiente-campeon-en-infantiles-varones-en-el-super-4-de",
    "noticia": "nota:handball-independiente-campeon-en-infantiles-varones-en-el-super-4-de",
@@ -11900,10 +11944,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 3.13,
-    "impressions": 32,
+    "engagementRate": 5.41,
+    "impressions": 37,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/orden-judicial-podrian-embargar-a-la-liga-chivilcoyana-de-futbol-por",
    "noticia": "nota:orden-judicial-podrian-embargar-a-la-liga-chivilcoyana-de-futbol-por",
@@ -12029,8 +12073,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5.88,
-    "impressions": 17,
+    "engagementRate": 3.85,
+    "impressions": 26,
     "reactions": 0,
     "reposts": 1
    },
@@ -12250,10 +12294,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 23,
+    "engagementRate": 3.7,
+    "impressions": 27,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-con-presentes-opuestos-racing-de-chivilcoy-visita-este-sabado",
    "noticia": "nota:basquet-con-presentes-opuestos-racing-de-chivilcoy-visita-este-sabado",
@@ -12760,8 +12804,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 3.23,
-    "impressions": 31,
+    "engagementRate": 2.94,
+    "impressions": 34,
     "reactions": 0,
     "reposts": 0
    },
@@ -13247,8 +13291,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 6.67,
-    "impressions": 15,
+    "engagementRate": 6.25,
+    "impressions": 16,
     "reactions": 0,
     "reposts": 0
    },
@@ -13314,7 +13358,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 37,
+    "impressions": 39,
     "reactions": 0,
     "reposts": 0
    },
@@ -13814,10 +13858,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 23,
+    "engagementRate": 4,
+    "impressions": 25,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/iniciativa-solidaria-chivilcoy-corazon-carmesi-organiza-una",
    "noticia": "nota:iniciativa-solidaria-chivilcoy-corazon-carmesi-organiza-una",
@@ -14380,10 +14424,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 8.33,
-    "impressions": 24,
+    "engagementRate": 9.38,
+    "impressions": 32,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/entrenamiento-y-recreacion-chivilcoy-judo-inclusivo-preparan-un",
    "noticia": "nota:entrenamiento-y-recreacion-chivilcoy-judo-inclusivo-preparan-un",
