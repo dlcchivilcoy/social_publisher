@@ -432,6 +432,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_469cb67c17d4762d.mp4",
    "youtube_url": "https://www.youtube.com/shorts/yEvD1ASxC_A"
   },
+  "bot:video_claudia_mxlvm25bcxkc_01.mp4": {
+   "descripcion": "Se disputa la definición del Triangular Final correspondiente a la categoría Sub 17 Femenino, certamen que reúne a destacados equipos de la región.\n\nEn esta instancia decisiva de la competencia se miden el Club Atlético Argentino de Chivilcoy, Gimnasia de Pergamino y Sportivo Rojas, buscando consagrarse en la categoría.",
+   "duracion_seg": 83.3,
+   "generado": "2026-12-13T13:42:48.000Z",
+   "id": "bot:video_claudia_mxlvm25bcxkc_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Argentino disputa el Triangular Final Sub 17 Femenino",
+   "urgente": false,
+   "video_bytes": 14038521,
+   "video_mb": 13.4,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_4343a8b817ae9a66.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/iFiSojntOCQ"
+  },
   "bot:video_matias-zucchi_mx9mofcg5y81_01.mp4": {
    "descripcion": "Se presentó la segunda edición del Triatlón Chivilcoy, una destacada propuesta deportiva que tendrá lugar el próximo domingo 13 de diciembre a partir de las 8 horas.\n\nLa competencia tendrá su epicentro en las instalaciones del Club Racing, reuniendo a deportistas locales y de la zona para disputar la prueba combinada.\n\nLa organización está a cargo del Club Ciclista Chivilcoy, Racing Natación y el Círculo de Atletas, entidades que trabajan de manera conjunta en el desarrollo del evento.\n\nAsimismo, la iniciativa deportiva cuenta con el acompañamiento de la Municipalidad de Chivilcoy.",
    "duracion_seg": 109.3,
@@ -4887,6 +4908,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-amateur-chivilcoy-pelusa-fc-se-llevo-todos-los-premios",
    "volanta": "Fútbol Amateur"
+  },
+  "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Argentino disputa el Triangular Final Sub 17 Femenino Triangular Final Sub 17 Femenino con la participación de Argentino de Chivilcoy, Gimnasia de Pergamino y Sportivo Rojas.",
+   "generado": "2026-12-13T13:41:52.922Z",
+   "id": "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_51513029a85248c7be3c10f4ffca49c3~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Argentino disputa el Triangular Final Sub 17 Femenino",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
+   "volanta": "Chivilcoy · Deportes"
   }
  },
  "cuota": {
@@ -6285,6 +6325,62 @@
    "vence": "2026-12-13T14:29:01.000Z",
    "video_bytes": 4428054,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_469cb67c17d4762d.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok": {
+   "actualizado": "2026-12-13T14:00:19.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok",
+   "creado": "2026-12-13T14:00:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-13T13:42:48.000Z",
+   "id": "bot:video_claudia_mxlvm25bcxkc_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Argentino disputa el Triangular Final Sub 17 Femenino\n\nSe disputa la definición del Triangular Final correspondiente a la categoría Sub 17 Femenino, certamen que reúne a destacados equipos de la región. En esta instancia decisiva de la competencia se miden el Club Atlético Argentino de Chivilcoy, Gimnasia de Pergamino y Sportivo Rojas, buscando consagrarse en la categoría.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Argentino disputa el Triangular Final Sub 17 Femenino",
+   "urgente": false,
+   "vence": "2026-12-15T13:42:48.000Z",
+   "video_bytes": 14038521,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_4343a8b817ae9a66.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_mxlvm25bcxkc_01.mp4|x": {
+   "actualizado": "2026-12-13T14:00:21.000Z",
+   "buffer_id": "6b1ea4f6bee0e9daaee4cb4e",
+   "clave": "bot:video_claudia_mxlvm25bcxkc_01.mp4|x",
+   "creado": "2026-12-13T14:00:19.000Z",
+   "dueAt": "2026-12-13T14:02:25.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-13T13:42:48.000Z",
+   "id": "bot:video_claudia_mxlvm25bcxkc_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Argentino disputa el Triangular Final Sub 17 Femenino\n\nClub Atlético Argentino de Chivilcoy, Gimnasia de Pergamino y Sportivo Rojas juegan la definición del certamen. Los equipos de la región buscan consagrarse en la categoría.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Argentino disputa el Triangular Final Sub 17 Femenino",
+   "urgente": false,
+   "vence": "2026-12-13T15:42:48.000Z",
+   "video_bytes": 14038521,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_4343a8b817ae9a66.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mx9mofcg5y81_01.mp4|tiktok": {
@@ -14938,40 +15034,34 @@
    "video_bytes": 0,
    "video_url": "",
    "viral": false
+  },
+  "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450|x": {
+   "actualizado": "2026-12-13T14:00:19.000Z",
+   "buffer_id": "",
+   "clave": "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450|x",
+   "creado": "2026-12-13T14:00:19.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-13T13:41:52.922Z",
+   "id": "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Argentino disputa el Triangular Final Sub 17 Femenino",
+   "urgente": false,
+   "vence": "2026-12-13T17:41:52.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|x",
-   "cuando": "2026-12-06T00:20:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|tiktok",
-   "cuando": "2026-12-06T00:20:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550|x",
-   "cuando": "2026-12-06T00:20:26.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b14aa4a1835e1e9e9fd8dce",
-   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|x",
-   "cuando": "2026-12-06T00:20:27.000Z",
-   "dueAt": "2026-12-06T00:22:26.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok",
    "cuando": "2026-12-06T01:00:21.000Z",
@@ -19097,6 +19187,37 @@
    "cuando": "2026-12-13T13:40:22.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2132093880916906419"
+  },
+  {
+   "clave": "bot:video_claudia_mxlvm25bcxkc_01.mp4|x",
+   "cuando": "2026-12-13T14:00:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok",
+   "cuando": "2026-12-13T14:00:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450|x",
+   "cuando": "2026-12-13T14:00:21.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b1ea4f6bee0e9daaee4cb4e",
+   "clave": "bot:video_claudia_mxlvm25bcxkc_01.mp4|x",
+   "cuando": "2026-12-13T14:00:23.000Z",
+   "dueAt": "2026-12-13T14:02:25.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19170,6 +19291,7 @@
   "bot:video_claudia_mxhsbt7wcu89_01.mp4": "2026-12-10T17:00:20.000Z",
   "bot:video_claudia_mxls9f2dc4xr_01.mp4": "2026-12-13T12:20:20.000Z",
   "bot:video_claudia_mxlt0dwuwr2o_01.mp4": "2026-12-13T12:40:14.000Z",
+  "bot:video_claudia_mxlvm25bcxkc_01.mp4": "2026-12-13T14:00:19.000Z",
   "bot:video_matias-zucchi_mwfmoy2xhrta_01.mp4": "2026-11-14T00:00:20.000Z",
   "bot:video_matias-zucchi_mwh4j79aklgu_01.mp4": "2026-11-15T01:20:17.000Z",
   "bot:video_matias-zucchi_mwi2eoljergp_01.mp4": "2026-11-15T17:00:25.000Z",
@@ -19928,6 +20050,7 @@
   "web:fc4b805b-a926-4c0b-b136-316a613a45ee": "2026-12-10T09:03:36.000Z",
   "web:fd5e3906-9aff-490a-890a-bfeb9d0339fe": "2026-11-26T09:06:23.000Z",
   "web:fe556d60-4cc4-452b-bf71-ab8a6a4dd680": "2026-11-27T00:00:17.000Z",
-  "web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d": "2026-11-28T00:00:20.000Z"
+  "web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d": "2026-11-28T00:00:20.000Z",
+  "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450": "2026-12-13T14:00:19.000Z"
  }
 }
