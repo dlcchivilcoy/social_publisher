@@ -17,7 +17,7 @@
     "sent": 2
    },
    "pausado": false,
-   "visto": "2026-12-13T13:40:22.000Z"
+   "visto": "2026-12-13T15:00:18.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 2
+    "sent": 3
    },
    "pausado": false,
-   "visto": "2026-12-13T13:40:22.000Z"
+   "visto": "2026-12-13T15:00:18.000Z"
   }
  },
  "contenidos": {
@@ -6356,18 +6356,19 @@
    "viral": false
   },
   "bot:video_claudia_mxlvm25bcxkc_01.mp4|x": {
-   "actualizado": "2026-12-13T14:00:21.000Z",
+   "actualizado": "2026-12-13T15:00:18.000Z",
    "buffer_id": "6b1ea4f6bee0e9daaee4cb4e",
    "clave": "bot:video_claudia_mxlvm25bcxkc_01.mp4|x",
    "creado": "2026-12-13T14:00:19.000Z",
    "dueAt": "2026-12-13T14:02:25.000Z",
+   "enviado": "2026-12-13T14:04:48.020Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-13T13:42:48.000Z",
    "id": "bot:video_claudia_mxlvm25bcxkc_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132114514577387685",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
    "noticia": "nota:chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
    "origen": "bot",
@@ -15063,12 +15064,6 @@
  },
  "registro": [
   {
-   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok",
-   "cuando": "2026-12-06T01:00:21.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7715980046309149972"
-  },
-  {
    "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|x",
    "cuando": "2026-12-06T01:00:21.000Z",
    "evento": "enviado",
@@ -19218,6 +19213,12 @@
    "cuando": "2026-12-13T14:00:23.000Z",
    "dueAt": "2026-12-13T14:02:25.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxlvm25bcxkc_01.mp4|x",
+   "cuando": "2026-12-13T15:00:23.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132114514577387685"
   }
  ],
  "tandas": {
@@ -19255,7 +19256,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-13",
- "ultima_sync": "2026-12-13T13:40:22.000Z",
+ "ultima_sync": "2026-12-13T15:00:18.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",

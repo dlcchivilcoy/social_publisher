@@ -1,19 +1,19 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 13/12/2026 11:40 (hora AR) · ACTIVO
+Actualizado: 13/12/2026 12:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-13)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 2 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 2 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 3 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 2 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -34,7 +34,6 @@ Actualizado: 13/12/2026 11:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-13T09:00 recibido web:e70e221d-7af2-405e-8684-fa16ab767945|x 
 - 2026-12-13T09:00 vencido policiales:https://laopinionline.ar/articulo/salto-detectaro espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-13T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-13T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva- espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -59,3 +58,4 @@ Actualizado: 13/12/2026 11:40 (hora AR) · ACTIVO
 - 2026-12-13T14:00 recibido bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok 
 - 2026-12-13T14:00 recibido web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-13T14:00 programado bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
+- 2026-12-13T15:00 enviado bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
