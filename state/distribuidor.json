@@ -1506,6 +1506,32 @@
    "volanta": "Operativo en Junín",
    "youtube_url": "https://youtube.com/shorts/qJuR9W3Qc0s"
   },
+  "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito": {
+   "categoria": "operativo_policial",
+   "descripcion": "Durante operativos realizados entre el viernes 12 de diciembre de 2026 por Germán Iriarte y fuerzas de seguridad, detectaron conductores alcoholizados, motos, autos y bicicletas en infracción.",
+   "distancia_km": 70.7,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-13T02:32:47.000Z",
+   "id": "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito",
+   "localidad": "Salto",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/salto-detectaron-tres-conductores-alcoholizados-y-retuvieron-38c2e1",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "La Dirección de Tránsito y Control Urbano de Salto llevó adelante operativos viales preventivos entre el viernes y el sábado en diversos puntos de la ciudad.\n\nLas medidas contaron con la participación del Grupo de Apoyo Departamental y derivaron en la retención de siete rodados por distintas infracciones.\n\nEntre los casos detectados se constataron tres conductores que circulaban con presencia de alcohol en sangre.\n\nLos vehículos incautados fueron llevados al predio comunal y quedaron bajo la órbita de la autoridad de faltas.\n\n📲 Más noticias de Salto en www.diariolacampaña.com.ar\n\n#Salto #Operativo #Policia #BuenosAires",
+   "tipo": "video",
+   "titulo": "Salto: tres alcoholemias positivas y siete rodados retenidos",
+   "urgente": false,
+   "video_bytes": 73187,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_06_pergamino_salto-tres-alcoholemias-positi.mp4",
+   "volanta": "Controles viales en Salto",
+   "youtube_url": "https://youtube.com/shorts/sZeI-fVyHoI"
+  },
   "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/": {
    "categoria": "otro_policial",
    "descripcion": "Un hombre identificado como Marcelo Daniel Tradatti falleció tras despistar su moto al atropellar un can en la ex Ruta 7 y calle 41.",
@@ -9890,6 +9916,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_10_junin_jun-n-seis-allanamientos-por-u.mp4",
    "viral": false
   },
+  "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito|x": {
+   "actualizado": "2026-12-13T02:40:14.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito|x",
+   "creado": "2026-12-13T02:40:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-13T02:32:47.000Z",
+   "id": "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/salto-detectaron-tres-conductores-alcoholizados-y-retuvieron-38c2e1",
+   "noticia": "nota:salto-detectaron-tres-conductores-alcoholizados-y-retuvieron-38c2e1",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Salto: tres alcoholemias positivas y siete rodados retenidos\n\nDurante operativos realizados entre el viernes 12 de diciembre de 2026 por Germán Iriarte y fuerzas de seguridad, detectaron conductores alcoholizados, motos, autos y bicicletas en infracción.\n\nhttps://www.diariolacampaña.com.ar/n/salto-detectaron-tres-conductores-alcoholizados-y-retuvieron-38c2e1",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Salto: tres alcoholemias positivas y siete rodados retenidos",
+   "urgente": false,
+   "vence": "2026-12-13T04:32:47.000Z",
+   "video_bytes": 73187,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_06_pergamino_salto-tres-alcoholemias-positi.mp4",
+   "viral": false
+  },
   "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/|x": {
    "actualizado": "2026-12-04T02:40:24.000Z",
    "buffer_id": "6b122367a1170022f5b10ef6",
@@ -15714,14 +15768,6 @@
   {
    "clave": "web:482a7726-c434-477d-8e53-5b479264cc3c|x",
    "cuando": "2026-12-05T23:20:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:482a7726-c434-477d-8e53-5b479264cc3c|x",
-   "cuando": "2026-12-05T23:20:21.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
   },
@@ -19874,6 +19920,14 @@
    "evento": "recibido",
    "motivo": "",
    "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito|x",
+   "cuando": "2026-12-13T02:40:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
   }
  ],
  "tandas": {
@@ -20121,6 +20175,7 @@
   "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto": "2026-12-05T02:40:17.000Z",
   "policiales:https://junin24.com/policiales/rapido-accionar-policial-en-junin-recuperan-una-motocicleta-robada-en-menos-de-dos-horas-tras-seguirla-por-las-camaras-del-com": "2026-11-18T00:40:14.000Z",
   "policiales:https://junin24.com/policiales/seis-allanamientos-en-junin-por-un-robo-secuestraron-cinco-celulares-y-aprehendieron-a-un-sospechoso": "2026-12-07T09:00:20.000Z",
+  "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito": "2026-12-13T02:40:14.000Z",
   "policiales:https://lobos24.com.ar/2026/11/24/informacion-de-prensa-cinco-procedimientos-policiales-en-lobos-demorados-por-robos-violacion-de-domicilio-y-desobediencia/": "2026-11-25T09:00:19.000Z",
   "policiales:https://lobos24.com.ar/2026/11/27/tres-sujetos-del-conurbano-aprehendidos-en-lobos-las-investigan-por-el-robo-de-ruedas-de-auxilio/": "2026-11-28T02:40:14.000Z",
   "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/": "2026-11-29T02:20:12.000Z",

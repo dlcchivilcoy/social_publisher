@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 12/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 12/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-12)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 12/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,15 @@ Actualizado: 12/12/2026 23:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
 - X · Reels policiales · 🔴 URGENTE · Emiten alerta naranja por tormentas fuertes para la madrugada del domingo en Cha — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Reels policiales · Salto: tres alcoholemias positivas y siete rodados retenidos — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Reels policiales · Choque y corte en la Ruta 5: un auto impactó contra un camión en un puente — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-11T23:00 recibido web:75b023f6-c43a-4d27-a6f5-07531931f0fa|x 
 - 2026-12-11T23:00 depurado web:75b023f6-c43a-4d27-a6f5-07531931f0fa|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-11T23:20 recibido web:8bbf23b4-5c1c-4478-b259-6705abf3f859|x 
 - 2026-12-11T23:20 depurado web:8bbf23b4-5c1c-4478-b259-6705abf3f859|x de la web, a X solo van las notas del diario de la mañana
@@ -60,3 +60,4 @@ Actualizado: 12/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-12T13:20 enviado bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|tiktok 
 - 2026-12-13T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva- 
 - 2026-12-13T02:20 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/ 
+- 2026-12-13T02:40 recibido policiales:https://laopinionline.ar/articulo/salto-detectaro 
