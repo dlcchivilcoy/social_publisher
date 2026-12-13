@@ -1324,32 +1324,6 @@
    "volanta": "Siniestro vial en Alberti",
    "youtube_url": "https://youtube.com/shorts/lc3pOEllcco"
   },
-  "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/": {
-   "categoria": "accidente_vial",
-   "descripcion": "Un hombre resultó con heridas de gravedad este martes tras colisionar frontalmente con su vehículo de transporte de pasajeros contra un rodado de gran porte en el Acceso San Martín.",
-   "distancia_km": 60.3,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-03T02:02:19.000Z",
-   "id": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/",
-   "localidad": "Mercedes",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-un-herido-grave-tras-un-choque-entre-un-camion-y-una-c38e3b",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "radio_ok": true,
-   "texto_tiktok": "Un violento choque entre un camión y una combi dejó a una persona gravemente herida en el Acceso San Martín de nuestra ciudad.\n\nEl siniestro vial ocurrió este martes por motivos que todavía se intentan establecer por parte de las autoridades locales.\n\nEl conductor del vehículo menor sufrió lesiones de consideración y debió ser asistido de urgencia en el lugar.\n\n📲 Más noticias de Mercedes en www.diariolacampaña.com.ar\n\n#Mercedes #SiniestroVial #Transito #BuenosAires",
-   "tipo": "video",
-   "titulo": "Un herido grave tras un choque entre un camión y una combi",
-   "urgente": false,
-   "video_bytes": 96225,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_01_mercedes_un-herido-grave-tras-un-choque.mp4",
-   "volanta": "Siniestro vial en Mercedes",
-   "youtube_url": "https://youtube.com/shorts/qp_ZWZKFIeg"
-  },
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada": {
    "categoria": "accidente_vial",
    "descripcion": "Un móvil policial y un auto colisionaron esta madrugada en la esquina de Lavalle y Sargento Cabral. Los ocupantes sufrieron heridas leves y fueron asistidos por personal de salud. Se inició una causa por lesiones culposas.",
@@ -1896,6 +1870,32 @@
    "volanta": "Alerta sanitaria en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/cgDL-fjjryE"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html": {
+   "categoria": "accidente_vial",
+   "descripcion": "Un violento choque entre dos motos ocurrido en la madrugada en Chacabuco dejó a un adolescente de 16 años y a otro conductor heridos. Uno se retiró por sus propios medios y el menor fue trasladado en ambulancia al hospital municipal por el personal médico.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-13T03:01:17.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-chocaron-dos-motos-en-la-madrugada-y-hay-dos-heridos-45321e",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento choque entre dos motos se registró durante la madrugada en la esquina de 9 de Julio y Gutiérrez, en la ciudad de Chacabuco.\n\nDel siniestro vial participaron una moto Honda CG y una moto 110, según informaron los vecinos de la zona.\n\nUno de los conductores involucrados se retiró del lugar del hecho por sus propios medios para ser atendido en el hospital local.\n\nEl otro accidentado, un adolescente de 16 años, debió ser trasladado de urgencia en una ambulancia hacia el nosocomio municipal.\n\nEn el lugar trabajaron agentes de Tránsito y efectivos de la Policía, mientras que en la calzada solo quedaron manchas de sangre.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Choque de motos en Chacabuco: un menor de 16 años y un hombre hospitalizados",
+   "urgente": false,
+   "video_bytes": 80022,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_10_chacabuco_choque-de-motos-en-chacabuco-u.mp4",
+   "volanta": "Choque en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/lEzD1MDogVs"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": {
    "categoria": "incendio",
    "descripcion": "Una moradora debió ser asistida por el SAME tras registrarse un principio de incendio en la cocina de una finca ubicada en inmediaciones de calles Pringles y Viamonte. Bomberos voluntarios y la Policía trabajaron en el lugar.",
@@ -2103,6 +2103,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_06_chacabuco_robaron-motores-y-heladeras-en.mp4",
    "volanta": "Robos en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/GBMASIcbVYI"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html": {
+   "categoria": "incendio",
+   "descripcion": "Una mujer debió ser trasladada al hospital tras sufrir una crisis nerviosa al ver el fuego que afectó una dependencia ubicada en los fondos de un terreno. Bomberos y policía trabajaron en el lugar.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-13T02:46:27.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/incendio-en-una-obra-en-construccion-en-chacabuco-una-mujer-fue-6b3455",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un incendio de importantes dimensiones se registró este jueves por la mañana en una obra en construcción emplazada en una quinta de esta ciudad.\n\nLas llamas afectaron una dependencia situada en la parte trasera del predio y provocaron daños materiales significativos.\n\nUna vecina propietaria del lugar debió ser hospitalizada luego de sufrir una fuerte crisis nerviosa al llegar y observar la escena.\n\nPersonal policial y una dotación de bomberos voluntarios acudieron de inmediato tras el alerta emitido por los vecinos.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Incendio #BomberosVoluntarios #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Feroz incendio en una obra en construcción dejó daños y una mujer hospitalizada",
+   "urgente": false,
+   "video_bytes": 145045,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_09_chacabuco_feroz-incendio-en-una-obra-en-.mp4",
+   "volanta": "Incendio en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/PFLTwnYLzbk"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html": {
    "categoria": "alerta_meteorologica",
@@ -5006,6 +5032,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/alerta-vial-en-la-region-fin-de-semana-largo-con-multiples-choques-de",
    "volanta": "Alerta vial en la región"
+  },
+  "web:e70e221d-7af2-405e-8684-fa16ab767945": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Palemón Huergo celebró sus 120 años junto a vecinos y autoridades CHIVILCOY.– \"Una calle no tiene que cambiar ninguna condición de vida\", expresó Britos en Palemón Huergo, que celebró 120 años de historia. El acto oficial contó con la presencia del intendente Guillermo Britos, la delegada municipal Natalia Serrano, vecinos y funcionarios municipales de las distintas áreas, y se desarrolló en las instalaciones del Club Recreativo Juventud Unida. Durante la ceremonia, se destacó la...",
+   "generado": "2026-12-13T03:40:04.309Z",
+   "id": "web:e70e221d-7af2-405e-8684-fa16ab767945",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_d54efb305a3040e0aed53ce542ab7664~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/palemon-huergo-sociedad-chivilcoy-palemon-huergo-celebro-sus-120-anos",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Palemón Huergo celebró sus 120 años junto a vecinos y autoridades",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/palemon-huergo-sociedad-chivilcoy-palemon-huergo-celebro-sus-120-anos",
+   "volanta": "Palemón Huergo · Sociedad"
   },
   "web:eb14ea24-9896-4b8b-929e-6df366469f91": {
    "categoria": "",
@@ -9703,43 +9748,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_06_alberti_alberti-volc-con-su-auto-en-un.mp4",
    "viral": false
   },
-  "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/|x": {
-   "actualizado": "2026-12-03T02:40:26.000Z",
-   "buffer_id": "6b10d1ea5b599d9cea9cf2e2",
-   "clave": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/|x",
-   "creado": "2026-12-03T02:20:14.000Z",
-   "dueAt": "2026-12-03T02:23:20.000Z",
-   "enviado": "2026-12-03T02:23:33.318Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-03T02:02:19.000Z",
-   "id": "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2128314162061217905",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 53,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-un-herido-grave-tras-un-choque-entre-un-camion-y-una-c38e3b",
-   "noticia": "nota:mercedes-un-herido-grave-tras-un-choque-entre-un-camion-y-una-c38e3b",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Un herido grave tras un choque entre un camión y una combi\n\nUn hombre resultó con heridas de gravedad este martes tras colisionar frontalmente con su vehículo de transporte de pasajeros contra un rodado de gran porte en el Acceso San Martín.\n\nhttps://www.diariolacampaña.com.ar/n/mercedes-un-herido-grave-tras-un-choque-entre-un-camion-y-una-c38e3b",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Un herido grave tras un choque entre un camión y una combi",
-   "urgente": false,
-   "vence": "2026-12-03T04:02:19.000Z",
-   "video_bytes": 96225,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-03_0133_01_mercedes_un-herido-grave-tras-un-choque.mp4",
-   "viral": false
-  },
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada|x": {
    "actualizado": "2026-12-06T09:00:19.000Z",
    "buffer_id": "6b14c66b917a597feb7cf04f",
@@ -9917,14 +9925,14 @@
    "viral": false
   },
   "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito|x": {
-   "actualizado": "2026-12-13T02:40:14.000Z",
+   "actualizado": "2026-12-13T09:00:23.000Z",
    "buffer_id": "",
    "clave": "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito|x",
    "creado": "2026-12-13T02:40:14.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-13T02:32:47.000Z",
    "id": "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito",
    "intentos": 0,
@@ -10241,14 +10249,14 @@
    "viral": false
   },
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos|x": {
-   "actualizado": "2026-12-13T02:20:13.000Z",
+   "actualizado": "2026-12-13T09:00:23.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos|x",
    "creado": "2026-12-13T02:20:13.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-13T02:17:46.000Z",
    "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos",
    "intentos": 0,
@@ -10367,6 +10375,33 @@
    "vence": "2026-12-08T04:03:09.000Z",
    "video_bytes": 81312,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-08_0133_04_chacabuco_alerta-en-chacabuco-por-dengue.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html|x": {
+   "actualizado": "2026-12-13T09:00:23.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html|x",
+   "creado": "2026-12-13T09:00:19.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-13T03:01:17.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-chocaron-dos-motos-en-la-madrugada-y-hay-dos-heridos-45321e",
+   "noticia": "nota:chacabuco-chocaron-dos-motos-en-la-madrugada-y-hay-dos-heridos-45321e",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Choque de motos en Chacabuco: un menor de 16 años y un hombre hospitalizados\n\nUn violento choque entre dos motos ocurrido en la madrugada dejó a dos personas heridas. El personal médico trasladó en ambulancia a un menor de edad al hospital municipal.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-chocaron-dos-motos-en-la-madrugada-y-hay-dos-heridos-45321e",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Choque de motos en Chacabuco: un menor de 16 años y un hombre hospitalizados",
+   "urgente": false,
+   "vence": "2026-12-13T05:01:17.000Z",
+   "video_bytes": 80022,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_10_chacabuco_choque-de-motos-en-chacabuco-u.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html|x": {
@@ -10618,15 +10653,42 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_06_chacabuco_robaron-motores-y-heladeras-en.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html|x": {
+   "actualizado": "2026-12-13T09:00:23.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html|x",
+   "creado": "2026-12-13T09:00:19.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-13T02:46:27.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/incendio-en-una-obra-en-construccion-en-chacabuco-una-mujer-fue-6b3455",
+   "noticia": "nota:incendio-en-una-obra-en-construccion-en-chacabuco-una-mujer-fue-6b3455",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Feroz incendio en una obra en construcción dejó daños y una mujer hospitalizada\n\nUna mujer fue hospitalizada tras sufrir una crisis nerviosa por el fuego en una dependencia en el fondo de un terreno. Bomberos y policía trabajaron en el lugar.\n\nhttps://www.diariolacampaña.com.ar/n/incendio-en-una-obra-en-construccion-en-chacabuco-una-mujer-fue-6b3455",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Feroz incendio en una obra en construcción dejó daños y una mujer hospitalizada",
+   "urgente": false,
+   "vence": "2026-12-13T04:46:27.000Z",
+   "video_bytes": 145045,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_09_chacabuco_feroz-incendio-en-una-obra-en-.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html|x": {
-   "actualizado": "2026-12-13T02:20:13.000Z",
+   "actualizado": "2026-12-13T09:00:23.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html|x",
    "creado": "2026-12-13T02:20:13.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-13T02:01:14.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html",
    "intentos": 0,
@@ -15415,6 +15477,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:e70e221d-7af2-405e-8684-fa16ab767945|x": {
+   "actualizado": "2026-12-13T09:00:23.000Z",
+   "buffer_id": "",
+   "clave": "web:e70e221d-7af2-405e-8684-fa16ab767945|x",
+   "creado": "2026-12-13T09:00:19.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-13T03:40:04.309Z",
+   "id": "web:e70e221d-7af2-405e-8684-fa16ab767945",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/palemon-huergo-sociedad-chivilcoy-palemon-huergo-celebro-sus-120-anos",
+   "noticia": "nota:palemon-huergo-sociedad-chivilcoy-palemon-huergo-celebro-sus-120-anos",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Palemón Huergo celebró sus 120 años junto a vecinos y autoridades\n\nEl intendente Guillermo Britos encabezó el acto oficial en el Club Recreativo Juventud Unida junto a la delegada municipal Natalia Serrano y vecinos de la localidad.\n\nhttps://www.diariolacampaña.com.ar/n/palemon-huergo-sociedad-chivilcoy-palemon-huergo-celebro-sus-120-anos",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Palemón Huergo celebró sus 120 años junto a vecinos y autoridades",
+   "urgente": false,
+   "vence": "2026-12-13T07:40:04.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:eb14ea24-9896-4b8b-929e-6df366469f91|x": {
    "actualizado": "2026-12-06T18:00:21.000Z",
    "buffer_id": "",
@@ -15765,73 +15854,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:482a7726-c434-477d-8e53-5b479264cc3c|x",
-   "cuando": "2026-12-05T23:20:21.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "buffer_id": "6b149c361c202fc1dc33184f",
-   "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|x",
-   "cuando": "2026-12-05T23:20:22.000Z",
-   "dueAt": "2026-12-05T23:22:55.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|x",
-   "cuando": "2026-12-05T23:40:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|tiktok",
-   "cuando": "2026-12-05T23:40:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|x",
-   "cuando": "2026-12-05T23:40:28.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxb17565hl8d_01.mp4|tiktok",
-   "cuando": "2026-12-05T23:40:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:c4b860eb-8384-4680-8d24-d7853d5bd152|x",
-   "cuando": "2026-12-05T23:40:31.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "clave": "web:e0188ef8-b817-4a46-87c8-21c64ca78416|x",
-   "cuando": "2026-12-05T23:40:31.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|x",
-   "cuando": "2026-12-05T23:40:31.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2129350822106472648"
-  },
   {
    "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|x",
    "cuando": "2026-12-05T23:40:31.000Z",
@@ -19928,6 +19950,66 @@
    "evento": "recibido",
    "motivo": "",
    "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html|x",
+   "cuando": "2026-12-13T09:00:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html|x",
+   "cuando": "2026-12-13T09:00:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "web:e70e221d-7af2-405e-8684-fa16ab767945|x",
+   "cuando": "2026-12-13T09:00:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito|x",
+   "cuando": "2026-12-13T09:00:23.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos|x",
+   "cuando": "2026-12-13T09:00:23.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html|x",
+   "cuando": "2026-12-13T09:00:23.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html|x",
+   "cuando": "2026-12-13T09:00:23.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html|x",
+   "cuando": "2026-12-13T09:00:23.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "web:e70e221d-7af2-405e-8684-fa16ab767945|x",
+   "cuando": "2026-12-13T09:00:23.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
   }
  ],
  "tandas": {
@@ -20236,6 +20318,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la-alerta-meteorologica-es-por.html": "2026-12-03T09:00:22.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html": "2026-12-08T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": "2026-12-02T09:00:18.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html": "2026-12-13T09:00:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": "2026-12-07T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html": "2026-12-09T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html": "2026-12-08T09:00:21.000Z",
@@ -20244,6 +20327,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-violencia-de-genero.html": "2026-12-07T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": "2026-12-03T02:40:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html": "2026-12-07T02:40:15.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html": "2026-12-13T09:00:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html": "2026-12-13T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/se-evito-un-dano-mayor.html": "2026-12-10T09:00:26.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el-robo-de-una-moto-en-chacabuco.html": "2026-12-04T09:00:21.000Z",
@@ -20721,6 +20805,7 @@
   "web:e637af0c-af94-4ac1-a847-ba7c70244d69": "2026-12-09T09:04:06.000Z",
   "web:e63d61be-6a29-4641-b312-cb9d4403963a": "2026-11-30T09:07:10.000Z",
   "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6": "2026-11-30T09:07:10.000Z",
+  "web:e70e221d-7af2-405e-8684-fa16ab767945": "2026-12-13T09:00:19.000Z",
   "web:e7db619d-9df6-4b45-871f-f8453608c66f": "2026-11-17T10:03:18.000Z",
   "web:e945c1a3-3c6c-49cc-8cd6-fe9f29b8360a": "2026-11-27T15:40:14.000Z",
   "web:e9cee33f-5562-4cef-aec9-c786a2894f5c": "2026-11-18T15:40:15.000Z",
