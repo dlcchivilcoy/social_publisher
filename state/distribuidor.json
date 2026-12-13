@@ -17,7 +17,7 @@
     "sent": 3
    },
    "pausado": false,
-   "visto": "2026-12-13T21:20:21.000Z"
+   "visto": "2026-12-13T23:40:16.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 3
+    "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-13T21:20:21.000Z"
+   "visto": "2026-12-13T23:40:16.000Z"
   }
  },
  "contenidos": {
@@ -6355,18 +6355,19 @@
    "viral": false
   },
   "bot:video_claudia_mxmfve4mewz4_01.mp4|x": {
-   "actualizado": "2026-12-13T23:20:17.000Z",
+   "actualizado": "2026-12-13T23:40:16.000Z",
    "buffer_id": "6b1f28325764005428a85aa4",
    "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|x",
    "creado": "2026-12-13T23:20:15.000Z",
    "dueAt": "2026-12-13T23:22:30.000Z",
+   "enviado": "2026-12-13T23:22:35.189Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-13T23:09:05.000Z",
    "id": "bot:video_claudia_mxmfve4mewz4_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132254886334968221",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
    "noticia": "nota:chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
    "origen": "bot",
@@ -14653,14 +14654,6 @@
  },
  "registro": [
   {
-   "clave": "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada|x",
-   "cuando": "2026-12-06T02:20:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
    "clave": "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica|x",
    "cuando": "2026-12-06T02:20:26.000Z",
    "estado": "pendiente",
@@ -18816,6 +18809,12 @@
    "cuando": "2026-12-13T23:20:18.000Z",
    "dueAt": "2026-12-13T23:22:30.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|x",
+   "cuando": "2026-12-13T23:40:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132254886334968221"
   }
  ],
  "tandas": {
@@ -18853,7 +18852,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-13",
- "ultima_sync": "2026-12-13T21:20:21.000Z",
+ "ultima_sync": "2026-12-13T23:40:16.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -19034,7 +19033,6 @@
   "policiales:https://bragadoesnoticia.com.ar/moto-choca-con-un-camion-una-persona-herida/": "2026-11-16T22:40:15.000Z",
   "policiales:https://cuartopoderbragado.com.ar/piden-libertad-o-condicional-para-el-preso-que-ayudo-a-esclarecer-el-homicidio-de-mechita-denuncian-amenazas-de-muerte": "2026-11-20T02:20:19.000Z",
   "policiales:https://diariodelujan.com/operativo-por-abuso-sexual-infantil/": "2026-11-21T09:00:22.000Z",
-  "policiales:https://diarioelsalado.com.ar/2026/11/se-incendio-una-camioneta-en-el-camino-real-alberti-benitez/": "2026-11-13T23:40:13.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/11/un-menor-de-16-anos-resulto-herido-en-un-accidente-entre-una-moto-y-una-camioneta/": "2026-11-17T23:20:15.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/11/un-motociclista-sufrio-una-fractura-tras-un-choque-en-la-avenida-san-martin/": "2026-11-21T02:40:31.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/11/un-vecino-de-alberti-murio-en-un-choque-frontal-sobre-la-ruta-5/": "2026-11-15T22:40:14.000Z",
@@ -19403,7 +19401,6 @@
   "web:7a38384a-57c1-43f8-a275-9335467a7e1b": "2026-11-16T10:03:28.000Z",
   "web:7a5b8bd1-c5e1-4d25-a13c-a147fe196e9c": "2026-12-07T09:03:19.000Z",
   "web:7a946b68-69fc-44b2-9078-8a533f5cbacf": "2026-11-24T09:03:24.000Z",
-  "web:7ad38e57-b0ac-4dd8-ac1b-8a575a407967": "2026-11-13T23:40:13.000Z",
   "web:7b4c678e-eea3-4a99-bc8c-725c6dd831f6": "2026-11-23T09:03:47.000Z",
   "web:7c1c337a-8e66-498e-ba74-eb58c99a2275": "2026-12-01T09:09:13.000Z",
   "web:7c6388e1-93d2-4dbd-bdda-d196e57cc139": "2026-11-27T09:04:17.000Z",
