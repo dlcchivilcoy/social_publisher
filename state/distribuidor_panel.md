@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 13/12/2026 17:40 (hora AR) · ACTIVO
+Actualizado: 13/12/2026 18:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-13)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 13/12/2026 17:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 3 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 2 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 2 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -17,7 +17,7 @@ Actualizado: 13/12/2026 17:40 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 2 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 31 con métricas · mediana vistas/impresiones 36 · likes 0
+- X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 22 con métricas · mediana vistas/impresiones 35 · likes 0
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 50 · likes 0
 - X · Notas web: 67 con métricas · mediana vistas/impresiones 26 · likes 0
@@ -27,14 +27,12 @@ Actualizado: 13/12/2026 17:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · Argentino disputa el Triangular Final Sub 17 Femenino — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-13T09:00 vencido policiales:https://laopinionline.ar/articulo/salto-detectaro espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-13T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-13T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva- espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-13T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/salida-de no hubo lugar antes de su vencimiento
@@ -59,3 +57,4 @@ Actualizado: 13/12/2026 17:40 (hora AR) · ACTIVO
 - 2026-12-13T14:00 recibido web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-13T14:00 programado bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
 - 2026-12-13T15:00 enviado bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
+- 2026-12-13T21:00 programado bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok 

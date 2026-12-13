@@ -2800,25 +2800,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/liga-nacional-de-basquet-chivilcoy-cosecha-repartida-en-el-area",
    "volanta": "Liga Nacional de Básquet"
   },
-  "web:2c11593b-0cdf-42ad-9906-1320e44772ea": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Dos personas resultaron heridas tras un choque de motos Dos motocicletas colisionaron este jueves 3 de diciembre por la tarde en la intersección de la avenida Bernardo de Irigoyen y la calle Pueyrredón, en Chivilcoy. Una mujer que circulaba en uno de los rodados recibió asistencia del SAME y fue trasladada de urgencia al Hospital Municipal; la información preliminar indica que presentaba una fractura expuesta. Por su parte, el conductor de la otra moto, un joven, habría sufrido...",
-   "generado": "2026-12-03T20:23:00.264Z",
-   "id": "web:2c11593b-0cdf-42ad-9906-1320e44772ea",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_a98021be99a84415bc6102577859b84c~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-dos-personas-resultaron-heridas-tras-un",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Dos personas resultaron heridas tras un choque de motos",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-dos-personas-resultaron-heridas-tras-un",
-   "volanta": "Chivilcoy · Accidente"
-  },
   "web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c": {
    "categoria": "",
    "descripcion": "Chivilcoy: La Mesa de Prevención de Delitos Rurales proyectó nuevas medidas En la sede de la Coordinación Zonal de Seguridad Rural de Chivilcoy se llevó adelante un nuevo encuentro de la Mesa de Prevención de Delitos Rurales, con la participación de autoridades municipales, representantes de la Patrulla Rural e instituciones vinculadas al sector agropecuario. Durante la reunión se evaluaron las acciones desarrolladas a lo largo del año y se analizaron nuevas herramientas para fortalecer la...",
@@ -6364,15 +6345,15 @@
    "viral": false
   },
   "bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok": {
-   "actualizado": "2026-12-13T14:00:19.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-13T21:00:17.000Z",
+   "buffer_id": "6b1f0763cc218f1d97ca0702",
    "categoria": "",
    "clave": "bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok",
    "creado": "2026-12-13T14:00:19.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-13T21:03:15.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-13T13:42:48.000Z",
    "id": "bot:video_claudia_mxlvm25bcxkc_01.mp4",
    "intentos": 0,
@@ -6958,43 +6939,6 @@
    "titulo": "Silvina Vaccarezza: ludopatía juvenil y endeudamiento",
    "urgente": false,
    "vence": "2026-12-05T19:40:14.000Z",
-   "video_bytes": 18814593,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00378.mp4",
-   "viral": false
-  },
-  "entrevistas:job00378|x": {
-   "actualizado": "2026-12-03T20:40:30.000Z",
-   "buffer_id": "6b11c59f0f6dbd3205ade89b",
-   "clave": "entrevistas:job00378|x",
-   "creado": "2026-12-03T19:40:14.000Z",
-   "dueAt": "2026-12-03T19:42:27.000Z",
-   "enviado": "2026-12-03T19:42:36.880Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-03T19:40:14.000Z",
-   "id": "entrevistas:job00378",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2128575650126565406",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 2.78,
-    "impressions": 36,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "",
-   "noticia": "titulo:endeudamiento-juvenil-ludopatia-silvina-vaccarezza",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Silvina Vaccarezza: ludopatía juvenil y endeudamiento\n\nEn Chivilcoy, la diputada provincial Silvina Vaccarezza advirtió sobre el sobreendeudamiento familiar y el impacto de las apuestas en las escuelas bonaerenses.\n\nhttps://youtu.be/zsok3pyEpIw",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Silvina Vaccarezza: ludopatía juvenil y endeudamiento",
-   "urgente": false,
-   "vence": "2026-12-03T21:40:14.000Z",
    "video_bytes": 18814593,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00378.mp4",
    "viral": false
@@ -11354,33 +11298,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:2c11593b-0cdf-42ad-9906-1320e44772ea|x": {
-   "actualizado": "2026-12-03T20:40:30.000Z",
-   "buffer_id": "",
-   "clave": "web:2c11593b-0cdf-42ad-9906-1320e44772ea|x",
-   "creado": "2026-12-03T20:40:27.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-12-03T20:23:00.264Z",
-   "id": "web:2c11593b-0cdf-42ad-9906-1320e44772ea",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-dos-personas-resultaron-heridas-tras-un",
-   "noticia": "nota:chivilcoy-accidente-chivilcoy-dos-personas-resultaron-heridas-tras-un",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Dos personas resultaron heridas tras un choque de motos\n\nUna mujer fue trasladada al Hospital Municipal por el SAME con una fractura expuesta. El siniestro ocurrió en la intersección de Bernardo de Irigoyen y Pueyrredón.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-dos-personas-resultaron-heridas-tras-un",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Dos personas resultaron heridas tras un choque de motos",
-   "urgente": false,
-   "vence": "2026-12-04T00:23:00.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c|x": {
    "actualizado": "2026-12-11T15:40:28.000Z",
    "buffer_id": "",
@@ -14959,12 +14876,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_claudia_mxb1e6eigw98_01.mp4|x",
-   "cuando": "2026-12-06T01:00:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2129362454098419901"
-  },
   {
    "clave": "bot:video_claudia_mxb1weit6dh8_01.mp4|tiktok",
    "cuando": "2026-12-06T01:00:21.000Z",
@@ -19115,11 +19026,17 @@
    "cuando": "2026-12-13T15:00:23.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2132114514577387685"
+  },
+  {
+   "buffer_id": "6b1f0763cc218f1d97ca0702",
+   "clave": "bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok",
+   "cuando": "2026-12-13T21:00:19.000Z",
+   "dueAt": "2026-12-13T21:03:15.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-03 18",
    "2026-12-03 21",
    "2026-12-04 10",
    "2026-12-04 18",
@@ -19148,7 +19065,8 @@
    "2026-12-12 10",
    "2026-12-12 18",
    "2026-12-12 21",
-   "2026-12-13 10"
+   "2026-12-13 10",
+   "2026-12-13 18"
   ]
  },
  "ultima_limpieza_release": "2026-12-13",
@@ -19226,7 +19144,6 @@
   "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4": "2026-12-11T22:40:14.000Z",
   "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4": "2026-12-12T02:20:12.000Z",
   "entrevistas:job00310-r1": "2026-11-13T21:40:17.000Z",
-  "entrevistas:job00315": "2026-11-13T21:00:18.000Z",
   "entrevistas:job00316": "2026-11-16T16:40:29.000Z",
   "entrevistas:job00317": "2026-11-16T17:20:14.000Z",
   "entrevistas:job00318": "2026-11-16T18:00:18.000Z",
