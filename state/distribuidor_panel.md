@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 13/12/2026 18:00 (hora AR) · ACTIVO
+Actualizado: 13/12/2026 18:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-13)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,14 +7,14 @@ Actualizado: 13/12/2026 18:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 3 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 2 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
 - X: conectado · Buffer: 3 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 2 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 3 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 36 · likes 0
@@ -33,7 +33,6 @@ Actualizado: 13/12/2026 18:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-13T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-13T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva- espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-13T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/salida-de no hubo lugar antes de su vencimiento
 - 2026-12-13T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/choque-en no hubo lugar antes de su vencimiento
@@ -58,3 +57,4 @@ Actualizado: 13/12/2026 18:00 (hora AR) · ACTIVO
 - 2026-12-13T14:00 programado bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
 - 2026-12-13T15:00 enviado bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
 - 2026-12-13T21:00 programado bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok 
+- 2026-12-13T21:20 enviado bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok 
