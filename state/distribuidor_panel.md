@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 13/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 13/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-13)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 13/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 4 | 0 | 1 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 2 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 2 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,15 @@ Actualizado: 13/12/2026 23:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
 - TikTok · Reels del bot · Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- X · Reels policiales · Se prendió fuego un auto en la Ruta 5 a la altura de Suipacha — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Reels policiales · Motociclista hospitalizada tras chocar contra una camioneta en Bragado — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-13T14:00 programado bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
 - 2026-12-13T15:00 enviado bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
 - 2026-12-13T21:00 programado bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok 
 - 2026-12-13T21:20 enviado bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok 
@@ -60,3 +60,4 @@ Actualizado: 13/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-14T02:20 recibido policiales:https://www.bragadoinforma.com.ar/nota/31329/una- 
 - 2026-12-14T02:20 enviado bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x 
 - 2026-12-14T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/los-medio 
+- 2026-12-14T02:40 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/ 

@@ -1766,6 +1766,32 @@
    "volanta": "Siniestro vial en Suipacha",
    "youtube_url": "https://youtube.com/shorts/RYqf6rEJqK4"
   },
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha": {
+   "categoria": "incendio",
+   "descripcion": "Un Peugeot 207 quedó totalmente destruido tras incendiarse en el kilómetro 125 de la Ruta 5, en jurisdicción de Suipacha. Sus tres ocupantes, oriundos de Chivilcoy, lograron salir a tiempo y resultaron ilesos. Bomberos y policías trabajaron en el lugar.",
+   "distancia_km": 33.5,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-14T02:33:17.000Z",
+   "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha",
+   "localidad": "Suipacha",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/suipacha-un-auto-se-prendio-fuego-por-completo-en-la-ruta-5-y-d4a006",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un automóvil quedó completamente destruido al incendiarse este domingo sobre la Ruta Nacional 5, en jurisdicción del partido de Suipacha.\n\nEl episodio sucedió cerca de las 11:30 en el kilómetro 125, cuando el vehículo circulaba en dirección hacia el aeropuerto de Ezeiza.\n\nA bordo viajaban Edgardo Daniel Rodríguez, de 67 años, Analia Mabel García, de 64, y Marisa Noemí Rodríguez, de 61, todos domiciliados en Chivilcoy.\n\nDe acuerdo a las primeras pericias, un desperfecto eléctrico habría desatado el fuego que arrasó por completo con la unidad.\n\nAfortunadamente, los tres ocupantes alcanzaron a descender a tiempo y salvaron sus vidas sin registrar lesiones.\n\n📲 Más noticias de Suipacha en www.diariolacampaña.com.ar\n\n#Suipacha #Incendio #Ruta5 #Chivilcoy #BuenosAires",
+   "tipo": "video",
+   "titulo": "Se prendió fuego un auto en la Ruta 5 a la altura de Suipacha",
+   "urgente": false,
+   "video_bytes": 88339,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-14_0133_06_bragado_se-prendi-fuego-un-auto-en-la-.mp4",
+   "volanta": "Incendio en la Ruta 5",
+   "youtube_url": "https://youtube.com/shorts/vodZ6Z30eQ0"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": {
    "categoria": "incendio",
    "descripcion": "El personal del cuartel central debió movilizarse este mediodía tras registrarse un foco ígneo en un sector de la ciudad.",
@@ -9934,6 +9960,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_04_bragado_choque-y-corte-en-la-ruta-5-un.mp4",
    "viral": false
   },
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha|x": {
+   "actualizado": "2026-12-14T02:40:15.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha|x",
+   "creado": "2026-12-14T02:40:15.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-14T02:33:17.000Z",
+   "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/suipacha-un-auto-se-prendio-fuego-por-completo-en-la-ruta-5-y-d4a006",
+   "noticia": "nota:suipacha-un-auto-se-prendio-fuego-por-completo-en-la-ruta-5-y-d4a006",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Se prendió fuego un auto en la Ruta 5 a la altura de Suipacha\n\nUn Peugeot 207 quedó totalmente destruido tras incendiarse en el kilómetro 125. Sus tres ocupantes lograron salir a tiempo y resultaron ilesos. Bomberos y policías trabajaron en el lugar.\n\nhttps://www.diariolacampaña.com.ar/n/suipacha-un-auto-se-prendio-fuego-por-completo-en-la-ruta-5-y-d4a006",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Se prendió fuego un auto en la Ruta 5 a la altura de Suipacha",
+   "urgente": false,
+   "vence": "2026-12-14T04:33:17.000Z",
+   "video_bytes": 88339,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-14_0133_06_bragado_se-prendi-fuego-un-auto-en-la-.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html|x": {
    "actualizado": "2026-12-05T02:40:19.000Z",
    "buffer_id": "6b1374e0440ea31429525813",
@@ -15023,12 +15077,6 @@
  },
  "registro": [
   {
-   "clave": "bot:video_claudia_mxc02kr6up59_01.mp4|x",
-   "cuando": "2026-12-06T16:20:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2129607982103122291"
-  },
-  {
    "clave": "web:eb14ea24-9896-4b8b-929e-6df366469f91|x",
    "cuando": "2026-12-06T18:00:21.000Z",
    "estado": "pendiente",
@@ -19190,6 +19238,14 @@
    "cuando": "2026-12-14T02:20:22.000Z",
    "dueAt": "2026-12-14T02:23:59.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha|x",
+   "cuando": "2026-12-14T02:40:17.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
   }
  ],
  "tandas": {
@@ -19469,6 +19525,7 @@
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil": "2026-12-09T02:40:14.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/09/27381-un-motociclista-fue-hospitalizado-tras-colisionar-con-una-camioneta-detenida": "2026-12-10T09:00:26.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos": "2026-12-13T02:20:13.000Z",
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha": "2026-12-14T02:40:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/choque-entre-autos-en-chacabuco.html": "2026-11-23T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/dano-incendiario-en-la-noche-de.html": "2026-11-23T09:00:30.000Z",
