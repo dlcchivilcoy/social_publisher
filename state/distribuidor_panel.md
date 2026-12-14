@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 14/12/2026 15:40 (hora AR) · ACTIVO
+Actualizado: 14/12/2026 16:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-14)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 3 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 3 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 14/12/2026 15:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (4 esperando)
+- TikTok · Recortes de entrevistas · Matías Dianda: El costo de emprender en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Florencia Rodríguez Palazzo: conseguir talles reales en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Fernández Chiesa: Nadie aguanta más de un día sin celular — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Marcelo Speranza: Es El Niño más fuerte de la historia — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -36,10 +37,6 @@ Actualizado: 14/12/2026 15:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-14T12:40 programado web:7782b3f8-10e5-4fdc-b181-a58b34382c68|x 
-- 2026-12-14T12:40 programado web:c8d16215-9c51-486c-93a5-c5813d004100|x 
-- 2026-12-14T13:00 programado bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok 
-- 2026-12-14T13:40 recibido web:bb668a47-25c2-42e6-9e8e-694ed2cca19d|x 
 - 2026-12-14T13:40 enviado bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok 
 - 2026-12-14T13:40 enviado web:131f8703-6034-481d-ad5c-9036d325b569|x 
 - 2026-12-14T13:40 enviado web:7782b3f8-10e5-4fdc-b181-a58b34382c68|x 
@@ -61,3 +58,7 @@ Actualizado: 14/12/2026 15:40 (hora AR) · ACTIVO
 - 2026-12-14T18:20 programado entrevistas:job00416|x 
 - 2026-12-14T18:40 enviado entrevistas:job00415|x 
 - 2026-12-14T18:40 enviado entrevistas:job00416|x 
+- 2026-12-14T19:00 entrevista_aprobada entrevistas:job00417 
+- 2026-12-14T19:00 recibido entrevistas:job00417|x 
+- 2026-12-14T19:00 recibido entrevistas:job00417|tiktok 
+- 2026-12-14T19:00 programado entrevistas:job00417|x 

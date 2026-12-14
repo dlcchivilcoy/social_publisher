@@ -1335,6 +1335,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00416.mp4",
    "youtube_url": "https://youtu.be/lY9E2pYOgkw"
   },
+  "entrevistas:job00417": {
+   "descripcion": "Matías Dianda, de la fábrica Alma Fit en Chivilcoy, reveló el sacrificio de apostar al proyecto con deudas bancarias y sin cobrar sueldo. Explicó por qué eligieron quemar las naves para obligarse a crecer a largo plazo.",
+   "duracion_seg": null,
+   "entrevistado": "Matías Dianda",
+   "generado": "2026-12-14T19:00:28.000Z",
+   "id": "entrevistas:job00417",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Matías Dianda: El costo de emprender en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 30017486,
+   "video_mb": 28.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00417.mp4",
+   "youtube_url": "https://youtu.be/8cl1jn4VYEk"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": {
    "categoria": "otro_policial",
    "descripcion": "Un camión que transportaba frutas volcó sobre la Autopista 7 a la altura de Luján. El tránsito en la zona se vio afectado por el accidente.",
@@ -9534,6 +9555,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00416.mp4",
    "viral": false
   },
+  "entrevistas:job00417|tiktok": {
+   "actualizado": "2026-12-14T19:00:28.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00417|tiktok",
+   "creado": "2026-12-14T19:00:28.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-14T19:00:28.000Z",
+   "id": "entrevistas:job00417",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Matías Dianda: El costo de emprender en Chivilcoy\n\nMatías Dianda, de la fábrica Alma Fit en Chivilcoy, reveló el sacrificio de apostar al proyecto con deudas bancarias y sin cobrar sueldo. Explicó por qué eligieron quemar las naves para obligarse a crecer a largo plazo.\n\nhttps://youtu.be/8cl1jn4VYEk\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Matías Dianda: El costo de emprender en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-16T19:00:28.000Z",
+   "video_bytes": 30017486,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00417.mp4",
+   "viral": false
+  },
+  "entrevistas:job00417|x": {
+   "actualizado": "2026-12-14T19:00:34.000Z",
+   "buffer_id": "6b203cda64d50d49a90e9ad9",
+   "clave": "entrevistas:job00417|x",
+   "creado": "2026-12-14T19:00:28.000Z",
+   "dueAt": "2026-12-14T19:02:43.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-14T19:00:28.000Z",
+   "id": "entrevistas:job00417",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:chivilcoy-costo-dianda-emprender-matias",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Matías Dianda: El costo de emprender en Chivilcoy\n\nMatías Dianda, de la fábrica Alma Fit, reveló el sacrificio de apostar al proyecto con deudas bancarias y sin cobrar sueldo. Explicó que eligieron quemar las naves para obligarse a crecer.\n\nhttps://youtu.be/8cl1jn4VYEk",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Matías Dianda: El costo de emprender en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-14T21:00:28.000Z",
+   "video_bytes": 30017486,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00417.mp4",
+   "viral": false
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html|x": {
    "actualizado": "2026-12-05T09:00:20.000Z",
    "buffer_id": "",
@@ -15190,32 +15267,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b16d821d2b93f464ce20ab3",
-   "clave": "bot:video_claudia_mxdfm8jj1bcu_01.mp4|x",
-   "cuando": "2026-12-07T16:00:35.000Z",
-   "dueAt": "2026-12-07T16:02:57.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_claudia_mxdfm8jj1bcu_01.mp4|x",
-   "cuando": "2026-12-07T16:20:13.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2129971149496865020"
-  },
-  {
-   "clave": "entrevistas:job00388",
-   "cuando": "2026-12-07T17:40:13.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00388|x",
-   "cuando": "2026-12-07T17:40:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00388|tiktok",
    "cuando": "2026-12-07T17:40:16.000Z",
    "estado": "pendiente",
@@ -19347,6 +19398,34 @@
    "cuando": "2026-12-14T18:40:12.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2132541725746831541"
+  },
+  {
+   "clave": "entrevistas:job00417",
+   "cuando": "2026-12-14T19:00:28.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00417|x",
+   "cuando": "2026-12-14T19:00:34.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00417|tiktok",
+   "cuando": "2026-12-14T19:00:34.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b203cda64d50d49a90e9ad9",
+   "clave": "entrevistas:job00417|x",
+   "cuando": "2026-12-14T19:00:44.000Z",
+   "dueAt": "2026-12-14T19:02:43.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19559,6 +19638,7 @@
   "entrevistas:job00414": "2026-12-14T17:00:29.000Z",
   "entrevistas:job00415": "2026-12-14T17:20:13.000Z",
   "entrevistas:job00416": "2026-12-14T18:20:14.000Z",
+  "entrevistas:job00417": "2026-12-14T19:00:28.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
