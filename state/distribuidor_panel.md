@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 14/12/2026 16:40 (hora AR) · ACTIVO
+Actualizado: 14/12/2026 17:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-14)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 4 | 1 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 14 | 0 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 14 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,7 +27,8 @@ Actualizado: 14/12/2026 16:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (6 esperando)
+- TikTok · Reels del bot · Robaron 120 metros de cable de una fábrica de rebozadores — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Virginia Da Victoria sobre Cursillos de Cristiandad en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Matías Dianda: El costo de emprender en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Florencia Rodríguez Palazzo: conseguir talles reales en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -38,10 +39,6 @@ Actualizado: 14/12/2026 16:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-14T15:00 enviado web:bb668a47-25c2-42e6-9e8e-694ed2cca19d|x 
-- 2026-12-14T17:00 entrevista_aprobada entrevistas:job00414 
-- 2026-12-14T17:00 recibido entrevistas:job00414|x 
-- 2026-12-14T17:00 recibido entrevistas:job00414|tiktok 
 - 2026-12-14T17:00 programado entrevistas:job00414|x 
 - 2026-12-14T17:20 entrevista_aprobada entrevistas:job00415 
 - 2026-12-14T17:20 recibido entrevistas:job00415|x 
@@ -63,3 +60,7 @@ Actualizado: 14/12/2026 16:40 (hora AR) · ACTIVO
 - 2026-12-14T19:40 recibido entrevistas:job00418|tiktok 
 - 2026-12-14T19:40 enviado entrevistas:job00417|x 
 - 2026-12-14T19:40 programado entrevistas:job00418|x 
+- 2026-12-14T20:00 recibido bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|x 
+- 2026-12-14T20:00 recibido bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|tiktok 
+- 2026-12-14T20:00 recibido web:b2996679-194a-48fb-b57e-cc87948a825c|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-14T20:00 programado bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|x 
