@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 14/12/2026 10:20 (hora AR) · ACTIVO
+Actualizado: 14/12/2026 10:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-14)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,20 +7,20 @@ Actualizado: 14/12/2026 10:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 10 | 3 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 13 | 1 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 17 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 22 con métricas · mediana vistas/impresiones 35 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 49 · likes 0
-- X · Notas web: 61 con métricas · mediana vistas/impresiones 26 · likes 0
+- X · Notas web: 60 con métricas · mediana vistas/impresiones 26 · likes 0
 - TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 229 · likes 2
 - TikTok · Reels del bot: 25 con métricas · mediana vistas/impresiones 217 · likes 2
 
@@ -33,12 +33,6 @@ Actualizado: 14/12/2026 10:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-14T09:20 programado web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x 
-- 2026-12-14T09:40 programado web:c7803730-d1f6-4094-be6c-3946d5eb85f8|x 
-- 2026-12-14T09:40 programado web:37d00a19-f544-4321-9d11-f27d7e1738f0|x 
-- 2026-12-14T10:00 depurado web:f85232a0-d4e5-402b-aa69-1f25976f8c95|x no está en el carrusel del diario de hoy
-- 2026-12-14T10:00 depurado web:37d00a19-f544-4321-9d11-f27d7e1738f0|x no está en el carrusel del diario de hoy (sacado de Buffer)
-- 2026-12-14T10:00 enviado web:4a787e23-945e-49e1-9175-dc0e13690110|x 
 - 2026-12-14T10:00 enviado web:d2d2187c-29a8-4120-aed3-a74097b94b7e|x 
 - 2026-12-14T10:00 programado web:7e9b72b4-1137-40cd-a3bb-1cafbfa88f03|x 
 - 2026-12-14T10:20 programado web:ca61cfd0-87f2-41f9-bf9d-90f3f6c8578b|x 
@@ -58,3 +52,9 @@ Actualizado: 14/12/2026 10:20 (hora AR) · ACTIVO
 - 2026-12-14T12:40 programado web:7782b3f8-10e5-4fdc-b181-a58b34382c68|x 
 - 2026-12-14T12:40 programado web:c8d16215-9c51-486c-93a5-c5813d004100|x 
 - 2026-12-14T13:00 programado bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok 
+- 2026-12-14T13:40 recibido web:bb668a47-25c2-42e6-9e8e-694ed2cca19d|x 
+- 2026-12-14T13:40 enviado bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok 
+- 2026-12-14T13:40 enviado web:131f8703-6034-481d-ad5c-9036d325b569|x 
+- 2026-12-14T13:40 enviado web:7782b3f8-10e5-4fdc-b181-a58b34382c68|x 
+- 2026-12-14T13:40 enviado web:c8d16215-9c51-486c-93a5-c5813d004100|x 
+- 2026-12-14T13:40 programado web:bb668a47-25c2-42e6-9e8e-694ed2cca19d|x 
