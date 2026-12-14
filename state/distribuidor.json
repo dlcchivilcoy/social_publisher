@@ -17,7 +17,7 @@
     "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-14T13:40:18.000Z"
+   "visto": "2026-12-14T15:00:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 17
    },
    "pausado": false,
-   "visto": "2026-12-14T13:40:18.000Z"
+   "visto": "2026-12-14T15:00:20.000Z"
   }
  },
  "contenidos": {
@@ -13804,18 +13804,19 @@
    "viral": false
   },
   "web:bb668a47-25c2-42e6-9e8e-694ed2cca19d|x": {
-   "actualizado": "2026-12-14T13:40:18.000Z",
+   "actualizado": "2026-12-14T15:00:20.000Z",
    "buffer_id": "6b1ff1c3af95f8f041a10ef8",
    "clave": "web:bb668a47-25c2-42e6-9e8e-694ed2cca19d|x",
    "creado": "2026-12-14T13:40:16.000Z",
    "dueAt": "2026-12-14T13:43:49.000Z",
+   "enviado": "2026-12-14T13:44:01.696Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-14T13:22:03.492Z",
    "id": "web:bb668a47-25c2-42e6-9e8e-694ed2cca19d",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132471674805125607",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-servicios-chivilcoy-el-municipio-incorporo-una",
    "noticia": "nota:chivilcoy-servicios-chivilcoy-el-municipio-incorporo-una",
    "origen": "web",
@@ -14908,12 +14909,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:a9a8c502-50b1-44b8-b998-3ad610131e32|x",
-   "cuando": "2026-12-07T10:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2129876950462140596"
-  },
   {
    "buffer_id": "6b168d0db3c8e8b86bb6a6d1",
    "clave": "web:2b177431-93d8-4716-8736-830dd873870e|x",
@@ -19069,6 +19064,12 @@
    "cuando": "2026-12-14T13:40:19.000Z",
    "dueAt": "2026-12-14T13:43:49.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:bb668a47-25c2-42e6-9e8e-694ed2cca19d|x",
+   "cuando": "2026-12-14T15:00:45.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132471674805125607"
   }
  ],
  "tandas": {
@@ -19106,7 +19107,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-14",
- "ultima_sync": "2026-12-14T13:40:18.000Z",
+ "ultima_sync": "2026-12-14T15:00:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
