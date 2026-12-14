@@ -52117,5 +52117,56 @@
     "yt_privacy": "public",
     "fecha_youtube": "2026-12-13T22:11:43",
     "yt_metrics": {}
+  },
+  {
+    "file": "corresponsal_2026-12-14_matias-zucchi_mxmlv3uwnnhv",
+    "uploader": "",
+    "fecha_recibido": "2026-12-13T22:42:57",
+    "hay_noticia": true,
+    "es_placa": true,
+    "corr_foto": true,
+    "volanta": "Chivilcoy · Siniestro",
+    "titulo": "Reportaron un incendio en una vivienda sobre la calle Maipú",
+    "resumen": "Un incendio en una vivienda ubicada en calle Maipú 22, en Chivilcoy, fue informado durante la noche del domingo 13 de diciembre. Al momento del aviso no se habían brindado precisiones sobre la magnitud del siniestro, las causas del fuego, los daños materiales ni la existencia",
+    "texto": "Un incendio en una vivienda ubicada en calle Maipú 22, en Chivilcoy, fue informado durante la noche del domingo 13 de diciembre.\n\nAl momento del aviso no se habían brindado precisiones sobre la magnitud del siniestro, las causas del fuego, los daños materiales ni la existencia de personas afectadas.",
+    "bajada_reel": "El hecho se registró durante la noche del domingo a la altura del 22.",
+    "escrito": "Chivilcoy: reportaron un incendio en una vivienda de Maipú 22\nEl aviso fue comunicado durante la noche del domingo 13 de diciembre. La información inicial no precisa la magnitud del siniestro.\nUn incendio en una vivienda ubicada en calle Maipú 22, en Chivilcoy, fue informado durante la noche del domingo.\nAl momento del aviso no se habían brindado precisiones sobre las causas del fuego, los daños materiales ni la existencia de personas afectadas.",
+    "tarjetas_fotos": [],
+    "draft_id": "111c5593-c774-4405-b667-b226e8e69865",
+    "reel_url": "",
+    "estado": "publicado_foto_corr",
+    "origen": "corresponsal-whatsapp",
+    "corresponsal_nombre": "Matias zucchi",
+    "corresponsal_celular": "5492346417636",
+    "corresponsal_lugar": "",
+    "autorizacion": "ACEPTADA — Autorizo al Diario La Campaña y Radio del Centro a publicar el material, sin obligación de ningún tipo de retribución. — 2026-12-14T01:40:07.589Z — wa:5492346417636",
+    "decl": null,
+    "formato": "carrusel",
+    "tema_carrusel": "grafito",
+    "laminas": [
+      {
+        "titulo": "Incendio en calle Maipú",
+        "texto": "Un incendio en una vivienda ubicada en calle Maipú 22, en Chivilcoy, fue informado durante la noche del domingo 13 de diciembre."
+      },
+      {
+        "titulo": "Sin precisiones iniciales",
+        "texto": "Al momento del aviso no se habían brindado precisiones sobre la magnitud del siniestro, las causas del fuego, los daños materiales ni la existencia de personas afectadas."
+      }
+    ],
+    "carrusel_prev": "https://static.wixstatic.com/media/82cea5_8b5736ea2ba04681b30fc0dae4e0dc46~mv2.jpg",
+    "publicacion_directa": true,
+    "fecha_publicado": "2026-12-13T22:43:50",
+    "estado_canales": {
+      "instagram": "ok",
+      "facebook": "ok",
+      "youtube": "omitido",
+      "wix": "ok"
+    },
+    "post_url": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-siniestro-chivilcoy-reportaron-un-incendio-en-una-vivienda",
+    "ig_media_id": "17920883766508018",
+    "fb_video_id": "",
+    "ig_historia_id": "",
+    "fb_historia_id": "",
+    "fb_post_id": "1456376377985890_2126297518311873"
   }
 ]
