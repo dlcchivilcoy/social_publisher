@@ -2566,6 +2566,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-seguridad-axel-kicillof-distinguio-a-un-policia-de",
    "volanta": "Chivilcoy · Seguridad"
   },
+  "web:111c5593-c774-4405-b667-b226e8e69865": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Reportaron un incendio en una vivienda sobre la calle Maipú Un incendio en una vivienda ubicada en calle Maipú 22, en Chivilcoy, fue informado durante la noche del domingo 13 de diciembre. Al momento del aviso no se habían brindado precisiones sobre la magnitud del siniestro, las causas del fuego, los daños materiales ni la existencia de personas afectadas.",
+   "generado": "2026-12-14T01:43:10.177Z",
+   "id": "web:111c5593-c774-4405-b667-b226e8e69865",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_c71c329eaf9e4190a9bcf97121b64d28~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-siniestro-chivilcoy-reportaron-un-incendio-en-una-vivienda",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Reportaron un incendio en una vivienda sobre la calle Maipú",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-siniestro-chivilcoy-reportaron-un-incendio-en-una-vivienda",
+   "volanta": "Chivilcoy · Siniestro"
+  },
   "web:18312bee-8e95-4449-9a91-442acb194d17": {
    "categoria": "",
    "descripcion": "Chivilcoy: Torneo Clausura de Primera División: Sanciones del Tribunal de Penas tras una denuncia de Colón El Tribunal de Penas de la Liga Chivilcoyana de Fútbol dio a conocer una resolución a partir de una denuncia presentada en término por el Club Social y Deportivo Colón, en la que dispuso suspensiones para dos futbolistas del Club Atlético Deportivo y Social Moquehuá, absolvió a otros dos integrantes de esa institución y desestimó o archivó distintos planteos presentados por la entidad de...",
@@ -2603,6 +2622,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-veronica-salinas-presento-sus-libros-en",
    "volanta": "Chivilcoy · Cultura"
+  },
+  "web:1a1d4b2c-a212-466b-9e1b-3134e9f51245": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Aprehendieron a dos jóvenes y recuperaron una moto robada Personal del GTO y de la SUBDDI Chivilcoy aprehendió a dos personas, un joven de 20 años, identificado como Gustavo Miranda Herrera, y un menor de 16 años, en la intersección de las calles Maipú y Moreno. Ambos habían sustraído momentos antes una motocicleta Honda Wave de 110 cc, color rojo y sin dominio colocado, que se encontraba estacionada en avenida Villarino N.º 36. Intervino la UFI N.º 8 del Departamento Judicial de...",
+   "generado": "2026-12-14T01:58:22.854Z",
+   "id": "web:1a1d4b2c-a212-466b-9e1b-3134e9f51245",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_6be7cc7e92d34ddea13137bed9d805fe~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-dos-jovenes-y",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Aprehendieron a dos jóvenes y recuperaron una moto robada",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-aprehendieron-a-dos-jovenes-y",
+   "volanta": "Chivilcoy · Policiales"
   },
   "web:1c1aeccb-f480-4c01-9f3f-ccae7525da53": {
    "categoria": "",
@@ -10874,6 +10912,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:111c5593-c774-4405-b667-b226e8e69865|x": {
+   "actualizado": "2026-12-14T02:00:22.000Z",
+   "buffer_id": "",
+   "clave": "web:111c5593-c774-4405-b667-b226e8e69865|x",
+   "creado": "2026-12-14T02:00:19.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-14T01:43:10.177Z",
+   "id": "web:111c5593-c774-4405-b667-b226e8e69865",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-siniestro-chivilcoy-reportaron-un-incendio-en-una-vivienda",
+   "noticia": "nota:chivilcoy-siniestro-chivilcoy-reportaron-un-incendio-en-una-vivienda",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Reportaron un incendio en una vivienda sobre la calle Maipú\n\nEl hecho ocurrió el domingo a la noche en Maipú 22. No se brindaron precisiones sobre la magnitud del fuego, sus causas, los daños materiales ni la existencia de personas afectadas.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-siniestro-chivilcoy-reportaron-un-incendio-en-una-vivienda",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Reportaron un incendio en una vivienda sobre la calle Maipú",
+   "urgente": false,
+   "vence": "2026-12-14T05:43:10.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:18312bee-8e95-4449-9a91-442acb194d17|x": {
    "actualizado": "2026-12-10T11:20:25.000Z",
    "buffer_id": "6b1a737f5249862a54949ce7",
@@ -10933,6 +10998,33 @@
    "titulo": "Chivilcoy: Verónica Salinas presentó sus libros en Encuentro por las Artes",
    "urgente": false,
    "vence": "2026-12-09T23:11:44.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:1a1d4b2c-a212-466b-9e1b-3134e9f51245|x": {
+   "actualizado": "2026-12-14T02:00:22.000Z",
+   "buffer_id": "",
+   "clave": "web:1a1d4b2c-a212-466b-9e1b-3134e9f51245|x",
+   "creado": "2026-12-14T02:00:19.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-14T01:58:22.854Z",
+   "id": "web:1a1d4b2c-a212-466b-9e1b-3134e9f51245",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-dos-jovenes-y",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-aprehendieron-a-dos-jovenes-y",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Aprehendieron a dos jóvenes y recuperaron una moto robada\n\nPersonal policial aprehendió a dos personas de 16 y 20 años en Maipú y Moreno. Habían sustraído momentos antes una motocicleta estacionada en avenida Villarino. Intervino la UFI N.º 8.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-dos-jovenes-y",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Aprehendieron a dos jóvenes y recuperaron una moto robada",
+   "urgente": false,
+   "vence": "2026-12-14T05:58:22.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -14821,31 +14913,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html|x",
-   "cuando": "2026-12-06T09:00:19.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada|x",
-   "cuando": "2026-12-06T09:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2129401455995916545"
-  },
-  {
-   "buffer_id": "6b155c64b4760ec00e7e2f12",
-   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|tiktok",
-   "cuando": "2026-12-06T13:00:21.000Z",
-   "dueAt": "2026-12-06T13:03:51.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|tiktok",
-   "cuando": "2026-12-06T13:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7716176438600191253"
-  },
   {
    "clave": "bot:video_claudia_mxc02kr6up59_01.mp4|x",
    "cuando": "2026-12-06T16:00:30.000Z",
@@ -18988,6 +19055,34 @@
    "cuando": "2026-12-14T01:20:19.000Z",
    "dueAt": "2026-12-14T01:22:54.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:1a1d4b2c-a212-466b-9e1b-3134e9f51245|x",
+   "cuando": "2026-12-14T02:00:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:111c5593-c774-4405-b667-b226e8e69865|x",
+   "cuando": "2026-12-14T02:00:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:1a1d4b2c-a212-466b-9e1b-3134e9f51245|x",
+   "cuando": "2026-12-14T02:00:22.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:111c5593-c774-4405-b667-b226e8e69865|x",
+   "cuando": "2026-12-14T02:00:22.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -19376,6 +19471,7 @@
   "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550": "2026-12-06T00:20:23.000Z",
   "web:0fcd7fc9-6854-4958-a99f-3e5c5f79535c": "2026-12-11T09:06:32.000Z",
   "web:11047192-ea6b-4bfb-85a3-d6669e54f300": "2026-12-12T00:20:21.000Z",
+  "web:111c5593-c774-4405-b667-b226e8e69865": "2026-12-14T02:00:19.000Z",
   "web:133a1224-1b3f-4601-8de3-810dca5f6820": "2026-11-30T09:07:10.000Z",
   "web:1372bd33-a99a-47b1-b638-c6d758a0e99a": "2026-11-30T09:07:10.000Z",
   "web:13973a3b-2171-416a-a98c-8226b8fae8f7": "2026-11-17T10:03:18.000Z",
@@ -19385,6 +19481,7 @@
   "web:18312bee-8e95-4449-9a91-442acb194d17": "2026-12-10T09:03:36.000Z",
   "web:1997c0d8-0f86-41c8-81bd-221df186a57e": "2026-12-09T19:20:25.000Z",
   "web:19a4e6dc-921a-46cf-ace1-21162f872a9b": "2026-11-26T09:06:23.000Z",
+  "web:1a1d4b2c-a212-466b-9e1b-3134e9f51245": "2026-12-14T02:00:19.000Z",
   "web:1a88d719-afc2-400f-bc73-55e3c2bf38fc": "2026-11-30T09:07:10.000Z",
   "web:1ad007ee-de8a-4d54-b75c-4f87b9c62d71": "2026-11-20T09:03:47.000Z",
   "web:1afcd512-3a37-4dc0-bb3c-2ef89d740d1b": "2026-11-24T09:03:24.000Z",

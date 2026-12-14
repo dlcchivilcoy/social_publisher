@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 13/12/2026 22:40 (hora AR) · ACTIVO
+Actualizado: 13/12/2026 23:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-13)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 13/12/2026 22:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 4 | 1 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 4 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 6 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -34,10 +34,6 @@ Actualizado: 13/12/2026 22:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-13T13:00 programado bot:video_claudia_mxlt0dwuwr2o_01.mp4|tiktok 
-- 2026-12-13T13:00 programado bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok 
-- 2026-12-13T13:40 enviado bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok 
-- 2026-12-13T13:40 enviado bot:video_claudia_mxlt0dwuwr2o_01.mp4|tiktok 
 - 2026-12-13T13:40 enviado bot:video_claudia_mxlt0dwuwr2o_01.mp4|x 
 - 2026-12-13T14:00 recibido bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
 - 2026-12-13T14:00 recibido bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok 
@@ -59,3 +55,7 @@ Actualizado: 13/12/2026 22:40 (hora AR) · ACTIVO
 - 2026-12-14T01:20 recibido bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok 
 - 2026-12-14T01:20 recibido web:ddc8a6de-38ca-4879-bab3-db7de440cc6f|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-14T01:20 programado bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x 
+- 2026-12-14T02:00 recibido web:1a1d4b2c-a212-466b-9e1b-3134e9f51245|x 
+- 2026-12-14T02:00 recibido web:111c5593-c774-4405-b667-b226e8e69865|x 
+- 2026-12-14T02:00 depurado web:1a1d4b2c-a212-466b-9e1b-3134e9f51245|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-14T02:00 depurado web:111c5593-c774-4405-b667-b226e8e69865|x de la web, a X solo van las notas del diario de la mañana
