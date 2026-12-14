@@ -1314,6 +1314,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00415.mp4",
    "youtube_url": "https://youtu.be/lHAh07TUr44"
   },
+  "entrevistas:job00416": {
+   "descripcion": "Florencia Rodríguez Palazzo, titular de Muy Sienna en Chivilcoy, relató las dificultades que enfrentó desde chica para conseguir ropa moderna en talles grandes. A partir de esa experiencia personal impulsó su propio local con opciones para todas.",
+   "duracion_seg": null,
+   "entrevistado": "Florencia Rodríguez Palazzo",
+   "generado": "2026-12-14T18:20:14.000Z",
+   "id": "entrevistas:job00416",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Florencia Rodríguez Palazzo: conseguir talles reales en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 29920684,
+   "video_mb": 28.5,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00416.mp4",
+   "youtube_url": "https://youtu.be/lY9E2pYOgkw"
+  },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": {
    "categoria": "otro_policial",
    "descripcion": "Un camión que transportaba frutas volcó sobre la Autopista 7 a la altura de Luján. El tránsito en la zona se vio afectado por el accidente.",
@@ -7161,43 +7182,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00384.mp4",
    "viral": false
   },
-  "entrevistas:job00384|x": {
-   "actualizado": "2026-12-04T18:20:14.000Z",
-   "buffer_id": "6b12ffc188def3dc6eb72701",
-   "clave": "entrevistas:job00384|x",
-   "creado": "2026-12-04T18:00:20.000Z",
-   "dueAt": "2026-12-04T18:02:10.000Z",
-   "enviado": "2026-12-04T18:09:06.015Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-04T18:00:20.000Z",
-   "id": "entrevistas:job00384",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2128914504188612825",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 75,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:bracco-chivilcoy-jitsu-lucas-traje",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Lucas Bracco: «Yo traje el Jiu-Jitsu a Chivilcoy»\n\nLucas Bracco, referente del Club Deportivo TATAME BUSHIDO, recordó en Chivilcoy los comienzos de la disciplina en la Plaza Moreno sobre una lona blanca y cómo cambió la mirada de la gente.\n\nhttps://youtu.be/xOUVqq9bSg0",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Lucas Bracco: «Yo traje el Jiu-Jitsu a Chivilcoy»",
-   "urgente": false,
-   "vence": "2026-12-04T20:00:20.000Z",
-   "video_bytes": 41434319,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00384.mp4",
-   "viral": false
-  },
   "entrevistas:job00385|tiktok": {
    "actualizado": "2026-12-04T23:00:20.000Z",
    "buffer_id": "6b1329ece6d8f4e4b9ac5538",
@@ -9490,6 +9474,62 @@
    "vence": "2026-12-14T19:20:13.000Z",
    "video_bytes": 23517533,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00415.mp4",
+   "viral": false
+  },
+  "entrevistas:job00416|tiktok": {
+   "actualizado": "2026-12-14T18:20:14.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00416|tiktok",
+   "creado": "2026-12-14T18:20:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-14T18:20:14.000Z",
+   "id": "entrevistas:job00416",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Florencia Rodríguez Palazzo, titular de Muy Sienna en Chivilcoy, relató las dificultades que enfrentó desde chica para conseguir ropa moderna en talles grandes. A partir de esa experiencia personal impulsó su propio local con opciones para todas.\n\nhttps://youtu.be/lY9E2pYOgkw\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Florencia Rodríguez Palazzo: conseguir talles reales en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-16T18:20:14.000Z",
+   "video_bytes": 29920684,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00416.mp4",
+   "viral": false
+  },
+  "entrevistas:job00416|x": {
+   "actualizado": "2026-12-14T18:20:15.000Z",
+   "buffer_id": "6b203360092222675d454100",
+   "clave": "entrevistas:job00416|x",
+   "creado": "2026-12-14T18:20:14.000Z",
+   "dueAt": "2026-12-14T18:22:13.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-14T18:20:14.000Z",
+   "id": "entrevistas:job00416",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:chivilcoy-conseguir-florencia-palazzo-reales-rodriguez-talles",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Florencia Rodríguez Palazzo, titular de Muy Sienna en Chivilcoy, relató las dificultades que enfrentó desde chica para conseguir ropa moderna en talles grandes. A partir de esa experiencia personal impulsó su propio local con opciones para todas.\n\nhttps://youtu.be/lY9E2pYOgkw",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Florencia Rodríguez Palazzo: conseguir talles reales en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-14T20:20:14.000Z",
+   "video_bytes": 29920684,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00416.mp4",
    "viral": false
   },
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html|x": {
@@ -15148,35 +15188,6 @@
  },
  "registro": [
   {
-   "clave": "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547|x",
-   "cuando": "2026-12-07T14:21:10.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b16c0d7aa2934106ff34578",
-   "clave": "bot:video_claudia_mxdc762es7mn_01.mp4|x",
-   "cuando": "2026-12-07T14:21:11.000Z",
-   "dueAt": "2026-12-07T14:23:23.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_claudia_mxdc762es7mn_01.mp4|x",
-   "cuando": "2026-12-07T14:40:13.000Z",
-   "evento": "error_publicacion",
-   "motivo": "An unknown error has occurred. Please retry the post again, and get in touch if this persists."
-  },
-  {
-   "clave": "bot:video_claudia_mxdfm8jj1bcu_01.mp4|x",
-   "cuando": "2026-12-07T16:00:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
    "clave": "bot:video_claudia_mxdfm8jj1bcu_01.mp4|tiktok",
    "cuando": "2026-12-07T16:00:28.000Z",
    "estado": "pendiente",
@@ -19310,6 +19321,34 @@
    "cuando": "2026-12-14T17:20:16.000Z",
    "dueAt": "2026-12-14T17:22:15.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00416",
+   "cuando": "2026-12-14T18:20:15.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00416|x",
+   "cuando": "2026-12-14T18:20:15.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00416|tiktok",
+   "cuando": "2026-12-14T18:20:15.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b203360092222675d454100",
+   "clave": "entrevistas:job00416|x",
+   "cuando": "2026-12-14T18:20:17.000Z",
+   "dueAt": "2026-12-14T18:22:13.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19521,6 +19560,7 @@
   "entrevistas:job00413": "2026-12-11T20:20:13.000Z",
   "entrevistas:job00414": "2026-12-14T17:00:29.000Z",
   "entrevistas:job00415": "2026-12-14T17:20:13.000Z",
+  "entrevistas:job00416": "2026-12-14T18:20:14.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",

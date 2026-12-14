@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 14/12/2026 15:00 (hora AR) · ACTIVO
+Actualizado: 14/12/2026 15:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-14)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -17,7 +17,7 @@ Actualizado: 14/12/2026 15:00 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 29 con métricas · mediana vistas/impresiones 39 · likes 0
+- X · Recortes de entrevistas: 28 con métricas · mediana vistas/impresiones 37.5 · likes 0
 - X · Reels del bot: 24 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 48 · likes 0
 - X · Notas web: 74 con métricas · mediana vistas/impresiones 25 · likes 0
@@ -27,7 +27,8 @@ Actualizado: 14/12/2026 15:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
+- TikTok · Recortes de entrevistas · Florencia Rodríguez Palazzo: conseguir talles reales en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Fernández Chiesa: Nadie aguanta más de un día sin celular — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Marcelo Speranza: Es El Niño más fuerte de la historia — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -35,10 +36,6 @@ Actualizado: 14/12/2026 15:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-14T12:20 enviado web:7e9b72b4-1137-40cd-a3bb-1cafbfa88f03|x 
-- 2026-12-14T12:20 enviado web:8ed89210-69b5-4ae4-8cfb-30986b60428e|x 
-- 2026-12-14T12:20 enviado web:ca61cfd0-87f2-41f9-bf9d-90f3f6c8578b|x 
-- 2026-12-14T12:20 enviado web:f2945e2b-0271-4522-91ed-9659ad5cdf15|x 
 - 2026-12-14T12:40 recibido web:c8d16215-9c51-486c-93a5-c5813d004100|x 
 - 2026-12-14T12:40 recibido web:7782b3f8-10e5-4fdc-b181-a58b34382c68|x 
 - 2026-12-14T12:40 programado web:7782b3f8-10e5-4fdc-b181-a58b34382c68|x 
@@ -60,3 +57,7 @@ Actualizado: 14/12/2026 15:00 (hora AR) · ACTIVO
 - 2026-12-14T17:20 recibido entrevistas:job00415|tiktok 
 - 2026-12-14T17:20 enviado entrevistas:job00414|x 
 - 2026-12-14T17:20 programado entrevistas:job00415|x 
+- 2026-12-14T18:20 entrevista_aprobada entrevistas:job00416 
+- 2026-12-14T18:20 recibido entrevistas:job00416|x 
+- 2026-12-14T18:20 recibido entrevistas:job00416|tiktok 
+- 2026-12-14T18:20 programado entrevistas:job00416|x 
