@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 13/12/2026 22:00 (hora AR) · ACTIVO
+Actualizado: 13/12/2026 22:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-13)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 4 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 4 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 4 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 4 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 5 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,13 @@ Actualizado: 13/12/2026 22:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Reels del bot · Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-13T12:40 recibido bot:video_claudia_mxlt0dwuwr2o_01.mp4|tiktok 
-- 2026-12-13T12:40 recibido web:cd227c43-f240-48bf-aed8-125c3917cf1a|x la misma noticia ya sale en X (Reels del bot, pendiente)
-- 2026-12-13T12:40 enviado bot:video_claudia_mxls9f2dc4xr_01.mp4|x 
-- 2026-12-13T12:40 programado bot:video_claudia_mxlt0dwuwr2o_01.mp4|x 
 - 2026-12-13T13:00 programado bot:video_claudia_mxlt0dwuwr2o_01.mp4|tiktok 
 - 2026-12-13T13:00 programado bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok 
 - 2026-12-13T13:40 enviado bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok 
@@ -58,3 +55,7 @@ Actualizado: 13/12/2026 22:00 (hora AR) · ACTIVO
 - 2026-12-14T01:00 recibido web:5a2bf40c-bff4-4f21-be9a-b88d978206c1|x 
 - 2026-12-14T01:00 depurado web:5a2bf40c-bff4-4f21-be9a-b88d978206c1|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-14T01:00 enviado bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok 
+- 2026-12-14T01:20 recibido bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x 
+- 2026-12-14T01:20 recibido bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok 
+- 2026-12-14T01:20 recibido web:ddc8a6de-38ca-4879-bab3-db7de440cc6f|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-14T01:20 programado bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x 

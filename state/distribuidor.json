@@ -600,6 +600,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1de961049eadffd8.mp4",
    "youtube_url": "https://www.youtube.com/shorts/HQT-fl8qisY"
   },
+  "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4": {
+   "descripcion": "La escritora y profesora en Letras chivilcoyana Jimena Villar presentó sus dos libros titulados «Cinco historias inquietantes de Argentina». El evento tuvo lugar el viernes 11 de diciembre en el salón del primer piso de la Biblioteca Popular Dr. Antonio Novaro, ubicada en Moreno 30, con entrada libre y gratuita.\n\nLa iniciativa surgió a partir de su labor en la enseñanza de español para extranjeros, en su mayoría procedentes de Europa y Estados Unidos. Con el propósito de ofrecer textos accesibles y difundir las tradiciones de nuestro país, Villar desarrolló este proyecto de forma autogestiva, asumiendo la edición, el diseño y la maquetación independiente de las obras, publicadas tanto en papel como en formato digital a través de Amazon.\n\nLa colección reúne un total de diez relatos distribuidos en dos volúmenes, basados en mitos, leyendas urbanas y rurales, historias familiares y tradiciones populares. Entre las temáticas abordadas figuran la leyenda del remisero y el cementerio, la luz mala en el campo bonaerense y relatos situados durante el terremoto de San Juan.\n\nDurante la jornada, el público participó de una charla abierta y de la adquisición de ejemplares. Además, la autora adelantó que planea continuar con nuevas publicaciones a partir de aportes y vivencias compartidas por sus estudiantes.",
+   "duracion_seg": 58.1,
+   "generado": "2026-12-14T01:11:46.000Z",
+   "id": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro",
+   "urgente": false,
+   "video_bytes": 3969297,
+   "video_mb": 3.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_89147a7a51b5ea9d.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/psjAbLcodfs"
+  },
   "entrevistas:job00383": {
    "descripcion": "Mariana Cortes, de la Capilla Virgen de Luján en Chivilcoy, invita a frenar la vorágine de fin de año. Destacó la importancia de buscar un momento para conectar con un sentido más profundo, más allá de lo comercial.",
    "duracion_seg": null,
@@ -4540,6 +4561,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-solidaridad-chivilcoy-realizaron-una-bicicleteada-solidaria",
    "volanta": "Chivilcoy · Solidaridad"
   },
+  "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro La escritora y profesora en Letras chivilcoyana Jimena Villar presentó sus dos libros de «Cinco historias inquietantes de Argentina» el viernes en el salón del primer piso de la Biblioteca Popular Dr. Antonio Novaro (Moreno 30, Chivilcoy), con entrada libre y gratuita. El origen del proyecto nació de su trabajo como profesora de español para extranjeros —en su mayoría de Europa y Estados Unidos—, con la idea...",
+   "generado": "2026-12-14T01:09:46.075Z",
+   "id": "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_388fd797209c41f2baf4c6dd2438d2f6~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
+   "volanta": "Chivilcoy · Cultura"
+  },
   "web:dfac3d90-bb0d-4d04-98c0-a2f1d2137d00": {
    "categoria": "",
    "descripcion": "Convenio entre el Municipio y Cardiovascular Chivilcoy Convenio entre el Municipio y Cardiovascular Chivilcoy.",
@@ -6857,6 +6897,62 @@
    "vence": "2026-12-12T04:15:02.000Z",
    "video_bytes": 6190544,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1de961049eadffd8.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok": {
+   "actualizado": "2026-12-14T01:20:13.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok",
+   "creado": "2026-12-14T01:20:13.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-14T01:11:46.000Z",
+   "id": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro\n\nLa escritora Jimena Villar dio a conocer sus dos volúmenes de «Cinco historias inquietantes de Argentina», una colección de diez relatos autogestionados basados en mitos y leyendas locales. La iniciativa surgió de su labor en la enseñanza de español para extranjeros y busca difundir las tradiciones del país con textos accesibles.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro",
+   "urgente": false,
+   "vence": "2026-12-16T01:11:46.000Z",
+   "video_bytes": 3969297,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_89147a7a51b5ea9d.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x": {
+   "actualizado": "2026-12-14T01:20:18.000Z",
+   "buffer_id": "6b1f4453cc218f1d97dc25c6",
+   "clave": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x",
+   "creado": "2026-12-14T01:20:13.000Z",
+   "dueAt": "2026-12-14T01:22:54.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-14T01:11:46.000Z",
+   "id": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
+   "noticia": "nota:chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro\n\nLa obra reúne diez relatos sobre mitos y leyendas locales. La autora desarrolló el proyecto de forma autogestiva a partir de su labor docente con extranjeros.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro",
+   "urgente": false,
+   "vence": "2026-12-14T03:11:46.000Z",
+   "video_bytes": 3969297,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_89147a7a51b5ea9d.mp4",
    "viral": false
   },
   "entrevistas:job00383|tiktok": {
@@ -14180,6 +14276,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f|x": {
+   "actualizado": "2026-12-14T01:20:13.000Z",
+   "buffer_id": "",
+   "clave": "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f|x",
+   "creado": "2026-12-14T01:20:13.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-14T01:09:46.075Z",
+   "id": "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
+   "noticia": "nota:chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro",
+   "urgente": false,
+   "vence": "2026-12-14T05:09:46.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:dfac3d90-bb0d-4d04-98c0-a2f1d2137d00|x": {
    "actualizado": "2026-12-10T17:00:28.000Z",
    "buffer_id": "",
@@ -14700,33 +14821,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok",
-   "cuando": "2026-12-06T02:20:27.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7716006006139981062"
-  },
-  {
-   "buffer_id": "6b14c66b917a597feb7cf04f",
-   "clave": "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada|x",
-   "cuando": "2026-12-06T02:20:27.000Z",
-   "dueAt": "2026-12-06T02:23:47.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html|x",
-   "cuando": "2026-12-06T02:40:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica|x",
-   "cuando": "2026-12-06T09:00:19.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
   {
    "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html|x",
    "cuando": "2026-12-06T09:00:19.000Z",
@@ -18863,6 +18957,37 @@
    "cuando": "2026-12-14T01:00:25.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7718943722162949382"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x",
+   "cuando": "2026-12-14T01:20:15.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok",
+   "cuando": "2026-12-14T01:20:18.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f|x",
+   "cuando": "2026-12-14T01:20:18.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b1f4453cc218f1d97dc25c6",
+   "clave": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x",
+   "cuando": "2026-12-14T01:20:19.000Z",
+   "dueAt": "2026-12-14T01:22:54.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18973,6 +19098,7 @@
   "bot:video_matias-zucchi_mxb17565hl8d_01.mp4": "2026-12-05T23:40:24.000Z",
   "bot:video_matias-zucchi_mxjk8sg6pbqg_01.mp4": "2026-12-11T22:40:14.000Z",
   "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4": "2026-12-12T02:20:12.000Z",
+  "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4": "2026-12-14T01:20:13.000Z",
   "entrevistas:job00316": "2026-11-16T16:40:29.000Z",
   "entrevistas:job00317": "2026-11-16T17:20:14.000Z",
   "entrevistas:job00318": "2026-11-16T18:00:18.000Z",
@@ -19625,6 +19751,7 @@
   "web:dd26c1de-1db2-455c-bbfd-932e8bff9491": "2026-11-29T15:00:20.000Z",
   "web:dd73165f-97fa-44c4-a931-0cc77c9c80f5": "2026-11-27T09:04:17.000Z",
   "web:ddb4bc54-794b-4b92-8f34-46b1c1e25b4a": "2026-11-25T09:03:59.000Z",
+  "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f": "2026-12-14T01:20:13.000Z",
   "web:de88d412-54b4-470f-b2e9-11fac9bfc287": "2026-11-27T09:04:17.000Z",
   "web:dfac3d90-bb0d-4d04-98c0-a2f1d2137d00": "2026-12-10T17:00:20.000Z",
   "web:dff2919f-87e9-412c-b3c3-1059030baf2e": "2026-12-04T09:07:13.000Z",
