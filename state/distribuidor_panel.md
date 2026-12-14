@@ -1,19 +1,19 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 13/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 13/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-13)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 4 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 4 | 0 | 1 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 4 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 5 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 4 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,17 +27,14 @@ Actualizado: 13/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
 - TikTok · Reels del bot · Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- X · Reels policiales · Motociclista hospitalizada tras chocar contra una camioneta en Bragado — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-13T13:40 enviado bot:video_claudia_mxlt0dwuwr2o_01.mp4|x 
-- 2026-12-13T14:00 recibido bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
-- 2026-12-13T14:00 recibido bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok 
-- 2026-12-13T14:00 recibido web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-13T14:00 programado bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
 - 2026-12-13T15:00 enviado bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
 - 2026-12-13T21:00 programado bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok 
@@ -59,3 +56,7 @@ Actualizado: 13/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-14T02:00 recibido web:111c5593-c774-4405-b667-b226e8e69865|x 
 - 2026-12-14T02:00 depurado web:1a1d4b2c-a212-466b-9e1b-3134e9f51245|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-14T02:00 depurado web:111c5593-c774-4405-b667-b226e8e69865|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-14T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/los-medio 
+- 2026-12-14T02:20 recibido policiales:https://www.bragadoinforma.com.ar/nota/31329/una- 
+- 2026-12-14T02:20 enviado bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x 
+- 2026-12-14T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/los-medio 
