@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 4
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-14T02:20:21.000Z"
+   "visto": "2026-12-14T09:00:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 5
+    "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-14T02:20:21.000Z"
+   "visto": "2026-12-14T09:00:20.000Z"
   }
  },
  "contenidos": {
@@ -1454,32 +1454,6 @@
    "volanta": "Controles viales en Salto",
    "youtube_url": "https://youtube.com/shorts/sZeI-fVyHoI"
   },
-  "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/": {
-   "categoria": "otro_policial",
-   "descripcion": "Un hombre identificado como Marcelo Daniel Tradatti falleció tras despistar su moto al atropellar un can en la ex Ruta 7 y calle 41.",
-   "distancia_km": 72.7,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-04T02:01:41.000Z",
-   "id": "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/",
-   "localidad": "San Andrés de Giles",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 8,
-   "radio_ok": true,
-   "texto_tiktok": "Un vecino identificado como Marcelo Daniel Tradatti murió en un accidente vial ocurrido sobre la ex Ruta 7 a la altura de la calle 41 en San Andrés de Giles.\n\nEl hecho sucedió hoy cuando la víctima conducía su motocicleta y chocó contra un perro que se cruzó de imprevisto en el camino.\n\nComo consecuencia del impacto, el motociclista despistó y sufrió heridas fatales al golpear contra el asfalto.\n\nLas estadísticas señalan que ya suman tres muertes viales en los últimos noventa días en el distrito.\n\n📲 Más noticias de San Andrés de Giles en www.diariolacampaña.com.ar\n\n#SanAndresDeGiles #Policiales #BuenosAires",
-   "tipo": "video",
-   "titulo": "San Andrés de Giles: murió un motociclista tras chocar con un perro",
-   "urgente": false,
-   "video_bytes": 127208,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-04_0136_03_san-andres-de-giles_san-andr-s-de-giles-muri-un-mo.mp4",
-   "volanta": "Siniestro vial fatal en San Andrés de Giles",
-   "youtube_url": "https://youtube.com/shorts/lE5BinBz50A"
-  },
   "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/": {
    "categoria": "robo",
    "descripcion": "Marcelo Palacios denunció que rescatistas de Mercedes se llevaron a su gato de tres años sin su consentimiento para castrarlo. El animal regresó en mal estado, falleció y luego descubrió que le extirparon los testículos.",
@@ -2051,6 +2025,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_07_chacabuco_una-mujer-denunci-a-su-ex-pare.mp4",
    "volanta": "Violencia de género en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/Qyu1LWg2vfM"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-barrio-de-chacabuco.html": {
+   "categoria": "robo",
+   "descripcion": "Delincuentes ingresaron a una propiedad y se llevaron una motocicleta Mondial Max 110 de color rojo. El hecho ocurrió en la calle Deán Funes, entre Alem y Pellegrini. La Policía tomó intervención en el caso.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-14T02:48:06.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-barrio-de-chacabuco.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/robaron-una-moto-mondial-max-110-en-un-domicilio-de-la-ciudad-282eed",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 5,
+   "radio_ok": true,
+   "texto_tiktok": "Delincuentes perpetraron un robo en una finca situada en la ciudad de Chacabuco.\n\nEl ilícito tuvo como blanco una motocicleta marca Mondial Max 110 de color rojo.\n\nEl suceso se registró sobre la calle Deán Funes, en el tramo comprendido entre Alem y Pellegrini.\n\nLas autoridades policiales ya tomaron conocimiento de la denuncia y solicitan aportar datos al 911.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Robo #Inseguridad #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Robaron una moto Mondial Max 110 en una vivienda",
+   "urgente": false,
+   "video_bytes": 78926,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-14_0133_08_chacabuco_robaron-una-moto-mondial-max-1.mp4",
+   "volanta": "Robo en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/A24WTSBSaiM"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html": {
    "categoria": "robo",
@@ -9608,43 +9608,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_06_pergamino_salto-tres-alcoholemias-positi.mp4",
    "viral": false
   },
-  "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/|x": {
-   "actualizado": "2026-12-04T02:40:24.000Z",
-   "buffer_id": "6b122367a1170022f5b10ef6",
-   "clave": "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/|x",
-   "creado": "2026-12-04T02:20:14.000Z",
-   "dueAt": "2026-12-04T02:23:09.000Z",
-   "enviado": "2026-12-04T02:23:18.312Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-04T02:01:41.000Z",
-   "id": "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2128676487205105837",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 1.79,
-    "impressions": 56,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e",
-   "noticia": "nota:san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 8,
-   "texto": "San Andrés de Giles: murió un motociclista tras chocar con un perro\n\nUn hombre identificado como Marcelo Daniel Tradatti falleció tras despistar su moto al atropellar un can en la ex Ruta 7 y calle 41.\n\nhttps://www.diariolacampaña.com.ar/n/san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "San Andrés de Giles: murió un motociclista tras chocar con un perro",
-   "urgente": false,
-   "vence": "2026-12-04T04:01:41.000Z",
-   "video_bytes": 127208,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-04_0136_03_san-andres-de-giles_san-andr-s-de-giles-muri-un-mo.mp4",
-   "viral": false
-  },
   "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/|x": {
    "actualizado": "2026-12-11T02:40:13.000Z",
    "buffer_id": "6b1b5df2ac1d802c2be8a252",
@@ -9795,14 +9758,14 @@
    "viral": false
   },
   "policiales:https://www.bragadoinforma.com.ar/nota/31329/una-motociclista-fue-trasladada-al-hospital-tras-chocar-contra-la-puerta-de-una-camioneta.html|x": {
-   "actualizado": "2026-12-14T02:20:13.000Z",
+   "actualizado": "2026-12-14T09:00:20.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31329/una-motociclista-fue-trasladada-al-hospital-tras-chocar-contra-la-puerta-de-una-camioneta.html|x",
    "creado": "2026-12-14T02:20:13.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-14T02:18:20.000Z",
    "id": "policiales:https://www.bragadoinforma.com.ar/nota/31329/una-motociclista-fue-trasladada-al-hospital-tras-chocar-contra-la-puerta-de-una-camioneta.html",
    "intentos": 0,
@@ -9961,14 +9924,14 @@
    "viral": false
   },
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha|x": {
-   "actualizado": "2026-12-14T02:40:15.000Z",
+   "actualizado": "2026-12-14T09:00:20.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha|x",
    "creado": "2026-12-14T02:40:15.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-14T02:33:17.000Z",
    "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha",
    "intentos": 0,
@@ -10155,18 +10118,19 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html|x": {
-   "actualizado": "2026-12-14T02:20:21.000Z",
+   "actualizado": "2026-12-14T09:00:20.000Z",
    "buffer_id": "6b1f5266409ff95798a750d1",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html|x",
    "creado": "2026-12-14T02:20:13.000Z",
    "dueAt": "2026-12-14T02:23:59.000Z",
+   "enviado": "2026-12-14T02:24:04.127Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-14T02:02:54.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132300557503074650",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-murio-un-hombre-de-87-anos-tras-el-ataque-de-3-perros-49b126",
    "noticia": "nota:chacabuco-murio-un-hombre-de-87-anos-tras-el-ataque-de-3-perros-49b126",
    "origen": "policiales",
@@ -10308,6 +10272,33 @@
    "vence": "2026-12-07T04:47:54.000Z",
    "video_bytes": 90595,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_07_chacabuco_una-mujer-denunci-a-su-ex-pare.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-barrio-de-chacabuco.html|x": {
+   "actualizado": "2026-12-14T09:00:20.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-barrio-de-chacabuco.html|x",
+   "creado": "2026-12-14T09:00:18.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-14T02:48:06.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-barrio-de-chacabuco.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/robaron-una-moto-mondial-max-110-en-un-domicilio-de-la-ciudad-282eed",
+   "noticia": "nota:robaron-una-moto-mondial-max-110-en-un-domicilio-de-la-ciudad-282eed",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 5,
+   "texto": "Robaron una moto Mondial Max 110 en una vivienda\n\nDelincuentes ingresaron a una propiedad en calle Deán Funes, entre Alem y Pellegrini, y sustrajeron el rodado de color rojo. La Policía ya intervino en el caso.\n\nhttps://www.diariolacampaña.com.ar/n/robaron-una-moto-mondial-max-110-en-un-domicilio-de-la-ciudad-282eed",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Robaron una moto Mondial Max 110 en una vivienda",
+   "urgente": false,
+   "vence": "2026-12-14T04:48:06.000Z",
+   "video_bytes": 78926,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-14_0133_08_chacabuco_robaron-una-moto-mondial-max-1.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html|x": {
@@ -15077,41 +15068,6 @@
  },
  "registro": [
   {
-   "clave": "web:eb14ea24-9896-4b8b-929e-6df366469f91|x",
-   "cuando": "2026-12-06T18:00:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:eb14ea24-9896-4b8b-929e-6df366469f91|x",
-   "cuando": "2026-12-06T18:00:21.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "buffer_id": "6b15cce4e86a979a5a5d5226",
-   "clave": "bot:video_claudia_mxc02kr6up59_01.mp4|tiktok",
-   "cuando": "2026-12-06T21:00:21.000Z",
-   "dueAt": "2026-12-06T21:03:57.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_claudia_mxc02kr6up59_01.mp4|tiktok",
-   "cuando": "2026-12-06T21:20:14.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7716299749401382152"
-  },
-  {
-   "clave": "bot:video_claudia_mxceqvef1lwn_01.mp4|x",
-   "cuando": "2026-12-06T22:40:14.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
    "clave": "bot:video_claudia_mxceqvef1lwn_01.mp4|tiktok",
    "cuando": "2026-12-06T22:40:16.000Z",
    "estado": "pendiente",
@@ -19246,6 +19202,38 @@
    "evento": "recibido",
    "motivo": "",
    "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-barrio-de-chacabuco.html|x",
+   "cuando": "2026-12-14T09:00:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31329/una-motociclista-fue-trasladada-al-hospital-tras-chocar-contra-la-puerta-de-una-camioneta.html|x",
+   "cuando": "2026-12-14T09:00:20.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha|x",
+   "cuando": "2026-12-14T09:00:20.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-barrio-de-chacabuco.html|x",
+   "cuando": "2026-12-14T09:00:20.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html|x",
+   "cuando": "2026-12-14T09:00:23.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132300557503074650"
   }
  ],
  "tandas": {
@@ -19283,7 +19271,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-14",
- "ultima_sync": "2026-12-14T02:20:21.000Z",
+ "ultima_sync": "2026-12-14T09:00:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -19556,6 +19544,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html": "2026-12-07T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html": "2026-12-12T02:20:12.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-violencia-de-genero.html": "2026-12-07T09:00:20.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-barrio-de-chacabuco.html": "2026-12-14T09:00:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": "2026-12-03T02:40:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html": "2026-12-07T02:40:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html": "2026-12-13T09:00:19.000Z",

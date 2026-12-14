@@ -1,25 +1,25 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 13/12/2026 23:40 (hora AR) · ACTIVO
+Actualizado: 14/12/2026 06:00 (hora AR) · ACTIVO
 
-## Hoy (2026-12-13)
+## Hoy (2026-12-14)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 4 | 0 | 1 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 2 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 8 |
+| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 5 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 4 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 6 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 22 con métricas · mediana vistas/impresiones 35 · likes 0
-- X · Reels policiales: 9 con métricas · mediana vistas/impresiones 50 · likes 0
+- X · Reels policiales: 8 con métricas · mediana vistas/impresiones 49 · likes 0
 - X · Notas web: 67 con métricas · mediana vistas/impresiones 26 · likes 0
 - TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 229 · likes 2
 - TikTok · Reels del bot: 25 con métricas · mediana vistas/impresiones 217 · likes 2
@@ -27,20 +27,13 @@ Actualizado: 13/12/2026 23:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (1 esperando)
 - TikTok · Reels del bot · Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- X · Reels policiales · Se prendió fuego un auto en la Ruta 5 a la altura de Suipacha — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Reels policiales · Motociclista hospitalizada tras chocar contra una camioneta en Bragado — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-13T15:00 enviado bot:video_claudia_mxlvm25bcxkc_01.mp4|x 
-- 2026-12-13T21:00 programado bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok 
-- 2026-12-13T21:20 enviado bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok 
-- 2026-12-13T23:20 recibido bot:video_claudia_mxmfve4mewz4_01.mp4|x 
-- 2026-12-13T23:20 recibido bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok 
 - 2026-12-13T23:20 recibido web:821d0dfe-fb75-465b-bef5-2e8d85de6131|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-13T23:20 programado bot:video_claudia_mxmfve4mewz4_01.mp4|x 
 - 2026-12-13T23:40 enviado bot:video_claudia_mxmfve4mewz4_01.mp4|x 
@@ -61,3 +54,8 @@ Actualizado: 13/12/2026 23:40 (hora AR) · ACTIVO
 - 2026-12-14T02:20 enviado bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x 
 - 2026-12-14T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/los-medio 
 - 2026-12-14T02:40 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/ 
+- 2026-12-14T09:00 recibido policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-u 
+- 2026-12-14T09:00 vencido policiales:https://www.bragadoinforma.com.ar/nota/31329/una- espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-14T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-14T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-u no hubo lugar antes de su vencimiento
+- 2026-12-14T09:00 enviado policiales:https://www.chacabuquero.com.ar/2026/12/los-medio 
