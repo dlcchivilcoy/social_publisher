@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 14/12/2026 09:40 (hora AR) · ACTIVO
+Actualizado: 14/12/2026 10:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-14)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 14/12/2026 09:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Notas web | X | 15 | 10 | 3 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,14 +27,12 @@ Actualizado: 14/12/2026 09:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-14T09:05 programado web:a619668d-1f5e-4694-aab5-5f78c08a1817|x 
 - 2026-12-14T09:20 programado web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x 
 - 2026-12-14T09:40 programado web:c7803730-d1f6-4094-be6c-3946d5eb85f8|x 
 - 2026-12-14T09:40 programado web:37d00a19-f544-4321-9d11-f27d7e1738f0|x 
@@ -59,3 +57,4 @@ Actualizado: 14/12/2026 09:40 (hora AR) · ACTIVO
 - 2026-12-14T12:40 recibido web:7782b3f8-10e5-4fdc-b181-a58b34382c68|x 
 - 2026-12-14T12:40 programado web:7782b3f8-10e5-4fdc-b181-a58b34382c68|x 
 - 2026-12-14T12:40 programado web:c8d16215-9c51-486c-93a5-c5813d004100|x 
+- 2026-12-14T13:00 programado bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok 
