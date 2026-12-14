@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 3
+    "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-13T23:40:16.000Z"
+   "visto": "2026-12-14T01:00:23.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-13T23:40:16.000Z"
+   "visto": "2026-12-14T01:00:23.000Z"
   }
  },
  "contenidos": {
@@ -3114,6 +3114,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
    "volanta": "Epicentro en Club Racing"
+  },
+  "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Robaron cables y provocaron destrozos en la Escuela Primaria N.° 33 CHIVILCOY.– Un nuevo hecho de inseguridad tuvo como blanco a una institución educativa de nuestra ciudad. Esta vez, los daños se registraron en la Escuela Primaria N.° 33, ubicada sobre la avenida 22 de Octubre. Según los datos conocidos, autores ignorados sustrajeron cables de la instalación eléctrica y provocaron destrozos en distintas aulas del establecimiento. Por el momento, no se pudo establecer con precisión...",
+   "generado": "2026-12-14T00:52:13.048Z",
+   "id": "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_fffe1c7fd38d4112a3a90cb3f55b978f~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-robaron-cables-y-provocaron-destrozos",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Robaron cables y provocaron destrozos en la Escuela Primaria N.° 33",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-robaron-cables-y-provocaron-destrozos",
+   "volanta": "Chivilcoy · Policiales"
   },
   "web:5c35f867-6719-4f2d-b0b6-464bcc162d64": {
    "categoria": "",
@@ -6327,19 +6346,20 @@
    "viral": false
   },
   "bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok": {
-   "actualizado": "2026-12-14T00:00:20.000Z",
+   "actualizado": "2026-12-14T01:00:23.000Z",
    "buffer_id": "6b1f3195bee0e9daae0f1a96",
    "categoria": "",
    "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok",
    "creado": "2026-12-13T23:20:15.000Z",
    "dueAt": "2026-12-14T00:03:03.000Z",
+   "enviado": "2026-12-14T00:04:56.211Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-13T23:09:05.000Z",
    "id": "bot:video_claudia_mxmfve4mewz4_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7718943722162949382",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -11761,6 +11781,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1|x": {
+   "actualizado": "2026-12-14T01:00:23.000Z",
+   "buffer_id": "",
+   "clave": "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1|x",
+   "creado": "2026-12-14T01:00:20.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-14T00:52:13.048Z",
+   "id": "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-robaron-cables-y-provocaron-destrozos",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-robaron-cables-y-provocaron-destrozos",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Robaron cables y provocaron destrozos en la Escuela Primaria N.° 33\n\nAutores ignorados sustrajeron cables de la instalación eléctrica y provocaron destrozos en distintas aulas de la institución ubicada en la avenida 22 de Octubre.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-robaron-cables-y-provocaron-destrozos",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Robaron cables y provocaron destrozos en la Escuela Primaria N.° 33",
+   "urgente": false,
+   "vence": "2026-12-14T04:52:13.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:5c35f867-6719-4f2d-b0b6-464bcc162d64|x": {
    "actualizado": "2026-12-07T12:40:13.000Z",
    "buffer_id": "6b168d0eb3c8e8b86bb6a731",
@@ -14653,24 +14700,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok",
-   "cuando": "2026-12-06T02:20:27.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7716000720364834055"
-  },
-  {
-   "clave": "bot:video_claudia_mxb00upmmrud_01.mp4|tiktok",
-   "cuando": "2026-12-06T02:20:27.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7715995488826199317"
-  },
-  {
-   "clave": "bot:video_claudia_mxb0pm001zxl_01.mp4|tiktok",
-   "cuando": "2026-12-06T02:20:27.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7715990472816102677"
-  },
   {
    "clave": "bot:video_matias-zucchi_mxaxmgfywqc7_01.mp4|tiktok",
    "cuando": "2026-12-06T02:20:27.000Z",
@@ -18814,6 +18843,26 @@
    "cuando": "2026-12-14T00:00:21.000Z",
    "dueAt": "2026-12-14T00:03:03.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1|x",
+   "cuando": "2026-12-14T01:00:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1|x",
+   "cuando": "2026-12-14T01:00:23.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok",
+   "cuando": "2026-12-14T01:00:25.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7718943722162949382"
   }
  ],
  "tandas": {
@@ -18851,7 +18900,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-14",
- "ultima_sync": "2026-12-13T23:40:16.000Z",
+ "ultima_sync": "2026-12-14T01:00:23.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -19337,6 +19386,7 @@
   "web:58459b5e-c957-4576-9d37-2bf95a3dd6ca": "2026-11-27T23:20:14.000Z",
   "web:589d13f5-5995-4fe9-ab48-beed09ce7376": "2026-12-08T09:20:17.000Z",
   "web:58e141af-ad69-4845-a7f9-40c71d9349cb": "2026-11-16T10:03:28.000Z",
+  "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1": "2026-12-14T01:00:20.000Z",
   "web:5a6c08d8-92f3-47b6-b140-8d1beb340fd1": "2026-11-23T12:00:31.000Z",
   "web:5aada20c-d99e-4653-98ee-bb06a636ad80": "2026-11-29T20:20:15.000Z",
   "web:5ab4f553-19c5-49e1-91e6-d9ae58211ed7": "2026-11-17T10:03:18.000Z",

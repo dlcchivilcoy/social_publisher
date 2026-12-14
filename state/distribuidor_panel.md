@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 13/12/2026 21:40 (hora AR) · ACTIVO
+Actualizado: 13/12/2026 22:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-13)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,14 +7,14 @@ Actualizado: 13/12/2026 21:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 4 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 3 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 4 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
 - X: conectado · Buffer: 4 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 3 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 4 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 36 · likes 0
@@ -33,9 +33,6 @@ Actualizado: 13/12/2026 21:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-13T12:20 recibido web:a6073c29-f1db-440f-af8f-bb068a06f874|x la misma noticia ya sale en X (Reels del bot, pendiente)
-- 2026-12-13T12:20 programado bot:video_claudia_mxls9f2dc4xr_01.mp4|x 
-- 2026-12-13T12:40 recibido bot:video_claudia_mxlt0dwuwr2o_01.mp4|x 
 - 2026-12-13T12:40 recibido bot:video_claudia_mxlt0dwuwr2o_01.mp4|tiktok 
 - 2026-12-13T12:40 recibido web:cd227c43-f240-48bf-aed8-125c3917cf1a|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-13T12:40 enviado bot:video_claudia_mxls9f2dc4xr_01.mp4|x 
@@ -58,3 +55,6 @@ Actualizado: 13/12/2026 21:40 (hora AR) · ACTIVO
 - 2026-12-13T23:20 programado bot:video_claudia_mxmfve4mewz4_01.mp4|x 
 - 2026-12-13T23:40 enviado bot:video_claudia_mxmfve4mewz4_01.mp4|x 
 - 2026-12-14T00:00 programado bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok 
+- 2026-12-14T01:00 recibido web:5a2bf40c-bff4-4f21-be9a-b88d978206c1|x 
+- 2026-12-14T01:00 depurado web:5a2bf40c-bff4-4f21-be9a-b88d978206c1|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-14T01:00 enviado bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok 
