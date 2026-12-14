@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 14/12/2026 09:20 (hora AR) · ACTIVO
+Actualizado: 14/12/2026 09:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-14)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 14/12/2026 09:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 10 | 1 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 10 | 3 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,7 +20,7 @@ Actualizado: 14/12/2026 09:20 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 22 con métricas · mediana vistas/impresiones 35 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 49 · likes 0
-- X · Notas web: 62 con métricas · mediana vistas/impresiones 26 · likes 0
+- X · Notas web: 61 con métricas · mediana vistas/impresiones 26 · likes 0
 - TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 229 · likes 2
 - TikTok · Reels del bot: 25 con métricas · mediana vistas/impresiones 217 · likes 2
 
@@ -34,10 +34,6 @@ Actualizado: 14/12/2026 09:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-14T09:04 recibido web:4a787e23-945e-49e1-9175-dc0e13690110|x 
-- 2026-12-14T09:05 programado web:4a787e23-945e-49e1-9175-dc0e13690110|x 
-- 2026-12-14T09:05 programado web:d2d2187c-29a8-4120-aed3-a74097b94b7e|x 
-- 2026-12-14T09:05 programado web:7b7b48d4-5060-4cbd-b445-cf47cd206b7b|x 
 - 2026-12-14T09:05 programado web:a619668d-1f5e-4694-aab5-5f78c08a1817|x 
 - 2026-12-14T09:20 programado web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x 
 - 2026-12-14T09:40 programado web:c7803730-d1f6-4094-be6c-3946d5eb85f8|x 
@@ -59,3 +55,7 @@ Actualizado: 14/12/2026 09:20 (hora AR) · ACTIVO
 - 2026-12-14T12:20 enviado web:8ed89210-69b5-4ae4-8cfb-30986b60428e|x 
 - 2026-12-14T12:20 enviado web:ca61cfd0-87f2-41f9-bf9d-90f3f6c8578b|x 
 - 2026-12-14T12:20 enviado web:f2945e2b-0271-4522-91ed-9659ad5cdf15|x 
+- 2026-12-14T12:40 recibido web:c8d16215-9c51-486c-93a5-c5813d004100|x 
+- 2026-12-14T12:40 recibido web:7782b3f8-10e5-4fdc-b181-a58b34382c68|x 
+- 2026-12-14T12:40 programado web:7782b3f8-10e5-4fdc-b181-a58b34382c68|x 
+- 2026-12-14T12:40 programado web:c8d16215-9c51-486c-93a5-c5813d004100|x 
