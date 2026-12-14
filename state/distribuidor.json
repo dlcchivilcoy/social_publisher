@@ -2357,25 +2357,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/apre-chivilcoy-chivilcoy-desde-el-poder-judicial-llega-un-oficio-y",
    "volanta": "APRE Chivilcoy"
   },
-  "web:031f4053-2d33-468b-b69d-2a24c61a6478": {
-   "categoria": "",
-   "descripcion": "En menos de 48 horas: Preocupante seguidilla de siniestros viales en la planta urbana de Chivilcoy CHIVILCOY.– En menos de 48 horas se registraron cuatro colisiones de distinta gravedad en avenidas y calles céntricas. Varios motociclistas y una ciclista adolescente debieron ser trasladados al Hospital Municipal, destacándose el caso de una mujer que sufrió una fractura expuesta. La seguridad vial en el casco urbano vuelve a estar en el centro de la escena tras una seguidilla de cuatro...",
-   "generado": "2026-12-04T09:01:30.988Z",
-   "id": "web:031f4053-2d33-468b-b69d-2a24c61a6478",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_196318d84f6b4c3b87dff46fcb5a2601~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/choques-varios-en-menos-de-48-horas-preocupante-seguidilla-de",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "En menos de 48 horas: Preocupante seguidilla de siniestros viales en la planta urbana de Chivilcoy",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/choques-varios-en-menos-de-48-horas-preocupante-seguidilla-de",
-   "volanta": "Choques varios"
-  },
   "web:071b513d-38b2-4f8a-9355-9f9c682ed960": {
    "categoria": "",
    "descripcion": "Exitoso cierre de la Escuela Municipal de Patín de Chivilcoy en su primera temporada CHIVILCOY.– El director de Deportes, Ignacio Fedato, y la coordinadora de la Escuela Municipal de Patín, Manuela Tissieres Gelsi, realizaron un balance altamente positivo tras los primeros seis meses de actividad. Destacaron el acceso gratuito e inclusivo al deporte, la puesta en valor del playón techado y la integración de los alumnos locales en los espectáculos de cierre de año. Con un gran acompañamiento...",
@@ -10810,44 +10791,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:031f4053-2d33-468b-b69d-2a24c61a6478|x": {
-   "actualizado": "2026-12-04T09:20:15.000Z",
-   "buffer_id": "6b128306e76b3bcd56ca7d24",
-   "clave": "web:031f4053-2d33-468b-b69d-2a24c61a6478|x",
-   "creado": "2026-12-04T09:07:13.000Z",
-   "dueAt": "2026-12-04T09:11:50.000Z",
-   "enviado": "2026-12-04T09:12:02.983Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-04T09:01:30.988Z",
-   "id": "web:031f4053-2d33-468b-b69d-2a24c61a6478",
-   "ig_hora": "2026-12-04T09:11:59.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2128779350665310650",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 29,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/choques-varios-en-menos-de-48-horas-preocupante-seguidilla-de",
-   "noticia": "nota:choques-varios-en-menos-de-48-horas-preocupante-seguidilla-de",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Cuatro choques de distinta gravedad ocurrieron en menos de 48 horas en avenidas y calles céntricas de Chivilcoy. Varios motociclistas y una ciclista fueron derivados al Hospital Municipal, entre ellos una mujer con una fractura expuesta.\n\nhttps://www.diariolacampaña.com.ar/n/choques-varios-en-menos-de-48-horas-preocupante-seguidilla-de",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "En menos de 48 horas: Preocupante seguidilla de siniestros viales en la planta urbana de Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-04T13:01:30.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:071b513d-38b2-4f8a-9355-9f9c682ed960|x": {
    "actualizado": "2026-12-10T12:40:14.000Z",
    "buffer_id": "6b1a819019d3d7db34a567da",
@@ -13561,14 +13504,14 @@
    "viral": false
   },
   "web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x": {
-   "actualizado": "2026-12-14T09:03:59.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-14T09:20:15.000Z",
+   "buffer_id": "6b1fb4cfb4e977580569b082",
    "clave": "web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x",
    "creado": "2026-12-14T09:03:59.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-14T10:38:47.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-14T09:01:31.571Z",
    "id": "web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4",
    "ig_hora": "2026-12-14T10:38:49.000Z",
@@ -15528,12 +15471,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html|x",
-   "cuando": "2026-12-07T09:00:46.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
   {
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-violencia-de-genero.html|x",
    "cuando": "2026-12-07T09:00:46.000Z",
@@ -19703,6 +19640,13 @@
    "clave": "web:a619668d-1f5e-4694-aab5-5f78c08a1817|x",
    "cuando": "2026-12-14T09:05:00.000Z",
    "dueAt": "2026-12-14T10:23:53.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b1fb4cfb4e977580569b082",
+   "clave": "web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x",
+   "cuando": "2026-12-14T09:20:15.000Z",
+   "dueAt": "2026-12-14T10:38:47.000Z",
    "evento": "programado"
   }
  ],

@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 14/12/2026 06:05 (hora AR) · ACTIVO
+Actualizado: 14/12/2026 06:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-14)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 14/12/2026 06:05 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 0 | 4 | 9 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 5 | 8 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,21 +20,20 @@ Actualizado: 14/12/2026 06:05 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 22 con métricas · mediana vistas/impresiones 35 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 49 · likes 0
-- X · Notas web: 67 con métricas · mediana vistas/impresiones 26 · likes 0
+- X · Notas web: 66 con métricas · mediana vistas/impresiones 26 · likes 0
 - TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 229 · likes 2
 - TikTok · Reels del bot: 25 con métricas · mediana vistas/impresiones 217 · likes 2
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (10 esperando)
+## Cola propia (9 esperando)
 - X · Notas web · El pampeano Julián Barrientos se quedó con la 62ª edición de la Clásica Santa Fe — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Segunda edición del triatlón en Chivilcoy: balance positivo y proyección hacia 2 — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Triunfo centenario en Córdoba: Racing de Chivilcoy goleó a Independiente de Oliv — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Asociación Juninense: Argentino gritó campeón en Juveniles tras queda — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Gimnasia, Moquehuá, Colón e Independiente: Los cuatro de arriba hicie — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Defender la historia, para que no muera el pasado… — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Alberdi y Sarmiento: dos pensamientos, una misma pasión por construir la Nación. — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: “Si tenemos la posibilidad de trabajar con esa víctima y con esa fami — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: “Es muy doloroso encontrarnos con que personas sin ningún tipo de res — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -43,7 +42,6 @@ Actualizado: 14/12/2026 06:05 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-14T02:20 enviado bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x 
 - 2026-12-14T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/los-medio 
 - 2026-12-14T02:40 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/ 
 - 2026-12-14T09:00 recibido policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-u 
@@ -68,3 +66,4 @@ Actualizado: 14/12/2026 06:05 (hora AR) · ACTIVO
 - 2026-12-14T09:05 programado web:d2d2187c-29a8-4120-aed3-a74097b94b7e|x 
 - 2026-12-14T09:05 programado web:7b7b48d4-5060-4cbd-b445-cf47cd206b7b|x 
 - 2026-12-14T09:05 programado web:a619668d-1f5e-4694-aab5-5f78c08a1817|x 
+- 2026-12-14T09:20 programado web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x 
