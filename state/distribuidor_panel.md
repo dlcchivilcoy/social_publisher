@@ -1,20 +1,20 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 14/12/2026 19:00 (hora AR) · ACTIVO
+Actualizado: 14/12/2026 19:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-14)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 5 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 3 | 2 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Notas web | X | 15 | 14 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
 - X: conectado · Buffer: 23 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 5 enviadas + 2 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 25 con métricas · mediana vistas/impresiones 39 · likes 0
@@ -33,10 +33,6 @@ Actualizado: 14/12/2026 19:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-14T18:20 recibido entrevistas:job00416|tiktok 
-- 2026-12-14T18:20 programado entrevistas:job00416|x 
-- 2026-12-14T18:40 enviado entrevistas:job00415|x 
-- 2026-12-14T18:40 enviado entrevistas:job00416|x 
 - 2026-12-14T19:00 entrevista_aprobada entrevistas:job00417 
 - 2026-12-14T19:00 recibido entrevistas:job00417|x 
 - 2026-12-14T19:00 recibido entrevistas:job00417|tiktok 
@@ -58,3 +54,7 @@ Actualizado: 14/12/2026 19:00 (hora AR) · ACTIVO
 - 2026-12-14T21:00 programado entrevistas:job00416|tiktok 
 - 2026-12-14T21:00 programado entrevistas:job00415|tiktok 
 - 2026-12-14T21:00 programado entrevistas:job00414|tiktok 
+- 2026-12-14T22:20 enviado bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|tiktok 
+- 2026-12-14T22:20 enviado entrevistas:job00416|tiktok 
+- 2026-12-14T22:20 enviado entrevistas:job00417|tiktok 
+- 2026-12-14T22:20 enviado entrevistas:job00418|tiktok 

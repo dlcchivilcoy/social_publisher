@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 0,
-    "sent": 1
+    "scheduled": 2,
+    "sent": 5
    },
    "pausado": false,
-   "visto": "2026-12-14T21:00:22.000Z"
+   "visto": "2026-12-14T22:20:14.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 23
    },
    "pausado": false,
-   "visto": "2026-12-14T21:00:22.000Z"
+   "visto": "2026-12-14T22:20:14.000Z"
   }
  },
  "contenidos": {
@@ -3828,25 +3828,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/con-120-atletas-segunda-edicion-del-triatlon-en-chivilcoy-balance",
    "volanta": "Con 120 atletas"
   },
-  "web:92f4ad99-193f-454c-a3a7-3bea882f4111": {
-   "categoria": "",
-   "descripcion": "Diario La Campaña y Radio del Centro rectifican la información publicada sobre un supuesto cierre de la empresa. Plantium comunicó a nuestra redacción…",
-   "generado": "2026-12-04T21:50:45Z",
-   "id": "web:92f4ad99-193f-454c-a3a7-3bea882f4111",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_55cc0cf11d1b40c7b68930d2bc2d7d9a~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/fe-de-erratas-plantium-continua-en-actividad-diario-la-campana-y",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Fe de erratas: Plantium continúa en actividad",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/fe-de-erratas-plantium-continua-en-actividad-diario-la-campana-y",
-   "volanta": ""
-  },
   "web:93b1d182-73cf-487a-a073-090281118317": {
    "categoria": "",
    "descripcion": "Bomberos recibieron un equipo desfibrilador externo automático de última generación donado por Ancor En el marco de una reunión institucional, el cuartel de bomberos recibió la donación de un equipo desfibrilador externo automático (DEA) de última generación por parte de Ancor, una incorporación destinada a fortalecer la respuesta ante emergencias tanto para la comunidad como para el propio personal. Durante el encuentro, se destacó la importancia de contar con este tipo de tecnología ante...",
@@ -7126,19 +7107,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|tiktok": {
-   "actualizado": "2026-12-14T21:00:24.000Z",
+   "actualizado": "2026-12-14T22:20:14.000Z",
    "buffer_id": "6b2058ea716257528b9f631a",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|tiktok",
    "creado": "2026-12-14T20:00:20.000Z",
    "dueAt": "2026-12-14T21:03:46.000Z",
+   "enviado": "2026-12-14T21:06:14.579Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-14T19:43:24.000Z",
    "id": "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7719268817599237394",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-robaron-120-metros-de-cable-de-una",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -9367,19 +9349,20 @@
    "viral": false
   },
   "entrevistas:job00416|tiktok": {
-   "actualizado": "2026-12-14T21:00:24.000Z",
+   "actualizado": "2026-12-14T22:20:14.000Z",
    "buffer_id": "6b2058f457d19cfb16575ee1",
    "categoria": "",
    "clave": "entrevistas:job00416|tiktok",
    "creado": "2026-12-14T18:20:14.000Z",
    "dueAt": "2026-12-14T22:03:15.000Z",
+   "enviado": "2026-12-14T22:08:23.866Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-14T18:20:14.000Z",
    "id": "entrevistas:job00416",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7719284693790706965",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9424,19 +9407,20 @@
    "viral": false
   },
   "entrevistas:job00417|tiktok": {
-   "actualizado": "2026-12-14T21:00:24.000Z",
+   "actualizado": "2026-12-14T22:20:14.000Z",
    "buffer_id": "6b2058ecf889dc38eb81a6de",
    "categoria": "",
    "clave": "entrevistas:job00417|tiktok",
    "creado": "2026-12-14T19:00:28.000Z",
    "dueAt": "2026-12-14T21:43:16.000Z",
+   "enviado": "2026-12-14T21:45:13.596Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-14T19:00:28.000Z",
    "id": "entrevistas:job00417",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7719278607125728533",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9481,19 +9465,20 @@
    "viral": false
   },
   "entrevistas:job00418|tiktok": {
-   "actualizado": "2026-12-14T21:00:24.000Z",
+   "actualizado": "2026-12-14T22:20:14.000Z",
    "buffer_id": "6b2058ebf889dc38eb81a60b",
    "categoria": "",
    "clave": "entrevistas:job00418|tiktok",
    "creado": "2026-12-14T19:40:16.000Z",
    "dueAt": "2026-12-14T21:23:23.000Z",
+   "enviado": "2026-12-14T21:25:13.491Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-14T19:40:16.000Z",
    "id": "entrevistas:job00418",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7719273487021428020",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -13191,33 +13176,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:92f4ad99-193f-454c-a3a7-3bea882f4111|x": {
-   "actualizado": "2026-12-04T22:00:28.000Z",
-   "buffer_id": "",
-   "clave": "web:92f4ad99-193f-454c-a3a7-3bea882f4111|x",
-   "creado": "2026-12-04T22:00:20.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-12-04T21:50:45Z",
-   "id": "web:92f4ad99-193f-454c-a3a7-3bea882f4111",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/fe-de-erratas-plantium-continua-en-actividad-diario-la-campana-y",
-   "noticia": "nota:fe-de-erratas-plantium-continua-en-actividad-diario-la-campana-y",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Fe de erratas: Plantium continúa en actividad\n\nDiario La Campaña y Radio del Centro rectifican la información sobre un supuesto cierre. La empresa Plantium comunicó la aclaración a la redacción.\n\nhttps://www.diariolacampaña.com.ar/n/fe-de-erratas-plantium-continua-en-actividad-diario-la-campana-y",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Fe de erratas: Plantium continúa en actividad",
-   "urgente": false,
-   "vence": "2026-12-05T01:50:45.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:93b1d182-73cf-487a-a073-090281118317|x": {
    "actualizado": "2026-12-08T10:40:15.000Z",
    "buffer_id": "6b17c81d0d89778d6202d96c",
@@ -15190,31 +15148,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b171e77c7bbb13d81dbfc70",
-   "clave": "entrevistas:job00388|tiktok",
-   "cuando": "2026-12-07T21:00:41.000Z",
-   "dueAt": "2026-12-07T22:23:57.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_claudia_mxdfm8jj1bcu_01.mp4|tiktok",
-   "cuando": "2026-12-07T21:20:27.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7716670355296865588"
-  },
-  {
-   "clave": "bot:video_claudia_mxdc762es7mn_01.mp4|tiktok",
-   "cuando": "2026-12-07T22:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7716675906013629717"
-  },
-  {
-   "clave": "entrevistas:job00388|tiktok",
-   "cuando": "2026-12-07T22:40:13.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7716691471096646920"
-  },
   {
    "clave": "entrevistas:job00389|tiktok",
    "cuando": "2026-12-07T22:40:13.000Z",
@@ -19352,6 +19285,30 @@
    "cuando": "2026-12-14T21:00:58.000Z",
    "dueAt": "2026-12-14T22:43:44.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|tiktok",
+   "cuando": "2026-12-14T22:20:14.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7719268817599237394"
+  },
+  {
+   "clave": "entrevistas:job00416|tiktok",
+   "cuando": "2026-12-14T22:20:14.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7719284693790706965"
+  },
+  {
+   "clave": "entrevistas:job00417|tiktok",
+   "cuando": "2026-12-14T22:20:14.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7719278607125728533"
+  },
+  {
+   "clave": "entrevistas:job00418|tiktok",
+   "cuando": "2026-12-14T22:20:14.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7719273487021428020"
   }
  ],
  "tandas": {
@@ -19389,7 +19346,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-14",
- "ultima_sync": "2026-12-14T21:00:22.000Z",
+ "ultima_sync": "2026-12-14T22:20:14.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -19652,7 +19609,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/noche21112026.html": "2026-11-23T09:00:30.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/nuevo-robo-en-una-zina-particular-de.html": "2026-11-19T09:00:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/nuevo21112026.html": "2026-11-22T09:00:16.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/11/policiales-de-chacabuco-danos-en-un.html": "2026-11-14T22:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/policiales-de-chacabuco-esclarecieron.html": "2026-11-20T09:00:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/rescate-en-un-campo-de-junin.html": "2026-11-25T09:00:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/tragedia-en-una-obra-en-construccion-en.html": "2026-11-22T02:20:21.000Z",
