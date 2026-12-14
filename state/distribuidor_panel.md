@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 14/12/2026 14:00 (hora AR) · ACTIVO
+Actualizado: 14/12/2026 14:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-14)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -13,11 +13,11 @@ Actualizado: 14/12/2026 14:00 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 17 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 18 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 39 · likes 0
+- X · Recortes de entrevistas: 29 con métricas · mediana vistas/impresiones 39 · likes 0
 - X · Reels del bot: 24 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 48 · likes 0
 - X · Notas web: 74 con métricas · mediana vistas/impresiones 25 · likes 0
@@ -27,18 +27,14 @@ Actualizado: 14/12/2026 14:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- TikTok · Recortes de entrevistas · Fernández Chiesa: Nadie aguanta más de un día sin celular — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Marcelo Speranza: Es El Niño más fuerte de la historia — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-14T11:00 programado web:131f8703-6034-481d-ad5c-9036d325b569|x 
-- 2026-12-14T11:20 enviado web:7b7b48d4-5060-4cbd-b445-cf47cd206b7b|x 
-- 2026-12-14T11:20 enviado web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x 
-- 2026-12-14T11:20 enviado web:a619668d-1f5e-4694-aab5-5f78c08a1817|x 
-- 2026-12-14T11:20 enviado web:c7803730-d1f6-4094-be6c-3946d5eb85f8|x 
 - 2026-12-14T12:20 enviado web:7e9b72b4-1137-40cd-a3bb-1cafbfa88f03|x 
 - 2026-12-14T12:20 enviado web:8ed89210-69b5-4ae4-8cfb-30986b60428e|x 
 - 2026-12-14T12:20 enviado web:ca61cfd0-87f2-41f9-bf9d-90f3f6c8578b|x 
@@ -59,3 +55,8 @@ Actualizado: 14/12/2026 14:00 (hora AR) · ACTIVO
 - 2026-12-14T17:00 recibido entrevistas:job00414|x 
 - 2026-12-14T17:00 recibido entrevistas:job00414|tiktok 
 - 2026-12-14T17:00 programado entrevistas:job00414|x 
+- 2026-12-14T17:20 entrevista_aprobada entrevistas:job00415 
+- 2026-12-14T17:20 recibido entrevistas:job00415|x 
+- 2026-12-14T17:20 recibido entrevistas:job00415|tiktok 
+- 2026-12-14T17:20 enviado entrevistas:job00414|x 
+- 2026-12-14T17:20 programado entrevistas:job00415|x 
