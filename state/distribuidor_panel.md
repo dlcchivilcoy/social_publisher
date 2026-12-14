@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 14/12/2026 13:40 (hora AR) · ACTIVO
+Actualizado: 14/12/2026 14:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-14)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,16 +27,13 @@ Actualizado: 14/12/2026 13:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Recortes de entrevistas · Marcelo Speranza: Es El Niño más fuerte de la historia — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-14T10:00 programado web:7e9b72b4-1137-40cd-a3bb-1cafbfa88f03|x 
-- 2026-12-14T10:20 programado web:ca61cfd0-87f2-41f9-bf9d-90f3f6c8578b|x 
-- 2026-12-14T10:40 programado web:f2945e2b-0271-4522-91ed-9659ad5cdf15|x 
-- 2026-12-14T10:40 programado web:8ed89210-69b5-4ae4-8cfb-30986b60428e|x 
 - 2026-12-14T11:00 programado web:131f8703-6034-481d-ad5c-9036d325b569|x 
 - 2026-12-14T11:20 enviado web:7b7b48d4-5060-4cbd-b445-cf47cd206b7b|x 
 - 2026-12-14T11:20 enviado web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x 
@@ -58,3 +55,7 @@ Actualizado: 14/12/2026 13:40 (hora AR) · ACTIVO
 - 2026-12-14T13:40 enviado web:c8d16215-9c51-486c-93a5-c5813d004100|x 
 - 2026-12-14T13:40 programado web:bb668a47-25c2-42e6-9e8e-694ed2cca19d|x 
 - 2026-12-14T15:00 enviado web:bb668a47-25c2-42e6-9e8e-694ed2cca19d|x 
+- 2026-12-14T17:00 entrevista_aprobada entrevistas:job00414 
+- 2026-12-14T17:00 recibido entrevistas:job00414|x 
+- 2026-12-14T17:00 recibido entrevistas:job00414|tiktok 
+- 2026-12-14T17:00 programado entrevistas:job00414|x 
