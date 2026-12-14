@@ -11639,14 +11639,14 @@
    "viral": false
   },
   "web:37d00a19-f544-4321-9d11-f27d7e1738f0|x": {
-   "actualizado": "2026-12-14T09:03:59.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-14T09:40:15.000Z",
+   "buffer_id": "6b1fb98060ef84edf21f8d5a",
    "clave": "web:37d00a19-f544-4321-9d11-f27d7e1738f0|x",
    "creado": "2026-12-14T09:03:59.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-14T11:08:29.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-14T09:01:01.781Z",
    "id": "web:37d00a19-f544-4321-9d11-f27d7e1738f0",
    "intentos": 0,
@@ -14446,14 +14446,14 @@
    "viral": false
   },
   "web:c7803730-d1f6-4094-be6c-3946d5eb85f8|x": {
-   "actualizado": "2026-12-14T09:03:59.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-14T09:40:15.000Z",
+   "buffer_id": "6b1fb980c095d65091afbdc8",
    "clave": "web:c7803730-d1f6-4094-be6c-3946d5eb85f8|x",
    "creado": "2026-12-14T09:03:59.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-14T10:53:05.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-14T09:01:37.480Z",
    "id": "web:c7803730-d1f6-4094-be6c-3946d5eb85f8",
    "ig_hora": "2026-12-14T10:53:49.000Z",
@@ -15471,18 +15471,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-violencia-de-genero.html|x",
-   "cuando": "2026-12-07T09:00:46.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco.html|x",
-   "cuando": "2026-12-07T09:00:46.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
   {
    "clave": "policiales:https://junin24.com/policiales/seis-allanamientos-en-junin-por-un-robo-secuestraron-cinco-celulares-y-aprehendieron-a-un-sospechoso|x",
    "cuando": "2026-12-07T09:00:46.000Z",
@@ -19647,6 +19635,20 @@
    "clave": "web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x",
    "cuando": "2026-12-14T09:20:15.000Z",
    "dueAt": "2026-12-14T10:38:47.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b1fb980c095d65091afbdc8",
+   "clave": "web:c7803730-d1f6-4094-be6c-3946d5eb85f8|x",
+   "cuando": "2026-12-14T09:40:16.000Z",
+   "dueAt": "2026-12-14T10:53:05.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b1fb98060ef84edf21f8d5a",
+   "clave": "web:37d00a19-f544-4321-9d11-f27d7e1738f0|x",
+   "cuando": "2026-12-14T09:40:16.000Z",
+   "dueAt": "2026-12-14T11:08:29.000Z",
    "evento": "programado"
   }
  ],
