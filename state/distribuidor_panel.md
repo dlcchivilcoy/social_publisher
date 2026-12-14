@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 13/12/2026 20:40 (hora AR) · ACTIVO
+Actualizado: 13/12/2026 21:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-13)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 13/12/2026 20:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 4 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 3 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 3 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 1 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,14 +27,12 @@ Actualizado: 13/12/2026 20:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · Argentino se consagró campeón en la categoría femenino Sub-17 — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-13T12:20 recibido bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok 
 - 2026-12-13T12:20 recibido web:a6073c29-f1db-440f-af8f-bb068a06f874|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-13T12:20 programado bot:video_claudia_mxls9f2dc4xr_01.mp4|x 
 - 2026-12-13T12:40 recibido bot:video_claudia_mxlt0dwuwr2o_01.mp4|x 
@@ -59,3 +57,4 @@ Actualizado: 13/12/2026 20:40 (hora AR) · ACTIVO
 - 2026-12-13T23:20 recibido web:821d0dfe-fb75-465b-bef5-2e8d85de6131|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-13T23:20 programado bot:video_claudia_mxmfve4mewz4_01.mp4|x 
 - 2026-12-13T23:40 enviado bot:video_claudia_mxmfve4mewz4_01.mp4|x 
+- 2026-12-14T00:00 programado bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok 

@@ -6327,15 +6327,15 @@
    "viral": false
   },
   "bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok": {
-   "actualizado": "2026-12-13T23:20:15.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-14T00:00:20.000Z",
+   "buffer_id": "6b1f3195bee0e9daae0f1a96",
    "categoria": "",
    "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok",
    "creado": "2026-12-13T23:20:15.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-14T00:03:03.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-13T23:09:05.000Z",
    "id": "bot:video_claudia_mxmfve4mewz4_01.mp4",
    "intentos": 0,
@@ -14654,14 +14654,6 @@
  },
  "registro": [
   {
-   "clave": "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica|x",
-   "cuando": "2026-12-06T02:20:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
    "clave": "bot:video_claudia_mxazz8sbktrk_01.mp4|tiktok",
    "cuando": "2026-12-06T02:20:27.000Z",
    "evento": "enviado",
@@ -18815,11 +18807,17 @@
    "cuando": "2026-12-13T23:40:16.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2132254886334968221"
+  },
+  {
+   "buffer_id": "6b1f3195bee0e9daae0f1a96",
+   "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok",
+   "cuando": "2026-12-14T00:00:21.000Z",
+   "dueAt": "2026-12-14T00:03:03.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-03 21",
    "2026-12-04 10",
    "2026-12-04 18",
    "2026-12-04 21",
@@ -18848,10 +18846,11 @@
    "2026-12-12 18",
    "2026-12-12 21",
    "2026-12-13 10",
-   "2026-12-13 18"
+   "2026-12-13 18",
+   "2026-12-13 21"
   ]
  },
- "ultima_limpieza_release": "2026-12-13",
+ "ultima_limpieza_release": "2026-12-14",
  "ultima_sync": "2026-12-13T23:40:16.000Z",
  "version": 1,
  "vistos": {
@@ -18890,7 +18889,6 @@
   "bot:video_claudia_mxlt0dwuwr2o_01.mp4": "2026-12-13T12:40:14.000Z",
   "bot:video_claudia_mxlvm25bcxkc_01.mp4": "2026-12-13T14:00:19.000Z",
   "bot:video_claudia_mxmfve4mewz4_01.mp4": "2026-12-13T23:20:15.000Z",
-  "bot:video_matias-zucchi_mwfmoy2xhrta_01.mp4": "2026-11-14T00:00:20.000Z",
   "bot:video_matias-zucchi_mwh4j79aklgu_01.mp4": "2026-11-15T01:20:17.000Z",
   "bot:video_matias-zucchi_mwi2eoljergp_01.mp4": "2026-11-15T17:00:25.000Z",
   "bot:video_matias-zucchi_mwjo5rifucll_01.mp4": "2026-11-16T20:00:18.000Z",
@@ -19192,7 +19190,6 @@
   "web:09d582bb-d391-4be5-adf7-75cec83c05fe": "2026-11-18T10:02:51.000Z",
   "web:09e9d4fd-267f-4983-a272-05da5d274de9": "2026-12-05T18:40:16.000Z",
   "web:0a15fc2c-0108-44f3-b021-e0f9df166285": "2026-11-23T09:03:47.000Z",
-  "web:0a7c727d-6a67-4887-b808-eec9a0e44568": "2026-11-14T00:00:20.000Z",
   "web:0c53570e-6449-450c-8dae-15e079914aec": "2026-11-30T09:07:10.000Z",
   "web:0c7c907d-8ae2-4ab7-9ca1-65a413c763a6": "2026-12-10T09:03:36.000Z",
   "web:0c9c4c04-edf0-4ebc-8eeb-4c868881d0b0": "2026-12-06T22:40:12.000Z",
