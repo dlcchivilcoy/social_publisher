@@ -3839,25 +3839,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-local-torneo-clausura-de-primera-divisionquedaron-programados",
    "volanta": ""
   },
-  "web:96d85e09-8f23-403a-86f7-10166fdcbddb": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Detienen a una mujer acusada de comercializar estupefacientes tras un allanamiento En la tarde de este jueves 3 de diciembre de 2026, efectivos policiales detuvieron a Rocío Andrea Jiménez durante un allanamiento realizado en una vivienda de la ciudad de Chivilcoy, en el marco de una investigación por presunta venta de drogas al menudeo. El operativo estuvo a cargo de personal de la Subdelegación Departamental de Investigaciones del Tráfico de Drogas Ilícitas Chivilcoy —encabezada...",
-   "generado": "2026-12-04T10:06:35.744Z",
-   "id": "web:96d85e09-8f23-403a-86f7-10166fdcbddb",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_63c1b43dbe30496eade5d713e19230a0~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-detienen-a-una-mujer-acusada-de",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Detienen a una mujer acusada de comercializar estupefacientes tras un allanamiento",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-detienen-a-una-mujer-acusada-de",
-   "volanta": "Chivilcoy · Policiales"
-  },
   "web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4": {
    "categoria": "",
    "descripcion": "Alberdi y Sarmiento: dos pensamientos, una misma pasión por construir la Nación. La historia argentina nos legó figuras cuya dimensión intelectual merece ser revisitada sin prejuicios ni simplificaciones. Juan Bautista Alberdi y Domingo Faustino Sarmiento fueron hombres de ideas que, desde perspectivas diferentes, compartieron una preocupación: organizar la Nación, superar la anarquía y construir una República capaz de proyectarse hacia el futuro. Alberdi comprendió que sin instituciones...",
@@ -10971,14 +10952,14 @@
    "viral": false
   },
   "web:131f8703-6034-481d-ad5c-9036d325b569|x": {
-   "actualizado": "2026-12-14T09:03:59.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-14T11:00:22.000Z",
+   "buffer_id": "6b1fcc4781ab73bf46d30ba9",
    "clave": "web:131f8703-6034-481d-ad5c-9036d325b569|x",
    "creado": "2026-12-14T09:03:59.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-14T12:23:35.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-14T09:02:06.175Z",
    "id": "web:131f8703-6034-481d-ad5c-9036d325b569",
    "ig_hora": "2026-12-14T12:23:49.000Z",
@@ -13174,34 +13155,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:96d85e09-8f23-403a-86f7-10166fdcbddb|x": {
-   "actualizado": "2026-12-04T11:00:20.000Z",
-   "buffer_id": "6b1293ea12ffb28ae13a1c94",
-   "clave": "web:96d85e09-8f23-403a-86f7-10166fdcbddb|x",
-   "creado": "2026-12-04T10:20:15.000Z",
-   "dueAt": "2026-12-04T11:26:42.000Z",
-   "error": "no está en el carrusel del diario de hoy (sacado de Buffer)",
-   "espera": "",
-   "estado": "descartado",
-   "generado": "2026-12-04T10:06:35.744Z",
-   "id": "web:96d85e09-8f23-403a-86f7-10166fdcbddb",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-detienen-a-una-mujer-acusada-de",
-   "noticia": "nota:chivilcoy-policiales-chivilcoy-detienen-a-una-mujer-acusada-de",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Detienen a una mujer acusada de comercializar estupefacientes tras un allanamiento\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-detienen-a-una-mujer-acusada-de",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Detienen a una mujer acusada de comercializar estupefacientes tras un allanamiento",
-   "urgente": false,
-   "vence": "2026-12-04T14:06:35.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x": {
    "actualizado": "2026-12-14T09:20:15.000Z",
    "buffer_id": "6b1fb4cfb4e977580569b082",
@@ -15087,14 +15040,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:8162da88-01db-46d7-87fa-726c1c5296b5|x",
-   "cuando": "2026-12-07T09:03:45.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:a9a8c502-50b1-44b8-b998-3ad610131e32|x",
    "cuando": "2026-12-07T09:03:52.000Z",
@@ -19255,6 +19200,13 @@
    "clave": "web:8ed89210-69b5-4ae4-8cfb-30986b60428e|x",
    "cuando": "2026-12-14T10:40:14.000Z",
    "dueAt": "2026-12-14T12:08:51.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b1fcc4781ab73bf46d30ba9",
+   "clave": "web:131f8703-6034-481d-ad5c-9036d325b569|x",
+   "cuando": "2026-12-14T11:00:24.000Z",
+   "dueAt": "2026-12-14T12:23:35.000Z",
    "evento": "programado"
   }
  ],
