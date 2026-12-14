@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 14/12/2026 07:00 (hora AR) · ACTIVO
+Actualizado: 14/12/2026 07:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-14)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 14/12/2026 07:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 2 | 5 | 4 | 0 | 0 | 2 |
+| Notas web | X | 15 | 2 | 6 | 3 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,18 +27,16 @@ Actualizado: 14/12/2026 07:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (4 esperando)
 - X · Notas web · El pampeano Julián Barrientos se quedó con la 62ª edición de la Clásica Santa Fe — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Segunda edición del triatlón en Chivilcoy: balance positivo y proyección hacia 2 — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Triunfo centenario en Córdoba: Racing de Chivilcoy goleó a Independiente de Oliv — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Asociación Juninense: Argentino gritó campeón en Juveniles tras queda — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-14T09:04 recibido web:131f8703-6034-481d-ad5c-9036d325b569|x 
 - 2026-12-14T09:04 recibido web:8ed89210-69b5-4ae4-8cfb-30986b60428e|x 
 - 2026-12-14T09:04 recibido web:f2945e2b-0271-4522-91ed-9659ad5cdf15|x 
 - 2026-12-14T09:04 recibido web:ca61cfd0-87f2-41f9-bf9d-90f3f6c8578b|x 
@@ -63,3 +61,4 @@ Actualizado: 14/12/2026 07:00 (hora AR) · ACTIVO
 - 2026-12-14T10:00 enviado web:4a787e23-945e-49e1-9175-dc0e13690110|x 
 - 2026-12-14T10:00 enviado web:d2d2187c-29a8-4120-aed3-a74097b94b7e|x 
 - 2026-12-14T10:00 programado web:7e9b72b4-1137-40cd-a3bb-1cafbfa88f03|x 
+- 2026-12-14T10:20 programado web:ca61cfd0-87f2-41f9-bf9d-90f3f6c8578b|x 
