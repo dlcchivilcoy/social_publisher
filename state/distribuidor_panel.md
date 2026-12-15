@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 15/12/2026 06:20 (hora AR) · ACTIVO
+Actualizado: 15/12/2026 06:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-15)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 15/12/2026 06:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 1 | 6 | 6 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 7 | 5 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,19 +27,17 @@ Actualizado: 15/12/2026 06:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (6 esperando)
+## Cola propia (5 esperando)
 - X · Notas web · Torneo Federal ‘A’: Cipolletti y San Martín de Formosa dan el salto y jugarán la — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: De la euforia al desencanto: las repercusiones de los cuartos de fina — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Con el envión de su triunfo en Oliva, Racing se afirma en la pelea de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Asociación Chivilcoyana: Argentino cerró un año dorado: campeón anual en U15 y f — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Exitosa jornada de Judo Social e Inclusivo en el Club Racing — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Más de 300 egresados recibieron sus certificados de los cursos de ofi — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-15T09:00 vencido policiales:https://www.bragadoinforma.com.ar/nota/31337/recu espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-15T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/14/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-15T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-p espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-15T09:00 vencido policiales:https://www.25digital.com.ar/index.php/2026/12/14 no hubo lugar antes de su vencimiento
@@ -64,3 +62,4 @@ Actualizado: 15/12/2026 06:20 (hora AR) · ACTIVO
 - 2026-12-15T09:06 programado web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd|x 
 - 2026-12-15T09:20 enviado web:1e47f37e-6f9f-44be-b578-88aec6ddeac5|x 
 - 2026-12-15T09:20 programado web:88454a99-b325-4cef-a714-9ff33566455a|x 
+- 2026-12-15T09:40 programado web:84552639-198f-43db-b163-2d62eff50fa0|x 
