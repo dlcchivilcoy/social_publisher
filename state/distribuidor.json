@@ -1293,6 +1293,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00418.mp4",
    "youtube_url": "https://youtu.be/XJuie_lDSU8"
   },
+  "entrevistas:job00420": {
+   "descripcion": "En Chivilcoy, el dirigente sindical Julio Alvarez cuestionó el impacto de los aumentos de tarifas y detalló lo que gasta en servicios básicos pese a estar casi todo el día fuera de su casa.",
+   "duracion_seg": null,
+   "entrevistado": "Julio Alvarez",
+   "generado": "2026-12-15T17:20:14.000Z",
+   "id": "entrevistas:job00420",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Julio Alvarez: \"Pagué 125 mil pesos de gas\"",
+   "urgente": false,
+   "video_bytes": 19764166,
+   "video_mb": 18.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00420.mp4",
+   "youtube_url": "https://youtu.be/2uRjyixddVo"
+  },
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada": {
    "categoria": "accidente_vial",
    "descripcion": "Un móvil policial y un auto colisionaron esta madrugada en la esquina de Lavalle y Sargento Cabral. Los ocupantes sufrieron heridas leves y fueron asistidos por personal de salud. Se inició una causa por lesiones culposas.",
@@ -3206,25 +3227,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/teatro-el-chasqui-propuesta-escenica-integral-llega-el-estreno-de-la",
    "volanta": "Teatro El Chasqui"
-  },
-  "web:57565f30-4eb3-43a5-b3d0-939c5025f470": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Secuestraron una moto robada en San Martín e imputaron a un joven CHIVILCOY.– Un joven de 26 años quedó imputado por el delito de encubrimiento tras un operativo conjunto entre la Policía Comunal y la SubDDI local. Personal de la Estación de Policía Comunal de Chivilcoy, en conjunto con efectivos de la SubDDI local, incautó una motocicleta que registraba un pedido de secuestro activo por robo desde septiembre pasado en el partido bonaerense de San Martín. El procedimiento tuvo...",
-   "generado": "2026-12-05T16:43:11.030Z",
-   "id": "web:57565f30-4eb3-43a5-b3d0-939c5025f470",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_a50d03388e354652bda6196cee161fd3~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-secuestraron-una-moto-robada-en-san",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Secuestraron una moto robada en San Martín e imputaron a un joven",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-secuestraron-una-moto-robada-en-san",
-   "volanta": "Chivilcoy · Policiales"
   },
   "web:589d13f5-5995-4fe9-ab48-beed09ce7376": {
    "categoria": "",
@@ -9643,6 +9645,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00418.mp4",
    "viral": false
   },
+  "entrevistas:job00420|tiktok": {
+   "actualizado": "2026-12-15T17:20:14.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00420|tiktok",
+   "creado": "2026-12-15T17:20:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-15T17:20:14.000Z",
+   "id": "entrevistas:job00420",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Julio Alvarez: \"Pagué 125 mil pesos de gas\"\n\nEn Chivilcoy, el dirigente sindical Julio Alvarez cuestionó el impacto de los aumentos de tarifas y detalló lo que gasta en servicios básicos pese a estar casi todo el día fuera de su casa.\n\nhttps://youtu.be/2uRjyixddVo\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Julio Alvarez: \"Pagué 125 mil pesos de gas\"",
+   "urgente": false,
+   "vence": "2026-12-17T17:20:14.000Z",
+   "video_bytes": 19764166,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00420.mp4",
+   "viral": false
+  },
+  "entrevistas:job00420|x": {
+   "actualizado": "2026-12-15T17:20:16.000Z",
+   "buffer_id": "6b2176d3905097f712a5ffe2",
+   "clave": "entrevistas:job00420|x",
+   "creado": "2026-12-15T17:20:14.000Z",
+   "dueAt": "2026-12-15T17:22:53.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-15T17:20:14.000Z",
+   "id": "entrevistas:job00420",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:alvarez-julio-pague-pesos",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Julio Alvarez: \"Pagué 125 mil pesos de gas\"\n\nEn Chivilcoy, el dirigente sindical Julio Alvarez cuestionó el impacto de los aumentos de tarifas y detalló lo que gasta en servicios básicos pese a estar casi todo el día fuera de su casa.\n\nhttps://youtu.be/2uRjyixddVo",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Julio Alvarez: \"Pagué 125 mil pesos de gas\"",
+   "urgente": false,
+   "vence": "2026-12-15T19:20:14.000Z",
+   "video_bytes": 19764166,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00420.mp4",
+   "viral": false
+  },
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada|x": {
    "actualizado": "2026-12-06T09:00:19.000Z",
    "buffer_id": "6b14c66b917a597feb7cf04f",
@@ -12347,33 +12405,6 @@
    "titulo": "Propuesta escénica integral: Llega el estreno de la obra “Misterix, el otro que soy”...",
    "urgente": false,
    "vence": "2026-12-11T13:01:41.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:57565f30-4eb3-43a5-b3d0-939c5025f470|x": {
-   "actualizado": "2026-12-05T17:00:27.000Z",
-   "buffer_id": "",
-   "clave": "web:57565f30-4eb3-43a5-b3d0-939c5025f470|x",
-   "creado": "2026-12-05T17:00:18.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-12-05T16:43:11.030Z",
-   "id": "web:57565f30-4eb3-43a5-b3d0-939c5025f470",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-secuestraron-una-moto-robada-en-san",
-   "noticia": "nota:chivilcoy-policiales-chivilcoy-secuestraron-una-moto-robada-en-san",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Secuestraron una moto robada en San Martín e imputaron a un joven\n\nLa Policía Comunal y la SubDDI incautaron una moto robada en San Martín. Un joven de 26 años quedó imputado por encubrimiento.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-secuestraron-una-moto-robada-en-san",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Secuestraron una moto robada en San Martín e imputaron a un joven",
-   "urgente": false,
-   "vence": "2026-12-05T20:43:11.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -15660,34 +15691,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae|x",
-   "cuando": "2026-12-08T14:20:16.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "web:76d78df8-82db-4fc0-a620-c4cf336c4400|x",
-   "cuando": "2026-12-08T14:20:16.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130303125785293212"
-  },
-  {
-   "clave": "bot:video_claudia_mxerpyppuiny_01.mp4|x",
-   "cuando": "2026-12-08T14:40:34.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_claudia_mxerpyppuiny_01.mp4|tiktok",
-   "cuando": "2026-12-08T14:40:34.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
   {
    "buffer_id": "6b1816e3b32ddca86f4c1726",
    "clave": "bot:video_claudia_mxerpyppuiny_01.mp4|x",
@@ -19818,6 +19821,34 @@
    "cuando": "2026-12-15T15:20:28.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2132855771180245394"
+  },
+  {
+   "clave": "entrevistas:job00420",
+   "cuando": "2026-12-15T17:20:14.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00420|x",
+   "cuando": "2026-12-15T17:20:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00420|tiktok",
+   "cuando": "2026-12-15T17:20:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b2176d3905097f712a5ffe2",
+   "clave": "entrevistas:job00420|x",
+   "cuando": "2026-12-15T17:20:19.000Z",
+   "dueAt": "2026-12-15T17:22:53.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19893,7 +19924,6 @@
   "bot:video_claudia_mxlt0dwuwr2o_01.mp4": "2026-12-13T12:40:14.000Z",
   "bot:video_claudia_mxlvm25bcxkc_01.mp4": "2026-12-13T14:00:19.000Z",
   "bot:video_claudia_mxmfve4mewz4_01.mp4": "2026-12-13T23:20:15.000Z",
-  "bot:video_matias-zucchi_mwi2eoljergp_01.mp4": "2026-11-15T17:00:25.000Z",
   "bot:video_matias-zucchi_mwjo5rifucll_01.mp4": "2026-11-16T20:00:18.000Z",
   "bot:video_matias-zucchi_mwjsvheuls91_01.mp4": "2026-11-16T22:20:13.000Z",
   "bot:video_matias-zucchi_mwk3flrb5tbf_01.mp4": "2026-11-17T09:00:20.000Z",
@@ -20033,6 +20063,7 @@
   "entrevistas:job00416": "2026-12-14T18:20:14.000Z",
   "entrevistas:job00417": "2026-12-14T19:00:28.000Z",
   "entrevistas:job00418": "2026-12-14T19:40:16.000Z",
+  "entrevistas:job00420": "2026-12-15T17:20:14.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
@@ -20341,7 +20372,6 @@
   "web:5162e6cd-e108-4256-af2d-a246c9d8c866": "2026-11-29T00:40:13.000Z",
   "web:51e4667e-1986-423e-8932-f7602daaa319": "2026-12-02T17:20:13.000Z",
   "web:520eabe9-f8c9-493b-b0b4-4f475e8379da": "2026-12-10T09:03:36.000Z",
-  "web:5296a026-93a3-4ae5-a568-78482a52580c": "2026-11-15T17:00:25.000Z",
   "web:52a28f77-a860-462f-af2d-79aa96ef1597": "2026-12-02T09:19:27.000Z",
   "web:52e07397-06d1-46f3-be67-3d5ae940b537": "2026-11-24T09:03:24.000Z",
   "web:52f685d3-7f10-479d-854f-0736a8e43a99": "2026-11-23T22:40:15.000Z",

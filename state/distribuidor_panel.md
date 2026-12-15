@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 15/12/2026 14:00 (hora AR) · ACTIVO
+Actualizado: 15/12/2026 14:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-15)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,17 +27,14 @@ Actualizado: 15/12/2026 14:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- TikTok · Recortes de entrevistas · Julio Alvarez: "Pagué 125 mil pesos de gas" — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Instalaron un Banco Amarillo en la Plaza España para concientizar sobre salud me — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-15T09:06 programado web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd|x 
-- 2026-12-15T09:20 enviado web:1e47f37e-6f9f-44be-b578-88aec6ddeac5|x 
-- 2026-12-15T09:20 programado web:88454a99-b325-4cef-a714-9ff33566455a|x 
-- 2026-12-15T09:40 programado web:84552639-198f-43db-b163-2d62eff50fa0|x 
 - 2026-12-15T10:00 depurado web:217e713a-d19e-4878-adbf-db1faf9a4cfd|x no está en el carrusel del diario de hoy
 - 2026-12-15T10:00 depurado web:023373a0-ccb8-4fe3-9e2d-fe3dd5e2f283|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-15T10:00 depurado web:88454a99-b325-4cef-a714-9ff33566455a|x no está en el carrusel del diario de hoy (sacado de Buffer)
@@ -59,3 +56,7 @@ Actualizado: 15/12/2026 14:00 (hora AR) · ACTIVO
 - 2026-12-15T15:00 recibido web:af7e2c6d-adc5-4e8b-9da1-19ac09169cec|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-15T15:00 programado bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x 
 - 2026-12-15T15:20 enviado bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x 
+- 2026-12-15T17:20 entrevista_aprobada entrevistas:job00420 
+- 2026-12-15T17:20 recibido entrevistas:job00420|x 
+- 2026-12-15T17:20 recibido entrevistas:job00420|tiktok 
+- 2026-12-15T17:20 programado entrevistas:job00420|x 
