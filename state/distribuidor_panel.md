@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 15/12/2026 06:06 (hora AR) · ACTIVO
+Actualizado: 15/12/2026 06:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-15)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,12 +9,12 @@ Actualizado: 15/12/2026 06:06 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 0 | 6 | 7 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 6 | 6 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 23 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 7 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 20 enviadas + 2 programadas de 100 por día
+- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 25 con métricas · mediana vistas/impresiones 39 · likes 0
@@ -27,21 +27,18 @@ Actualizado: 15/12/2026 06:06 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (7 esperando)
+## Cola propia (6 esperando)
 - X · Notas web · Torneo Federal ‘A’: Cipolletti y San Martín de Formosa dan el salto y jugarán la — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: De la euforia al desencanto: las repercusiones de los cuartos de fina — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Con el envión de su triunfo en Oliva, Racing se afirma en la pelea de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Asociación Chivilcoyana: Argentino cerró un año dorado: campeón anual en U15 y f — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Exitosa jornada de Judo Social e Inclusivo en el Club Racing — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · As.Am.Bal.: El handball de Chivilcoy celebró en Roque Pérez con tres títulos: un — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Más de 300 egresados recibieron sus certificados de los cursos de ofi — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-15T02:40 recibido policiales:https://www.bragadoinforma.com.ar/nota/31337/recu 
-- 2026-12-15T09:00 recibido policiales:https://www.25digital.com.ar/index.php/2026/12/14 
 - 2026-12-15T09:00 vencido policiales:https://www.bragadoinforma.com.ar/nota/31337/recu espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-15T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/14/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-15T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-p espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -65,3 +62,5 @@ Actualizado: 15/12/2026 06:06 (hora AR) · ACTIVO
 - 2026-12-15T09:06 programado web:8d8e296d-bf98-4276-a72c-be50e0e404a0|x 
 - 2026-12-15T09:06 programado web:023373a0-ccb8-4fe3-9e2d-fe3dd5e2f283|x 
 - 2026-12-15T09:06 programado web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd|x 
+- 2026-12-15T09:20 enviado web:1e47f37e-6f9f-44be-b578-88aec6ddeac5|x 
+- 2026-12-15T09:20 programado web:88454a99-b325-4cef-a714-9ff33566455a|x 

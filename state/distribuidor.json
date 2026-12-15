@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 7
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-14T23:20:23.000Z"
+   "visto": "2026-12-15T09:20:14.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
-    "sent": 23
+    "scheduled": 2,
+    "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-14T23:20:23.000Z"
+   "visto": "2026-12-15T09:20:14.000Z"
   }
  },
  "contenidos": {
@@ -11221,19 +11221,20 @@
    "viral": false
   },
   "web:1e47f37e-6f9f-44be-b578-88aec6ddeac5|x": {
-   "actualizado": "2026-12-15T09:06:13.000Z",
+   "actualizado": "2026-12-15T09:20:14.000Z",
    "buffer_id": "6b210306d3d7766111904f68",
    "clave": "web:1e47f37e-6f9f-44be-b578-88aec6ddeac5|x",
    "creado": "2026-12-15T09:05:19.000Z",
    "dueAt": "2026-12-15T09:10:48.000Z",
+   "enviado": "2026-12-15T09:11:02.754Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T09:01:53.252Z",
    "id": "web:1e47f37e-6f9f-44be-b578-88aec6ddeac5",
    "ig_hora": "2026-12-15T09:10:06.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132765363687379443",
    "nota_url": "https://www.diariolacampaña.com.ar/n/salud-mental-y-prevencion-chivilcoy-inauguraron-el-banco-amarillo-en",
    "noticia": "nota:salud-mental-y-prevencion-chivilcoy-inauguraron-el-banco-amarillo-en",
    "origen": "web",
@@ -13141,14 +13142,14 @@
    "viral": false
   },
   "web:88454a99-b325-4cef-a714-9ff33566455a|x": {
-   "actualizado": "2026-12-15T09:05:19.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-15T09:20:14.000Z",
+   "buffer_id": "6b21064e58b62afa442e3e39",
    "clave": "web:88454a99-b325-4cef-a714-9ff33566455a|x",
    "creado": "2026-12-15T09:05:19.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-15T10:40:37.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-15T09:02:44.807Z",
    "id": "web:88454a99-b325-4cef-a714-9ff33566455a",
    "intentos": 0,
@@ -15387,20 +15388,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b17cbfecdd08555a8e44b86",
-   "clave": "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a|x",
-   "cuando": "2026-12-08T09:21:03.000Z",
-   "dueAt": "2026-12-08T10:39:29.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b17d07e15858faa63f9418a",
-   "clave": "web:31d0859a-ccd1-4159-841c-9c76cdf9347e|x",
-   "cuando": "2026-12-08T09:40:15.000Z",
-   "dueAt": "2026-12-08T10:54:08.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b17d07fbd0c3ba47c0c00c0",
    "clave": "web:b7ae6cba-8251-4584-abbb-48395f7752f4|x",
@@ -19549,6 +19536,19 @@
    "cuando": "2026-12-15T09:06:18.000Z",
    "dueAt": "2026-12-15T10:25:02.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:1e47f37e-6f9f-44be-b578-88aec6ddeac5|x",
+   "cuando": "2026-12-15T09:20:14.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132765363687379443"
+  },
+  {
+   "buffer_id": "6b21064e58b62afa442e3e39",
+   "clave": "web:88454a99-b325-4cef-a714-9ff33566455a|x",
+   "cuando": "2026-12-15T09:20:15.000Z",
+   "dueAt": "2026-12-15T10:40:37.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19586,7 +19586,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-15",
- "ultima_sync": "2026-12-14T23:20:23.000Z",
+ "ultima_sync": "2026-12-15T09:20:14.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
