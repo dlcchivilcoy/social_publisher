@@ -1377,6 +1377,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00423.mp4",
    "youtube_url": "https://youtu.be/h-YIQK--2YQ"
   },
+  "entrevistas:job00424": {
+   "descripcion": "La ingeniera agrónoma Marianela De Emilio analizó para Chivilcoy la situación del mercado de trigo y advirtió sobre la oferta global. Explicó por qué los productores no deben confiarse pese al conflicto entre Rusia y Ucrania.",
+   "duracion_seg": null,
+   "entrevistado": "Marianela de Emilio",
+   "generado": "2026-12-15T20:00:18.000Z",
+   "id": "entrevistas:job00424",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Marianela De Emilio: Trigo y mercado internacional",
+   "urgente": false,
+   "video_bytes": 26908638,
+   "video_mb": 25.7,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00424.mp4",
+   "youtube_url": "https://youtu.be/cXSDeMbK4Q8"
+  },
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada": {
    "categoria": "accidente_vial",
    "descripcion": "Un móvil policial y un auto colisionaron esta madrugada en la esquina de Lavalle y Sargento Cabral. Los ocupantes sufrieron heridas leves y fueron asistidos por personal de salud. Se inició una causa por lesiones culposas.",
@@ -9880,6 +9901,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00423.mp4",
    "viral": false
   },
+  "entrevistas:job00424|tiktok": {
+   "actualizado": "2026-12-15T20:00:18.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00424|tiktok",
+   "creado": "2026-12-15T20:00:18.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-15T20:00:18.000Z",
+   "id": "entrevistas:job00424",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Marianela De Emilio: Trigo y mercado internacional\n\nLa ingeniera agrónoma Marianela De Emilio analizó para Chivilcoy la situación del mercado de trigo y advirtió sobre la oferta global. Explicó por qué los productores no deben confiarse pese al conflicto entre Rusia y Ucrania.\n\nhttps://youtu.be/cXSDeMbK4Q8\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Marianela De Emilio: Trigo y mercado internacional",
+   "urgente": false,
+   "vence": "2026-12-17T20:00:18.000Z",
+   "video_bytes": 26908638,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00424.mp4",
+   "viral": false
+  },
+  "entrevistas:job00424|x": {
+   "actualizado": "2026-12-15T20:00:24.000Z",
+   "buffer_id": "6b219c60653045a6cdc36bee",
+   "clave": "entrevistas:job00424|x",
+   "creado": "2026-12-15T20:00:18.000Z",
+   "dueAt": "2026-12-15T20:02:03.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-15T20:00:18.000Z",
+   "id": "entrevistas:job00424",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:emilio-internacional-marianela-mercado-trigo",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Marianela De Emilio: Trigo y mercado internacional\n\nLa ingeniera agrónoma Marianela De Emilio analizó la situación del trigo y advirtió sobre la oferta global. Explicó por qué los productores no deben confiarse pese al conflicto bélico.\n\nhttps://youtu.be/cXSDeMbK4Q8",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Marianela De Emilio: Trigo y mercado internacional",
+   "urgente": false,
+   "vence": "2026-12-15T22:00:18.000Z",
+   "video_bytes": 26908638,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00424.mp4",
+   "viral": false
+  },
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada|x": {
    "actualizado": "2026-12-06T09:00:19.000Z",
    "buffer_id": "6b14c66b917a597feb7cf04f",
@@ -15846,34 +15923,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00394",
-   "cuando": "2026-12-08T19:20:15.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00394|x",
-   "cuando": "2026-12-08T19:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00394|tiktok",
-   "cuando": "2026-12-08T19:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b1858715c20a29e3c5ea3c1",
-   "clave": "entrevistas:job00394|x",
-   "cuando": "2026-12-08T19:20:17.000Z",
-   "dueAt": "2026-12-08T19:22:57.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "entrevistas:job00395",
    "cuando": "2026-12-08T20:00:21.000Z",
    "evento": "entrevista_aprobada"
@@ -20002,6 +20051,34 @@
    "cuando": "2026-12-15T19:40:17.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2132919411140882894"
+  },
+  {
+   "clave": "entrevistas:job00424",
+   "cuando": "2026-12-15T20:00:18.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00424|x",
+   "cuando": "2026-12-15T20:00:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00424|tiktok",
+   "cuando": "2026-12-15T20:00:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b219c60653045a6cdc36bee",
+   "clave": "entrevistas:job00424|x",
+   "cuando": "2026-12-15T20:00:34.000Z",
+   "dueAt": "2026-12-15T20:02:03.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20220,6 +20297,7 @@
   "entrevistas:job00421": "2026-12-15T18:00:21.000Z",
   "entrevistas:job00422": "2026-12-15T18:40:14.000Z",
   "entrevistas:job00423": "2026-12-15T19:20:14.000Z",
+  "entrevistas:job00424": "2026-12-15T20:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",

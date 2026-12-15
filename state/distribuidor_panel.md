@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 15/12/2026 16:40 (hora AR) · ACTIVO
+Actualizado: 15/12/2026 17:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-15)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 4 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 4 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 15/12/2026 16:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (6 esperando)
+- TikTok · Recortes de entrevistas · Marianela De Emilio: Trigo y mercado internacional — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Marcelo Loyola sobre la reincidencia en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Bautista Benzo: cómo aprendió piano en pandemia — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Manuel Ferrari: qué siente al hallar agua subterránea — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -38,10 +39,6 @@ Actualizado: 15/12/2026 16:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-15T15:00 recibido bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x 
-- 2026-12-15T15:00 recibido bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|tiktok 
-- 2026-12-15T15:00 recibido web:af7e2c6d-adc5-4e8b-9da1-19ac09169cec|x la misma noticia ya sale en X (Reels del bot, pendiente)
-- 2026-12-15T15:00 programado bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x 
 - 2026-12-15T15:20 enviado bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x 
 - 2026-12-15T17:20 entrevista_aprobada entrevistas:job00420 
 - 2026-12-15T17:20 recibido entrevistas:job00420|x 
@@ -63,3 +60,7 @@ Actualizado: 15/12/2026 16:40 (hora AR) · ACTIVO
 - 2026-12-15T19:20 programado entrevistas:job00423|x 
 - 2026-12-15T19:40 enviado entrevistas:job00422|x 
 - 2026-12-15T19:40 enviado entrevistas:job00423|x 
+- 2026-12-15T20:00 entrevista_aprobada entrevistas:job00424 
+- 2026-12-15T20:00 recibido entrevistas:job00424|x 
+- 2026-12-15T20:00 recibido entrevistas:job00424|tiktok 
+- 2026-12-15T20:00 programado entrevistas:job00424|x 
