@@ -2474,25 +2474,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/balance-positivo-exitoso-cierre-de-la-escuela-municipal-de-patin-de",
    "volanta": "Balance positivo"
   },
-  "web:081542f6-cb5d-429f-83e4-ddf0146efef7": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Comienza un partido solidario en el Grilon Arena CHIVILCOY.– En minutos comienza el partido solidario entre Salvador Oteiza e Ivan Elizalde en el Grilon Arena.",
-   "generado": "2026-12-05T21:40:35.667Z",
-   "id": "web:081542f6-cb5d-429f-83e4-ddf0146efef7",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_ae21e1fe522b405a8241ffac6ac0ef39~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Comienza un partido solidario en el Grilon Arena",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
-   "volanta": "Chivilcoy · Deportes"
-  },
   "web:0970e23e-fff5-4897-9c21-0c4016895083": {
    "categoria": "",
    "descripcion": "Chivilcoy: Nuevo aniversario de la Escuela de Educación Temprana N° 1 “El Principito” La institución chivilcoyana de la Modalidad de Educación Especial celebró un nuevo aniversario el pasado 9 de diciembre, reivindicando su identidad escolar, anunciando la ampliación de su cobertura hasta los 4 años para el próximo ciclo lectivo. El pasado miércoles 9 de diciembre, la Escuela de Educación Temprana N° 1 “El Principito” conmemoró su 38° aniversario, celebrando casi cuatro décadas de trayectoria...",
@@ -11187,31 +11168,6 @@
    "titulo": "Exitoso cierre de la Escuela Municipal de Patín de Chivilcoy en su primera temporada",
    "urgente": false,
    "vence": "2026-12-10T13:08:23.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:081542f6-cb5d-429f-83e4-ddf0146efef7|x": {
-   "actualizado": "2026-12-05T22:00:19.000Z",
-   "buffer_id": "",
-   "clave": "web:081542f6-cb5d-429f-83e4-ddf0146efef7|x",
-   "creado": "2026-12-05T22:00:19.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-05T21:40:35.667Z",
-   "id": "web:081542f6-cb5d-429f-83e4-ddf0146efef7",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
-   "noticia": "nota:chivilcoy-deportes-chivilcoy-comienza-un-partido-solidario-en-el",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Comienza un partido solidario en el Grilon Arena",
-   "urgente": false,
-   "vence": "2026-12-06T01:40:35.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
