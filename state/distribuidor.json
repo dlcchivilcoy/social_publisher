@@ -1356,6 +1356,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00422.mp4",
    "youtube_url": "https://youtu.be/A_fBAZArbE0"
   },
+  "entrevistas:job00423": {
+   "descripcion": "El Asesor de Seguridad de Chivilcoy, Marcelo Loyola, remarcó la necesidad de que los delincuentes cumplan sus penas y señaló la frustración policial ante la reiteración delictiva.",
+   "duracion_seg": null,
+   "entrevistado": "Marcelo Loyola",
+   "generado": "2026-12-15T19:20:14.000Z",
+   "id": "entrevistas:job00423",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Marcelo Loyola sobre la reincidencia en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 21014303,
+   "video_mb": 20.0,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00423.mp4",
+   "youtube_url": "https://youtu.be/h-YIQK--2YQ"
+  },
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada": {
    "categoria": "accidente_vial",
    "descripcion": "Un móvil policial y un auto colisionaron esta madrugada en la esquina de Lavalle y Sargento Cabral. Los ocupantes sufrieron heridas leves y fueron asistidos por personal de salud. Se inició una causa por lesiones culposas.",
@@ -9801,6 +9822,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00422.mp4",
    "viral": false
   },
+  "entrevistas:job00423|tiktok": {
+   "actualizado": "2026-12-15T19:20:14.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00423|tiktok",
+   "creado": "2026-12-15T19:20:14.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-15T19:20:14.000Z",
+   "id": "entrevistas:job00423",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Marcelo Loyola sobre la reincidencia en Chivilcoy\n\nEl Asesor de Seguridad de Chivilcoy, Marcelo Loyola, remarcó la necesidad de que los delincuentes cumplan sus penas y señaló la frustración policial ante la reiteración delictiva.\n\nhttps://youtu.be/h-YIQK--2YQ\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Marcelo Loyola sobre la reincidencia en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-17T19:20:14.000Z",
+   "video_bytes": 21014303,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00423.mp4",
+   "viral": false
+  },
+  "entrevistas:job00423|x": {
+   "actualizado": "2026-12-15T19:20:14.000Z",
+   "buffer_id": "6b2192ef53996d8aa2f85fd2",
+   "clave": "entrevistas:job00423|x",
+   "creado": "2026-12-15T19:20:14.000Z",
+   "dueAt": "2026-12-15T19:22:59.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-15T19:20:14.000Z",
+   "id": "entrevistas:job00423",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:chivilcoy-loyola-marcelo-reincidencia",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Marcelo Loyola sobre la reincidencia en Chivilcoy\n\nEl Asesor de Seguridad de Chivilcoy, Marcelo Loyola, remarcó la necesidad de que los delincuentes cumplan sus penas y señaló la frustración policial ante la reiteración delictiva.\n\nhttps://youtu.be/h-YIQK--2YQ",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Marcelo Loyola sobre la reincidencia en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-15T21:20:14.000Z",
+   "video_bytes": 21014303,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00423.mp4",
+   "viral": false
+  },
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada|x": {
    "actualizado": "2026-12-06T09:00:19.000Z",
    "buffer_id": "6b14c66b917a597feb7cf04f",
@@ -15767,34 +15844,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b1845bf469aeabef77d8411",
-   "clave": "entrevistas:job00392|x",
-   "cuando": "2026-12-08T18:00:33.000Z",
-   "dueAt": "2026-12-08T18:02:38.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00393",
-   "cuando": "2026-12-08T18:40:17.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00393|x",
-   "cuando": "2026-12-08T18:40:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00393|tiktok",
-   "cuando": "2026-12-08T18:40:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00392|x",
    "cuando": "2026-12-08T18:40:20.000Z",
    "evento": "enviado",
@@ -19924,6 +19973,34 @@
    "cuando": "2026-12-15T18:40:16.000Z",
    "dueAt": "2026-12-15T18:42:04.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00423",
+   "cuando": "2026-12-15T19:20:14.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00423|x",
+   "cuando": "2026-12-15T19:20:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00423|tiktok",
+   "cuando": "2026-12-15T19:20:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b2192ef53996d8aa2f85fd2",
+   "clave": "entrevistas:job00423|x",
+   "cuando": "2026-12-15T19:20:16.000Z",
+   "dueAt": "2026-12-15T19:22:59.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20141,6 +20218,7 @@
   "entrevistas:job00420": "2026-12-15T17:20:14.000Z",
   "entrevistas:job00421": "2026-12-15T18:00:21.000Z",
   "entrevistas:job00422": "2026-12-15T18:40:14.000Z",
+  "entrevistas:job00423": "2026-12-15T19:20:14.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
