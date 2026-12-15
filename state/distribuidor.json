@@ -1818,6 +1818,32 @@
    "volanta": "Choque en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/lEzD1MDogVs"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Dos menores fueron aprehendidos tras un operativo policial en Chacabuco. Los sospechosos habían robado una moto 110 en Deán Funes entre Alem y Pellegrini, la cual fue hallada en un descampado a 4 kilómetros.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-15T02:05:15.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-detuvieron-a-menores-y-hallaron-una-moto-robada-en-un-140da0",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "La Policía de la provincia de Buenos Aires llevó a cabo un procedimiento este lunes en Chacabuco en el marco de una investigación por un robo.\n\nA través de cámaras de seguridad, los efectivos identificaron a los sospechosos y concretaron su aprehensión, tratándose de menores de edad.\n\nEl vehículo sustraído, una moto 110, fue encontrado en un descampado a 4 kilómetros de allí tras haber sido sustraído alrededor de las 5.00 desde una vivienda ubicada en la calle Deán Funes, entre Alem y Pellegrini.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #Seguridad #BuenosAires",
+   "tipo": "video",
+   "titulo": "Recuperan moto robada tras un operativo en un descampado a 4 kilómetros en Chacabuco",
+   "urgente": false,
+   "video_bytes": 87229,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-15_0133_01_chacabuco_recuperan-moto-robada-tras-un-.mp4",
+   "volanta": "Procedimiento policial en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/p1f5eTitMOY"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": {
    "categoria": "incendio",
    "descripcion": "Una moradora debió ser asistida por el SAME tras registrarse un principio de incendio en la cocina de una finca ubicada en inmediaciones de calles Pringles y Viamonte. Bomberos voluntarios y la Policía trabajaron en el lugar.",
@@ -9847,6 +9873,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_10_chacabuco_choque-de-motos-en-chacabuco-u.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html|x": {
+   "actualizado": "2026-12-15T02:20:13.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html|x",
+   "creado": "2026-12-15T02:20:13.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-15T02:05:15.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-detuvieron-a-menores-y-hallaron-una-moto-robada-en-un-140da0",
+   "noticia": "nota:chacabuco-detuvieron-a-menores-y-hallaron-una-moto-robada-en-un-140da0",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Recuperan moto robada tras un operativo en un descampado a 4 kilómetros en Chacabuco\n\nDos menores fueron aprehendidos tras un operativo policial. Los sospechosos habían robado una moto 110.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-detuvieron-a-menores-y-hallaron-una-moto-robada-en-un-140da0",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Recuperan moto robada tras un operativo en un descampado a 4 kilómetros en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-15T04:05:15.000Z",
+   "video_bytes": 87229,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-15_0133_01_chacabuco_recuperan-moto-robada-tras-un-.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html|x": {
    "actualizado": "2026-12-07T09:00:46.000Z",
    "buffer_id": "",
@@ -14830,14 +14884,6 @@
  },
  "registro": [
   {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html|x",
-   "cuando": "2026-12-08T02:20:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
    "clave": "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales|x",
    "cuando": "2026-12-08T02:20:24.000Z",
    "estado": "pendiente",
@@ -18990,6 +19036,14 @@
    "cuando": "2026-12-14T23:20:24.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7719288913696804114"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html|x",
+   "cuando": "2026-12-15T02:20:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
   }
  ],
  "tandas": {
@@ -19296,6 +19350,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html": "2026-12-08T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": "2026-12-02T09:00:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html": "2026-12-13T09:00:19.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html": "2026-12-15T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": "2026-12-07T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html": "2026-12-09T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html": "2026-12-14T02:20:13.000Z",
