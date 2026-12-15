@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 15/12/2026 15:20 (hora AR) · ACTIVO
+Actualizado: 15/12/2026 15:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-15)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 15/12/2026 15:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (4 esperando)
+- TikTok · Recortes de entrevistas · Bautista Benzo: cómo aprendió piano en pandemia — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Manuel Ferrari: qué siente al hallar agua subterránea — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Julio Alvarez: "Pagué 125 mil pesos de gas" — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Instalaron un Banco Amarillo en la Plaza España para concientizar sobre salud me — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -36,11 +37,6 @@ Actualizado: 15/12/2026 15:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-15T10:20 enviado web:8d8e296d-bf98-4276-a72c-be50e0e404a0|x 
-- 2026-12-15T10:20 enviado web:9ffcb578-5444-4c55-bca3-16c03b2a8813|x 
-- 2026-12-15T10:20 programado web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0|x 
-- 2026-12-15T10:40 programado web:dcaf5f4d-f94e-43d7-b89e-507e0ee350a6|x 
-- 2026-12-15T10:40 programado web:f646bd84-e2c0-4b24-a62d-20817ca84db9|x 
 - 2026-12-15T11:20 programado web:296a3fec-a530-409a-bdc1-d1839b804ea1|x 
 - 2026-12-15T12:00 enviado web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0|x 
 - 2026-12-15T12:00 enviado web:84552639-198f-43db-b163-2d62eff50fa0|x 
@@ -61,3 +57,8 @@ Actualizado: 15/12/2026 15:20 (hora AR) · ACTIVO
 - 2026-12-15T18:00 recibido entrevistas:job00421|x 
 - 2026-12-15T18:00 recibido entrevistas:job00421|tiktok 
 - 2026-12-15T18:00 programado entrevistas:job00421|x 
+- 2026-12-15T18:40 entrevista_aprobada entrevistas:job00422 
+- 2026-12-15T18:40 recibido entrevistas:job00422|x 
+- 2026-12-15T18:40 recibido entrevistas:job00422|tiktok 
+- 2026-12-15T18:40 enviado entrevistas:job00421|x 
+- 2026-12-15T18:40 programado entrevistas:job00422|x 
