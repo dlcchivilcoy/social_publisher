@@ -3177,6 +3177,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/problematica-ambiental-pediran-una-audiencia-con-absa-y-el-juez-por",
    "volanta": "Problemática ambiental"
   },
+  "web:4ba6c280-938c-4b79-83ab-96d861679f7b": {
+   "categoria": "",
+   "descripcion": "De dónde viene el olor nauseabundo que se percibe en Chivilcoy ¿De dónde viene el olor nauseabundo en Chivilcoy? ¿Vos también lo sentís desde ayer? Comentá tu barrio o las calles donde lo notaste y en qué horario fue más intenso. Queremos conocer en qué sectores se percibe. ¿Tenés información concreta sobre su origen? Escribinos por privado a @diarioyradio. Compartí la publicación con alguien de tu zona para saber si también lo sintió.",
+   "generado": "2026-12-15T21:37:08.337Z",
+   "id": "web:4ba6c280-938c-4b79-83ab-96d861679f7b",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_64a0d4ff422f4b1fbe4ab58a1fd2be41~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-reclamo-vecinal-de-donde-viene-el-olor-nauseabundo-que-se",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "De dónde viene el olor nauseabundo que se percibe en Chivilcoy",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-reclamo-vecinal-de-donde-viene-el-olor-nauseabundo-que-se",
+   "volanta": "Chivilcoy · Reclamo vecinal"
+  },
   "web:4c583b40-1cf8-4839-a9b2-41d60284389f": {
    "categoria": "",
    "descripcion": "Podrían embargar a la Liga Chivilcoyana de Fútbol por una millonaria deuda Un oficial de justicia se constituiría en la sede de Garibaldi 7 tras un auto judicial que fija montos de ejecución por más de 238 millones de pesos y 21.900 dólares, en el marco de un reclamo derivado de un incidente ocurrido en 2006.Un oficial de justicia se constituiría en la sede de la Liga Chivilcoyana de Fútbol, ubicada en Garibaldi Nº 7 de esta ciudad, con el objetivo de intimar al pago, embargar bienes y citar...",
@@ -12401,6 +12420,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:4ba6c280-938c-4b79-83ab-96d861679f7b|x": {
+   "actualizado": "2026-12-15T21:40:25.000Z",
+   "buffer_id": "",
+   "clave": "web:4ba6c280-938c-4b79-83ab-96d861679f7b|x",
+   "creado": "2026-12-15T21:40:23.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-15T21:37:08.337Z",
+   "id": "web:4ba6c280-938c-4b79-83ab-96d861679f7b",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-reclamo-vecinal-de-donde-viene-el-olor-nauseabundo-que-se",
+   "noticia": "nota:chivilcoy-reclamo-vecinal-de-donde-viene-el-olor-nauseabundo-que-se",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "De dónde viene el olor nauseabundo que se percibe en Chivilcoy\n\nBuscamos conocer en qué sectores se siente y en qué horario fue más intenso. Si tenés información sobre su origen, dejanos tu mensaje.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-reclamo-vecinal-de-donde-viene-el-olor-nauseabundo-que-se",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "De dónde viene el olor nauseabundo que se percibe en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-16T01:37:08.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:4c583b40-1cf8-4839-a9b2-41d60284389f|x": {
    "actualizado": "2026-12-11T11:40:16.000Z",
    "buffer_id": "6b1bc9b8c1057e0cdfef88e4",
@@ -15863,20 +15909,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b186ff1e675fd7b1e56ff23",
-   "clave": "bot:video_claudia_mxeqraiit8gj_01.mp4|tiktok",
-   "cuando": "2026-12-08T21:00:40.000Z",
-   "dueAt": "2026-12-08T21:23:13.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b186ff3afcfe904d1bda3a2",
-   "clave": "entrevistas:job00395|tiktok",
-   "cuando": "2026-12-08T21:00:40.000Z",
-   "dueAt": "2026-12-08T21:43:03.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b186ff4c50cfc3bc3b8984f",
    "clave": "entrevistas:job00394|tiktok",
@@ -20021,6 +20053,20 @@
    "cuando": "2026-12-15T21:00:50.000Z",
    "dueAt": "2026-12-15T22:43:54.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:4ba6c280-938c-4b79-83ab-96d861679f7b|x",
+   "cuando": "2026-12-15T21:40:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:4ba6c280-938c-4b79-83ab-96d861679f7b|x",
+   "cuando": "2026-12-15T21:40:25.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -20531,6 +20577,7 @@
   "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12": "2026-12-08T09:20:17.000Z",
   "web:4b6a8151-8243-4b6e-836e-ef486fc55406": "2026-12-07T09:03:19.000Z",
   "web:4b894c99-4b3e-4cec-9703-086eaee6d5d4": "2026-11-17T00:40:17.000Z",
+  "web:4ba6c280-938c-4b79-83ab-96d861679f7b": "2026-12-15T21:40:23.000Z",
   "web:4c583b40-1cf8-4839-a9b2-41d60284389f": "2026-12-11T15:40:26.000Z",
   "web:4c928ce6-99d8-4045-8cd8-51c24e84d0fe": "2026-12-01T09:09:13.000Z",
   "web:4d3b3336-0196-4573-bc56-16f0ccee22a4": "2026-12-04T15:00:20.000Z",
