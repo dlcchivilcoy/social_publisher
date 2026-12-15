@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-15T13:00:29.000Z"
+   "visto": "2026-12-15T15:20:28.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-15T13:00:29.000Z"
+   "visto": "2026-12-15T15:20:28.000Z"
   }
  },
  "contenidos": {
@@ -7256,18 +7256,19 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x": {
-   "actualizado": "2026-12-15T15:00:29.000Z",
+   "actualizado": "2026-12-15T15:20:28.000Z",
    "buffer_id": "6b21561e844a1085c3b0e473",
    "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x",
    "creado": "2026-12-15T15:00:21.000Z",
    "dueAt": "2026-12-15T15:02:06.000Z",
+   "enviado": "2026-12-15T15:10:17.307Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T14:46:38.000Z",
    "id": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132855771180245394",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
    "noticia": "nota:chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
    "origen": "bot",
@@ -15474,14 +15475,6 @@
   {
    "clave": "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae|x",
    "cuando": "2026-12-08T14:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae|x",
-   "cuando": "2026-12-08T14:20:16.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
   },
@@ -19631,6 +19624,12 @@
    "cuando": "2026-12-15T15:00:48.000Z",
    "dueAt": "2026-12-15T15:02:06.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x",
+   "cuando": "2026-12-15T15:20:28.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132855771180245394"
   }
  ],
  "tandas": {
@@ -19668,7 +19667,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-15",
- "ultima_sync": "2026-12-15T13:00:29.000Z",
+ "ultima_sync": "2026-12-15T15:20:28.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
