@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-15T15:20:28.000Z"
+   "visto": "2026-12-15T17:40:14.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 16
+    "sent": 15
    },
    "pausado": false,
-   "visto": "2026-12-15T15:20:28.000Z"
+   "visto": "2026-12-15T17:40:14.000Z"
   }
  },
  "contenidos": {
@@ -9674,18 +9674,19 @@
    "viral": false
   },
   "entrevistas:job00420|x": {
-   "actualizado": "2026-12-15T17:20:16.000Z",
+   "actualizado": "2026-12-15T17:40:14.000Z",
    "buffer_id": "6b2176d3905097f712a5ffe2",
    "clave": "entrevistas:job00420|x",
    "creado": "2026-12-15T17:20:14.000Z",
    "dueAt": "2026-12-15T17:22:53.000Z",
+   "enviado": "2026-12-15T17:23:08.858Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T17:20:14.000Z",
    "id": "entrevistas:job00420",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132889206456271320",
    "nota_url": "",
    "noticia": "titulo:alvarez-julio-pague-pesos",
    "origen": "entrevistas",
@@ -15692,13 +15693,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b1816e3b32ddca86f4c1726",
-   "clave": "bot:video_claudia_mxerpyppuiny_01.mp4|x",
-   "cuando": "2026-12-08T14:40:35.000Z",
-   "dueAt": "2026-12-08T14:42:49.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "bot:video_claudia_mxerpyppuiny_01.mp4|x",
    "cuando": "2026-12-08T15:20:16.000Z",
    "evento": "enviado",
@@ -19849,6 +19843,12 @@
    "cuando": "2026-12-15T17:20:19.000Z",
    "dueAt": "2026-12-15T17:22:53.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00420|x",
+   "cuando": "2026-12-15T17:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132889206456271320"
   }
  ],
  "tandas": {
@@ -19886,7 +19886,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-15",
- "ultima_sync": "2026-12-15T15:20:28.000Z",
+ "ultima_sync": "2026-12-15T17:40:14.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20579,7 +20579,6 @@
   "web:be6e81ab-17b2-4338-80bd-01f750a85d0f": "2026-11-27T09:04:17.000Z",
   "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6": "2026-12-12T02:20:12.000Z",
   "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547": "2026-12-07T14:20:14.000Z",
-  "web:bff9dfc7-873a-4a8d-a3de-da24428245eb": "2026-11-15T17:40:14.000Z",
   "web:bffe1368-85f3-48b9-a81a-a5a472c88afe": "2026-11-27T22:00:18.000Z",
   "web:c011f20f-e2da-44c7-8094-67dad0d37c1d": "2026-11-30T09:07:10.000Z",
   "web:c215b26a-1860-4016-8c29-ff480e2f8fcc": "2026-11-19T16:20:14.000Z",

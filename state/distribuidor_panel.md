@@ -1,10 +1,10 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 15/12/2026 14:20 (hora AR) · ACTIVO
+Actualizado: 15/12/2026 14:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-15)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
@@ -13,7 +13,7 @@ Actualizado: 15/12/2026 14:20 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -35,7 +35,6 @@ Actualizado: 15/12/2026 14:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-15T10:00 depurado web:217e713a-d19e-4878-adbf-db1faf9a4cfd|x no está en el carrusel del diario de hoy
 - 2026-12-15T10:00 depurado web:023373a0-ccb8-4fe3-9e2d-fe3dd5e2f283|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-15T10:00 depurado web:88454a99-b325-4cef-a714-9ff33566455a|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-15T10:00 depurado web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd|x no está en el carrusel del diario de hoy (sacado de Buffer)
@@ -60,3 +59,4 @@ Actualizado: 15/12/2026 14:20 (hora AR) · ACTIVO
 - 2026-12-15T17:20 recibido entrevistas:job00420|x 
 - 2026-12-15T17:20 recibido entrevistas:job00420|tiktok 
 - 2026-12-15T17:20 programado entrevistas:job00420|x 
+- 2026-12-15T17:40 enviado entrevistas:job00420|x 
