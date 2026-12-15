@@ -13,11 +13,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 0,
-    "sent": 0
+    "scheduled": 2,
+    "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-15T21:00:28.000Z"
+   "visto": "2026-12-15T22:20:15.000Z"
   },
   "x": {
    "desconectado": false,
@@ -29,7 +29,7 @@
     "sent": 15
    },
    "pausado": false,
-   "visto": "2026-12-15T21:00:28.000Z"
+   "visto": "2026-12-15T22:20:15.000Z"
   }
  },
  "contenidos": {
@@ -7216,19 +7216,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|tiktok": {
-   "actualizado": "2026-12-15T21:00:33.000Z",
+   "actualizado": "2026-12-15T22:20:15.000Z",
    "buffer_id": "6b21aa7518d2555c38255477",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|tiktok",
    "creado": "2026-12-15T15:00:21.000Z",
    "dueAt": "2026-12-15T21:03:39.000Z",
+   "enviado": "2026-12-15T21:06:03.976Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T14:46:38.000Z",
    "id": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7719639565039897862",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -9728,19 +9729,20 @@
    "viral": false
   },
   "entrevistas:job00422|tiktok": {
-   "actualizado": "2026-12-15T21:00:33.000Z",
+   "actualizado": "2026-12-15T22:20:15.000Z",
    "buffer_id": "6b21aa802fbe5d32f38f106c",
    "categoria": "",
    "clave": "entrevistas:job00422|tiktok",
    "creado": "2026-12-15T18:40:14.000Z",
    "dueAt": "2026-12-15T22:03:24.000Z",
+   "enviado": "2026-12-15T22:06:23.313Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T18:40:14.000Z",
    "id": "entrevistas:job00422",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7719655104965643526",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9785,19 +9787,20 @@
    "viral": false
   },
   "entrevistas:job00423|tiktok": {
-   "actualizado": "2026-12-15T21:00:33.000Z",
+   "actualizado": "2026-12-15T22:20:15.000Z",
    "buffer_id": "6b21aa7f18d2555c38255d25",
    "categoria": "",
    "clave": "entrevistas:job00423|tiktok",
    "creado": "2026-12-15T19:20:14.000Z",
    "dueAt": "2026-12-15T21:43:08.000Z",
+   "enviado": "2026-12-15T21:43:59.414Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T19:20:14.000Z",
    "id": "entrevistas:job00423",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7719649568303992084",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9842,19 +9845,20 @@
    "viral": false
   },
   "entrevistas:job00424|tiktok": {
-   "actualizado": "2026-12-15T21:00:33.000Z",
+   "actualizado": "2026-12-15T22:20:15.000Z",
    "buffer_id": "6b21aa7c1392dd0f2a7de0a4",
    "categoria": "",
    "clave": "entrevistas:job00424|tiktok",
    "creado": "2026-12-15T20:00:18.000Z",
    "dueAt": "2026-12-15T21:23:01.000Z",
+   "enviado": "2026-12-15T21:24:58.458Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T20:00:18.000Z",
    "id": "entrevistas:job00424",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7719644377622138118",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -15866,34 +15870,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b186ff4c50cfc3bc3b8984f",
-   "clave": "entrevistas:job00394|tiktok",
-   "cuando": "2026-12-08T21:00:40.000Z",
-   "dueAt": "2026-12-08T22:03:09.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b186ff5e675fd7b1e5704d9",
-   "clave": "entrevistas:job00393|tiktok",
-   "cuando": "2026-12-08T21:00:40.000Z",
-   "dueAt": "2026-12-08T22:23:22.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b186ff6f9df6c0f0aa455ed",
-   "clave": "entrevistas:job00392|tiktok",
-   "cuando": "2026-12-08T21:00:40.000Z",
-   "dueAt": "2026-12-08T22:43:16.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b186ff7dd3a6b538fc3a818",
-   "clave": "entrevistas:job00391|tiktok",
-   "cuando": "2026-12-08T21:00:40.000Z",
-   "dueAt": "2026-12-08T23:03:34.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "bot:video_claudia_mxerpyppuiny_01.mp4|tiktok",
    "cuando": "2026-12-08T21:20:13.000Z",
    "evento": "enviado",
@@ -20023,6 +19999,30 @@
    "cuando": "2026-12-15T21:40:25.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|tiktok",
+   "cuando": "2026-12-15T22:20:15.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7719639565039897862"
+  },
+  {
+   "clave": "entrevistas:job00422|tiktok",
+   "cuando": "2026-12-15T22:20:15.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7719655104965643526"
+  },
+  {
+   "clave": "entrevistas:job00423|tiktok",
+   "cuando": "2026-12-15T22:20:15.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7719649568303992084"
+  },
+  {
+   "clave": "entrevistas:job00424|tiktok",
+   "cuando": "2026-12-15T22:20:15.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7719644377622138118"
   }
  ],
  "tandas": {
@@ -20060,7 +20060,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-15",
- "ultima_sync": "2026-12-15T21:00:28.000Z",
+ "ultima_sync": "2026-12-15T22:20:15.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20355,7 +20355,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco.html": "2026-12-07T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/348152-un-fuerte-temporal-provoco-inundaciones-cortes-de": "2026-11-17T23:40:12.000Z",
-  "policiales:https://www.diariodemocracia.com/policiales/348057-detenido-e-imputado-por-comercializar-sustancias-p": "2026-11-15T22:20:14.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348086-detuvieron-a-un-hombre-tras-un-allanamiento-por-un": "2026-11-16T23:40:19.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348139-ruta-65-interceptaron-a-un-hombre-de-45-anos-que-r": "2026-11-16T22:20:13.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348231-robaron-una-caja-de-seguridad-en-un-estudio-contab": "2026-11-19T02:40:14.000Z",
