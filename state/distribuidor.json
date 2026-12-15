@@ -621,6 +621,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9bf09849be3578c4.mp4",
    "youtube_url": "https://www.youtube.com/shorts/g1o054vS_zM"
   },
+  "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4": {
+   "descripcion": "Instalaron un Banco Amarillo en la Plaza España de Chivilcoy en el marco de una jornada comunitaria enfocada en la concientización sobre salud mental y la prevención del suicidio. La actividad fue presentada e impulsada por Federico Molina, integrante de Red Habitar.\n\nLa convocatoria abierta al público contó con una mateada comunitaria, la intervención artística del banco y una charla que estuvo a cargo de Lorena Capobianco. La propuesta busca fomentar la escucha comunitaria y transmitir el mensaje de que nadie está solo, tomando como referencia antecedentes similares implementados en lugares como Puerto Madryn.\n\nEstos bancos se pintan de color amarillo e incorporan frases motivacionales junto con números de contacto y líneas de emergencia para la asistencia en salud mental. Además, funcionan como disparador para el desarrollo de charlas, talleres y capacitaciones sobre la temática.\n\nA nivel local, la iniciativa cuenta con el respaldo del Concejo Deliberante de Chivilcoy, organismo que en mayo de 2026 aprobó por unanimidad el proyecto de «Bancos Amarillos» con el fin de extender estas intervenciones a diversos espacios públicos y establecimientos educativos del partido.",
+   "duracion_seg": 81.6,
+   "generado": "2026-12-15T14:46:38.000Z",
+   "id": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Instalaron un Banco Amarillo en la Plaza España para concientizar sobre salud mental",
+   "urgente": false,
+   "video_bytes": 11139372,
+   "video_mb": 10.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_bc767af75e20cc43.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/fWDd8QZFSPg"
+  },
   "entrevistas:job00388": {
    "descripcion": "El diputado nacional Eduardo Falcone cuestionó la suba de tarifas en la Ruta 5 hacia Chivilcoy y denunció que se autorizó afirmando falsamente que las obras de bacheo de Corredores Viales estaban terminadas.",
    "duracion_seg": null,
@@ -4231,6 +4252,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/atletismo-chivilcoy-german-vega-subcampeon-sudamericano-de-cross",
    "volanta": "Atletismo"
   },
+  "web:af7e2c6d-adc5-4e8b-9da1-19ac09169cec": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Instalaron un Banco Amarillo en la Plaza España para concientizar sobre salud mental Federico Molina, integrante de Red Habitar, presentó e impulsó la instalación del Banco Amarillo en la Plaza España de Chivilcoy, como parte de una jornada comunitaria de concientización sobre salud mental y prevención del suicidio. Detalles de la iniciativa y la jornada: • Actividades anunciadas: La convocatoria abierta incluyó una mateada comunitaria, la intervención del Banco Amarillo y una...",
+   "generado": "2026-12-15T14:45:49.735Z",
+   "id": "web:af7e2c6d-adc5-4e8b-9da1-19ac09169cec",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_8377455b65f248dc89838a00dd98bf01~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Instalaron un Banco Amarillo en la Plaza España para concientizar sobre salud mental",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
+   "volanta": "Chivilcoy · Salud"
+  },
   "web:b09fe892-e7b2-4bfb-b7d3-ae13ccb5553a": {
    "categoria": "",
    "descripcion": "Chivilcoy: Corazón Carmesí organiza una choripaneada para llevar regalos y alimentos a comedores CHIVILCOY.– La ONG Corazón Carmesí prepara una destacada actividad solidaria con la premisa de reunir fondos de cara a las celebraciones de fin de año y Reyes Magos. La institución local llevará adelante una choripaneada en la Plaza Seca de la Diversidad con el objetivo específico de adquirir juguetes y reunir alimentos no perecederos para chicos que concurren a distintos comedores y merenderos...",
@@ -7185,6 +7225,62 @@
    "vence": "2026-12-14T21:43:24.000Z",
    "video_bytes": 1667293,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9bf09849be3578c4.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|tiktok": {
+   "actualizado": "2026-12-15T15:00:21.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|tiktok",
+   "creado": "2026-12-15T15:00:21.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-15T14:46:38.000Z",
+   "id": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Instalaron un Banco Amarillo en la Plaza España para concientizar sobre salud mental\n\nLa iniciativa en Chivilcoy fue impulsada por Federico Molina, integrante de Red Habitar, durante una jornada que incluyó una mateada, la intervención del espacio y una charla de Lorena Capobianco. La propuesta busca fomentar la escucha comunitaria y cuenta con el respaldo del Concejo Deliberante local para extenderse a más espacios públicos y escuelas.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Instalaron un Banco Amarillo en la Plaza España para concientizar sobre salud mental",
+   "urgente": false,
+   "vence": "2026-12-17T14:46:38.000Z",
+   "video_bytes": 11139372,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_bc767af75e20cc43.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x": {
+   "actualizado": "2026-12-15T15:00:29.000Z",
+   "buffer_id": "6b21561e844a1085c3b0e473",
+   "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x",
+   "creado": "2026-12-15T15:00:21.000Z",
+   "dueAt": "2026-12-15T15:02:06.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-15T14:46:38.000Z",
+   "id": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
+   "noticia": "nota:chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Instalaron un Banco Amarillo en la Plaza España para concientizar sobre salud mental\n\nLa iniciativa busca fomentar la escucha y prevenir el suicidio. El espacio incluye frases motivacionales y líneas de emergencia para la asistencia en salud mental.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Instalaron un Banco Amarillo en la Plaza España para concientizar sobre salud mental",
+   "urgente": false,
+   "vence": "2026-12-15T16:46:38.000Z",
+   "video_bytes": 11139372,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_bc767af75e20cc43.mp4",
    "viral": false
   },
   "entrevistas:job00388|tiktok": {
@@ -13905,6 +14001,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:af7e2c6d-adc5-4e8b-9da1-19ac09169cec|x": {
+   "actualizado": "2026-12-15T15:00:21.000Z",
+   "buffer_id": "",
+   "clave": "web:af7e2c6d-adc5-4e8b-9da1-19ac09169cec|x",
+   "creado": "2026-12-15T15:00:21.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-15T14:45:49.735Z",
+   "id": "web:af7e2c6d-adc5-4e8b-9da1-19ac09169cec",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
+   "noticia": "nota:chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Instalaron un Banco Amarillo en la Plaza España para concientizar sobre salud mental",
+   "urgente": false,
+   "vence": "2026-12-15T18:45:49.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:b09fe892-e7b2-4bfb-b7d3-ae13ccb5553a|x": {
    "actualizado": "2026-12-11T10:40:15.000Z",
    "buffer_id": "6b1bbd544e88544f8596ac8f",
@@ -15350,37 +15471,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_claudia_mxeqraiit8gj_01.mp4|x",
-   "cuando": "2026-12-08T14:00:34.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "dura 177 s y X admite 140 s sin suscripción",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_claudia_mxeqraiit8gj_01.mp4|tiktok",
-   "cuando": "2026-12-08T14:00:36.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:76d78df8-82db-4fc0-a620-c4cf336c4400|x",
-   "cuando": "2026-12-08T14:00:46.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b180daa022e03f3ab79cf69",
-   "clave": "web:76d78df8-82db-4fc0-a620-c4cf336c4400|x",
-   "cuando": "2026-12-08T14:01:15.000Z",
-   "dueAt": "2026-12-08T14:03:15.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae|x",
    "cuando": "2026-12-08T14:20:16.000Z",
@@ -19510,6 +19600,37 @@
    "cuando": "2026-12-15T13:00:34.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2132810594193474046"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x",
+   "cuando": "2026-12-15T15:00:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|tiktok",
+   "cuando": "2026-12-15T15:00:29.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:af7e2c6d-adc5-4e8b-9da1-19ac09169cec|x",
+   "cuando": "2026-12-15T15:00:29.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b21561e844a1085c3b0e473",
+   "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x",
+   "cuando": "2026-12-15T15:00:48.000Z",
+   "dueAt": "2026-12-15T15:02:06.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19621,6 +19742,7 @@
   "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4": "2026-12-12T02:20:12.000Z",
   "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4": "2026-12-14T01:20:13.000Z",
   "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4": "2026-12-14T20:00:20.000Z",
+  "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4": "2026-12-15T15:00:21.000Z",
   "entrevistas:job00316": "2026-11-16T16:40:29.000Z",
   "entrevistas:job00317": "2026-11-16T17:20:14.000Z",
   "entrevistas:job00318": "2026-11-16T18:00:18.000Z",
@@ -20210,6 +20332,7 @@
   "web:ae2cc361-ac91-4047-8296-141462a46c0a": "2026-12-04T09:07:13.000Z",
   "web:aeaa7a07-6288-4ea2-b267-58dc03a2b6c0": "2026-12-04T15:00:20.000Z",
   "web:aeaf2771-216f-427a-8eb8-bbe9e07c9f44": "2026-12-07T09:03:19.000Z",
+  "web:af7e2c6d-adc5-4e8b-9da1-19ac09169cec": "2026-12-15T15:00:21.000Z",
   "web:b08b37b4-7904-45da-9512-3f9ee96490cd": "2026-12-02T09:19:27.000Z",
   "web:b09fe892-e7b2-4bfb-b7d3-ae13ccb5553a": "2026-12-11T09:06:32.000Z",
   "web:b0b9173e-bae3-4c9c-a326-c2f824151b29": "2026-11-25T22:40:20.000Z",
