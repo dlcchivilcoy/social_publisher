@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 15/12/2026 06:40 (hora AR) · ACTIVO
+Actualizado: 15/12/2026 07:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-15)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 15/12/2026 06:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 1 | 7 | 5 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 4 | 4 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,9 +27,8 @@ Actualizado: 15/12/2026 06:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (4 esperando)
 - X · Notas web · Torneo Federal ‘A’: Cipolletti y San Martín de Formosa dan el salto y jugarán la — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: De la euforia al desencanto: las repercusiones de los cuartos de fina — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Con el envión de su triunfo en Oliva, Racing se afirma en la pelea de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Asociación Chivilcoyana: Argentino cerró un año dorado: campeón anual en U15 y f — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Exitosa jornada de Judo Social e Inclusivo en el Club Racing — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -38,10 +37,6 @@ Actualizado: 15/12/2026 06:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-15T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/14/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- 2026-12-15T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-p espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- 2026-12-15T09:00 vencido policiales:https://www.25digital.com.ar/index.php/2026/12/14 no hubo lugar antes de su vencimiento
-- 2026-12-15T09:05 recibido web:296a3fec-a530-409a-bdc1-d1839b804ea1|x 
 - 2026-12-15T09:05 recibido web:217e713a-d19e-4878-adbf-db1faf9a4cfd|x 
 - 2026-12-15T09:05 recibido web:f646bd84-e2c0-4b24-a62d-20817ca84db9|x 
 - 2026-12-15T09:05 recibido web:dcaf5f4d-f94e-43d7-b89e-507e0ee350a6|x 
@@ -63,3 +58,7 @@ Actualizado: 15/12/2026 06:40 (hora AR) · ACTIVO
 - 2026-12-15T09:20 enviado web:1e47f37e-6f9f-44be-b578-88aec6ddeac5|x 
 - 2026-12-15T09:20 programado web:88454a99-b325-4cef-a714-9ff33566455a|x 
 - 2026-12-15T09:40 programado web:84552639-198f-43db-b163-2d62eff50fa0|x 
+- 2026-12-15T10:00 depurado web:217e713a-d19e-4878-adbf-db1faf9a4cfd|x no está en el carrusel del diario de hoy
+- 2026-12-15T10:00 depurado web:023373a0-ccb8-4fe3-9e2d-fe3dd5e2f283|x no está en el carrusel del diario de hoy (sacado de Buffer)
+- 2026-12-15T10:00 depurado web:88454a99-b325-4cef-a714-9ff33566455a|x no está en el carrusel del diario de hoy (sacado de Buffer)
+- 2026-12-15T10:00 depurado web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd|x no está en el carrusel del diario de hoy (sacado de Buffer)
