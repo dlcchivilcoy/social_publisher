@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-15T12:00:20.000Z"
+   "visto": "2026-12-15T13:00:29.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 18
+    "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-15T12:00:20.000Z"
+   "visto": "2026-12-15T13:00:29.000Z"
   }
  },
  "contenidos": {
@@ -11374,19 +11374,20 @@
    "viral": false
   },
   "web:296a3fec-a530-409a-bdc1-d1839b804ea1|x": {
-   "actualizado": "2026-12-15T11:20:13.000Z",
+   "actualizado": "2026-12-15T13:00:29.000Z",
    "buffer_id": "6b21226dbc6befd01e3571cb",
    "clave": "web:296a3fec-a530-409a-bdc1-d1839b804ea1|x",
    "creado": "2026-12-15T09:05:19.000Z",
    "dueAt": "2026-12-15T12:40:22.000Z",
+   "enviado": "2026-12-15T12:40:31.116Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T09:03:06.690Z",
    "id": "web:296a3fec-a530-409a-bdc1-d1839b804ea1",
    "ig_hora": "2026-12-15T12:40:06.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132818080136913147",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-torneo-federal-a-cipolletti-y-san-martin-de-formosa-dan-el",
    "noticia": "nota:futbol-torneo-federal-a-cipolletti-y-san-martin-de-formosa-dan-el",
    "origen": "web",
@@ -15227,19 +15228,20 @@
    "viral": false
   },
   "web:f646bd84-e2c0-4b24-a62d-20817ca84db9|x": {
-   "actualizado": "2026-12-15T10:40:19.000Z",
+   "actualizado": "2026-12-15T13:00:29.000Z",
    "buffer_id": "6b211914db2b2670abc6471a",
    "clave": "web:f646bd84-e2c0-4b24-a62d-20817ca84db9|x",
    "creado": "2026-12-15T09:05:19.000Z",
    "dueAt": "2026-12-15T12:10:42.000Z",
+   "enviado": "2026-12-15T12:10:46.327Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T09:02:57.597Z",
    "id": "web:f646bd84-e2c0-4b24-a62d-20817ca84db9",
    "ig_hora": "2026-12-15T12:10:06.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132810594193474046",
    "nota_url": "https://www.diariolacampaña.com.ar/n/liga-de-desarrollo-chivilcoy-con-el-envion-de-su-triunfo-en-oliva",
    "noticia": "nota:liga-de-desarrollo-chivilcoy-con-el-envion-de-su-triunfo-en-oliva",
    "origen": "web",
@@ -15348,18 +15350,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:d5012b9b-5925-490b-847f-67db73646be7|x",
-   "cuando": "2026-12-08T13:00:24.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130277338432614690"
-  },
-  {
-   "clave": "web:f2eb3720-6173-420a-8256-bd257ae2da32|x",
-   "cuando": "2026-12-08T13:00:24.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130269725745639588"
-  },
   {
    "clave": "bot:video_claudia_mxeqraiit8gj_01.mp4|x",
    "cuando": "2026-12-08T14:00:34.000Z",
@@ -19508,11 +19498,22 @@
    "cuando": "2026-12-15T12:00:23.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2132806818002837700"
+  },
+  {
+   "clave": "web:296a3fec-a530-409a-bdc1-d1839b804ea1|x",
+   "cuando": "2026-12-15T13:00:34.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132818080136913147"
+  },
+  {
+   "clave": "web:f646bd84-e2c0-4b24-a62d-20817ca84db9|x",
+   "cuando": "2026-12-15T13:00:34.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132810594193474046"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-05 10",
    "2026-12-05 18",
    "2026-12-05 21",
    "2026-12-06 10",
@@ -19541,11 +19542,12 @@
    "2026-12-13 21",
    "2026-12-14 10",
    "2026-12-14 18",
-   "2026-12-14 21"
+   "2026-12-14 21",
+   "2026-12-15 10"
   ]
  },
  "ultima_limpieza_release": "2026-12-15",
- "ultima_sync": "2026-12-15T12:00:20.000Z",
+ "ultima_sync": "2026-12-15T13:00:29.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
