@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-15T09:20:14.000Z"
+   "visto": "2026-12-15T10:20:14.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 2,
-    "sent": 20
+    "scheduled": 0,
+    "sent": 21
    },
    "pausado": false,
-   "visto": "2026-12-15T09:20:14.000Z"
+   "visto": "2026-12-15T10:20:14.000Z"
   }
  },
  "contenidos": {
@@ -11795,19 +11795,20 @@
    "viral": false
   },
   "web:472627b1-530a-419e-a794-631264afc0b8|x": {
-   "actualizado": "2026-12-15T09:06:13.000Z",
+   "actualizado": "2026-12-15T10:20:14.000Z",
    "buffer_id": "6b210307e8a49a7f8b85b95b",
    "clave": "web:472627b1-530a-419e-a794-631264afc0b8|x",
    "creado": "2026-12-15T09:05:19.000Z",
    "dueAt": "2026-12-15T09:25:46.000Z",
+   "enviado": "2026-12-15T09:26:02.619Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T09:01:57.784Z",
    "id": "web:472627b1-530a-419e-a794-631264afc0b8",
    "ig_hora": "2026-12-15T09:25:06.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132769138988793913",
    "nota_url": "https://www.diariolacampaña.com.ar/n/dos-delincuentes-robo-en-una-fabrica-de-rebozadores-sustrajeron-120",
    "noticia": "nota:dos-delincuentes-robo-en-una-fabrica-de-rebozadores-sustrajeron-120",
    "origen": "web",
@@ -12056,14 +12057,14 @@
    "viral": false
   },
   "web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0|x": {
-   "actualizado": "2026-12-15T09:05:19.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-15T10:20:15.000Z",
+   "buffer_id": "6b211460ec93cebd2f29b7eb",
    "clave": "web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0|x",
    "creado": "2026-12-15T09:05:19.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-15T11:40:34.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-15T09:02:49.311Z",
    "id": "web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0",
    "ig_hora": "2026-12-15T11:40:06.000Z",
@@ -13235,19 +13236,20 @@
    "viral": false
   },
   "web:8d8e296d-bf98-4276-a72c-be50e0e404a0|x": {
-   "actualizado": "2026-12-15T09:06:13.000Z",
+   "actualizado": "2026-12-15T10:20:14.000Z",
    "buffer_id": "6b210308e8a49a7f8b85b95e",
    "clave": "web:8d8e296d-bf98-4276-a72c-be50e0e404a0|x",
    "creado": "2026-12-15T09:05:19.000Z",
    "dueAt": "2026-12-15T09:55:22.000Z",
+   "enviado": "2026-12-15T09:55:31.013Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T09:02:06.846Z",
    "id": "web:8d8e296d-bf98-4276-a72c-be50e0e404a0",
    "ig_hora": "2026-12-15T09:55:06.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132776556430757934",
    "nota_url": "https://www.diariolacampaña.com.ar/n/hurto-esclarecido-chivilcoy-dos-personas-aprehendidas-y-una-moto",
    "noticia": "nota:hurto-esclarecido-chivilcoy-dos-personas-aprehendidas-y-una-moto",
    "origen": "web",
@@ -13547,19 +13549,20 @@
    "viral": false
   },
   "web:9ffcb578-5444-4c55-bca3-16c03b2a8813|x": {
-   "actualizado": "2026-12-15T09:06:13.000Z",
+   "actualizado": "2026-12-15T10:20:14.000Z",
    "buffer_id": "6b21030758b62afa442cf7ca",
    "clave": "web:9ffcb578-5444-4c55-bca3-16c03b2a8813|x",
    "creado": "2026-12-15T09:05:19.000Z",
    "dueAt": "2026-12-15T09:40:25.000Z",
+   "enviado": "2026-12-15T09:40:31.015Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T09:02:02.798Z",
    "id": "web:9ffcb578-5444-4c55-bca3-16c03b2a8813",
    "ig_hora": "2026-12-15T09:40:06.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132772781402030274",
    "nota_url": "https://www.diariolacampaña.com.ar/n/impacto-climatico-chivilcoy-marcelo-speranza-advirtio-que-el-nino",
    "noticia": "nota:impacto-climatico-chivilcoy-marcelo-speranza-advirtio-que-el-nino",
    "origen": "web",
@@ -15388,32 +15391,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:b3e5a36c-affa-475d-aa49-87dbc303c50d|x",
-   "cuando": "2026-12-08T10:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130235751656817001"
-  },
-  {
-   "clave": "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a|x",
-   "cuando": "2026-12-08T10:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130250914162201009"
-  },
-  {
-   "buffer_id": "6b17de902ad9763be732dd23",
-   "clave": "web:f2eb3720-6173-420a-8256-bd257ae2da32|x",
-   "cuando": "2026-12-08T10:40:17.000Z",
-   "dueAt": "2026-12-08T11:54:04.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b17de90f8ddceb224c24558",
-   "clave": "web:b2f0fefd-42b4-4258-814d-1251544b3cb5|x",
-   "cuando": "2026-12-08T10:40:17.000Z",
-   "dueAt": "2026-12-08T12:09:36.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b17e34e8d4c04cb21eec11e",
    "clave": "web:d5012b9b-5925-490b-847f-67db73646be7|x",
@@ -19548,6 +19525,31 @@
    "cuando": "2026-12-15T10:00:23.000Z",
    "evento": "depurado",
    "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
+  },
+  {
+   "clave": "web:472627b1-530a-419e-a794-631264afc0b8|x",
+   "cuando": "2026-12-15T10:20:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132769138988793913"
+  },
+  {
+   "clave": "web:8d8e296d-bf98-4276-a72c-be50e0e404a0|x",
+   "cuando": "2026-12-15T10:20:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132776556430757934"
+  },
+  {
+   "clave": "web:9ffcb578-5444-4c55-bca3-16c03b2a8813|x",
+   "cuando": "2026-12-15T10:20:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132772781402030274"
+  },
+  {
+   "buffer_id": "6b211460ec93cebd2f29b7eb",
+   "clave": "web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0|x",
+   "cuando": "2026-12-15T10:20:16.000Z",
+   "dueAt": "2026-12-15T11:40:34.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19585,7 +19587,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-15",
- "ultima_sync": "2026-12-15T09:20:14.000Z",
+ "ultima_sync": "2026-12-15T10:20:14.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",

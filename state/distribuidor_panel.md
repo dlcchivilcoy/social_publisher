@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 15/12/2026 07:00 (hora AR) · ACTIVO
+Actualizado: 15/12/2026 07:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-15)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 15/12/2026 07:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 1 | 4 | 4 | 0 | 0 | 4 |
+| Notas web | X | 15 | 4 | 2 | 3 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 20 enviadas + 2 programadas de 100 por día
+- X: conectado · Buffer: 21 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,20 +27,15 @@ Actualizado: 15/12/2026 07:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (3 esperando)
 - X · Notas web · Torneo Federal ‘A’: Cipolletti y San Martín de Formosa dan el salto y jugarán la — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Con el envión de su triunfo en Oliva, Racing se afirma en la pelea de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Asociación Chivilcoyana: Argentino cerró un año dorado: campeón anual en U15 y f — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Exitosa jornada de Judo Social e Inclusivo en el Club Racing — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-15T09:05 recibido web:217e713a-d19e-4878-adbf-db1faf9a4cfd|x 
-- 2026-12-15T09:05 recibido web:f646bd84-e2c0-4b24-a62d-20817ca84db9|x 
-- 2026-12-15T09:05 recibido web:dcaf5f4d-f94e-43d7-b89e-507e0ee350a6|x 
-- 2026-12-15T09:05 recibido web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0|x 
 - 2026-12-15T09:05 recibido web:88454a99-b325-4cef-a714-9ff33566455a|x 
 - 2026-12-15T09:05 recibido web:84552639-198f-43db-b163-2d62eff50fa0|x 
 - 2026-12-15T09:06 recibido web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd|x 
@@ -62,3 +57,7 @@ Actualizado: 15/12/2026 07:00 (hora AR) · ACTIVO
 - 2026-12-15T10:00 depurado web:023373a0-ccb8-4fe3-9e2d-fe3dd5e2f283|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-15T10:00 depurado web:88454a99-b325-4cef-a714-9ff33566455a|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-15T10:00 depurado web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd|x no está en el carrusel del diario de hoy (sacado de Buffer)
+- 2026-12-15T10:20 enviado web:472627b1-530a-419e-a794-631264afc0b8|x 
+- 2026-12-15T10:20 enviado web:8d8e296d-bf98-4276-a72c-be50e0e404a0|x 
+- 2026-12-15T10:20 enviado web:9ffcb578-5444-4c55-bca3-16c03b2a8813|x 
+- 2026-12-15T10:20 programado web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0|x 
