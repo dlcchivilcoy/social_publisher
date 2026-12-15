@@ -1,10 +1,10 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 15/12/2026 16:20 (hora AR) · ACTIVO
+Actualizado: 15/12/2026 16:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-15)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
@@ -13,7 +13,7 @@ Actualizado: 15/12/2026 16:20 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -38,8 +38,6 @@ Actualizado: 15/12/2026 16:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-15T13:00 enviado web:296a3fec-a530-409a-bdc1-d1839b804ea1|x 
-- 2026-12-15T13:00 enviado web:f646bd84-e2c0-4b24-a62d-20817ca84db9|x 
 - 2026-12-15T15:00 recibido bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x 
 - 2026-12-15T15:00 recibido bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|tiktok 
 - 2026-12-15T15:00 recibido web:af7e2c6d-adc5-4e8b-9da1-19ac09169cec|x la misma noticia ya sale en X (Reels del bot, pendiente)
@@ -63,3 +61,5 @@ Actualizado: 15/12/2026 16:20 (hora AR) · ACTIVO
 - 2026-12-15T19:20 recibido entrevistas:job00423|x 
 - 2026-12-15T19:20 recibido entrevistas:job00423|tiktok 
 - 2026-12-15T19:20 programado entrevistas:job00423|x 
+- 2026-12-15T19:40 enviado entrevistas:job00422|x 
+- 2026-12-15T19:40 enviado entrevistas:job00423|x 

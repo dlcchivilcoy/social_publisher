@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-15T18:40:14.000Z"
+   "visto": "2026-12-15T19:40:16.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 15
+    "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-15T18:40:14.000Z"
+   "visto": "2026-12-15T19:40:16.000Z"
   }
  },
  "contenidos": {
@@ -9795,18 +9795,19 @@
    "viral": false
   },
   "entrevistas:job00422|x": {
-   "actualizado": "2026-12-15T18:40:15.000Z",
+   "actualizado": "2026-12-15T19:40:16.000Z",
    "buffer_id": "6b21898f354c4ab91728abc7",
    "clave": "entrevistas:job00422|x",
    "creado": "2026-12-15T18:40:14.000Z",
    "dueAt": "2026-12-15T18:42:04.000Z",
+   "enviado": "2026-12-15T18:42:23.213Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T18:40:14.000Z",
    "id": "entrevistas:job00422",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132909147624497618",
    "nota_url": "",
    "noticia": "titulo:aprendio-bautista-benzo-pandemia-piano",
    "origen": "entrevistas",
@@ -9851,18 +9852,19 @@
    "viral": false
   },
   "entrevistas:job00423|x": {
-   "actualizado": "2026-12-15T19:20:14.000Z",
+   "actualizado": "2026-12-15T19:40:16.000Z",
    "buffer_id": "6b2192ef53996d8aa2f85fd2",
    "clave": "entrevistas:job00423|x",
    "creado": "2026-12-15T19:20:14.000Z",
    "dueAt": "2026-12-15T19:22:59.000Z",
+   "enviado": "2026-12-15T19:23:10.207Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-15T19:20:14.000Z",
    "id": "entrevistas:job00423",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2132919411140882894",
    "nota_url": "",
    "noticia": "titulo:chivilcoy-loyola-marcelo-reincidencia",
    "origen": "entrevistas",
@@ -15844,19 +15846,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00392|x",
-   "cuando": "2026-12-08T18:40:20.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130364235574120771"
-  },
-  {
-   "buffer_id": "6b184f147c0d254cb121fdd2",
-   "clave": "entrevistas:job00393|x",
-   "cuando": "2026-12-08T18:40:21.000Z",
-   "dueAt": "2026-12-08T18:42:19.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "entrevistas:job00394",
    "cuando": "2026-12-08T19:20:15.000Z",
    "evento": "entrevista_aprobada"
@@ -20001,6 +19990,18 @@
    "cuando": "2026-12-15T19:20:16.000Z",
    "dueAt": "2026-12-15T19:22:59.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00422|x",
+   "cuando": "2026-12-15T19:40:17.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132909147624497618"
+  },
+  {
+   "clave": "entrevistas:job00423|x",
+   "cuando": "2026-12-15T19:40:17.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2132919411140882894"
   }
  ],
  "tandas": {
@@ -20038,7 +20039,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-15",
- "ultima_sync": "2026-12-15T18:40:14.000Z",
+ "ultima_sync": "2026-12-15T19:40:16.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
