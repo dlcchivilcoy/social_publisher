@@ -31,7 +31,7 @@ from platforms import facebook, instagram, wix
 from publisher import (_hashtags, _load_ledger, _prepare_image, _resumen,
                        _save_ledger)
 from story_image import (compose_carrusel_slide, compose_carrusel_story, compose_lamina_carrusel, compose_tapa_slide,
-                         estilos_carrusel)
+                         es_horizontal, estilos_carrusel)
 from utils.branding import linea_canal_yt, sitio_web
 from utils.config import get
 from utils.logger import get_logger
@@ -208,14 +208,39 @@ def _fb_texto_max() -> int:
         return FB_TEXTO_DEFECTO
 
 
+def portada_sin_placa(foto) -> bool:
+    """¿La portada va con la imagen sola? Sí cuando la imagen YA ES un afiche (flyer, placa, invitación) vertical o
+    cuadrado. Un afiche apaisado (16:9) lleva nuestra placa con el titular, como cualquier foto (pedido del usuario,
+    16/12/2026). AFICHE_SIN_PLACA=0 lo apaga. A Gemini se le pregunta solo si la forma lo pide."""
+    if (get("AFICHE_SIN_PLACA") or "1").strip().lower() in ("0", "no", "false", "off"):
+        return False
+    return not es_horizontal(foto) and _es_afiche(foto)
+
+
+def _es_afiche(foto) -> bool:
+    """gemini.es_placa_armada, una sola vez por imagen en la corrida."""
+    clave = str(foto)
+    if clave not in _AFICHES:
+        from utils import gemini
+        _AFICHES[clave] = gemini.es_placa_armada(foto)
+    return _AFICHES[clave]
+
+
+_AFICHES: dict = {}
+
+
 def _placa_fb(note: dict, volanta: str, titular: str, cuerpo: list, k: int):
     """La portada de Instagram de esta nota, o None (va la foto sola). `k`: el lugar de la nota en la edición,
     el mismo que usa Instagram para intercalar los colores."""
     if not _fb_placa_activa():
         return None
     try:
+        if portada_sin_placa(note["image"]):
+            logger.info(f"[facebook] «{titular[:40]}»: la imagen es un afiche vertical o cuadrado, va sola")
+            return None
         return compose_carrusel_slide(note["image"], volanta, _titular_placa_comun(volanta, titular, cuerpo),
-                                      cuerpo[0] if cuerpo else "", site_url=_site(), tema=_tema_de(k))
+                                      cuerpo[0] if cuerpo else "", site_url=_site(), tema=_tema_de(k),
+                                      afiche=es_horizontal(note["image"]) and _es_afiche(note["image"]))
     except Exception as e:  # noqa: BLE001 — sin placa, la nota sale con su foto
         logger.warning(f"[facebook] no pude armar la placa de «{titular[:40]}» ({e}): sale con la foto sola")
         return None
@@ -906,7 +931,7 @@ def _laminas_de_oraciones(cuerpo: list, palabras: int = 35) -> list:
 
 def _carrusel_explicativo(note: dict, volanta: str, titular: str, cuerpo: list, primer: str,
                           site: str, escribir=None, tema: str = "claro", numerar: bool = True,
-                          fotos_extra=(), portada_sola: bool = False) -> list:
+                          fotos_extra=(), portada_sola: bool | None = None) -> list:
     """Las placas del carrusel de UNA nota: la portada CON LA FOTO de la nota (la misma placa del carrusel
     de siempre) y las láminas que la explican, SOLO TEXTO (pedido del 18/10/2026: «la primera con imagen y
     las siguientes solo texto bien diseñado; no quiero carruseles sin fotos»). Sin foto de la nota no hay
@@ -914,31 +939,51 @@ def _carrusel_explicativo(note: dict, volanta: str, titular: str, cuerpo: list, 
     [{titulo, texto}] (Gemini). `numerar=False` (el reel): sin «01 / 04» ni «Deslizá y seguí leyendo»; abajo
     va «Seguí leyendo en <sitio>». `fotos_extra` (corresponsales, 3/11/2026): más fotos del envío, una por
     lámina en orden; las láminas que quedan sin foto van solo con texto. `portada_sola` (11/11/2026): la foto
-    del vecino YA ES una placa armada (flyer, afiche): la portada es esa imagen entera, sin nuestro texto."""
+    YA ES una placa armada (flyer, afiche): la portada es esa imagen entera, sin nuestro texto. None (16/12/2026,
+    todos los carruseles): lo decide portada_sin_placa, o sea solo los afiches verticales y cuadrados; el apaisado
+    lleva placa con el titular."""
     if not note.get("image") or not Path(note["image"]).is_file():
         raise ValueError("la nota no tiene foto propia: sin foto no sale el carrusel")
     if escribir is None:
         from utils import gemini
         escribir = gemini.laminas_explicativas
     laminas = escribir(volanta, titular, "\n\n".join(cuerpo)) or _laminas_de_parrafos(cuerpo)
-    total = 1 + len(laminas) if numerar else None
+    if portada_sola is None:
+        portada_sola = numerar and portada_sin_placa(note["image"])
+    afiche = not portada_sola and es_horizontal(note["image"]) and _es_afiche(note["image"])
+    # Las demás fotos del envío, en su orden (16/12/2026): un afiche vertical o cuadrado va solo, en un lugar propio,
+    # y la lámina que le tocaba pasa a la foto que sigue. Si no entran todas, se deja afuera el último afiche.
+    plan, quedan, sueltos = [None], list(laminas), max(0, 9 - len(laminas))
+    for f in fotos_extra:
+        if numerar and portada_sin_placa(f):
+            if sueltos:
+                plan.append((f, None))
+                sueltos -= 1
+            else:
+                logger.info(f"Carrusel: no entra el afiche {Path(f).name} (ya van 10)")
+        elif quedan:
+            plan.append((f, quedan.pop(0)))
+    plan += [(None, l) for l in quedan]
+    total = len(plan) if numerar else None
     # El compositor nombra el archivo por el texto (y el número): dos notas con láminas parecidas (o la
     # placa del carrusel de Facebook) se pisarían. Cada nota guarda las suyas en su propia carpeta, y cada
     # placa se mueve apenas sale (sin número, dos láminas sin título tendrían el mismo nombre).
     import hashlib
     import shutil
     propias, carpeta = [], None
-    for i, l in enumerate([None] + laminas, 1):
+    for i, parte in enumerate(plan, 1):
         idx = i if numerar else None
-        if l is None and portada_sola:
+        foto, l = parte or (None, None)
+        if parte and l is None:
+            placa = compose_tapa_slide(foto)
+        elif l is None and portada_sola:
             placa = compose_tapa_slide(note["image"])
         elif l is None:
             placa = compose_carrusel_slide(note["image"], volanta, titular, primer, site_url=site, idx=idx,
-                                           total=total, tema=tema)
+                                           total=total, tema=tema, afiche=afiche)
         else:
-            foto = fotos_extra[i - 2] if i - 2 < len(fotos_extra) else None
             placa = compose_lamina_carrusel(foto, volanta, l["titulo"], l["texto"], site, idx=idx, total=total,
-                                            tema=tema)
+                                            tema=tema, afiche=bool(foto) and es_horizontal(foto) and _es_afiche(foto))
         if carpeta is None:
             carpeta = placa.parent / "explicativo" / hashlib.sha1(note["key"].encode("utf-8")).hexdigest()[:12]
             carpeta.mkdir(parents=True, exist_ok=True)

@@ -84,7 +84,7 @@ CN._publicar_reel_fb = reel_falso
 temas, falla_placa = {}, {"n3"}
 
 
-def placa_falsa(foto, volanta, titular, bajada="", site_url="", tema="claro", idx=None, total=None):
+def placa_falsa(foto, volanta, titular, bajada="", site_url="", tema="claro", idx=None, total=None, **_):
     if foto in falla_placa:
         raise RuntimeError("foto rota")
     temas[foto] = (tema, idx)

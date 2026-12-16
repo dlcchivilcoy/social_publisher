@@ -1360,6 +1360,11 @@ LAMINA_TEXTO_MIN = 30           # la letra más chica del texto de una lámina
 FOTO_LATERAL_W = 740            # más ancha que esto, la columna de texto queda muy angosta
 
 
+AFICHE_FRANJA = 170             # la franja del logo, arriba de un afiche apaisado
+AFICHE_ALTO_MAX = 720           # lo más alto que va un afiche apaisado (un 3:2); uno más cuadrado se achica entero
+FRANJA_AFICHE = (34, 34, 34)
+
+
 def _es_vertical(foto) -> bool:
     return foto is not None and foto.height / foto.width >= VERTICAL_MIN
 
@@ -1735,10 +1740,10 @@ def _lockup_marca(ancho: int) -> "Image.Image":
     return lock
 
 
-def _cabecera_carrusel(canvas, iso_blanco: bool = False) -> int:
+def _cabecera_carrusel(canvas, iso_blanco: bool = False, velo: bool = True) -> int:
     """Velo arriba + logo a la izquierda + isologo a la derecha. Devuelve la y donde terminan.
     `iso_blanco` (placa naranja sin foto): isologo blanco y sin el velo, que ensucia el naranja."""
-    if not iso_blanco:
+    if velo and not iso_blanco:
         _grad_overlay(canvas, 0, 280, (0, 0, 0), 170, 0, gamma=1.2)
     m, y = CARRUSEL_MARGEN, 46
     # 11/12/2026, pedido del usuario: el logo de arriba a la izquierda un poco más chico (350 → 280).
@@ -1819,8 +1824,10 @@ def _zona_caja(caras: list, alto_caja: int, y_min: int, y_max: int) -> tuple:
 
 def compose_carrusel_slide(photo_path, volanta: str, titular: str, bajada: str = "",
                            site_url: str = "", idx: int | None = None, total: int | None = None,
-                           *, tema: str = "claro", estilo: str | None = None, leyenda: str = "") -> Path:
-    """Placa 4:5 del carrusel, estilo portal (ver el bloque de arriba). `leyenda`: el crédito de la foto,
+                           *, tema: str = "claro", estilo: str | None = None, leyenda: str = "",
+                           afiche: bool = False) -> Path:
+    """Placa 4:5 del carrusel, estilo portal (ver el bloque de arriba). `afiche` (16/12/2026): la imagen es un
+    afiche apaisado; va entera DEBAJO de la franja del logo, que si no le tapa el texto. `leyenda`: el crédito de la foto,
     chico, sobre ella («Imagen generada con IA», «Foto: INTA»). `estilo`: "A", "B" o
     "C"; sin estilo, "A" si hay foto (de cualquier forma) y "C" si no hay (el que alterna es el
     que llama, con estilos_carrusel)."""
@@ -1846,8 +1853,22 @@ def compose_carrusel_slide(photo_path, volanta: str, titular: str, bajada: str =
         return _placa_lateral(foto, t, vol, lead, resto, titular, bajada, site_url, idx, total, leyenda,
                               portada=True)
 
+    # El afiche apaisado: la franja con el logo arriba, el afiche entero debajo y el titular como siempre.
+    sube = 0
+    if afiche and foto is not None and foto.width / foto.height >= HORIZONTAL_MIN:
+        estilo, sube = "A", AFICHE_FRANJA
+        canvas.paste(FRANJA_AFICHE, (0, 0, SLIDE_W, sube))
+        foto_h = round(SLIDE_W * foto.height / foto.width)
+        entera = foto.resize((SLIDE_W, foto_h), Image.LANCZOS)
+        if foto_h > AFICHE_ALTO_MAX:              # casi cuadrado: un poco más chico, para que el titular tenga lugar
+            entera, foto_h = _entera(foto, SLIDE_W, AFICHE_ALTO_MAX), AFICHE_ALTO_MAX
+        canvas.paste(entera, (0, sube))
+        foto_h += sube
+
     if estilo in ("A", "B"):
-        if foto is not None and not _recorte_activo():
+        if sube:
+            pass
+        elif foto is not None and not _recorte_activo():
             foto_h = min(FOTO_ANCHA_MAX, round(SLIDE_W * foto.height / foto.width))
         elif _recorte_activo():
             if estilo == "A":
@@ -1858,9 +1879,10 @@ def compose_carrusel_slide(photo_path, volanta: str, titular: str, bajada: str =
         else:
             foto_h = _alto_foto(foto, FOTO_A_H[1] if estilo == "A" else FOTO_B_H)
         if foto is not None:
-            canvas.paste(_encuadrar(foto, SLIDE_W, foto_h) if _recorte_activo() else _foto_ancha(foto), (0, 0))
+            if not sube:
+                canvas.paste(_encuadrar(foto, SLIDE_W, foto_h) if _recorte_activo() else _foto_ancha(foto), (0, 0))
             _leyenda_foto(canvas, leyenda, SLIDE_W, foto_h)
-        _cabecera_carrusel(canvas)
+        _cabecera_carrusel(canvas, velo=not sube)
         draw = ImageDraw.Draw(canvas)
         pie_y = SLIDE_H - 66
         if estilo == "A":
@@ -1949,12 +1971,14 @@ def compose_carrusel_slide(photo_path, volanta: str, titular: str, bajada: str =
 
 
 def compose_lamina_carrusel(photo_path, volanta: str, titulo: str, texto: str, site_url: str = "",
-                            idx: int | None = None, total: int | None = None, *, tema: str = "claro") -> Path:
+                            idx: int | None = None, total: int | None = None, *, tema: str = "claro",
+                            afiche: bool = False) -> Path:
     """Una LÁMINA del carrusel EXPLICATIVO de cada nota local (pedido del usuario 2026-10-18: las notas
     del carrusel de las 10 salen una por una, cada una como carrusel explicativo). 4:5, misma estética
     que la portada (compose_carrusel_slide, estilo B): la foto de la nota arriba con los logos, la
     franja naranja, la volanta, el título de la lámina y el texto; abajo «Seguí leyendo en…», el número
-    y la flecha si hay otra. Sin foto, el texto ocupa todo el alto."""
+    y la flecha si hay otra. Sin foto, el texto ocupa todo el alto. `afiche` (16/12/2026): la imagen es un afiche
+    apaisado; va entero debajo de la franja del logo, como en la portada."""
     t = TEMAS_CARRUSEL.get(tema, TEMAS_CARRUSEL["claro"])
     canvas = Image.new("RGB", (SLIDE_W, SLIDE_H), t["fondo"])
     m = CARRUSEL_MARGEN
@@ -1969,7 +1993,14 @@ def compose_lamina_carrusel(photo_path, volanta: str, titulo: str, texto: str, s
         return _lamina_solo_texto(volanta, titulo, texto, site_url, idx, total, t)
     if _es_vertical(foto) and not _recorte_activo():
         return _placa_lateral(foto, t, volanta, "", titulo, titulo, texto, site_url, idx, total)
-    if _recorte_activo():
+    afiche = afiche and foto.width / foto.height >= HORIZONTAL_MIN
+    if afiche:
+        propio = round(SLIDE_W * foto.height / foto.width)
+        alto = min(propio, AFICHE_ALTO_MAX, max(360, _tope_lamina(canvas, volanta, titulo, texto, ancho) - AFICHE_FRANJA))
+        canvas.paste(FRANJA_AFICHE, (0, 0, SLIDE_W, AFICHE_FRANJA))
+        canvas.paste(_entera(foto, SLIDE_W, alto), (0, AFICHE_FRANJA))
+        foto_h = AFICHE_FRANJA + alto
+    elif _recorte_activo():
         foto_h = FOTO_LAMINA_H
         canvas.paste(_encuadrar(foto, SLIDE_W, foto_h), (0, 0))
     else:
@@ -1977,7 +2008,7 @@ def compose_lamina_carrusel(photo_path, volanta: str, titulo: str, texto: str, s
         foto_h = ancha.height
         canvas.paste(ancha, (0, 0))
     if foto is not None:
-        _cabecera_carrusel(canvas)
+        _cabecera_carrusel(canvas, velo=not afiche)
     draw = ImageDraw.Draw(canvas)
     if foto is not None:
         draw.rectangle((0, foto_h, SLIDE_W, foto_h + 10), fill=t["acento"])
@@ -2177,10 +2208,11 @@ def _lamina_solo_texto(volanta: str, titulo: str, texto: str, site_url: str, idx
 
 
 def compose_tapa_slide(cover_path: Path) -> Path:
-    """Slide 4:5 con la tapa entera (fondo desenfocado para entrar en 1080x1350)."""
+    """Slide 4:5 con la imagen entera (tapa, afiche) sobre ella misma desenfocada. Desde el 16/12/2026 también agranda
+    la que es chica: un afiche de 416 px de ancho quedaba perdido en el medio."""
     canvas = Image.new("RGB", (SLIDE_W, SLIDE_H), BG)
     try:
-        canvas.paste(_fit_blur(Image.open(cover_path), SLIDE_W, SLIDE_H), (0, 0))
+        canvas.paste(_entera(_abrir_foto(cover_path), SLIDE_W, SLIDE_H), (0, 0))
     except Exception as e:
         logger.warning(f"No se pudo abrir la tapa para el slide: {e}")
     return _save(canvas, "slide_tapa")

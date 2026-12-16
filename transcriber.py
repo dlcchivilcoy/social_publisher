@@ -460,8 +460,14 @@ def _placas_mixto(medios: list, clave: str, volanta: str, titulo: str, texto: st
     from story_image import compose_carrusel_slide, compose_lamina_carrusel
     from video import _dimensiones
     tope = instagram.MAX_CAROUSEL
-    laminas = _laminas_mixto(volanta, titulo, texto, min(tope - 1, max(2, len(medios) - 1)))
-    n_texto = max(0, min(len(laminas) - (len(medios) - 1), tope - len(medios)))
+    # 16/12/2026: los AFICHES verticales o cuadrados van solos y no gastan lámina; los apaisados, con placa.
+    from carrusel_notas import _es_afiche, portada_sin_placa
+    from story_image import es_horizontal
+    solos = {str(r) for r, v in medios if not v and portada_sin_placa(r)}
+    con_lamina = sum(str(r) not in solos for r, _ in medios[1:])
+    laminas = _laminas_mixto(volanta, titulo, texto, min(tope - 1, max(2, con_lamina)))
+    n_texto = max(0, min(len(laminas) - con_lamina, tope - len(medios)))
+    quedan = list(laminas)
     # La portada es el primero de `medios` (lo primero que mandó el vecino, 14/11/2026); después los videos,
     # las láminas solo texto y las fotos, como siempre.
     resto = medios[1:]
@@ -475,7 +481,10 @@ def _placas_mixto(medios: list, clave: str, volanta: str, titulo: str, texto: st
     salida = []
     for i, (ruta, es_video) in enumerate(orden):
         idx = i + 1
-        lam = laminas[i - 1] if 0 < i <= len(laminas) else None
+        if ruta is not None and str(ruta) in solos:
+            salida.append((_foto_4x5(ruta, carpeta / f"{idx:02d}.jpg"), False))
+            continue
+        lam = quedan.pop(0) if i and quedan else None
         if i == 0:
             componer = lambda p: compose_carrusel_slide(p, volanta, titulo, resumen, site_url=sitio,  # noqa: E731
                                                         idx=idx, total=total, tema=tema, estilo="A")
@@ -490,6 +499,16 @@ def _placas_mixto(medios: list, clave: str, volanta: str, titulo: str, texto: st
             import shutil
             shutil.copy(compose_lamina_carrusel(None, volanta, lam["titulo"], lam["texto"], sitio, idx=idx,
                                                 total=total, tema=tema), destino)
+            salida.append((destino, False))
+            continue
+        if not es_video and es_horizontal(ruta) and _es_afiche(ruta):
+            import shutil
+            destino = carpeta / f"{idx:02d}.jpg"
+            placa = (compose_lamina_carrusel(ruta, volanta, lam["titulo"], lam["texto"], sitio, idx=idx, total=total,
+                                             tema=tema, afiche=True) if lam else
+                     compose_carrusel_slide(ruta, volanta, titulo, resumen if i == 0 else "", site_url=sitio, idx=idx,
+                                            total=total, tema=tema, afiche=True))
+            shutil.copy(placa, destino)
             salida.append((destino, False))
             continue
         if es_video:
@@ -2607,7 +2626,8 @@ def _placas_carrusel_corr(fotos: list, clave: str, volanta: str, titular: str, t
     las láminas que explican la nota; las demás fotos del envío van en las láminas y, con una sola
     foto, las láminas son de texto, como a la mañana. `laminas`: las que ya escribió la IA en la
     revisión (sin ellas se le piden de nuevo). Sin lámina no hay carrusel: ValueError."""
-    from carrusel_notas import _carrusel_explicativo, _laminas_de_oraciones, _laminas_de_parrafos
+    from carrusel_notas import (_carrusel_explicativo, _laminas_de_oraciones, _laminas_de_parrafos,
+                                portada_sin_placa)
     from utils import gemini
     cuerpo = [p.strip() for p in (texto or "").split("\n") if p.strip()]
     nota = {"image": str(fotos[0]), "key": f"corresponsal:{clave}"}
@@ -2618,10 +2638,11 @@ def _placas_carrusel_corr(fotos: list, clave: str, volanta: str, titular: str, t
 
     # Si la primera foto YA ES una placa armada (un flyer, una placa de noticia), la portada va con la
     # imagen sola, sin nuestro texto al lado (pedido del usuario 11/11/2026). CORR_PORTADA_PLACA=0 lo apaga.
+    # 16/12/2026: solo si es vertical o cuadrada; un afiche apaisado lleva la placa con el titular.
     sola = ((get("CORR_PORTADA_PLACA") or "1").strip().lower() not in ("0", "no", "false", "off")
-            and gemini.es_placa_armada(fotos[0]))
+            and portada_sin_placa(fotos[0]))
     if sola:
-        logger.info("La primera foto ya es una placa armada: la portada del carrusel va sin texto.")
+        logger.info("La primera foto es un afiche vertical o cuadrado: la portada del carrusel va sin texto.")
     placas = _carrusel_explicativo(nota, volanta, titular, cuerpo, bajada or (cuerpo[0] if cuerpo else ""),
                                    _site(), escribir=escribir, tema=tema,
                                    fotos_extra=[str(f) for f in fotos[1:]], portada_sola=sola)
