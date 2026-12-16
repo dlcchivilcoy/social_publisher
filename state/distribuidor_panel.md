@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 16/12/2026 13:00 (hora AR) · ACTIVO
+Actualizado: 16/12/2026 13:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-16)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 16/12/2026 13:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 14 | 0 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 14 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -17,12 +17,12 @@ Actualizado: 16/12/2026 13:00 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 36 · likes 0
-- X · Reels del bot: 17 con métricas · mediana vistas/impresiones 44 · likes 0
-- X · Reels policiales: 7 con métricas · mediana vistas/impresiones 62 · likes 0
-- X · Notas web: 83 con métricas · mediana vistas/impresiones 26 · likes 0
-- TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 232.5 · likes 1
-- TikTok · Reels del bot: 19 con métricas · mediana vistas/impresiones 427 · likes 4
+- X · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 36 · likes 0
+- X · Reels del bot: 16 con métricas · mediana vistas/impresiones 47.5 · likes 0
+- X · Reels policiales: 8 con métricas · mediana vistas/impresiones 54 · likes 0
+- X · Notas web: 97 con métricas · mediana vistas/impresiones 26 · likes 0
+- TikTok · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 234 · likes 1
+- TikTok · Reels del bot: 20 con métricas · mediana vistas/impresiones 427.5 · likes 4
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
@@ -33,8 +33,6 @@ Actualizado: 16/12/2026 13:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-16T10:00 programado web:7be276f7-5c0d-4867-bc2e-2275f74ae2e0|x 
-- 2026-12-16T10:20 programado web:2fcf6a81-6865-47f3-b525-ff735e56a302|x 
 - 2026-12-16T10:40 enviado web:3c23914c-2538-4084-b425-633a6bbcaf4f|x 
 - 2026-12-16T10:40 enviado web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x 
 - 2026-12-16T10:40 enviado web:c2f2c947-11d3-475a-93dd-80b79110f7a6|x 
@@ -58,3 +56,5 @@ Actualizado: 16/12/2026 13:00 (hora AR) · ACTIVO
 - 2026-12-16T15:20 enviado web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042|x 
 - 2026-12-16T16:00 recibido web:6894e5f8-a7ca-4943-830a-26af430585b8|x 
 - 2026-12-16T16:00 depurado web:6894e5f8-a7ca-4943-830a-26af430585b8|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-16T16:20 recibido web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5|x 
+- 2026-12-16T16:20 depurado web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5|x de la web, a X solo van las notas del diario de la mañana

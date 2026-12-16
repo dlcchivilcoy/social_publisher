@@ -2953,6 +2953,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/handball-independiente-campeon-en-infantiles-varones-en-el-super-4-de",
    "volanta": "Handball"
   },
+  "web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: El Conservatorio Alberto Williams sumará dos carreras y abrió la inscripción CHIVILCOY.– El Conservatorio de Música Alberto Williams incorporará dos nuevas carreras a partir de 2027. Se trata del Profesorado de Música, Orientación Canto – Música Popular y Folklore, y la Tecnicatura en Música, con la misma orientación. Las inscripciones ya se encuentran abiertas. El Conservatorio de Música Alberto Williams de Chivilcoy ampliará su oferta académica con la apertura del Profesorado de...",
+   "generado": "2026-12-16T16:16:21.404Z",
+   "id": "web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_cee22c1696374f7c9b9a9e459d6f5063~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-conservatorio-alberto-williams",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El Conservatorio Alberto Williams sumará dos carreras y abrió la inscripción",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-educacion-chivilcoy-el-conservatorio-alberto-williams",
+   "volanta": "Chivilcoy · Educación"
+  },
   "web:472627b1-530a-419e-a794-631264afc0b8": {
    "categoria": "",
    "descripcion": "Robo en una fábrica de rebozadores: sustrajeron 120 metros de cable de importante valor El hecho ocurrió en un predio ubicado detrás del camping del Club La Pampa. Dos delincuentes aparentemente mayores de edad quedaron registrados por las cámaras de seguridad tras ingresar forzando una ventana. Un golpe delictivo afectó a una planta industrial dedicada a la elaboración de rebozadores —cuyo producto principal es el panko—, ubicada en un predio de cuatro hectáreas detrás del camping de La...",
@@ -5196,11 +5215,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 47,
+  "con_metricas": 68,
   "disponible": true,
-  "enviados": 47,
+  "enviados": 68,
   "motivo": "",
-  "visto": "2026-12-15T16:00:33.000Z"
+  "visto": "2026-12-16T16:20:19.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -5246,43 +5265,6 @@
    "titulo": "Realizaron una bicicleteada solidaria para reactivar actividades acuáticas en Atiadim",
    "urgente": false,
    "vence": "2026-12-08T15:50:01.000Z",
-   "video_bytes": 18609108,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d914ef6bc29685ab.mp4",
-   "viral": false
-  },
-  "bot:video_claudia_mxc02kr6up59_01.mp4|x": {
-   "actualizado": "2026-12-06T16:20:14.000Z",
-   "buffer_id": "6b1586a4584d9bf481d43db1",
-   "clave": "bot:video_claudia_mxc02kr6up59_01.mp4|x",
-   "creado": "2026-12-06T16:00:28.000Z",
-   "dueAt": "2026-12-06T16:02:11.000Z",
-   "enviado": "2026-12-06T16:04:44.016Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-06T15:50:01.000Z",
-   "id": "bot:video_claudia_mxc02kr6up59_01.mp4",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2129607982103122291",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 4.35,
-    "impressions": 23,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-realizaron-una-bicicleteada-solidaria",
-   "noticia": "nota:chivilcoy-solidaridad-chivilcoy-realizaron-una-bicicleteada-solidaria",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Realizaron una bicicleteada solidaria para reactivar actividades acuáticas en Atiadim\n\nEl grupo Kilómetros que Ayudan y la institución organizaron la propuesta. La jornada contó con una importante participación comunitaria que acompañó el recorrido.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-realizaron-una-bicicleteada-solidaria",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Realizaron una bicicleteada solidaria para reactivar actividades acuáticas en Atiadim",
-   "urgente": false,
-   "vence": "2026-12-06T17:50:01.000Z",
    "video_bytes": 18609108,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d914ef6bc29685ab.mp4",
    "viral": false
@@ -6183,14 +6165,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7718897201107324212",
    "metricas": {
-    "averageTimeWatched": 4.51,
+    "averageTimeWatched": 4.45,
     "comments": 0,
-    "engagementRate": 0.65,
-    "reach": 0,
+    "engagementRate": 0.64,
+    "reach": 32,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 10.53,
-    "views": 154
+    "totalTimeWatched": 10.68,
+    "views": 156
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
    "origen": "bot",
@@ -6261,12 +6243,12 @@
    "metricas": {
     "averageTimeWatched": 4.27,
     "comments": 0,
-    "engagementRate": 2.31,
+    "engagementRate": 2.3,
     "reach": 0,
     "reactions": 9,
     "shares": 0,
-    "totalTimeWatched": 30.55,
-    "views": 389
+    "totalTimeWatched": 30.95,
+    "views": 392
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
    "origen": "bot",
@@ -6299,8 +6281,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 1,
-    "engagementRate": 2.08,
-    "impressions": 48,
+    "engagementRate": 1.75,
+    "impressions": 57,
     "reactions": 0,
     "reposts": 0
    },
@@ -6487,14 +6469,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719145752013901077",
    "metricas": {
-    "averageTimeWatched": 3.28,
+    "averageTimeWatched": 3.19,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 0.29,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 16.67,
-    "views": 269
+    "totalTimeWatched": 21.67,
+    "views": 346
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
    "origen": "bot",
@@ -6528,7 +6510,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 55,
+    "impressions": 66,
     "reactions": 0,
     "reposts": 0
    },
@@ -6563,14 +6545,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719268817599237394",
    "metricas": {
-    "averageTimeWatched": 8.29,
+    "averageTimeWatched": 8.39,
     "comments": 0,
-    "engagementRate": 1.19,
+    "engagementRate": 0.89,
     "reach": 0,
     "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 60.27,
-    "views": 335
+    "totalTimeWatched": 92.33,
+    "views": 451
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-robaron-120-metros-de-cable-de-una",
    "origen": "bot",
@@ -6603,8 +6585,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 1,
-    "engagementRate": 2.94,
-    "impressions": 34,
+    "engagementRate": 2.13,
+    "impressions": 47,
     "reactions": 0,
     "reposts": 0
    },
@@ -6638,6 +6620,16 @@
    "id": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719639565039897862",
+   "metricas": {
+    "averageTimeWatched": 9.65,
+    "comments": 0,
+    "engagementRate": 3.01,
+    "reach": 0,
+    "reactions": 4,
+    "shares": 1,
+    "totalTimeWatched": 30.55,
+    "views": 166
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6670,7 +6662,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 28,
     "reactions": 0,
     "reposts": 0
    },
@@ -8658,14 +8650,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719301495992126721",
    "metricas": {
-    "averageTimeWatched": 11.56,
+    "averageTimeWatched": 11.49,
     "comments": 0,
-    "engagementRate": 2.53,
+    "engagementRate": 2.71,
     "reach": 0,
-    "reactions": 10,
+    "reactions": 21,
     "shares": 0,
-    "totalTimeWatched": 97.63,
-    "views": 396
+    "totalTimeWatched": 205.4,
+    "views": 775
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8699,7 +8691,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 27,
+    "impressions": 31,
     "reactions": 0,
     "reposts": 0
    },
@@ -8734,14 +8726,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719288913696804114",
    "metricas": {
-    "averageTimeWatched": 6.77,
+    "averageTimeWatched": 9.26,
     "comments": 0,
-    "engagementRate": 1.61,
+    "engagementRate": 1.09,
     "reach": 0,
-    "reactions": 1,
+    "reactions": 5,
     "shares": 0,
-    "totalTimeWatched": 9.47,
-    "views": 62
+    "totalTimeWatched": 91.93,
+    "views": 458
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8775,7 +8767,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 24,
+    "impressions": 29,
     "reactions": 0,
     "reposts": 0
    },
@@ -8810,14 +8802,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719284693790706965",
    "metricas": {
-    "averageTimeWatched": 6.44,
+    "averageTimeWatched": 5.16,
     "comments": 0,
-    "engagementRate": 1.75,
+    "engagementRate": 0.4,
     "reach": 0,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 7.72,
-    "views": 57
+    "totalTimeWatched": 25.38,
+    "views": 247
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8850,8 +8842,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 1.79,
-    "impressions": 56,
+    "engagementRate": 1.11,
+    "impressions": 90,
     "reactions": 0,
     "reposts": 0
    },
@@ -8886,14 +8878,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719278607125728533",
    "metricas": {
-    "averageTimeWatched": 6.05,
+    "averageTimeWatched": 4.98,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 0.36,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 7.87,
-    "views": 60
+    "totalTimeWatched": 35.18,
+    "views": 277
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8927,7 +8919,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 28,
+    "impressions": 41,
     "reactions": 0,
     "reposts": 0
    },
@@ -8962,14 +8954,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719273487021428020",
    "metricas": {
-    "averageTimeWatched": 2.87,
+    "averageTimeWatched": 2.99,
     "comments": 0,
     "engagementRate": 0,
     "reach": 0,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 3.97,
-    "views": 70
+    "totalTimeWatched": 7.7,
+    "views": 136
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9003,7 +8995,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 21,
+    "impressions": 37,
     "reactions": 0,
     "reposts": 0
    },
@@ -9037,6 +9029,16 @@
    "id": "entrevistas:job00420",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719665260126293249",
+   "metricas": {
+    "averageTimeWatched": 7.69,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 25.62,
+    "views": 179
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9065,6 +9067,14 @@
    "id": "entrevistas:job00420",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2132889206456271320",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 34,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:alvarez-julio-pague-pesos",
    "origen": "entrevistas",
@@ -9095,6 +9105,16 @@
    "id": "entrevistas:job00421",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719660143083785473",
+   "metricas": {
+    "averageTimeWatched": 3.9,
+    "comments": 0,
+    "engagementRate": 2.33,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 3.83,
+    "views": 43
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9123,6 +9143,14 @@
    "id": "entrevistas:job00421",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2132901735802814488",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 18,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:agua-ferrari-hallar-manuel-siente-subterranea",
    "origen": "entrevistas",
@@ -9153,6 +9181,16 @@
    "id": "entrevistas:job00422",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719655104965643526",
+   "metricas": {
+    "averageTimeWatched": 3.25,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 3.25,
+    "views": 51
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9181,6 +9219,14 @@
    "id": "entrevistas:job00422",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2132909147624497618",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 32,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:aprendio-bautista-benzo-pandemia-piano",
    "origen": "entrevistas",
@@ -9211,6 +9257,16 @@
    "id": "entrevistas:job00423",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719649568303992084",
+   "metricas": {
+    "averageTimeWatched": 3.95,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 4.4,
+    "views": 47
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9239,6 +9295,14 @@
    "id": "entrevistas:job00423",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2132919411140882894",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 26,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:chivilcoy-loyola-marcelo-reincidencia",
    "origen": "entrevistas",
@@ -9269,6 +9333,16 @@
    "id": "entrevistas:job00424",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719644377622138118",
+   "metricas": {
+    "averageTimeWatched": 7.95,
+    "comments": 0,
+    "engagementRate": 3.92,
+    "reach": 0,
+    "reactions": 2,
+    "shares": 0,
+    "totalTimeWatched": 9.53,
+    "views": 51
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9297,6 +9371,14 @@
    "id": "entrevistas:job00424",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2132930429053174128",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 22,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:emilio-internacional-marianela-mercado-trigo",
    "origen": "entrevistas",
@@ -9940,8 +10022,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 1,
-    "engagementRate": 1.56,
-    "impressions": 64,
+    "engagementRate": 1.28,
+    "impressions": 78,
     "reactions": 0,
     "reposts": 0
    },
@@ -10001,6 +10083,14 @@
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/menor-accidentada-en-un-barrio.html",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133025141491720703",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-nena-de-2-anos-y-su-madre-hospitalizadas-tras-8f9844",
    "noticia": "nota:chacabuco-una-nena-de-2-anos-y-su-madre-hospitalizadas-tras-8f9844",
    "origen": "policiales",
@@ -10849,6 +10939,14 @@
    "ig_hora": "2026-12-16T12:09:54.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133172666748072282",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-infantil-gran-cierre-de-ano-para-villarino-experiencia-y",
    "noticia": "nota:futbol-infantil-gran-cierre-de-ano-para-villarino-experiencia-y",
    "origen": "web",
@@ -11049,7 +11147,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 38,
     "reactions": 0,
     "reposts": 0
    },
@@ -11187,6 +11285,14 @@
    "ig_hora": "2026-12-16T12:24:54.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133176504389386308",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/mas-de-cien-atletas-resultados-2026-laudelino-suarez-y-sara-diamante",
    "noticia": "nota:mas-de-cien-atletas-resultados-2026-laudelino-suarez-y-sara-diamante",
    "origen": "web",
@@ -11259,7 +11365,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 27,
     "reactions": 0,
     "reposts": 0
    },
@@ -11358,6 +11464,14 @@
    "ig_hora": "2026-12-16T11:39:54.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133165054195335400",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/maxi-basquet-chivilcoy-torneo-clausura-2026-gimnasia-grito-campeon-en",
    "noticia": "nota:maxi-basquet-chivilcoy-torneo-clausura-2026-gimnasia-grito-campeon-en",
    "origen": "web",
@@ -11568,6 +11682,14 @@
    "ig_hora": "2026-12-16T09:24:54.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133131271031194072",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/criticas-a-las-politicas-nacionales-el-dirigente-sindical-julio",
    "noticia": "nota:criticas-a-las-politicas-nacionales-el-dirigente-sindical-julio",
    "origen": "web",
@@ -11711,6 +11833,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5|x": {
+   "actualizado": "2026-12-16T16:20:20.000Z",
+   "buffer_id": "",
+   "clave": "web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5|x",
+   "creado": "2026-12-16T16:20:15.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-16T16:16:21.404Z",
+   "id": "web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-conservatorio-alberto-williams",
+   "noticia": "nota:chivilcoy-educacion-chivilcoy-el-conservatorio-alberto-williams",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: El Conservatorio Alberto Williams sumará dos carreras y abrió la inscripción\n\nEl Conservatorio de Música sumará dos carreras en 2027: el Profesorado y la Tecnicatura con orientación Canto. La inscripción ya está abierta.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-conservatorio-alberto-williams",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El Conservatorio Alberto Williams sumará dos carreras y abrió la inscripción",
+   "urgente": false,
+   "vence": "2026-12-16T20:16:21.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:472627b1-530a-419e-a794-631264afc0b8|x": {
    "actualizado": "2026-12-15T10:20:14.000Z",
    "buffer_id": "6b210307e8a49a7f8b85b95b",
@@ -11730,7 +11879,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 39,
     "reactions": 0,
     "reposts": 0
    },
@@ -11767,8 +11916,8 @@
    "metricas": {
     "clicks": 2,
     "comments": 1,
-    "engagementRate": 4.69,
-    "impressions": 64,
+    "engagementRate": 3.57,
+    "impressions": 84,
     "reactions": 0,
     "reposts": 0
    },
@@ -12000,7 +12149,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 24,
     "reactions": 0,
     "reposts": 0
    },
@@ -12072,6 +12221,14 @@
    "ig_hora": "2026-12-16T09:09:54.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133127305249583136",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/medidas-de-seguridad-chivilcoy-marcelo-loyola-continuamos-sumando",
    "noticia": "nota:medidas-de-seguridad-chivilcoy-marcelo-loyola-continuamos-sumando",
    "origen": "web",
@@ -12102,6 +12259,14 @@
    "ig_hora": "2026-12-16T12:39:54.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133180346594177442",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/ciclismo-destacada-cosecha-de-podios-para-los-pedalistas-de-chivilcoy",
    "noticia": "nota:ciclismo-destacada-cosecha-de-podios-para-los-pedalistas-de-chivilcoy",
    "origen": "web",
@@ -12365,6 +12530,14 @@
    "ig_hora": "2026-12-16T10:54:54.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133153929533825247",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/sum-cielos-del-sur-inauguraron-un-mural-colectivo-como-cierre-del",
    "noticia": "nota:sum-cielos-del-sur-inauguraron-un-mural-colectivo-como-cierre-del",
    "origen": "web",
@@ -12683,8 +12856,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 1,
-    "engagementRate": 3.13,
-    "impressions": 32,
+    "engagementRate": 2.86,
+    "impressions": 35,
     "reactions": 0,
     "reposts": 0
    },
@@ -12798,7 +12971,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 23,
+    "impressions": 24,
     "reactions": 0,
     "reposts": 0
    },
@@ -12832,6 +13005,14 @@
    "ig_hora": "2026-12-16T11:24:54.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133161404895048184",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-colon-de-chivilcoy-frente-a-san-martin-de-junin-ambos-clubes",
    "noticia": "nota:basquet-colon-de-chivilcoy-frente-a-san-martin-de-junin-ambos-clubes",
    "origen": "web",
@@ -12890,8 +13071,8 @@
    "metricas": {
     "clicks": 1,
     "comments": 1,
-    "engagementRate": 6.67,
-    "impressions": 45,
+    "engagementRate": 6.25,
+    "impressions": 48,
     "reactions": 0,
     "reposts": 1
    },
@@ -13095,10 +13276,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 11.76,
+    "impressions": 136,
+    "reactions": 7,
+    "reposts": 7
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/acto-de-cierre-chivilcoy-mas-de-300-egresados-recibieron-sus",
    "noticia": "nota:acto-de-cierre-chivilcoy-mas-de-300-egresados-recibieron-sus",
@@ -13265,7 +13446,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 42,
     "reactions": 0,
     "reposts": 0
    },
@@ -13302,8 +13483,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 1,
-    "engagementRate": 3.85,
-    "impressions": 26,
+    "engagementRate": 3.57,
+    "impressions": 28,
     "reactions": 0,
     "reposts": 0
    },
@@ -13444,7 +13625,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 41,
+    "impressions": 42,
     "reactions": 0,
     "reposts": 0
    },
@@ -13610,10 +13791,10 @@
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2132772781402030274",
    "metricas": {
-    "clicks": 0,
+    "clicks": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 3.85,
+    "impressions": 26,
     "reactions": 0,
     "reposts": 0
    },
@@ -13806,10 +13987,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 3.7,
-    "impressions": 27,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 10.2,
+    "impressions": 49,
+    "reactions": 2,
+    "reposts": 2
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/club-recreativo-juventud-unida-chivilcoy-festejaron-el-120",
    "noticia": "nota:club-recreativo-juventud-unida-chivilcoy-festejaron-el-120",
@@ -13866,6 +14047,14 @@
    "ig_hora": "2026-12-16T10:39:54.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133149954164048366",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/reconocimiento-y-certificados-sade-chivilcoy-realizo-el-cierre-de-su",
    "noticia": "nota:reconocimiento-y-certificados-sade-chivilcoy-realizo-el-cierre-de-su",
    "origen": "web",
@@ -14211,6 +14400,14 @@
    "ig_hora": "2026-12-16T11:54:54.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133169029682471393",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-femenino-de-alsina-a-la-gloria-maxima-la-chivilcoyana-brisa",
    "noticia": "nota:futbol-femenino-de-alsina-a-la-gloria-maxima-la-chivilcoyana-brisa",
    "origen": "web",
@@ -14309,10 +14506,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 40,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 3.92,
+    "impressions": 51,
+    "reactions": 1,
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-servicios-chivilcoy-el-municipio-incorporo-una",
    "noticia": "nota:chivilcoy-servicios-chivilcoy-el-municipio-incorporo-una",
@@ -14421,6 +14618,14 @@
    "ig_hora": "2026-12-16T10:09:54.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133142608155124032",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/solidaridad-en-chivilcoy-chivilcoy-todos-somos-uno-prepara-una-nueva",
    "noticia": "nota:solidaridad-en-chivilcoy-chivilcoy-todos-somos-uno-prepara-una-nueva",
    "origen": "web",
@@ -14492,8 +14697,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 4.17,
-    "impressions": 24,
+    "engagementRate": 4,
+    "impressions": 25,
     "reactions": 0,
     "reposts": 0
    },
@@ -14529,8 +14734,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 20,
-    "impressions": 25,
+    "engagementRate": 23.33,
+    "impressions": 30,
     "reactions": 0,
     "reposts": 0
    },
@@ -14567,8 +14772,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 1,
-    "engagementRate": 6.9,
-    "impressions": 29,
+    "engagementRate": 6.06,
+    "impressions": 33,
     "reactions": 0,
     "reposts": 1
    },
@@ -14639,6 +14844,14 @@
    "id": "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133191352489738591",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-la-ucr-pide-explicaciones-por-los",
    "noticia": "nota:chivilcoy-politica-chivilcoy-la-ucr-pide-explicaciones-por-los",
    "origen": "web",
@@ -14790,8 +15003,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 1,
-    "engagementRate": 3.03,
-    "impressions": 33,
+    "engagementRate": 2.5,
+    "impressions": 40,
     "reactions": 0,
     "reposts": 0
    },
@@ -14933,7 +15146,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 28,
     "reactions": 0,
     "reposts": 0
    },
@@ -15057,6 +15270,14 @@
    "ig_hora": "2026-12-16T10:24:54.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133146242762895669",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/nuevas-autoridades-la-bancaria-proclamo-la-lista-de-unidad-en",
    "noticia": "nota:nuevas-autoridades-la-bancaria-proclamo-la-lista-de-unidad-en",
    "origen": "web",
@@ -15323,8 +15544,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 1,
-    "engagementRate": 5.26,
-    "impressions": 38,
+    "engagementRate": 4.44,
+    "impressions": 45,
     "reactions": 0,
     "reposts": 0
    },
@@ -15425,10 +15646,10 @@
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2132810594193474046",
    "metricas": {
-    "clicks": 0,
+    "clicks": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 6.06,
+    "impressions": 33,
     "reactions": 0,
     "reposts": 0
    },
@@ -15489,6 +15710,14 @@
    "id": "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133206526512730304",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-colon-y-san-martin-de-junin-juegan-la-final-de-la",
    "noticia": "nota:chivilcoy-deportes-colon-y-san-martin-de-junin-juegan-la-final-de-la",
    "origen": "web",
@@ -15569,19 +15798,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b193018eaf211e0c94470e2",
-   "clave": "web:a25794ab-a67b-4158-92c9-041e59f45209|x",
-   "cuando": "2026-12-09T10:40:24.000Z",
-   "dueAt": "2026-12-09T12:08:08.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:a25794ab-a67b-4158-92c9-041e59f45209|x",
-   "cuando": "2026-12-09T11:00:26.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
   {
    "buffer_id": "6b1934d00c15b9308664bd16",
    "clave": "web:23622070-b721-4bb0-aa56-f1510c128486|x",
@@ -19715,6 +19931,20 @@
    "cuando": "2026-12-16T16:00:30.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5|x",
+   "cuando": "2026-12-16T16:20:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5|x",
+   "cuando": "2026-12-16T16:20:20.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -20216,6 +20446,7 @@
   "web:45099b95-c331-4cfc-8065-4d8d9dd70046": "2026-11-27T09:04:17.000Z",
   "web:450a8b6a-e575-4358-a6b9-e8276d08b077": "2026-12-03T09:14:26.000Z",
   "web:455e03e1-e3b5-4a62-94b9-89e1d7016505": "2026-11-17T13:40:13.000Z",
+  "web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5": "2026-12-16T16:20:15.000Z",
   "web:46596aaa-b0f8-414c-8516-8d50938e3ec9": "2026-11-21T12:00:17.000Z",
   "web:46f731a8-8ce0-4e5c-ab59-cb2e874f9757": "2026-12-03T12:00:20.000Z",
   "web:472627b1-530a-419e-a794-631264afc0b8": "2026-12-15T09:05:19.000Z",
