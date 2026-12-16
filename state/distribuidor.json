@@ -33,27 +33,6 @@
   }
  },
  "contenidos": {
-  "bot:video_claudia_mxb2twasap2o_01.mp4": {
-   "descripcion": "Iara Heredia se consagró como la ganadora de la prueba de 10K organizada a beneficio del Hospital de Moquehuá.\n\nLa atleta completó la competencia deportiva logrando el primer lugar en la clasificación general de la carrera local.",
-   "duracion_seg": 10.5,
-   "generado": "2026-12-06T00:18:06.000Z",
-   "id": "bot:video_claudia_mxb2twasap2o_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá",
-   "urgente": false,
-   "video_bytes": 1457321,
-   "video_mb": 1.4,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_158c86a78f0cc17b.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/OvX7eMfa9Vo"
-  },
   "bot:video_claudia_mxc02kr6up59_01.mp4": {
    "descripcion": "Se llevó a cabo una bicicleteada solidaria con el objetivo de reactivar las actividades acuáticas en Atiadim.\n\nLa propuesta fue organizada de manera conjunta por el grupo Kilómetros que Ayudan y la propia institución, sumando esfuerzos en beneficio de los concurrentes y sus talleres.\n\nLa jornada contó con una importante participación comunitaria que acompañó el recorrido y respaldó la continuidad de estos proyectos inclusivos.",
    "duracion_seg": 55.4,
@@ -4626,6 +4605,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/ciclismo-chivilcoy-ariel-sivori-conquisto-el-102-criterium-de",
    "volanta": "Ciclismo"
   },
+  "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: La UCR pide explicaciones por los fuertes olores en la ciudad La Unión Cívica Radical de Chivilcoy presentó un pedido de informes ante el Honorable Concejo Deliberante para que el Departamento Ejecutivo Municipal brinde explicaciones sobre los olores desagradables que desde hace tiempo se perciben en distintos sectores de la ciudad y localidades del partido. Advierten sobre las consecuencias para la calidad de vida de los vecinos y el desarrollo de la actividad comercial. La...",
+   "generado": "2026-12-16T13:05:14.562Z",
+   "id": "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_a46b2629a48f4b53b9dab5d6c2769362~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-la-ucr-pide-explicaciones-por-los",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: La UCR pide explicaciones por los fuertes olores en la ciudad",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-politica-chivilcoy-la-ucr-pide-explicaciones-por-los",
+   "volanta": "Chivilcoy · Política"
+  },
   "web:cd227c43-f240-48bf-aed8-125c3917cf1a": {
    "categoria": "",
    "descripcion": "Chivilcoy: Presentaron las distancias para una nueva edición del triatlón Triatlón Chivilcoy: • Natación: 750 metros • Ciclismo: 20 km • Running: 5 km",
@@ -5193,45 +5191,6 @@
   }
  },
  "publicaciones": {
-  "bot:video_claudia_mxb2twasap2o_01.mp4|tiktok": {
-   "actualizado": "2026-12-06T13:20:15.000Z",
-   "buffer_id": "6b155c64b4760ec00e7e2f12",
-   "categoria": "",
-   "clave": "bot:video_claudia_mxb2twasap2o_01.mp4|tiktok",
-   "creado": "2026-12-06T00:20:23.000Z",
-   "dueAt": "2026-12-06T13:03:51.000Z",
-   "enviado": "2026-12-06T13:06:19.032Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-06T00:18:06.000Z",
-   "id": "bot:video_claudia_mxb2twasap2o_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7716176438600191253",
-   "metricas": {
-    "averageTimeWatched": 5.03,
-    "comments": 0,
-    "engagementRate": 0,
-    "reach": 0,
-    "reactions": 0,
-    "shares": 0,
-    "totalTimeWatched": 21.3,
-    "views": 194
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá\n\nIara Heredia se consagró como la ganadora de la prueba de 10K organizada a beneficio del Hospital de Moquehuá. La atleta completó la competencia deportiva logrando el primer lugar en la clasificación general de la carrera local.\n\nhttps://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá",
-   "urgente": false,
-   "vence": "2026-12-08T00:18:06.000Z",
-   "video_bytes": 1457321,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_158c86a78f0cc17b.mp4",
-   "viral": false
-  },
   "bot:video_claudia_mxc02kr6up59_01.mp4|tiktok": {
    "actualizado": "2026-12-06T21:20:14.000Z",
    "buffer_id": "6b15cce4e86a979a5a5d5226",
@@ -14619,6 +14578,34 @@
    "video_url": "",
    "viral": false
   },
+  "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x": {
+   "actualizado": "2026-12-16T13:20:20.000Z",
+   "buffer_id": "6b22901494bffa1db0619310",
+   "clave": "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x",
+   "creado": "2026-12-16T13:20:14.000Z",
+   "dueAt": "2026-12-16T13:23:37.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-16T13:05:14.562Z",
+   "id": "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-la-ucr-pide-explicaciones-por-los",
+   "noticia": "nota:chivilcoy-politica-chivilcoy-la-ucr-pide-explicaciones-por-los",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: La UCR pide explicaciones por los fuertes olores en la ciudad\n\nEl bloque presentó un pedido de informes ante el Concejo Deliberante para que el Ejecutivo explique los olores y advirtió sobre el impacto en la calidad de vida.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-la-ucr-pide-explicaciones-por-los",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: La UCR pide explicaciones por los fuertes olores en la ciudad",
+   "urgente": false,
+   "vence": "2026-12-16T17:05:14.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:cd227c43-f240-48bf-aed8-125c3917cf1a|x": {
    "actualizado": "2026-12-13T12:40:14.000Z",
    "buffer_id": "",
@@ -15530,18 +15517,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:9bd74783-75ab-4e9b-b9aa-6277f1586f55|x",
-   "cuando": "2026-12-09T10:00:20.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
-  {
-   "clave": "web:d46d1181-9d0f-4477-92f2-936c635aea62|x",
-   "cuando": "2026-12-09T10:00:20.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
   {
    "clave": "web:a25794ab-a67b-4158-92c9-041e59f45209|x",
    "cuando": "2026-12-09T10:20:15.000Z",
@@ -19672,6 +19647,21 @@
    "cuando": "2026-12-16T13:00:25.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2133169029682471393"
+  },
+  {
+   "clave": "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x",
+   "cuando": "2026-12-16T13:20:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b22901494bffa1db0619310",
+   "clave": "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x",
+   "cuando": "2026-12-16T13:20:21.000Z",
+   "dueAt": "2026-12-16T13:23:37.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20429,6 +20419,7 @@
   "web:cae8f993-8dcb-468d-8000-3d7a60bcca52": "2026-11-25T09:03:59.000Z",
   "web:cb80b2ce-e29e-48b6-9ec8-be551c23a000": "2026-12-04T21:40:13.000Z",
   "web:cba812cc-7041-41f2-a53e-c09fc784237a": "2026-12-09T09:04:06.000Z",
+  "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b": "2026-12-16T13:20:14.000Z",
   "web:cd227c43-f240-48bf-aed8-125c3917cf1a": "2026-12-13T12:40:14.000Z",
   "web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd": "2026-12-15T09:05:19.000Z",
   "web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297": "2026-12-02T09:19:27.000Z",

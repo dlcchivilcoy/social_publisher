@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 16/12/2026 10:00 (hora AR) · ACTIVO
+Actualizado: 16/12/2026 10:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-16)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 16/12/2026 10:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 1 |
+| Notas web | X | 15 | 12 | 1 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -22,7 +22,7 @@ Actualizado: 16/12/2026 10:00 (hora AR) · ACTIVO
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 62 · likes 0
 - X · Notas web: 83 con métricas · mediana vistas/impresiones 26 · likes 0
 - TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 232.5 · likes 1
-- TikTok · Reels del bot: 20 con métricas · mediana vistas/impresiones 408 · likes 3.5
+- TikTok · Reels del bot: 19 con métricas · mediana vistas/impresiones 427 · likes 4
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
@@ -33,8 +33,6 @@ Actualizado: 16/12/2026 10:00 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-16T09:06 programado web:3c23914c-2538-4084-b425-633a6bbcaf4f|x 
-- 2026-12-16T09:06 programado web:c2f2c947-11d3-475a-93dd-80b79110f7a6|x 
 - 2026-12-16T09:06 programado web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x 
 - 2026-12-16T09:20 enviado web:583f8f2e-0e57-43ac-a35e-42e373842e34|x 
 - 2026-12-16T09:20 programado web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x 
@@ -58,3 +56,5 @@ Actualizado: 16/12/2026 10:00 (hora AR) · ACTIVO
 - 2026-12-16T13:00 enviado web:25cf2892-cad5-40e8-b2e9-bc20a4807f64|x 
 - 2026-12-16T13:00 enviado web:58595169-b095-4870-b2e7-ff4b382261cb|x 
 - 2026-12-16T13:00 enviado web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x 
+- 2026-12-16T13:20 recibido web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x 
+- 2026-12-16T13:20 programado web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x 
