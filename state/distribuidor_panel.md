@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 16/12/2026 13:20 (hora AR) · ACTIVO
+Actualizado: 16/12/2026 13:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-16)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 16/12/2026 13:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 14 | 0 | 0 | 0 | 0 | 3 |
+| Notas web | X | 15 | 14 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -33,8 +33,6 @@ Actualizado: 16/12/2026 13:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-16T10:40 enviado web:3c23914c-2538-4084-b425-633a6bbcaf4f|x 
-- 2026-12-16T10:40 enviado web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x 
 - 2026-12-16T10:40 enviado web:c2f2c947-11d3-475a-93dd-80b79110f7a6|x 
 - 2026-12-16T10:40 enviado web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x 
 - 2026-12-16T10:40 programado web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x 
@@ -58,3 +56,5 @@ Actualizado: 16/12/2026 13:20 (hora AR) · ACTIVO
 - 2026-12-16T16:00 depurado web:6894e5f8-a7ca-4943-830a-26af430585b8|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-16T16:20 recibido web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5|x 
 - 2026-12-16T16:20 depurado web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-16T16:40 recibido web:29fcf1e5-fe71-4235-8810-0c7987612db8|x 
+- 2026-12-16T16:40 depurado web:29fcf1e5-fe71-4235-8810-0c7987612db8|x de la web, a X solo van las notas del diario de la mañana

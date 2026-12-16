@@ -2706,6 +2706,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-torneo-federal-a-cipolletti-y-san-martin-de-formosa-dan-el",
    "volanta": "Fútbol"
   },
+  "web:29fcf1e5-fe71-4235-8810-0c7987612db8": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Unos 140 aspirantes participaron de la evaluación para la Escuela de Policía En las instalaciones del Estadio Centro se desarrolló la segunda instancia evaluativa destinada a los aspirantes a ingresar en 2027 a la Escuela de Policía, sede Chivilcoy, en una jornada encabezada por el secretario de Seguridad, Néstor Dabi, junto a autoridades provinciales. La convocatoria reunió a 140 postulantes provenientes de Chivilcoy y localidades de la zona, quienes afrontaron esta etapa del...",
+   "generado": "2026-12-16T16:28:33.009Z",
+   "id": "web:29fcf1e5-fe71-4235-8810-0c7987612db8",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_c3059f90a7824837b567ebaa62dac182~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-seguridad-chivilcoy-unos-140-aspirantes-participaron-de-la",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Unos 140 aspirantes participaron de la evaluación para la Escuela de Policía",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-seguridad-chivilcoy-unos-140-aspirantes-participaron-de-la",
+   "volanta": "Chivilcoy · Seguridad"
+  },
   "web:2b177431-93d8-4716-8736-830dd873870e": {
    "categoria": "",
    "descripcion": "Chivilcoy: Cosecha repartida en el Área Metropolitana: Racing brilló ante Ferro, pero cayó en un cierre ajustado frente a Platense En una exigente gira de apenas 48 horas por el Área Metropolitana de Buenos Aires, Racing de Chivilcoy cerró su doble compromiso por la Liga Nacional de Básquet con un saldo de una victoria y una derrota. La Academia exhibió todo su potencial ofensivo en Caballito para doblegar con autoridad a Ferro Carril Oeste (108-93), pero no le alcanzó la reacción final en...",
@@ -11384,6 +11403,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:29fcf1e5-fe71-4235-8810-0c7987612db8|x": {
+   "actualizado": "2026-12-16T16:40:17.000Z",
+   "buffer_id": "",
+   "clave": "web:29fcf1e5-fe71-4235-8810-0c7987612db8|x",
+   "creado": "2026-12-16T16:40:15.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-16T16:28:33.009Z",
+   "id": "web:29fcf1e5-fe71-4235-8810-0c7987612db8",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-seguridad-chivilcoy-unos-140-aspirantes-participaron-de-la",
+   "noticia": "nota:chivilcoy-seguridad-chivilcoy-unos-140-aspirantes-participaron-de-la",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Unos 140 aspirantes participaron de la evaluación para la Escuela de Policía\n\nEn el Estadio Centro se realizó la segunda evaluación para ingresar en 2027 a la Escuela de Policía. La jornada fue encabezada por el secretario de Seguridad.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-seguridad-chivilcoy-unos-140-aspirantes-participaron-de-la",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Unos 140 aspirantes participaron de la evaluación para la Escuela de Policía",
+   "urgente": false,
+   "vence": "2026-12-16T20:28:33.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:2b177431-93d8-4716-8736-830dd873870e|x": {
    "actualizado": "2026-12-07T12:40:13.000Z",
    "buffer_id": "6b168d0db3c8e8b86bb6a6d1",
@@ -15799,20 +15845,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b1934d00c15b9308664bd16",
-   "clave": "web:23622070-b721-4bb0-aa56-f1510c128486|x",
-   "cuando": "2026-12-09T11:00:34.000Z",
-   "dueAt": "2026-12-09T12:23:03.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b19396d9ed241940f4fd11c",
-   "clave": "web:cba812cc-7041-41f2-a53e-c09fc784237a|x",
-   "cuando": "2026-12-09T11:20:13.000Z",
-   "dueAt": "2026-12-09T12:38:54.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "web:1d49eafd-6690-44ac-b4a0-e128d4c2f898|x",
    "cuando": "2026-12-09T11:40:16.000Z",
    "evento": "enviado",
@@ -19945,6 +19977,20 @@
    "cuando": "2026-12-16T16:20:20.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:29fcf1e5-fe71-4235-8810-0c7987612db8|x",
+   "cuando": "2026-12-16T16:40:17.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:29fcf1e5-fe71-4235-8810-0c7987612db8|x",
+   "cuando": "2026-12-16T16:40:17.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -20395,6 +20441,7 @@
   "web:28fcf2c2-34c5-4f5d-8ca8-4c4948bcb7ed": "2026-12-04T16:00:22.000Z",
   "web:29486b4a-cb57-4e22-902c-589d7ff385b1": "2026-11-26T16:00:22.000Z",
   "web:296a3fec-a530-409a-bdc1-d1839b804ea1": "2026-12-15T09:05:19.000Z",
+  "web:29fcf1e5-fe71-4235-8810-0c7987612db8": "2026-12-16T16:40:15.000Z",
   "web:2a28c1ac-35c5-477c-ae7f-6d0c714c6d79": "2026-11-20T09:03:47.000Z",
   "web:2af0724f-13b2-43a2-8180-7c20c131e37e": "2026-12-04T09:07:13.000Z",
   "web:2b177431-93d8-4716-8736-830dd873870e": "2026-12-07T09:03:19.000Z",
