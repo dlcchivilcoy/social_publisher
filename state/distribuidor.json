@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-16T09:20:15.000Z"
+   "visto": "2026-12-16T10:40:14.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 1,
+    "scheduled": 3,
     "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-16T09:20:15.000Z"
+   "visto": "2026-12-16T10:40:14.000Z"
   }
  },
  "contenidos": {
@@ -10856,14 +10856,14 @@
    "viral": false
   },
   "web:1711cba7-88d4-47f8-9b81-d241de7f3871|x": {
-   "actualizado": "2026-12-16T09:05:08.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-16T10:40:15.000Z",
+   "buffer_id": "6b226a900a8d40d498d0ba5c",
    "clave": "web:1711cba7-88d4-47f8-9b81-d241de7f3871|x",
    "creado": "2026-12-16T09:05:08.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-16T12:09:22.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-16T09:02:38.411Z",
    "id": "web:1711cba7-88d4-47f8-9b81-d241de7f3871",
    "ig_hora": "2026-12-16T12:09:54.000Z",
@@ -11572,19 +11572,20 @@
    "viral": false
   },
   "web:3c23914c-2538-4084-b425-633a6bbcaf4f|x": {
-   "actualizado": "2026-12-16T09:06:13.000Z",
+   "actualizado": "2026-12-16T10:40:14.000Z",
    "buffer_id": "6b225486434bb1a60017c394",
    "clave": "web:3c23914c-2538-4084-b425-633a6bbcaf4f|x",
    "creado": "2026-12-16T09:05:08.000Z",
    "dueAt": "2026-12-16T09:24:56.000Z",
+   "enviado": "2026-12-16T09:25:01.612Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-16T09:01:49.539Z",
    "id": "web:3c23914c-2538-4084-b425-633a6bbcaf4f",
    "ig_hora": "2026-12-16T09:24:54.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133131271031194072",
    "nota_url": "https://www.diariolacampaña.com.ar/n/criticas-a-las-politicas-nacionales-el-dirigente-sindical-julio",
    "noticia": "nota:criticas-a-las-politicas-nacionales-el-dirigente-sindical-julio",
    "origen": "web",
@@ -13839,19 +13840,20 @@
    "viral": false
   },
   "web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x": {
-   "actualizado": "2026-12-16T09:20:15.000Z",
+   "actualizado": "2026-12-16T10:40:14.000Z",
    "buffer_id": "6b2257cf383611fc69f3e394",
    "clave": "web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x",
    "creado": "2026-12-16T09:05:08.000Z",
    "dueAt": "2026-12-16T10:39:13.000Z",
+   "enviado": "2026-12-16T10:39:16.010Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-16T09:02:14.237Z",
    "id": "web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0",
    "ig_hora": "2026-12-16T10:39:54.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133149954164048366",
    "nota_url": "https://www.diariolacampaña.com.ar/n/reconocimiento-y-certificados-sade-chivilcoy-realizo-el-cierre-de-su",
    "noticia": "nota:reconocimiento-y-certificados-sade-chivilcoy-realizo-el-cierre-de-su",
    "origen": "web",
@@ -14183,14 +14185,14 @@
    "viral": false
   },
   "web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x": {
-   "actualizado": "2026-12-16T09:05:08.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-16T10:40:15.000Z",
+   "buffer_id": "6b226a8f2991220855a324b3",
    "clave": "web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x",
    "creado": "2026-12-16T09:05:08.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-16T11:54:53.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-16T09:02:33.948Z",
    "id": "web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f",
    "ig_hora": "2026-12-16T11:54:54.000Z",
@@ -14392,19 +14394,20 @@
    "viral": false
   },
   "web:c2f2c947-11d3-475a-93dd-80b79110f7a6|x": {
-   "actualizado": "2026-12-16T09:06:13.000Z",
+   "actualizado": "2026-12-16T10:40:14.000Z",
    "buffer_id": "6b225487434bb1a60017c3a3",
    "clave": "web:c2f2c947-11d3-475a-93dd-80b79110f7a6|x",
    "creado": "2026-12-16T09:05:08.000Z",
    "dueAt": "2026-12-16T10:09:46.000Z",
+   "enviado": "2026-12-16T10:10:04.675Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-16T09:02:04.330Z",
    "id": "web:c2f2c947-11d3-475a-93dd-80b79110f7a6",
    "ig_hora": "2026-12-16T10:09:54.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133142608155124032",
    "nota_url": "https://www.diariolacampaña.com.ar/n/solidaridad-en-chivilcoy-chivilcoy-todos-somos-uno-prepara-una-nueva",
    "noticia": "nota:solidaridad-en-chivilcoy-chivilcoy-todos-somos-uno-prepara-una-nueva",
    "origen": "web",
@@ -15023,19 +15026,20 @@
    "viral": false
   },
   "web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x": {
-   "actualizado": "2026-12-16T09:06:13.000Z",
+   "actualizado": "2026-12-16T10:40:14.000Z",
    "buffer_id": "6b225487745a6a9f9f696890",
    "clave": "web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x",
    "creado": "2026-12-16T09:05:08.000Z",
    "dueAt": "2026-12-16T10:24:29.000Z",
+   "enviado": "2026-12-16T10:24:31.225Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-16T09:02:10.446Z",
    "id": "web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8",
    "ig_hora": "2026-12-16T10:24:54.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133146242762895669",
    "nota_url": "https://www.diariolacampaña.com.ar/n/nuevas-autoridades-la-bancaria-proclamo-la-lista-de-unidad-en",
    "noticia": "nota:nuevas-autoridades-la-bancaria-proclamo-la-lista-de-unidad-en",
    "origen": "web",
@@ -15519,54 +15523,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:9fdeaafc-25af-4a45-9acb-9ac2147ac796|x",
-   "cuando": "2026-12-09T09:04:41.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:1d49eafd-6690-44ac-b4a0-e128d4c2f898|x",
-   "cuando": "2026-12-09T09:04:42.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:3d70f17c-b05e-4872-8c59-16896900e2d9|x",
-   "cuando": "2026-12-09T09:04:49.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:7f2feee8-bf6a-4cf3-8a68-ccefb826d554|x",
-   "cuando": "2026-12-09T09:04:52.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:9bd74783-75ab-4e9b-b9aa-6277f1586f55|x",
-   "cuando": "2026-12-09T09:05:01.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:30b82f39-37ea-4d69-9d56-cc18bc8d476a|x",
-   "cuando": "2026-12-09T09:05:09.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:e637af0c-af94-4ac1-a847-ba7c70244d69|x",
    "cuando": "2026-12-09T09:05:11.000Z",
@@ -19678,6 +19634,44 @@
    "cuando": "2026-12-16T10:20:15.000Z",
    "dueAt": "2026-12-16T11:39:07.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:3c23914c-2538-4084-b425-633a6bbcaf4f|x",
+   "cuando": "2026-12-16T10:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133131271031194072"
+  },
+  {
+   "clave": "web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x",
+   "cuando": "2026-12-16T10:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133149954164048366"
+  },
+  {
+   "clave": "web:c2f2c947-11d3-475a-93dd-80b79110f7a6|x",
+   "cuando": "2026-12-16T10:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133142608155124032"
+  },
+  {
+   "clave": "web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x",
+   "cuando": "2026-12-16T10:40:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133146242762895669"
+  },
+  {
+   "buffer_id": "6b226a8f2991220855a324b3",
+   "clave": "web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x",
+   "cuando": "2026-12-16T10:40:16.000Z",
+   "dueAt": "2026-12-16T11:54:53.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b226a900a8d40d498d0ba5c",
+   "clave": "web:1711cba7-88d4-47f8-9b81-d241de7f3871|x",
+   "cuando": "2026-12-16T10:40:16.000Z",
+   "dueAt": "2026-12-16T12:09:22.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19715,7 +19709,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-16",
- "ultima_sync": "2026-12-16T09:20:15.000Z",
+ "ultima_sync": "2026-12-16T10:40:14.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
