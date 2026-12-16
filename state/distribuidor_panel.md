@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 16/12/2026 15:20 (hora AR) · ACTIVO
+Actualizado: 16/12/2026 15:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-16)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 16/12/2026 15:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
+- TikTok · Recortes de entrevistas · Manuel Zunino: El error al equipar un gimnasio — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Fernando Maidana: El gran nivel del básquet de Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Rosario Galland y su proyecto de control de viviendas en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -35,11 +36,6 @@ Actualizado: 16/12/2026 15:20 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-16T13:00 enviado web:1711cba7-88d4-47f8-9b81-d241de7f3871|x 
-- 2026-12-16T13:00 enviado web:25cf2892-cad5-40e8-b2e9-bc20a4807f64|x 
-- 2026-12-16T13:00 enviado web:58595169-b095-4870-b2e7-ff4b382261cb|x 
-- 2026-12-16T13:00 enviado web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x 
-- 2026-12-16T13:20 recibido web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x 
 - 2026-12-16T13:20 programado web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x 
 - 2026-12-16T14:00 recibido web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042|x 
 - 2026-12-16T14:20 enviado web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x 
@@ -60,3 +56,8 @@ Actualizado: 16/12/2026 15:20 (hora AR) · ACTIVO
 - 2026-12-16T17:40 recibido entrevistas:job00426|tiktok 
 - 2026-12-16T17:40 enviado entrevistas:job00425|x 
 - 2026-12-16T17:40 programado entrevistas:job00426|x 
+- 2026-12-16T18:40 entrevista_aprobada entrevistas:job00427 
+- 2026-12-16T18:40 recibido entrevistas:job00427|x 
+- 2026-12-16T18:40 recibido entrevistas:job00427|tiktok 
+- 2026-12-16T18:40 enviado entrevistas:job00426|x 
+- 2026-12-16T18:40 programado entrevistas:job00427|x 
