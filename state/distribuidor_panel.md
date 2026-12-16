@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 16/12/2026 20:00 (hora AR) · ACTIVO
+Actualizado: 16/12/2026 20:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-16)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 3 | 1 | 0 | 1 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 4 | 0 | 0 | 1 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -14,7 +14,7 @@ Actualizado: 16/12/2026 20:00 (hora AR) · ACTIVO
 
 ## Canales
 - X: conectado · Buffer: 20 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 3 enviadas + 1 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 4 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 36 · likes 0
@@ -34,7 +34,6 @@ Actualizado: 16/12/2026 20:00 (hora AR) · ACTIVO
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-16T18:40 entrevista_aprobada entrevistas:job00427 
 - 2026-12-16T18:40 recibido entrevistas:job00427|x 
 - 2026-12-16T18:40 recibido entrevistas:job00427|tiktok 
 - 2026-12-16T18:40 enviado entrevistas:job00426|x 
@@ -59,3 +58,4 @@ Actualizado: 16/12/2026 20:00 (hora AR) · ACTIVO
 - 2026-12-16T22:20 error_publicacion entrevistas:job00427|tiktok There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - 2026-12-16T22:20 enviado entrevistas:job00428|tiktok 
 - 2026-12-16T22:20 enviado entrevistas:job00429|tiktok 
+- 2026-12-16T23:20 enviado entrevistas:job00425|tiktok 
