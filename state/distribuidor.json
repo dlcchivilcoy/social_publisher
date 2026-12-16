@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-16T15:20:14.000Z"
+   "visto": "2026-12-16T17:40:24.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-16T15:20:14.000Z"
+   "visto": "2026-12-16T17:40:24.000Z"
   }
  },
  "contenidos": {
@@ -1230,6 +1230,27 @@
    "video_mb": 27.9,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00425.mp4",
    "youtube_url": "https://youtu.be/4JynFMX4uMg"
+  },
+  "entrevistas:job00426": {
+   "descripcion": "Fernando Maidana, presidente de la Asociación Basquetbol Chivilcoy, destacó la semifinal provincial juvenil donde le jugaron de igual a igual a Bahía Blanca. Afirmó que el nivel formativo local demostró estar a la altura de las máximas potencias.",
+   "duracion_seg": null,
+   "entrevistado": "Fernando Maidana",
+   "generado": "2026-12-16T17:40:22.000Z",
+   "id": "entrevistas:job00426",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Fernando Maidana: El gran nivel del básquet de Chivilcoy",
+   "urgente": false,
+   "video_bytes": 17024416,
+   "video_mb": 16.2,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00426.mp4",
+   "youtube_url": "https://youtu.be/G4zaTKShF_c"
   },
   "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7": {
    "categoria": "accidente_vial",
@@ -9463,18 +9484,19 @@
    "viral": false
   },
   "entrevistas:job00425|x": {
-   "actualizado": "2026-12-16T17:20:25.000Z",
+   "actualizado": "2026-12-16T17:40:24.000Z",
    "buffer_id": "6b22c85a830846c5019842b5",
    "clave": "entrevistas:job00425|x",
    "creado": "2026-12-16T17:20:15.000Z",
    "dueAt": "2026-12-16T17:22:37.000Z",
+   "enviado": "2026-12-16T17:22:54.455Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-16T17:20:15.000Z",
    "id": "entrevistas:job00425",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133251533915505002",
    "nota_url": "",
    "noticia": "titulo:chivilcoy-control-galland-proyecto-rosario-viviendas",
    "origen": "entrevistas",
@@ -9488,6 +9510,62 @@
    "vence": "2026-12-16T19:20:15.000Z",
    "video_bytes": 29225750,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00425.mp4",
+   "viral": false
+  },
+  "entrevistas:job00426|tiktok": {
+   "actualizado": "2026-12-16T17:40:22.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00426|tiktok",
+   "creado": "2026-12-16T17:40:22.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-16T17:40:22.000Z",
+   "id": "entrevistas:job00426",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Fernando Maidana: El gran nivel del básquet de Chivilcoy\n\nFernando Maidana, presidente de la Asociación Basquetbol Chivilcoy, destacó la semifinal provincial juvenil donde le jugaron de igual a igual a Bahía Blanca. Afirmó que el nivel formativo local demostró estar a la altura de las máximas potencias.\n\nhttps://youtu.be/G4zaTKShF_c\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Fernando Maidana: El gran nivel del básquet de Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-18T17:40:22.000Z",
+   "video_bytes": 17024416,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00426.mp4",
+   "viral": false
+  },
+  "entrevistas:job00426|x": {
+   "actualizado": "2026-12-16T17:40:24.000Z",
+   "buffer_id": "6b22cd0921b8bd297ee7eb95",
+   "clave": "entrevistas:job00426|x",
+   "creado": "2026-12-16T17:40:22.000Z",
+   "dueAt": "2026-12-16T17:42:07.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-16T17:40:22.000Z",
+   "id": "entrevistas:job00426",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:basquet-chivilcoy-fernando-gran-maidana-nivel",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Fernando Maidana: El gran nivel del básquet de Chivilcoy\n\nFernando Maidana afirmó que el nivel formativo local demostró estar a la altura de las máximas potencias. Destacó que le jugaron de igual a igual a Bahía Blanca en la semifinal provincial juvenil.\n\nhttps://youtu.be/G4zaTKShF_c",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Fernando Maidana: El gran nivel del básquet de Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-16T19:40:22.000Z",
+   "video_bytes": 17024416,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00426.mp4",
    "viral": false
   },
   "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7|x": {
@@ -15922,37 +16000,6 @@
  },
  "registro": [
   {
-   "clave": "web:ebf5b9f8-f9b6-4fdb-9590-b83843460bc0|x",
-   "cuando": "2026-12-09T11:40:16.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130616825947820539"
-  },
-  {
-   "buffer_id": "6b193e216d02bc7ff1314e65",
-   "clave": "web:a3de0060-ca99-49da-81b3-d1332d640333|x",
-   "cuando": "2026-12-09T11:40:17.000Z",
-   "dueAt": "2026-12-09T12:53:03.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:23622070-b721-4bb0-aa56-f1510c128486|x",
-   "cuando": "2026-12-09T12:40:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130639411406581984"
-  },
-  {
-   "clave": "web:6aa3fc75-ed7f-4100-b099-6b11426478f3|x",
-   "cuando": "2026-12-09T12:40:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130631925454803147"
-  },
-  {
-   "clave": "web:cba812cc-7041-41f2-a53e-c09fc784237a|x",
-   "cuando": "2026-12-09T12:40:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130643383769092254"
-  },
-  {
    "buffer_id": "6b1950fe458ff35f2f6ae724",
    "clave": "bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok",
    "cuando": "2026-12-09T13:00:55.000Z",
@@ -20072,6 +20119,40 @@
    "cuando": "2026-12-16T17:20:26.000Z",
    "dueAt": "2026-12-16T17:22:37.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00426",
+   "cuando": "2026-12-16T17:40:22.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00426|x",
+   "cuando": "2026-12-16T17:40:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00426|tiktok",
+   "cuando": "2026-12-16T17:40:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00425|x",
+   "cuando": "2026-12-16T17:40:24.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133251533915505002"
+  },
+  {
+   "buffer_id": "6b22cd0921b8bd297ee7eb95",
+   "clave": "entrevistas:job00426|x",
+   "cuando": "2026-12-16T17:40:25.000Z",
+   "dueAt": "2026-12-16T17:42:07.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20109,7 +20190,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-16",
- "ultima_sync": "2026-12-16T15:20:14.000Z",
+ "ultima_sync": "2026-12-16T17:40:24.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20291,6 +20372,7 @@
   "entrevistas:job00423": "2026-12-15T19:20:14.000Z",
   "entrevistas:job00424": "2026-12-15T20:00:18.000Z",
   "entrevistas:job00425": "2026-12-16T17:20:15.000Z",
+  "entrevistas:job00426": "2026-12-16T17:40:22.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
