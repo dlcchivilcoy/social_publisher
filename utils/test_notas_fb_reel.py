@@ -81,14 +81,44 @@ def reel_falso(caption, mp4):
 
 
 CN._publicar_reel_fb = reel_falso
+temas, falla_placa = {}, {"n3"}
+
+
+def placa_falsa(foto, volanta, titular, bajada="", site_url="", tema="claro", idx=None, total=None):
+    if foto in falla_placa:
+        raise RuntimeError("foto rota")
+    temas[foto] = (tema, idx)
+    return Path(f"placa_{foto}.jpg")
+
+
+CN.compose_carrusel_slide = placa_falsa
+from utils import gemini, pregunta_final  # noqa: E402
+RESUMEN = "Este es el resumen de la nota que escribe la IA. " * 9 + "Y cierra acá."
+pedidos = []
+gemini.resumen_caption = lambda v, t, c, **kw: pedidos.append(kw) or RESUMEN
+pregunta_final.pregunta = lambda t, x="": "¿Qué te parece?"
 CN.facebook.publish = lambda caption, img: hechos.append(("foto", img, caption))
 notas = [{"key": k, "docx": Path(k), "image": k, "title": k} for k in NOTAS]
 CN._postear_notas_facebook(Path("."), notas, dry_run=False)
 chequear("cultura sale en reel con titular y link arriba",
          hechos[0][:2] == ("reel", "n1") and hechos[0][2].startswith("📰 Teatro — Se presenta")
          and "https://diario/" in hechos[0][2].split("\n")[1])
-chequear("el policial sale en foto", hechos[1][:2] == ("foto", "n2"))
-chequear("si el reel falla, la nota sale en foto igual", hechos[2][:2] == ("foto", "n3"))
+chequear("el policial sale con la placa de Instagram", hechos[1][:2] == ("foto", Path("placa_n2.jpg")))
+chequear("la placa va sin «Deslizá» y con el color que le toca en Instagram", temas["n2"] == ("grafito", None))
+_r = hechos[1][2].split("\n")
+chequear("16/12: titular y link en los dos primeros renglones, después el resumen y la pregunta al final",
+         _r[0].startswith("📰 Detuvieron") and "https://diario/" in _r[1] and _r[2] == "" and _r[3].startswith("Este es el resumen")
+         and _r[-1] == "💬 ¿Qué te parece?")
+chequear("el resumen va entero y en dos párrafos", _r[4] == "" and f"{_r[3]} {_r[5]}" == RESUMEN)
+chequear("el resumen se pide para Facebook y largo", pedidos[0]["red"] == "Facebook" and pedidos[0]["max_chars"] == 650)
+os.environ["NOTAS_FB_TEXTO"] = "0"
+chequear("NOTAS_FB_TEXTO=0: solo titular y link",
+         CN._caption_fb_largo("", "Un titular", "https://diario/x", ["Texto."]).count("\n") == 1)
+os.environ.pop("NOTAS_FB_TEXTO")
+os.environ["NOTAS_FB_PLACA"] = "0"
+chequear("NOTAS_FB_PLACA=0: la foto sola", CN._placa_fb(notas[0], "", "Un titular", ["Texto."], 0) is None)
+os.environ.pop("NOTAS_FB_PLACA")
+chequear("si el reel y la placa fallan, la nota sale con su foto igual", hechos[2][:2] == ("foto", "n3"))
 chequear("las tres quedan anotadas (no se repiten)", ledger == {"n1", "n2", "n3"})
 chequear("entre nota y nota espera su turno", len(dormido) == 2)
 

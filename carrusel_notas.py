@@ -187,6 +187,59 @@ def _caption_fb_nota(volanta: str, titular: str, url: str) -> str:
     return f"{cabeza}\n👉 {link_nota(url)}"
 
 
+# ── La PLACA de Instagram y más texto en Facebook (16/12/2026) ─────────────────────────
+# El editor: «la foto quiero que sea la misma que se genera para Instagram, con la placa y texto; y que haya más
+# texto en la descripción, no solo titular y link». La imagen es la portada del carrusel de Instagram (misma foto,
+# volanta, titular y color), sin «01 / 05» ni «Deslizá», porque acá va sola. El titular y el link siguen en los
+# dos primeros renglones (se ven sin «Ver más»); abajo, el resumen. Si la placa falla, sale la foto de la nota.
+# NOTAS_FB_PLACA=0 vuelve a la foto sola; NOTAS_FB_TEXTO=0, a solo titular y link.
+FB_TEXTO_DEFECTO = 650
+
+
+def _fb_placa_activa() -> bool:
+    return str(get("NOTAS_FB_PLACA") or "1").strip().lower() in ("1", "true", "si", "sí", "on")
+
+
+def _fb_texto_max() -> int:
+    """Caracteres del resumen en Facebook (NOTAS_FB_TEXTO); 0 = sin resumen."""
+    try:
+        return max(0, int(get("NOTAS_FB_TEXTO") or FB_TEXTO_DEFECTO))
+    except ValueError:
+        return FB_TEXTO_DEFECTO
+
+
+def _placa_fb(note: dict, volanta: str, titular: str, cuerpo: list, k: int):
+    """La portada de Instagram de esta nota, o None (va la foto sola). `k`: el lugar de la nota en la edición,
+    el mismo que usa Instagram para intercalar los colores."""
+    if not _fb_placa_activa():
+        return None
+    try:
+        return compose_carrusel_slide(note["image"], volanta, _titular_placa_comun(volanta, titular, cuerpo),
+                                      cuerpo[0] if cuerpo else "", site_url=_site(), tema=_tema_de(k))
+    except Exception as e:  # noqa: BLE001 — sin placa, la nota sale con su foto
+        logger.warning(f"[facebook] no pude armar la placa de «{titular[:40]}» ({e}): sale con la foto sola")
+        return None
+
+
+def _caption_fb_largo(volanta: str, titular: str, url: str, cuerpo: list) -> str:
+    """Titular y link arriba, como siempre, y debajo el resumen de la nota."""
+    caption, tope = _caption_fb_nota(volanta, titular, url), _fb_texto_max()
+    texto = "\n\n".join(cuerpo or [])
+    if not tope or not texto.strip():
+        return caption
+    from utils import gemini
+
+    def escribir(v, t, c, max_chars):
+        return gemini.resumen_caption(v, t, c, max_chars=max_chars, red="Facebook", oraciones="Cuatro a seis",
+                                      min_chars=round(max_chars * 0.6))
+    resumen = _resumen_nota(volanta, titular, cuerpo, texto, max_chars=tope, escribir=escribir)
+    oraciones = _oraciones(resumen)
+    if len(resumen) > 300 and len(oraciones) >= 3:      # en dos párrafos, que en el celular se lee mejor
+        medio = (len(oraciones) + 1) // 2
+        resumen = " ".join(oraciones[:medio]) + "\n\n" + " ".join(oraciones[medio:])
+    return caption + (f"\n\n{resumen}" if resumen else "")
+
+
 # ── Las notas de Facebook en REEL (25/11/2026) ─────────────────────────────────────────
 # El editor: «tratá de convertir los carruseles en reels». En Facebook el reel trae seguidores (cultura 3,4 por
 # posteo, salud 2,4) y rinde el doble que la foto en casi todas las categorías; menos en POLICIALES y CLIMA, donde la
@@ -378,7 +431,9 @@ def _postear_notas_facebook(posts_folder: Path, notes: list, dry_run: bool) -> N
         return
     pending.sort(key=_orden)
     subir_foto = _fb_foto_activo()
-    modo = "foto + link" if subir_foto else "solo link"
+    modo = ("placa + link" if _fb_placa_activa() else "foto + link") if subir_foto else "solo link"
+    # El lugar de cada nota en la edición completa (no entre las pendientes): el color de Instagram.
+    lugar = {n["key"]: k for k, n in enumerate(sorted(notes, key=_orden))}
     logger.info(f"[facebook] {len(pending)} nota(s) para postear ({modo}, una por una)…")
 
     sin_url, errores = [], []
@@ -416,9 +471,14 @@ def _postear_notas_facebook(posts_folder: Path, notes: list, dry_run: bool) -> N
                 mp4 = _armar_reel_fb(note, volanta, titular, cuerpo, cuerpo[0] if cuerpo else "", i)
             except Exception as e:  # noqa: BLE001 — sin reel, la nota sale en foto
                 logger.warning(f"[facebook] no pude armar el reel de «{titular[:40]}» ({e}): sale en foto")
+        # La placa y el texto también se arman antes de esperar el turno (los dos pueden usar la IA).
+        placa, caption = None, ""
+        if subir_foto:
+            placa = _placa_fb(note, volanta, titular, cuerpo, lugar[note["key"]])
+            caption = _caption_fb_largo(volanta, titular, url, cuerpo)
         if dry_run:
             logger.info(f"[facebook][dry-run] postearía [{'reel' if mp4 else modo}] «{titular[:40]}» → {url}"
-                        + (f" ({mp4})" if mp4 else ""))
+                        + (f" ({mp4})" if mp4 else "") + (f"\n{placa}\n{caption}" if subir_foto else ""))
             continue
 
         # Una cada `intervalo` desde la anterior que salió (la primera, enseguida).
@@ -439,13 +499,13 @@ def _postear_notas_facebook(posts_folder: Path, notes: list, dry_run: bool) -> N
                 logger.error(f"[facebook] el reel de «{titular[:40]}» FALLÓ ({e}): sale en foto")
         try:
             if subir_foto:
-                # Subimos la FOTO PROPIA de la nota → la imagen SIEMPRE es la correcta.
-                img = _prepare_image(note["image"])
+                # Subimos la placa de Instagram (o la FOTO PROPIA) → la imagen SIEMPRE es la correcta.
+                img = placa or _prepare_image(note["image"])
                 try:
-                    facebook.publish(_con_pregunta(_caption_fb_nota(volanta, titular, url), titular, cuerpo), img)
+                    facebook.publish(_con_pregunta(caption, titular, cuerpo), img)
                 finally:
-                    if img != note["image"] and img.exists():
-                        img.unlink()
+                    if img != note["image"] and Path(img).exists():
+                        Path(img).unlink()
             else:
                 facebook.publish_link(url)  # SOLO el link (FB arma la tarjeta él mismo)
             ultimo = time.monotonic()
@@ -549,6 +609,15 @@ def _resumen_caption(texto: str, max_chars: int = 280, tope: int = 700) -> str:
 
 
 TITULAR_PLACA_MAX = 110          # caracteres que entran enteros en la placa (con el cuerpo mínimo de la letra)
+
+
+def _titular_placa_comun(volanta: str, titular: str, cuerpo) -> str:
+    """_titular_placa, pero el mismo en Instagram y en Facebook (utils/titulares_placa.py, 16/12/2026)."""
+    t = " ".join((titular or "").split()).strip()
+    if len(t) <= TITULAR_PLACA_MAX:
+        return t
+    from utils import titulares_placa
+    return titulares_placa.compartido(t, lambda: _titular_placa(volanta, titular, cuerpo))
 
 
 def _titular_placa(volanta: str, titular: str, cuerpo, escribir=None) -> str:
@@ -1072,7 +1141,7 @@ def run_notes_carousel(posts_folder: Path, allowed_pages: set[int], dry_run: boo
         if not titular:
             titular = note.get("titular") or note["title"]
         primer = cuerpo[0] if cuerpo else ""
-        placa = _titular_placa(volanta, titular, cuerpo)    # el de la placa: entero, nunca cortado (23/11)
+        placa = _titular_placa_comun(volanta, titular, cuerpo)    # el de la placa: entero, nunca cortado (23/11)
         datos.append((note, volanta, placa, cuerpo, primer))
         if i <= total_carrusel:
             try:
