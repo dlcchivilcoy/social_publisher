@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 16/12/2026 06:20 (hora AR) · ACTIVO
+Actualizado: 16/12/2026 06:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-16)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 16/12/2026 06:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 1 | 4 | 8 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 6 | 6 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,22 +27,18 @@ Actualizado: 16/12/2026 06:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (8 esperando)
+## Cola propia (6 esperando)
 - X · Notas web · Destacada cosecha de podios para los pedalistas de Chivilcoy en Salto — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Resultados 2026: Laudelino Suárez y Sara Diamante se quedaron con la segunda edi — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Gran cierre de año para Villarino: experiencia y crecimiento tanto en Tandil com — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · De Alsina a la gloria máxima: la chivilcoyana Brisa Campos gritó campeón con Boc — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Torneo Clausura 2026: Gimnasia gritó campeón en la Copa de Oro y en l — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Colón de Chivilcoy frente a San Martín de Junín: ambos clubes definen la Superco — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Inauguraron un mural colectivo como cierre del taller municipal de mosaiquismo — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: “Es una experiencia tan personal que es muy difícil describir con pal — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-16T02:20 depurado web:95638ded-8f63-4586-b101-15df2c345063|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-16T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/menor-acc 
 - 2026-12-16T02:40 recibido policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-u 
 - 2026-12-16T02:40 enviado policiales:https://www.chacabuquero.com.ar/2026/12/menor-acc 
 - 2026-12-16T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/hallazgo- espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -66,3 +62,5 @@ Actualizado: 16/12/2026 06:20 (hora AR) · ACTIVO
 - 2026-12-16T09:06 programado web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x 
 - 2026-12-16T09:20 enviado web:583f8f2e-0e57-43ac-a35e-42e373842e34|x 
 - 2026-12-16T09:20 programado web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x 
+- 2026-12-16T09:40 programado web:678fa5cc-397d-4423-ba89-e56d0184f018|x 
+- 2026-12-16T09:40 programado web:f1e36cd7-4e48-4813-ba90-c5b4af2623c4|x 
