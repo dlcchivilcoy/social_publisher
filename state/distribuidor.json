@@ -14,10 +14,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 6
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-16T02:40:16.000Z"
+   "visto": "2026-12-16T09:20:15.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
+    "scheduled": 1,
     "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-16T02:40:16.000Z"
+   "visto": "2026-12-16T09:20:15.000Z"
   }
  },
  "contenidos": {
@@ -12075,19 +12075,20 @@
    "viral": false
   },
   "web:583f8f2e-0e57-43ac-a35e-42e373842e34|x": {
-   "actualizado": "2026-12-16T09:06:13.000Z",
+   "actualizado": "2026-12-16T09:20:15.000Z",
    "buffer_id": "6b225485745a6a9f9f69688e",
    "clave": "web:583f8f2e-0e57-43ac-a35e-42e373842e34|x",
    "creado": "2026-12-16T09:05:08.000Z",
    "dueAt": "2026-12-16T09:09:03.000Z",
+   "enviado": "2026-12-16T09:09:16.301Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-16T09:01:41.754Z",
    "id": "web:583f8f2e-0e57-43ac-a35e-42e373842e34",
    "ig_hora": "2026-12-16T09:09:54.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133127305249583136",
    "nota_url": "https://www.diariolacampaña.com.ar/n/medidas-de-seguridad-chivilcoy-marcelo-loyola-continuamos-sumando",
    "noticia": "nota:medidas-de-seguridad-chivilcoy-marcelo-loyola-continuamos-sumando",
    "origen": "web",
@@ -13838,14 +13839,14 @@
    "viral": false
   },
   "web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x": {
-   "actualizado": "2026-12-16T09:05:08.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-16T09:20:15.000Z",
+   "buffer_id": "6b2257cf383611fc69f3e394",
    "clave": "web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x",
    "creado": "2026-12-16T09:05:08.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-16T10:39:13.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-16T09:02:14.237Z",
    "id": "web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0",
    "ig_hora": "2026-12-16T10:39:54.000Z",
@@ -15518,22 +15519,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:cba812cc-7041-41f2-a53e-c09fc784237a|x",
-   "cuando": "2026-12-09T09:04:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:23622070-b721-4bb0-aa56-f1510c128486|x",
-   "cuando": "2026-12-09T09:04:17.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:d46d1181-9d0f-4477-92f2-936c635aea62|x",
    "cuando": "2026-12-09T09:04:21.000Z",
@@ -19686,6 +19671,19 @@
    "cuando": "2026-12-16T09:06:15.000Z",
    "dueAt": "2026-12-16T10:24:29.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:583f8f2e-0e57-43ac-a35e-42e373842e34|x",
+   "cuando": "2026-12-16T09:20:15.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133127305249583136"
+  },
+  {
+   "buffer_id": "6b2257cf383611fc69f3e394",
+   "clave": "web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x",
+   "cuando": "2026-12-16T09:20:16.000Z",
+   "dueAt": "2026-12-16T10:39:13.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19723,7 +19721,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-16",
- "ultima_sync": "2026-12-16T02:40:16.000Z",
+ "ultima_sync": "2026-12-16T09:20:15.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
