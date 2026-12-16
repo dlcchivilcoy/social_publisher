@@ -17,7 +17,7 @@
     "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-15T23:20:15.000Z"
+   "visto": "2026-12-16T02:40:16.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,10 +26,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 15
+    "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-15T23:20:15.000Z"
+   "visto": "2026-12-16T02:40:16.000Z"
   }
  },
  "contenidos": {
@@ -2035,6 +2035,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-14_0133_08_chacabuco_robaron-una-moto-mondial-max-1.mp4",
    "volanta": "Robo en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/A24WTSBSaiM"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html": {
+   "categoria": "robo",
+   "descripcion": "Un delincuente con el rostro cubierto sustrajo una motocicleta de una vivienda ubicada sobre la calle Alberdi, en un sector monitoreado por dispositivos de vigilancia.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-16T02:34:44.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/robaron-una-moto-de-un-garaje-en-un-sector-vigilado-por-camaras-7dcf47",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un delincuente encapuchado robó una motocicleta durante la madrugada en un domicilio situado sobre la calle Alberdi, entre Solís y Corrientes.\n\nEl rodado sustraído es una Mondial 110 de color rojo que se encontraba guardada dentro de la propiedad.\n\nLa propietaria descubrió el faltante y dio aviso inmediato a las autoridades policiales para iniciar la búsqueda.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Inseguridad #RoboDeMoto #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Robaron una moto de un garaje en la zona céntrica",
+   "urgente": false,
+   "video_bytes": 91130,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-16_0137_06_chacabuco_robaron-una-moto-de-un-garaje-.mp4",
+   "volanta": "Robo en Chacabuco",
+   "youtube_url": ""
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html": {
    "categoria": "robo",
@@ -9907,18 +9933,19 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/menor-accidentada-en-un-barrio.html|x": {
-   "actualizado": "2026-12-16T02:20:32.000Z",
+   "actualizado": "2026-12-16T02:40:16.000Z",
    "buffer_id": "6b21f57011a78920f85d75e3",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/menor-accidentada-en-un-barrio.html|x",
    "creado": "2026-12-16T02:20:23.000Z",
    "dueAt": "2026-12-16T02:23:10.000Z",
+   "enviado": "2026-12-16T02:23:18.352Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-16T02:04:49.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/menor-accidentada-en-un-barrio.html",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133025141491720703",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-nena-de-2-anos-y-su-madre-hospitalizadas-tras-8f9844",
    "noticia": "nota:chacabuco-una-nena-de-2-anos-y-su-madre-hospitalizadas-tras-8f9844",
    "origen": "policiales",
@@ -10060,6 +10087,34 @@
    "vence": "2026-12-14T04:48:06.000Z",
    "video_bytes": 78926,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-14_0133_08_chacabuco_robaron-una-moto-mondial-max-1.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html|x": {
+   "actualizado": "2026-12-16T02:40:15.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html|x",
+   "creado": "2026-12-16T02:40:15.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-16T02:34:44.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/robaron-una-moto-de-un-garaje-en-un-sector-vigilado-por-camaras-7dcf47",
+   "noticia": "nota:robaron-una-moto-de-un-garaje-en-un-sector-vigilado-por-camaras-7dcf47",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Robaron una moto de un garaje en la zona céntrica\n\nUn delincuente con el rostro cubierto sustrajo una motocicleta de una vivienda ubicada sobre la calle Alberdi, en un sector monitoreado por dispositivos de vigilancia.\n\nhttps://www.diariolacampaña.com.ar/n/robaron-una-moto-de-un-garaje-en-un-sector-vigilado-por-camaras-7dcf47",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Robaron una moto de un garaje en la zona céntrica",
+   "urgente": false,
+   "vence": "2026-12-16T04:34:44.000Z",
+   "video_bytes": 91130,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-16_0137_06_chacabuco_robaron-una-moto-de-un-garaje-.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html|x": {
@@ -15012,20 +15067,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00393|tiktok",
-   "cuando": "2026-12-08T23:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7717062400687607048"
-  },
-  {
-   "clave": "bot:video_claudia_mxfdgzzzvc4n_01.mp4|x",
-   "cuando": "2026-12-09T00:40:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
    "clave": "bot:video_claudia_mxfdgzzzvc4n_01.mp4|tiktok",
    "cuando": "2026-12-09T00:40:23.000Z",
    "estado": "pendiente",
@@ -19172,6 +19213,20 @@
    "cuando": "2026-12-16T02:20:33.000Z",
    "dueAt": "2026-12-16T02:23:10.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html|x",
+   "cuando": "2026-12-16T02:40:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/menor-accidentada-en-un-barrio.html|x",
+   "cuando": "2026-12-16T02:40:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133025141491720703"
   }
  ],
  "tandas": {
@@ -19209,7 +19264,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-16",
- "ultima_sync": "2026-12-15T23:20:15.000Z",
+ "ultima_sync": "2026-12-16T02:40:16.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -19493,6 +19548,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html": "2026-12-12T02:20:12.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-violencia-de-genero.html": "2026-12-07T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-barrio-de-chacabuco.html": "2026-12-14T09:00:18.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html": "2026-12-16T02:40:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": "2026-12-03T02:40:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html": "2026-12-07T02:40:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html": "2026-12-13T09:00:19.000Z",
@@ -19735,7 +19791,6 @@
   "web:62354e60-856e-4e73-bcc1-89f4d67f65a2": "2026-12-10T09:03:36.000Z",
   "web:62b6ac08-1dae-4a6d-b73b-37323b3b83d6": "2026-11-23T09:03:47.000Z",
   "web:62d60b10-08a0-4e4a-b50b-4faca841dd26": "2026-11-16T10:03:28.000Z",
-  "web:62ebb555-db92-4262-86b8-2f76e3982e4b": "2026-11-16T02:40:14.000Z",
   "web:6333bc8a-d6d6-459b-86f0-28db21c7dfcf": "2026-11-21T18:20:14.000Z",
   "web:64604e9f-8703-4ec5-996d-0046ce6f4991": "2026-11-24T09:20:14.000Z",
   "web:65309b1d-d9d0-4b46-b399-b42821150c35": "2026-11-29T22:20:22.000Z",

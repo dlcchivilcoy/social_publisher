@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 15/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 15/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-15)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,12 +8,12 @@ Actualizado: 15/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 1 | 0 |
+| Reels policiales | X | 6 | 1 | 0 | 2 | 0 | 1 | 0 |
 | Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 7 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 6 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,15 +27,14 @@ Actualizado: 15/12/2026 23:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
 - X · Reels policiales · Hallaron sin vida a un vecino de 33 años en una vivienda de Chacabuco — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Reels policiales · Robaron una moto de un garaje en la zona céntrica — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-15T19:40 enviado entrevistas:job00423|x 
-- 2026-12-15T20:00 entrevista_aprobada entrevistas:job00424 
 - 2026-12-15T20:00 recibido entrevistas:job00424|x 
 - 2026-12-15T20:00 recibido entrevistas:job00424|tiktok 
 - 2026-12-15T20:00 programado entrevistas:job00424|x 
@@ -59,3 +58,5 @@ Actualizado: 15/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-16T02:20 recibido web:95638ded-8f63-4586-b101-15df2c345063|x 
 - 2026-12-16T02:20 depurado web:95638ded-8f63-4586-b101-15df2c345063|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-16T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/menor-acc 
+- 2026-12-16T02:40 recibido policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-u 
+- 2026-12-16T02:40 enviado policiales:https://www.chacabuquero.com.ar/2026/12/menor-acc 
