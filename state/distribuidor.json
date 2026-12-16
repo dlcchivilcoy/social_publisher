@@ -3664,6 +3664,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/a-beneficio-emocion-deporte-y-solidaridad-en-la-primera-edicion-de-la",
    "volanta": "A beneficio"
   },
+  "web:7b51dff5-6f59-452a-b674-3a5b79ea8a1d": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Detuvieron a un hombre acusado de robar un auto que apareció incendiado CHIVILCOY.– Personal de la Subestación O.I. Dardo Garelli logró el esclarecimiento de un hecho de robo agravado de un vehículo dejado en la vía pública, en el marco de una investigación que derivó en un allanamiento, el secuestro de elementos de interés para la causa y la detención del presunto autor. El hecho fue denunciado el 14 de noviembre, a raíz de que el 12 del mismo mes un automóvil Peugeot 408 Sport...",
+   "generado": "2026-12-16T23:37:23.881Z",
+   "id": "web:7b51dff5-6f59-452a-b674-3a5b79ea8a1d",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_978fac688d80449ab6925f604607ad6a~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-detuvieron-a-un-hombre-acusado-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Detuvieron a un hombre acusado de robar un auto que apareció incendiado",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-detuvieron-a-un-hombre-acusado-de",
+   "volanta": "Chivilcoy · Policiales"
+  },
   "web:7b7b48d4-5060-4cbd-b445-cf47cd206b7b": {
    "categoria": "",
    "descripcion": "Chivilcoy: Sábado 19 de diciembre: El Rotary prepara su Mercadito Navideño con 29 emprendedores La presidenta del Rotary Club Satélite Puente en Chivilcoy, Vanesa Vitale, anunció la realización de la segunda edición del Mercadito Navideño, que se llevará a cabo el sábado 19 de diciembre de 18:00 a 23:00 frente a la sede institucional ubicada en la calle 9 de Julio, entre Suipacha y Vicente Loveira. La propuesta busca congregar a productores y artesanos locales para ofrecer regalos festivos e...",
@@ -13233,6 +13252,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:7b51dff5-6f59-452a-b674-3a5b79ea8a1d|x": {
+   "actualizado": "2026-12-16T23:40:20.000Z",
+   "buffer_id": "",
+   "clave": "web:7b51dff5-6f59-452a-b674-3a5b79ea8a1d|x",
+   "creado": "2026-12-16T23:40:15.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-16T23:37:23.881Z",
+   "id": "web:7b51dff5-6f59-452a-b674-3a5b79ea8a1d",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-detuvieron-a-un-hombre-acusado-de",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-detuvieron-a-un-hombre-acusado-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Detuvieron a un hombre acusado de robar un auto que apareció incendiado\n\nPersonal de la Subestación Dardo Garelli esclareció el robo de un vehículo tras un allanamiento con secuestros. Se logró la detención del presunto autor.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-detuvieron-a-un-hombre-acusado-de",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Detuvieron a un hombre acusado de robar un auto que apareció incendiado",
+   "urgente": false,
+   "vence": "2026-12-17T03:37:23.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:7b7b48d4-5060-4cbd-b445-cf47cd206b7b|x": {
    "actualizado": "2026-12-14T11:20:15.000Z",
    "buffer_id": "6b1fb13bbee0e9daae33fc51",
@@ -16052,19 +16098,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b19aa025b79a376526503fc",
-   "clave": "entrevistas:job00399|x",
-   "cuando": "2026-12-09T19:20:34.000Z",
-   "dueAt": "2026-12-09T19:28:49.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_claudia_mxghmhab7jkz_01.mp4|x",
-   "cuando": "2026-12-09T20:00:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130745001415938352"
-  },
   {
    "clave": "entrevistas:job00398|x",
    "cuando": "2026-12-09T20:00:21.000Z",
@@ -20199,6 +20232,20 @@
    "cuando": "2026-12-16T23:20:16.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7720030943767006472"
+  },
+  {
+   "clave": "web:7b51dff5-6f59-452a-b674-3a5b79ea8a1d|x",
+   "cuando": "2026-12-16T23:40:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:7b51dff5-6f59-452a-b674-3a5b79ea8a1d|x",
+   "cuando": "2026-12-16T23:40:20.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -20433,7 +20480,6 @@
   "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/": "2026-12-03T02:20:14.000Z",
   "policiales:https://elregionaldigital.com.ar/un-nuevo-hecho-de-abigeato-en-un-campo-de-9-de-julio-mataron-dos-terneros-de-240-kilos/": "2026-11-28T02:20:15.000Z",
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada": "2026-12-06T02:20:20.000Z",
-  "policiales:https://junin24.com/locales/comerciante-sufrio-en-su-local-dos-robos-en-menos-de-una-semana-estamos-podridos": "2026-11-16T23:20:29.000Z",
   "policiales:https://junin24.com/locales/lastimo-con-un-arma-blanca-a-un-taxista-le-robo-dinero-telefono-y-hasta-las-llaves-del-auto": "2026-12-03T02:20:14.000Z",
   "policiales:https://junin24.com/locales/malestar-y-preocupacion-en-el-barrio-foetra-por-los-reiterados-intentos-de-robo-de-motos": "2026-11-25T02:20:14.000Z",
   "policiales:https://junin24.com/locales/tratan-de-recuperar-una-bicicleta-robada": "2026-11-24T09:00:22.000Z",
@@ -20530,7 +20576,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco.html": "2026-12-07T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/348152-un-fuerte-temporal-provoco-inundaciones-cortes-de": "2026-11-17T23:40:12.000Z",
-  "policiales:https://www.diariodemocracia.com/policiales/348086-detuvieron-a-un-hombre-tras-un-allanamiento-por-un": "2026-11-16T23:40:19.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348231-robaron-una-caja-de-seguridad-en-un-estudio-contab": "2026-11-19T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna": "2026-11-24T09:00:22.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348453-apunalaron-a-un-joven-en-calle-belgrano-y-aprehend": "2026-11-24T02:20:22.000Z",
@@ -20802,6 +20847,7 @@
   "web:7a5b8bd1-c5e1-4d25-a13c-a147fe196e9c": "2026-12-07T09:03:19.000Z",
   "web:7a946b68-69fc-44b2-9078-8a533f5cbacf": "2026-11-24T09:03:24.000Z",
   "web:7b4c678e-eea3-4a99-bc8c-725c6dd831f6": "2026-11-23T09:03:47.000Z",
+  "web:7b51dff5-6f59-452a-b674-3a5b79ea8a1d": "2026-12-16T23:40:15.000Z",
   "web:7b7b48d4-5060-4cbd-b445-cf47cd206b7b": "2026-12-14T09:03:59.000Z",
   "web:7be276f7-5c0d-4867-bc2e-2275f74ae2e0": "2026-12-16T09:05:08.000Z",
   "web:7c1c337a-8e66-498e-ba74-eb58c99a2275": "2026-12-01T09:09:13.000Z",
