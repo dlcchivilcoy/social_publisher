@@ -1294,6 +1294,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00428.mp4",
    "youtube_url": "https://youtu.be/jUntuP_1xTA"
   },
+  "entrevistas:job00429": {
+   "descripcion": "Laura Lemme, integrante del elenco Impro y Aparte de Chivilcoy, explica por qué la improvisación teatral exige un timing único que no se logra con guiones tradicionales.",
+   "duracion_seg": null,
+   "entrevistado": "Juan Bayona",
+   "generado": "2026-12-16T20:00:32.000Z",
+   "id": "entrevistas:job00429",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Laura Lemme: El desafío de hacer teatro de improvisación",
+   "urgente": false,
+   "video_bytes": 32250134,
+   "video_mb": 30.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00429.mp4",
+   "youtube_url": "https://youtu.be/clDryXV1c4w"
+  },
   "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7": {
    "categoria": "accidente_vial",
    "descripcion": "Cuatro personas terminaron heridas tras un violento choque entre dos camiones, uno con cereal y otro con pollos, y una camioneta en el cruce de las rutas 7 y 51.",
@@ -9706,6 +9727,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00428.mp4",
    "viral": false
   },
+  "entrevistas:job00429|tiktok": {
+   "actualizado": "2026-12-16T20:00:32.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00429|tiktok",
+   "creado": "2026-12-16T20:00:32.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-16T20:00:32.000Z",
+   "id": "entrevistas:job00429",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Laura Lemme: El desafío de hacer teatro de improvisación\n\nLaura Lemme, integrante del elenco Impro y Aparte de Chivilcoy, explica por qué la improvisación teatral exige un timing único que no se logra con guiones tradicionales.\n\nhttps://youtu.be/clDryXV1c4w\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Laura Lemme: El desafío de hacer teatro de improvisación",
+   "urgente": false,
+   "vence": "2026-12-18T20:00:32.000Z",
+   "video_bytes": 32250134,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00429.mp4",
+   "viral": false
+  },
+  "entrevistas:job00429|x": {
+   "actualizado": "2026-12-16T20:00:32.000Z",
+   "buffer_id": "6b22ede15ee1b74468d5a0be",
+   "clave": "entrevistas:job00429|x",
+   "creado": "2026-12-16T20:00:32.000Z",
+   "dueAt": "2026-12-16T20:02:00.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-16T20:00:32.000Z",
+   "id": "entrevistas:job00429",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:desafio-hacer-improvisacion-laura-lemme-teatro",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Laura Lemme: El desafío de hacer teatro de improvisación\n\nLaura Lemme, integrante del elenco Impro y Aparte de Chivilcoy, explica por qué la improvisación teatral exige un timing único que no se logra con guiones tradicionales.\n\nhttps://youtu.be/clDryXV1c4w",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Laura Lemme: El desafío de hacer teatro de improvisación",
+   "urgente": false,
+   "vence": "2026-12-16T22:00:32.000Z",
+   "video_bytes": 32250134,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00429.mp4",
+   "viral": false
+  },
   "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7|x": {
    "actualizado": "2026-12-09T09:00:22.000Z",
    "buffer_id": "",
@@ -16111,32 +16188,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00397|tiktok",
-   "cuando": "2026-12-09T17:40:17.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00396|x",
-   "cuando": "2026-12-09T17:40:18.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130714681685823977"
-  },
-  {
-   "buffer_id": "6b199283ee6f990f2eb87ed9",
-   "clave": "entrevistas:job00397|x",
-   "cuando": "2026-12-09T17:40:20.000Z",
-   "dueAt": "2026-12-09T17:42:57.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00398",
-   "cuando": "2026-12-09T18:40:16.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00398|x",
    "cuando": "2026-12-09T18:40:18.000Z",
    "estado": "pendiente",
@@ -20265,6 +20316,34 @@
    "cuando": "2026-12-16T19:40:39.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2133278126641688606"
+  },
+  {
+   "clave": "entrevistas:job00429",
+   "cuando": "2026-12-16T20:00:32.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00429|x",
+   "cuando": "2026-12-16T20:00:32.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00429|tiktok",
+   "cuando": "2026-12-16T20:00:32.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b22ede15ee1b74468d5a0be",
+   "clave": "entrevistas:job00429|x",
+   "cuando": "2026-12-16T20:00:34.000Z",
+   "dueAt": "2026-12-16T20:02:00.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20341,7 +20420,6 @@
   "bot:video_claudia_mxlt0dwuwr2o_01.mp4": "2026-12-13T12:40:14.000Z",
   "bot:video_claudia_mxlvm25bcxkc_01.mp4": "2026-12-13T14:00:19.000Z",
   "bot:video_claudia_mxmfve4mewz4_01.mp4": "2026-12-13T23:20:15.000Z",
-  "bot:video_matias-zucchi_mwjo5rifucll_01.mp4": "2026-11-16T20:00:18.000Z",
   "bot:video_matias-zucchi_mwjsvheuls91_01.mp4": "2026-11-16T22:20:13.000Z",
   "bot:video_matias-zucchi_mwk3flrb5tbf_01.mp4": "2026-11-17T09:00:20.000Z",
   "bot:video_matias-zucchi_mwktla6r9sx0_01.mp4": "2026-11-17T15:20:16.000Z",
@@ -20485,6 +20563,7 @@
   "entrevistas:job00426": "2026-12-16T17:40:22.000Z",
   "entrevistas:job00427": "2026-12-16T18:40:25.000Z",
   "entrevistas:job00428": "2026-12-16T19:00:18.000Z",
+  "entrevistas:job00429": "2026-12-16T20:00:32.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
@@ -21091,7 +21170,6 @@
   "web:f0059e1c-a96f-45e8-925b-77465c0d6ebf": "2026-12-04T09:07:13.000Z",
   "web:f07dc3c5-2972-481e-9f8b-2126f7299a34": "2026-12-03T09:14:26.000Z",
   "web:f1795120-00de-4124-b4c2-164e5c49e42e": "2026-12-10T13:20:15.000Z",
-  "web:f1a20b87-1804-430d-9961-2598fe26d092": "2026-11-16T20:00:18.000Z",
   "web:f1e36cd7-4e48-4813-ba90-c5b4af2623c4": "2026-12-16T09:05:08.000Z",
   "web:f1f5b74d-dab6-4cbf-b460-011968d98b30": "2026-11-24T09:20:14.000Z",
   "web:f226a0a5-934a-41e4-b499-b6370eb728a6": "2026-12-01T09:09:13.000Z",
