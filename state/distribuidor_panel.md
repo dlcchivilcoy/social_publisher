@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 16/12/2026 10:40 (hora AR) · ACTIVO
+Actualizado: 16/12/2026 11:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-16)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 16/12/2026 10:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 12 | 1 | 0 | 0 | 0 | 1 |
+| Notas web | X | 15 | 12 | 1 | 1 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,13 +27,13 @@ Actualizado: 16/12/2026 10:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Notas web · COLÓN y SAN MARTIN de JUNÍN juegan la final de la SuperCopa — en turno
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-16T09:06 programado web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x 
 - 2026-12-16T09:20 enviado web:583f8f2e-0e57-43ac-a35e-42e373842e34|x 
 - 2026-12-16T09:20 programado web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x 
 - 2026-12-16T09:40 programado web:678fa5cc-397d-4423-ba89-e56d0184f018|x 
@@ -58,3 +58,4 @@ Actualizado: 16/12/2026 10:40 (hora AR) · ACTIVO
 - 2026-12-16T13:00 enviado web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x 
 - 2026-12-16T13:20 recibido web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x 
 - 2026-12-16T13:20 programado web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x 
+- 2026-12-16T14:00 recibido web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042|x 

@@ -4,6 +4,7 @@
   "x": []
  },
  "avisos": {
+  "api": "2026-12-16T14:00:55.000Z",
   "pausa_tiktok": "2026-10-25T00:20:18.000Z"
  },
  "canales": {
@@ -5117,6 +5118,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/direccion-de-genero-chivilcoy-si-tenemos-la-posibilidad-de-trabajar",
    "volanta": "Dirección de Género"
+  },
+  "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042": {
+   "categoria": "",
+   "descripcion": "COLÓN y SAN MARTIN de JUNÍN juegan la final de la SuperCopa Hoy es la gran superfinal entre COLÓN y SAN MARTIN de JUNÍN. A las 21 horas, en el estadio OSCAR y ALFREDO BARCA, dos equipos que vienen sumando títulos a nivel provincial y local se enfrentan en lo que será la final de la SuperCopa 2026. AMBOS ya están ascendidos al FEDERAL y disputan una nueva final, como la que protagonizaron en el PREFEDERAL de este año.",
+   "generado": "2026-12-16T13:49:37.029Z",
+   "id": "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_e24929af67c64fda9eb3702e31904e04~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-colon-y-san-martin-de-junin-juegan-la-final-de-la",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "COLÓN y SAN MARTIN de JUNÍN juegan la final de la SuperCopa",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-colon-y-san-martin-de-junin-juegan-la-final-de-la",
+   "volanta": "Chivilcoy · Deportes"
   },
   "web:fc4b805b-a926-4c0b-b136-316a613a45ee": {
    "categoria": "",
@@ -15452,6 +15472,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042|x": {
+   "actualizado": "2026-12-16T14:00:22.000Z",
+   "buffer_id": "",
+   "clave": "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042|x",
+   "creado": "2026-12-16T14:00:22.000Z",
+   "dueAt": "",
+   "error": "",
+   "estado": "pendiente",
+   "generado": "2026-12-16T13:49:37.029Z",
+   "id": "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-colon-y-san-martin-de-junin-juegan-la-final-de-la",
+   "noticia": "nota:chivilcoy-deportes-colon-y-san-martin-de-junin-juegan-la-final-de-la",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "COLÓN y SAN MARTIN de JUNÍN juegan la final de la SuperCopa\n\nA las 21 horas, en el estadio OSCAR y ALFREDO BARCA, ambos equipos ya ascendidos al FEDERAL disputan la SuperCopa 2026. Vienen de sumar títulos a nivel provincial y local.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-colon-y-san-martin-de-junin-juegan-la-final-de-la",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "COLÓN y SAN MARTIN de JUNÍN juegan la final de la SuperCopa",
+   "urgente": false,
+   "vence": "2026-12-16T17:49:37.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:fc4b805b-a926-4c0b-b136-316a613a45ee|x": {
    "actualizado": "2026-12-10T12:40:14.000Z",
    "buffer_id": "6b1a78371c984e8abe1a4fe4",
@@ -15517,14 +15564,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:a25794ab-a67b-4158-92c9-041e59f45209|x",
-   "cuando": "2026-12-09T10:20:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:30b82f39-37ea-4d69-9d56-cc18bc8d476a|x",
    "cuando": "2026-12-09T10:20:15.000Z",
@@ -19662,6 +19701,14 @@
    "cuando": "2026-12-16T13:20:21.000Z",
    "dueAt": "2026-12-16T13:23:37.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042|x",
+   "cuando": "2026-12-16T14:00:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
   }
  ],
  "tandas": {
@@ -20514,6 +20561,7 @@
   "web:f9d89116-1d9c-4c4a-85f0-c8b4fa1baeb2": "2026-11-26T12:20:13.000Z",
   "web:fa35a155-46da-4d7d-addc-e13920928906": "2026-12-04T09:07:13.000Z",
   "web:fad92e16-ef85-4bcc-b7ff-84f088f97a85": "2026-11-18T10:02:51.000Z",
+  "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042": "2026-12-16T14:00:22.000Z",
   "web:fbf18cb2-fdbc-428f-aba5-f02fe7e0ddb8": "2026-11-19T22:00:18.000Z",
   "web:fc4b805b-a926-4c0b-b136-316a613a45ee": "2026-12-10T09:03:36.000Z",
   "web:fd5e3906-9aff-490a-890a-bfeb9d0339fe": "2026-11-26T09:06:23.000Z",
