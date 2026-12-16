@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 16/12/2026 14:00 (hora AR) · ACTIVO
+Actualizado: 16/12/2026 14:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-16)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,16 +27,13 @@ Actualizado: 16/12/2026 14:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Recortes de entrevistas · Rosario Galland y su proyecto de control de viviendas en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-16T10:40 enviado web:c2f2c947-11d3-475a-93dd-80b79110f7a6|x 
-- 2026-12-16T10:40 enviado web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x 
-- 2026-12-16T10:40 programado web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x 
-- 2026-12-16T10:40 programado web:1711cba7-88d4-47f8-9b81-d241de7f3871|x 
 - 2026-12-16T11:00 programado web:25cf2892-cad5-40e8-b2e9-bc20a4807f64|x 
 - 2026-12-16T11:20 programado web:58595169-b095-4870-b2e7-ff4b382261cb|x 
 - 2026-12-16T11:40 enviado web:2fcf6a81-6865-47f3-b525-ff735e56a302|x 
@@ -58,3 +55,7 @@ Actualizado: 16/12/2026 14:00 (hora AR) · ACTIVO
 - 2026-12-16T16:20 depurado web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-16T16:40 recibido web:29fcf1e5-fe71-4235-8810-0c7987612db8|x 
 - 2026-12-16T16:40 depurado web:29fcf1e5-fe71-4235-8810-0c7987612db8|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-16T17:20 entrevista_aprobada entrevistas:job00425 
+- 2026-12-16T17:20 recibido entrevistas:job00425|x 
+- 2026-12-16T17:20 recibido entrevistas:job00425|tiktok 
+- 2026-12-16T17:20 programado entrevistas:job00425|x 
