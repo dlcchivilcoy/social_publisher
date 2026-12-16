@@ -2550,25 +2550,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-podrian-embargar-a-la-liga-chivilcoyana-de-futbol",
    "volanta": "Chivilcoy · Deportes"
   },
-  "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá CHIVILCOY.– Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá.",
-   "generado": "2026-12-06T00:16:24.344Z",
-   "id": "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_a0ee388990ce44489bd377e5ae2a120a~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
-   "volanta": "Moquehuá · Deportes"
-  },
   "web:0fcd7fc9-6854-4958-a99f-3e5c5f79535c": {
    "categoria": "",
    "descripcion": "Chivilcoy puso en marcha una segunda Junta Evaluadora de Discapacidad para agilizar la gestión del CUD CHIVILCOY.– Con el objetivo de reducir las listas de espera y evitar que las demoras burocráticas afecten el cobro de pensiones o las coberturas de salud, el Municipio habilitó un nuevo equipo interdisciplinario que trabaja de forma articulada con la junta tradicional en el Hospital. Ante el crecimiento demográfico de la ciudad y el incremento sostenido en la demanda de trámites, el...",
@@ -11050,31 +11031,6 @@
    "titulo": "Podrían embargar a la Liga Chivilcoyana de Fútbol por una millonaria deuda",
    "urgente": false,
    "vence": "2026-12-11T23:54:11.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550|x": {
-   "actualizado": "2026-12-06T00:20:23.000Z",
-   "buffer_id": "",
-   "clave": "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550|x",
-   "creado": "2026-12-06T00:20:23.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-06T00:16:24.344Z",
-   "id": "web:0fa4b6d2-9406-4734-8ef4-9179c4d6d550",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
-   "noticia": "nota:moquehua-deportes-chivilcoy-iara-heredia-fue-la-ganadora-de-los-10k",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Iara Heredia fue la ganadora de los 10K del Hospital de Moquehuá",
-   "urgente": false,
-   "vence": "2026-12-06T04:16:24.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -19664,7 +19620,6 @@
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
-  "baja:chivilcoy-murio-un-joven-de-22-anos-tras-chocar-con-su-moto-2efdaf": "2026-11-16T00:20:15.000Z",
   "baja:chivilcoy-policiales-chivilcoy-denuncian-un-intento-de-asalto-a-un": "2026-11-29T21:00:19.000Z",
   "baja:chivilcoy-salud-chivilcoy-guillermo-britos-advirtio-que-el-sanatorio": "2026-11-21T12:00:17.000Z",
   "baja:chivilcoy-servicios-chivilcoy-baja-presion-de-agua-por-una-falla": "2026-11-18T00:00:18.000Z",
@@ -20239,7 +20194,6 @@
   "web:7fee0cd4-1da8-4eb8-bf87-221715ef0824": "2026-11-17T10:03:18.000Z",
   "web:800be62d-e480-4d36-9e09-65200164fb8d": "2026-12-07T09:03:19.000Z",
   "web:80364ba0-4c1a-45c6-9d40-06eb53d67897": "2026-11-27T23:20:14.000Z",
-  "web:805ea18c-74c6-4000-b8da-d8365794e47c": "2026-11-16T00:20:15.000Z",
   "web:8137827c-f8be-4605-b572-6f65a9b4bfb3": "2026-11-22T20:20:12.000Z",
   "web:8162da88-01db-46d7-87fa-726c1c5296b5": "2026-12-07T09:03:19.000Z",
   "web:821d0dfe-fb75-465b-bef5-2e8d85de6131": "2026-12-13T23:20:15.000Z",
