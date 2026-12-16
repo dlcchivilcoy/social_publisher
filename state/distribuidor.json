@@ -17,7 +17,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-16T11:40:14.000Z"
+   "visto": "2026-12-16T13:00:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -25,11 +25,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 4,
-    "sent": 16
+    "scheduled": 0,
+    "sent": 19
    },
    "pausado": false,
-   "visto": "2026-12-16T11:40:14.000Z"
+   "visto": "2026-12-16T13:00:20.000Z"
   }
  },
  "contenidos": {
@@ -10856,19 +10856,20 @@
    "viral": false
   },
   "web:1711cba7-88d4-47f8-9b81-d241de7f3871|x": {
-   "actualizado": "2026-12-16T10:40:15.000Z",
+   "actualizado": "2026-12-16T13:00:20.000Z",
    "buffer_id": "6b226a900a8d40d498d0ba5c",
    "clave": "web:1711cba7-88d4-47f8-9b81-d241de7f3871|x",
    "creado": "2026-12-16T09:05:08.000Z",
    "dueAt": "2026-12-16T12:09:22.000Z",
+   "enviado": "2026-12-16T12:09:31.115Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-16T09:02:38.411Z",
    "id": "web:1711cba7-88d4-47f8-9b81-d241de7f3871",
    "ig_hora": "2026-12-16T12:09:54.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133172666748072282",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-infantil-gran-cierre-de-ano-para-villarino-experiencia-y",
    "noticia": "nota:futbol-infantil-gran-cierre-de-ano-para-villarino-experiencia-y",
    "origen": "web",
@@ -11193,19 +11194,20 @@
    "viral": false
   },
   "web:25cf2892-cad5-40e8-b2e9-bc20a4807f64|x": {
-   "actualizado": "2026-12-16T11:00:29.000Z",
+   "actualizado": "2026-12-16T13:00:20.000Z",
    "buffer_id": "6b226f507c08fc1f6311930f",
    "clave": "web:25cf2892-cad5-40e8-b2e9-bc20a4807f64|x",
    "creado": "2026-12-16T09:05:08.000Z",
    "dueAt": "2026-12-16T12:24:38.000Z",
+   "enviado": "2026-12-16T12:24:46.186Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-16T09:02:43.576Z",
    "id": "web:25cf2892-cad5-40e8-b2e9-bc20a4807f64",
    "ig_hora": "2026-12-16T12:24:54.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133176504389386308",
    "nota_url": "https://www.diariolacampaña.com.ar/n/mas-de-cien-atletas-resultados-2026-laudelino-suarez-y-sara-diamante",
    "noticia": "nota:mas-de-cien-atletas-resultados-2026-laudelino-suarez-y-sara-diamante",
    "origen": "web",
@@ -12107,19 +12109,20 @@
    "viral": false
   },
   "web:58595169-b095-4870-b2e7-ff4b382261cb|x": {
-   "actualizado": "2026-12-16T11:20:23.000Z",
+   "actualizado": "2026-12-16T13:00:20.000Z",
    "buffer_id": "6b2273f8b0e87a7d3af593bf",
    "clave": "web:58595169-b095-4870-b2e7-ff4b382261cb|x",
    "creado": "2026-12-16T09:05:08.000Z",
    "dueAt": "2026-12-16T12:39:52.000Z",
+   "enviado": "2026-12-16T12:40:02.187Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-16T09:02:47.522Z",
    "id": "web:58595169-b095-4870-b2e7-ff4b382261cb",
    "ig_hora": "2026-12-16T12:39:54.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133180346594177442",
    "nota_url": "https://www.diariolacampaña.com.ar/n/ciclismo-destacada-cosecha-de-podios-para-los-pedalistas-de-chivilcoy",
    "noticia": "nota:ciclismo-destacada-cosecha-de-podios-para-los-pedalistas-de-chivilcoy",
    "origen": "web",
@@ -14188,19 +14191,20 @@
    "viral": false
   },
   "web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x": {
-   "actualizado": "2026-12-16T10:40:15.000Z",
+   "actualizado": "2026-12-16T13:00:20.000Z",
    "buffer_id": "6b226a8f2991220855a324b3",
    "clave": "web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x",
    "creado": "2026-12-16T09:05:08.000Z",
    "dueAt": "2026-12-16T11:54:53.000Z",
+   "enviado": "2026-12-16T11:55:03.998Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-16T09:02:33.948Z",
    "id": "web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f",
    "ig_hora": "2026-12-16T11:54:54.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133169029682471393",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-femenino-de-alsina-a-la-gloria-maxima-la-chivilcoyana-brisa",
    "noticia": "nota:futbol-femenino-de-alsina-a-la-gloria-maxima-la-chivilcoyana-brisa",
    "origen": "web",
@@ -15526,33 +15530,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b191d511e49d3608508abdb",
-   "clave": "web:9fdeaafc-25af-4a45-9acb-9ac2147ac796|x",
-   "cuando": "2026-12-09T09:20:18.000Z",
-   "dueAt": "2026-12-09T10:38:28.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b19220844d8c152cea9399d",
-   "clave": "web:ebf5b9f8-f9b6-4fdb-9590-b83843460bc0|x",
-   "cuando": "2026-12-09T09:40:24.000Z",
-   "dueAt": "2026-12-09T10:53:16.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1922081b4dbff9ed72a920",
-   "clave": "web:d0822ed1-e51c-4d9f-a6c4-dae7d13dd7c5|x",
-   "cuando": "2026-12-09T09:40:24.000Z",
-   "dueAt": "2026-12-09T11:08:42.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:3d70f17c-b05e-4872-8c59-16896900e2d9|x",
-   "cuando": "2026-12-09T10:00:20.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
   {
    "clave": "web:9bd74783-75ab-4e9b-b9aa-6277f1586f55|x",
    "cuando": "2026-12-09T10:00:20.000Z",
@@ -19671,11 +19648,34 @@
    "cuando": "2026-12-16T11:40:15.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2133161404895048184"
+  },
+  {
+   "clave": "web:1711cba7-88d4-47f8-9b81-d241de7f3871|x",
+   "cuando": "2026-12-16T13:00:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133172666748072282"
+  },
+  {
+   "clave": "web:25cf2892-cad5-40e8-b2e9-bc20a4807f64|x",
+   "cuando": "2026-12-16T13:00:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133176504389386308"
+  },
+  {
+   "clave": "web:58595169-b095-4870-b2e7-ff4b382261cb|x",
+   "cuando": "2026-12-16T13:00:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133180346594177442"
+  },
+  {
+   "clave": "web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x",
+   "cuando": "2026-12-16T13:00:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133169029682471393"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-06 10",
    "2026-12-06 18",
    "2026-12-06 21",
    "2026-12-07 10",
@@ -19704,11 +19704,12 @@
    "2026-12-14 21",
    "2026-12-15 10",
    "2026-12-15 18",
-   "2026-12-15 21"
+   "2026-12-15 21",
+   "2026-12-16 10"
   ]
  },
  "ultima_limpieza_release": "2026-12-16",
- "ultima_sync": "2026-12-16T11:40:14.000Z",
+ "ultima_sync": "2026-12-16T13:00:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",

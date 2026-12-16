@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 16/12/2026 09:40 (hora AR) · ACTIVO
+Actualizado: 16/12/2026 10:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-16)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 16/12/2026 09:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 8 | 4 | 0 | 0 | 0 | 1 |
+| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 16 enviadas + 4 programadas de 100 por día
+- X: conectado · Buffer: 19 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -33,10 +33,6 @@ Actualizado: 16/12/2026 09:40 (hora AR) · ACTIVO
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-16T09:05 recibido web:f1e36cd7-4e48-4813-ba90-c5b4af2623c4|x 
-- 2026-12-16T09:06 recibido web:3c23914c-2538-4084-b425-633a6bbcaf4f|x 
-- 2026-12-16T09:06 recibido web:583f8f2e-0e57-43ac-a35e-42e373842e34|x 
-- 2026-12-16T09:06 programado web:583f8f2e-0e57-43ac-a35e-42e373842e34|x 
 - 2026-12-16T09:06 programado web:3c23914c-2538-4084-b425-633a6bbcaf4f|x 
 - 2026-12-16T09:06 programado web:c2f2c947-11d3-475a-93dd-80b79110f7a6|x 
 - 2026-12-16T09:06 programado web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x 
@@ -58,3 +54,7 @@ Actualizado: 16/12/2026 09:40 (hora AR) · ACTIVO
 - 2026-12-16T11:40 enviado web:2fcf6a81-6865-47f3-b525-ff735e56a302|x 
 - 2026-12-16T11:40 enviado web:678fa5cc-397d-4423-ba89-e56d0184f018|x 
 - 2026-12-16T11:40 enviado web:7be276f7-5c0d-4867-bc2e-2275f74ae2e0|x 
+- 2026-12-16T13:00 enviado web:1711cba7-88d4-47f8-9b81-d241de7f3871|x 
+- 2026-12-16T13:00 enviado web:25cf2892-cad5-40e8-b2e9-bc20a4807f64|x 
+- 2026-12-16T13:00 enviado web:58595169-b095-4870-b2e7-ff4b382261cb|x 
+- 2026-12-16T13:00 enviado web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x 
