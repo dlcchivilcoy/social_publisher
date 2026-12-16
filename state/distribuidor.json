@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-16T13:00:20.000Z"
+   "visto": "2026-12-16T14:20:14.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 19
+    "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-16T13:00:20.000Z"
+   "visto": "2026-12-16T14:20:14.000Z"
   }
  },
  "contenidos": {
@@ -14599,18 +14599,19 @@
    "viral": false
   },
   "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x": {
-   "actualizado": "2026-12-16T13:20:20.000Z",
+   "actualizado": "2026-12-16T14:20:14.000Z",
    "buffer_id": "6b22901494bffa1db0619310",
    "clave": "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x",
    "creado": "2026-12-16T13:20:14.000Z",
    "dueAt": "2026-12-16T13:23:37.000Z",
+   "enviado": "2026-12-16T13:23:46.221Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-16T13:05:14.562Z",
    "id": "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133191352489738591",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-la-ucr-pide-explicaciones-por-los",
    "noticia": "nota:chivilcoy-politica-chivilcoy-la-ucr-pide-explicaciones-por-los",
    "origen": "web",
@@ -15473,13 +15474,14 @@
    "viral": false
   },
   "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042|x": {
-   "actualizado": "2026-12-16T14:00:22.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-16T14:20:14.000Z",
+   "buffer_id": "6b229e1f8afa257ee5083586",
    "clave": "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042|x",
    "creado": "2026-12-16T14:00:22.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-16T14:23:46.000Z",
    "error": "",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-16T13:49:37.029Z",
    "id": "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042",
    "intentos": 0,
@@ -15564,18 +15566,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:30b82f39-37ea-4d69-9d56-cc18bc8d476a|x",
-   "cuando": "2026-12-09T10:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130594113275798011"
-  },
-  {
-   "clave": "web:7f2feee8-bf6a-4cf3-8a68-ccefb826d554|x",
-   "cuando": "2026-12-09T10:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130601860201435326"
-  },
   {
    "clave": "web:e637af0c-af94-4ac1-a847-ba7c70244d69|x",
    "cuando": "2026-12-09T10:20:15.000Z",
@@ -19709,6 +19699,19 @@
    "evento": "recibido",
    "motivo": "",
    "origen": "web"
+  },
+  {
+   "clave": "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x",
+   "cuando": "2026-12-16T14:20:14.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133191352489738591"
+  },
+  {
+   "buffer_id": "6b229e1f8afa257ee5083586",
+   "clave": "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042|x",
+   "cuando": "2026-12-16T14:20:15.000Z",
+   "dueAt": "2026-12-16T14:23:46.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19746,7 +19749,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-16",
- "ultima_sync": "2026-12-16T13:00:20.000Z",
+ "ultima_sync": "2026-12-16T14:20:14.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
