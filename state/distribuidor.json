@@ -34,27 +34,6 @@
   }
  },
  "contenidos": {
-  "bot:video_claudia_mxc02kr6up59_01.mp4": {
-   "descripcion": "Se llevó a cabo una bicicleteada solidaria con el objetivo de reactivar las actividades acuáticas en Atiadim.\n\nLa propuesta fue organizada de manera conjunta por el grupo Kilómetros que Ayudan y la propia institución, sumando esfuerzos en beneficio de los concurrentes y sus talleres.\n\nLa jornada contó con una importante participación comunitaria que acompañó el recorrido y respaldó la continuidad de estos proyectos inclusivos.",
-   "duracion_seg": 55.4,
-   "generado": "2026-12-06T15:50:01.000Z",
-   "id": "bot:video_claudia_mxc02kr6up59_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-realizaron-una-bicicleteada-solidaria",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Realizaron una bicicleteada solidaria para reactivar actividades acuáticas en Atiadim",
-   "urgente": false,
-   "video_bytes": 18609108,
-   "video_mb": 17.7,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d914ef6bc29685ab.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/TMHmR1V1m3U"
-  },
   "bot:video_claudia_mxceqvef1lwn_01.mp4": {
    "descripcion": "El Torneo Clausura 2026 Banco Nación llega a su definición en las instalaciones del Club La Pampa.\n\nLa competencia deportiva tiene como escenario el campo de golf de la institución, donde los participantes disputan las instancias decisivas del certamen que cuenta con el auspicio de la entidad bancaria.\n\nDe esta manera, la actividad golfística local concentra la atención del fin de semana con la resolución de una de las competencias destacadas de la temporada.",
    "duracion_seg": 34.6,
@@ -5335,45 +5314,6 @@
   }
  },
  "publicaciones": {
-  "bot:video_claudia_mxc02kr6up59_01.mp4|tiktok": {
-   "actualizado": "2026-12-06T21:20:14.000Z",
-   "buffer_id": "6b15cce4e86a979a5a5d5226",
-   "categoria": "",
-   "clave": "bot:video_claudia_mxc02kr6up59_01.mp4|tiktok",
-   "creado": "2026-12-06T16:00:28.000Z",
-   "dueAt": "2026-12-06T21:03:57.000Z",
-   "enviado": "2026-12-06T21:04:47.828Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-06T15:50:01.000Z",
-   "id": "bot:video_claudia_mxc02kr6up59_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7716299749401382152",
-   "metricas": {
-    "averageTimeWatched": 4.86,
-    "comments": 0,
-    "engagementRate": 1.07,
-    "reach": 454,
-    "reactions": 5,
-    "shares": 0,
-    "totalTimeWatched": 46.37,
-    "views": 469
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-realizaron-una-bicicleteada-solidaria",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Realizaron una bicicleteada solidaria para reactivar actividades acuáticas en Atiadim\n\nSe llevó a cabo una bicicleteada solidaria con el objetivo de reactivar las actividades acuáticas en Atiadim. La propuesta fue organizada de manera conjunta por el grupo Kilómetros que Ayudan y la propia institución, sumando esfuerzos en beneficio de los concurrentes y sus talleres. La jornada contó con una importante participación comunitaria que acompañó el recorrido y respaldó la continuidad de estos proyectos inclusivos.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-realizaron-una-bicicleteada-solidaria\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Realizaron una bicicleteada solidaria para reactivar actividades acuáticas en Atiadim",
-   "urgente": false,
-   "vence": "2026-12-08T15:50:01.000Z",
-   "video_bytes": 18609108,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d914ef6bc29685ab.mp4",
-   "viral": false
-  },
   "bot:video_claudia_mxceqvef1lwn_01.mp4|tiktok": {
    "actualizado": "2026-12-07T00:20:24.000Z",
    "buffer_id": "6b15f71ae154bdb5d43235cb",
