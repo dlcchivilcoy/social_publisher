@@ -3333,6 +3333,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/sum-cielos-del-sur-inauguraron-un-mural-colectivo-como-cierre-del",
    "volanta": "SUM Cielos del Sur"
   },
+  "web:6894e5f8-a7ca-4943-830a-26af430585b8": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Hugo Kübler llamó a respetar el voto ciudadano frente a los vaticinios políticos CHIVILCOY.– Ante expresiones y pronósticos de referentes políticos que vaticinan distintos escenarios en torno a decisiones que solo le corresponden al intendente Guillermo Britos, el director de Gobierno, Hugo Kübler, llevó claridad a la comunidad y apuntó contra los \"gurúes\" políticos locales ante versiones sobre el futuro de la gestión. El funcionario salió al cruce de las distintas manifestaciones...",
+   "generado": "2026-12-16T15:56:32.158Z",
+   "id": "web:6894e5f8-a7ca-4943-830a-26af430585b8",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_2642e8042dc24cc79eaff2575ab3fa0f~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-hugo-kubler-llamo-a-respetar-el-voto",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Hugo Kübler llamó a respetar el voto ciudadano frente a los vaticinios políticos",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-politica-chivilcoy-hugo-kubler-llamo-a-respetar-el-voto",
+   "volanta": "Chivilcoy · Política"
+  },
   "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095": {
    "categoria": "",
    "descripcion": "Alerta entre choferes de Uber en Chivilcoy tras reiterados intentos de robo CHIVILCOY.– Dos episodios ocurridos en las últimas semanas —uno en horario vespertino sobre la avenida 3 de Febrero y otro durante la madrugada en el barrio Fonavi— encendieron las alarmas entre conductores de aplicaciones y remiseros locales, quienes advierten sobre distintas modalidades delictivas y piden extremar precauciones. La denuncia de una ciudadana en las últimas horas se suma a otra que se conoció a fines...",
@@ -4795,25 +4814,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-asociacion-chivilcoyana-argentino-cerro-un-ano-dorado-campeon",
    "volanta": "Básquet"
-  },
-  "web:dccdfeaa-048b-4164-bbe4-ca81ace4bd05": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Realizaron una bicicleteada solidaria para reactivar actividades acuáticas en Atiadim CHIVILCOY.– Bicicleteada solidaria para reactivar las actividades acuáticas en Atiadim. Kilómetros que Ayudan, junto a la institución, organizaron una nueva propuesta con gran participación.",
-   "generado": "2026-12-06T15:48:04.534Z",
-   "id": "web:dccdfeaa-048b-4164-bbe4-ca81ace4bd05",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_573255c77e6a4280b3da15fc66bbfaa5~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-realizaron-una-bicicleteada-solidaria",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Realizaron una bicicleteada solidaria para reactivar actividades acuáticas en Atiadim",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-solidaridad-chivilcoy-realizaron-una-bicicleteada-solidaria",
-   "volanta": "Chivilcoy · Solidaridad"
   },
   "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f": {
    "categoria": "",
@@ -12380,6 +12380,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:6894e5f8-a7ca-4943-830a-26af430585b8|x": {
+   "actualizado": "2026-12-16T16:00:30.000Z",
+   "buffer_id": "",
+   "clave": "web:6894e5f8-a7ca-4943-830a-26af430585b8|x",
+   "creado": "2026-12-16T16:00:21.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-16T15:56:32.158Z",
+   "id": "web:6894e5f8-a7ca-4943-830a-26af430585b8",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-hugo-kubler-llamo-a-respetar-el-voto",
+   "noticia": "nota:chivilcoy-politica-chivilcoy-hugo-kubler-llamo-a-respetar-el-voto",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Hugo Kübler llamó a respetar el voto ciudadano frente a los vaticinios políticos\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-hugo-kubler-llamo-a-respetar-el-voto",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Hugo Kübler llamó a respetar el voto ciudadano frente a los vaticinios políticos",
+   "urgente": false,
+   "vence": "2026-12-16T19:56:32.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095|x": {
    "actualizado": "2026-12-08T09:21:00.000Z",
    "buffer_id": "6b17c81dba8b7883dc95cb71",
@@ -14925,31 +14952,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:dccdfeaa-048b-4164-bbe4-ca81ace4bd05|x": {
-   "actualizado": "2026-12-06T16:00:28.000Z",
-   "buffer_id": "",
-   "clave": "web:dccdfeaa-048b-4164-bbe4-ca81ace4bd05|x",
-   "creado": "2026-12-06T16:00:28.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-06T15:48:04.534Z",
-   "id": "web:dccdfeaa-048b-4164-bbe4-ca81ace4bd05",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-solidaridad-chivilcoy-realizaron-una-bicicleteada-solidaria",
-   "noticia": "nota:chivilcoy-solidaridad-chivilcoy-realizaron-una-bicicleteada-solidaria",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Realizaron una bicicleteada solidaria para reactivar actividades acuáticas en Atiadim",
-   "urgente": false,
-   "vence": "2026-12-06T19:48:04.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f|x": {
    "actualizado": "2026-12-14T01:20:13.000Z",
    "buffer_id": "",
@@ -15567,20 +15569,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b192b5f0f245079dc35d468",
-   "clave": "web:6bb0e954-68a6-4c77-8d29-6fd347a3026f|x",
-   "cuando": "2026-12-09T10:20:15.000Z",
-   "dueAt": "2026-12-09T11:38:22.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b193018eb5b90a482048705",
-   "clave": "web:6aa3fc75-ed7f-4100-b099-6b11426478f3|x",
-   "cuando": "2026-12-09T10:40:24.000Z",
-   "dueAt": "2026-12-09T11:53:24.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b193018eaf211e0c94470e2",
    "clave": "web:a25794ab-a67b-4158-92c9-041e59f45209|x",
@@ -19713,6 +19701,20 @@
    "cuando": "2026-12-16T15:20:15.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2133206526512730304"
+  },
+  {
+   "clave": "web:6894e5f8-a7ca-4943-830a-26af430585b8|x",
+   "cuando": "2026-12-16T16:00:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:6894e5f8-a7ca-4943-830a-26af430585b8|x",
+   "cuando": "2026-12-16T16:00:30.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -20285,6 +20287,7 @@
   "web:65dc5971-2872-4586-a497-7768525735bc": "2026-12-01T09:09:13.000Z",
   "web:66d1e82c-c78e-4993-b4b1-c51a57b49009": "2026-12-09T22:20:14.000Z",
   "web:678fa5cc-397d-4423-ba89-e56d0184f018": "2026-12-16T09:05:08.000Z",
+  "web:6894e5f8-a7ca-4943-830a-26af430585b8": "2026-12-16T16:00:21.000Z",
   "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095": "2026-12-08T09:04:18.000Z",
   "web:690fdd49-f2bd-4b38-9d66-e67ab27981a4": "2026-12-09T22:20:14.000Z",
   "web:692034a6-2c77-4c88-827a-99bbd456a36c": "2026-11-18T10:02:51.000Z",
