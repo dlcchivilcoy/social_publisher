@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 16/12/2026 07:40 (hora AR) · ACTIVO
+Actualizado: 16/12/2026 08:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-16)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 16/12/2026 07:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 5 | 5 | 2 | 0 | 0 | 1 |
+| Notas web | X | 15 | 5 | 6 | 1 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,15 +27,13 @@ Actualizado: 16/12/2026 07:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (1 esperando)
 - X · Notas web · Destacada cosecha de podios para los pedalistas de Chivilcoy en Salto — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Resultados 2026: Laudelino Suárez y Sara Diamante se quedaron con la segunda edi — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-16T09:05 recibido web:7be276f7-5c0d-4867-bc2e-2275f74ae2e0|x 
 - 2026-12-16T09:05 recibido web:678fa5cc-397d-4423-ba89-e56d0184f018|x 
 - 2026-12-16T09:05 recibido web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x 
 - 2026-12-16T09:05 recibido web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x 
@@ -60,3 +58,4 @@ Actualizado: 16/12/2026 07:40 (hora AR) · ACTIVO
 - 2026-12-16T10:40 enviado web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x 
 - 2026-12-16T10:40 programado web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x 
 - 2026-12-16T10:40 programado web:1711cba7-88d4-47f8-9b81-d241de7f3871|x 
+- 2026-12-16T11:00 programado web:25cf2892-cad5-40e8-b2e9-bc20a4807f64|x 
