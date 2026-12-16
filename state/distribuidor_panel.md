@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 16/12/2026 07:00 (hora AR) · ACTIVO
+Actualizado: 16/12/2026 07:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-16)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 16/12/2026 07:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 1 | 6 | 5 | 0 | 0 | 1 |
+| Notas web | X | 15 | 1 | 7 | 4 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,18 +27,16 @@ Actualizado: 16/12/2026 07:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (4 esperando)
 - X · Notas web · Destacada cosecha de podios para los pedalistas de Chivilcoy en Salto — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Resultados 2026: Laudelino Suárez y Sara Diamante se quedaron con la segunda edi — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Gran cierre de año para Villarino: experiencia y crecimiento tanto en Tandil com — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · De Alsina a la gloria máxima: la chivilcoyana Brisa Campos gritó campeón con Boc — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Torneo Clausura 2026: Gimnasia gritó campeón en la Copa de Oro y en l — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 
 ## Últimos movimientos
-- 2026-12-16T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/hallazgo- espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-16T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-u espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-16T09:05 recibido web:58595169-b095-4870-b2e7-ff4b382261cb|x 
 - 2026-12-16T09:05 recibido web:25cf2892-cad5-40e8-b2e9-bc20a4807f64|x 
@@ -63,3 +61,4 @@ Actualizado: 16/12/2026 07:00 (hora AR) · ACTIVO
 - 2026-12-16T09:40 programado web:f1e36cd7-4e48-4813-ba90-c5b4af2623c4|x 
 - 2026-12-16T10:00 depurado web:f1e36cd7-4e48-4813-ba90-c5b4af2623c4|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-16T10:00 programado web:7be276f7-5c0d-4867-bc2e-2275f74ae2e0|x 
+- 2026-12-16T10:20 programado web:2fcf6a81-6865-47f3-b525-ff735e56a302|x 
