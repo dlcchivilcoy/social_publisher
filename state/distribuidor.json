@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-17T12:40:34.000Z"
+   "visto": "2026-12-17T14:00:25.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-17T12:40:34.000Z"
+   "visto": "2026-12-17T14:00:25.000Z"
   }
  },
  "contenidos": {
@@ -3129,6 +3129,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/orden-judicial-podrian-embargar-a-la-liga-chivilcoyana-de-futbol-por",
    "volanta": "Orden Judicial"
+  },
+  "web:4cbe23f8-ac92-4b41-b265-90c24213b091": {
+   "categoria": "",
+   "descripcion": "Deportivo Colón se consagró supercampeón tras vencer a San Martín de Junín Colón es el ganador de la SUPERFINAL del 2026. En un partido que lo tuvo como claro dominador, Deportivo Colón le ganó con holgura a San Martín de Junín por 86 a 66 y se consagró supercampeón 2026 del torneo interasociativo que reúne al campeón chivilcoyano y al juninense. El equipo de Maxi Tamburini demostró el gran nivel que tuvo durante todo el año, ganándole una final al campeón juninense ahora y en el Prefederal...",
+   "generado": "2026-12-17T14:00:01.296Z",
+   "id": "web:4cbe23f8-ac92-4b41-b265-90c24213b091",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_7c11e81f8fbd492689065f1c13e652ba~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-deportivo-colon-se-consagro-supercampeon-tras",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Deportivo Colón se consagró supercampeón tras vencer a San Martín de Junín",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-deportivo-colon-se-consagro-supercampeon-tras",
+   "volanta": "Chivilcoy · Deportes"
   },
   "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551": {
    "categoria": "",
@@ -12268,6 +12287,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:4cbe23f8-ac92-4b41-b265-90c24213b091|x": {
+   "actualizado": "2026-12-17T14:00:25.000Z",
+   "buffer_id": "",
+   "clave": "web:4cbe23f8-ac92-4b41-b265-90c24213b091|x",
+   "creado": "2026-12-17T14:00:18.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-17T14:00:01.296Z",
+   "id": "web:4cbe23f8-ac92-4b41-b265-90c24213b091",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-deportivo-colon-se-consagro-supercampeon-tras",
+   "noticia": "nota:chivilcoy-deportes-deportivo-colon-se-consagro-supercampeon-tras",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Deportivo Colón se consagró supercampeón tras vencer a San Martín de Junín\n\nEl equipo de Maxi Tamburini venció con holgura a su rival por 86 a 66. Así obtuvo la SUPERFINAL 2026 del torneo interasociativo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-deportivo-colon-se-consagro-supercampeon-tras",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Deportivo Colón se consagró supercampeón tras vencer a San Martín de Junín",
+   "urgente": false,
+   "vence": "2026-12-17T18:00:01.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551|x": {
    "actualizado": "2026-12-08T10:40:15.000Z",
    "buffer_id": "6b17cbfe6e225e329e10639a",
@@ -14747,18 +14793,19 @@
    "viral": false
   },
   "web:c0126553-13df-4223-a119-a3f2aa085b3f|x": {
-   "actualizado": "2026-12-17T13:20:24.000Z",
+   "actualizado": "2026-12-17T14:00:25.000Z",
    "buffer_id": "6b23e198eec4f32944ccdeb7",
    "clave": "web:c0126553-13df-4223-a119-a3f2aa085b3f|x",
    "creado": "2026-12-17T13:20:22.000Z",
    "dueAt": "2026-12-17T13:23:38.000Z",
+   "enviado": "2026-12-17T13:23:46.346Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-17T13:01:37.388Z",
    "id": "web:c0126553-13df-4223-a119-a3f2aa085b3f",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133553740971901387",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-hallaron-una-moto-abandonada-con",
    "noticia": "nota:chivilcoy-policiales-chivilcoy-hallaron-una-moto-abandonada-con",
    "origen": "web",
@@ -16028,30 +16075,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:8618db60-e502-410b-87ae-9eef650d1c8c|x",
-   "cuando": "2026-12-10T09:04:09.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:62354e60-856e-4e73-bcc1-89f4d67f65a2|x",
-   "cuando": "2026-12-10T09:04:11.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:c4bc0d19-3885-4c18-8cca-46fefe1a76e6|x",
-   "cuando": "2026-12-10T09:04:13.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:213f0b67-9225-483e-9955-002a3a275af6|x",
    "cuando": "2026-12-10T09:04:15.000Z",
@@ -20180,6 +20203,26 @@
    "cuando": "2026-12-17T13:20:25.000Z",
    "dueAt": "2026-12-17T13:23:38.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:4cbe23f8-ac92-4b41-b265-90c24213b091|x",
+   "cuando": "2026-12-17T14:00:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:4cbe23f8-ac92-4b41-b265-90c24213b091|x",
+   "cuando": "2026-12-17T14:00:25.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:c0126553-13df-4223-a119-a3f2aa085b3f|x",
+   "cuando": "2026-12-17T14:00:32.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133553740971901387"
   }
  ],
  "tandas": {
@@ -20217,7 +20260,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-17",
- "ultima_sync": "2026-12-17T12:40:34.000Z",
+ "ultima_sync": "2026-12-17T14:00:25.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20688,6 +20731,7 @@
   "web:4ba6c280-938c-4b79-83ab-96d861679f7b": "2026-12-15T21:40:23.000Z",
   "web:4c583b40-1cf8-4839-a9b2-41d60284389f": "2026-12-11T15:40:26.000Z",
   "web:4c928ce6-99d8-4045-8cd8-51c24e84d0fe": "2026-12-01T09:09:13.000Z",
+  "web:4cbe23f8-ac92-4b41-b265-90c24213b091": "2026-12-17T14:00:18.000Z",
   "web:4d3b3336-0196-4573-bc56-16f0ccee22a4": "2026-12-04T15:00:20.000Z",
   "web:4d89ade0-7563-4650-985d-371fb8d64317": "2026-11-23T09:03:47.000Z",
   "web:4d9a51a7-7f3a-4bbe-b7ec-c36d06e56f5c": "2026-11-24T21:00:18.000Z",

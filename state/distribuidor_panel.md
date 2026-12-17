@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 10:40 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 11:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 17/12/2026 10:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 8 | 1 | 0 | 0 | 0 | 6 |
+| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 7 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -34,9 +34,6 @@ Actualizado: 17/12/2026 10:40 (hora AR) · ACTIVO
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T09:06 recibido web:5749e7c0-d563-4dea-b469-6b729f218f35|x 
-- 2026-12-17T09:06 programado web:7fa1929b-0758-4808-9484-5b2abaf52cac|x 
-- 2026-12-17T09:06 programado web:7611107a-0840-4985-8ff8-e000b953223e|x 
 - 2026-12-17T09:06 programado web:5749e7c0-d563-4dea-b469-6b729f218f35|x 
 - 2026-12-17T09:20 programado web:b4bb14b2-15fc-4ed2-916d-958724e4ca7b|x 
 - 2026-12-17T09:40 programado web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x 
@@ -59,3 +56,6 @@ Actualizado: 17/12/2026 10:40 (hora AR) · ACTIVO
 - 2026-12-17T12:40 enviado web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985|x 
 - 2026-12-17T13:20 recibido web:c0126553-13df-4223-a119-a3f2aa085b3f|x 
 - 2026-12-17T13:20 programado web:c0126553-13df-4223-a119-a3f2aa085b3f|x 
+- 2026-12-17T14:00 recibido web:4cbe23f8-ac92-4b41-b265-90c24213b091|x 
+- 2026-12-17T14:00 depurado web:4cbe23f8-ac92-4b41-b265-90c24213b091|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-17T14:00 enviado web:c0126553-13df-4223-a119-a3f2aa085b3f|x 
