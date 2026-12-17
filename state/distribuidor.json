@@ -1273,6 +1273,32 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00429.mp4",
    "youtube_url": "https://youtu.be/clDryXV1c4w"
   },
+  "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": {
+   "categoria": "accidente_vial",
+   "descripcion": "Una motocicleta y un automóvil colisionaron en la esquina de Riobamba y Paso. Los dos ocupantes del rodado menor sufrieron lesiones y debieron ser hospitalizados.",
+   "distancia_km": 28.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-17T03:18:27.000Z",
+   "id": "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/",
+   "localidad": "Alberti",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/alberti-dos-heridos-tras-un-choque-entre-una-moto-y-un-auto-en-33573f",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento choque entre un auto y una moto dejó a dos personas heridas en la ciudad de Alberti.\n\nEl impacto se produjo en la esquina de las calles Riobamba y Paso durante la mañana.\n\nLos ocupantes del rodado menor terminaron hospitalizados pero ya recibieron el alta médica.\n\n📲 Más noticias de Alberti en www.diariolacampaña.com.ar\n\n#Alberti #SiniestroVial #Transito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Dos heridos tras chocar una moto y un auto en Alberti",
+   "urgente": false,
+   "video_bytes": 100343,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_09_alberti_dos-heridos-tras-chocar-una-mo.mp4",
+   "volanta": "Choque en Alberti",
+   "youtube_url": "https://youtube.com/shorts/-LeMni91d0o"
+  },
   "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7": {
    "categoria": "accidente_vial",
    "descripcion": "Cuatro personas terminaron heridas tras un violento choque entre dos camiones, uno con cereal y otro con pollos, y una camioneta en el cruce de las rutas 7 y 51.",
@@ -1298,6 +1324,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-09_0135_03_junin_choque-entre-dos-camiones-y-un.mp4",
    "volanta": "Carmen de Areco",
    "youtube_url": "https://youtube.com/shorts/ueQ31v1g2LA"
+  },
+  "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio": {
+   "categoria": "otro_policial",
+   "descripcion": "Un camión repartidor que circulaba en sentido Rojas-Salto sufrió la rotura de un neumático, impactó contra la contención del puente de Hunter en la Ruta Provincial 31 y evitó caer al río. El chofer resultó ileso.",
+   "distancia_km": 70.7,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-17T03:03:15.000Z",
+   "id": "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio",
+   "localidad": "Salto",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/salto-un-camion-choco-contra-el-guardarrail-en-el-puente-de-9fc9eb",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un camión repartidor protagonizó un dramático episodio este fin de semana en el puente de Hunter sobre la Ruta Provincial 31.\n\nEl rodado circulaba en sentido Rojas-Salto cuando sufrió el desprendimiento imprevisto de uno de sus neumáticos por un aparente desperfecto mecánicos.\n\nTras perder el control, el vehículo impactó de lleno contra el guardarraíl de contención, estructura que evitó una tragedia al impedir que precipitara al río.\n\nAfortunadamente, el chofer resultó ileso y no se reportaron más personas lesionadas ni otros vehículos involucrados en el incidente.\n\n📲 Más noticias de Salto en www.diariolacampaña.com.ar\n\n#Salto #SiniestroVial #Ruta31 #BuenosAires",
+   "tipo": "video",
+   "titulo": "Camión chocó contra el guardarraíl en el puente de Hunter sobre la Ruta Provincial 31",
+   "urgente": false,
+   "video_bytes": 79378,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_08_junin_cami-n-choc-contra-el-guardarr.mp4",
+   "volanta": "Siniestro vial en Salto",
+   "youtube_url": "https://youtube.com/shorts/vs1l1FLyKQ8"
   },
   "policiales:https://junin24.com/policiales/seis-allanamientos-en-junin-por-un-robo-secuestraron-cinco-celulares-y-aprehendieron-a-un-sospechoso": {
    "categoria": "robo",
@@ -1949,32 +2001,6 @@
    "volanta": "Accidente vial en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/A_KMWbFo8s4"
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html": {
-   "categoria": "otro_policial",
-   "descripcion": "Dos personas mayores de edad de sexo masculino fueron demoradas esta tarde en inmediaciones del barrio Ubaldo Martínez tras un operativo policial que constató pedidos de captura vigentes.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-07T02:03:01.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-dos-hombres-con-pedidos-de-captura-en-el-665c4d",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Un vecino reconoció partes de su moto robada en una aplicación de fotografías y alertó a las autoridades.\n\nTras el aviso, personal policial interceptó a dos personas mayores de edad de sexo masculino en el barrio Ubaldo Martínez.\n\nLa identificación de ambos permitió constatar que pesaban sobre ellos pedidos de captura emitidos por la Justicia.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
-   "tipo": "video",
-   "titulo": "Demoraron a dos hombres en el barrio Ubaldo Martínez tras un hallazgo en una app",
-   "urgente": false,
-   "video_bytes": 79464,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_01_chacabuco_demoraron-a-dos-hombres-en-el-.mp4",
-   "volanta": "Operativo en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/Qd4oGngfpZU"
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html": {
    "categoria": "otro_policial",
    "descripcion": "Ciro Enríquez Rodríguez fue hallado sin vida en una vivienda de Castelli y Azcuénaga. La autopsia confirmó que falleció a causa de las mordeduras de los canes, que pertenecían a su nieto y fueron trasladados al Refugio Canino municipal.",
@@ -2234,6 +2260,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_06_chacabuco_violento-choque-entre-una-cami.mp4",
    "volanta": "Choque en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/7q4L85kyqYo"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Una serie de choques y caídas de motos en varios puntos de la ciudad dejó a varios conductores heridos que debieron ser hospitalizados en ambulancia por el servicio de emergencias.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-17T02:48:29.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-cuatro-accidentes-viales-en-distintas-esquinas-98dedd",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Una jornada accidentada se vivió esta mañana en diferentes arterias de la ciudad de Chacabuco, donde se registraron al menos cuatro siniestros viales.\n\nEl primer caso ocurrió en las inmediaciones de Vélez Sarsfield y 12 de Febrero, donde una mujer que circulaba en moto sufrió una caída.\n\nLuego, en la esquina de Azcuénaga y Pringles, una camioneta colisionó contra una moto conducida por un hombre.\n\nUn tercer hecho tuvo lugar en Sarmiento y Rivadavia, cuando una motociclista cayó al pavimento tras la salida imprevista de un automóvil.\n\nEn tanto, en Andes y Dorrego se produjo un choque entre un utilitario y un SUV que solo dejó daños materiales.\n\nTodos los motociclistas involucrados en los primeros tres hechos fueron trasladados en ambulancia hacia el centro de salud municipal para su atención médica.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #AccidenteDeTránsito #PrecauciónVial #BuenosAires",
+   "tipo": "video",
+   "titulo": "Cuatro accidentes viales en distintas esquinas de Chacabuco",
+   "urgente": false,
+   "video_bytes": 79293,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_07_chacabuco_cuatro-accidentes-viales-en-di.mp4",
+   "volanta": "Siniestros viales en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/M4hZlC9C3Vo"
   },
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob": {
    "categoria": "robo",
@@ -9691,6 +9743,33 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00429.mp4",
    "viral": false
   },
+  "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x": {
+   "actualizado": "2026-12-17T09:00:29.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x",
+   "creado": "2026-12-17T09:00:22.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-17T03:18:27.000Z",
+   "id": "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/alberti-dos-heridos-tras-un-choque-entre-una-moto-y-un-auto-en-33573f",
+   "noticia": "nota:alberti-dos-heridos-tras-un-choque-entre-una-moto-y-un-auto-en-33573f",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Dos heridos tras chocar una moto y un auto en Alberti\n\nUna motocicleta y un automóvil colisionaron en la esquina de Riobamba y Paso. Los dos ocupantes del rodado menor sufrieron lesiones y debieron ser hospitalizados.\n\nhttps://www.diariolacampaña.com.ar/n/alberti-dos-heridos-tras-un-choque-entre-una-moto-y-un-auto-en-33573f",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Dos heridos tras chocar una moto y un auto en Alberti",
+   "urgente": false,
+   "vence": "2026-12-17T05:18:27.000Z",
+   "video_bytes": 100343,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_09_alberti_dos-heridos-tras-chocar-una-mo.mp4",
+   "viral": false
+  },
   "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7|x": {
    "actualizado": "2026-12-09T09:00:22.000Z",
    "buffer_id": "",
@@ -9717,6 +9796,33 @@
    "vence": "2026-12-09T04:16:42.000Z",
    "video_bytes": 74127,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-09_0135_03_junin_choque-entre-dos-camiones-y-un.mp4",
+   "viral": false
+  },
+  "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio|x": {
+   "actualizado": "2026-12-17T09:00:29.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio|x",
+   "creado": "2026-12-17T09:00:22.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-17T03:03:15.000Z",
+   "id": "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/salto-un-camion-choco-contra-el-guardarrail-en-el-puente-de-9fc9eb",
+   "noticia": "nota:salto-un-camion-choco-contra-el-guardarrail-en-el-puente-de-9fc9eb",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Camión chocó contra el guardarraíl en el puente de Hunter sobre la Ruta Provincial 31\n\nUn camión sufrió la rotura de un neumático y evitó caer al río tras chocar contra la contención del puente. El chofer resultó ileso.\n\nhttps://www.diariolacampaña.com.ar/n/salto-un-camion-choco-contra-el-guardarrail-en-el-puente-de-9fc9eb",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Camión chocó contra el guardarraíl en el puente de Hunter sobre la Ruta Provincial 31",
+   "urgente": false,
+   "vence": "2026-12-17T05:03:15.000Z",
+   "video_bytes": 79378,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_08_junin_cami-n-choc-contra-el-guardarr.mp4",
    "viral": false
   },
   "policiales:https://junin24.com/policiales/seis-allanamientos-en-junin-por-un-robo-secuestraron-cinco-celulares-y-aprehendieron-a-un-sospechoso|x": {
@@ -10184,14 +10290,14 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html|x": {
-   "actualizado": "2026-12-17T02:20:16.000Z",
+   "actualizado": "2026-12-17T09:00:29.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html|x",
    "creado": "2026-12-17T02:20:16.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-17T02:17:25.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html",
    "intentos": 0,
@@ -10460,43 +10566,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-16_0137_01_chacabuco_una-nena-de-2-a-os-y-su-mam-ho.mp4",
    "viral": false
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html|x": {
-   "actualizado": "2026-12-07T02:40:24.000Z",
-   "buffer_id": "6b1617ebe32eb2caf205bc31",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html|x",
-   "creado": "2026-12-07T02:20:14.000Z",
-   "dueAt": "2026-12-07T02:23:02.000Z",
-   "enviado": "2026-12-07T02:23:18.104Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-07T02:03:01.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-hallazgo-en-una.html",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2129763649963049454",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 133,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-dos-hombres-con-pedidos-de-captura-en-el-665c4d",
-   "noticia": "nota:chacabuco-demoraron-a-dos-hombres-con-pedidos-de-captura-en-el-665c4d",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Demoraron a dos hombres en el barrio Ubaldo Martínez tras un hallazgo en una app\n\nUn operativo policial constató que tenían pedidos de captura vigentes.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-dos-hombres-con-pedidos-de-captura-en-el-665c4d",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Demoraron a dos hombres en el barrio Ubaldo Martínez tras un hallazgo en una app",
-   "urgente": false,
-   "vence": "2026-12-07T04:03:01.000Z",
-   "video_bytes": 79464,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_01_chacabuco_demoraron-a-dos-hombres-en-el-.mp4",
-   "viral": false
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html|x": {
    "actualizado": "2026-12-12T02:40:14.000Z",
    "buffer_id": "6b1caf71f30f22d7069f9d19",
@@ -10754,14 +10823,14 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html|x": {
-   "actualizado": "2026-12-17T02:40:13.000Z",
+   "actualizado": "2026-12-17T09:00:29.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html|x",
    "creado": "2026-12-17T02:40:13.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-17T02:31:49.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html",
    "intentos": 0,
@@ -10779,6 +10848,33 @@
    "vence": "2026-12-17T04:31:49.000Z",
    "video_bytes": 104334,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_06_chacabuco_violento-choque-entre-una-cami.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html|x": {
+   "actualizado": "2026-12-17T09:00:29.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html|x",
+   "creado": "2026-12-17T09:00:22.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-17T02:48:29.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-cuatro-accidentes-viales-en-distintas-esquinas-98dedd",
+   "noticia": "nota:chacabuco-cuatro-accidentes-viales-en-distintas-esquinas-98dedd",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Cuatro accidentes viales en distintas esquinas de Chacabuco\n\nUna serie de choques y caídas de motos en varios puntos de la ciudad dejó a varios conductores heridos que debieron ser hospitalizados en ambulancia por el servicio de emergencias.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-cuatro-accidentes-viales-en-distintas-esquinas-98dedd",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Cuatro accidentes viales en distintas esquinas de Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-17T04:48:29.000Z",
+   "video_bytes": 79293,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_07_chacabuco_cuatro-accidentes-viales-en-di.mp4",
    "viral": false
   },
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob|x": {
@@ -16156,61 +16252,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b19c170b612582ec321c5a5",
-   "clave": "entrevistas:job00401|x",
-   "cuando": "2026-12-09T21:00:40.000Z",
-   "dueAt": "2026-12-09T21:02:39.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b19c171a7edc30928c4ce46",
-   "clave": "bot:video_claudia_mxghmhab7jkz_01.mp4|tiktok",
-   "cuando": "2026-12-09T21:00:40.000Z",
-   "dueAt": "2026-12-09T21:03:01.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b19c173a7edc30928c4d098",
-   "clave": "entrevistas:job00401|tiktok",
-   "cuando": "2026-12-09T21:00:40.000Z",
-   "dueAt": "2026-12-09T21:23:24.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b19c175b612582ec321c972",
-   "clave": "entrevistas:job00399|tiktok",
-   "cuando": "2026-12-09T21:00:40.000Z",
-   "dueAt": "2026-12-09T21:43:15.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b19c1760bc8ffd6c695b999",
-   "clave": "entrevistas:job00398|tiktok",
-   "cuando": "2026-12-09T21:00:40.000Z",
-   "dueAt": "2026-12-09T22:03:03.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b19c1770fc1e806a4799ac5",
-   "clave": "entrevistas:job00397|tiktok",
-   "cuando": "2026-12-09T21:00:40.000Z",
-   "dueAt": "2026-12-09T22:23:45.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b19c1780fc1e806a4799bca",
-   "clave": "entrevistas:job00396|tiktok",
-   "cuando": "2026-12-09T21:00:40.000Z",
-   "dueAt": "2026-12-09T22:43:25.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_claudia_mxghmhab7jkz_01.mp4|tiktok",
-   "cuando": "2026-12-09T21:20:14.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7717413182511336711"
-  },
-  {
    "clave": "entrevistas:job00401|x",
    "cuando": "2026-12-09T21:20:14.000Z",
    "evento": "enviado",
@@ -20307,6 +20348,60 @@
    "cuando": "2026-12-17T02:40:13.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2133387529256587446"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html|x",
+   "cuando": "2026-12-17T09:00:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio|x",
+   "cuando": "2026-12-17T09:00:29.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x",
+   "cuando": "2026-12-17T09:00:29.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html|x",
+   "cuando": "2026-12-17T09:00:29.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html|x",
+   "cuando": "2026-12-17T09:00:29.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html|x",
+   "cuando": "2026-12-17T09:00:29.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio|x",
+   "cuando": "2026-12-17T09:00:29.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x",
+   "cuando": "2026-12-17T09:00:29.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
   }
  ],
  "tandas": {
@@ -20383,7 +20478,6 @@
   "bot:video_claudia_mxlt0dwuwr2o_01.mp4": "2026-12-13T12:40:14.000Z",
   "bot:video_claudia_mxlvm25bcxkc_01.mp4": "2026-12-13T14:00:19.000Z",
   "bot:video_claudia_mxmfve4mewz4_01.mp4": "2026-12-13T23:20:15.000Z",
-  "bot:video_matias-zucchi_mwk3flrb5tbf_01.mp4": "2026-11-17T09:00:20.000Z",
   "bot:video_matias-zucchi_mwktla6r9sx0_01.mp4": "2026-11-17T15:20:16.000Z",
   "bot:video_matias-zucchi_mwmae6f5pe7w_01.mp4": "2026-11-18T16:00:21.000Z",
   "bot:video_matias-zucchi_mwpjplbs46th_01.mp4": "2026-11-20T22:40:15.000Z",
@@ -20536,6 +20630,7 @@
   "policiales:https://diariodelujan.com/operativo-por-abuso-sexual-infantil/": "2026-11-21T09:00:22.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/11/un-menor-de-16-anos-resulto-herido-en-un-accidente-entre-una-moto-y-una-camioneta/": "2026-11-17T23:20:15.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/11/un-motociclista-sufrio-una-fractura-tras-un-choque-en-la-avenida-san-martin/": "2026-11-21T02:40:31.000Z",
+  "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": "2026-12-17T09:00:22.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/un-automovil-volco-en-el-camino-real-entre-alberti-y-pla/": "2026-12-03T09:00:22.000Z",
   "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/": "2026-12-02T02:20:14.000Z",
   "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/": "2026-12-03T02:20:14.000Z",
@@ -20547,6 +20642,7 @@
   "policiales:https://junin24.com/locales/vuelco-en-ruta-188-involucro-a-operarios-que-regresaban-a-san-nicolas-tras-haber-terminado-de-trabajar-en-junin": "2026-11-26T02:20:23.000Z",
   "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7": "2026-12-09T02:20:16.000Z",
   "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica": "2026-12-06T02:20:20.000Z",
+  "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio": "2026-12-17T09:00:22.000Z",
   "policiales:https://junin24.com/noticias/violento-choque-entre-un-camion-y-un-automovil-en-la-ruta-5-dejo-el-saldo-de-una-victima-fatal": "2026-11-27T02:20:16.000Z",
   "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin": "2026-11-30T09:00:17.000Z",
   "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto": "2026-11-30T02:20:12.000Z",
@@ -20637,6 +20733,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco.html": "2026-12-07T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html": "2026-12-17T02:40:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html": "2026-12-17T09:00:22.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/348152-un-fuerte-temporal-provoco-inundaciones-cortes-de": "2026-11-17T23:40:12.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348231-robaron-una-caja-de-seguridad-en-un-estudio-contab": "2026-11-19T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna": "2026-11-24T09:00:22.000Z",
@@ -20793,7 +20890,6 @@
   "web:40370f15-69bb-4609-9a65-1d78bdc86e28": "2026-12-02T17:20:13.000Z",
   "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3": "2026-12-09T00:40:14.000Z",
   "web:418d89ff-d0d5-4393-a00a-aa5a186423df": "2026-11-24T09:03:24.000Z",
-  "web:41ee3e32-bcc0-459d-bd54-85372c380544": "2026-11-17T09:00:20.000Z",
   "web:42bd7769-5460-458b-8eab-12e2169bc94b": "2026-12-03T09:14:26.000Z",
   "web:4330a4a0-3576-46f8-82d6-d81ac326d09f": "2026-12-03T09:14:26.000Z",
   "web:43a80259-224c-4361-b631-3814b78880dc": "2026-11-20T09:03:47.000Z",
