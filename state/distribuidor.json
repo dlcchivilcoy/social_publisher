@@ -4574,6 +4574,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
    "volanta": "Chivilcoy · Educación"
   },
+  "web:c0126553-13df-4223-a119-a3f2aa085b3f": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Hallaron una moto abandonada con pedido de secuestro en calle 99 CHIVILCOY.– A raíz de la advertencia de vecinos que señalaban la presencia de una moto en estado de abandono, se informó que el rodado se encuentra en un monte ubicado en calle 99 al fondo, donde finaliza Cecilia Grierson, a unas 20 cuadras de avenida Hijas de San José, hacia la derecha. Según el aviso remitido al medio, en el lugar está la motocicleta que coincide con la imagen enviada por los propios vecinos —una...",
+   "generado": "2026-12-17T13:01:37.388Z",
+   "id": "web:c0126553-13df-4223-a119-a3f2aa085b3f",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_431a3814171748d08c399f085f94ebdc~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-hallaron-una-moto-abandonada-con",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Hallaron una moto abandonada con pedido de secuestro en calle 99",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-hallaron-una-moto-abandonada-con",
+   "volanta": "Chivilcoy · Policiales"
+  },
   "web:c2f2c947-11d3-475a-93dd-80b79110f7a6": {
    "categoria": "",
    "descripcion": "Chivilcoy: “Todos Somos Uno” prepara una nueva jornada comunitaria tras recibir una importante donación CHIVILCOY.– La organización encabezada por Gerardo Garófalo realizará este miércoles 16 de diciembre una entrega de alimentos, ropa y juguetes en su sede de calle 96. Días atrás, la entidad fue distinguida por el Banco Credicoop con 1.150 productos no perecederos para sostener la asistencia a más de 3.000 familias por mes. En un contexto económico complejo y ante una creciente demanda...",
@@ -14727,6 +14746,34 @@
    "video_url": "",
    "viral": false
   },
+  "web:c0126553-13df-4223-a119-a3f2aa085b3f|x": {
+   "actualizado": "2026-12-17T13:20:24.000Z",
+   "buffer_id": "6b23e198eec4f32944ccdeb7",
+   "clave": "web:c0126553-13df-4223-a119-a3f2aa085b3f|x",
+   "creado": "2026-12-17T13:20:22.000Z",
+   "dueAt": "2026-12-17T13:23:38.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-17T13:01:37.388Z",
+   "id": "web:c0126553-13df-4223-a119-a3f2aa085b3f",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-hallaron-una-moto-abandonada-con",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-hallaron-una-moto-abandonada-con",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Hallaron una moto abandonada con pedido de secuestro en calle 99\n\nVecinos advirtieron sobre el hallazgo del rodado en un monte ubicado en calle 99 al fondo. Según informaron al medio, la motocicleta coincide con una imagen enviada por ellos.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-hallaron-una-moto-abandonada-con",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Hallaron una moto abandonada con pedido de secuestro en calle 99",
+   "urgente": false,
+   "vence": "2026-12-17T17:01:37.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:c2f2c947-11d3-475a-93dd-80b79110f7a6|x": {
    "actualizado": "2026-12-16T10:40:14.000Z",
    "buffer_id": "6b225487434bb1a60017c3a3",
@@ -15981,22 +16028,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:fc4b805b-a926-4c0b-b136-316a613a45ee|x",
-   "cuando": "2026-12-10T09:04:00.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:18312bee-8e95-4449-9a91-442acb194d17|x",
-   "cuando": "2026-12-10T09:04:07.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:8618db60-e502-410b-87ae-9eef650d1c8c|x",
    "cuando": "2026-12-10T09:04:09.000Z",
@@ -20134,6 +20165,21 @@
    "cuando": "2026-12-17T12:40:35.000Z",
    "evento": "enviado",
    "link": "https://twitter.com/diarioyradio/status/2133542857113780248"
+  },
+  {
+   "clave": "web:c0126553-13df-4223-a119-a3f2aa085b3f|x",
+   "cuando": "2026-12-17T13:20:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b23e198eec4f32944ccdeb7",
+   "clave": "web:c0126553-13df-4223-a119-a3f2aa085b3f|x",
+   "cuando": "2026-12-17T13:20:25.000Z",
+   "dueAt": "2026-12-17T13:23:38.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20866,6 +20912,7 @@
   "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547": "2026-12-07T14:20:14.000Z",
   "web:bffe1368-85f3-48b9-a81a-a5a472c88afe": "2026-11-27T22:00:18.000Z",
   "web:c011f20f-e2da-44c7-8094-67dad0d37c1d": "2026-11-30T09:07:10.000Z",
+  "web:c0126553-13df-4223-a119-a3f2aa085b3f": "2026-12-17T13:20:22.000Z",
   "web:c215b26a-1860-4016-8c29-ff480e2f8fcc": "2026-11-19T16:20:14.000Z",
   "web:c25e06c6-b03a-4b49-9eb0-c0ab16fd8fa8": "2026-11-27T09:04:17.000Z",
   "web:c2f2c947-11d3-475a-93dd-80b79110f7a6": "2026-12-16T09:05:08.000Z",
