@@ -1357,6 +1357,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00433.mp4",
    "youtube_url": "https://youtu.be/VddxwOyv6YM"
   },
+  "entrevistas:job00434": {
+   "descripcion": "Mariana Avelino, directora del Conservatorio de Música Alberto Williams de Chivilcoy, confirmó la apertura del Profesorado y la Tecnicatura en Canto Popular Folclore.",
+   "duracion_seg": null,
+   "entrevistado": "Mariana Avelino",
+   "generado": "2026-12-17T19:40:15.000Z",
+   "id": "entrevistas:job00434",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Nuevas carreras de Folclore en Conservatorio Alberto Williams",
+   "urgente": false,
+   "video_bytes": 18300132,
+   "video_mb": 17.5,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00434.mp4",
+   "youtube_url": "https://youtu.be/aurVgFvZVpA"
+  },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": {
    "categoria": "accidente_vial",
    "descripcion": "Una motocicleta y un automóvil colisionaron en la esquina de Riobamba y Paso. Los dos ocupantes del rodado menor sufrieron lesiones y debieron ser hospitalizados.",
@@ -6782,43 +6803,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00389.mp4",
    "viral": false
   },
-  "entrevistas:job00389|x": {
-   "actualizado": "2026-12-07T19:40:14.000Z",
-   "buffer_id": "6b16f8eb1ce13781daf20427",
-   "clave": "entrevistas:job00389|x",
-   "creado": "2026-12-07T18:20:19.000Z",
-   "dueAt": "2026-12-07T18:22:42.000Z",
-   "enviado": "2026-12-07T18:22:50.741Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-07T18:20:19.000Z",
-   "id": "entrevistas:job00389",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2130005127058628937",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 57,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:agricola-compra-fredy-freno-maquinaria-simone",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Fredy Simone: por qué se frenó la compra de maquinaria agrícola\n\nFredy Simone, presidente de FACMA, afirmó que la baja rentabilidad, la falta de créditos y la imposibilidad de pagar al contado paralizan la renovación de equipos.\n\nhttps://youtu.be/4RkEsBjLLNg",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Fredy Simone: por qué se frenó la compra de maquinaria agrícola",
-   "urgente": false,
-   "vence": "2026-12-07T20:20:19.000Z",
-   "video_bytes": 15795804,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00389.mp4",
-   "viral": false
-  },
   "entrevistas:job00390|tiktok": {
    "actualizado": "2026-12-07T22:40:13.000Z",
    "buffer_id": "6b171e6cbbabb1bf77b472a5",
@@ -6854,43 +6838,6 @@
    "titulo": "Gabriel Pérez: el país que le voló la cabeza en bicicleta",
    "urgente": false,
    "vence": "2026-12-09T19:00:18.000Z",
-   "video_bytes": 15805524,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00390.mp4",
-   "viral": false
-  },
-  "entrevistas:job00390|x": {
-   "actualizado": "2026-12-07T19:40:14.000Z",
-   "buffer_id": "6b17024d35962ff45d4ed379",
-   "clave": "entrevistas:job00390|x",
-   "creado": "2026-12-07T19:00:18.000Z",
-   "dueAt": "2026-12-07T19:02:03.000Z",
-   "enviado": "2026-12-07T19:07:37.254Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-07T19:00:18.000Z",
-   "id": "entrevistas:job00390",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2130016395010142365",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 21,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:bicicleta-cabeza-gabriel-pais-perez-volo",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Gabriel Pérez: el país que le voló la cabeza en bicicleta\n\nEn diálogo con Radio del Centro de Chivilcoy, el cicloviajero Gabriel Pérez, creador de 'Wabicleta', describió la impresionante geografía de Islandia con volcanes y glaciares.\n\nhttps://youtu.be/bZebRUjfKNM",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Gabriel Pérez: el país que le voló la cabeza en bicicleta",
-   "urgente": false,
-   "vence": "2026-12-07T21:00:18.000Z",
    "video_bytes": 15805524,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00390.mp4",
    "viral": false
@@ -9974,6 +9921,62 @@
    "vence": "2026-12-17T21:00:30.000Z",
    "video_bytes": 25831013,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00433.mp4",
+   "viral": false
+  },
+  "entrevistas:job00434|tiktok": {
+   "actualizado": "2026-12-17T19:40:15.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00434|tiktok",
+   "creado": "2026-12-17T19:40:15.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-17T19:40:15.000Z",
+   "id": "entrevistas:job00434",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Nuevas carreras de Folclore en Conservatorio Alberto Williams\n\nMariana Avelino, directora del Conservatorio de Música Alberto Williams de Chivilcoy, confirmó la apertura del Profesorado y la Tecnicatura en Canto Popular Folclore.\n\nhttps://youtu.be/aurVgFvZVpA\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Nuevas carreras de Folclore en Conservatorio Alberto Williams",
+   "urgente": false,
+   "vence": "2026-12-19T19:40:15.000Z",
+   "video_bytes": 18300132,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00434.mp4",
+   "viral": false
+  },
+  "entrevistas:job00434|x": {
+   "actualizado": "2026-12-17T19:40:15.000Z",
+   "buffer_id": "6b243aa092cfc3eb97a43a79",
+   "clave": "entrevistas:job00434|x",
+   "creado": "2026-12-17T19:40:15.000Z",
+   "dueAt": "2026-12-17T19:42:36.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-17T19:40:15.000Z",
+   "id": "entrevistas:job00434",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:alberto-carreras-conservatorio-folclore-nuevas-williams",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Nuevas carreras de Folclore en Conservatorio Alberto Williams\n\nMariana Avelino, directora del Conservatorio de Música Alberto Williams de Chivilcoy, confirmó la apertura del Profesorado y la Tecnicatura en Canto Popular Folclore.\n\nhttps://youtu.be/aurVgFvZVpA",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Nuevas carreras de Folclore en Conservatorio Alberto Williams",
+   "urgente": false,
+   "vence": "2026-12-17T21:40:15.000Z",
+   "video_bytes": 18300132,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00434.mp4",
    "viral": false
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x": {
@@ -16447,30 +16450,6 @@
  },
  "registro": [
   {
-   "clave": "web:8618db60-e502-410b-87ae-9eef650d1c8c|x",
-   "cuando": "2026-12-10T11:20:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130975501938258282"
-  },
-  {
-   "clave": "web:071b513d-38b2-4f8a-9355-9f9c682ed960|x",
-   "cuando": "2026-12-10T12:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130998025975738864"
-  },
-  {
-   "clave": "web:0c7c907d-8ae2-4ab7-9ca1-65a413c763a6|x",
-   "cuando": "2026-12-10T12:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2131001996232540290"
-  },
-  {
-   "clave": "web:3745346c-5e61-4135-9ebe-b643c95cb550|x",
-   "cuando": "2026-12-10T12:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130990475997798832"
-  },
-  {
    "clave": "web:fc4b805b-a926-4c0b-b136-316a613a45ee|x",
    "cuando": "2026-12-10T12:40:14.000Z",
    "evento": "enviado",
@@ -20595,6 +20574,34 @@
    "cuando": "2026-12-17T19:00:31.000Z",
    "dueAt": "2026-12-17T19:02:02.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00434",
+   "cuando": "2026-12-17T19:40:15.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00434|x",
+   "cuando": "2026-12-17T19:40:15.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00434|tiktok",
+   "cuando": "2026-12-17T19:40:15.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b243aa092cfc3eb97a43a79",
+   "clave": "entrevistas:job00434|x",
+   "cuando": "2026-12-17T19:40:16.000Z",
+   "dueAt": "2026-12-17T19:42:36.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20810,6 +20817,7 @@
   "entrevistas:job00431": "2026-12-17T18:00:44.000Z",
   "entrevistas:job00432": "2026-12-17T18:40:21.000Z",
   "entrevistas:job00433": "2026-12-17T19:00:30.000Z",
+  "entrevistas:job00434": "2026-12-17T19:40:15.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
