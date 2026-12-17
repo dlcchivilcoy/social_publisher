@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 07:20 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 07:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 17/12/2026 07:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 2 | 3 | 3 | 0 | 0 | 6 |
+| Notas web | X | 15 | 2 | 4 | 2 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,24 +20,22 @@ Actualizado: 17/12/2026 07:20 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 15 con métricas · mediana vistas/impresiones 47 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 46 · likes 0
-- X · Notas web: 96 con métricas · mediana vistas/impresiones 26 · likes 0
+- X · Notas web: 91 con métricas · mediana vistas/impresiones 26 · likes 0
 - TikTok · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 234 · likes 1
 - TikTok · Reels del bot: 18 con métricas · mediana vistas/impresiones 409.5 · likes 3.5
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (2 esperando)
 - X · Notas web · La Liga Chivilcoyana cerró el 2026 con sus campeones y un doble festejo para Vil — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Super Copa Li.Ch.F.A.: El Olimpo y Mayorista El Chily van por la glor — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: El fútbol del Club Colón cerró el año con una gran fiesta para sus ch — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T09:06 recibido web:b33b722f-6649-4e9e-b2e2-15ecc9edd5b5|x 
 - 2026-12-17T09:06 recibido web:51df0080-9b0a-48dc-ba16-1c886d3d2474|x 
 - 2026-12-17T09:06 recibido web:2d026266-e27f-43ae-8ff5-e83358c35d39|x 
 - 2026-12-17T09:06 recibido web:0176ce2d-a132-48f0-af88-1a780d51e040|x 
@@ -62,3 +60,4 @@ Actualizado: 17/12/2026 07:20 (hora AR) · ACTIVO
 - 2026-12-17T10:00 programado web:0176ce2d-a132-48f0-af88-1a780d51e040|x 
 - 2026-12-17T10:20 enviado web:7611107a-0840-4985-8ff8-e000b953223e|x 
 - 2026-12-17T10:20 enviado web:7fa1929b-0758-4808-9484-5b2abaf52cac|x 
+- 2026-12-17T10:40 programado web:51df0080-9b0a-48dc-ba16-1c886d3d2474|x 
