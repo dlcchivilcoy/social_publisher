@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 15:40 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 16:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 17/12/2026 15:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (4 esperando)
+- TikTok · Recortes de entrevistas · Iván Bothin: El ahogamiento tarda menos de un minuto — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Walter Rosenberger: Carrera oficial vs cursos de coaching de 3 meses — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Sofía Speranza: grabado y estampado en vivo en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Rubén Cruz: Desfinancian la educación técnica en el país — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -36,10 +37,6 @@ Actualizado: 17/12/2026 15:40 (hora AR) · ACTIVO
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T12:40 enviado web:b33b722f-6649-4e9e-b2e2-15ecc9edd5b5|x 
-- 2026-12-17T12:40 enviado web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985|x 
-- 2026-12-17T13:20 recibido web:c0126553-13df-4223-a119-a3f2aa085b3f|x 
-- 2026-12-17T13:20 programado web:c0126553-13df-4223-a119-a3f2aa085b3f|x 
 - 2026-12-17T14:00 recibido web:4cbe23f8-ac92-4b41-b265-90c24213b091|x 
 - 2026-12-17T14:00 depurado web:4cbe23f8-ac92-4b41-b265-90c24213b091|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-17T14:00 enviado web:c0126553-13df-4223-a119-a3f2aa085b3f|x 
@@ -61,3 +58,7 @@ Actualizado: 17/12/2026 15:40 (hora AR) · ACTIVO
 - 2026-12-17T18:40 recibido entrevistas:job00432|tiktok 
 - 2026-12-17T18:40 enviado entrevistas:job00431|x 
 - 2026-12-17T18:40 programado entrevistas:job00432|x 
+- 2026-12-17T19:00 entrevista_aprobada entrevistas:job00433 
+- 2026-12-17T19:00 recibido entrevistas:job00433|x 
+- 2026-12-17T19:00 recibido entrevistas:job00433|tiktok 
+- 2026-12-17T19:00 programado entrevistas:job00433|x 

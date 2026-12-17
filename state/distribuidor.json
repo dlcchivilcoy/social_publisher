@@ -1336,6 +1336,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00432.mp4",
    "youtube_url": "https://youtu.be/g7K6s_Tc6PQ"
   },
+  "entrevistas:job00433": {
+   "descripcion": "Iván Bothin, impulsor de Papá Previene, advirtió en Chivilcoy sobre el riesgo en las piletas y la importancia de colocar cercos perimetrales de reja para proteger a los chicos.",
+   "duracion_seg": null,
+   "entrevistado": "Iván Bothin",
+   "generado": "2026-12-17T19:00:30.000Z",
+   "id": "entrevistas:job00433",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Iván Bothin: El ahogamiento tarda menos de un minuto",
+   "urgente": false,
+   "video_bytes": 25831013,
+   "video_mb": 24.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00433.mp4",
+   "youtube_url": "https://youtu.be/VddxwOyv6YM"
+  },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": {
    "categoria": "accidente_vial",
    "descripcion": "Una motocicleta y un automóvil colisionaron en la esquina de Riobamba y Paso. Los dos ocupantes del rodado menor sufrieron lesiones y debieron ser hospitalizados.",
@@ -9899,6 +9920,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00432.mp4",
    "viral": false
   },
+  "entrevistas:job00433|tiktok": {
+   "actualizado": "2026-12-17T19:00:30.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00433|tiktok",
+   "creado": "2026-12-17T19:00:30.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-17T19:00:30.000Z",
+   "id": "entrevistas:job00433",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Iván Bothin: El ahogamiento tarda menos de un minuto\n\nIván Bothin, impulsor de Papá Previene, advirtió en Chivilcoy sobre el riesgo en las piletas y la importancia de colocar cercos perimetrales de reja para proteger a los chicos.\n\nhttps://youtu.be/VddxwOyv6YM\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Iván Bothin: El ahogamiento tarda menos de un minuto",
+   "urgente": false,
+   "vence": "2026-12-19T19:00:30.000Z",
+   "video_bytes": 25831013,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00433.mp4",
+   "viral": false
+  },
+  "entrevistas:job00433|x": {
+   "actualizado": "2026-12-17T19:00:30.000Z",
+   "buffer_id": "6b24314fadff9e63dda4ddc6",
+   "clave": "entrevistas:job00433|x",
+   "creado": "2026-12-17T19:00:30.000Z",
+   "dueAt": "2026-12-17T19:02:02.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-17T19:00:30.000Z",
+   "id": "entrevistas:job00433",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:ahogamiento-bothin-ivan-menos-minuto-tarda",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Iván Bothin: El ahogamiento tarda menos de un minuto\n\nIván Bothin, impulsor de Papá Previene, advirtió en Chivilcoy sobre el riesgo en las piletas y la importancia de colocar cercos perimetrales de reja para proteger a los chicos.\n\nhttps://youtu.be/VddxwOyv6YM",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Iván Bothin: El ahogamiento tarda menos de un minuto",
+   "urgente": false,
+   "vence": "2026-12-17T21:00:30.000Z",
+   "video_bytes": 25831013,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00433.mp4",
+   "viral": false
+  },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x": {
    "actualizado": "2026-12-17T09:00:29.000Z",
    "buffer_id": "",
@@ -16370,32 +16447,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b1a819019d3d7db34a567da",
-   "clave": "web:071b513d-38b2-4f8a-9355-9f9c682ed960|x",
-   "cuando": "2026-12-10T10:40:16.000Z",
-   "dueAt": "2026-12-10T12:08:11.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1a864830ad9d1a7dd77bf4",
-   "clave": "web:0c7c907d-8ae2-4ab7-9ca1-65a413c763a6|x",
-   "cuando": "2026-12-10T11:00:25.000Z",
-   "dueAt": "2026-12-10T12:23:57.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:18312bee-8e95-4449-9a91-442acb194d17|x",
-   "cuando": "2026-12-10T11:20:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130983120346210534"
-  },
-  {
-   "clave": "web:62354e60-856e-4e73-bcc1-89f4d67f65a2|x",
-   "cuando": "2026-12-10T11:20:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130971601311084616"
-  },
-  {
    "clave": "web:8618db60-e502-410b-87ae-9eef650d1c8c|x",
    "cuando": "2026-12-10T11:20:25.000Z",
    "evento": "enviado",
@@ -20516,6 +20567,34 @@
    "cuando": "2026-12-17T18:40:30.000Z",
    "dueAt": "2026-12-17T18:42:00.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00433",
+   "cuando": "2026-12-17T19:00:30.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00433|x",
+   "cuando": "2026-12-17T19:00:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00433|tiktok",
+   "cuando": "2026-12-17T19:00:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b24314fadff9e63dda4ddc6",
+   "clave": "entrevistas:job00433|x",
+   "cuando": "2026-12-17T19:00:31.000Z",
+   "dueAt": "2026-12-17T19:02:02.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20730,6 +20809,7 @@
   "entrevistas:job00430": "2026-12-17T17:20:21.000Z",
   "entrevistas:job00431": "2026-12-17T18:00:44.000Z",
   "entrevistas:job00432": "2026-12-17T18:40:21.000Z",
+  "entrevistas:job00433": "2026-12-17T19:00:30.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
