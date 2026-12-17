@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-17T18:40:29.000Z"
+   "visto": "2026-12-17T20:00:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 15
+    "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-17T18:40:29.000Z"
+   "visto": "2026-12-17T20:00:20.000Z"
   }
  },
  "contenidos": {
@@ -9840,18 +9840,19 @@
    "viral": false
   },
   "entrevistas:job00432|x": {
-   "actualizado": "2026-12-17T18:40:29.000Z",
+   "actualizado": "2026-12-17T20:00:20.000Z",
    "buffer_id": "6b242c9ee9232525cb4f6e8d",
    "clave": "entrevistas:job00432|x",
    "creado": "2026-12-17T18:40:21.000Z",
    "dueAt": "2026-12-17T18:42:00.000Z",
+   "enviado": "2026-12-17T18:42:07.632Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-17T18:40:21.000Z",
    "id": "entrevistas:job00432",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133633858117448064",
    "nota_url": "",
    "noticia": "titulo:carrera-coaching-cursos-meses-oficial-rosenberger-walter",
    "origen": "entrevistas",
@@ -9896,18 +9897,19 @@
    "viral": false
   },
   "entrevistas:job00433|x": {
-   "actualizado": "2026-12-17T19:00:30.000Z",
+   "actualizado": "2026-12-17T20:00:20.000Z",
    "buffer_id": "6b24314fadff9e63dda4ddc6",
    "clave": "entrevistas:job00433|x",
    "creado": "2026-12-17T19:00:30.000Z",
    "dueAt": "2026-12-17T19:02:02.000Z",
+   "enviado": "2026-12-17T19:07:54.236Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-17T19:00:30.000Z",
    "id": "entrevistas:job00433",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133640344470278249",
    "nota_url": "",
    "noticia": "titulo:ahogamiento-bothin-ivan-menos-minuto-tarda",
    "origen": "entrevistas",
@@ -9952,18 +9954,19 @@
    "viral": false
   },
   "entrevistas:job00434|x": {
-   "actualizado": "2026-12-17T19:40:15.000Z",
+   "actualizado": "2026-12-17T20:00:20.000Z",
    "buffer_id": "6b243aa092cfc3eb97a43a79",
    "clave": "entrevistas:job00434|x",
    "creado": "2026-12-17T19:40:15.000Z",
    "dueAt": "2026-12-17T19:42:36.000Z",
+   "enviado": "2026-12-17T19:42:50.765Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-17T19:40:15.000Z",
    "id": "entrevistas:job00434",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133649138503807267",
    "nota_url": "",
    "noticia": "titulo:alberto-carreras-conservatorio-folclore-nuevas-williams",
    "origen": "entrevistas",
@@ -16450,28 +16453,6 @@
  },
  "registro": [
   {
-   "clave": "web:fc4b805b-a926-4c0b-b136-316a613a45ee|x",
-   "cuando": "2026-12-10T12:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130986699748413495"
-  },
-  {
-   "clave": "web:3fee8411-5d50-47b5-96b3-cbd99103bc59|x",
-   "cuando": "2026-12-10T13:20:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:f1795120-00de-4124-b4c2-164e5c49e42e|x",
-   "cuando": "2026-12-10T13:20:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "buffer_id": "6b1aa71938deec51eebbfc0e",
    "clave": "web:f1795120-00de-4124-b4c2-164e5c49e42e|x",
    "cuando": "2026-12-10T13:20:26.000Z",
@@ -20602,6 +20583,24 @@
    "cuando": "2026-12-17T19:40:16.000Z",
    "dueAt": "2026-12-17T19:42:36.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00432|x",
+   "cuando": "2026-12-17T20:00:23.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133633858117448064"
+  },
+  {
+   "clave": "entrevistas:job00433|x",
+   "cuando": "2026-12-17T20:00:23.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133640344470278249"
+  },
+  {
+   "clave": "entrevistas:job00434|x",
+   "cuando": "2026-12-17T20:00:23.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133649138503807267"
   }
  ],
  "tandas": {
@@ -20639,7 +20638,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-17",
- "ultima_sync": "2026-12-17T18:40:29.000Z",
+ "ultima_sync": "2026-12-17T20:00:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",

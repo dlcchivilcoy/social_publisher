@@ -1,10 +1,10 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 16:40 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 17:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 3 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -13,7 +13,7 @@ Actualizado: 17/12/2026 16:40 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -38,9 +38,6 @@ Actualizado: 17/12/2026 16:40 (hora AR) · ACTIVO
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T16:20 depurado web:ed06f49e-d6b4-4903-b57e-090178b516f6|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-17T16:40 recibido web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x 
-- 2026-12-17T16:40 depurado web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-17T17:20 entrevista_aprobada entrevistas:job00430 
 - 2026-12-17T17:20 recibido entrevistas:job00430|x 
 - 2026-12-17T17:20 recibido entrevistas:job00430|tiktok 
@@ -63,3 +60,6 @@ Actualizado: 17/12/2026 16:40 (hora AR) · ACTIVO
 - 2026-12-17T19:40 recibido entrevistas:job00434|x 
 - 2026-12-17T19:40 recibido entrevistas:job00434|tiktok 
 - 2026-12-17T19:40 programado entrevistas:job00434|x 
+- 2026-12-17T20:00 enviado entrevistas:job00432|x 
+- 2026-12-17T20:00 enviado entrevistas:job00433|x 
+- 2026-12-17T20:00 enviado entrevistas:job00434|x 
