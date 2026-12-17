@@ -287,6 +287,39 @@ chequear("horarios: un grupo con una sola hora no recibe una recomendación de c
          not hs["Policiales"]["recomendacion"].startswith("probar"), hs["Policiales"])
 chequear("seguidores netos de la semana", r["cuenta"]["neto"] is not None and r["cuenta"]["bajas"] > 0)
 
+# ------------------------------------------------------------------ 6.b lo corregido el 16/12/2026
+_d = {"cuentas": {"facebook": {"2026-12-06": {"seguidores": 100}, "2026-12-13": {"seguidores": 900}}},
+      "diario": {"facebook": {f"2026-12-{x:02d}": {"nuevos": 20, "bajas": 2} for x in range(7, 14)}}}
+chequear("el neto es nuevos menos bajas, no la resta de dos fotos",
+         A.cuenta(_d, "facebook", date(2026, 12, 7), date(2026, 12, 14))["neto"] == 126)
+chequear("sin las bajas, el neto sigue saliendo de los seguidores",
+         A.cuenta(dict(_d, diario={}), "facebook", date(2026, 12, 7), date(2026, 12, 14))["neto"] == 800)
+chequear("la tapa y el clima van en Servicios aunque lleven 📰",
+         all(ET.origen_por_texto(x, "foto")[0].startswith("Servicios") for x in
+             ("📰 Tapa de hoy — lunes 7 de diciembre", "☀️ El clima hoy en Chivilcoy"))
+         and ET.origen_por_texto("📰 Racing ganó", "foto")[0].startswith("Notas del diario"))
+_idx = ET.indice({"publicados.json": {"u": {"titular": "T", "fb_youtube": {"id": "P_77"}}},
+                  "nacionales.json": {"piezas": {"v": {"categoria": "policiales", "prueba": "policiales",
+                                                       "ig_prueba": {"id": "5", "facebook": {"id": "P_88"}}}}}})
+chequear("las copias en Facebook de los reels de prueba y lo que iba con el Short quedan bien etiquetados",
+         _idx["77"]["origen"] == "Policiales" and _idx["88"]["origen"] == ET.COPIA_POLICIALES
+         and _idx["5"]["origen"] == ET.PRUEBA_POLICIALES)
+
+
+def _p(origen, formato, rend, cat="politica", hora=10):
+    return {"origen": origen, "formato": formato, "_rend": rend, "categoria": cat, "hora": hora, "fecha": "2026-12-10"}
+
+
+_cat = lambda p: p["categoria"]                                                              # noqa: E731
+_mez = [_p("Entrevistas", "reel", 3)] * 4 + [_p("Mañana", "foto", 1)] * 4
+_mf = A.mejor_formato(_mez, _cat, misma_corrida=True)[0]
+chequear("no recomienda un formato comparando corridas distintas", not _mf["cambiar"] and "distinta" in _mf["veredicto"])
+_mf = A.mejor_formato(_mez + [_p("Mañana", "reel", 0.5)] * 4, _cat, misma_corrida=True)[0]
+chequear("con los dos formatos en la misma corrida compara solo esa", _mf["mejor"] == "foto"
+         and _mf["formatos"]["reel"][0] == 0.5)
+_dep = [_p("C", "foto", 4, "deportes", 10)] * 10 + [_p("C", "foto", 1, "politica", 8)] * 30
+chequear("una hora que es casi toda de un tema no se recomienda", A.horarios(_dep)[0]["mejor_hora"] != 10)
+
 # ------------------------------------------------------------------ 7. el mail
 html_ = INF.html_informe(inf)
 chequear("el informe se arma: secciones y sin IA", all(t in html_ for t in ("Qué subió, qué bajó y por qué", "Seguidores: por qué",

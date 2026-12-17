@@ -93,3 +93,13 @@ El destino del mail es `METRICAS_EMAIL` (si no está, `VIDEOS_NOTIFY_EMAIL` y si
 - **«Please reduce the amount of data»** al listar reels de Facebook: se pide la misma página más chica.
 - **La primera foto mira 5 semanas para atrás**, para que el primer informe ya tenga con qué comparar.
   Esos posteos viejos se midieron con más de 48 h (figura en `edad_h`).
+
+## Correcciones del 16/12/2026
+
+- Seguidores netos = nuevos − los que se fueron (datos diarios de Meta). Antes era la resta de dos fotos tomadas a
+  distinta hora. Si Meta no da las bajas, se sigue usando la resta.
+- «Los 5 mejores»: los que llegan al tope del puntaje se ordenan por vistas.
+- La tapa y el clima van en Servicios; las copias en Facebook de los reels de prueba y los policiales que salían con el
+  enlace del Short quedan en su grupo.
+- El consejo de formato por categoría compara solo dentro de la misma corrida.
+- Una hora se recomienda con 8 posteos o más, y si no es casi todo de un mismo tema.

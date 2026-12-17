@@ -2651,6 +2651,24 @@ def _placas_carrusel_corr(fotos: list, clave: str, volanta: str, titular: str, t
     return placas
 
 
+def _portada_fb_corr(fotos: list, clave: str, volanta: str, titular: str, texto: str, bajada: str,
+                     tema: str) -> Path | None:
+    """La portada del carrusel para Facebook (16/12/2026): la misma de Instagram, sin «01» ni «Deslizá y seguí
+    leyendo», porque ahí va sola (como las notas de la mañana). None si falla: sale la de Instagram."""
+    try:
+        from carrusel_notas import _carrusel_explicativo, portada_sin_placa
+        cuerpo = [p.strip() for p in (texto or "").split("\n") if p.strip()]
+        sola = ((get("CORR_PORTADA_PLACA") or "1").strip().lower() not in ("0", "no", "false", "off")
+                and portada_sin_placa(fotos[0]))
+        return Path(_carrusel_explicativo(
+            {"image": str(fotos[0]), "key": f"corresponsal:{clave}:fb"}, volanta, titular, cuerpo,
+            bajada or (cuerpo[0] if cuerpo else ""), _site(), tema=tema, numerar=False, portada_sola=sola,
+            escribir=lambda v, t, c: [{"titulo": titular, "texto": bajada or titular}])[0])
+    except Exception as e:  # noqa: BLE001
+        logger.warning(f"[facebook] no pude armar la portada sin numerar ({e}); va la de Instagram.")
+        return None
+
+
 def _hoja_carrusel(placas: list, slug: str) -> str:
     """Las placas en fila, en una imagen subida a Wix, para verlas en el mail de revisión. "" si falla."""
     try:
@@ -3047,7 +3065,9 @@ def _corresponsal_foto_publish(fila: dict, dry_run: bool) -> None:
         except Exception as e:
             estado["wix"] = f"falló: {e}"; logger.error(f"[wix] FALLÓ: {e}")
     if carrusel:
-        _publicar_carrusel_corr(placas, fotos[0], caption, post_url, plats, estado, fila)
+        portada_fb = (_portada_fb_corr(fotos, fila["file"], volanta, titular, texto, bajada_reel or resumen,
+                                       fila.get("tema_carrusel") or "claro") if "facebook" in plats else None)
+        _publicar_carrusel_corr(placas, fotos[0], caption, post_url, plats, estado, fila, portada_fb)
     # 3) Reel a Instagram y Facebook con el caption.
     if "instagram" in plats and reel_url:
         try:
@@ -3110,10 +3130,13 @@ def _corresponsal_foto_publish(fila: dict, dry_run: bool) -> None:
 
 
 def _publicar_carrusel_corr(placas: list, foto: Path, caption: str, post_url: str, plats,
-                            estado: dict, fila: dict) -> None:
+                            estado: dict, fila: dict, portada_fb=None) -> None:
     """El corresponsal en formato carrusel (3/11/2026), como las notas de la mañana: el carrusel
-    explicativo en Instagram, la FOTO con el link de la nota en Facebook (Facebook no lee la foto
-    de una nota recién publicada; ver fb-preview) y la portada como historia en las dos."""
+    explicativo en Instagram, una FOTO con el link de la nota en Facebook (Facebook no lee la foto
+    de una nota recién publicada; ver fb-preview) y la portada como historia en las dos.
+    16/12/2026, pedido del usuario: en Facebook la foto es la PORTADA del carrusel de Instagram (con la
+    placa y el titular; un afiche vertical o cuadrado va solo, como allá). CORR_FB_PLACA=0 vuelve a la
+    foto del vecino sin placa."""
     if "instagram" in plats:
         try:
             res = instagram.publish_carousel(caption, placas)
@@ -3129,13 +3152,15 @@ def _publicar_carrusel_corr(placas: list, foto: Path, caption: str, post_url: st
             # corrida no armó ningún video antes → «No such file or directory» y Facebook quedaba sin publicar.
             WORK_DIR.mkdir(parents=True, exist_ok=True)
             jpg = WORK_DIR / f"fb_{_slug(fila['file'])}.jpg"
-            img =ImageOps.exif_transpose(Image.open(foto)).convert("RGB")
+            placa = portada_fb or (placas[0] if placas else None)
+            con_placa = bool(placa) and (get("CORR_FB_PLACA") or "1").strip() != "0" and Path(placa).is_file()
+            img = ImageOps.exif_transpose(Image.open(placa if con_placa else foto)).convert("RGB")
             img.thumbnail((2048, 2048))
             img.save(jpg, quality=90)
             res = facebook.publish(_caption_fb(caption, post_url), jpg)
             fila["fb_post_id"] = (res or {}).get("id", "") if isinstance(res, dict) else ""
             estado["facebook"] = "ok"
-            logger.info("[facebook] foto + link OK")
+            logger.info(f"[facebook] {'portada del carrusel' if con_placa else 'foto'} + link OK")
         except Exception as e:  # noqa: BLE001
             estado["facebook"] = f"falló: {e}"; logger.error(f"[facebook] foto FALLÓ: {e}")
     # 13/11/2026, pedido del usuario: «sacar las historias sobre carruseles, dejar solo reels».

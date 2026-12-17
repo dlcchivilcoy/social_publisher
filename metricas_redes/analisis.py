@@ -27,7 +27,7 @@ PESOS = {"vistas": 1, "alcance": 1, "likes": 1, "comentarios": 2, "compartidas":
          "guardados": 2, "seguidores": 4}
 TOPE_RATIO = 10
 MIN_N = 3                 # posteos mínimos de un grupo para entrar en un ranking
-MIN_N_HORA = 5            # posteos mínimos en una hora para recomendar pasarse a esa hora
+MIN_N_HORA = 8            # posteos mínimos en una hora para recomendar pasarse a esa hora
 VENTAJA = 1.15            # cuánto mejor tiene que rendir algo para recomendar cambiarlo
 DIAS_RANKING = 28
 DIAS_REGRESION = 35
@@ -134,6 +134,10 @@ def cuenta(d, red, ini: date, fin: date) -> dict:
     for k in ("nuevos", "bajas", "alcance", "vistas", "interacciones", "visitas_perfil", "compartidas", "guardados"):
         vals = [(diario.get(x) or {}).get(k) for x in dias]
         out[k] = suma(vals) if sum(1 for v in vals if isinstance(v, (int, float))) >= 5 else None
+    # 16/12/2026: el neto es lo que dice Meta día por día (nuevos − los que se fueron). La resta entre dos fotos de
+    # los seguidores mezclaba horas: la planilla se arma de madrugada y la foto del cierre podía ser de otro momento.
+    if out["nuevos"] is not None and out["bajas"] is not None:
+        out["neto"] = out["nuevos"] - out["bajas"]
     return out
 
 
@@ -302,10 +306,28 @@ def ranking(posteos, m, clave=tipo_de, n_min=MIN_N) -> list:
     return sorted(filas, key=lambda x: -x[1])
 
 
-def mejor_formato(posteos, clave) -> list:
-    """Por grupo (categoría u origen): el rendimiento de cada formato y el veredicto."""
+def _corridas_con_dos_formatos(ps) -> set:
+    """Las corridas donde el mismo tipo de nota salió en más de un formato (MIN_N o más de cada uno)."""
+    salida = set()
+    for origen, po in grupos(ps, lambda p: p.get("origen")).items():
+        con = [f for f, pf in grupos(po, lambda p: p.get("formato")).items()
+               if sum(1 for p in pf if p.get("_rend") is not None) >= MIN_N]
+        if len(con) > 1:
+            salida.add(origen)
+    return salida
+
+
+def mejor_formato(posteos, clave, misma_corrida: bool = False) -> list:
+    """Por grupo (categoría u origen): el rendimiento de cada formato y el veredicto. Con `misma_corrida` el consejo
+    sale solo de las corridas que usan los dos formatos (16/12/2026: «Política: conviene reel» comparaba entrevistas
+    en video con las notas de la mañana, que son otra cosa)."""
     out = []
     for g, ps in sorted(grupos(posteos, clave).items()):
+        de_corridas = None
+        if misma_corrida and len({p.get("formato") for p in ps}) > 1:
+            de_corridas = _corridas_con_dos_formatos(ps)
+            if de_corridas:
+                ps = [p for p in ps if p.get("origen") in de_corridas]
         por_formato = {}
         for f, pf in grupos(ps, lambda p: p.get("formato")).items():
             r = [p["_rend"] for p in pf if p.get("_rend") is not None]
@@ -314,7 +336,9 @@ def mejor_formato(posteos, clave) -> list:
         if not por_formato:
             continue
         orden = sorted(por_formato.items(), key=lambda kv: -kv[1][0])
-        if len(orden) == 1:
+        if de_corridas == set() and len(orden) > 1:
+            veredicto = "no se puede comparar: cada formato sale de una corrida distinta"
+        elif len(orden) == 1:
             veredicto = f"solo hay {ET.FORMATOS.get(orden[0][0], orden[0][0]).lower()}: no hay contra qué comparar"
         elif orden[0][1][0] >= orden[1][1][0] * VENTAJA:
             veredicto = (f"conviene {ET.FORMATOS.get(orden[0][0], orden[0][0]).lower()} "
@@ -325,7 +349,7 @@ def mejor_formato(posteos, clave) -> list:
         usado = max(por_formato.items(), key=lambda kv: kv[1][1])[0]
         out.append({"grupo": g, "formatos": {f: v for f, v in orden}, "veredicto": veredicto,
                     "mas_usado": usado, "mejor": orden[0][0],
-                    "cambiar": len(orden) > 1 and orden[0][0] != usado and orden[0][1][0] >= por_formato[usado][0] * VENTAJA})
+                    "cambiar": de_corridas != set() and len(orden) > 1 and orden[0][0] != usado and orden[0][1][0] >= por_formato[usado][0] * VENTAJA})
     return out
 
 
@@ -339,6 +363,19 @@ def cuanto_mas(a: float, b: float) -> str:
     if r >= 1.9:
         return "rinde el doble" if r < 2.5 else "rinde dos veces y media"
     return f"rinde {round((r - 1) * 100)} % más"
+
+
+def _un_solo_tema(posteos, hora) -> bool:
+    """¿Lo de esa hora es casi todo de un tema que en el resto del día no pesa tanto? Ahí rinde el tema, no la hora
+    (16/12/2026: «probar más a las 10 h» salía de 10 posteos, 9 de deportes)."""
+    de_hora = [p.get("categoria") for p in posteos if p["hora"] == hora]
+    if not de_hora:
+        return False
+    tema = max(set(de_hora), key=de_hora.count)
+    resto = [p.get("categoria") for p in posteos if p["hora"] != hora]
+    if not resto or de_hora.count(tema) < 0.7 * len(de_hora):
+        return False
+    return resto.count(tema) < 0.5 * len(resto)
 
 
 def horarios(posteos, clave=lambda p: p.get("origen"), desde: str = "") -> list:
@@ -357,7 +394,7 @@ def horarios(posteos, clave=lambda p: p.get("origen"), desde: str = "") -> list:
         for p in recientes:
             cuenta_h[p["hora"]] = cuenta_h.get(p["hora"], 0) + 1
         habituales = sorted(cuenta_h, key=lambda h: -cuenta_h[h])[:3]
-        validas = {h: v for h, v in horas.items() if v[1] >= MIN_N_HORA}
+        validas = {h: v for h, v in horas.items() if v[1] >= MIN_N_HORA and not _un_solo_tema(con, h)}
         mejor = max(validas, key=lambda h: validas[h][0]) if validas else None
         base = mediana([p["_rend"] for p in con])
         recomendacion = ""
@@ -406,12 +443,15 @@ def informe(d: dict, hoy: date) -> dict:
         r["rankings"] = {m: ranking(hist_red, m) for m, _ in METRICAS + NEGATIVAS if tiene(hist_red, m, 0.3)}
         r["rankings_corrida"] = {m: ranking(hist_red, m, clave=lambda p: p.get("origen")) for m, _ in METRICAS
                                  if tiene(hist_red, m, 0.3)}
-        r["formato_categoria"] = mejor_formato(hist_red, lambda p: ET.nombre_categoria(p.get("categoria")))
+        r["formato_categoria"] = mejor_formato(hist_red, lambda p: ET.nombre_categoria(p.get("categoria")),
+                                               misma_corrida=True)
         r["formato_corrida"] = mejor_formato(hist_red, lambda p: p.get("origen"))
         r["horarios"] = horarios(hist_red, desde=ini.isoformat())
         r["horas_general"] = horarios(hist_red, clave=lambda p: "Todas las publicaciones", desde=ini.isoformat())
         con = [p for p in act if p.get("_rend") is not None]
-        r["mejores"] = sorted(con, key=lambda p: -p["_rend"])[:5]
+        # El puntaje tiene tope: los que explotan empatan. Entre ellos mandan las vistas (16/12/2026: el de 114.471
+        # vistas de Facebook había quedado afuera de los cinco).
+        r["mejores"] = sorted(con, key=lambda p: (-p["_rend"], -(valor(p, "vistas") or 0)))[:5]
         r["peores"] = sorted(con, key=lambda p: p["_rend"])[:5]
         r["rend_semana"], r["rend_semana_ant"] = mediana([p["_rend"] for p in con]), mediana(
             [p["_rend"] for p in ant if p.get("_rend") is not None])

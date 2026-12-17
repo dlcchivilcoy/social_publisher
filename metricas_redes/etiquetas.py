@@ -110,7 +110,8 @@ def indice(registros: dict) -> dict:
             continue
         et = {"origen": "Policiales", "categoria": "policiales", "titulo": e.get("titular") or "",
               "km": e.get("distancia_km"), "localidad": e.get("lugar_hecho") or e.get("localidad") or ""}
-        poner([(e.get("instagram") or {}).get("id"), (e.get("facebook") or {}).get("id")], et)
+        # `fb_youtube`: el posteo de Facebook que sale cuando no salió como reel (el link al Short o la foto).
+        poner([(e.get(k) or {}).get("id") for k in ("instagram", "facebook", "fb_youtube")], et)
         # 18/11/2026: los reels de prueba aparte («separá lo de reels virales y reels de prueba para mediciones»):
         # Instagram se los muestra primero a los que NO siguen la cuenta, no se comparan con el resto.
         poner([(e.get("ig_prueba") or {}).get("id")], dict(et, origen=PRUEBA_POLICIALES))
@@ -127,6 +128,9 @@ def indice(registros: dict) -> dict:
             poner([(e.get("ig_prueba") or {}).get("id")],
                   dict(et, origen=PRUEBA_POLICIALES if grupo == "policiales" else PRUEBA_VIRALES))
             et = dict(et, origen=COPIA_POLICIALES if grupo == "policiales" else VIRALES)
+            # La copia de la noche se guarda adentro de ig_prueba, no en `facebook` (16/12/2026: caía en «Notas locales»).
+            fb = (e.get("ig_prueba") or {}).get("facebook")
+            poner([fb.get("id") if isinstance(fb, dict) else None], et)
         elif cat == "virales":
             et = dict(et, origen=VIRALES)
         poner([(e.get("instagram") or {}).get("id"), (e.get("facebook") or {}).get("id")], et)
@@ -154,13 +158,15 @@ def origen_por_texto(texto: str, formato: str) -> tuple:
     t = texto or ""
     p = _plano(t)
     primera = t.strip().split("\n", 1)[0]
+    if "tapa de hoy" in p[:120] or "edicion de hoy" in p[:120] or "el clima hoy en" in p[:120]:
+        return "Servicios (tapa, farmacias, clima, sepelios)", "servicios"      # antes del 📰: la tapa también lo lleva
     if "📰" in t[:200]:
         return "Notas del diario (carrusel de la mañana)", None
     if p.startswith("🌾 el campo hoy") or "el campo hoy" in p[:40]:
         return "Agro · datos del día (colab)", "agro"
     if "farmacias de turno" in p[:200]:
         return "Servicios (tapa, farmacias, clima, sepelios)", "servicios"
-    if "sepelios" in p[:120] or "tapa de hoy" in p[:120] or "edicion de hoy" in p[:120]:
+    if "sepelios" in p[:120]:
         return "Servicios (tapa, farmacias, clima, sepelios)", "servicios"
     if "youtube.com" in p or "youtu.be" in p:
         return "Videos de YouTube en Facebook", None
