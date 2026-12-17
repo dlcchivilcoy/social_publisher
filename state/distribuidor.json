@@ -14,11 +14,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 4,
-    "sent": 1
+    "scheduled": 0,
+    "sent": 5
    },
    "pausado": false,
-   "visto": "2026-12-17T21:20:34.000Z"
+   "visto": "2026-12-17T22:40:13.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,31 +30,10 @@
     "sent": 15
    },
    "pausado": false,
-   "visto": "2026-12-17T21:20:34.000Z"
+   "visto": "2026-12-17T22:40:13.000Z"
   }
  },
  "contenidos": {
-  "bot:video_claudia_mxdc762es7mn_01.mp4": {
-   "descripcion": "El Centro de Formación Profesional N° 401 llevará a cabo su acto de egresados el próximo 17 de diciembre, oportunidad en la que los estudiantes que completaron sus trayectos formativos recibirán sus correspondientes certificaciones.\n\nEn este marco, desde Diario La Campaña y Radio del Centro dialogamos con el director de la institución educativa, Sebastián García, para conocer los detalles organizativos de la jornada y el balance del ciclo lectivo que concluye.",
-   "duracion_seg": 106.4,
-   "generado": "2026-12-07T14:18:32.000Z",
-   "id": "bot:video_claudia_mxdc762es7mn_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "El Centro de Formación Profesional 401 realizará su acto de egresados",
-   "urgente": false,
-   "video_bytes": 7466526,
-   "video_mb": 7.1,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_17d77362c460e4cb.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/JwPpytlsEgE"
-  },
   "bot:video_claudia_mxeqraiit8gj_01.mp4": {
    "descripcion": "La comunidad de la Parroquia Nuestra Señora del Carmen se prepara para celebrar el Día de la Inmaculada Concepción de la Virgen María con una serie de actividades religiosas programadas para este martes 8 de diciembre.\n\nSegún se informó, la jornada comenzará con la tradicional procesión por las inmediaciones del templo, para dar paso luego a la celebración de la Santa Misa.\n\nLas ceremonias estarán a cargo del párroco Federico Lagoa, quien encabezará los oficios religiosos junto a los fieles y vecinos que se acerquen a participar de esta festividad litúrgica.",
    "duracion_seg": 176.7,
@@ -411,69 +390,6 @@
    "video_mb": 10.6,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_bc767af75e20cc43.mp4",
    "youtube_url": "https://www.youtube.com/shorts/fWDd8QZFSPg"
-  },
-  "entrevistas:job00388": {
-   "descripcion": "El diputado nacional Eduardo Falcone cuestionó la suba de tarifas en la Ruta 5 hacia Chivilcoy y denunció que se autorizó afirmando falsamente que las obras de bacheo de Corredores Viales estaban terminadas.",
-   "duracion_seg": null,
-   "entrevistado": "Eduardo Falcone",
-   "generado": "2026-12-07T17:40:13.000Z",
-   "id": "entrevistas:job00388",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Eduardo Falcone: el polémico aumento del peaje en Ruta 5",
-   "urgente": false,
-   "video_bytes": 32039389,
-   "video_mb": 30.6,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00388.mp4",
-   "youtube_url": "https://youtu.be/00D9Gw_U7rE"
-  },
-  "entrevistas:job00389": {
-   "descripcion": "Fredy Simone, presidente de FACMA, analizó la situación del sector en Chivilcoy y remarcó la falta de créditos accesibles para renovar equipos. Explicó que la baja rentabilidad del productor y la imposibilidad de comprar al contado paralizan las inversiones.",
-   "duracion_seg": null,
-   "entrevistado": "Fredy Simone",
-   "generado": "2026-12-07T18:20:19.000Z",
-   "id": "entrevistas:job00389",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Fredy Simone: por qué se frenó la compra de maquinaria agrícola",
-   "urgente": false,
-   "video_bytes": 15795804,
-   "video_mb": 15.1,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00389.mp4",
-   "youtube_url": "https://youtu.be/4RkEsBjLLNg"
-  },
-  "entrevistas:job00390": {
-   "descripcion": "En diálogo con Radio del Centro de Chivilcoy, el cicloviajero Gabriel Pérez, creador de 'Wabicleta', describió la impresionante geografía de Islandia con volcanes y glaciares. Además, comparó esos paisajes con el sur argentino, destino al que todavía proyecta llegar.",
-   "duracion_seg": null,
-   "entrevistado": "Gabriel Pérez",
-   "generado": "2026-12-07T19:00:18.000Z",
-   "id": "entrevistas:job00390",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Gabriel Pérez: el país que le voló la cabeza en bicicleta",
-   "urgente": false,
-   "video_bytes": 15805524,
-   "video_mb": 15.1,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00390.mp4",
-   "youtube_url": "https://youtu.be/bZebRUjfKNM"
   },
   "entrevistas:job00391": {
    "descripcion": "En Chivilcoy, la profesora en Letras y escritora Jimena Villar explicó cómo los relatos populares cambian con el tiempo y reveló la versión original de La Cenicienta. También destacó su objetivo de inquietar al público a través de sus historias.",
@@ -5474,45 +5390,6 @@
   }
  },
  "publicaciones": {
-  "bot:video_claudia_mxdc762es7mn_01.mp4|tiktok": {
-   "actualizado": "2026-12-07T22:40:13.000Z",
-   "buffer_id": "6b171e6b5e784f6756d3ec74",
-   "categoria": "",
-   "clave": "bot:video_claudia_mxdc762es7mn_01.mp4|tiktok",
-   "creado": "2026-12-07T14:20:14.000Z",
-   "dueAt": "2026-12-07T21:23:33.000Z",
-   "enviado": "2026-12-07T21:25:28.259Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-07T14:18:32.000Z",
-   "id": "bot:video_claudia_mxdc762es7mn_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7716675906013629717",
-   "metricas": {
-    "averageTimeWatched": 2.49,
-    "comments": 0,
-    "engagementRate": 0.63,
-    "reach": 156,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 8.48,
-    "views": 160
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "El Centro de Formación Profesional 401 realizará su acto de egresados\n\nLos estudiantes que completaron sus trayectos formativos recibirán sus correspondientes certificaciones el próximo 17 de diciembre. El director de la institución educativa, Sebastián García, dialogó con Diario La Campaña y Radio del Centro para brindar los detalles organizativos y el balance del ciclo lectivo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "El Centro de Formación Profesional 401 realizará su acto de egresados",
-   "urgente": false,
-   "vence": "2026-12-09T14:18:32.000Z",
-   "video_bytes": 7466526,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_17d77362c460e4cb.mp4",
-   "viral": false
-  },
   "bot:video_claudia_mxeqraiit8gj_01.mp4|tiktok": {
    "actualizado": "2026-12-08T22:20:25.000Z",
    "buffer_id": "6b186ff1e675fd7b1e56ff23",
@@ -6756,123 +6633,6 @@
    "vence": "2026-12-15T16:46:38.000Z",
    "video_bytes": 11139372,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_bc767af75e20cc43.mp4",
-   "viral": false
-  },
-  "entrevistas:job00388|tiktok": {
-   "actualizado": "2026-12-07T22:40:13.000Z",
-   "buffer_id": "6b171e77c7bbb13d81dbfc70",
-   "categoria": "",
-   "clave": "entrevistas:job00388|tiktok",
-   "creado": "2026-12-07T17:40:13.000Z",
-   "dueAt": "2026-12-07T22:23:57.000Z",
-   "enviado": "2026-12-07T22:25:44.561Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-07T17:40:13.000Z",
-   "id": "entrevistas:job00388",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7716691471096646920",
-   "metricas": {
-    "averageTimeWatched": 12.61,
-    "comments": 2,
-    "engagementRate": 1.55,
-    "reach": 754,
-    "reactions": 10,
-    "shares": 0,
-    "totalTimeWatched": 251,
-    "views": 773
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Eduardo Falcone: el polémico aumento del peaje en Ruta 5\n\nEl diputado nacional Eduardo Falcone cuestionó la suba de tarifas en la Ruta 5 hacia Chivilcoy y denunció que se autorizó afirmando falsamente que las obras de bacheo de Corredores Viales estaban terminadas.\n\nhttps://youtu.be/00D9Gw_U7rE\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Eduardo Falcone: el polémico aumento del peaje en Ruta 5",
-   "urgente": false,
-   "vence": "2026-12-09T17:40:13.000Z",
-   "video_bytes": 32039389,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00388.mp4",
-   "viral": false
-  },
-  "entrevistas:job00389|tiktok": {
-   "actualizado": "2026-12-07T22:40:13.000Z",
-   "buffer_id": "6b171e6f509b37cfc28227f6",
-   "categoria": "",
-   "clave": "entrevistas:job00389|tiktok",
-   "creado": "2026-12-07T18:20:19.000Z",
-   "dueAt": "2026-12-07T22:03:05.000Z",
-   "enviado": "2026-12-07T22:05:59.943Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-07T18:20:19.000Z",
-   "id": "entrevistas:job00389",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7716686377617820929",
-   "metricas": {
-    "averageTimeWatched": 4.29,
-    "comments": 0,
-    "engagementRate": 0,
-    "reach": 97,
-    "reactions": 0,
-    "shares": 0,
-    "totalTimeWatched": 11.13,
-    "views": 98
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Fredy Simone: por qué se frenó la compra de maquinaria agrícola\n\nFredy Simone, presidente de FACMA, analizó la situación del sector en Chivilcoy y remarcó la falta de créditos accesibles para renovar equipos. Explicó que la baja rentabilidad del productor y la imposibilidad de comprar al contado paralizan las inversiones.\n\nhttps://youtu.be/4RkEsBjLLNg\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Fredy Simone: por qué se frenó la compra de maquinaria agrícola",
-   "urgente": false,
-   "vence": "2026-12-09T18:20:19.000Z",
-   "video_bytes": 15795804,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00389.mp4",
-   "viral": false
-  },
-  "entrevistas:job00390|tiktok": {
-   "actualizado": "2026-12-07T22:40:13.000Z",
-   "buffer_id": "6b171e6cbbabb1bf77b472a5",
-   "categoria": "",
-   "clave": "entrevistas:job00390|tiktok",
-   "creado": "2026-12-07T19:00:18.000Z",
-   "dueAt": "2026-12-07T21:43:13.000Z",
-   "enviado": "2026-12-07T21:44:58.362Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-07T19:00:18.000Z",
-   "id": "entrevistas:job00390",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7716680967578029332",
-   "metricas": {
-    "averageTimeWatched": 4.24,
-    "comments": 0,
-    "engagementRate": 0,
-    "reach": 192,
-    "reactions": 0,
-    "shares": 0,
-    "totalTimeWatched": 17.65,
-    "views": 195
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Gabriel Pérez: el país que le voló la cabeza en bicicleta\n\nEn diálogo con Radio del Centro de Chivilcoy, el cicloviajero Gabriel Pérez, creador de 'Wabicleta', describió la impresionante geografía de Islandia con volcanes y glaciares. Además, comparó esos paisajes con el sur argentino, destino al que todavía proyecta llegar.\n\nhttps://youtu.be/bZebRUjfKNM\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Gabriel Pérez: el país que le voló la cabeza en bicicleta",
-   "urgente": false,
-   "vence": "2026-12-09T19:00:18.000Z",
-   "video_bytes": 15805524,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00390.mp4",
    "viral": false
   },
   "entrevistas:job00391|tiktok": {
@@ -9731,19 +9491,20 @@
    "viral": false
   },
   "entrevistas:job00430|tiktok": {
-   "actualizado": "2026-12-17T21:00:22.000Z",
+   "actualizado": "2026-12-17T22:40:13.000Z",
    "buffer_id": "6b244d9c7d760e3e98631461",
    "categoria": "",
    "clave": "entrevistas:job00430|tiktok",
    "creado": "2026-12-17T17:20:21.000Z",
    "dueAt": "2026-12-17T22:23:23.000Z",
+   "enviado": "2026-12-17T22:24:13.108Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-17T17:20:21.000Z",
    "id": "entrevistas:job00430",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7720402174114647317",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9788,19 +9549,20 @@
    "viral": false
   },
   "entrevistas:job00431|tiktok": {
-   "actualizado": "2026-12-17T21:00:22.000Z",
+   "actualizado": "2026-12-17T22:40:13.000Z",
    "buffer_id": "6b244d9bff6fe2967a5c4ee0",
    "categoria": "",
    "clave": "entrevistas:job00431|tiktok",
    "creado": "2026-12-17T18:00:44.000Z",
    "dueAt": "2026-12-17T22:03:23.000Z",
+   "enviado": "2026-12-17T22:06:00.638Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-17T18:00:44.000Z",
    "id": "entrevistas:job00431",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7720397236856802561",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9845,19 +9607,20 @@
    "viral": false
   },
   "entrevistas:job00432|tiktok": {
-   "actualizado": "2026-12-17T21:00:22.000Z",
+   "actualizado": "2026-12-17T22:40:13.000Z",
    "buffer_id": "6b244d9795d4454f041377fd",
    "categoria": "",
    "clave": "entrevistas:job00432|tiktok",
    "creado": "2026-12-17T18:40:21.000Z",
    "dueAt": "2026-12-17T21:43:38.000Z",
+   "enviado": "2026-12-17T21:45:28.209Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-17T18:40:21.000Z",
    "id": "entrevistas:job00432",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7720391939366964488",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9902,19 +9665,20 @@
    "viral": false
   },
   "entrevistas:job00433|tiktok": {
-   "actualizado": "2026-12-17T21:00:22.000Z",
+   "actualizado": "2026-12-17T22:40:13.000Z",
    "buffer_id": "6b244d7b95d4454f0413670c",
    "categoria": "",
    "clave": "entrevistas:job00433|tiktok",
    "creado": "2026-12-17T19:00:30.000Z",
    "dueAt": "2026-12-17T21:23:59.000Z",
+   "enviado": "2026-12-17T21:25:44.617Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-17T19:00:30.000Z",
    "id": "entrevistas:job00433",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7720386852737371412",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -16514,30 +16278,6 @@
  },
  "registro": [
   {
-   "clave": "web:dfac3d90-bb0d-4d04-98c0-a2f1d2137d00|x",
-   "cuando": "2026-12-10T17:00:28.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "buffer_id": "6b1adaaf22065051f63f0cd7",
-   "clave": "entrevistas:job00402|x",
-   "cuando": "2026-12-10T17:00:32.000Z",
-   "dueAt": "2026-12-10T17:02:31.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00402|x",
-   "cuando": "2026-12-10T17:20:19.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2131074622602813675"
-  },
-  {
-   "clave": "entrevistas:job00403",
-   "cuando": "2026-12-10T17:40:16.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00403|x",
    "cuando": "2026-12-10T17:40:21.000Z",
    "estado": "pendiente",
@@ -20662,6 +20402,30 @@
    "cuando": "2026-12-17T22:00:24.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "entrevistas:job00430|tiktok",
+   "cuando": "2026-12-17T22:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7720402174114647317"
+  },
+  {
+   "clave": "entrevistas:job00431|tiktok",
+   "cuando": "2026-12-17T22:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7720397236856802561"
+  },
+  {
+   "clave": "entrevistas:job00432|tiktok",
+   "cuando": "2026-12-17T22:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7720391939366964488"
+  },
+  {
+   "clave": "entrevistas:job00433|tiktok",
+   "cuando": "2026-12-17T22:40:14.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7720386852737371412"
   }
  ],
  "tandas": {
@@ -20699,7 +20463,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-17",
- "ultima_sync": "2026-12-17T21:20:34.000Z",
+ "ultima_sync": "2026-12-17T22:40:13.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20882,7 +20646,6 @@
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
-  "policiales:https://9dejulio.diariotiempodigital.com/politica/municipalidad_y_gobierno/95735_hechos-de-vandalismo-y-robo-en-el-cementerio-de-morea": "2026-11-17T22:40:13.000Z",
   "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/": "2026-11-23T02:20:14.000Z",
   "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/": "2026-11-24T02:40:13.000Z",
   "policiales:https://cuartopoderbragado.com.ar/piden-libertad-o-condicional-para-el-preso-que-ayudo-a-esclarecer-el-homicidio-de-mechita-denuncian-amenazas-de-muerte": "2026-11-20T02:20:19.000Z",
