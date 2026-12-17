@@ -4574,25 +4574,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
    "volanta": "Chivilcoy · Cultura"
   },
-  "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: El Centro de Formación Profesional 401 realizará su acto de egresados CHIVILCOY.– El Centro de Formación Profesional N° 401 llevará a cabo su acto de egresados el próximo 17 de diciembre. En este marco, dialogamos con su director, Sebastián García.",
-   "generado": "2026-12-07T14:17:29.863Z",
-   "id": "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_baa8d4a5b7f7427f9a226b29ef19dee2~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: El Centro de Formación Profesional 401 realizará su acto de egresados",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
-   "volanta": "Chivilcoy · Educación"
-  },
   "web:c0126553-13df-4223-a119-a3f2aa085b3f": {
    "categoria": "",
    "descripcion": "Chivilcoy: Hallaron una moto abandonada con pedido de secuestro en calle 99 CHIVILCOY.– A raíz de la advertencia de vecinos que señalaban la presencia de una moto en estado de abandono, se informó que el rodado se encuentra en un monte ubicado en calle 99 al fondo, donde finaliza Cecilia Grierson, a unas 20 cuadras de avenida Hijas de San José, hacia la derecha. Según el aviso remitido al medio, en el lugar está la motocicleta que coincide con la imagen enviada por los propios vecinos —una...",
@@ -14763,31 +14744,6 @@
    "titulo": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda",
    "urgente": false,
    "vence": "2026-12-12T06:12:53.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547|x": {
-   "actualizado": "2026-12-07T14:20:14.000Z",
-   "buffer_id": "",
-   "clave": "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547|x",
-   "creado": "2026-12-07T14:20:14.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-07T14:17:29.863Z",
-   "id": "web:beadf9d6-d6f5-40d9-ac4b-5a2d0bdb0547",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
-   "noticia": "nota:chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: El Centro de Formación Profesional 401 realizará su acto de egresados",
-   "urgente": false,
-   "vence": "2026-12-07T18:17:29.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
