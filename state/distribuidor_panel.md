@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 14:00 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 14:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,16 +27,13 @@ Actualizado: 17/12/2026 14:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Recortes de entrevistas · Rubén Cruz: Desfinancian la educación técnica en el país — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T10:00 depurado web:3e8aea2a-8407-46a3-8f5f-81467214f656|x no está en el carrusel del diario de hoy
-- 2026-12-17T10:00 depurado web:c68500bb-06c4-428a-8cbb-c13aa3b27944|x no está en el carrusel del diario de hoy
-- 2026-12-17T10:00 depurado web:eca02e20-8222-4516-975f-ddc0f1693e63|x no está en el carrusel del diario de hoy
-- 2026-12-17T10:00 depurado web:5749e7c0-d563-4dea-b469-6b729f218f35|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-17T10:00 programado web:0176ce2d-a132-48f0-af88-1a780d51e040|x 
 - 2026-12-17T10:20 enviado web:7611107a-0840-4985-8ff8-e000b953223e|x 
 - 2026-12-17T10:20 enviado web:7fa1929b-0758-4808-9484-5b2abaf52cac|x 
@@ -58,3 +55,7 @@ Actualizado: 17/12/2026 14:00 (hora AR) · ACTIVO
 - 2026-12-17T16:20 depurado web:ed06f49e-d6b4-4903-b57e-090178b516f6|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-17T16:40 recibido web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x 
 - 2026-12-17T16:40 depurado web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-17T17:20 entrevista_aprobada entrevistas:job00430 
+- 2026-12-17T17:20 recibido entrevistas:job00430|x 
+- 2026-12-17T17:20 recibido entrevistas:job00430|tiktok 
+- 2026-12-17T17:20 programado entrevistas:job00430|x 
