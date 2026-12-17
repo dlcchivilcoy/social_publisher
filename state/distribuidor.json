@@ -1507,6 +1507,32 @@
    "volanta": "Operativo policial en Bragado y Alberti",
    "youtube_url": "https://youtube.com/shorts/Sul3akj0EhA"
   },
+  "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html": {
+   "categoria": "incendio",
+   "descripcion": "Un cortocircuito habría provocado el fuego en una propiedad ubicada sobre la calle Ecuador. Dos dotaciones de bomberos trabajaron en el lugar.",
+   "distancia_km": 49.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-17T02:02:20.000Z",
+   "id": "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html",
+   "localidad": "Bragado",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-cortocircuito-provoco-un-incendio-en-el-quincho-de-edb519",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un incendio se desató durante la tarde del miércoles en una quinta situada sobre la calle Ecuador, muy cerca del puente que conecta las rutas 5 y 46.\n\nLas llamas afectaron principalmente el sector del quincho de la propiedad perteneciente a la familia Delgado.\n\nDos dotaciones de Bomberos Voluntarios acudieron con rapidez al lugar para contener el foco ígneo y evitar que el fuego se extendiera hacia otras zonas de la finca.\n\nDe acuerdo con las primeras evaluaciones, el siniestro se habría originado a raíz de un cortocircuito.\n\nPor el momento no se informaron mayores precisiones acerca de la dimensión total de los daños materiales registrados en el predio.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #Incendio #BomberosVoluntarios #BuenosAires",
+   "tipo": "video",
+   "titulo": "Feroz incendio en el quincho de una quinta cerca de las rutas 5 y 46",
+   "urgente": false,
+   "video_bytes": 156714,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_04_bragado_feroz-incendio-en-el-quincho-d.mp4",
+   "volanta": "Incendio en Bragado",
+   "youtube_url": "https://youtube.com/shorts/ZLxxx6SbMuM"
+  },
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/07/27365-fuerte-choque-entre-una-moto-y-una-camioneta-en-catamarca-y-lavalle": {
    "categoria": "accidente_vial",
    "descripcion": "El siniestro vial sucedió en la esquina de Catamarca y Lavalle durante la tarde del domingo. Un hombre fue derivado al hospital municipal y la moto terminó secuestrada por faltas reglamentarias.",
@@ -1688,6 +1714,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-08_0133_04_chacabuco_alerta-en-chacabuco-por-dengue.mp4",
    "volanta": "Alerta sanitaria en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/cgDL-fjjryE"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html": {
+   "categoria": "operativo_policial",
+   "descripcion": "Un joven de 24 años fue detenido este martes por la mañana durante un allanamiento realizado en una vivienda de Chacabuco en el marco de una causa por abuso sexual y coacción iniciada en la Ciudad Autónoma de Buenos Aires.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-17T02:17:25.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-detuvieron-a-un-joven-de-24-anos-en-un-allanamiento-f1d328",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un joven de 24 años fue detenido este martes por la mañana durante un allanamiento realizado en una vivienda de Chacabuco.\n\nEl procedimiento se concretó en la calle Espora, entre el Acceso Hipólito Yrigoyen y Balcarce, a pedido del Juzgado Nacional en lo Criminal y Correccional N° 38.\n\nLa investigación está caratulada como abuso sexual y coacción en concurso real, y se había originado en la Ciudad Autónoma de Buenos Aires.\n\nDurante el operativo, los efectivos policiales secuestraron prendas de vestir y un teléfono celular de interés para la causa.\n\nTras su aprehensión, el sospechoso fue trasladado hacia la Ciudad de Buenos Aires para ser alojado en una alcaldía.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #Detenido #BuenosAires",
+   "tipo": "video",
+   "titulo": "Detuvieron a un joven de 24 años en un allanamiento en Chacabuco",
+   "urgente": false,
+   "video_bytes": 89885,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_05_chacabuco_detuvieron-a-un-joven-de-24-a-.mp4",
+   "volanta": "Operativo policial en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/TDn4aTMyPx4"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html": {
    "categoria": "accidente_vial",
@@ -9872,6 +9924,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-15_0133_04_bragado_recuperan-una-moto-robada-en-b.mp4",
    "viral": false
   },
+  "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html|x": {
+   "actualizado": "2026-12-17T02:20:19.000Z",
+   "buffer_id": "6b2346e4df101201b0c86f20",
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html|x",
+   "creado": "2026-12-17T02:20:16.000Z",
+   "dueAt": "2026-12-17T02:23:03.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-17T02:02:20.000Z",
+   "id": "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-cortocircuito-provoco-un-incendio-en-el-quincho-de-edb519",
+   "noticia": "nota:bragado-un-cortocircuito-provoco-un-incendio-en-el-quincho-de-edb519",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Feroz incendio en el quincho de una quinta cerca de las rutas 5 y 46\n\nUn cortocircuito habría provocado el fuego en una propiedad ubicada sobre la calle Ecuador. Dos dotaciones de bomberos trabajaron en el lugar.\n\nhttps://www.diariolacampaña.com.ar/n/bragado-un-cortocircuito-provoco-un-incendio-en-el-quincho-de-edb519",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Feroz incendio en el quincho de una quinta cerca de las rutas 5 y 46",
+   "urgente": false,
+   "vence": "2026-12-17T04:02:20.000Z",
+   "video_bytes": 156714,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_04_bragado_feroz-incendio-en-el-quincho-d.mp4",
+   "viral": false
+  },
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/07/27365-fuerte-choque-entre-una-moto-y-una-camioneta-en-catamarca-y-lavalle|x": {
    "actualizado": "2026-12-08T09:00:22.000Z",
    "buffer_id": "",
@@ -10074,6 +10154,34 @@
    "vence": "2026-12-08T04:03:09.000Z",
    "video_bytes": 81312,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-08_0133_04_chacabuco_alerta-en-chacabuco-por-dengue.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html|x": {
+   "actualizado": "2026-12-17T02:20:16.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html|x",
+   "creado": "2026-12-17T02:20:16.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-17T02:17:25.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-detuvieron-a-un-joven-de-24-anos-en-un-allanamiento-f1d328",
+   "noticia": "nota:chacabuco-detuvieron-a-un-joven-de-24-anos-en-un-allanamiento-f1d328",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Detuvieron a un joven de 24 años en un allanamiento en Chacabuco\n\nEl procedimiento en una vivienda se realizó este martes por una causa por abuso sexual y coacción iniciada en la Ciudad Autónoma de Buenos Aires.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-detuvieron-a-un-joven-de-24-anos-en-un-allanamiento-f1d328",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Detuvieron a un joven de 24 años en un allanamiento en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-17T04:17:25.000Z",
+   "video_bytes": 89885,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_05_chacabuco_detuvieron-a-un-joven-de-24-a-.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html|x": {
@@ -15993,23 +16101,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00398|x",
-   "cuando": "2026-12-09T20:00:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130734885685887270"
-  },
-  {
-   "clave": "entrevistas:job00399|x",
-   "cuando": "2026-12-09T20:00:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130746588058239297"
-  },
-  {
-   "clave": "entrevistas:job00401",
-   "cuando": "2026-12-09T21:00:19.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00401|x",
    "cuando": "2026-12-09T21:00:29.000Z",
    "estado": "pendiente",
@@ -20140,6 +20231,29 @@
    "cuando": "2026-12-16T23:40:20.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html|x",
+   "cuando": "2026-12-17T02:20:17.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html|x",
+   "cuando": "2026-12-17T02:20:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b2346e4df101201b0c86f20",
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html|x",
+   "cuando": "2026-12-17T02:20:20.000Z",
+   "dueAt": "2026-12-17T02:23:03.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20416,6 +20530,7 @@
   "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html": "2026-12-06T02:40:21.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31329/una-motociclista-fue-trasladada-al-hospital-tras-chocar-contra-la-puerta-de-una-camioneta.html": "2026-12-14T02:20:13.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31337/recuperaron-en-alberti-una-moto-robada-en-bragado-y-aprehendieron-a-un-joven-de-22-anos.html": "2026-12-15T02:40:17.000Z",
+  "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html": "2026-12-17T02:20:16.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/17/27024-tres-aprehendidos-por-circular-con-armas-sin-autorizacion": "2026-11-18T00:20:16.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/27231-intensa-actividad-durante-el-fin-de-semana-tres-incendios-vehiculares-y-focos-en-el-basural": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/04/27323-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-cometer-una-estafa-en-bragado": "2026-12-05T09:00:20.000Z",
@@ -20446,6 +20561,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la-alerta-meteorologica-es-por.html": "2026-12-03T09:00:22.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html": "2026-12-08T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": "2026-12-02T09:00:18.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html": "2026-12-17T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html": "2026-12-13T09:00:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/hallazgo-sin-vida-en-un-barrio-de.html": "2026-12-16T02:20:23.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html": "2026-12-15T02:20:13.000Z",

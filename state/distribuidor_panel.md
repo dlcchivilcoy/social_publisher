@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 16/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 16/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-16)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 16/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 4 | 0 | 0 | 1 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 0 | 0 |
 | Notas web | X | 15 | 14 | 0 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,16 +27,14 @@ Actualizado: 16/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Reels policiales · Detuvieron a un joven de 24 años en un allanamiento en Chacabuco — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-16T18:40 enviado entrevistas:job00426|x 
-- 2026-12-16T18:40 programado entrevistas:job00427|x 
-- 2026-12-16T19:00 entrevista_aprobada entrevistas:job00428 
 - 2026-12-16T19:00 recibido entrevistas:job00428|x 
 - 2026-12-16T19:00 recibido entrevistas:job00428|tiktok 
 - 2026-12-16T19:00 programado entrevistas:job00428|x 
@@ -59,3 +57,6 @@ Actualizado: 16/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-16T23:20 enviado entrevistas:job00425|tiktok 
 - 2026-12-16T23:40 recibido web:7b51dff5-6f59-452a-b674-3a5b79ea8a1d|x 
 - 2026-12-16T23:40 depurado web:7b51dff5-6f59-452a-b674-3a5b79ea8a1d|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-17T02:20 recibido policiales:https://www.bragadoinforma.com.ar/nota/31349/ince 
+- 2026-12-17T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/allanamie 
+- 2026-12-17T02:20 programado policiales:https://www.bragadoinforma.com.ar/nota/31349/ince 
