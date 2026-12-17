@@ -1294,6 +1294,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00430.mp4",
    "youtube_url": "https://youtu.be/h6AFDO9jGWg"
   },
+  "entrevistas:job00431": {
+   "descripcion": "La artesana Sofía Speranza anticipó que en la Feria Artesanal y Cultural de Chivilcoy habrá una mesa gráfica a la gorra para estampar prendas y experimentar con el grabado. El público podrá llevar su propia remera blanca o llevarse una estampa en papel.",
+   "duracion_seg": null,
+   "entrevistado": "Sofía Speranza",
+   "generado": "2026-12-17T18:00:44.000Z",
+   "id": "entrevistas:job00431",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Sofía Speranza: grabado y estampado en vivo en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 35099766,
+   "video_mb": 33.5,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00431.mp4",
+   "youtube_url": "https://youtu.be/3EadYgHRpIc"
+  },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": {
    "categoria": "accidente_vial",
    "descripcion": "Una motocicleta y un automóvil colisionaron en la esquina de Riobamba y Paso. Los dos ocupantes del rodado menor sufrieron lesiones y debieron ser hospitalizados.",
@@ -6680,43 +6701,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00388.mp4",
    "viral": false
   },
-  "entrevistas:job00388|x": {
-   "actualizado": "2026-12-07T18:00:31.000Z",
-   "buffer_id": "6b16ef815606304cbb0a62b1",
-   "clave": "entrevistas:job00388|x",
-   "creado": "2026-12-07T17:40:13.000Z",
-   "dueAt": "2026-12-07T17:42:04.000Z",
-   "enviado": "2026-12-07T17:42:23.001Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-07T17:40:13.000Z",
-   "id": "entrevistas:job00388",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2129994944085446785",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 85,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:aumento-eduardo-falcone-peaje-polemico-ruta",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Eduardo Falcone: el polémico aumento del peaje en Ruta 5\n\nEl diputado Eduardo Falcone denunció que la suba de tarifas en la Ruta 5 se autorizó afirmando falsamente que las obras de bacheo de Corredores Viales estaban terminadas.\n\nhttps://youtu.be/00D9Gw_U7rE",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Eduardo Falcone: el polémico aumento del peaje en Ruta 5",
-   "urgente": false,
-   "vence": "2026-12-07T19:40:13.000Z",
-   "video_bytes": 32039389,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00388.mp4",
-   "viral": false
-  },
   "entrevistas:job00389|tiktok": {
    "actualizado": "2026-12-07T22:40:13.000Z",
    "buffer_id": "6b171e6f509b37cfc28227f6",
@@ -9779,6 +9763,62 @@
    "vence": "2026-12-17T19:20:21.000Z",
    "video_bytes": 29279123,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00430.mp4",
+   "viral": false
+  },
+  "entrevistas:job00431|tiktok": {
+   "actualizado": "2026-12-17T18:00:44.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00431|tiktok",
+   "creado": "2026-12-17T18:00:44.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-17T18:00:44.000Z",
+   "id": "entrevistas:job00431",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Sofía Speranza: grabado y estampado en vivo en Chivilcoy\n\nLa artesana Sofía Speranza anticipó que en la Feria Artesanal y Cultural de Chivilcoy habrá una mesa gráfica a la gorra para estampar prendas y experimentar con el grabado. El público podrá llevar su propia remera blanca o llevarse una estampa en papel.\n\nhttps://youtu.be/3EadYgHRpIc\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Sofía Speranza: grabado y estampado en vivo en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-19T18:00:44.000Z",
+   "video_bytes": 35099766,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00431.mp4",
+   "viral": false
+  },
+  "entrevistas:job00431|x": {
+   "actualizado": "2026-12-17T18:00:51.000Z",
+   "buffer_id": "6b242354d03bb74d1f1441c9",
+   "clave": "entrevistas:job00431|x",
+   "creado": "2026-12-17T18:00:44.000Z",
+   "dueAt": "2026-12-17T18:02:48.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-17T18:00:44.000Z",
+   "id": "entrevistas:job00431",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:chivilcoy-estampado-grabado-sofia-speranza-vivo",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Sofía Speranza: grabado y estampado en vivo en Chivilcoy\n\nLa artesana Sofía Speranza anticipó que en la Feria Artesanal y Cultural de Chivilcoy habrá una mesa gráfica a la gorra para estampar prendas y experimentar con el grabado.\n\nhttps://youtu.be/3EadYgHRpIc",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Sofía Speranza: grabado y estampado en vivo en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-17T20:00:44.000Z",
+   "video_bytes": 35099766,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00431.mp4",
    "viral": false
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x": {
@@ -16252,32 +16292,6 @@
  },
  "registro": [
   {
-   "clave": "web:bb173b68-43bb-4728-b2d1-d290a4033829|x",
-   "cuando": "2026-12-10T09:20:14.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130952788930650263"
-  },
-  {
-   "buffer_id": "6b1a6ece65cd15da035473ea",
-   "clave": "web:8618db60-e502-410b-87ae-9eef650d1c8c|x",
-   "cuando": "2026-12-10T09:20:15.000Z",
-   "dueAt": "2026-12-10T10:38:32.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1a737f5249862a54949ce7",
-   "clave": "web:18312bee-8e95-4449-9a91-442acb194d17|x",
-   "cuando": "2026-12-10T09:40:15.000Z",
-   "dueAt": "2026-12-10T11:08:59.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:520eabe9-f8c9-493b-b0b4-4f475e8379da|x",
-   "cuando": "2026-12-10T10:00:22.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
-  {
    "buffer_id": "6b1a78371c984e8abe1a4fe4",
    "clave": "web:fc4b805b-a926-4c0b-b136-316a613a45ee|x",
    "cuando": "2026-12-10T10:00:24.000Z",
@@ -20394,6 +20408,34 @@
    "cuando": "2026-12-17T17:40:16.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2133613788171587891"
+  },
+  {
+   "clave": "entrevistas:job00431",
+   "cuando": "2026-12-17T18:00:44.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00431|x",
+   "cuando": "2026-12-17T18:00:51.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00431|tiktok",
+   "cuando": "2026-12-17T18:00:51.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b242354d03bb74d1f1441c9",
+   "clave": "entrevistas:job00431|x",
+   "cuando": "2026-12-17T18:00:53.000Z",
+   "dueAt": "2026-12-17T18:02:48.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20502,7 +20544,6 @@
   "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4": "2026-12-14T01:20:13.000Z",
   "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4": "2026-12-14T20:00:20.000Z",
   "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4": "2026-12-15T15:00:21.000Z",
-  "entrevistas:job00322": "2026-11-17T18:00:24.000Z",
   "entrevistas:job00322-r1": "2026-11-17T18:20:12.000Z",
   "entrevistas:job00323": "2026-11-17T18:20:12.000Z",
   "entrevistas:job00324": "2026-11-18T16:40:16.000Z",
@@ -20610,6 +20651,7 @@
   "entrevistas:job00428": "2026-12-16T19:00:18.000Z",
   "entrevistas:job00429": "2026-12-16T20:00:32.000Z",
   "entrevistas:job00430": "2026-12-17T17:20:21.000Z",
+  "entrevistas:job00431": "2026-12-17T18:00:44.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
