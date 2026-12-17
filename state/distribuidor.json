@@ -5295,6 +5295,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
    "volanta": "Chivilcoy · Deportes"
+  },
+  "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f": {
+   "categoria": "",
+   "descripcion": "Chocó una camioneta que transportaba material radiactivo en el peaje Dos hombres sufrieron lesiones leves tras impactar contra una estructura de hormigón en el Acceso Oeste. Se solicitó la intervención de la Policía Ecológica para evaluar la carga. Una Renault Oroch que, según la información policial difundida, transportaba iridio-192 chocó este miércoles por la tarde contra una defensa de hormigón del peaje del Acceso Oeste, a la altura del kilómetro 57,200, en Luján. El vehículo circulaba...",
+   "generado": "2026-12-17T16:23:21.030Z",
+   "id": "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_c5f16be586954dd789ec11e53d64746f~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/lujan-accidente-choco-una-camioneta-que-transportaba-material",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chocó una camioneta que transportaba material radiactivo en el peaje",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/lujan-accidente-choco-una-camioneta-que-transportaba-material",
+   "volanta": "Luján · Accidente"
   }
  },
  "cuota": {
@@ -16124,25 +16143,36 @@
    "video_bytes": 0,
    "video_url": "",
    "viral": false
+  },
+  "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x": {
+   "actualizado": "2026-12-17T16:40:20.000Z",
+   "buffer_id": "",
+   "clave": "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x",
+   "creado": "2026-12-17T16:40:17.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-17T16:23:21.030Z",
+   "id": "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/lujan-accidente-choco-una-camioneta-que-transportaba-material",
+   "noticia": "nota:lujan-accidente-choco-una-camioneta-que-transportaba-material",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chocó una camioneta que transportaba material radiactivo en el peaje\n\nDos hombres sufrieron lesiones leves tras chocar contra una estructura de hormigón en el Acceso Oeste. Se solicitó la intervención de la Policía Ecológica para evaluar la carga.\n\nhttps://www.diariolacampaña.com.ar/n/lujan-accidente-choco-una-camioneta-que-transportaba-material",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chocó una camioneta que transportaba material radiactivo en el peaje",
+   "urgente": false,
+   "vence": "2026-12-17T20:23:21.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
   }
  },
  "registro": [
-  {
-   "clave": "web:e47dbd70-9724-402c-9335-9662f887e219|x",
-   "cuando": "2026-12-10T09:04:18.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:bb173b68-43bb-4728-b2d1-d290a4033829|x",
-   "cuando": "2026-12-10T09:04:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "buffer_id": "6b1a6b19ededef7c06ee1949",
    "clave": "web:bb173b68-43bb-4728-b2d1-d290a4033829|x",
@@ -20273,6 +20303,20 @@
    "cuando": "2026-12-17T16:20:20.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x",
+   "cuando": "2026-12-17T16:40:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x",
+   "cuando": "2026-12-17T16:40:20.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -20381,7 +20425,6 @@
   "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4": "2026-12-14T01:20:13.000Z",
   "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4": "2026-12-14T20:00:20.000Z",
   "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4": "2026-12-15T15:00:21.000Z",
-  "entrevistas:job00320": "2026-11-17T16:40:14.000Z",
   "entrevistas:job00321": "2026-11-17T17:40:16.000Z",
   "entrevistas:job00322": "2026-11-17T18:00:24.000Z",
   "entrevistas:job00322-r1": "2026-11-17T18:20:12.000Z",
@@ -21124,6 +21167,7 @@
   "web:fd5e3906-9aff-490a-890a-bfeb9d0339fe": "2026-11-26T09:06:23.000Z",
   "web:fe556d60-4cc4-452b-bf71-ab8a6a4dd680": "2026-11-27T00:00:17.000Z",
   "web:ff8146b4-f595-490f-92bb-49f0e7ce3b0d": "2026-11-28T00:00:20.000Z",
-  "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450": "2026-12-13T14:00:19.000Z"
+  "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450": "2026-12-13T14:00:19.000Z",
+  "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f": "2026-12-17T16:40:17.000Z"
  }
 }

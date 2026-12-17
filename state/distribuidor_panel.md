@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 13:20 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 13:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 17/12/2026 13:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 8 |
+| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 9 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -33,8 +33,6 @@ Actualizado: 17/12/2026 13:20 (hora AR) · ACTIVO
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T09:40 programado web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x 
-- 2026-12-17T10:00 depurado web:2d026266-e27f-43ae-8ff5-e83358c35d39|x no está en el carrusel del diario de hoy
 - 2026-12-17T10:00 depurado web:3e8aea2a-8407-46a3-8f5f-81467214f656|x no está en el carrusel del diario de hoy
 - 2026-12-17T10:00 depurado web:c68500bb-06c4-428a-8cbb-c13aa3b27944|x no está en el carrusel del diario de hoy
 - 2026-12-17T10:00 depurado web:eca02e20-8222-4516-975f-ddc0f1693e63|x no está en el carrusel del diario de hoy
@@ -58,3 +56,5 @@ Actualizado: 17/12/2026 13:20 (hora AR) · ACTIVO
 - 2026-12-17T14:00 enviado web:c0126553-13df-4223-a119-a3f2aa085b3f|x 
 - 2026-12-17T16:20 recibido web:ed06f49e-d6b4-4903-b57e-090178b516f6|x 
 - 2026-12-17T16:20 depurado web:ed06f49e-d6b4-4903-b57e-090178b516f6|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-17T16:40 recibido web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x 
+- 2026-12-17T16:40 depurado web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x de la web, a X solo van las notas del diario de la mañana
