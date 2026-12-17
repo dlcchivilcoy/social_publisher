@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 18:01 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 18:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 5 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 1 | 4 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -13,8 +13,8 @@ Actualizado: 17/12/2026 18:01 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 1 enviadas + 4 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 37 con métricas · mediana vistas/impresiones 36 · likes 0
@@ -22,7 +22,7 @@ Actualizado: 17/12/2026 18:01 (hora AR) · ACTIVO
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 52 · likes 0
 - X · Notas web: 95 con métricas · mediana vistas/impresiones 26 · likes 0
 - TikTok · Recortes de entrevistas: 39 con métricas · mediana vistas/impresiones 231 · likes 1
-- TikTok · Reels del bot: 18 con métricas · mediana vistas/impresiones 427.5 · likes 3.5
+- TikTok · Reels del bot: 17 con métricas · mediana vistas/impresiones 428 · likes 4
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
@@ -33,7 +33,6 @@ Actualizado: 17/12/2026 18:01 (hora AR) · ACTIVO
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T18:00 entrevista_aprobada entrevistas:job00431 
 - 2026-12-17T18:00 recibido entrevistas:job00431|x 
 - 2026-12-17T18:00 recibido entrevistas:job00431|tiktok 
 - 2026-12-17T18:00 programado entrevistas:job00431|x 
@@ -58,3 +57,4 @@ Actualizado: 17/12/2026 18:01 (hora AR) · ACTIVO
 - 2026-12-17T21:01 programado entrevistas:job00432|tiktok 
 - 2026-12-17T21:01 programado entrevistas:job00431|tiktok 
 - 2026-12-17T21:01 programado entrevistas:job00430|tiktok 
+- 2026-12-17T21:20 enviado entrevistas:job00434|tiktok 
