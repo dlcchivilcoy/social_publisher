@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-17T14:00:25.000Z"
+   "visto": "2026-12-17T17:40:15.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 16
+    "sent": 15
    },
    "pausado": false,
-   "visto": "2026-12-17T14:00:25.000Z"
+   "visto": "2026-12-17T17:40:15.000Z"
   }
  },
  "contenidos": {
@@ -9753,18 +9753,19 @@
    "viral": false
   },
   "entrevistas:job00430|x": {
-   "actualizado": "2026-12-17T17:20:22.000Z",
+   "actualizado": "2026-12-17T17:40:15.000Z",
    "buffer_id": "6b2419d8253b16deab902aa2",
    "clave": "entrevistas:job00430|x",
    "creado": "2026-12-17T17:20:21.000Z",
    "dueAt": "2026-12-17T17:22:12.000Z",
+   "enviado": "2026-12-17T17:22:22.592Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-17T17:20:21.000Z",
    "id": "entrevistas:job00430",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133613788171587891",
    "nota_url": "",
    "noticia": "titulo:cruz-desfinancian-educacion-pais-ruben-tecnica",
    "origen": "entrevistas",
@@ -16251,13 +16252,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b1a6b1cededef7c06ee194b",
-   "clave": "web:62354e60-856e-4e73-bcc1-89f4d67f65a2|x",
-   "cuando": "2026-12-10T09:04:28.000Z",
-   "dueAt": "2026-12-10T10:23:06.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "web:bb173b68-43bb-4728-b2d1-d290a4033829|x",
    "cuando": "2026-12-10T09:20:14.000Z",
    "evento": "enviado",
@@ -20394,6 +20388,12 @@
    "cuando": "2026-12-17T17:20:25.000Z",
    "dueAt": "2026-12-17T17:22:12.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00430|x",
+   "cuando": "2026-12-17T17:40:16.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133613788171587891"
   }
  ],
  "tandas": {
@@ -20431,7 +20431,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-17",
- "ultima_sync": "2026-12-17T14:00:25.000Z",
+ "ultima_sync": "2026-12-17T17:40:15.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20502,7 +20502,6 @@
   "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4": "2026-12-14T01:20:13.000Z",
   "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4": "2026-12-14T20:00:20.000Z",
   "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4": "2026-12-15T15:00:21.000Z",
-  "entrevistas:job00321": "2026-11-17T17:40:16.000Z",
   "entrevistas:job00322": "2026-11-17T18:00:24.000Z",
   "entrevistas:job00322-r1": "2026-11-17T18:20:12.000Z",
   "entrevistas:job00323": "2026-11-17T18:20:12.000Z",

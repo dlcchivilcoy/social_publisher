@@ -1,10 +1,10 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 14:20 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 14:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -13,7 +13,7 @@ Actualizado: 17/12/2026 14:20 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -34,7 +34,6 @@ Actualizado: 17/12/2026 14:20 (hora AR) · ACTIVO
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T10:00 programado web:0176ce2d-a132-48f0-af88-1a780d51e040|x 
 - 2026-12-17T10:20 enviado web:7611107a-0840-4985-8ff8-e000b953223e|x 
 - 2026-12-17T10:20 enviado web:7fa1929b-0758-4808-9484-5b2abaf52cac|x 
 - 2026-12-17T10:40 programado web:51df0080-9b0a-48dc-ba16-1c886d3d2474|x 
@@ -59,3 +58,4 @@ Actualizado: 17/12/2026 14:20 (hora AR) · ACTIVO
 - 2026-12-17T17:20 recibido entrevistas:job00430|x 
 - 2026-12-17T17:20 recibido entrevistas:job00430|tiktok 
 - 2026-12-17T17:20 programado entrevistas:job00430|x 
+- 2026-12-17T17:40 enviado entrevistas:job00430|x 
