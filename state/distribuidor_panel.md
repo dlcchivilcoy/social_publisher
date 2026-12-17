@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 08:00 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 08:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 17/12/2026 08:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 2 | 5 | 1 | 0 | 0 | 6 |
+| Notas web | X | 15 | 2 | 6 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,15 +27,13 @@ Actualizado: 17/12/2026 08:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- X · Notas web · La Liga Chivilcoyana cerró el 2026 con sus campeones y un doble festejo para Vil — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · El Centro de Formación Profesional 401 realizará su acto de egresados — An unknown error has occurred. Please retry the post again, and get in touch if this persists.
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T09:06 recibido web:2d026266-e27f-43ae-8ff5-e83358c35d39|x 
 - 2026-12-17T09:06 recibido web:0176ce2d-a132-48f0-af88-1a780d51e040|x 
 - 2026-12-17T09:06 recibido web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x 
 - 2026-12-17T09:06 recibido web:b4bb14b2-15fc-4ed2-916d-958724e4ca7b|x 
@@ -60,3 +58,4 @@ Actualizado: 17/12/2026 08:00 (hora AR) · ACTIVO
 - 2026-12-17T10:20 enviado web:7fa1929b-0758-4808-9484-5b2abaf52cac|x 
 - 2026-12-17T10:40 programado web:51df0080-9b0a-48dc-ba16-1c886d3d2474|x 
 - 2026-12-17T11:00 programado web:b33b722f-6649-4e9e-b2e2-15ecc9edd5b5|x 
+- 2026-12-17T11:20 programado web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985|x 

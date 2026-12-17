@@ -15046,14 +15046,14 @@
    "viral": false
   },
   "web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985|x": {
-   "actualizado": "2026-12-17T09:05:55.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-17T11:20:13.000Z",
+   "buffer_id": "6b23c56e6c3e598857377aa1",
    "clave": "web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985|x",
    "creado": "2026-12-17T09:05:55.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-17T12:40:29.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-17T09:02:51.366Z",
    "id": "web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985",
    "ig_hora": "2026-12-17T12:40:43.000Z",
@@ -16260,12 +16260,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/se-evito-un-dano-mayor.html|x",
-   "cuando": "2026-12-10T09:00:36.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
   {
    "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/09/27381-un-motociclista-fue-hospitalizado-tras-colisionar-con-una-camioneta-detenida|x",
    "cuando": "2026-12-10T09:00:36.000Z",
@@ -20419,6 +20413,13 @@
    "clave": "web:b33b722f-6649-4e9e-b2e2-15ecc9edd5b5|x",
    "cuando": "2026-12-17T11:00:34.000Z",
    "dueAt": "2026-12-17T12:10:28.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b23c56e6c3e598857377aa1",
+   "clave": "web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985|x",
+   "cuando": "2026-12-17T11:20:14.000Z",
+   "dueAt": "2026-12-17T12:40:29.000Z",
    "evento": "programado"
   }
  ],
