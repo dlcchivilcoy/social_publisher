@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 13:00 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 13:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 17/12/2026 13:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 7 |
+| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -17,12 +17,12 @@ Actualizado: 17/12/2026 13:00 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 36 · likes 0
-- X · Reels del bot: 15 con métricas · mediana vistas/impresiones 47 · likes 0
-- X · Reels policiales: 7 con métricas · mediana vistas/impresiones 46 · likes 0
-- X · Notas web: 86 con métricas · mediana vistas/impresiones 26 · likes 0
-- TikTok · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 234 · likes 1
-- TikTok · Reels del bot: 18 con métricas · mediana vistas/impresiones 409.5 · likes 3.5
+- X · Recortes de entrevistas: 40 con métricas · mediana vistas/impresiones 36.5 · likes 0
+- X · Reels del bot: 14 con métricas · mediana vistas/impresiones 48.5 · likes 0
+- X · Reels policiales: 8 con métricas · mediana vistas/impresiones 52 · likes 0
+- X · Notas web: 95 con métricas · mediana vistas/impresiones 26 · likes 0
+- TikTok · Recortes de entrevistas: 39 con métricas · mediana vistas/impresiones 231 · likes 1
+- TikTok · Reels del bot: 18 con métricas · mediana vistas/impresiones 427.5 · likes 3.5
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
@@ -33,8 +33,6 @@ Actualizado: 17/12/2026 13:00 (hora AR) · ACTIVO
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T09:06 programado web:5749e7c0-d563-4dea-b469-6b729f218f35|x 
-- 2026-12-17T09:20 programado web:b4bb14b2-15fc-4ed2-916d-958724e4ca7b|x 
 - 2026-12-17T09:40 programado web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x 
 - 2026-12-17T10:00 depurado web:2d026266-e27f-43ae-8ff5-e83358c35d39|x no está en el carrusel del diario de hoy
 - 2026-12-17T10:00 depurado web:3e8aea2a-8407-46a3-8f5f-81467214f656|x no está en el carrusel del diario de hoy
@@ -58,3 +56,5 @@ Actualizado: 17/12/2026 13:00 (hora AR) · ACTIVO
 - 2026-12-17T14:00 recibido web:4cbe23f8-ac92-4b41-b265-90c24213b091|x 
 - 2026-12-17T14:00 depurado web:4cbe23f8-ac92-4b41-b265-90c24213b091|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-17T14:00 enviado web:c0126553-13df-4223-a119-a3f2aa085b3f|x 
+- 2026-12-17T16:20 recibido web:ed06f49e-d6b4-4903-b57e-090178b516f6|x 
+- 2026-12-17T16:20 depurado web:ed06f49e-d6b4-4903-b57e-090178b516f6|x de la web, a X solo van las notas del diario de la mañana
