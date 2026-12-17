@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 08:20 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 08:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,18 +9,18 @@ Actualizado: 17/12/2026 08:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 2 | 6 | 0 | 0 | 0 | 6 |
+| Notas web | X | 15 | 5 | 3 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 19 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 17 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 15 con métricas · mediana vistas/impresiones 47 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 46 · likes 0
-- X · Notas web: 91 con métricas · mediana vistas/impresiones 26 · likes 0
+- X · Notas web: 88 con métricas · mediana vistas/impresiones 26.5 · likes 0
 - TikTok · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 234 · likes 1
 - TikTok · Reels del bot: 18 con métricas · mediana vistas/impresiones 409.5 · likes 3.5
 
@@ -34,9 +34,6 @@ Actualizado: 17/12/2026 08:20 (hora AR) · ACTIVO
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T09:06 recibido web:0176ce2d-a132-48f0-af88-1a780d51e040|x 
-- 2026-12-17T09:06 recibido web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x 
-- 2026-12-17T09:06 recibido web:b4bb14b2-15fc-4ed2-916d-958724e4ca7b|x 
 - 2026-12-17T09:06 recibido web:c68500bb-06c4-428a-8cbb-c13aa3b27944|x 
 - 2026-12-17T09:06 recibido web:7611107a-0840-4985-8ff8-e000b953223e|x 
 - 2026-12-17T09:06 recibido web:7fa1929b-0758-4808-9484-5b2abaf52cac|x 
@@ -59,3 +56,6 @@ Actualizado: 17/12/2026 08:20 (hora AR) · ACTIVO
 - 2026-12-17T10:40 programado web:51df0080-9b0a-48dc-ba16-1c886d3d2474|x 
 - 2026-12-17T11:00 programado web:b33b722f-6649-4e9e-b2e2-15ecc9edd5b5|x 
 - 2026-12-17T11:20 programado web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985|x 
+- 2026-12-17T11:40 enviado web:0176ce2d-a132-48f0-af88-1a780d51e040|x 
+- 2026-12-17T11:40 enviado web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x 
+- 2026-12-17T11:40 enviado web:b4bb14b2-15fc-4ed2-916d-958724e4ca7b|x 
