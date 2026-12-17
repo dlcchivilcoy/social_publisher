@@ -3852,25 +3852,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/investigacion-esclarecimiento-de-robo-agravado-de-vehiculo",
    "volanta": "Investigación"
   },
-  "web:800be62d-e480-4d36-9e09-65200164fb8d": {
-   "categoria": "",
-   "descripcion": "“Jamás renunciaría porque la gente me votó para gobernar”, enfatizó Britos, y avisó que no iría por otra reelección pero “Primero Chivilcoy participará de los…",
-   "generado": "2026-12-07T09:01:49.373Z",
-   "id": "web:800be62d-e480-4d36-9e09-65200164fb8d",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_d19c2ea19f2d4b86b04aa7fd18862d9d~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/actualidad-municipal-y-politica-jamas-renunciaria-porque-la-gente-me",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Actualidad Municipal y Política",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/actualidad-municipal-y-politica-jamas-renunciaria-porque-la-gente-me",
-   "volanta": ""
-  },
   "web:8162da88-01db-46d7-87fa-726c1c5296b5": {
    "categoria": "",
    "descripcion": "Chivilcoy: La localidad de San Sebastián conmemoró el 117° aniversario de su fundación CHIVILCOY.– Originalmente fechada el 15 de junio de 1909 con la inauguración de la estación del ferrocarril Midland, cuya celebración debió reprogramarse por cuestiones climáticas— con un acto protocolar, reconocimientos a vecinos destacados, números artísticos y el tradicional paseo de agrupaciones gauchas. La ceremonia estuvo encabezada por el intendente municipal, Guillermo Britos, acompañado por el...",
@@ -11033,14 +11014,14 @@
    "viral": false
   },
   "web:0176ce2d-a132-48f0-af88-1a780d51e040|x": {
-   "actualizado": "2026-12-17T09:05:55.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-17T10:00:24.000Z",
+   "buffer_id": "6b23b2b9f798c9f87ded9aef",
    "clave": "web:0176ce2d-a132-48f0-af88-1a780d51e040|x",
    "creado": "2026-12-17T09:05:55.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-17T11:10:30.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-17T09:02:24.353Z",
    "id": "web:0176ce2d-a132-48f0-af88-1a780d51e040",
    "ig_hora": "2026-12-17T11:10:43.000Z",
@@ -11912,14 +11893,14 @@
    "viral": false
   },
   "web:2d026266-e27f-43ae-8ff5-e83358c35d39|x": {
-   "actualizado": "2026-12-17T09:05:55.000Z",
+   "actualizado": "2026-12-17T10:00:20.000Z",
    "buffer_id": "",
    "clave": "web:2d026266-e27f-43ae-8ff5-e83358c35d39|x",
    "creado": "2026-12-17T09:05:55.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-17T09:02:32.760Z",
    "id": "web:2d026266-e27f-43ae-8ff5-e83358c35d39",
    "intentos": 0,
@@ -12251,14 +12232,14 @@
    "viral": false
   },
   "web:3e8aea2a-8407-46a3-8f5f-81467214f656|x": {
-   "actualizado": "2026-12-17T09:05:55.000Z",
+   "actualizado": "2026-12-17T10:00:20.000Z",
    "buffer_id": "",
    "clave": "web:3e8aea2a-8407-46a3-8f5f-81467214f656|x",
    "creado": "2026-12-17T09:05:55.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-17T09:01:53.099Z",
    "id": "web:3e8aea2a-8407-46a3-8f5f-81467214f656",
    "intentos": 0,
@@ -12743,14 +12724,14 @@
    "viral": false
   },
   "web:5749e7c0-d563-4dea-b469-6b729f218f35|x": {
-   "actualizado": "2026-12-17T09:06:47.000Z",
+   "actualizado": "2026-12-17T10:00:20.000Z",
    "buffer_id": "6b23a629965f1ed12f2252c4",
    "clave": "web:5749e7c0-d563-4dea-b469-6b729f218f35|x",
    "creado": "2026-12-17T09:05:55.000Z",
    "dueAt": "2026-12-17T10:25:25.000Z",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy (sacado de Buffer)",
    "espera": "",
-   "estado": "programado",
+   "estado": "descartado",
    "generado": "2026-12-17T09:01:43.227Z",
    "id": "web:5749e7c0-d563-4dea-b469-6b729f218f35",
    "intentos": 0,
@@ -13747,34 +13728,6 @@
    "titulo": "Esclarecimiento de robo agravado de vehículo: allanamiento, secuestro y detención",
    "urgente": false,
    "vence": "2026-12-17T13:01:57.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:800be62d-e480-4d36-9e09-65200164fb8d|x": {
-   "actualizado": "2026-12-07T10:00:20.000Z",
-   "buffer_id": "",
-   "clave": "web:800be62d-e480-4d36-9e09-65200164fb8d|x",
-   "creado": "2026-12-07T09:03:19.000Z",
-   "dueAt": "",
-   "error": "no está en el carrusel del diario de hoy",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "descartado",
-   "generado": "2026-12-07T09:01:49.373Z",
-   "id": "web:800be62d-e480-4d36-9e09-65200164fb8d",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/actualidad-municipal-y-politica-jamas-renunciaria-porque-la-gente-me",
-   "noticia": "nota:actualidad-municipal-y-politica-jamas-renunciaria-porque-la-gente-me",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Actualidad Municipal y Política\n\nBritos enfatizó que jamás renunciaría porque la gente lo votó para gobernar. Además, avisó que no iría por otra reelección.\n\nhttps://www.diariolacampaña.com.ar/n/actualidad-municipal-y-politica-jamas-renunciaria-porque-la-gente-me",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Actualidad Municipal y Política",
-   "urgente": false,
-   "vence": "2026-12-07T13:01:49.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -15443,14 +15396,14 @@
    "viral": false
   },
   "web:c68500bb-06c4-428a-8cbb-c13aa3b27944|x": {
-   "actualizado": "2026-12-17T09:05:55.000Z",
+   "actualizado": "2026-12-17T10:00:20.000Z",
    "buffer_id": "",
    "clave": "web:c68500bb-06c4-428a-8cbb-c13aa3b27944|x",
    "creado": "2026-12-17T09:05:55.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-17T09:02:06.831Z",
    "id": "web:c68500bb-06c4-428a-8cbb-c13aa3b27944",
    "intentos": 0,
@@ -16226,14 +16179,14 @@
    "viral": false
   },
   "web:eca02e20-8222-4516-975f-ddc0f1693e63|x": {
-   "actualizado": "2026-12-17T09:05:55.000Z",
+   "actualizado": "2026-12-17T10:00:20.000Z",
    "buffer_id": "",
    "clave": "web:eca02e20-8222-4516-975f-ddc0f1693e63|x",
    "creado": "2026-12-17T09:05:55.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-17T09:02:45.969Z",
    "id": "web:eca02e20-8222-4516-975f-ddc0f1693e63",
    "intentos": 0,
@@ -16590,51 +16543,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob|x",
-   "cuando": "2026-12-10T02:20:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.latrochadigital.com.ar/2026/12/09/una-combi-despisto-y-volco-en-una-profunda-cuneta-de-ruta-5/|x",
-   "cuando": "2026-12-10T02:20:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "buffer_id": "6b1a0c606abdeab52f57d781",
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob|x",
-   "cuando": "2026-12-10T02:20:16.000Z",
-   "dueAt": "2026-12-10T02:23:12.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "policiales:https://noticiasmercedes.com/mercedes-enfermero-del-hospital-blas-dubarry-intento-apunalar-a-su-companera/|x",
-   "cuando": "2026-12-10T02:40:17.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob|x",
-   "cuando": "2026-12-10T02:40:17.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130852114867855494"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/se-evito-un-dano-mayor.html|x",
-   "cuando": "2026-12-10T09:00:27.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
   {
    "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/09/27381-un-motociclista-fue-hospitalizado-tras-colisionar-con-una-camioneta-detenida|x",
    "cuando": "2026-12-10T09:00:36.000Z",
@@ -20759,6 +20667,43 @@
    "clave": "web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x",
    "cuando": "2026-12-17T09:40:16.000Z",
    "dueAt": "2026-12-17T10:55:18.000Z",
+   "evento": "programado"
+  },
+  {
+   "clave": "web:2d026266-e27f-43ae-8ff5-e83358c35d39|x",
+   "cuando": "2026-12-17T10:00:20.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:3e8aea2a-8407-46a3-8f5f-81467214f656|x",
+   "cuando": "2026-12-17T10:00:20.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:c68500bb-06c4-428a-8cbb-c13aa3b27944|x",
+   "cuando": "2026-12-17T10:00:20.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:eca02e20-8222-4516-975f-ddc0f1693e63|x",
+   "cuando": "2026-12-17T10:00:20.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:5749e7c0-d563-4dea-b469-6b729f218f35|x",
+   "cuando": "2026-12-17T10:00:24.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
+  },
+  {
+   "buffer_id": "6b23b2b9f798c9f87ded9aef",
+   "clave": "web:0176ce2d-a132-48f0-af88-1a780d51e040|x",
+   "cuando": "2026-12-17T10:00:26.000Z",
+   "dueAt": "2026-12-17T11:10:30.000Z",
    "evento": "programado"
   }
  ],
