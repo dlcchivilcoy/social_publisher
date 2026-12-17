@@ -14491,14 +14491,14 @@
    "viral": false
   },
   "web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x": {
-   "actualizado": "2026-12-17T09:05:55.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-17T09:40:15.000Z",
+   "buffer_id": "6b23ae0026a59315b97d407e",
    "clave": "web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x",
    "creado": "2026-12-17T09:05:55.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-17T10:55:18.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-17T09:02:19.746Z",
    "id": "web:a3a97e8d-e129-4ce5-875c-3f0a12a44123",
    "ig_hora": "2026-12-17T10:55:43.000Z",
@@ -16590,12 +16590,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_claudia_mxgqvzfqgykp_01.mp4|x",
-   "cuando": "2026-12-10T01:00:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2130810497293340947"
-  },
   {
    "clave": "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob|x",
    "cuando": "2026-12-10T02:20:15.000Z",
@@ -20758,6 +20752,13 @@
    "clave": "web:b4bb14b2-15fc-4ed2-916d-958724e4ca7b|x",
    "cuando": "2026-12-17T09:20:22.000Z",
    "dueAt": "2026-12-17T10:40:10.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b23ae0026a59315b97d407e",
+   "clave": "web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x",
+   "cuando": "2026-12-17T09:40:16.000Z",
+   "dueAt": "2026-12-17T10:55:18.000Z",
    "evento": "programado"
   }
  ],
