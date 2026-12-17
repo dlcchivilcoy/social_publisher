@@ -14694,14 +14694,14 @@
    "viral": false
   },
   "web:b33b722f-6649-4e9e-b2e2-15ecc9edd5b5|x": {
-   "actualizado": "2026-12-17T09:05:55.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-17T11:00:21.000Z",
+   "buffer_id": "6b23c0cbc4a09de3c85b77d8",
    "clave": "web:b33b722f-6649-4e9e-b2e2-15ecc9edd5b5|x",
    "creado": "2026-12-17T09:05:55.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-17T12:10:28.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-17T09:02:41.873Z",
    "id": "web:b33b722f-6649-4e9e-b2e2-15ecc9edd5b5",
    "ig_hora": "2026-12-17T12:10:43.000Z",
@@ -16260,12 +16260,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.latrochadigital.com.ar/2026/12/09/una-combi-despisto-y-volco-en-una-profunda-cuneta-de-ruta-5/|x",
-   "cuando": "2026-12-10T09:00:36.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
   {
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/se-evito-un-dano-mayor.html|x",
    "cuando": "2026-12-10T09:00:36.000Z",
@@ -20418,6 +20412,13 @@
    "clave": "web:51df0080-9b0a-48dc-ba16-1c886d3d2474|x",
    "cuando": "2026-12-17T10:40:26.000Z",
    "dueAt": "2026-12-17T11:55:06.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b23c0cbc4a09de3c85b77d8",
+   "clave": "web:b33b722f-6649-4e9e-b2e2-15ecc9edd5b5|x",
+   "cuando": "2026-12-17T11:00:34.000Z",
+   "dueAt": "2026-12-17T12:10:28.000Z",
    "evento": "programado"
   }
  ],
