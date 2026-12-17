@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 17:40 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 18:01 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 5 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,22 +27,12 @@ Actualizado: 17/12/2026 17:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
-- TikTok · Recortes de entrevistas · Nuevas carreras de Folclore en Conservatorio Alberto Williams — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Iván Bothin: El ahogamiento tarda menos de un minuto — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Walter Rosenberger: Carrera oficial vs cursos de coaching de 3 meses — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Sofía Speranza: grabado y estampado en vivo en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Rubén Cruz: Desfinancian la educación técnica en el país — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T17:20 entrevista_aprobada entrevistas:job00430 
-- 2026-12-17T17:20 recibido entrevistas:job00430|x 
-- 2026-12-17T17:20 recibido entrevistas:job00430|tiktok 
-- 2026-12-17T17:20 programado entrevistas:job00430|x 
-- 2026-12-17T17:40 enviado entrevistas:job00430|x 
 - 2026-12-17T18:00 entrevista_aprobada entrevistas:job00431 
 - 2026-12-17T18:00 recibido entrevistas:job00431|x 
 - 2026-12-17T18:00 recibido entrevistas:job00431|tiktok 
@@ -63,3 +53,8 @@ Actualizado: 17/12/2026 17:40 (hora AR) · ACTIVO
 - 2026-12-17T20:00 enviado entrevistas:job00432|x 
 - 2026-12-17T20:00 enviado entrevistas:job00433|x 
 - 2026-12-17T20:00 enviado entrevistas:job00434|x 
+- 2026-12-17T21:01 programado entrevistas:job00434|tiktok 
+- 2026-12-17T21:01 programado entrevistas:job00433|tiktok 
+- 2026-12-17T21:01 programado entrevistas:job00432|tiktok 
+- 2026-12-17T21:01 programado entrevistas:job00431|tiktok 
+- 2026-12-17T21:01 programado entrevistas:job00430|tiktok 
