@@ -18,7 +18,7 @@
     "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-16T23:20:15.000Z"
+   "visto": "2026-12-17T02:40:13.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-16T23:20:15.000Z"
+   "visto": "2026-12-17T02:40:13.000Z"
   }
  },
  "contenidos": {
@@ -2208,6 +2208,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_09_chacabuco_choc-contra-un-auto-estacionad.mp4",
    "volanta": "Siniestro vial en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/Kk4pufShqVk"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html": {
+   "categoria": "accidente_vial",
+   "descripcion": "Dos vehículos colisionaron en la esquina de Dorrego y Andes este mediodía. Afortunadamente, solo se registraron daños materiales de importancia y no hubo heridos.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-17T02:31:49.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/violento-choque-entre-dos-vehiculos-en-chacabuco-dejo-4b334a",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 5,
+   "radio_ok": true,
+   "texto_tiktok": "Un fuerte choque tuvo lugar este mediodía en una esquina de la ciudad de Chacabuco.\n\nDel siniestro vial participaron un utilitario Peugeot Partner y un SUV Ford EcoSport.\n\nLos rodados colisionaron en la intersección de las calles Dorrego y Andes, registrándose únicamente daños materiales de importancia.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #Transito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Violento choque entre una camioneta y un utilitario en Chacabuco",
+   "urgente": false,
+   "video_bytes": 104334,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_06_chacabuco_violento-choque-entre-una-cami.mp4",
+   "volanta": "Choque en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/7q4L85kyqYo"
   },
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob": {
    "categoria": "robo",
@@ -9925,18 +9951,19 @@
    "viral": false
   },
   "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html|x": {
-   "actualizado": "2026-12-17T02:20:19.000Z",
+   "actualizado": "2026-12-17T02:40:13.000Z",
    "buffer_id": "6b2346e4df101201b0c86f20",
    "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html|x",
    "creado": "2026-12-17T02:20:16.000Z",
    "dueAt": "2026-12-17T02:23:03.000Z",
+   "enviado": "2026-12-17T02:23:18.263Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-17T02:02:20.000Z",
    "id": "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133387529256587446",
    "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-cortocircuito-provoco-un-incendio-en-el-quincho-de-edb519",
    "noticia": "nota:bragado-un-cortocircuito-provoco-un-incendio-en-el-quincho-de-edb519",
    "origen": "policiales",
@@ -10724,6 +10751,34 @@
    "vence": "2026-12-07T05:02:57.000Z",
    "video_bytes": 84403,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-07_0135_09_chacabuco_choc-contra-un-auto-estacionad.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html|x": {
+   "actualizado": "2026-12-17T02:40:13.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html|x",
+   "creado": "2026-12-17T02:40:13.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-17T02:31:49.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/violento-choque-entre-dos-vehiculos-en-chacabuco-dejo-4b334a",
+   "noticia": "nota:violento-choque-entre-dos-vehiculos-en-chacabuco-dejo-4b334a",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 5,
+   "texto": "Violento choque entre una camioneta y un utilitario en Chacabuco\n\nDos vehículos colisionaron en la esquina de Dorrego y Andes este mediodía. Afortunadamente, solo se registraron daños materiales de importancia y no hubo heridos.\n\nhttps://www.diariolacampaña.com.ar/n/violento-choque-entre-dos-vehiculos-en-chacabuco-dejo-4b334a",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Violento choque entre una camioneta y un utilitario en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-17T04:31:49.000Z",
+   "video_bytes": 104334,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_06_chacabuco_violento-choque-entre-una-cami.mp4",
    "viral": false
   },
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob|x": {
@@ -16101,22 +16156,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00401|x",
-   "cuando": "2026-12-09T21:00:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00401|tiktok",
-   "cuando": "2026-12-09T21:00:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "buffer_id": "6b19c170b612582ec321c5a5",
    "clave": "entrevistas:job00401|x",
    "cuando": "2026-12-09T21:00:40.000Z",
@@ -20254,6 +20293,20 @@
    "cuando": "2026-12-17T02:20:20.000Z",
    "dueAt": "2026-12-17T02:23:03.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html|x",
+   "cuando": "2026-12-17T02:40:13.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html|x",
+   "cuando": "2026-12-17T02:40:13.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133387529256587446"
   }
  ],
  "tandas": {
@@ -20291,7 +20344,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-17",
- "ultima_sync": "2026-12-16T23:20:15.000Z",
+ "ultima_sync": "2026-12-17T02:40:13.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20582,6 +20635,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/se-evito-un-dano-mayor.html": "2026-12-10T09:00:26.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el-robo-de-una-moto-en-chacabuco.html": "2026-12-04T09:00:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco.html": "2026-12-07T09:00:20.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html": "2026-12-17T02:40:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/348152-un-fuerte-temporal-provoco-inundaciones-cortes-de": "2026-11-17T23:40:12.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348231-robaron-una-caja-de-seguridad-en-un-estudio-contab": "2026-11-19T02:40:14.000Z",
