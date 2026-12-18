@@ -1357,6 +1357,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437.mp4",
    "youtube_url": "https://youtu.be/S1W2TmeGI9w"
   },
+  "entrevistas:job00437-r1": {
+   "descripcion": "Oscar Pérez, titular de Mikhuna Chivilcoy, recordó cómo insistió para traer la franquicia de sushi libre a la ciudad pese a las dudas iniciales sobre el interior. Tras un año de apertura, el local consolidó su éxito entre los vecinos.",
+   "duracion_seg": null,
+   "entrevistado": "Oscar Pérez",
+   "generado": "2026-12-18T21:00:26.000Z",
+   "id": "entrevistas:job00437-r1",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Oscar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 29143929,
+   "video_mb": 27.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437_r1.mp4",
+   "youtube_url": "https://youtu.be/S1W2TmeGI9w"
+  },
   "entrevistas:job00438": {
    "descripcion": "Desde Chivilcoy, el dirigente Matías Carrettoni, presidente de la Juventud Radical de la Cuarta Sección, remarcó la necesidad de que la UCR compita con candidatos propios y recupere su protagonismo.",
    "duracion_seg": null,
@@ -9749,15 +9770,15 @@
    "viral": false
   },
   "entrevistas:job00435|tiktok": {
-   "actualizado": "2026-12-18T17:40:39.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-18T21:00:26.000Z",
+   "buffer_id": "6b259ef3a59049041a5f1e67",
    "categoria": "",
    "clave": "entrevistas:job00435|tiktok",
    "creado": "2026-12-18T17:40:39.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-18T22:23:57.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-18T17:40:39.000Z",
    "id": "entrevistas:job00435",
    "intentos": 0,
@@ -9806,15 +9827,15 @@
    "viral": false
   },
   "entrevistas:job00436|tiktok": {
-   "actualizado": "2026-12-18T18:40:20.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-18T21:00:26.000Z",
+   "buffer_id": "6b259ef0025ce1998cb7a8d3",
    "categoria": "",
    "clave": "entrevistas:job00436|tiktok",
    "creado": "2026-12-18T18:40:20.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-18T22:03:45.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-18T18:40:20.000Z",
    "id": "entrevistas:job00436",
    "intentos": 0,
@@ -9862,16 +9883,69 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00436.mp4",
    "viral": false
   },
-  "entrevistas:job00437|tiktok": {
-   "actualizado": "2026-12-18T19:20:17.000Z",
+  "entrevistas:job00437-r1|tiktok": {
+   "actualizado": "2026-12-18T21:00:26.000Z",
+   "buffer_id": "6b259eed025ce1998cb79f4e",
+   "categoria": "",
+   "clave": "entrevistas:job00437-r1|tiktok",
+   "creado": "2026-12-18T21:00:26.000Z",
+   "dueAt": "2026-12-18T21:03:33.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-18T21:00:26.000Z",
+   "id": "entrevistas:job00437-r1",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Oscar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy\n\nOscar Pérez, titular de Mikhuna Chivilcoy, recordó cómo insistió para traer la franquicia de sushi libre a la ciudad pese a las dudas iniciales sobre el interior. Tras un año de apertura, el local consolidó su éxito entre los vecinos.\n\nhttps://youtu.be/S1W2TmeGI9w\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Oscar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-20T21:00:26.000Z",
+   "video_bytes": 29143929,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437_r1.mp4",
+   "viral": false
+  },
+  "entrevistas:job00437-r1|x": {
+   "actualizado": "2026-12-18T21:00:26.000Z",
    "buffer_id": "",
+   "clave": "entrevistas:job00437-r1|x",
+   "creado": "2026-12-18T21:00:26.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Recortes de entrevistas, enviado)",
+   "estado": "descartado",
+   "generado": "2026-12-18T21:00:26.000Z",
+   "id": "entrevistas:job00437-r1",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:chivilcoy-desafio-libre-oscar-perez-prejuicios-sushi",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Oscar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-18T23:00:26.000Z",
+   "video_bytes": 29143929,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437_r1.mp4",
+   "viral": false
+  },
+  "entrevistas:job00437|tiktok": {
+   "actualizado": "2026-12-18T21:00:26.000Z",
+   "buffer_id": "6b259eef1b94594abeb3638b",
    "categoria": "",
    "clave": "entrevistas:job00437|tiktok",
    "creado": "2026-12-18T19:20:17.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-18T21:43:34.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-18T19:20:17.000Z",
    "id": "entrevistas:job00437",
    "intentos": 0,
@@ -9920,15 +9994,15 @@
    "viral": false
   },
   "entrevistas:job00438|tiktok": {
-   "actualizado": "2026-12-18T20:00:33.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-18T21:00:26.000Z",
+   "buffer_id": "6b259eee025ce1998cb7a61a",
    "categoria": "",
    "clave": "entrevistas:job00438|tiktok",
    "creado": "2026-12-18T20:00:33.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-18T21:23:59.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-18T20:00:33.000Z",
    "id": "entrevistas:job00438",
    "intentos": 0,
@@ -16487,58 +16561,6 @@
  },
  "registro": [
   {
-   "clave": "web:f4974b1b-63d3-4590-a919-d0eb02921e94|x",
-   "cuando": "2026-12-11T10:00:21.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
-  {
-   "buffer_id": "6b1bc9b8c1057e0cdfef88e4",
-   "clave": "web:4c583b40-1cf8-4839-a9b2-41d60284389f|x",
-   "cuando": "2026-12-11T10:00:25.000Z",
-   "dueAt": "2026-12-11T11:26:36.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1bce5e9ec8fcea655ec931",
-   "clave": "web:95eded41-832a-488d-b158-b1cdbf628bae|x",
-   "cuando": "2026-12-11T10:20:15.000Z",
-   "dueAt": "2026-12-11T11:41:58.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:0970e23e-fff5-4897-9c21-0c4016895083|x",
-   "cuando": "2026-12-11T10:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2131334743211769954"
-  },
-  {
-   "clave": "web:0fcd7fc9-6854-4958-a99f-3e5c5f79535c|x",
-   "cuando": "2026-12-11T10:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2131331165286015180"
-  },
-  {
-   "clave": "web:b09fe892-e7b2-4bfb-b7d3-ae13ccb5553a|x",
-   "cuando": "2026-12-11T10:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2131327319901868325"
-  },
-  {
-   "buffer_id": "6b1bd31071b62b5b5761352a",
-   "clave": "web:5eca9e99-8906-43d2-b754-18f3b9ab60e9|x",
-   "cuando": "2026-12-11T10:40:16.000Z",
-   "dueAt": "2026-12-11T11:56:38.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1bd7c594a7ff696d716933",
-   "clave": "web:78d967db-93b1-436b-8e8e-157a6458870f|x",
-   "cuando": "2026-12-11T11:00:26.000Z",
-   "dueAt": "2026-12-11T12:11:26.000Z",
-   "evento": "programado"
-  },
-  {
    "buffer_id": "6b1bd7c9b3df1db4e3f5bf93",
    "clave": "web:d49317bd-83ce-4615-ad07-f4481ff0335f|x",
    "cuando": "2026-12-11T11:00:26.000Z",
@@ -20629,11 +20651,66 @@
    "cuando": "2026-12-18T20:20:33.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2134006572997038539"
+  },
+  {
+   "clave": "entrevistas:job00437-r1",
+   "cuando": "2026-12-18T21:00:26.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00437-r1|x",
+   "cuando": "2026-12-18T21:00:26.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Recortes de entrevistas, enviado)",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00437-r1|tiktok",
+   "cuando": "2026-12-18T21:00:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b259eed025ce1998cb79f4e",
+   "clave": "entrevistas:job00437-r1|tiktok",
+   "cuando": "2026-12-18T21:00:35.000Z",
+   "dueAt": "2026-12-18T21:03:33.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b259eee025ce1998cb7a61a",
+   "clave": "entrevistas:job00438|tiktok",
+   "cuando": "2026-12-18T21:00:35.000Z",
+   "dueAt": "2026-12-18T21:23:59.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b259eef1b94594abeb3638b",
+   "clave": "entrevistas:job00437|tiktok",
+   "cuando": "2026-12-18T21:00:35.000Z",
+   "dueAt": "2026-12-18T21:43:34.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b259ef0025ce1998cb7a8d3",
+   "clave": "entrevistas:job00436|tiktok",
+   "cuando": "2026-12-18T21:00:35.000Z",
+   "dueAt": "2026-12-18T22:03:45.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b259ef3a59049041a5f1e67",
+   "clave": "entrevistas:job00435|tiktok",
+   "cuando": "2026-12-18T21:00:35.000Z",
+   "dueAt": "2026-12-18T22:23:57.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-08 18",
    "2026-12-08 21",
    "2026-12-09 10",
    "2026-12-09 18",
@@ -20662,7 +20739,8 @@
    "2026-12-17 10",
    "2026-12-17 18",
    "2026-12-17 21",
-   "2026-12-18 10"
+   "2026-12-18 10",
+   "2026-12-18 18"
   ]
  },
  "ultima_limpieza_release": "2026-12-18",
@@ -20842,6 +20920,7 @@
   "entrevistas:job00435": "2026-12-18T17:40:39.000Z",
   "entrevistas:job00436": "2026-12-18T18:40:20.000Z",
   "entrevistas:job00437": "2026-12-18T19:20:17.000Z",
+  "entrevistas:job00437-r1": "2026-12-18T21:00:26.000Z",
   "entrevistas:job00438": "2026-12-18T20:00:33.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
