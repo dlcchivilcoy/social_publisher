@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 23:40 (hora AR) · ACTIVO
+Actualizado: 18/12/2026 06:00 (hora AR) · ACTIVO
 
-## Hoy (2026-12-17)
+## Hoy (2026-12-18)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 1 | 0 | 2 | 0 | 3 | 0 |
-| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 10 |
+| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,12 @@ Actualizado: 17/12/2026 23:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
-- X · Reels policiales · Una motociclista fue derivada al Hospital tras chocar con un auto en Chacabuco — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Reels policiales · Volcó una tolva con semillas de soja en un camino rural del Cuartel III — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T19:40 programado entrevistas:job00434|x 
-- 2026-12-17T20:00 enviado entrevistas:job00432|x 
 - 2026-12-17T20:00 enviado entrevistas:job00433|x 
 - 2026-12-17T20:00 enviado entrevistas:job00434|x 
 - 2026-12-17T21:01 programado entrevistas:job00434|tiktok 
@@ -60,3 +56,5 @@ Actualizado: 17/12/2026 23:40 (hora AR) · ACTIVO
 - 2026-12-18T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/bomberos- 
 - 2026-12-18T02:40 recibido policiales:https://www.diariodemocracia.com/ciudad/chacabuco 
 - 2026-12-18T02:40 enviado policiales:https://www.chacabuquero.com.ar/2026/12/bomberos- 
+- 2026-12-18T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/accidente espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-18T09:00 vencido policiales:https://www.diariodemocracia.com/ciudad/chacabuco espera su momento (se programa cerca de la hora en que sale en las otras redes)
