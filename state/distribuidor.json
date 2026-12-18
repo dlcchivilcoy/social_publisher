@@ -18,7 +18,7 @@
     "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-18T00:20:15.000Z"
+   "visto": "2026-12-18T02:40:23.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 15
    },
    "pausado": false,
-   "visto": "2026-12-18T00:20:15.000Z"
+   "visto": "2026-12-18T02:40:23.000Z"
   }
  },
  "contenidos": {
@@ -1762,32 +1762,6 @@
    "volanta": "Accidente vial en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/rFMVwGMZFyo"
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html": {
-   "categoria": "otro_policial",
-   "descripcion": "Las autoridades sanitarias advierten sobre un incremento de casos en la provincia de Buenos Aires. Se reportaron 148 notificaciones, incluyendo 4 positivos importados con antecedentes de viajes al exterior y múltiples muestras sospechosas.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-08T02:03:09.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/alerta-por-dengue-en-chacabuco-reportan-148-casos-en-la-7ebc32",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 8,
-   "radio_ok": true,
-   "texto_tiktok": "El Ministerio de Salud bonaerense emitió una alerta sanitaria debido al aumento de casos compatibles con dengue en la región impulsado por las condiciones climáticas del fenómeno El Niño.\n\nHasta el 14 de noviembre se contabilizaron 148 notificaciones en total, entre las cuales figuran 54 casos sospechosos, 89 con resultados negativos y 4 confirmados con antecedentes de viaje.\n\nLos contagios confirmados corresponden a personas que visitaron el nordeste de Brasil, Ecuador y México, identificándose los serotipos DEN 3 y DEN 2 en los análisis clínicos realizados.\n\nAnte este escenario, se recuerda la importancia de eliminar los recipientes que acumulen agua y se difunden los síntomas principales como fiebre alta, dolores corporales y sarpullidos.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #AlertaSanitaria #Dengue #SaludPublica #BuenosAires",
-   "tipo": "video",
-   "titulo": "Alerta en Chacabuco por dengue: ya se notificaron 148 casos en territorio bonaerense",
-   "urgente": false,
-   "video_bytes": 81312,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-08_0133_04_chacabuco_alerta-en-chacabuco-por-dengue.mp4",
-   "volanta": "Alerta sanitaria en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/cgDL-fjjryE"
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html": {
    "categoria": "operativo_policial",
    "descripcion": "Un joven de 24 años fue detenido este martes por la mañana durante un allanamiento realizado en una vivienda de Chacabuco en el marco de una causa por abuso sexual y coacción iniciada en la Ciudad Autónoma de Buenos Aires.",
@@ -2229,6 +2203,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_07_chacabuco_cuatro-accidentes-viales-en-di.mp4",
    "volanta": "Siniestros viales en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/M4hZlC9C3Vo"
+  },
+  "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch": {
+   "categoria": "accidente_vial",
+   "descripcion": "El accidente ocurrió en el Camino del Medio. La maquinaria agrícola transportaba semillas de soja y quedó recostada sobre uno de sus laterales.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-18T02:32:09.000Z",
+   "id": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-volco-una-tolva-con-semillas-de-soja-en-el-camino-del-e59543",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 4,
+   "radio_ok": true,
+   "texto_tiktok": "Una tolva que transportaba semillas de soja sufrió un vuelco este jueves 17 de diciembre de 2026 en la zona rural de Chacabuco.\n\nEl siniestro ocurrió en el Camino del Medio, ubicado en el Cuartel III, según informó el medio Del Campo al Mundo.\n\nEl vehículo agrícola continuaba tumbado sobre uno de sus laterales a la vera de la traza, mientras se investigan los motivos que provocaron el accidente.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #Transito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Volcó una tolva con semillas de soja en un camino rural del Cuartel III",
+   "urgente": false,
+   "video_bytes": 92115,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_07_chacabuco_volc-una-tolva-con-semillas-de.mp4",
+   "volanta": "Vuelco en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/AL-kW4Jg2v8"
   },
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob": {
    "categoria": "robo",
@@ -10351,43 +10351,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_04_chacabuco_una-motociclista-fue-derivada-.mp4",
    "viral": false
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html|x": {
-   "actualizado": "2026-12-08T02:40:16.000Z",
-   "buffer_id": "6b1769692b7208a76138363e",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html|x",
-   "creado": "2026-12-08T02:20:15.000Z",
-   "dueAt": "2026-12-08T02:23:07.000Z",
-   "enviado": "2026-12-08T02:23:18.529Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-08T02:03:09.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2130126038910800370",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 35,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/alerta-por-dengue-en-chacabuco-reportan-148-casos-en-la-7ebc32",
-   "noticia": "nota:alerta-por-dengue-en-chacabuco-reportan-148-casos-en-la-7ebc32",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 8,
-   "texto": "Alerta en Chacabuco por dengue: ya se notificaron 148 casos en territorio bonaerense\n\nLas autoridades sanitarias advierten sobre un incremento de casos bonaerenses, con 4 positivos importados y muestras sospechosas.\n\nhttps://www.diariolacampaña.com.ar/n/alerta-por-dengue-en-chacabuco-reportan-148-casos-en-la-7ebc32",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Alerta en Chacabuco por dengue: ya se notificaron 148 casos en territorio bonaerense",
-   "urgente": false,
-   "vence": "2026-12-08T04:03:09.000Z",
-   "video_bytes": 81312,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-08_0133_04_chacabuco_alerta-en-chacabuco-por-dengue.mp4",
-   "viral": false
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html|x": {
    "actualizado": "2026-12-17T09:00:29.000Z",
    "buffer_id": "",
@@ -10417,18 +10380,19 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html|x": {
-   "actualizado": "2026-12-18T02:20:21.000Z",
+   "actualizado": "2026-12-18T02:40:23.000Z",
    "buffer_id": "6b249866fe56bf747ce0c272",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html|x",
    "creado": "2026-12-18T02:20:19.000Z",
    "dueAt": "2026-12-18T02:23:52.000Z",
+   "enviado": "2026-12-18T02:24:04.257Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-18T02:01:26.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133750109967970716",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-camioneta-a-la-zanja-y-un-motociclista-herido-en-e276ec",
    "noticia": "nota:chacabuco-una-camioneta-a-la-zanja-y-un-motociclista-herido-en-e276ec",
    "origen": "policiales",
@@ -10892,6 +10856,34 @@
    "vence": "2026-12-17T04:48:29.000Z",
    "video_bytes": 79293,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_07_chacabuco_cuatro-accidentes-viales-en-di.mp4",
+   "viral": false
+  },
+  "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch|x": {
+   "actualizado": "2026-12-18T02:40:23.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch|x",
+   "creado": "2026-12-18T02:40:23.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-18T02:32:09.000Z",
+   "id": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-volco-una-tolva-con-semillas-de-soja-en-el-camino-del-e59543",
+   "noticia": "nota:chacabuco-volco-una-tolva-con-semillas-de-soja-en-el-camino-del-e59543",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 4,
+   "texto": "Volcó una tolva con semillas de soja en un camino rural del Cuartel III\n\nEl accidente ocurrió en el Camino del Medio. La maquinaria agrícola transportaba semillas de soja y quedó recostada sobre uno de sus laterales.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-volco-una-tolva-con-semillas-de-soja-en-el-camino-del-e59543",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Volcó una tolva con semillas de soja en un camino rural del Cuartel III",
+   "urgente": false,
+   "vence": "2026-12-18T04:32:09.000Z",
+   "video_bytes": 92115,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_07_chacabuco_volc-una-tolva-con-semillas-de.mp4",
    "viral": false
   },
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob|x": {
@@ -16387,19 +16379,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00402-r1|tiktok",
-   "cuando": "2026-12-10T18:00:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00404",
-   "cuando": "2026-12-10T18:20:25.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00404|x",
    "cuando": "2026-12-10T18:20:25.000Z",
    "estado": "pendiente",
@@ -20535,6 +20514,20 @@
    "cuando": "2026-12-18T02:20:22.000Z",
    "dueAt": "2026-12-18T02:23:52.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch|x",
+   "cuando": "2026-12-18T02:40:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html|x",
+   "cuando": "2026-12-18T02:40:23.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133750109967970716"
   }
  ],
  "tandas": {
@@ -20572,7 +20565,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-18",
- "ultima_sync": "2026-12-18T00:20:15.000Z",
+ "ultima_sync": "2026-12-18T02:40:23.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20861,6 +20854,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html": "2026-12-17T02:40:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html": "2026-12-17T09:00:22.000Z",
+  "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch": "2026-12-18T02:40:23.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348231-robaron-una-caja-de-seguridad-en-un-estudio-contab": "2026-11-19T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna": "2026-11-24T09:00:22.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348453-apunalaron-a-un-joven-en-calle-belgrano-y-aprehend": "2026-11-24T02:20:22.000Z",
