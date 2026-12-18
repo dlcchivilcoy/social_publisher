@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 18/12/2026 06:20 (hora AR) · ACTIVO
+Actualizado: 18/12/2026 06:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-18)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 18/12/2026 06:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 1 | 6 | 7 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 7 | 6 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,27 +20,25 @@ Actualizado: 18/12/2026 06:20 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 37 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 14 con métricas · mediana vistas/impresiones 48.5 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 58 · likes 0
-- X · Notas web: 95 con métricas · mediana vistas/impresiones 26 · likes 0
+- X · Notas web: 94 con métricas · mediana vistas/impresiones 26 · likes 0
 - TikTok · Recortes de entrevistas: 36 con métricas · mediana vistas/impresiones 232.5 · likes 1
 - TikTok · Reels del bot: 16 con métricas · mediana vistas/impresiones 438 · likes 5
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (7 esperando)
+## Cola propia (6 esperando)
 - X · Notas web · Nicolás Yovovich, la revelación del golf local que suma títulos y baja su hándic — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy Fight Night 7 cierra el año con títulos en juego y fuerte presencia de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Liga Nacional: Racing vuelve al Grilon Arena para recibir a un entona — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Torneos Infanto-Juvenil a nivel local: definiciones del Torneo Clausura 2026 — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Torneo Clausura 2026: Enfrentamientos de peso y cuentas pendientes en — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Casa Pueblo y el SUM Esperanza invitan a compartir su encuentro de cierre de año — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Participación local y foránea: Chivilcoy se prepara para una nueva Feria Artesan — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-18T02:40 enviado policiales:https://www.chacabuquero.com.ar/2026/12/bomberos- 
 - 2026-12-18T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/accidente espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-18T09:00 vencido policiales:https://www.diariodemocracia.com/ciudad/chacabuco espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-18T09:06 recibido web:41a52b41-438d-44e7-b95d-83f89caf31a1|x 
@@ -65,3 +63,4 @@ Actualizado: 18/12/2026 06:20 (hora AR) · ACTIVO
 - 2026-12-18T09:07 programado web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5|x 
 - 2026-12-18T09:20 enviado web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x 
 - 2026-12-18T09:20 programado web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x 
+- 2026-12-18T09:40 programado web:46f2b7da-c004-44e3-9506-517c9ca5055e|x 

@@ -3581,25 +3581,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-politica-chivilcoy-hugo-kubler-llamo-a-respetar-el-voto",
    "volanta": "Chivilcoy · Política"
   },
-  "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095": {
-   "categoria": "",
-   "descripcion": "Alerta entre choferes de Uber en Chivilcoy tras reiterados intentos de robo CHIVILCOY.– Dos episodios ocurridos en las últimas semanas —uno en horario vespertino sobre la avenida 3 de Febrero y otro durante la madrugada en el barrio Fonavi— encendieron las alarmas entre conductores de aplicaciones y remiseros locales, quienes advierten sobre distintas modalidades delictivas y piden extremar precauciones. La denuncia de una ciudadana en las últimas horas se suma a otra que se conoció a fines...",
-   "generado": "2026-12-08T09:04:07.644Z",
-   "id": "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_99d28aca7de0448ea8a840eb3cc183e8~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/preocupacion-en-el-sector-alerta-entre-choferes-de-uber-en-chivilcoy",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Alerta entre choferes de Uber en Chivilcoy tras reiterados intentos de robo",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/preocupacion-en-el-sector-alerta-entre-choferes-de-uber-en-chivilcoy",
-   "volanta": "Preocupación en el sector"
-  },
   "web:690fdd49-f2bd-4b38-9d66-e67ab27981a4": {
    "categoria": "",
    "descripcion": "Chivilcoy: Gimnasia se consagró campeón del Torneo de Maxibásquet CHIVILCOY.– Gimnasia se consagró campeón del Torneo de Maxibásquet tras vencer a Mariano Moreno por 64 a 58, en un partido emotivo y bien jugado. Felicitaciones a todos.",
@@ -12619,14 +12600,14 @@
    "viral": false
   },
   "web:46f2b7da-c004-44e3-9506-517c9ca5055e|x": {
-   "actualizado": "2026-12-18T09:06:29.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-18T09:40:28.000Z",
+   "buffer_id": "6b24ff8d7876aa1f7941ca70",
    "clave": "web:46f2b7da-c004-44e3-9506-517c9ca5055e|x",
    "creado": "2026-12-18T09:06:29.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-18T10:56:45.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-18T09:03:44.982Z",
    "id": "web:46f2b7da-c004-44e3-9506-517c9ca5055e",
    "ig_hora": "2026-12-18T10:56:13.000Z",
@@ -13355,44 +13336,6 @@
    "titulo": "Chivilcoy: Hugo Kübler llamó a respetar el voto ciudadano frente a los vaticinios políticos",
    "urgente": false,
    "vence": "2026-12-16T19:56:32.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095|x": {
-   "actualizado": "2026-12-08T09:21:00.000Z",
-   "buffer_id": "6b17c81dba8b7883dc95cb71",
-   "clave": "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095|x",
-   "creado": "2026-12-08T09:04:18.000Z",
-   "dueAt": "2026-12-08T09:09:17.000Z",
-   "enviado": "2026-12-08T09:09:30.999Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-08T09:04:07.644Z",
-   "id": "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095",
-   "ig_hora": "2026-12-08T09:09:07.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2130228264836673860",
-   "metricas": {
-    "clicks": 1,
-    "comments": 0,
-    "engagementRate": 5.13,
-    "impressions": 39,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/preocupacion-en-el-sector-alerta-entre-choferes-de-uber-en-chivilcoy",
-   "noticia": "nota:preocupacion-en-el-sector-alerta-entre-choferes-de-uber-en-chivilcoy",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Alerta entre choferes de Uber en Chivilcoy tras reiterados intentos de robo\n\nConductores de aplicaciones y remiseros locales advierten sobre distintas modalidades delictivas. Piden extremar precauciones tras episodios recientes.\n\nhttps://www.diariolacampaña.com.ar/n/preocupacion-en-el-sector-alerta-entre-choferes-de-uber-en-chivilcoy",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Alerta entre choferes de Uber en Chivilcoy tras reiterados intentos de robo",
-   "urgente": false,
-   "vence": "2026-12-08T13:04:07.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -16845,13 +16788,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b1b12f2ca5a90a286caa652",
-   "clave": "entrevistas:job00404|tiktok",
-   "cuando": "2026-12-10T21:00:36.000Z",
-   "dueAt": "2026-12-10T22:03:06.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b1b12f387a8e6ef897291bf",
    "clave": "entrevistas:job00402-r1|tiktok",
@@ -21009,6 +20945,13 @@
    "clave": "web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x",
    "cuando": "2026-12-18T09:20:32.000Z",
    "dueAt": "2026-12-18T10:41:44.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b24ff8d7876aa1f7941ca70",
+   "clave": "web:46f2b7da-c004-44e3-9506-517c9ca5055e|x",
+   "cuando": "2026-12-18T09:40:29.000Z",
+   "dueAt": "2026-12-18T10:56:45.000Z",
    "evento": "programado"
   }
  ],
