@@ -1336,6 +1336,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00436.mp4",
    "youtube_url": "https://youtu.be/zaTpYJtKuN8"
   },
+  "entrevistas:job00437": {
+   "descripcion": "Omar Pérez, titular de Mikhuna Chivilcoy, recordó cómo insistió para traer la franquicia de sushi libre a la ciudad pese a las dudas iniciales sobre el interior. Tras un año de apertura, el local consolidó su éxito entre los vecinos.",
+   "duracion_seg": null,
+   "entrevistado": "Omar Pérez",
+   "generado": "2026-12-18T19:20:17.000Z",
+   "id": "entrevistas:job00437",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Omar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 29137627,
+   "video_mb": 27.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437.mp4",
+   "youtube_url": "https://youtu.be/S1W2TmeGI9w"
+  },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": {
    "categoria": "accidente_vial",
    "descripcion": "Una motocicleta y un automóvil colisionaron en la esquina de Riobamba y Paso. Los dos ocupantes del rodado menor sufrieron lesiones y debieron ser hospitalizados.",
@@ -9894,6 +9915,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00436.mp4",
    "viral": false
   },
+  "entrevistas:job00437|tiktok": {
+   "actualizado": "2026-12-18T19:20:17.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00437|tiktok",
+   "creado": "2026-12-18T19:20:17.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-18T19:20:17.000Z",
+   "id": "entrevistas:job00437",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Omar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy\n\nOmar Pérez, titular de Mikhuna Chivilcoy, recordó cómo insistió para traer la franquicia de sushi libre a la ciudad pese a las dudas iniciales sobre el interior. Tras un año de apertura, el local consolidó su éxito entre los vecinos.\n\nhttps://youtu.be/S1W2TmeGI9w\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Omar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-20T19:20:17.000Z",
+   "video_bytes": 29137627,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437.mp4",
+   "viral": false
+  },
+  "entrevistas:job00437|x": {
+   "actualizado": "2026-12-18T19:20:26.000Z",
+   "buffer_id": "6b25877b81f4f96425e42181",
+   "clave": "entrevistas:job00437|x",
+   "creado": "2026-12-18T19:20:17.000Z",
+   "dueAt": "2026-12-18T19:22:47.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-18T19:20:17.000Z",
+   "id": "entrevistas:job00437",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:chivilcoy-desafio-libre-omar-perez-prejuicios-sushi",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Omar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy\n\nOmar Pérez, titular de Mikhuna Chivilcoy, recordó cómo insistió para traer la franquicia de sushi libre a la ciudad pese a las dudas iniciales sobre el interior.\n\nhttps://youtu.be/S1W2TmeGI9w",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Omar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-18T21:20:17.000Z",
+   "video_bytes": 29137627,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437.mp4",
+   "viral": false
+  },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x": {
    "actualizado": "2026-12-17T09:00:29.000Z",
    "buffer_id": "",
@@ -16407,35 +16484,6 @@
  },
  "registro": [
   {
-   "clave": "web:03076410-c9d0-4185-a637-d3d96b7f908e|x",
-   "cuando": "2026-12-11T09:07:31.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b1bbd53e7ce130975e61f8c",
-   "clave": "web:97ea8126-ad19-46e9-97b9-f08954e6e086|x",
-   "cuando": "2026-12-11T09:07:33.000Z",
-   "dueAt": "2026-12-11T09:26:40.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1bbd544e88544f8596ac8f",
-   "clave": "web:b09fe892-e7b2-4bfb-b7d3-ae13ccb5553a|x",
-   "cuando": "2026-12-11T09:07:33.000Z",
-   "dueAt": "2026-12-11T09:56:41.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1bbd54e7ce130975e61f8f",
-   "clave": "web:0fcd7fc9-6854-4958-a99f-3e5c5f79535c|x",
-   "cuando": "2026-12-11T09:07:33.000Z",
-   "dueAt": "2026-12-11T10:11:48.000Z",
-   "evento": "programado"
-  },
-  {
    "buffer_id": "6b1bbd5560700427ded309f2",
    "clave": "web:0970e23e-fff5-4897-9c21-0c4016895083|x",
    "cuando": "2026-12-11T09:07:33.000Z",
@@ -20550,6 +20598,34 @@
    "cuando": "2026-12-18T19:00:46.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2133996501428777067"
+  },
+  {
+   "clave": "entrevistas:job00437",
+   "cuando": "2026-12-18T19:20:17.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00437|x",
+   "cuando": "2026-12-18T19:20:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00437|tiktok",
+   "cuando": "2026-12-18T19:20:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b25877b81f4f96425e42181",
+   "clave": "entrevistas:job00437|x",
+   "cuando": "2026-12-18T19:20:27.000Z",
+   "dueAt": "2026-12-18T19:22:47.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20762,6 +20838,7 @@
   "entrevistas:job00434": "2026-12-17T19:40:15.000Z",
   "entrevistas:job00435": "2026-12-18T17:40:39.000Z",
   "entrevistas:job00436": "2026-12-18T18:40:20.000Z",
+  "entrevistas:job00437": "2026-12-18T19:20:17.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
