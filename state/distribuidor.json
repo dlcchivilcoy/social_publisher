@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 5
+    "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-17T22:40:13.000Z"
+   "visto": "2026-12-18T00:20:15.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 15
    },
    "pausado": false,
-   "visto": "2026-12-17T22:40:13.000Z"
+   "visto": "2026-12-18T00:20:15.000Z"
   }
  },
  "contenidos": {
@@ -6203,19 +6203,20 @@
    "viral": false
   },
   "bot:video_claudia_mxs2lfo4enz1_01.mp4|tiktok": {
-   "actualizado": "2026-12-18T00:00:27.000Z",
+   "actualizado": "2026-12-18T00:20:15.000Z",
    "buffer_id": "6b24779c4487d8c9690bfc0e",
    "categoria": "",
    "clave": "bot:video_claudia_mxs2lfo4enz1_01.mp4|tiktok",
    "creado": "2026-12-17T22:00:23.000Z",
    "dueAt": "2026-12-18T00:03:11.000Z",
+   "enviado": "2026-12-18T00:07:00.456Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-17T21:47:39.000Z",
    "id": "bot:video_claudia_mxs2lfo4enz1_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7720428408684956934",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401-1",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -16278,14 +16279,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00403|tiktok",
-   "cuando": "2026-12-10T17:40:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "buffer_id": "6b1ae406a8eead81fabecf80",
    "clave": "entrevistas:job00403|x",
    "cuando": "2026-12-10T17:40:22.000Z",
@@ -20425,6 +20418,12 @@
    "cuando": "2026-12-18T00:00:28.000Z",
    "dueAt": "2026-12-18T00:03:11.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxs2lfo4enz1_01.mp4|tiktok",
+   "cuando": "2026-12-18T00:20:16.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7720428408684956934"
   }
  ],
  "tandas": {
@@ -20462,7 +20461,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-18",
- "ultima_sync": "2026-12-17T22:40:13.000Z",
+ "ultima_sync": "2026-12-18T00:20:15.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20697,7 +20696,6 @@
   "policiales:https://www.bragadoinforma.com.ar/nota/31329/una-motociclista-fue-trasladada-al-hospital-tras-chocar-contra-la-puerta-de-una-camioneta.html": "2026-12-14T02:20:13.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31337/recuperaron-en-alberti-una-moto-robada-en-bragado-y-aprehendieron-a-un-joven-de-22-anos.html": "2026-12-15T02:40:17.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html": "2026-12-17T02:20:16.000Z",
-  "policiales:https://www.bragadotv.com.ar/noticias/2026/11/17/27024-tres-aprehendidos-por-circular-con-armas-sin-autorizacion": "2026-11-18T00:20:16.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/27231-intensa-actividad-durante-el-fin-de-semana-tres-incendios-vehiculares-y-focos-en-el-basural": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/04/27323-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-cometer-una-estafa-en-bragado": "2026-12-05T09:00:20.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/07/27365-fuerte-choque-entre-una-moto-y-una-camioneta-en-catamarca-y-lavalle": "2026-12-08T02:40:13.000Z",
