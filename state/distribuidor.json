@@ -6203,15 +6203,15 @@
    "viral": false
   },
   "bot:video_claudia_mxs2lfo4enz1_01.mp4|tiktok": {
-   "actualizado": "2026-12-17T22:00:23.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-18T00:00:27.000Z",
+   "buffer_id": "6b24779c4487d8c9690bfc0e",
    "categoria": "",
    "clave": "bot:video_claudia_mxs2lfo4enz1_01.mp4|tiktok",
    "creado": "2026-12-17T22:00:23.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-18T00:03:11.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-17T21:47:39.000Z",
    "id": "bot:video_claudia_mxs2lfo4enz1_01.mp4",
    "intentos": 0,
@@ -16278,14 +16278,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00403|x",
-   "cuando": "2026-12-10T17:40:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00403|tiktok",
    "cuando": "2026-12-10T17:40:21.000Z",
    "estado": "pendiente",
@@ -20426,11 +20418,17 @@
    "cuando": "2026-12-17T22:40:14.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7720386852737371412"
+  },
+  {
+   "buffer_id": "6b24779c4487d8c9690bfc0e",
+   "clave": "bot:video_claudia_mxs2lfo4enz1_01.mp4|tiktok",
+   "cuando": "2026-12-18T00:00:28.000Z",
+   "dueAt": "2026-12-18T00:03:11.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-07 21",
    "2026-12-08 10",
    "2026-12-08 18",
    "2026-12-08 21",
@@ -20459,24 +20457,23 @@
    "2026-12-16 18",
    "2026-12-16 21",
    "2026-12-17 10",
-   "2026-12-17 18"
+   "2026-12-17 18",
+   "2026-12-17 21"
   ]
  },
- "ultima_limpieza_release": "2026-12-17",
+ "ultima_limpieza_release": "2026-12-18",
  "ultima_sync": "2026-12-17T22:40:13.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
   "baja:chivilcoy-policiales-chivilcoy-denuncian-un-intento-de-asalto-a-un": "2026-11-29T21:00:19.000Z",
   "baja:chivilcoy-salud-chivilcoy-guillermo-britos-advirtio-que-el-sanatorio": "2026-11-21T12:00:17.000Z",
-  "baja:chivilcoy-servicios-chivilcoy-baja-presion-de-agua-por-una-falla": "2026-11-18T00:00:18.000Z",
   "baja:chivilcoy-sociedad-chivilcoy-mal-olor-en-la-ciudad-y-las-diez-teorias": "2026-12-16T09:00:28.000Z",
   "baja:orden-judicial-podrian-embargar-a-la-liga-chivilcoyana-de-futbol-por": "2026-12-11T15:40:26.000Z",
   "baja:san-andres-de-giles-crece-la-preocupacion-por-robos-de-9a2cba": "2026-12-04T16:00:22.000Z",
   "baja:san-andres-de-giles-detuvieron-al-motociclista-que-atropello-a-c38ed2": "2026-12-04T15:00:20.000Z",
   "baja:san-andres-de-giles-murio-un-motociclista-tras-embestir-a-un-57760e": "2026-12-04T15:00:20.000Z",
   "baja:solis-ataron-y-robaron-a-marcelo-daniel-tradatti-en-su-casa-e0505d": "2026-12-04T15:00:20.000Z",
-  "bot:corresponsal_2026-11-17_matias-zucchi_mwkzuzdfbu4w": "2026-11-18T00:00:18.000Z",
   "bot:corresponsal_2026-11-21_matias-zucchi_mwqc3v64udx0": "2026-11-21T12:00:17.000Z",
   "bot:corresponsal_2026-11-29_matias-zucchi_mx1w8z8360o0": "2026-11-29T21:00:19.000Z",
   "bot:corresponsal_2026-12-16_matias-zucchi_mxpi2ethv7g4": "2026-12-16T09:00:28.000Z",
@@ -21233,7 +21230,6 @@
   "web:eb14ea24-9896-4b8b-929e-6df366469f91": "2026-12-06T18:00:19.000Z",
   "web:eb7dd6ce-68b1-4158-924b-cd46e922a21a": "2026-11-20T22:40:15.000Z",
   "web:eb8b75f6-688a-44fd-b4de-4b9bb4386276": "2026-11-20T09:03:47.000Z",
-  "web:eb8e0b3b-587b-40aa-8877-dbd82b928a97": "2026-11-18T00:00:18.000Z",
   "web:ebf5b9f8-f9b6-4fdb-9590-b83843460bc0": "2026-12-09T09:04:06.000Z",
   "web:ec55e592-9c0f-4539-8414-481ecbfa2719": "2026-11-20T09:03:47.000Z",
   "web:eca02e20-8222-4516-975f-ddc0f1693e63": "2026-12-17T09:05:55.000Z",
