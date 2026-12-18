@@ -5368,11 +5368,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 67,
+  "con_metricas": 70,
   "disponible": true,
-  "enviados": 67,
+  "enviados": 70,
   "motivo": "",
-  "visto": "2026-12-17T16:20:20.000Z"
+  "visto": "2026-12-18T16:40:36.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -6148,6 +6148,16 @@
    "id": "bot:video_claudia_mxs2lfo4enz1_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720428408684956934",
+   "metricas": {
+    "averageTimeWatched": 3.9,
+    "comments": 0,
+    "engagementRate": 1.16,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 7.08,
+    "views": 86
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401-1",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -6507,14 +6517,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719639565039897862",
    "metricas": {
-    "averageTimeWatched": 6.37,
+    "averageTimeWatched": 6.32,
     "comments": 0,
-    "engagementRate": 1.39,
-    "reach": 0,
+    "engagementRate": 1.36,
+    "reach": 43,
     "reactions": 6,
     "shares": 1,
-    "totalTimeWatched": 67.27,
-    "views": 505
+    "totalTimeWatched": 67.78,
+    "views": 514
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
    "origen": "bot",
@@ -8688,14 +8698,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719665260126293249",
    "metricas": {
-    "averageTimeWatched": 8.89,
+    "averageTimeWatched": 8.82,
     "comments": 1,
-    "engagementRate": 0.9,
-    "reach": 0,
+    "engagementRate": 0.84,
+    "reach": 33,
     "reactions": 16,
     "shares": 2,
-    "totalTimeWatched": 499.53,
-    "views": 2116
+    "totalTimeWatched": 530.87,
+    "views": 2272
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8767,10 +8777,10 @@
     "averageTimeWatched": 3.57,
     "comments": 0,
     "engagementRate": 1.2,
-    "reach": 0,
+    "reach": 18,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 7.32,
+    "totalTimeWatched": 7.37,
     "views": 83
    },
    "nota_url": "",
@@ -8840,14 +8850,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719655104965643526",
    "metricas": {
-    "averageTimeWatched": 4.54,
+    "averageTimeWatched": 4.47,
     "comments": 0,
-    "engagementRate": 0.81,
-    "reach": 0,
+    "engagementRate": 0.8,
+    "reach": 22,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 11.72,
-    "views": 123
+    "totalTimeWatched": 11.77,
+    "views": 125
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8881,7 +8891,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 45,
+    "impressions": 50,
     "reactions": 0,
     "reposts": 0
    },
@@ -8916,13 +8926,13 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719649568303992084",
    "metricas": {
-    "averageTimeWatched": 3.5,
+    "averageTimeWatched": 3.49,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 23,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 11.5,
+    "totalTimeWatched": 11.52,
     "views": 135
    },
    "nota_url": "",
@@ -8992,14 +9002,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7719644377622138118",
    "metricas": {
-    "averageTimeWatched": 5.85,
+    "averageTimeWatched": 5.74,
     "comments": 0,
-    "engagementRate": 1.36,
-    "reach": 0,
+    "engagementRate": 1.31,
+    "reach": 24,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 19.78,
-    "views": 147
+    "totalTimeWatched": 20.17,
+    "views": 153
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9068,14 +9078,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720030943767006472",
    "metricas": {
-    "averageTimeWatched": 4.73,
+    "averageTimeWatched": 8.46,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 0.61,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 2.92,
-    "views": 33
+    "totalTimeWatched": 28.63,
+    "views": 165
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9109,7 +9119,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 24,
+    "impressions": 29,
     "reactions": 0,
     "reposts": 0
    },
@@ -9144,14 +9154,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720026007780052276",
    "metricas": {
-    "averageTimeWatched": 3.81,
+    "averageTimeWatched": 5.79,
     "comments": 0,
-    "engagementRate": 2.56,
+    "engagementRate": 0.56,
     "reach": 0,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 3.23,
-    "views": 39
+    "totalTimeWatched": 21.43,
+    "views": 178
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9185,7 +9195,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 27,
+    "impressions": 39,
     "reactions": 0,
     "reposts": 0
    },
@@ -9251,7 +9261,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 44,
+    "impressions": 51,
     "reactions": 0,
     "reposts": 0
    },
@@ -9286,14 +9296,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720015688798194952",
    "metricas": {
-    "averageTimeWatched": 6.83,
+    "averageTimeWatched": 5.55,
     "comments": 0,
     "engagementRate": 0,
     "reach": 0,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 7.62,
-    "views": 48
+    "totalTimeWatched": 20.9,
+    "views": 154
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9327,7 +9337,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 12,
+    "impressions": 20,
     "reactions": 0,
     "reposts": 0
    },
@@ -9362,14 +9372,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720012851879873798",
    "metricas": {
-    "averageTimeWatched": 3.91,
+    "averageTimeWatched": 3.31,
     "comments": 0,
-    "engagementRate": 2.17,
+    "engagementRate": 0.64,
     "reach": 0,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 3.9,
-    "views": 46
+    "totalTimeWatched": 10.3,
+    "views": 156
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -9403,7 +9413,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 19,
+    "impressions": 45,
     "reactions": 0,
     "reposts": 0
    },
@@ -9437,6 +9447,16 @@
    "id": "entrevistas:job00430",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720402174114647317",
+   "metricas": {
+    "averageTimeWatched": 5.68,
+    "comments": 0,
+    "engagementRate": 0.83,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 13.72,
+    "views": 121
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9465,6 +9485,14 @@
    "id": "entrevistas:job00430",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133613788171587891",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 20,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:cruz-desfinancian-educacion-pais-ruben-tecnica",
    "origen": "entrevistas",
@@ -9495,6 +9523,16 @@
    "id": "entrevistas:job00431",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720397236856802561",
+   "metricas": {
+    "averageTimeWatched": 3.07,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 6.08,
+    "views": 101
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9523,6 +9561,14 @@
    "id": "entrevistas:job00431",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133626137230062014",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 20,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:chivilcoy-estampado-grabado-sofia-speranza-vivo",
    "origen": "entrevistas",
@@ -9553,6 +9599,16 @@
    "id": "entrevistas:job00432",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720391939366964488",
+   "metricas": {
+    "averageTimeWatched": 2.18,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 3.55,
+    "views": 80
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9581,6 +9637,14 @@
    "id": "entrevistas:job00432",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133633858117448064",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 15,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:carrera-coaching-cursos-meses-oficial-rosenberger-walter",
    "origen": "entrevistas",
@@ -9611,6 +9675,16 @@
    "id": "entrevistas:job00433",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720386852737371412",
+   "metricas": {
+    "averageTimeWatched": 3.67,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 7.63,
+    "views": 89
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9639,6 +9713,14 @@
    "id": "entrevistas:job00433",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133640344470278249",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 22,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:ahogamiento-bothin-ivan-menos-minuto-tarda",
    "origen": "entrevistas",
@@ -9669,6 +9751,16 @@
    "id": "entrevistas:job00434",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720384376462347538",
+   "metricas": {
+    "averageTimeWatched": 4.04,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 8.67,
+    "views": 110
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9697,6 +9789,14 @@
    "id": "entrevistas:job00434",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133649138503807267",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 9,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:alberto-carreras-conservatorio-folclore-nuevas-williams",
    "origen": "entrevistas",
@@ -10015,8 +10115,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 3.45,
+    "impressions": 58,
     "reactions": 0,
     "reposts": 0
    },
@@ -10244,6 +10344,14 @@
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133750109967970716",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-camioneta-a-la-zanja-y-un-motociclista-herido-en-e276ec",
    "noticia": "nota:chacabuco-una-camioneta-a-la-zanja-y-un-motociclista-herido-en-e276ec",
    "origen": "policiales",
@@ -10434,7 +10542,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 58,
+    "impressions": 61,
     "reactions": 0,
     "reposts": 0
    },
@@ -10875,10 +10983,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 14.63,
+    "impressions": 41,
+    "reactions": 2,
+    "reposts": 3
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/por-cuarto-ano-chivilcoy-mas-de-300-egresados-recibieron-sus",
    "noticia": "nota:por-cuarto-ano-chivilcoy-mas-de-300-egresados-recibieron-sus",
@@ -11235,6 +11343,14 @@
    "ig_hora": "2026-12-18T09:56:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133864034390712547",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/cens-401-entregaron-alrededor-de-700-certificaciones-en-su-acto-de",
    "noticia": "nota:cens-401-entregaron-alrededor-de-700-certificaciones-en-su-acto-de",
    "origen": "web",
@@ -11268,8 +11384,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 25,
-    "impressions": 16,
+    "engagementRate": 21.05,
+    "impressions": 19,
     "reactions": 0,
     "reposts": 1
    },
@@ -11366,6 +11482,14 @@
    "ig_hora": "2026-12-18T09:11:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133852780288741572",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/prevencion-y-seguridad-ivan-bothin-brindo-recomendaciones-de-cuidado",
    "noticia": "nota:prevencion-y-seguridad-ivan-bothin-brindo-recomendaciones-de-cuidado",
    "origen": "web",
@@ -11606,10 +11730,10 @@
    "metricas": {
     "clicks": 1,
     "comments": 0,
-    "engagementRate": 1.45,
-    "impressions": 69,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 3.05,
+    "impressions": 131,
+    "reactions": 1,
+    "reposts": 2
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/mas-de-cien-atletas-resultados-2026-laudelino-suarez-y-sara-diamante",
    "noticia": "nota:mas-de-cien-atletas-resultados-2026-laudelino-suarez-y-sara-diamante",
@@ -11641,6 +11765,14 @@
    "ig_hora": "2026-12-18T09:41:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133860133578891679",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/proyectos-y-concreciones-ruben-cruz-repaso-los-logros-y-desafios-de",
    "noticia": "nota:proyectos-y-concreciones-ruben-cruz-repaso-los-logros-y-desafios-de",
    "origen": "web",
@@ -11822,8 +11954,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 4.55,
-    "impressions": 22,
+    "engagementRate": 3.45,
+    "impressions": 29,
     "reactions": 0,
     "reposts": 0
    },
@@ -11895,6 +12027,14 @@
    "ig_hora": "2026-12-18T12:41:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133905495391862950",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/artes-marciales-mixtas-chivilcoy-fight-night-7-cierra-el-ano-con",
    "noticia": "nota:artes-marciales-mixtas-chivilcoy-fight-night-7-cierra-el-ano-con",
    "origen": "web",
@@ -11991,6 +12131,14 @@
    "ig_hora": "2026-12-18T11:41:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133890532791255327",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-torneo-clausura-2026-enfrentamientos-de-peso-y",
    "noticia": "nota:futbol-chivilcoy-torneo-clausura-2026-enfrentamientos-de-peso-y",
    "origen": "web",
@@ -12063,7 +12211,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 16,
+    "impressions": 17,
     "reactions": 0,
     "reposts": 0
    },
@@ -12215,6 +12363,14 @@
    "ig_hora": "2026-12-18T12:56:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133909269904810040",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/copa-presidente-y-clausura-nicolas-yovovich-la-revelacion-del-golf",
    "noticia": "nota:copa-presidente-y-clausura-nicolas-yovovich-la-revelacion-del-golf",
    "origen": "web",
@@ -12337,6 +12493,14 @@
    "ig_hora": "2026-12-18T10:56:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133879134145098197",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/edicion-tradicional-participacion-local-y-foranea-chivilcoy-se",
    "noticia": "nota:edicion-tradicional-participacion-local-y-foranea-chivilcoy-se",
    "origen": "web",
@@ -12563,10 +12727,10 @@
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133531469716857300",
    "metricas": {
-    "clicks": 0,
+    "clicks": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 14.29,
+    "impressions": 21,
     "reactions": 0,
     "reposts": 0
    },
@@ -12736,7 +12900,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 19,
+    "impressions": 20,
     "reactions": 0,
     "reposts": 0
    },
@@ -12773,8 +12937,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 4.76,
-    "impressions": 21,
+    "engagementRate": 4.17,
+    "impressions": 24,
     "reactions": 0,
     "reposts": 0
    },
@@ -12941,8 +13105,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 12.5,
-    "impressions": 24,
+    "engagementRate": 11.11,
+    "impressions": 27,
     "reactions": 1,
     "reposts": 2
    },
@@ -13219,7 +13383,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 21,
     "reactions": 0,
     "reposts": 0
    },
@@ -13397,7 +13561,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 21,
+    "impressions": 24,
     "reactions": 0,
     "reposts": 0
    },
@@ -13535,8 +13699,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 3.45,
+    "impressions": 29,
     "reactions": 0,
     "reposts": 0
    },
@@ -13943,6 +14107,14 @@
    "ig_hora": "2026-12-18T11:11:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133882910058877349",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/calle-8-y-general-rodriguez-casa-pueblo-y-el-sum-esperanza-invitan-a",
    "noticia": "nota:calle-8-y-general-rodriguez-casa-pueblo-y-el-sum-esperanza-invitan-a",
    "origen": "web",
@@ -14135,10 +14307,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 14.29,
+    "impressions": 21,
+    "reactions": 1,
+    "reposts": 2
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/entre-el-4-y-29-de-enero-lanzaron-la-edicion-2027-del-programa",
    "noticia": "nota:entre-el-4-y-29-de-enero-lanzaron-la-edicion-2027-del-programa",
@@ -14274,8 +14446,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 12,
-    "impressions": 25,
+    "engagementRate": 11.54,
+    "impressions": 26,
     "reactions": 1,
     "reposts": 2
    },
@@ -14384,6 +14556,14 @@
    "ig_hora": "2026-12-18T11:56:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133894170267832614",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-torneos-infanto-juvenil-a-nivel-local-definiciones-del-torneo",
    "noticia": "nota:futbol-torneos-infanto-juvenil-a-nivel-local-definiciones-del-torneo",
    "origen": "web",
@@ -14530,8 +14710,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 2.44,
+    "impressions": 41,
     "reactions": 0,
     "reposts": 0
    },
@@ -14568,10 +14748,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 3.13,
+    "impressions": 32,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/fe-si-mu-bo-chivilcoy-cronograma-de-pagos-y-reunion-paritaria-bolsas",
    "noticia": "nota:fe-si-mu-bo-chivilcoy-cronograma-de-pagos-y-reunion-paritaria-bolsas",
@@ -14606,8 +14786,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 6.67,
-    "impressions": 15,
+    "engagementRate": 4.76,
+    "impressions": 21,
     "reactions": 0,
     "reposts": 0
    },
@@ -14768,6 +14948,14 @@
    "ig_hora": "2026-12-18T09:26:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133856422429380641",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/internado-en-el-hospital-un-hombre-de-37-anos-en-terapia-intensiva",
    "noticia": "nota:internado-en-el-hospital-un-hombre-de-37-anos-en-terapia-intensiva",
    "origen": "web",
@@ -14801,7 +14989,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 27,
     "reactions": 0,
     "reposts": 0
    },
@@ -14838,8 +15026,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 13.33,
-    "impressions": 15,
+    "engagementRate": 12.5,
+    "impressions": 16,
     "reactions": 0,
     "reposts": 1
    },
@@ -14877,7 +15065,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 19,
     "reactions": 0,
     "reposts": 0
    },
@@ -14949,6 +15137,14 @@
    "ig_hora": "2026-12-18T12:11:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133897883128561744",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquetbol-chivilcoy-liga-nacional-racing-vuelve-al-grilon-arena-para",
    "noticia": "nota:basquetbol-chivilcoy-liga-nacional-racing-vuelve-al-grilon-arena-para",
    "origen": "web",
@@ -15161,7 +15357,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 24,
+    "impressions": 27,
     "reactions": 0,
     "reposts": 0
    },
@@ -15510,8 +15706,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5.88,
-    "impressions": 34,
+    "engagementRate": 5.26,
+    "impressions": 38,
     "reactions": 0,
     "reposts": 1
    },
@@ -15941,7 +16137,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 22,
+    "impressions": 29,
     "reactions": 0,
     "reposts": 0
    },
@@ -16013,6 +16209,14 @@
    "ig_hora": "2026-12-18T10:11:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133867747947749600",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/nuevas-propuestas-chivilcoy-el-conservatorio-alberto-williams-suma-el",
    "noticia": "nota:nuevas-propuestas-chivilcoy-el-conservatorio-alberto-williams-suma-el",
    "origen": "web",
@@ -16043,6 +16247,14 @@
    "ig_hora": "2026-12-18T10:41:13.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2133875359049187786",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/adhesion-paro-de-la-cgt-la-bancaria-de-chivilcoy-se-suma-al-cese-de",
    "noticia": "nota:adhesion-paro-de-la-cgt-la-bancaria-de-chivilcoy-se-suma-al-cese-de",
    "origen": "web",
@@ -20373,7 +20585,6 @@
   "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4": "2026-12-14T01:20:13.000Z",
   "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4": "2026-12-14T20:00:20.000Z",
   "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4": "2026-12-15T15:00:21.000Z",
-  "entrevistas:job00324": "2026-11-18T16:40:16.000Z",
   "entrevistas:job00325": "2026-11-18T17:00:21.000Z",
   "entrevistas:job00326": "2026-11-18T17:20:18.000Z",
   "entrevistas:job00327": "2026-11-18T18:00:19.000Z",
