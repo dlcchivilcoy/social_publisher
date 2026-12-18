@@ -1315,6 +1315,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00435.mp4",
    "youtube_url": "https://youtu.be/48CfqoooM8M"
   },
+  "entrevistas:job00436": {
+   "descripcion": "La actriz Ornella Martínez Marcelo explicó la propuesta de microteatro al aire libre en Chivilcoy con 'El patrimonio de las viejas' en el Teatro El Chasqui. El público puede circular, consumir en la cantina y disfrutar la obra en movimiento.",
+   "duracion_seg": null,
+   "entrevistado": "Ornella Martínez Marcelo",
+   "generado": "2026-12-18T18:40:20.000Z",
+   "id": "entrevistas:job00436",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Ornella Martínez Marcelo y el formato de 'El patrimonio de las viejas'",
+   "urgente": false,
+   "video_bytes": 36503842,
+   "video_mb": 34.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00436.mp4",
+   "youtube_url": "https://youtu.be/zaTpYJtKuN8"
+  },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": {
    "categoria": "accidente_vial",
    "descripcion": "Una motocicleta y un automóvil colisionaron en la esquina de Riobamba y Paso. Los dos ocupantes del rodado menor sufrieron lesiones y debieron ser hospitalizados.",
@@ -6676,43 +6697,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00392.mp4",
    "viral": false
   },
-  "entrevistas:job00392|x": {
-   "actualizado": "2026-12-08T18:40:19.000Z",
-   "buffer_id": "6b1845bf469aeabef77d8411",
-   "clave": "entrevistas:job00392|x",
-   "creado": "2026-12-08T18:00:22.000Z",
-   "dueAt": "2026-12-08T18:02:38.000Z",
-   "enviado": "2026-12-08T18:09:48.927Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-08T18:00:22.000Z",
-   "id": "entrevistas:job00392",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2130364235574120771",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 120,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:abiertas-aguas-desafio-gallo-nadar-noche-samanta",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Samanta Gallo y el desafío de nadar de noche en aguas abiertas\n\nLa entrenadora de Los Tiburones Chivilcoyanos de Racing Club, Samanta Gallo, explicó en Chivilcoy la dificultad sensorial de competir en carreras nocturnas en aguas abiertas.\n\nhttps://youtu.be/tjO4zlKH-oY",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Samanta Gallo y el desafío de nadar de noche en aguas abiertas",
-   "urgente": false,
-   "vence": "2026-12-08T20:00:22.000Z",
-   "video_bytes": 34304117,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00392.mp4",
-   "viral": false
-  },
   "entrevistas:job00393|tiktok": {
    "actualizado": "2026-12-08T23:40:15.000Z",
    "buffer_id": "6b186ff5e675fd7b1e5704d9",
@@ -9851,6 +9835,62 @@
    "vence": "2026-12-18T19:40:39.000Z",
    "video_bytes": 20161034,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00435.mp4",
+   "viral": false
+  },
+  "entrevistas:job00436|tiktok": {
+   "actualizado": "2026-12-18T18:40:20.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00436|tiktok",
+   "creado": "2026-12-18T18:40:20.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-18T18:40:20.000Z",
+   "id": "entrevistas:job00436",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Ornella Martínez Marcelo y el formato de 'El patrimonio de las viejas'\n\nLa actriz Ornella Martínez Marcelo explicó la propuesta de microteatro al aire libre en Chivilcoy con 'El patrimonio de las viejas' en el Teatro El Chasqui. El público puede circular, consumir en la cantina y disfrutar la obra en movimiento.\n\nhttps://youtu.be/zaTpYJtKuN8\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Ornella Martínez Marcelo y el formato de 'El patrimonio de las viejas'",
+   "urgente": false,
+   "vence": "2026-12-20T18:40:20.000Z",
+   "video_bytes": 36503842,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00436.mp4",
+   "viral": false
+  },
+  "entrevistas:job00436|x": {
+   "actualizado": "2026-12-18T18:40:29.000Z",
+   "buffer_id": "6b257e1e81f4f96425e0e0f5",
+   "clave": "entrevistas:job00436|x",
+   "creado": "2026-12-18T18:40:20.000Z",
+   "dueAt": "2026-12-18T18:42:47.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-18T18:40:20.000Z",
+   "id": "entrevistas:job00436",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:formato-marcelo-martinez-ornella-patrimonio-viejas",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Ornella Martínez Marcelo y el formato de 'El patrimonio de las viejas'\n\nLa actriz Ornella Martínez Marcelo explicó la propuesta de microteatro al aire libre en Chivilcoy con 'El patrimonio de las viejas' en el Teatro El Chasqui.\n\nhttps://youtu.be/zaTpYJtKuN8",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Ornella Martínez Marcelo y el formato de 'El patrimonio de las viejas'",
+   "urgente": false,
+   "vence": "2026-12-18T20:40:20.000Z",
+   "video_bytes": 36503842,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00436.mp4",
    "viral": false
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x": {
@@ -16366,38 +16406,6 @@
  },
  "registro": [
   {
-   "clave": "web:0970e23e-fff5-4897-9c21-0c4016895083|x",
-   "cuando": "2026-12-11T09:07:02.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:0fcd7fc9-6854-4958-a99f-3e5c5f79535c|x",
-   "cuando": "2026-12-11T09:07:05.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:b09fe892-e7b2-4bfb-b7d3-ae13ccb5553a|x",
-   "cuando": "2026-12-11T09:07:10.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:f4974b1b-63d3-4590-a919-d0eb02921e94|x",
-   "cuando": "2026-12-11T09:07:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:97ea8126-ad19-46e9-97b9-f08954e6e086|x",
    "cuando": "2026-12-11T09:07:22.000Z",
    "estado": "pendiente",
@@ -20515,6 +20523,34 @@
    "cuando": "2026-12-18T18:00:31.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2133981416035643627"
+  },
+  {
+   "clave": "entrevistas:job00436",
+   "cuando": "2026-12-18T18:40:21.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00436|x",
+   "cuando": "2026-12-18T18:40:29.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00436|tiktok",
+   "cuando": "2026-12-18T18:40:29.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b257e1e81f4f96425e0e0f5",
+   "clave": "entrevistas:job00436|x",
+   "cuando": "2026-12-18T18:40:30.000Z",
+   "dueAt": "2026-12-18T18:42:47.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20726,6 +20762,7 @@
   "entrevistas:job00433": "2026-12-17T19:00:30.000Z",
   "entrevistas:job00434": "2026-12-17T19:40:15.000Z",
   "entrevistas:job00435": "2026-12-18T17:40:39.000Z",
+  "entrevistas:job00436": "2026-12-18T18:40:20.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
