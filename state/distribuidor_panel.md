@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 18/12/2026 08:40 (hora AR) · ACTIVO
+Actualizado: 18/12/2026 09:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-18)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 18/12/2026 08:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 8 | 5 | 1 | 0 | 0 | 1 |
+| Notas web | X | 15 | 8 | 6 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,14 +27,12 @@ Actualizado: 18/12/2026 08:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- X · Notas web · Chivilcoy: La Primera de San Martín se consagró campeona del Torneo Clausura — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-18T09:07 recibido web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x 
 - 2026-12-18T09:07 programado web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x 
 - 2026-12-18T09:07 programado web:bea7a4bb-43ec-441b-a5b3-b28dc602481d|x 
 - 2026-12-18T09:07 programado web:26e5378f-986e-4dcc-b701-dd9b37849acc|x 
@@ -59,3 +57,4 @@ Actualizado: 18/12/2026 08:40 (hora AR) · ACTIVO
 - 2026-12-18T11:40 enviado web:99963eae-bd3e-41cd-9c22-abde291a3a5b|x 
 - 2026-12-18T11:40 enviado web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x 
 - 2026-12-18T11:40 programado web:41a52b41-438d-44e7-b95d-83f89caf31a1|x 
+- 2026-12-18T12:00 programado web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x 

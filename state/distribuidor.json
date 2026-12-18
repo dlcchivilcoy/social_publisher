@@ -13273,14 +13273,14 @@
    "viral": false
   },
   "web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x": {
-   "actualizado": "2026-12-18T11:40:20.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-18T12:00:39.000Z",
+   "buffer_id": "6b252068897aab219c5794cb",
    "clave": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x",
    "creado": "2026-12-18T11:40:20.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-18T13:11:12.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-18T11:24:45.521Z",
    "id": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325",
    "intentos": 0,
@@ -16453,12 +16453,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok",
-   "cuando": "2026-12-11T00:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7717830740242648338"
-  },
   {
    "clave": "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/|x",
    "cuando": "2026-12-11T02:20:24.000Z",
@@ -20616,6 +20610,13 @@
    "clave": "web:41a52b41-438d-44e7-b95d-83f89caf31a1|x",
    "cuando": "2026-12-18T11:40:22.000Z",
    "dueAt": "2026-12-18T12:56:24.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b252068897aab219c5794cb",
+   "clave": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x",
+   "cuando": "2026-12-18T12:00:40.000Z",
+   "dueAt": "2026-12-18T13:11:12.000Z",
    "evento": "programado"
   }
  ],
