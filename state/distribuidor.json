@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-18T10:40:18.000Z"
+   "visto": "2026-12-18T11:40:22.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 4,
-    "sent": 15
+    "scheduled": 1,
+    "sent": 18
    },
    "pausado": false,
-   "visto": "2026-12-18T10:40:18.000Z"
+   "visto": "2026-12-18T11:40:22.000Z"
   }
  },
  "contenidos": {
@@ -2897,25 +2897,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/preocupacion-en-la-avenida-84-chivilcoy-dos-incendios-en-apenas-48",
    "volanta": "Preocupación en la Avenida 84"
   },
-  "web:31d0859a-ccd1-4159-841c-9c76cdf9347e": {
-   "categoria": "",
-   "descripcion": "Actividades parroquiales de diciembre: Adviento, celebraciones y cena de despedida de año En el marco del tiempo de Adviento, la comunidad parroquial dio a conocer el cronograma de celebraciones litúrgicas, actividades comunitarias y propuestas recreativas previstas para el mes de diciembre, con el objetivo de acompañar la preparación hacia la Navidad y recaudar fondos para refacciones en el templo. Durante la entrevista, el padre Federico Lagoa destacó que la liturgia invita a transitar este...",
-   "generado": "2026-12-08T09:04:48.400Z",
-   "id": "web:31d0859a-ccd1-4159-841c-9c76cdf9347e",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_d784f56578eb4cb8ba98a69d14fe1423~mv2.jpeg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/parroquia-del-carmen-actividades-parroquiales-de-diciembre-adviento",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Actividades parroquiales de diciembre: Adviento, celebraciones y cena de despedida de año",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/parroquia-del-carmen-actividades-parroquiales-de-diciembre-adviento",
-   "volanta": "Parroquia del Carmen"
-  },
   "web:367e1fab-763c-4d97-bd73-3b4a8009bd27": {
    "categoria": "",
    "descripcion": "Chivilcoy Fight Night 7 cierra el año con títulos en juego y fuerte presencia de MMA El festival organizado por el Club Deportivo Tatame Bushido se realizará este sábado 19 de diciembre, desde las 21, en el salón Doha (Pellegrini y Bolívar). Tendrá la presentación de la bicampeona mundial de Jiu Jitsu Paula Conti en MMA por el cinturón femenino y la presentación profesional de Lucas Bracco ante Eric Sánchez. Este sábado 19 de diciembre, a partir de las 21, la ciudad volverá a vivir una noche...",
@@ -3429,25 +3410,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/ciclismo-destacada-cosecha-de-podios-para-los-pedalistas-de-chivilcoy",
    "volanta": "Ciclismo"
   },
-  "web:589d13f5-5995-4fe9-ab48-beed09ce7376": {
-   "categoria": "",
-   "descripcion": "Segunda edición del Triatlón Ciudad de Chivilcoy: los organizadores destacaron el crecimiento y el espíritu participativo Con epicentro en las instalaciones del Club Racing, se realizó la presentación oficial de la segunda edición del Triatlón Ciudad de Chivilcoy, que se disputará el próximo domingo 13 de diciembre desde las 8:00 de la mañana. La propuesta vuelve a reunir el trabajo conjunto del Club Racing en natación, el Círculo de Atletas en atletismo y el Club Ciclista Chivilcoy en...",
-   "generado": "2026-12-08T09:04:57.071Z",
-   "id": "web:589d13f5-5995-4fe9-ab48-beed09ce7376",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_4f82d2305fa642f983e06f0ca97d06ac~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Segunda edición del Triatlón Ciudad de Chivilcoy: los organizadores destacaron el crecimiento y el espíritu participativo",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
-   "volanta": "Epicentro en Club Racing"
-  },
   "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1": {
    "categoria": "",
    "descripcion": "Chivilcoy: Robaron cables y provocaron destrozos en la Escuela Primaria N.° 33 CHIVILCOY.– Un nuevo hecho de inseguridad tuvo como blanco a una institución educativa de nuestra ciudad. Esta vez, los daños se registraron en la Escuela Primaria N.° 33, ubicada sobre la avenida 22 de Octubre. Según los datos conocidos, autores ignorados sustrajeron cables de la instalación eléctrica y provocaron destrozos en distintas aulas del establecimiento. Por el momento, no se pudo establecer con precisión...",
@@ -3656,6 +3618,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-una-motociclista-fue-trasladada-al",
    "volanta": "Chivilcoy · Accidente"
+  },
+  "web:6e2f09de-d674-4f44-b272-6f71bc0bf325": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: La Primera de San Martín se consagró campeona del Torneo Clausura CHIVILCOY.– Las chicas de la Primera de San Martín gritaron campeonas. En un partido donde las celestes dominaron de principio a fin ante un gran rival como lo son las chicas de Argentino, lograron imponerse por 76 a 59 y así festejar el Torneo Clausura de la AJB. Además, por haber ganado por más de 13 puntos, también se quedaron con el trofeo de la Superfinal. Recordamos que las chicas de Argentino fueron campeonas...",
+   "generado": "2026-12-18T11:24:45.521Z",
+   "id": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_ee0be2820c48415dbaedc3564be768f9~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-la-primera-de-san-martin-se-consagro",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: La Primera de San Martín se consagró campeona del Torneo Clausura",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-la-primera-de-san-martin-se-consagro",
+   "volanta": "Chivilcoy · Deportes"
   },
   "web:75b023f6-c43a-4d27-a6f5-07531931f0fa": {
    "categoria": "",
@@ -12056,44 +12037,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:31d0859a-ccd1-4159-841c-9c76cdf9347e|x": {
-   "actualizado": "2026-12-08T11:40:17.000Z",
-   "buffer_id": "6b17d07e15858faa63f9418a",
-   "clave": "web:31d0859a-ccd1-4159-841c-9c76cdf9347e|x",
-   "creado": "2026-12-08T09:20:17.000Z",
-   "dueAt": "2026-12-08T10:54:08.000Z",
-   "enviado": "2026-12-08T10:54:16.114Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-08T09:04:48.400Z",
-   "id": "web:31d0859a-ccd1-4159-841c-9c76cdf9347e",
-   "ig_hora": "2026-12-08T10:54:07.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2130254626712690896",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 21,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/parroquia-del-carmen-actividades-parroquiales-de-diciembre-adviento",
-   "noticia": "nota:parroquia-del-carmen-actividades-parroquiales-de-diciembre-adviento",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Actividades parroquiales de diciembre: Adviento, celebraciones y cena de despedida de año\n\nhttps://www.diariolacampaña.com.ar/n/parroquia-del-carmen-actividades-parroquiales-de-diciembre-adviento",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Actividades parroquiales de diciembre: Adviento, celebraciones y cena de despedida de año",
-   "urgente": false,
-   "vence": "2026-12-08T13:04:48.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:367e1fab-763c-4d97-bd73-3b4a8009bd27|x": {
    "actualizado": "2026-12-18T11:20:20.000Z",
    "buffer_id": "6b2516f470da5208e061a6dd",
@@ -12413,14 +12356,14 @@
    "viral": false
   },
   "web:41a52b41-438d-44e7-b95d-83f89caf31a1|x": {
-   "actualizado": "2026-12-18T09:06:29.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-18T11:40:22.000Z",
+   "buffer_id": "6b251ba618f908a548cdfcec",
    "clave": "web:41a52b41-438d-44e7-b95d-83f89caf31a1|x",
    "creado": "2026-12-18T09:06:29.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-18T12:56:24.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-18T09:04:27.965Z",
    "id": "web:41a52b41-438d-44e7-b95d-83f89caf31a1",
    "ig_hora": "2026-12-18T12:56:13.000Z",
@@ -12507,19 +12450,20 @@
    "viral": false
   },
   "web:46f2b7da-c004-44e3-9506-517c9ca5055e|x": {
-   "actualizado": "2026-12-18T09:40:28.000Z",
+   "actualizado": "2026-12-18T11:40:22.000Z",
    "buffer_id": "6b24ff8d7876aa1f7941ca70",
    "clave": "web:46f2b7da-c004-44e3-9506-517c9ca5055e|x",
    "creado": "2026-12-18T09:06:29.000Z",
    "dueAt": "2026-12-18T10:56:45.000Z",
+   "enviado": "2026-12-18T10:56:46.104Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-18T09:03:44.982Z",
    "id": "web:46f2b7da-c004-44e3-9506-517c9ca5055e",
    "ig_hora": "2026-12-18T10:56:13.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133879134145098197",
    "nota_url": "https://www.diariolacampaña.com.ar/n/edicion-tradicional-participacion-local-y-foranea-chivilcoy-se",
    "noticia": "nota:edicion-tradicional-participacion-local-y-foranea-chivilcoy-se",
    "origen": "web",
@@ -12976,44 +12920,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:589d13f5-5995-4fe9-ab48-beed09ce7376|x": {
-   "actualizado": "2026-12-08T11:40:17.000Z",
-   "buffer_id": "6b17d53b4f35e057210aca6f",
-   "clave": "web:589d13f5-5995-4fe9-ab48-beed09ce7376|x",
-   "creado": "2026-12-08T09:20:17.000Z",
-   "dueAt": "2026-12-08T11:24:35.000Z",
-   "enviado": "2026-12-08T11:24:45.988Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-08T09:04:57.071Z",
-   "id": "web:589d13f5-5995-4fe9-ab48-beed09ce7376",
-   "ig_hora": "2026-12-08T11:24:07.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2130262301626298460",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 6.25,
-    "impressions": 16,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
-   "noticia": "nota:epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Segunda edición del Triatlón Ciudad de Chivilcoy: los organizadores destacaron el crecimiento y el espíritu participativo\n\nSe presentó el evento en el Club Racing. La prueba reunirá el trabajo conjunto de tres entidades deportivas locales.\n\nhttps://www.diariolacampaña.com.ar/n/epicentro-en-club-racing-segunda-edicion-del-triatlon-ciudad-de",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Segunda edición del Triatlón Ciudad de Chivilcoy: los organizadores destacaron el crecimiento y el espíritu participativo",
-   "urgente": false,
-   "vence": "2026-12-08T13:04:57.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1|x": {
    "actualizado": "2026-12-14T01:00:23.000Z",
    "buffer_id": "",
@@ -13362,6 +13268,34 @@
    "titulo": "Chivilcoy: Una motociclista fue trasladada al Hospital tras un choque en Moreno y Pringles",
    "urgente": false,
    "vence": "2026-12-11T21:41:34.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x": {
+   "actualizado": "2026-12-18T11:40:20.000Z",
+   "buffer_id": "",
+   "clave": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x",
+   "creado": "2026-12-18T11:40:20.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-18T11:24:45.521Z",
+   "id": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-la-primera-de-san-martin-se-consagro",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-la-primera-de-san-martin-se-consagro",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: La Primera de San Martín se consagró campeona del Torneo Clausura\n\nLas celestes vencieron 76 a 59 a Argentino y obtuvieron el certamen de la AJB. Por la diferencia de puntos, también ganaron la Superfinal.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-la-primera-de-san-martin-se-consagro",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: La Primera de San Martín se consagró campeona del Torneo Clausura",
+   "urgente": false,
+   "vence": "2026-12-18T15:24:45.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -14197,19 +14131,20 @@
    "viral": false
   },
   "web:99963eae-bd3e-41cd-9c22-abde291a3a5b|x": {
-   "actualizado": "2026-12-18T10:00:24.000Z",
+   "actualizado": "2026-12-18T11:40:22.000Z",
    "buffer_id": "6b25043947b7af4606769cf6",
    "clave": "web:99963eae-bd3e-41cd-9c22-abde291a3a5b|x",
    "creado": "2026-12-18T09:06:29.000Z",
    "dueAt": "2026-12-18T11:11:43.000Z",
+   "enviado": "2026-12-18T11:11:46.343Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-18T09:03:51.705Z",
    "id": "web:99963eae-bd3e-41cd-9c22-abde291a3a5b",
    "ig_hora": "2026-12-18T11:11:13.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133882910058877349",
    "nota_url": "https://www.diariolacampaña.com.ar/n/calle-8-y-general-rodriguez-casa-pueblo-y-el-sum-esperanza-invitan-a",
    "noticia": "nota:calle-8-y-general-rodriguez-casa-pueblo-y-el-sum-esperanza-invitan-a",
    "origen": "web",
@@ -16435,19 +16370,20 @@
    "viral": false
   },
   "web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x": {
-   "actualizado": "2026-12-18T09:20:31.000Z",
+   "actualizado": "2026-12-18T11:40:22.000Z",
    "buffer_id": "6b24fae0081fd37b14b72866",
    "clave": "web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x",
    "creado": "2026-12-18T09:06:29.000Z",
    "dueAt": "2026-12-18T10:41:44.000Z",
+   "enviado": "2026-12-18T10:41:45.965Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-18T09:03:37.581Z",
    "id": "web:ff77ee37-e619-4da2-8e32-61adb3307d8e",
    "ig_hora": "2026-12-18T10:41:13.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133875359049187786",
    "nota_url": "https://www.diariolacampaña.com.ar/n/adhesion-paro-de-la-cgt-la-bancaria-de-chivilcoy-se-suma-al-cese-de",
    "noticia": "nota:adhesion-paro-de-la-cgt-la-bancaria-de-chivilcoy-se-suma-al-cese-de",
    "origen": "web",
@@ -16517,37 +16453,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00405|tiktok",
-   "cuando": "2026-12-10T22:20:24.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7717794236325711125"
-  },
-  {
-   "clave": "entrevistas:job00406|tiktok",
-   "cuando": "2026-12-10T22:20:24.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7717789323097050389"
-  },
-  {
-   "clave": "entrevistas:job00402-r1|tiktok",
-   "cuando": "2026-12-10T23:20:25.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7717804609938443538"
-  },
-  {
-   "clave": "entrevistas:job00403|tiktok",
-   "cuando": "2026-12-10T23:20:25.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7717809842554981640"
-  },
-  {
-   "buffer_id": "6b1b3d2103cb1d9c11a7fb44",
-   "clave": "bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok",
-   "cuando": "2026-12-11T00:00:34.000Z",
-   "dueAt": "2026-12-11T00:03:39.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok",
    "cuando": "2026-12-11T00:40:15.000Z",
@@ -20679,6 +20584,39 @@
    "cuando": "2026-12-18T11:20:21.000Z",
    "dueAt": "2026-12-18T12:41:23.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x",
+   "cuando": "2026-12-18T11:40:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:46f2b7da-c004-44e3-9506-517c9ca5055e|x",
+   "cuando": "2026-12-18T11:40:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133879134145098197"
+  },
+  {
+   "clave": "web:99963eae-bd3e-41cd-9c22-abde291a3a5b|x",
+   "cuando": "2026-12-18T11:40:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133882910058877349"
+  },
+  {
+   "clave": "web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x",
+   "cuando": "2026-12-18T11:40:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133875359049187786"
+  },
+  {
+   "buffer_id": "6b251ba618f908a548cdfcec",
+   "clave": "web:41a52b41-438d-44e7-b95d-83f89caf31a1|x",
+   "cuando": "2026-12-18T11:40:22.000Z",
+   "dueAt": "2026-12-18T12:56:24.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20716,7 +20654,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-18",
- "ultima_sync": "2026-12-18T10:40:18.000Z",
+ "ultima_sync": "2026-12-18T11:40:22.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -21253,6 +21191,7 @@
   "web:6c4f8dcc-eed5-4c75-bb1c-70e399c583a9": "2026-12-04T15:20:19.000Z",
   "web:6d05ce9c-c561-4117-8261-a57d0b738f32": "2026-11-26T21:40:15.000Z",
   "web:6d283061-6416-49a8-a193-4a05990f948d": "2026-12-11T18:00:19.000Z",
+  "web:6e2f09de-d674-4f44-b272-6f71bc0bf325": "2026-12-18T11:40:20.000Z",
   "web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376": "2026-12-04T09:07:13.000Z",
   "web:6f1c27db-98fb-45a0-b31a-9079360edfc6": "2026-11-21T23:00:20.000Z",
   "web:706eae81-2a51-4d9e-98d8-0d5709170bd0": "2026-11-27T11:40:19.000Z",
