@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 6
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-18T02:40:23.000Z"
+   "visto": "2026-12-18T09:20:31.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
-    "sent": 15
+    "scheduled": 5,
+    "sent": 14
    },
    "pausado": false,
-   "visto": "2026-12-18T02:40:23.000Z"
+   "visto": "2026-12-18T09:20:31.000Z"
   }
  },
  "contenidos": {
@@ -3238,25 +3238,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/con-chivilcoyanos-involucrados-chivilcoy-fin-de-semana-critico-en-la",
    "volanta": "Con chivilcoyanos involucrados"
-  },
-  "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Lautaro Fernández se impuso en los 10K del running solidario en Moquehuá CHIVILCOY.– En una jornada exigente marcada por el calor y un circuito con tramos de piedra, el atleta del grupo Límite Cero celebró la victoria en la competencia benéfica y ya proyecta su participación en la tradicional Maratón de Reyes. Lautaro Fernández se consagró ganador de la prueba de 10 kilómetros disputada en el marco del running solidario realizado en Moquehuá. Tras cruzar la meta, el corredor...",
-   "generado": "2026-12-08T09:05:01.376Z",
-   "id": "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_a57cb8119d9d4dc9ac3178ac71376c6f~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/atletismo-chivilcoy-lautaro-fernandez-se-impuso-en-los-10k-del",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Lautaro Fernández se impuso en los 10K del running solidario en Moquehuá",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/atletismo-chivilcoy-lautaro-fernandez-se-impuso-en-los-10k-del",
-   "volanta": "Atletismo"
   },
   "web:4ba6c280-938c-4b79-83ab-96d861679f7b": {
    "categoria": "",
@@ -11660,19 +11641,20 @@
    "viral": false
   },
   "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x": {
-   "actualizado": "2026-12-18T09:07:23.000Z",
+   "actualizado": "2026-12-18T09:20:31.000Z",
    "buffer_id": "6b24f7cc87fe2d6a447d5973",
    "clave": "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x",
    "creado": "2026-12-18T09:06:29.000Z",
    "dueAt": "2026-12-18T09:11:52.000Z",
+   "enviado": "2026-12-18T09:12:02.822Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-18T09:02:53.543Z",
    "id": "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47",
    "ig_hora": "2026-12-18T09:11:13.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133852780288741572",
    "nota_url": "https://www.diariolacampaña.com.ar/n/prevencion-y-seguridad-ivan-bothin-brindo-recomendaciones-de-cuidado",
    "noticia": "nota:prevencion-y-seguridad-ivan-bothin-brindo-recomendaciones-de-cuidado",
    "origen": "web",
@@ -12764,31 +12746,6 @@
    "titulo": "Chivilcoy: Fin de semana crítico en la Ruta Nacional 5: cuatro siniestros viales en 72 horas aunque sin víctimas fatales",
    "urgente": false,
    "vence": "2026-12-14T13:00:57.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12|x": {
-   "actualizado": "2026-12-08T09:20:17.000Z",
-   "buffer_id": "",
-   "clave": "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12|x",
-   "creado": "2026-12-08T09:20:17.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Notas web, enviado)",
-   "estado": "descartado",
-   "generado": "2026-12-08T09:05:01.376Z",
-   "id": "web:4b656ce3-e1ad-477d-bfc9-9ab62fe4ad12",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/atletismo-chivilcoy-lautaro-fernandez-se-impuso-en-los-10k-del",
-   "noticia": "nota:atletismo-chivilcoy-lautaro-fernandez-se-impuso-en-los-10k-del",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Lautaro Fernández se impuso en los 10K del running solidario en Moquehuá",
-   "urgente": false,
-   "vence": "2026-12-08T13:05:01.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -16806,14 +16763,14 @@
    "viral": false
   },
   "web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x": {
-   "actualizado": "2026-12-18T09:06:29.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-18T09:20:31.000Z",
+   "buffer_id": "6b24fae0081fd37b14b72866",
    "clave": "web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x",
    "creado": "2026-12-18T09:06:29.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-18T10:41:44.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-18T09:03:37.581Z",
    "id": "web:ff77ee37-e619-4da2-8e32-61adb3307d8e",
    "ig_hora": "2026-12-18T10:41:13.000Z",
@@ -16888,20 +16845,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b1b12f0299f10b829ee9fdd",
-   "clave": "entrevistas:job00406|tiktok",
-   "cuando": "2026-12-10T21:00:36.000Z",
-   "dueAt": "2026-12-10T21:23:52.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1b12f1ca5a90a286caa60f",
-   "clave": "entrevistas:job00405|tiktok",
-   "cuando": "2026-12-10T21:00:36.000Z",
-   "dueAt": "2026-12-10T21:43:04.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b1b12f2ca5a90a286caa652",
    "clave": "entrevistas:job00404|tiktok",
@@ -21054,6 +20997,19 @@
    "cuando": "2026-12-18T09:07:27.000Z",
    "dueAt": "2026-12-18T10:26:42.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x",
+   "cuando": "2026-12-18T09:20:31.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133852780288741572"
+  },
+  {
+   "buffer_id": "6b24fae0081fd37b14b72866",
+   "clave": "web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x",
+   "cuando": "2026-12-18T09:20:32.000Z",
+   "dueAt": "2026-12-18T10:41:44.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -21091,7 +21047,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-18",
- "ultima_sync": "2026-12-18T02:40:23.000Z",
+ "ultima_sync": "2026-12-18T09:20:31.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
