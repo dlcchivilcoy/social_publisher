@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 18/12/2026 07:40 (hora AR) · ACTIVO
+Actualizado: 18/12/2026 08:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-18)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 18/12/2026 07:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 5 | 5 | 3 | 0 | 0 | 1 |
+| Notas web | X | 15 | 5 | 6 | 2 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,14 @@ Actualizado: 18/12/2026 07:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (2 esperando)
 - X · Notas web · Nicolás Yovovich, la revelación del golf local que suma títulos y baja su hándic — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy Fight Night 7 cierra el año con títulos en juego y fuerte presencia de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Liga Nacional: Racing vuelve al Grilon Arena para recibir a un entona — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-18T09:07 recibido web:99963eae-bd3e-41cd-9c22-abde291a3a5b|x 
 - 2026-12-18T09:07 recibido web:46f2b7da-c004-44e3-9506-517c9ca5055e|x 
 - 2026-12-18T09:07 recibido web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x 
 - 2026-12-18T09:07 recibido web:ff3f9c82-5c38-4fd9-91ff-01956efbc4b2|x 
@@ -61,3 +59,4 @@ Actualizado: 18/12/2026 07:40 (hora AR) · ACTIVO
 - 2026-12-18T10:40 enviado web:bea7a4bb-43ec-441b-a5b3-b28dc602481d|x 
 - 2026-12-18T10:40 enviado web:ff3f9c82-5c38-4fd9-91ff-01956efbc4b2|x 
 - 2026-12-18T10:40 programado web:ab1cdefe-72a0-4564-9a7d-51d1809244a8|x 
+- 2026-12-18T11:00 programado web:c5b04ac6-c15f-4e18-ba6b-84d4602024ed|x 
