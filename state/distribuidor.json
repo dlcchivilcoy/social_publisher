@@ -1736,6 +1736,32 @@
    "volanta": "Denuncia en Alberti",
    "youtube_url": "https://youtube.com/shorts/zNwLZP6eqsk"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Una mujer que manejaba una moto debió ser trasladada en ambulancia al Hospital municipal este mediodía, luego de impactar contra un automóvil en la zona céntrica de la ciudad. El tránsito permaneció demorado.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-18T02:16:12.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-fue-hospitalizada-tras-chocar-contra-098329",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 5,
+   "radio_ok": true,
+   "texto_tiktok": "Una motociclista debió ser trasladada de urgencia al Hospital municipal este mediodía tras protagonizar un violento choque contra un automóvil en pleno centro de Chacabuco.\n\nEl siniestro vial ocurrió en la intersección de las calles Italia y Rivadavia, según la información recabada en el lugar por el electricista Nacho Espejo.\n\nComo consecuencia del impacto, la conductora del rodado menor cayó pesadamente sobre el pavimento y recibió asistencia médica inmediata por parte del servicio de emergencias.\n\nLas autoridades locales labraron las actuaciones correspondientes para determinar la mecánica exacta que derivó en la colisión entre ambos rodados en esa esquina céntrica.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #AccidenteDeTránsito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Una motociclista fue derivada al Hospital tras chocar con un auto en Chacabuco",
+   "urgente": false,
+   "video_bytes": 79092,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_04_chacabuco_una-motociclista-fue-derivada-.mp4",
+   "volanta": "Accidente vial en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/rFMVwGMZFyo"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html": {
    "categoria": "otro_policial",
    "descripcion": "Las autoridades sanitarias advierten sobre un incremento de casos en la provincia de Buenos Aires. Se reportaron 148 notificaciones, incluyendo 4 positivos importados con antecedentes de viajes al exterior y múltiples muestras sospechosas.",
@@ -1787,6 +1813,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_05_chacabuco_detuvieron-a-un-joven-de-24-a-.mp4",
    "volanta": "Operativo policial en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/TDn4aTMyPx4"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Una camioneta cayó a una zanja en la calle Alberdi y un motociclista derrapó en la Ruta 7. Menores y adultos debieron ser hospitalizados.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-18T02:01:26.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-camioneta-a-la-zanja-y-un-motociclista-herido-en-e276ec",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Dos siniestros viales ocurridos durante la tarde en distintos puntos de Chacabuco dejaron como saldo varias personas hospitalizadas, entre ellas menores de edad.\n\nEl primero de los hechos tuvo lugar en la calle Alberdi, entre las arterias 167 y 169, donde una camioneta Mercedes Benz conducida por un hombre de apellido Chilano despistó y terminó cayendo en una zanja debido a las condiciones climáticas de lluvia.\n\nSi bien sus ocupantes lograron salir por sus propios medios, algunos menores que viajaban a bordo debieron ser trasladados en una ambulancia al hospital municipal.\n\nPor otro lado, un motociclista identificado como un agente de tránsito de apellido Cardozo sufrió una caída en la Ruta 7, en las inmediaciones de la rotonda conocida como la Spada Rota.\n\nTras el pedido de auxilio policial, el motociclista herido fue finalmente trasladado hacia el centro de salud por sus propios compañeros de trabajo.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Dos choques y despistes en Chacabuco bajo la lluvia con heridos hospitalizados",
+   "urgente": false,
+   "video_bytes": 120436,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_01_chacabuco_dos-choques-y-despistes-en-cha.mp4",
+   "volanta": "Siniestros viales en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/rwxMqbf4yfo"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html": {
    "categoria": "accidente_vial",
@@ -10271,6 +10323,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-15_0133_03_bragado_denuncian-hostigamiento-y-viol.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html|x": {
+   "actualizado": "2026-12-18T02:20:19.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html|x",
+   "creado": "2026-12-18T02:20:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-18T02:16:12.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-fue-hospitalizada-tras-chocar-contra-098329",
+   "noticia": "nota:chacabuco-una-motociclista-fue-hospitalizada-tras-chocar-contra-098329",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 5,
+   "texto": "Una motociclista fue derivada al Hospital tras chocar con un auto en Chacabuco\n\nUna mujer que manejaba una moto fue trasladada en ambulancia al centro de salud este mediodía, tras un choque en la zona céntrica. El tránsito permaneció demorado.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-fue-hospitalizada-tras-chocar-contra-098329",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Una motociclista fue derivada al Hospital tras chocar con un auto en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-18T04:16:12.000Z",
+   "video_bytes": 79092,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_04_chacabuco_una-motociclista-fue-derivada-.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html|x": {
    "actualizado": "2026-12-08T02:40:16.000Z",
    "buffer_id": "6b1769692b7208a76138363e",
@@ -10334,6 +10414,34 @@
    "vence": "2026-12-17T04:17:25.000Z",
    "video_bytes": 89885,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_05_chacabuco_detuvieron-a-un-joven-de-24-a-.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html|x": {
+   "actualizado": "2026-12-18T02:20:21.000Z",
+   "buffer_id": "6b249866fe56bf747ce0c272",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html|x",
+   "creado": "2026-12-18T02:20:19.000Z",
+   "dueAt": "2026-12-18T02:23:52.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-18T02:01:26.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-camioneta-a-la-zanja-y-un-motociclista-herido-en-e276ec",
+   "noticia": "nota:chacabuco-una-camioneta-a-la-zanja-y-un-motociclista-herido-en-e276ec",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Dos choques y despistes en Chacabuco bajo la lluvia con heridos hospitalizados\n\nUna camioneta cayó a una zanja en la calle Alberdi y un motociclista derrapó en la Ruta 7. Menores y adultos debieron ser hospitalizados.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-una-camioneta-a-la-zanja-y-un-motociclista-herido-en-e276ec",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Dos choques y despistes en Chacabuco bajo la lluvia con heridos hospitalizados",
+   "urgente": false,
+   "vence": "2026-12-18T04:01:26.000Z",
+   "video_bytes": 120436,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_01_chacabuco_dos-choques-y-despistes-en-cha.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html|x": {
@@ -16279,26 +16387,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b1ae406a8eead81fabecf80",
-   "clave": "entrevistas:job00403|x",
-   "cuando": "2026-12-10T17:40:22.000Z",
-   "dueAt": "2026-12-10T17:42:35.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00402-r1",
-   "cuando": "2026-12-10T18:00:23.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00402-r1|x",
-   "cuando": "2026-12-10T18:00:23.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Recortes de entrevistas, enviado)",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00402-r1|tiktok",
    "cuando": "2026-12-10T18:00:23.000Z",
    "estado": "pendiente",
@@ -20424,6 +20512,29 @@
    "cuando": "2026-12-18T00:20:16.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7720428408684956934"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html|x",
+   "cuando": "2026-12-18T02:20:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html|x",
+   "cuando": "2026-12-18T02:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b249866fe56bf747ce0c272",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html|x",
+   "cuando": "2026-12-18T02:20:22.000Z",
+   "dueAt": "2026-12-18T02:23:52.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -20720,11 +20831,13 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/policiales-de-chacabuco-esclarecieron.html": "2026-11-20T09:00:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/rescate-en-un-campo-de-junin.html": "2026-11-25T09:00:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/tragedia-en-una-obra-en-construccion-en.html": "2026-11-22T02:20:21.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html": "2026-12-18T02:20:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la-alerta-meteorologica-es-por.html": "2026-12-03T09:00:22.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html": "2026-12-08T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": "2026-12-02T09:00:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html": "2026-12-17T02:20:16.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html": "2026-12-18T02:20:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html": "2026-12-13T09:00:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/hallazgo-sin-vida-en-un-barrio-de.html": "2026-12-16T02:20:23.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html": "2026-12-15T02:20:13.000Z",

@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 17/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 17/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-17)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 17/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 3 | 0 |
 | Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 10 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,13 @@ Actualizado: 17/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Reels policiales · Una motociclista fue derivada al Hospital tras chocar con un auto en Chacabuco — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-17T19:00 recibido entrevistas:job00433|tiktok 
-- 2026-12-17T19:00 programado entrevistas:job00433|x 
-- 2026-12-17T19:40 entrevista_aprobada entrevistas:job00434 
 - 2026-12-17T19:40 recibido entrevistas:job00434|x 
 - 2026-12-17T19:40 recibido entrevistas:job00434|tiktok 
 - 2026-12-17T19:40 programado entrevistas:job00434|x 
@@ -58,3 +56,6 @@ Actualizado: 17/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-17T22:40 enviado entrevistas:job00433|tiktok 
 - 2026-12-18T00:00 programado bot:video_claudia_mxs2lfo4enz1_01.mp4|tiktok 
 - 2026-12-18T00:20 enviado bot:video_claudia_mxs2lfo4enz1_01.mp4|tiktok 
+- 2026-12-18T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/bomberos- 
+- 2026-12-18T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/accidente 
+- 2026-12-18T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/bomberos- 
