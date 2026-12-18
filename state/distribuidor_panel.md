@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 18/12/2026 11:00 (hora AR) · ACTIVO
+Actualizado: 18/12/2026 11:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-18)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 18/12/2026 11:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,7 +20,7 @@ Actualizado: 18/12/2026 11:00 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 37 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 14 con métricas · mediana vistas/impresiones 48.5 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 58 · likes 0
-- X · Notas web: 84 con métricas · mediana vistas/impresiones 26 · likes 0
+- X · Notas web: 83 con métricas · mediana vistas/impresiones 26 · likes 0
 - TikTok · Recortes de entrevistas: 36 con métricas · mediana vistas/impresiones 232.5 · likes 1
 - TikTok · Reels del bot: 16 con métricas · mediana vistas/impresiones 438 · likes 5
 
@@ -33,8 +33,6 @@ Actualizado: 18/12/2026 11:00 (hora AR) · ACTIVO
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-18T09:20 enviado web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x 
-- 2026-12-18T09:20 programado web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x 
 - 2026-12-18T09:40 programado web:46f2b7da-c004-44e3-9506-517c9ca5055e|x 
 - 2026-12-18T10:00 depurado web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-18T10:00 programado web:99963eae-bd3e-41cd-9c22-abde291a3a5b|x 
@@ -58,3 +56,5 @@ Actualizado: 18/12/2026 11:00 (hora AR) · ACTIVO
 - 2026-12-18T12:40 enviado web:c5b04ac6-c15f-4e18-ba6b-84d4602024ed|x 
 - 2026-12-18T13:40 enviado web:367e1fab-763c-4d97-bd73-3b4a8009bd27|x 
 - 2026-12-18T13:40 enviado web:41a52b41-438d-44e7-b95d-83f89caf31a1|x 
+- 2026-12-18T14:20 recibido web:467f3ca8-9066-4194-82bb-4cfa939e2727|x 
+- 2026-12-18T14:20 depurado web:467f3ca8-9066-4194-82bb-4cfa939e2727|x de la web, a X solo van las notas del diario de la mañana
