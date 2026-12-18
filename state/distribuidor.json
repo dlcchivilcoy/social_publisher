@@ -13273,14 +13273,14 @@
    "viral": false
   },
   "web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x": {
-   "actualizado": "2026-12-18T12:00:39.000Z",
+   "actualizado": "2026-12-18T12:20:21.000Z",
    "buffer_id": "6b252068897aab219c5794cb",
    "clave": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x",
    "creado": "2026-12-18T11:40:20.000Z",
    "dueAt": "2026-12-18T13:11:12.000Z",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy (sacado de Buffer)",
    "espera": "",
-   "estado": "programado",
+   "estado": "descartado",
    "generado": "2026-12-18T11:24:45.521Z",
    "id": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325",
    "intentos": 0,
@@ -16453,14 +16453,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/|x",
-   "cuando": "2026-12-11T02:20:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
   {
    "clave": "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/|x",
    "cuando": "2026-12-11T02:20:33.000Z",
@@ -20618,6 +20610,12 @@
    "cuando": "2026-12-18T12:00:40.000Z",
    "dueAt": "2026-12-18T13:11:12.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x",
+   "cuando": "2026-12-18T12:20:21.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
   }
  ],
  "tandas": {
@@ -21347,7 +21345,6 @@
   "web:c25e06c6-b03a-4b49-9eb0-c0ab16fd8fa8": "2026-11-27T09:04:17.000Z",
   "web:c2f2c947-11d3-475a-93dd-80b79110f7a6": "2026-12-16T09:05:08.000Z",
   "web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985": "2026-12-17T09:05:55.000Z",
-  "web:c4854cf8-a2b0-40af-8957-20584264a3a0": "2026-11-18T12:20:15.000Z",
   "web:c4b860eb-8384-4680-8d24-d7853d5bd152": "2026-12-05T23:40:24.000Z",
   "web:c4bc0d19-3885-4c18-8cca-46fefe1a76e6": "2026-12-10T09:03:36.000Z",
   "web:c50043a5-8e6c-4be2-b1a2-f6974b815d4e": "2026-11-19T21:40:26.000Z",
