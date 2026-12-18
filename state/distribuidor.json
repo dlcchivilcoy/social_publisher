@@ -14,11 +14,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 0,
-    "sent": 0
+    "scheduled": 3,
+    "sent": 2
    },
    "pausado": false,
-   "visto": "2026-12-18T20:20:33.000Z"
+   "visto": "2026-12-18T21:40:19.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 17
    },
    "pausado": false,
-   "visto": "2026-12-18T20:20:33.000Z"
+   "visto": "2026-12-18T21:40:19.000Z"
   }
  },
  "contenidos": {
@@ -9787,19 +9787,20 @@
    "viral": false
   },
   "entrevistas:job00437-r1|tiktok": {
-   "actualizado": "2026-12-18T21:00:26.000Z",
+   "actualizado": "2026-12-18T21:40:19.000Z",
    "buffer_id": "6b259eed025ce1998cb79f4e",
    "categoria": "",
    "clave": "entrevistas:job00437-r1|tiktok",
    "creado": "2026-12-18T21:00:26.000Z",
    "dueAt": "2026-12-18T21:03:33.000Z",
+   "enviado": "2026-12-18T21:06:47.374Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-18T21:00:26.000Z",
    "id": "entrevistas:job00437-r1",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7720753026041924885",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -9897,19 +9898,20 @@
    "viral": false
   },
   "entrevistas:job00438|tiktok": {
-   "actualizado": "2026-12-18T21:00:26.000Z",
+   "actualizado": "2026-12-18T21:40:19.000Z",
    "buffer_id": "6b259eee025ce1998cb7a61a",
    "categoria": "",
    "clave": "entrevistas:job00438|tiktok",
    "creado": "2026-12-18T20:00:33.000Z",
    "dueAt": "2026-12-18T21:23:59.000Z",
+   "enviado": "2026-12-18T21:25:45.518Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-18T20:00:33.000Z",
    "id": "entrevistas:job00438",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7720757855896341778",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -16464,20 +16466,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b1bd7c9b3df1db4e3f5bf93",
-   "clave": "web:d49317bd-83ce-4615-ad07-f4481ff0335f|x",
-   "cuando": "2026-12-11T11:00:26.000Z",
-   "dueAt": "2026-12-11T12:26:18.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1bdc6e94a7ff696d730d25",
-   "clave": "web:44017885-e5f4-4282-bf4c-1b53b4401717|x",
-   "cuando": "2026-12-11T11:20:14.000Z",
-   "dueAt": "2026-12-11T12:41:12.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "web:3812d180-9a3a-414e-98ab-56c81459279b|x",
    "cuando": "2026-12-11T11:40:16.000Z",
    "evento": "enviado",
@@ -20610,6 +20598,18 @@
    "cuando": "2026-12-18T21:00:35.000Z",
    "dueAt": "2026-12-18T22:23:57.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00437-r1|tiktok",
+   "cuando": "2026-12-18T21:40:19.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7720753026041924885"
+  },
+  {
+   "clave": "entrevistas:job00438|tiktok",
+   "cuando": "2026-12-18T21:40:19.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7720757855896341778"
   }
  ],
  "tandas": {
@@ -20647,7 +20647,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-18",
- "ultima_sync": "2026-12-18T20:20:33.000Z",
+ "ultima_sync": "2026-12-18T21:40:19.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
