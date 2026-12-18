@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-18T12:40:23.000Z"
+   "visto": "2026-12-18T13:40:35.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 2,
-    "sent": 18
+    "scheduled": 0,
+    "sent": 19
    },
    "pausado": false,
-   "visto": "2026-12-18T12:40:23.000Z"
+   "visto": "2026-12-18T13:40:35.000Z"
   }
  },
  "contenidos": {
@@ -11962,19 +11962,20 @@
    "viral": false
   },
   "web:367e1fab-763c-4d97-bd73-3b4a8009bd27|x": {
-   "actualizado": "2026-12-18T11:20:20.000Z",
+   "actualizado": "2026-12-18T13:40:35.000Z",
    "buffer_id": "6b2516f470da5208e061a6dd",
    "clave": "web:367e1fab-763c-4d97-bd73-3b4a8009bd27|x",
    "creado": "2026-12-18T09:06:29.000Z",
    "dueAt": "2026-12-18T12:41:23.000Z",
+   "enviado": "2026-12-18T12:41:31.071Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-18T09:04:21.402Z",
    "id": "web:367e1fab-763c-4d97-bd73-3b4a8009bd27",
    "ig_hora": "2026-12-18T12:41:13.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133905495391862950",
    "nota_url": "https://www.diariolacampaña.com.ar/n/artes-marciales-mixtas-chivilcoy-fight-night-7-cierra-el-ano-con",
    "noticia": "nota:artes-marciales-mixtas-chivilcoy-fight-night-7-cierra-el-ano-con",
    "origen": "web",
@@ -12281,19 +12282,20 @@
    "viral": false
   },
   "web:41a52b41-438d-44e7-b95d-83f89caf31a1|x": {
-   "actualizado": "2026-12-18T11:40:22.000Z",
+   "actualizado": "2026-12-18T13:40:35.000Z",
    "buffer_id": "6b251ba618f908a548cdfcec",
    "clave": "web:41a52b41-438d-44e7-b95d-83f89caf31a1|x",
    "creado": "2026-12-18T09:06:29.000Z",
    "dueAt": "2026-12-18T12:56:24.000Z",
+   "enviado": "2026-12-18T12:56:31.023Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-18T09:04:27.965Z",
    "id": "web:41a52b41-438d-44e7-b95d-83f89caf31a1",
    "ig_hora": "2026-12-18T12:56:13.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2133909269904810040",
    "nota_url": "https://www.diariolacampaña.com.ar/n/copa-presidente-y-clausura-nicolas-yovovich-la-revelacion-del-golf",
    "noticia": "nota:copa-presidente-y-clausura-nicolas-yovovich-la-revelacion-del-golf",
    "origen": "web",
@@ -16228,20 +16230,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/|x",
-   "cuando": "2026-12-11T09:00:22.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "web:44017885-e5f4-4282-bf4c-1b53b4401717|x",
-   "cuando": "2026-12-11T09:06:35.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:d49317bd-83ce-4615-ad07-f4481ff0335f|x",
    "cuando": "2026-12-11T09:06:38.000Z",
@@ -20388,6 +20376,18 @@
    "cuando": "2026-12-18T12:40:23.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2133897883128561744"
+  },
+  {
+   "clave": "web:367e1fab-763c-4d97-bd73-3b4a8009bd27|x",
+   "cuando": "2026-12-18T13:40:35.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133905495391862950"
+  },
+  {
+   "clave": "web:41a52b41-438d-44e7-b95d-83f89caf31a1|x",
+   "cuando": "2026-12-18T13:40:35.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2133909269904810040"
   }
  ],
  "tandas": {
@@ -20425,7 +20425,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-18",
- "ultima_sync": "2026-12-18T12:40:23.000Z",
+ "ultima_sync": "2026-12-18T13:40:35.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
