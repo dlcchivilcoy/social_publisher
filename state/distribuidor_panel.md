@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 18/12/2026 09:20 (hora AR) · ACTIVO
+Actualizado: 18/12/2026 09:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-18)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 18/12/2026 09:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 8 | 5 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 11 | 2 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 18 enviadas + 1 programadas de 100 por día
+- X: conectado · Buffer: 18 enviadas + 2 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -33,9 +33,6 @@ Actualizado: 18/12/2026 09:20 (hora AR) · ACTIVO
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-18T09:07 programado web:bea7a4bb-43ec-441b-a5b3-b28dc602481d|x 
-- 2026-12-18T09:07 programado web:26e5378f-986e-4dcc-b701-dd9b37849acc|x 
-- 2026-12-18T09:07 programado web:14b92d7c-53f0-4f37-84a0-db7cb388e8b4|x 
 - 2026-12-18T09:07 programado web:ff3f9c82-5c38-4fd9-91ff-01956efbc4b2|x 
 - 2026-12-18T09:07 programado web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5|x 
 - 2026-12-18T09:20 enviado web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x 
@@ -58,3 +55,6 @@ Actualizado: 18/12/2026 09:20 (hora AR) · ACTIVO
 - 2026-12-18T11:40 programado web:41a52b41-438d-44e7-b95d-83f89caf31a1|x 
 - 2026-12-18T12:00 programado web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x 
 - 2026-12-18T12:20 depurado web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x no está en el carrusel del diario de hoy (sacado de Buffer)
+- 2026-12-18T12:40 enviado web:380c47e6-ca4d-473f-bf60-209a5ba92fba|x 
+- 2026-12-18T12:40 enviado web:ab1cdefe-72a0-4564-9a7d-51d1809244a8|x 
+- 2026-12-18T12:40 enviado web:c5b04ac6-c15f-4e18-ba6b-84d4602024ed|x 
