@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 18/12/2026 07:20 (hora AR) · ACTIVO
+Actualizado: 18/12/2026 07:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-18)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,39 +9,33 @@ Actualizado: 18/12/2026 07:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 1 | 8 | 4 | 0 | 0 | 1 |
+| Notas web | X | 15 | 5 | 5 | 3 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 14 enviadas + 5 programadas de 100 por día
+- X: conectado · Buffer: 15 enviadas + 4 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 37 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 14 con métricas · mediana vistas/impresiones 48.5 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 58 · likes 0
-- X · Notas web: 94 con métricas · mediana vistas/impresiones 26 · likes 0
+- X · Notas web: 90 con métricas · mediana vistas/impresiones 26 · likes 0
 - TikTok · Recortes de entrevistas: 36 con métricas · mediana vistas/impresiones 232.5 · likes 1
 - TikTok · Reels del bot: 16 con métricas · mediana vistas/impresiones 438 · likes 5
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (3 esperando)
 - X · Notas web · Nicolás Yovovich, la revelación del golf local que suma títulos y baja su hándic — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy Fight Night 7 cierra el año con títulos en juego y fuerte presencia de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Liga Nacional: Racing vuelve al Grilon Arena para recibir a un entona — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Torneos Infanto-Juvenil a nivel local: definiciones del Torneo Clausura 2026 — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 
 ## Últimos movimientos
-- 2026-12-18T09:06 recibido web:367e1fab-763c-4d97-bd73-3b4a8009bd27|x 
-- 2026-12-18T09:06 recibido web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5|x 
-- 2026-12-18T09:06 recibido web:c5b04ac6-c15f-4e18-ba6b-84d4602024ed|x 
-- 2026-12-18T09:06 recibido web:ab1cdefe-72a0-4564-9a7d-51d1809244a8|x 
-- 2026-12-18T09:06 recibido web:380c47e6-ca4d-473f-bf60-209a5ba92fba|x 
 - 2026-12-18T09:07 recibido web:99963eae-bd3e-41cd-9c22-abde291a3a5b|x 
 - 2026-12-18T09:07 recibido web:46f2b7da-c004-44e3-9506-517c9ca5055e|x 
 - 2026-12-18T09:07 recibido web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x 
@@ -62,3 +56,8 @@ Actualizado: 18/12/2026 07:20 (hora AR) · ACTIVO
 - 2026-12-18T10:00 depurado web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-18T10:00 programado web:99963eae-bd3e-41cd-9c22-abde291a3a5b|x 
 - 2026-12-18T10:20 programado web:380c47e6-ca4d-473f-bf60-209a5ba92fba|x 
+- 2026-12-18T10:40 enviado web:14b92d7c-53f0-4f37-84a0-db7cb388e8b4|x 
+- 2026-12-18T10:40 enviado web:26e5378f-986e-4dcc-b701-dd9b37849acc|x 
+- 2026-12-18T10:40 enviado web:bea7a4bb-43ec-441b-a5b3-b28dc602481d|x 
+- 2026-12-18T10:40 enviado web:ff3f9c82-5c38-4fd9-91ff-01956efbc4b2|x 
+- 2026-12-18T10:40 programado web:ab1cdefe-72a0-4564-9a7d-51d1809244a8|x 
