@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 19/12/2026 13:20 (hora AR) · ACTIVO
+Actualizado: 19/12/2026 13:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-19)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 19/12/2026 13:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -34,8 +34,6 @@ Actualizado: 19/12/2026 13:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-18T21:00 programado entrevistas:job00435|tiktok 
-- 2026-12-18T21:40 enviado entrevistas:job00437-r1|tiktok 
 - 2026-12-18T21:40 enviado entrevistas:job00438|tiktok 
 - 2026-12-18T22:00 entrevista_aprobada entrevistas:job00439 
 - 2026-12-18T22:00 recibido entrevistas:job00439|x 
@@ -59,3 +57,5 @@ Actualizado: 19/12/2026 13:20 (hora AR) · ACTIVO
 - 2026-12-19T02:20 programado policiales:https://www.bragadoinforma.com.ar/nota/31364/choq 
 - 2026-12-19T02:40 enviado policiales:https://www.bragadoinforma.com.ar/nota/31364/choq 
 - 2026-12-19T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/bomberos- espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-19T16:40 recibido web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x 
+- 2026-12-19T16:40 depurado web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x de la web, a X solo van las notas del diario de la mañana

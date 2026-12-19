@@ -2233,6 +2233,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/por-cuarto-ano-chivilcoy-mas-de-300-egresados-recibieron-sus",
    "volanta": "Por cuarto año"
   },
+  "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64": {
+   "categoria": "",
+   "descripcion": "Racing de Chivilcoy venció a San Lorenzo en la Liga Nacional Racing de Chivilcoy venció a San Lorenzo por 78 a 71 en la Liga Nacional. El conjunto chivilcoyano ganó en el Grilon Arena en un encuentro de marcador ajustado. Su próxima presentación como local será el 28 de diciembre frente a Argentino de Junín. Racing de Chivilcoy derrotó a San Lorenzo de Almagro por 78 a 71 en el Grilon Arena y sumó una nueva victoria en la Liga Nacional de Básquetbol. El partido tuvo un desarrollo equilibrado,...",
+   "generado": "2026-12-19T16:38:20.298Z",
+   "id": "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_4881c24d0925403abc11f296903dc4e6~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-racing-de-chivilcoy-vencio-a-san-lorenzo-en-la",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Racing de Chivilcoy venció a San Lorenzo en la Liga Nacional",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-racing-de-chivilcoy-vencio-a-san-lorenzo-en-la",
+   "volanta": "Chivilcoy · Deportes"
+  },
   "web:023373a0-ccb8-4fe3-9e2d-fe3dd5e2f283": {
    "categoria": "",
    "descripcion": "Chivilcoy: “ “Terminar el secundario devuelve las ganas de creer en uno mismo, de decir 'yo puedo'”, enfatizó Betiana Jaureguy La referente del Plan FINES en Chivilcoy, Betiana Jaureguy, confirmó la apertura formal del período de inscripciones destinado a todas aquellas personas que deseen iniciar o culminar sus estudios secundarios en el distrito. La propuesta educativa está dirigida a jóvenes y adultos a partir de los 18 años, abarcando tanto a quienes necesitan cursar tramos formativos...",
@@ -10313,6 +10332,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x": {
+   "actualizado": "2026-12-19T16:40:19.000Z",
+   "buffer_id": "",
+   "clave": "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x",
+   "creado": "2026-12-19T16:40:17.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-19T16:38:20.298Z",
+   "id": "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-racing-de-chivilcoy-vencio-a-san-lorenzo-en-la",
+   "noticia": "nota:chivilcoy-deportes-racing-de-chivilcoy-vencio-a-san-lorenzo-en-la",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Racing de Chivilcoy venció a San Lorenzo en la Liga Nacional\n\nEl conjunto chivilcoyano ganó 78 a 71 en el Grilon Arena en un encuentro de marcador ajustado. Su próxima presentación como local será el 28 de diciembre frente a Argentino de Junín.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-racing-de-chivilcoy-vencio-a-san-lorenzo-en-la",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Racing de Chivilcoy venció a San Lorenzo en la Liga Nacional",
+   "urgente": false,
+   "vence": "2026-12-19T20:38:20.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:023373a0-ccb8-4fe3-9e2d-fe3dd5e2f283|x": {
    "actualizado": "2026-12-15T10:00:19.000Z",
    "buffer_id": "6b210309d3d7766111904f85",
@@ -15042,22 +15088,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00410|x",
-   "cuando": "2026-12-11T18:40:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00410|tiktok",
-   "cuando": "2026-12-11T18:40:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00409|x",
    "cuando": "2026-12-11T18:40:19.000Z",
    "evento": "enviado",
@@ -19193,6 +19223,20 @@
    "cuando": "2026-12-19T09:00:24.000Z",
    "evento": "vencido",
    "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x",
+   "cuando": "2026-12-19T16:40:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x",
+   "cuando": "2026-12-19T16:40:19.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -19553,6 +19597,7 @@
   "web:01599053-9367-4272-a3b7-d36e906da218": "2026-11-20T23:00:18.000Z",
   "web:0176ce2d-a132-48f0-af88-1a780d51e040": "2026-12-17T09:05:55.000Z",
   "web:01b8a14c-ac34-4cda-a89d-0648a99b03b6": "2026-12-02T18:20:19.000Z",
+  "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64": "2026-12-19T16:40:17.000Z",
   "web:0231552d-c918-4a4d-bf98-84c65feb7c8e": "2026-11-26T09:06:23.000Z",
   "web:023373a0-ccb8-4fe3-9e2d-fe3dd5e2f283": "2026-12-15T09:05:19.000Z",
   "web:02bf741b-2c5e-48b2-b69f-4d6511003a0b": "2026-11-28T15:20:14.000Z",
