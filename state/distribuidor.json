@@ -3068,25 +3068,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/ruta-5-transito-los-peajes-de-la-ruta-5-dejaran-de-cobrar-en-efectivo",
    "volanta": "Ruta 5 · Tránsito"
   },
-  "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Racing y San Lorenzo disputan la final de Juveniles CHIVILCOY.– Se está jugando la final de Juveniles entre Racing y San Lorenzo en el Estadio Julio Nicieza.",
-   "generado": "2026-12-09T00:27:22.571Z",
-   "id": "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_fdde322efe1b458997edc1fe3f42a609~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Racing y San Lorenzo disputan la final de Juveniles",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
-   "volanta": "Chivilcoy · Deportes"
-  },
   "web:41a52b41-438d-44e7-b95d-83f89caf31a1": {
    "categoria": "",
    "descripcion": "Nicolás Yovovich, la revelación del golf local que suma títulos y baja su hándicap a fuerza de constancia Tras conquistar la Copa Presidente y quedarse con su categoría en el Torneo Clausura, el golfista repasó su gran presente deportivo y destacó el rol clave del grupo de amigos que lo acompaña en su aprendizaje. El golf local tiene un nuevo protagonista en franco ascenso. Se trata de Nicolás Yovovich, quien atraviesa un cierre de temporada inmejorable: luego de haberse consagrado días atrás...",
@@ -12278,31 +12259,6 @@
    "titulo": "Los peajes de la Ruta 5 dejarán de cobrar en efectivo desde enero",
    "urgente": false,
    "vence": "2026-12-10T17:14:55.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3|x": {
-   "actualizado": "2026-12-09T00:40:14.000Z",
-   "buffer_id": "",
-   "clave": "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3|x",
-   "creado": "2026-12-09T00:40:14.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-09T00:27:22.571Z",
-   "id": "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
-   "noticia": "nota:chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Racing y San Lorenzo disputan la final de Juveniles",
-   "urgente": false,
-   "vence": "2026-12-09T04:27:22.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
