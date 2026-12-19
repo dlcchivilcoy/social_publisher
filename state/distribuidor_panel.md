@@ -1,24 +1,24 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 18/12/2026 22:00 (hora AR) · ACTIVO
+Actualizado: 18/12/2026 22:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-18)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 4 | 0 | 0 | 1 | 0 | 1 |
-| Recortes de entrevistas | TikTok | 10 | 5 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 6 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
 - X: conectado · Buffer: 19 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 5 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 7 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 37 con métricas · mediana vistas/impresiones 36 · likes 0
-- X · Reels del bot: 13 con métricas · mediana vistas/impresiones 49 · likes 0
+- X · Reels del bot: 12 con métricas · mediana vistas/impresiones 51 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 59.5 · likes 0
 - X · Notas web: 96 con métricas · mediana vistas/impresiones 26.5 · likes 0
 - TikTok · Recortes de entrevistas: 36 con métricas · mediana vistas/impresiones 196.5 · likes 1
@@ -34,8 +34,6 @@ Actualizado: 18/12/2026 22:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-18T21:00 entrevista_aprobada entrevistas:job00437-r1 
-- 2026-12-18T21:00 recibido entrevistas:job00437-r1|x la misma noticia ya sale en X (Recortes de entrevistas, enviado)
 - 2026-12-18T21:00 recibido entrevistas:job00437-r1|tiktok 
 - 2026-12-18T21:00 programado entrevistas:job00437-r1|tiktok 
 - 2026-12-18T21:00 programado entrevistas:job00438|tiktok 
@@ -59,3 +57,5 @@ Actualizado: 18/12/2026 22:00 (hora AR) · ACTIVO
 - 2026-12-19T00:00 enviado bot:video_claudia_mxtmbgc3ldw4_01.mp4|x 
 - 2026-12-19T00:00 programado bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok 
 - 2026-12-19T00:00 programado entrevistas:job00439|tiktok 
+- 2026-12-19T01:20 enviado bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok 
+- 2026-12-19T01:20 enviado entrevistas:job00439|tiktok 

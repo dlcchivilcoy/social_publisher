@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 5
+    "sent": 7
    },
    "pausado": false,
-   "visto": "2026-12-19T00:00:28.000Z"
+   "visto": "2026-12-19T01:20:35.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 19
    },
    "pausado": false,
-   "visto": "2026-12-19T00:00:28.000Z"
+   "visto": "2026-12-19T01:20:35.000Z"
   }
  },
  "contenidos": {
@@ -5403,43 +5403,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_6cfeb75af7a22e22.mp4",
    "viral": false
   },
-  "bot:video_claudia_mxfdgzzzvc4n_01.mp4|x": {
-   "actualizado": "2026-12-09T01:00:24.000Z",
-   "buffer_id": "6b18a379c3b2b8bca20686ac",
-   "clave": "bot:video_claudia_mxfdgzzzvc4n_01.mp4|x",
-   "creado": "2026-12-09T00:40:14.000Z",
-   "dueAt": "2026-12-09T00:42:10.000Z",
-   "enviado": "2026-12-09T00:42:20.903Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-09T00:27:56.000Z",
-   "id": "bot:video_claudia_mxfdgzzzvc4n_01.mp4",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2130463019914162455",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 44,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
-   "noticia": "nota:chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Racing y San Lorenzo disputan la final de Juveniles\n\nSe disputa la final de la categoría Juveniles entre Racing y San Lorenzo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-racing-y-san-lorenzo-disputan-la-final",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Racing y San Lorenzo disputan la final de Juveniles",
-   "urgente": false,
-   "vence": "2026-12-09T02:27:56.000Z",
-   "video_bytes": 15280162,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_6cfeb75af7a22e22.mp4",
-   "viral": false
-  },
   "bot:video_claudia_mxfeafrsk8ov_01.mp4|tiktok": {
    "actualizado": "2026-12-09T14:00:23.000Z",
    "buffer_id": "6b1950fe458ff35f2f6ae724",
@@ -6101,19 +6064,20 @@
    "viral": false
   },
   "bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok": {
-   "actualizado": "2026-12-19T00:00:29.000Z",
+   "actualizado": "2026-12-19T01:20:35.000Z",
    "buffer_id": "6b25c9212b6ec5ec4949307c",
    "categoria": "",
    "clave": "bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok",
    "creado": "2026-12-18T23:45:29.000Z",
    "dueAt": "2026-12-19T00:03:21.000Z",
+   "enviado": "2026-12-19T00:06:21.801Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-18T23:44:43.000Z",
    "id": "bot:video_claudia_mxtmbgc3ldw4_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7720799304532675858",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-se-realizo-el-acto-de-egresados-de-la",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -9677,19 +9641,20 @@
    "viral": false
   },
   "entrevistas:job00439|tiktok": {
-   "actualizado": "2026-12-19T00:00:29.000Z",
+   "actualizado": "2026-12-19T01:20:35.000Z",
    "buffer_id": "6b25c9252b6ec5ec49493465",
    "categoria": "",
    "clave": "entrevistas:job00439|tiktok",
    "creado": "2026-12-18T22:00:23.000Z",
    "dueAt": "2026-12-19T00:23:34.000Z",
+   "enviado": "2026-12-19T00:25:28.612Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-18T22:00:23.000Z",
    "id": "entrevistas:job00439",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7720804213604781313",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -16221,19 +16186,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00409",
-   "cuando": "2026-12-11T18:00:19.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00409|x",
-   "cuando": "2026-12-11T18:00:28.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00409|tiktok",
    "cuando": "2026-12-11T18:00:28.000Z",
    "estado": "pendiente",
@@ -20372,6 +20324,18 @@
    "cuando": "2026-12-19T00:00:38.000Z",
    "dueAt": "2026-12-19T00:23:34.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok",
+   "cuando": "2026-12-19T01:20:36.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7720799304532675858"
+  },
+  {
+   "clave": "entrevistas:job00439|tiktok",
+   "cuando": "2026-12-19T01:20:36.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7720804213604781313"
   }
  ],
  "tandas": {
@@ -20409,7 +20373,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-19",
- "ultima_sync": "2026-12-19T00:00:28.000Z",
+ "ultima_sync": "2026-12-19T01:20:35.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
