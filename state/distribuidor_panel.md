@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 18/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 18/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-18)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 18/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 6 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 0 | 0 |
 | Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,16 +27,14 @@ Actualizado: 18/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Reels policiales · Se prendió fuego una camioneta Chevrolet esta madrugada en Chacabuco — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-18T21:00 recibido entrevistas:job00437-r1|tiktok 
-- 2026-12-18T21:00 programado entrevistas:job00437-r1|tiktok 
-- 2026-12-18T21:00 programado entrevistas:job00438|tiktok 
 - 2026-12-18T21:00 programado entrevistas:job00437|tiktok 
 - 2026-12-18T21:00 programado entrevistas:job00436|tiktok 
 - 2026-12-18T21:00 programado entrevistas:job00435|tiktok 
@@ -59,3 +57,6 @@ Actualizado: 18/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-19T00:00 programado entrevistas:job00439|tiktok 
 - 2026-12-19T01:20 enviado bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok 
 - 2026-12-19T01:20 enviado entrevistas:job00439|tiktok 
+- 2026-12-19T02:20 recibido policiales:https://www.bragadoinforma.com.ar/nota/31364/choq 
+- 2026-12-19T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/bomberos- 
+- 2026-12-19T02:20 programado policiales:https://www.bragadoinforma.com.ar/nota/31364/choq 
