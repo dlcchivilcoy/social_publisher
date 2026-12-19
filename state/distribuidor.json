@@ -3916,25 +3916,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-torneos-infanto-juvenil-a-nivel-local-definiciones-del-torneo",
    "volanta": "Fútbol"
   },
-  "web:abab9aaf-7706-49ab-b5cb-87d09ca14447": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Las imágenes que dejó la tormenta del 9 de diciembre Las imágenes que deja la tormenta de hoy en Chivilcoy. La tormenta dejó distintas postales en nuestra ciudad. ¿Tenés fotos o videos? ¡Queremos verlos! Envianos tu imagen y compartila con nuestra comunidad. #Chivilcoy #LaTormenta #ImágenesDeChivilcoy #DiarioLaCampaña",
-   "generado": "2026-12-09T23:29:37.059Z",
-   "id": "web:abab9aaf-7706-49ab-b5cb-87d09ca14447",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_a22b7fca98534995993a46ec57b53084~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-clima-chivilcoy-las-imagenes-que-dejo-la-tormenta-del-9-de",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Las imágenes que dejó la tormenta del 9 de diciembre",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-clima-chivilcoy-las-imagenes-que-dejo-la-tormenta-del-9-de",
-   "volanta": "Chivilcoy · Clima"
-  },
   "web:af7e2c6d-adc5-4e8b-9da1-19ac09169cec": {
    "categoria": "",
    "descripcion": "Chivilcoy: Instalaron un Banco Amarillo en la Plaza España para concientizar sobre salud mental Federico Molina, integrante de Red Habitar, presentó e impulsó la instalación del Banco Amarillo en la Plaza España de Chivilcoy, como parte de una jornada comunitaria de concientización sobre salud mental y prevención del suicidio. Detalles de la iniciativa y la jornada: • Actividades anunciadas: La convocatoria abierta incluyó una mateada comunitaria, la intervención del Banco Amarillo y una...",
@@ -13019,31 +13000,6 @@
    "titulo": "Torneos Infanto-Juvenil a nivel local: definiciones del Torneo Clausura 2026",
    "urgente": false,
    "vence": "2026-12-18T13:04:05.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:abab9aaf-7706-49ab-b5cb-87d09ca14447|x": {
-   "actualizado": "2026-12-09T23:40:15.000Z",
-   "buffer_id": "",
-   "clave": "web:abab9aaf-7706-49ab-b5cb-87d09ca14447|x",
-   "creado": "2026-12-09T23:40:15.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-09T23:29:37.059Z",
-   "id": "web:abab9aaf-7706-49ab-b5cb-87d09ca14447",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-clima-chivilcoy-las-imagenes-que-dejo-la-tormenta-del-9-de",
-   "noticia": "nota:chivilcoy-clima-chivilcoy-las-imagenes-que-dejo-la-tormenta-del-9-de",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Las imágenes que dejó la tormenta del 9 de diciembre",
-   "urgente": false,
-   "vence": "2026-12-10T03:29:37.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
