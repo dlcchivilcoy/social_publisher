@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 18/12/2026 23:40 (hora AR) · ACTIVO
+Actualizado: 19/12/2026 06:00 (hora AR) · ACTIVO
 
-## Hoy (2026-12-18)
+## Hoy (2026-12-19)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 4 | 0 | 0 | 1 | 0 | 1 |
-| Recortes de entrevistas | TikTok | 10 | 6 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 1 | 0 | 1 | 0 | 0 | 0 |
-| Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 4 |
+| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -19,7 +19,7 @@ Actualizado: 18/12/2026 23:40 (hora AR) · ACTIVO
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 37 con métricas · mediana vistas/impresiones 36 · likes 0
 - X · Reels del bot: 11 con métricas · mediana vistas/impresiones 49 · likes 0
-- X · Reels policiales: 8 con métricas · mediana vistas/impresiones 59.5 · likes 0
+- X · Reels policiales: 7 con métricas · mediana vistas/impresiones 58 · likes 0
 - X · Notas web: 96 con métricas · mediana vistas/impresiones 26.5 · likes 0
 - TikTok · Recortes de entrevistas: 36 con métricas · mediana vistas/impresiones 196.5 · likes 1
 - TikTok · Reels del bot: 15 con métricas · mediana vistas/impresiones 392 · likes 3
@@ -27,15 +27,13 @@ Actualizado: 18/12/2026 23:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- X · Reels policiales · Se prendió fuego una camioneta Chevrolet esta madrugada en Chacabuco — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-18T21:00 programado entrevistas:job00436|tiktok 
 - 2026-12-18T21:00 programado entrevistas:job00435|tiktok 
 - 2026-12-18T21:40 enviado entrevistas:job00437-r1|tiktok 
 - 2026-12-18T21:40 enviado entrevistas:job00438|tiktok 
@@ -60,3 +58,4 @@ Actualizado: 18/12/2026 23:40 (hora AR) · ACTIVO
 - 2026-12-19T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/bomberos- 
 - 2026-12-19T02:20 programado policiales:https://www.bragadoinforma.com.ar/nota/31364/choq 
 - 2026-12-19T02:40 enviado policiales:https://www.bragadoinforma.com.ar/nota/31364/choq 
+- 2026-12-19T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/bomberos- espera su momento (se programa cerca de la hora en que sale en las otras redes)
