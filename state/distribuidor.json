@@ -2499,25 +2499,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-chivilcoy-torneo-clausura-de-primera-division-sanciones-del",
    "volanta": "Fútbol"
   },
-  "web:1997c0d8-0f86-41c8-81bd-221df186a57e": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Verónica Salinas presentó sus libros en Encuentro por las Artes CHIVILCOY.– La escritora argentina radicada en Noruega Verónica Salinas participó del Encuentro por las Artes, donde presentó dos de sus libros: una novela en castellano y \"Besos de estación\", una obra de poemas. Durante el encuentro, habló sobre la migración, su vida en Oslo y su profunda admiración por Julio Cortázar. La autora, quien cuenta con once libros publicados en noruego y solo algunos traducidos al...",
-   "generado": "2026-12-09T19:11:44.904Z",
-   "id": "web:1997c0d8-0f86-41c8-81bd-221df186a57e",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_cad9f47c316f43d2a0aba1fcd157743d~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-veronica-salinas-presento-sus-libros-en",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Verónica Salinas presentó sus libros en Encuentro por las Artes",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-veronica-salinas-presento-sus-libros-en",
-   "volanta": "Chivilcoy · Cultura"
-  },
   "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47": {
    "categoria": "",
    "descripcion": "Iván Bothin brindó recomendaciones de cuidado para los menores de edad durante el verano Con la llegada del verano y el comienzo de las vacaciones escolares, se incrementa notablemente el tiempo de permanencia de los niños en los hogares, al cuidado de abuelos o niñeras, lo que genera escenarios de potenciales peligros que demandan precauciones específicas. Al respecto, Iván Bothin, referente de la iniciativa Papá Previene, dialogó en el aire de Radio del Centro sobre las principales medidas...",
@@ -10838,31 +10819,6 @@
    "titulo": "Chivilcoy: Torneo Clausura de Primera División: Sanciones del Tribunal de Penas tras una denuncia de Colón",
    "urgente": false,
    "vence": "2026-12-10T13:01:48.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:1997c0d8-0f86-41c8-81bd-221df186a57e|x": {
-   "actualizado": "2026-12-09T19:20:25.000Z",
-   "buffer_id": "",
-   "clave": "web:1997c0d8-0f86-41c8-81bd-221df186a57e|x",
-   "creado": "2026-12-09T19:20:25.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-09T19:11:44.904Z",
-   "id": "web:1997c0d8-0f86-41c8-81bd-221df186a57e",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-veronica-salinas-presento-sus-libros-en",
-   "noticia": "nota:chivilcoy-cultura-chivilcoy-veronica-salinas-presento-sus-libros-en",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Verónica Salinas presentó sus libros en Encuentro por las Artes",
-   "urgente": false,
-   "vence": "2026-12-09T23:11:44.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
