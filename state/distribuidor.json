@@ -18,7 +18,7 @@
     "sent": 7
    },
    "pausado": false,
-   "visto": "2026-12-19T01:20:35.000Z"
+   "visto": "2026-12-19T02:40:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 19
    },
    "pausado": false,
-   "visto": "2026-12-19T01:20:35.000Z"
+   "visto": "2026-12-19T02:40:20.000Z"
   }
  },
  "contenidos": {
@@ -10037,18 +10037,19 @@
    "viral": false
   },
   "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html|x": {
-   "actualizado": "2026-12-19T02:20:32.000Z",
+   "actualizado": "2026-12-19T02:40:20.000Z",
    "buffer_id": "6b25e9f22b6ec5ec49539757",
    "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html|x",
    "creado": "2026-12-19T02:20:19.000Z",
    "dueAt": "2026-12-19T02:23:22.000Z",
+   "enviado": "2026-12-19T02:23:33.082Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-19T02:01:05.000Z",
    "id": "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2134112367193543167",
    "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-chocaron-dos-motos-en-palacios-y-del-busto-un-hombre-3828a1",
    "noticia": "nota:bragado-chocaron-dos-motos-en-palacios-y-del-busto-un-hombre-3828a1",
    "origen": "policiales",
@@ -16257,13 +16258,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b1c3a402db604a508941bf4",
-   "clave": "entrevistas:job00409|x",
-   "cuando": "2026-12-11T18:00:32.000Z",
-   "dueAt": "2026-12-11T18:02:17.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "entrevistas:job00410",
    "cuando": "2026-12-11T18:40:15.000Z",
    "evento": "entrevista_aprobada"
@@ -20408,6 +20402,12 @@
    "cuando": "2026-12-19T02:20:34.000Z",
    "dueAt": "2026-12-19T02:23:22.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html|x",
+   "cuando": "2026-12-19T02:40:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2134112367193543167"
   }
  ],
  "tandas": {
@@ -20445,7 +20445,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-19",
- "ultima_sync": "2026-12-19T01:20:35.000Z",
+ "ultima_sync": "2026-12-19T02:40:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -20738,7 +20738,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html": "2026-12-17T09:00:22.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch": "2026-12-18T02:40:23.000Z",
-  "policiales:https://www.diariodemocracia.com/policiales/348231-robaron-una-caja-de-seguridad-en-un-estudio-contab": "2026-11-19T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna": "2026-11-24T09:00:22.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348453-apunalaron-a-un-joven-en-calle-belgrano-y-aprehend": "2026-11-24T02:20:22.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348457-aprehendieron-a-un-menor-de-15-anos-por-el-robo-de": "2026-11-24T02:20:22.000Z",
