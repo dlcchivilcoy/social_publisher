@@ -1833,6 +1833,32 @@
    "volanta": "Robo en Chacabuco",
    "youtube_url": ""
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/sabado19122026.html": {
+   "categoria": "robo",
+   "descripcion": "Las autoridades policiales intervinieron tras denuncias por tres robos cometidos en distintos puntos de Chacabuco, uno de ellos con el uso de violencia.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-20T02:30:56.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/sabado19122026.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/investigan-al-menos-3-robos-ocurridos-en-distintos-puntos-de-la-5157db",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Durante las últimas horas se registraron al menos 3 robos en la ciudad de Chacabuco que motivaron la intervención policial.\n\nLos hechos ocurrieron en el kilómetro 205 de la ruta 7, en la calle San Isidro Labrador y en la zona de Arenales, entre 12 de Febrero y Miguel Gil.\n\nLas víctimas radicaron las denuncias correspondientes en cada uno de los casos.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Robo #Inseguridad #BuenosAires",
+   "tipo": "video",
+   "titulo": "Se reportaron 3 robos en Chacabuco, uno de ellos con violencia en la vía pública",
+   "urgente": false,
+   "video_bytes": 78352,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_09_chacabuco_se-reportaron-3-robos-en-chaca.mp4",
+   "volanta": "Robos en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/2Pfz2yca0Mc"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html": {
    "categoria": "incendio",
    "descripcion": "Una mujer debió ser trasladada al hospital tras sufrir una crisis nerviosa al ver el fuego que afectó una dependencia ubicada en los fondos de un terreno. Bomberos y policía trabajaron en el lugar.",
@@ -9433,6 +9459,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-16_0137_06_chacabuco_robaron-una-moto-de-un-garaje-.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/sabado19122026.html|x": {
+   "actualizado": "2026-12-20T02:40:16.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/sabado19122026.html|x",
+   "creado": "2026-12-20T02:40:16.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-20T02:30:56.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/sabado19122026.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/investigan-al-menos-3-robos-ocurridos-en-distintos-puntos-de-la-5157db",
+   "noticia": "nota:investigan-al-menos-3-robos-ocurridos-en-distintos-puntos-de-la-5157db",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Se reportaron 3 robos en Chacabuco, uno de ellos con violencia en la vía pública\n\nLas autoridades policiales intervinieron tras denuncias por tres robos cometidos en distintos puntos de Chacabuco, uno de ellos con el uso de violencia.\n\nhttps://www.diariolacampaña.com.ar/n/investigan-al-menos-3-robos-ocurridos-en-distintos-puntos-de-la-5157db",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Se reportaron 3 robos en Chacabuco, uno de ellos con violencia en la vía pública",
+   "urgente": false,
+   "vence": "2026-12-20T04:30:56.000Z",
+   "video_bytes": 78352,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_09_chacabuco_se-reportaron-3-robos-en-chaca.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html|x": {
    "actualizado": "2026-12-13T09:00:23.000Z",
    "buffer_id": "",
@@ -14409,11 +14463,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00412",
-   "cuando": "2026-12-11T19:40:13.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00412|x",
    "cuando": "2026-12-11T19:40:15.000Z",
    "estado": "pendiente",
@@ -18561,6 +18610,14 @@
    "evento": "recibido",
    "motivo": "",
    "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/sabado19122026.html|x",
+   "cuando": "2026-12-20T02:40:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
   }
  ],
  "tandas": {
@@ -18806,7 +18863,6 @@
   "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/": "2026-11-29T02:20:12.000Z",
   "policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-con-operativos-policiales-en-lobos-secuestraron-10-motos-dos-policias-resultaron-heridos-y-hubo-dos-aprehendidos/": "2026-12-01T02:40:22.000Z",
   "policiales:https://noticiasgilenses.com.ar/detuvieron-en-el-centro-de-nuestra-ciudad-a-dos-hombres-armados-y-con-pedido-de-captura/": "2026-12-02T02:20:14.000Z",
-  "policiales:https://noticiasgilenses.com.ar/la-justicia-excarcelo-al-motoclista-que-le-quito-la-vida-a-jorge-limonta/": "2026-11-20T02:40:15.000Z",
   "policiales:https://noticiasgilenses.com.ar/preocupan-los-robos-de-herramientas-de-trabajo-en-obras-en-construccion/": "2026-12-01T09:00:20.000Z",
   "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/": "2026-12-04T02:20:14.000Z",
   "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/": "2026-12-11T02:20:15.000Z",
@@ -18876,6 +18932,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html": "2026-12-16T02:40:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-una-localidad-de-chacabuco.html": "2026-12-03T02:40:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/robos06112026.html": "2026-12-07T02:40:15.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/sabado19122026.html": "2026-12-20T02:40:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html": "2026-12-13T09:00:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html": "2026-12-13T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/se-evito-un-dano-mayor.html": "2026-12-10T09:00:26.000Z",
