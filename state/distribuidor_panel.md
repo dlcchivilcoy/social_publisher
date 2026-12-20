@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 20/12/2026 14:00 (hora AR) · ACTIVO
+Actualizado: 20/12/2026 14:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-20)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 20/12/2026 14:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -17,7 +17,7 @@ Actualizado: 20/12/2026 14:00 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 7 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 36 con métricas · mediana vistas/impresiones 38 · likes 0
+- X · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 39 · likes 0
 - X · Reels del bot: 10 con métricas · mediana vistas/impresiones 48.5 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 61 · likes 0
 - X · Notas web: 71 con métricas · mediana vistas/impresiones 30 · likes 0
@@ -34,8 +34,6 @@ Actualizado: 20/12/2026 14:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-18T23:00 enviado entrevistas:job00439|x 
-- 2026-12-18T23:45 recibido bot:video_claudia_mxtmbgc3ldw4_01.mp4|x 
 - 2026-12-18T23:45 recibido bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok 
 - 2026-12-18T23:45 recibido web:9cbff326-d0a2-428c-bbb4-1d485ae2d8a4|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-18T23:45 programado bot:video_claudia_mxtmbgc3ldw4_01.mp4|x 
@@ -59,3 +57,5 @@ Actualizado: 20/12/2026 14:00 (hora AR) · ACTIVO
 - 2026-12-20T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/sabado191 espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-20T09:00 vencido policiales:https://www.lamanana.com.ar/mecheras-esclareciero espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-20T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/madrugada no hubo lugar antes de su vencimiento
+- 2026-12-20T17:40 recibido web:9acad995-a038-4c70-af60-213214e6d289|x 
+- 2026-12-20T17:40 depurado web:9acad995-a038-4c70-af60-213214e6d289|x de la web, a X solo van las notas del diario de la mañana

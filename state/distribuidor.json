@@ -3421,6 +3421,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/calle-8-y-general-rodriguez-casa-pueblo-y-el-sum-esperanza-invitan-a",
    "volanta": "Calle 8 y General Rodríguez"
   },
+  "web:9acad995-a038-4c70-af60-213214e6d289": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Aprehendieron a un menor tras sustraer pertenencias y dinero a un joven CHIVILCOY.– Personal policial aprehendió a un menor de 17 años con frondosos antecedentes en la calle Fournier, entre Viamonte y Humberto Primo. Momentos antes, había sustraído una mochila con pertenencias, un teléfono celular Samsung A03 y la suma de $26.880 a un joven de 18 años en la intersección de Humberto Primo y Pellegrini. Intervino la UFIJ N.º 8 de Mercedes, que dispuso la notificación de la causa, la...",
+   "generado": "2026-12-20T17:34:10.146Z",
+   "id": "web:9acad995-a038-4c70-af60-213214e6d289",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_f09f792f8c0e49dd8f6e0da848d75fb5~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-menor-tras-sustraer",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Aprehendieron a un menor tras sustraer pertenencias y dinero a un joven",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-menor-tras-sustraer",
+   "volanta": "Chivilcoy · Policiales"
+  },
   "web:9cbff326-d0a2-428c-bbb4-1d485ae2d8a4": {
    "categoria": "",
    "descripcion": "Chivilcoy: Se realizó el acto de egresados de la Escuela Técnica N° 1 CHIVILCOY.– Se llevó a cabo el acto de egresados de la Escuela de Educación Técnica N° 1. Durante la ceremonia, se realizó el ingreso de las Banderas de Ceremonia y el tradicional traspaso de banderas. Estuvo presente el director Rubén Cruz, acompañado de autoridades municipales y educativas.",
@@ -5414,43 +5433,6 @@
    "titulo": "María Molina: reclamo al Municipio de Chivilcoy",
    "urgente": false,
    "vence": "2026-12-12T17:00:20.000Z",
-   "video_bytes": 14513724,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00402.mp4",
-   "viral": false
-  },
-  "entrevistas:job00402|x": {
-   "actualizado": "2026-12-10T17:20:19.000Z",
-   "buffer_id": "6b1adaaf22065051f63f0cd7",
-   "clave": "entrevistas:job00402|x",
-   "creado": "2026-12-10T17:00:20.000Z",
-   "dueAt": "2026-12-10T17:02:31.000Z",
-   "enviado": "2026-12-10T17:12:38.341Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-10T17:00:20.000Z",
-   "id": "entrevistas:job00402",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2131074622602813675",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 36,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:chivilcoy-maria-molina-municipio-reclamo",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "María Molina: reclamo al Municipio de Chivilcoy\n\nMaría Molina cuestionó la falta de ayuda psicológica integral y la ausencia del Estado local. Afirmó que su ONG nació ante esas carencias.\n\nhttps://youtu.be/1rJ5faIfnuY",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "María Molina: reclamo al Municipio de Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-10T19:00:20.000Z",
    "video_bytes": 14513724,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00402.mp4",
    "viral": false
@@ -11670,6 +11652,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:9acad995-a038-4c70-af60-213214e6d289|x": {
+   "actualizado": "2026-12-20T17:40:33.000Z",
+   "buffer_id": "",
+   "clave": "web:9acad995-a038-4c70-af60-213214e6d289|x",
+   "creado": "2026-12-20T17:40:28.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-20T17:34:10.146Z",
+   "id": "web:9acad995-a038-4c70-af60-213214e6d289",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-menor-tras-sustraer",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-aprehendieron-a-un-menor-tras-sustraer",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Aprehendieron a un menor tras sustraer pertenencias y dinero a un joven\n\nLa policía aprehendió a un menor de 17 años en la calle Fournier. Había sustraído una mochila, un celular y dinero a un joven de 18 años. Intervino la UFIJ N.º 8.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-menor-tras-sustraer",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Aprehendieron a un menor tras sustraer pertenencias y dinero a un joven",
+   "urgente": false,
+   "vence": "2026-12-20T21:34:10.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:9cbff326-d0a2-428c-bbb4-1d485ae2d8a4|x": {
    "actualizado": "2026-12-18T23:45:29.000Z",
    "buffer_id": "",
@@ -13284,17 +13293,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00412|x",
-   "cuando": "2026-12-11T20:00:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2131474688622670265"
-  },
-  {
-   "clave": "entrevistas:job00413",
-   "cuando": "2026-12-11T20:20:13.000Z",
-   "evento": "entrevista_aprobada"
-  },
   {
    "clave": "entrevistas:job00413|x",
    "cuando": "2026-12-11T20:20:14.000Z",
@@ -17435,6 +17433,20 @@
    "cuando": "2026-12-20T09:00:39.000Z",
    "evento": "vencido",
    "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "web:9acad995-a038-4c70-af60-213214e6d289|x",
+   "cuando": "2026-12-20T17:40:33.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:9acad995-a038-4c70-af60-213214e6d289|x",
+   "cuando": "2026-12-20T17:40:33.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -17541,7 +17553,6 @@
   "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4": "2026-12-14T01:20:13.000Z",
   "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4": "2026-12-14T20:00:20.000Z",
   "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4": "2026-12-15T15:00:21.000Z",
-  "entrevistas:job00333": "2026-11-20T17:40:14.000Z",
   "entrevistas:job00334": "2026-11-20T18:20:14.000Z",
   "entrevistas:job00335": "2026-11-20T19:20:15.000Z",
   "entrevistas:job00336": "2026-11-20T20:20:18.000Z",
@@ -17852,7 +17863,6 @@
   "web:24ad8d45-84a7-4b12-8b0a-35c9c0cc84d5": "2026-11-29T19:20:13.000Z",
   "web:2505286e-937a-470b-a348-9e73015a10fd": "2026-12-02T09:19:27.000Z",
   "web:25cf2892-cad5-40e8-b2e9-bc20a4807f64": "2026-12-16T09:05:08.000Z",
-  "web:265a42c3-bd6d-4c58-bb99-66ce3bccf594": "2026-11-20T17:20:12.000Z",
   "web:26ada5c9-0420-490f-9b5e-4fe3e7c41ba8": "2026-11-24T09:20:14.000Z",
   "web:26e5378f-986e-4dcc-b701-dd9b37849acc": "2026-12-18T09:06:29.000Z",
   "web:27eb28c4-2751-4c80-b82e-4a577cf9c30e": "2026-12-07T09:03:19.000Z",
@@ -18051,6 +18061,7 @@
   "web:98c6aa30-50a4-45b7-aefd-39480932606f": "2026-12-01T09:09:13.000Z",
   "web:99963eae-bd3e-41cd-9c22-abde291a3a5b": "2026-12-18T09:06:29.000Z",
   "web:9abd2e31-effb-412b-b22a-68d9f05f7765": "2026-11-24T09:03:24.000Z",
+  "web:9acad995-a038-4c70-af60-213214e6d289": "2026-12-20T17:40:28.000Z",
   "web:9b3ba8fc-222c-4440-b34f-dc5f9a0db4db": "2026-12-03T12:00:20.000Z",
   "web:9bad26bd-7b73-4685-97f7-f5a566251d01": "2026-11-29T18:00:26.000Z",
   "web:9bd74783-75ab-4e9b-b9aa-6277f1586f55": "2026-12-09T09:04:06.000Z",
