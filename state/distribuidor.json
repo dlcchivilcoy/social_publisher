@@ -4086,25 +4086,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
    "volanta": "Chivilcoy · Cultura"
   },
-  "web:dfac3d90-bb0d-4d04-98c0-a2f1d2137d00": {
-   "categoria": "",
-   "descripcion": "Convenio entre el Municipio y Cardiovascular Chivilcoy Convenio entre el Municipio y Cardiovascular Chivilcoy.",
-   "generado": "2026-12-10T16:58:40.152Z",
-   "id": "web:dfac3d90-bb0d-4d04-98c0-a2f1d2137d00",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_42be9ce46c09448ca6a34afdd959652a~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Convenio entre el Municipio y Cardiovascular Chivilcoy",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy",
-   "volanta": "Chivilcoy · Salud"
-  },
   "web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8": {
    "categoria": "",
    "descripcion": "La Bancaria proclamó la lista de unidad en Chivilcoy y lanzó duras críticas contra el Gobierno nacional En el marco del acto de proclamación de las nuevas autoridades locales de la Asociación Bancaria, el dirigente nacional del gremio, José María Giorgetti, celebró el proceso electoral interno que ratificó la continuidad de la conducción en la seccional y cuestionó con dureza la política económica del presidente Javier Milei, tras el reciente acto en el Banco Central. Durante la jornada, la...",
@@ -4391,11 +4372,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 57,
+  "con_metricas": 38,
   "disponible": true,
-  "enviados": 57,
+  "enviados": 38,
   "motivo": "",
-  "visto": "2026-12-19T17:00:21.000Z"
+  "visto": "2026-12-20T17:00:31.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -4441,31 +4422,6 @@
    "titulo": "Convenio entre el Municipio y Cardiovascular Chivilcoy",
    "urgente": false,
    "vence": "2026-12-12T16:59:39.000Z",
-   "video_bytes": 16816673,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f470e87f74bca9d1.mp4",
-   "viral": false
-  },
-  "bot:video_claudia_mxhsbt7wcu89_01.mp4|x": {
-   "actualizado": "2026-12-10T17:00:20.000Z",
-   "buffer_id": "",
-   "clave": "bot:video_claudia_mxhsbt7wcu89_01.mp4|x",
-   "creado": "2026-12-10T17:00:20.000Z",
-   "dueAt": "",
-   "error": "dura 146 s y X admite 140 s sin suscripción",
-   "estado": "descartado",
-   "generado": "2026-12-10T16:59:39.000Z",
-   "id": "bot:video_claudia_mxhsbt7wcu89_01.mp4",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy",
-   "noticia": "nota:chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Convenio entre el Municipio y Cardiovascular Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-10T18:59:39.000Z",
    "video_bytes": 16816673,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f470e87f74bca9d1.mp4",
    "viral": false
@@ -4790,14 +4746,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720428408684956934",
    "metricas": {
-    "averageTimeWatched": 4.13,
+    "averageTimeWatched": 3.97,
     "comments": 0,
-    "engagementRate": 0.83,
+    "engagementRate": 0.73,
     "reach": 0,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 10.52,
-    "views": 121
+    "totalTimeWatched": 11.58,
+    "views": 137
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-el-centro-de-formacion-profesional-401-1",
    "origen": "bot",
@@ -4854,14 +4810,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720799304532675858",
    "metricas": {
-    "averageTimeWatched": 0,
+    "averageTimeWatched": 7.49,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 1.3,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 6,
     "shares": 0,
-    "totalTimeWatched": 0,
-    "views": 0
+    "totalTimeWatched": 74.8,
+    "views": 460
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-se-realizo-el-acto-de-egresados-de-la",
    "origen": "bot",
@@ -4894,10 +4850,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 3.45,
+    "impressions": 29,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-se-realizo-el-acto-de-egresados-de-la",
    "noticia": "nota:chivilcoy-educacion-chivilcoy-se-realizo-el-acto-de-egresados-de-la",
@@ -7405,14 +7361,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720402174114647317",
    "metricas": {
-    "averageTimeWatched": 6.65,
+    "averageTimeWatched": 6.37,
     "comments": 0,
-    "engagementRate": 1.2,
-    "reach": 0,
+    "engagementRate": 1.14,
+    "reach": 29,
     "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 33.12,
-    "views": 250
+    "totalTimeWatched": 34.37,
+    "views": 263
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7445,8 +7401,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 4.55,
-    "impressions": 22,
+    "engagementRate": 4.35,
+    "impressions": 23,
     "reactions": 0,
     "reposts": 1
    },
@@ -7481,14 +7437,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720397236856802561",
    "metricas": {
-    "averageTimeWatched": 2.72,
+    "averageTimeWatched": 2.68,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 28,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 7.97,
-    "views": 154
+    "totalTimeWatched": 8,
+    "views": 156
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7522,7 +7478,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 27,
+    "impressions": 34,
     "reactions": 0,
     "reposts": 0
    },
@@ -7557,14 +7513,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720391939366964488",
    "metricas": {
-    "averageTimeWatched": 3.06,
+    "averageTimeWatched": 3.03,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 28,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 8.02,
-    "views": 121
+    "totalTimeWatched": 8.27,
+    "views": 124
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7598,7 +7554,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 24,
+    "impressions": 27,
     "reactions": 0,
     "reposts": 0
    },
@@ -7633,14 +7589,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720386852737371412",
    "metricas": {
-    "averageTimeWatched": 3.6,
+    "averageTimeWatched": 3.66,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 31,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 18,
-    "views": 203
+    "totalTimeWatched": 19.32,
+    "views": 209
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7674,7 +7630,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 41,
+    "impressions": 45,
     "reactions": 0,
     "reposts": 0
    },
@@ -7709,14 +7665,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720384376462347538",
    "metricas": {
-    "averageTimeWatched": 3.88,
+    "averageTimeWatched": 4.01,
     "comments": 0,
-    "engagementRate": 1.04,
-    "reach": 0,
-    "reactions": 2,
+    "engagementRate": 1.55,
+    "reach": 36,
+    "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 14.07,
-    "views": 192
+    "totalTimeWatched": 14.7,
+    "views": 193
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7749,8 +7705,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5.26,
-    "impressions": 19,
+    "engagementRate": 5,
+    "impressions": 20,
     "reactions": 0,
     "reposts": 1
    },
@@ -7785,14 +7741,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720773356798135604",
    "metricas": {
-    "averageTimeWatched": 2.65,
+    "averageTimeWatched": 3.16,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 0.43,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 0.78,
-    "views": 16
+    "totalTimeWatched": 18.17,
+    "views": 233
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7826,7 +7782,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 13,
+    "impressions": 23,
     "reactions": 0,
     "reposts": 0
    },
@@ -7861,14 +7817,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720768301902597394",
    "metricas": {
-    "averageTimeWatched": 3.65,
+    "averageTimeWatched": 4.7,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 0.36,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 1.88,
-    "views": 26
+    "totalTimeWatched": 26.53,
+    "views": 277
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7901,10 +7857,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 70,
+    "engagementRate": 1.03,
+    "impressions": 97,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "",
    "noticia": "titulo:formato-marcelo-martinez-ornella-patrimonio-viejas",
@@ -7937,14 +7893,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720753026041924885",
    "metricas": {
-    "averageTimeWatched": 3.01,
+    "averageTimeWatched": 5.73,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 0.26,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 3,
-    "views": 49
+    "totalTimeWatched": 43,
+    "views": 386
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8001,14 +7957,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720763020523212050",
    "metricas": {
-    "averageTimeWatched": 2.53,
+    "averageTimeWatched": 4.97,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 0.74,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 1.47,
-    "views": 29
+    "totalTimeWatched": 28.22,
+    "views": 270
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8042,7 +7998,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 76,
+    "impressions": 116,
     "reactions": 0,
     "reposts": 0
    },
@@ -8077,14 +8033,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720757855896341778",
    "metricas": {
-    "averageTimeWatched": 4.21,
-    "comments": 0,
-    "engagementRate": 5.71,
+    "averageTimeWatched": 7.85,
+    "comments": 2,
+    "engagementRate": 1.44,
     "reach": 0,
-    "reactions": 2,
+    "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 3.57,
-    "views": 35
+    "totalTimeWatched": 78.88,
+    "views": 418
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8143,14 +8099,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720804213604781313",
    "metricas": {
-    "averageTimeWatched": 0,
+    "averageTimeWatched": 3.19,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 0.71,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 0,
-    "views": 0
+    "totalTimeWatched": 18.37,
+    "views": 283
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -8184,7 +8140,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 7,
+    "impressions": 84,
     "reactions": 0,
     "reposts": 0
    },
@@ -8488,7 +8444,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 83,
     "reactions": 0,
     "reposts": 0
    },
@@ -8665,7 +8621,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 47,
+    "impressions": 55,
     "reactions": 0,
     "reposts": 0
    },
@@ -9570,8 +9526,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 8.57,
-    "impressions": 35,
+    "engagementRate": 5.56,
+    "impressions": 54,
     "reactions": 1,
     "reposts": 2
    },
@@ -9647,7 +9603,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 23,
+    "impressions": 27,
     "reactions": 0,
     "reposts": 0
    },
@@ -9815,8 +9771,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 3.85,
-    "impressions": 26,
+    "engagementRate": 3.33,
+    "impressions": 30,
     "reactions": 0,
     "reposts": 1
    },
@@ -10040,7 +9996,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 23,
+    "impressions": 32,
     "reactions": 0,
     "reposts": 0
    },
@@ -10106,7 +10062,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 17,
+    "impressions": 20,
     "reactions": 0,
     "reposts": 0
    },
@@ -10247,8 +10203,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 7.41,
-    "impressions": 27,
+    "engagementRate": 5.56,
+    "impressions": 36,
     "reactions": 0,
     "reposts": 0
    },
@@ -10377,8 +10333,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5,
-    "impressions": 20,
+    "engagementRate": 4.17,
+    "impressions": 24,
     "reactions": 0,
     "reposts": 1
    },
@@ -11695,7 +11651,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 13,
+    "impressions": 16,
     "reactions": 0,
     "reposts": 0
    },
@@ -12011,8 +11967,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5.56,
-    "impressions": 18,
+    "engagementRate": 4,
+    "impressions": 25,
     "reactions": 0,
     "reposts": 0
    },
@@ -12340,8 +12296,8 @@
    "metricas": {
     "clicks": 1,
     "comments": 0,
-    "engagementRate": 2.38,
-    "impressions": 42,
+    "engagementRate": 1.89,
+    "impressions": 53,
     "reactions": 0,
     "reposts": 0
    },
@@ -12491,8 +12447,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 4.55,
-    "impressions": 22,
+    "engagementRate": 6.67,
+    "impressions": 30,
     "reactions": 0,
     "reposts": 0
    },
@@ -12881,33 +12837,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:dfac3d90-bb0d-4d04-98c0-a2f1d2137d00|x": {
-   "actualizado": "2026-12-10T17:00:28.000Z",
-   "buffer_id": "",
-   "clave": "web:dfac3d90-bb0d-4d04-98c0-a2f1d2137d00|x",
-   "creado": "2026-12-10T17:00:20.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-12-10T16:58:40.152Z",
-   "id": "web:dfac3d90-bb0d-4d04-98c0-a2f1d2137d00",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy",
-   "noticia": "nota:chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Convenio entre el Municipio y Cardiovascular Chivilcoy\n\nConvenio entre el Municipio y Cardiovascular Chivilcoy.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Convenio entre el Municipio y Cardiovascular Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-10T20:58:40.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x": {
    "actualizado": "2026-12-16T10:40:14.000Z",
    "buffer_id": "6b225487745a6a9f9f696890",
@@ -13243,8 +13172,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 3.45,
-    "impressions": 29,
+    "engagementRate": 2.94,
+    "impressions": 34,
     "reactions": 0,
     "reposts": 1
    },
@@ -13281,10 +13210,10 @@
    "metricas": {
     "clicks": 2,
     "comments": 0,
-    "engagementRate": 6.67,
-    "impressions": 45,
+    "engagementRate": 8.16,
+    "impressions": 49,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/adhesion-paro-de-la-cgt-la-bancaria-de-chivilcoy-se-suma-al-cese-de",
    "noticia": "nota:adhesion-paro-de-la-cgt-la-bancaria-de-chivilcoy-se-suma-al-cese-de",
@@ -17612,7 +17541,6 @@
   "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4": "2026-12-14T01:20:13.000Z",
   "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4": "2026-12-14T20:00:20.000Z",
   "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4": "2026-12-15T15:00:21.000Z",
-  "entrevistas:job00332": "2026-11-20T17:00:17.000Z",
   "entrevistas:job00333": "2026-11-20T17:40:14.000Z",
   "entrevistas:job00334": "2026-11-20T18:20:14.000Z",
   "entrevistas:job00335": "2026-11-20T19:20:15.000Z",
