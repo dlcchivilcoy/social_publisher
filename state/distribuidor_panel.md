@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 20/12/2026 17:20 (hora AR) · ACTIVO
+Actualizado: 20/12/2026 17:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-20)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 20/12/2026 17:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -34,8 +34,6 @@ Actualizado: 20/12/2026 17:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-18T23:45 recibido bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok 
-- 2026-12-18T23:45 recibido web:9cbff326-d0a2-428c-bbb4-1d485ae2d8a4|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-18T23:45 programado bot:video_claudia_mxtmbgc3ldw4_01.mp4|x 
 - 2026-12-19T00:00 enviado bot:video_claudia_mxtmbgc3ldw4_01.mp4|x 
 - 2026-12-19T00:00 programado bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok 
@@ -59,3 +57,5 @@ Actualizado: 20/12/2026 17:20 (hora AR) · ACTIVO
 - 2026-12-20T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/madrugada no hubo lugar antes de su vencimiento
 - 2026-12-20T17:40 recibido web:9acad995-a038-4c70-af60-213214e6d289|x 
 - 2026-12-20T17:40 depurado web:9acad995-a038-4c70-af60-213214e6d289|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-20T20:40 recibido web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de|x 
+- 2026-12-20T20:40 depurado web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de|x de la web, a X solo van las notas del diario de la mañana

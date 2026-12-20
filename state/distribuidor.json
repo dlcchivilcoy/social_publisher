@@ -4143,6 +4143,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/palemon-huergo-sociedad-chivilcoy-palemon-huergo-celebro-sus-120-anos",
    "volanta": "Palemón Huergo · Sociedad"
   },
+  "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de": {
+   "categoria": "",
+   "descripcion": "Un joven murió tras chocar un auto y un camión sobre la ruta 5 A las 5:50 horas de la mañana de hoy domingo se produjo un lamentable siniestro vial sobre el trazado de la RUTA 5, en jurisdicción del partido de Suipacha. El hecho ocurrió a la altura del kilómetro 128,100, frente al predio de la Sociedad Rural, donde colisionaron un automóvil y un camión con el trágico saldo de un joven suipachense fallecido. Allí, un camión Mercedes-Benz Atego 1726, color blanco, dominio AD952JS, con caja...",
+   "generado": "2026-12-20T20:36:23.247Z",
+   "id": "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_3f76b81a20a04cccb307f22803949bd7~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/suipacha-accidente-un-joven-murio-tras-chocar-un-auto-y-un-camion",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Un joven murió tras chocar un auto y un camión sobre la ruta 5",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/suipacha-accidente-un-joven-murio-tras-chocar-un-auto-y-un-camion",
+   "volanta": "Suipacha · Accidente"
+  },
   "web:eca02e20-8222-4516-975f-ddc0f1693e63": {
    "categoria": "",
    "descripcion": "Chivilcoy: “Feliz y orgullosa por el nivel demostrado durante todo el año y por haber cumplido los objetivos que me propuse\", enfatizó Daniela Banchero La jugadora chivilcoyana cayó en la definición del Máster Final Gold 2026 de la AJPP en Mendoza junto a Victoria Vílchez. Tras el certamen, repasó un calendario exigente que incluyó su participación mundialista con la camiseta argentina y destacó el respaldo de su entorno. La chivilcoyana Daniela Banchero cerró la temporada 2026 del circuito...",
@@ -12775,6 +12794,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de|x": {
+   "actualizado": "2026-12-20T20:40:21.000Z",
+   "buffer_id": "",
+   "clave": "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de|x",
+   "creado": "2026-12-20T20:40:19.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-20T20:36:23.247Z",
+   "id": "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/suipacha-accidente-un-joven-murio-tras-chocar-un-auto-y-un-camion",
+   "noticia": "nota:suipacha-accidente-un-joven-murio-tras-chocar-un-auto-y-un-camion",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Un joven murió tras chocar un auto y un camión sobre la ruta 5\n\nEl siniestro ocurrió a la altura del kilómetro 128,100, en Suipacha, frente a la Sociedad Rural. La colisión dejó como saldo a una persona de esa localidad fallecida.\n\nhttps://www.diariolacampaña.com.ar/n/suipacha-accidente-un-joven-murio-tras-chocar-un-auto-y-un-camion",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Un joven murió tras chocar un auto y un camión sobre la ruta 5",
+   "urgente": false,
+   "vence": "2026-12-21T00:36:23.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:eca02e20-8222-4516-975f-ddc0f1693e63|x": {
    "actualizado": "2026-12-17T10:00:20.000Z",
    "buffer_id": "",
@@ -13157,22 +13203,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00413|x",
-   "cuando": "2026-12-11T20:20:14.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00413|tiktok",
-   "cuando": "2026-12-11T20:20:14.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "buffer_id": "6b1c5affb64bd9c0f1e4e7c9",
    "clave": "entrevistas:job00413|x",
@@ -17311,6 +17341,20 @@
    "cuando": "2026-12-20T17:40:33.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de|x",
+   "cuando": "2026-12-20T20:40:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de|x",
+   "cuando": "2026-12-20T20:40:21.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -18061,6 +18105,7 @@
   "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6": "2026-11-30T09:07:10.000Z",
   "web:e70e221d-7af2-405e-8684-fa16ab767945": "2026-12-13T09:00:19.000Z",
   "web:e945c1a3-3c6c-49cc-8cd6-fe9f29b8360a": "2026-11-27T15:40:14.000Z",
+  "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de": "2026-12-20T20:40:19.000Z",
   "web:ea0d58ec-3864-413c-8f0e-9afa61d9f57a": "2026-11-24T09:20:14.000Z",
   "web:eb14ea24-9896-4b8b-929e-6df366469f91": "2026-12-06T18:00:19.000Z",
   "web:eb7dd6ce-68b1-4158-924b-cd46e922a21a": "2026-11-20T22:40:15.000Z",
