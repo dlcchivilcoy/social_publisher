@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 19/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 19/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-19)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 19/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,15 @@ Actualizado: 19/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (2 esperando)
+- X · Reels policiales · Una cosechadora y cultivos se prendieron fuego en un campo de Chacabuco — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Reels policiales · Detuvieron a presuntas mecheras y recuperaron artículos robados en una perfumerí — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-18T21:40 enviado entrevistas:job00438|tiktok 
-- 2026-12-18T22:00 entrevista_aprobada entrevistas:job00439 
 - 2026-12-18T22:00 recibido entrevistas:job00439|x 
 - 2026-12-18T22:00 recibido entrevistas:job00439|tiktok 
 - 2026-12-18T22:00 programado entrevistas:job00439|x 
@@ -59,3 +59,5 @@ Actualizado: 19/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-19T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/bomberos- espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-19T16:40 recibido web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x 
 - 2026-12-19T16:40 depurado web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-20T02:20 recibido policiales:https://www.lamanana.com.ar/mecheras-esclareciero 
+- 2026-12-20T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/incendio- 

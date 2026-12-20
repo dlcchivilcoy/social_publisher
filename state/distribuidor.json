@@ -1677,6 +1677,32 @@
    "volanta": "Procedimiento policial en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/p1f5eTitMOY"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html": {
+   "categoria": "incendio",
+   "descripcion": "Los bomberos voluntarios acudieron esta tarde a combatir las llamas que afectaron a una maquinaria agrícola y a los sembradíos en una zona rural cercana a la Ruta 30.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-20T02:16:07.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-se-incendio-una-cosechadora-y-parte-de-los-cultivos-54158a",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Los bomberos voluntarios de Chacabuco debieron desplegar un operativo esta tarde para controlar un foco ígneo en un establecimiento rural.\n\nLas llamas destruyeron una cosechadora y alcanzaron también a los cultivos sembrados en el lugar.\n\nEl episodio se registró en las inmediaciones del pasaje San Vicente, al cual se accede a través de la Ruta 30 en dirección a Chivilcoy.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #IncendioRural #BomberosVoluntarios #BuenosAires",
+   "tipo": "video",
+   "titulo": "Una cosechadora y cultivos se prendieron fuego en un campo de Chacabuco",
+   "urgente": false,
+   "video_bytes": 82636,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_06_chacabuco_una-cosechadora-y-cultivos-se-.mp4",
+   "volanta": "Incendio en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/p_piE_sD7uQ"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html": {
    "categoria": "otro_policial",
    "descripcion": "Un vecino de 87 años falleció luego de ser mordido por tres perros de raza pitbull en Chacabuco. El caso generó conmoción nacional y un especialista indicó que el dueño podría ser acusado de homicidio culposo.",
@@ -2014,6 +2040,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-12_0136_03_chacabuco_piden-seis-a-os-de-prisi-n-par.mp4",
    "volanta": "Juicio en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/iLi080QQb64"
+  },
+  "policiales:https://www.lamanana.com.ar/mecheras-esclarecieron-un-hurto-en-una-perfumeria/": {
+   "categoria": "robo",
+   "descripcion": "El personal de la Comisaría Primera interceptó el vehículo vinculado al robo cometido el pasado 12 de diciembre. Secuestraron mercadería y notificaron a los implicados ante la Justicia.",
+   "distancia_km": 61.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-20T02:01:47.000Z",
+   "id": "policiales:https://www.lamanana.com.ar/mecheras-esclarecieron-un-hurto-en-una-perfumeria/",
+   "localidad": "25 de Mayo",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-esclarecieron-un-hurto-en-una-perfumeria-y-0a1b69",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Efectivos policiales resolvieron un hurto cometido bajo la modalidad mecheras en un local comercial.\n\nEl procedimiento se originó tras un aviso del Centro de Monitoreo Municipal que rastreó el rodado.\n\nLa fiscalía interviniente dispuso las diligencias de rigor y la restitución de los efectos.\n\n📲 Más noticias de 25 de Mayo en www.diariolacampaña.com.ar\n\n#25DeMayo #Policiales #Seguridad #Robo #BuenosAires",
+   "tipo": "video",
+   "titulo": "Detuvieron a presuntas mecheras y recuperaron artículos robados en una perfumería",
+   "urgente": false,
+   "video_bytes": 96726,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_05_25-de-mayo_detuvieron-a-presuntas-mechera.mp4",
+   "volanta": "Hurto en 25 de Mayo",
+   "youtube_url": "https://youtube.com/shorts/xA_OOlfN6Ww"
   },
   "policiales:https://www.latrochadigital.com.ar/2026/12/09/alerta-amarilla-en-9-de-julio-tormentas-fuertes-granizo-y-rafagas-de-viento/": {
    "categoria": "alerta_meteorologica",
@@ -9187,6 +9239,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-15_0133_01_chacabuco_recuperan-moto-robada-tras-un-.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html|x": {
+   "actualizado": "2026-12-20T02:20:19.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html|x",
+   "creado": "2026-12-20T02:20:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-20T02:16:07.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-se-incendio-una-cosechadora-y-parte-de-los-cultivos-54158a",
+   "noticia": "nota:chacabuco-se-incendio-una-cosechadora-y-parte-de-los-cultivos-54158a",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Una cosechadora y cultivos se prendieron fuego en un campo de Chacabuco\n\nLos bomberos voluntarios acudieron esta tarde a combatir las llamas que afectaron a una maquinaria agrícola y a los sembradíos en una zona rural cercana a la Ruta 30.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-se-incendio-una-cosechadora-y-parte-de-los-cultivos-54158a",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Una cosechadora y cultivos se prendieron fuego en un campo de Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-20T04:16:07.000Z",
+   "video_bytes": 82636,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_06_chacabuco_una-cosechadora-y-cultivos-se-.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html|x": {
    "actualizado": "2026-12-14T09:00:20.000Z",
    "buffer_id": "6b1f5266409ff95798a750d1",
@@ -9581,6 +9661,34 @@
    "vence": "2026-12-12T04:18:19.000Z",
    "video_bytes": 94208,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-12_0136_03_chacabuco_piden-seis-a-os-de-prisi-n-par.mp4",
+   "viral": false
+  },
+  "policiales:https://www.lamanana.com.ar/mecheras-esclarecieron-un-hurto-en-una-perfumeria/|x": {
+   "actualizado": "2026-12-20T02:20:19.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.lamanana.com.ar/mecheras-esclarecieron-un-hurto-en-una-perfumeria/|x",
+   "creado": "2026-12-20T02:20:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-20T02:01:47.000Z",
+   "id": "policiales:https://www.lamanana.com.ar/mecheras-esclarecieron-un-hurto-en-una-perfumeria/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-esclarecieron-un-hurto-en-una-perfumeria-y-0a1b69",
+   "noticia": "nota:25-de-mayo-esclarecieron-un-hurto-en-una-perfumeria-y-0a1b69",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Detuvieron a presuntas mecheras y recuperaron artículos robados en una perfumería\n\nLa Comisaría Primera interceptó un vehículo vinculado al robo. Secuestraron mercadería y notificaron a los implicados ante la Justicia.\n\nhttps://www.diariolacampaña.com.ar/n/25-de-mayo-esclarecieron-un-hurto-en-una-perfumeria-y-0a1b69",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Detuvieron a presuntas mecheras y recuperaron artículos robados en una perfumería",
+   "urgente": false,
+   "vence": "2026-12-20T04:01:47.000Z",
+   "video_bytes": 96726,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_05_25-de-mayo_detuvieron-a-presuntas-mechera.mp4",
    "viral": false
   },
   "policiales:https://www.latrochadigital.com.ar/2026/12/09/alerta-amarilla-en-9-de-julio-tormentas-fuertes-granizo-y-rafagas-de-viento/|x": {
@@ -14301,19 +14409,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00409|x",
-   "cuando": "2026-12-11T18:40:19.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2131451265016099187"
-  },
-  {
-   "buffer_id": "6b1c43942db604a508976a1b",
-   "clave": "entrevistas:job00410|x",
-   "cuando": "2026-12-11T18:40:20.000Z",
-   "dueAt": "2026-12-11T18:42:20.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "entrevistas:job00412",
    "cuando": "2026-12-11T19:40:13.000Z",
    "evento": "entrevista_aprobada"
@@ -18450,6 +18545,22 @@
    "cuando": "2026-12-19T16:40:19.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "policiales:https://www.lamanana.com.ar/mecheras-esclarecieron-un-hurto-en-una-perfumeria/|x",
+   "cuando": "2026-12-20T02:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html|x",
+   "cuando": "2026-12-20T02:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
   }
  ],
  "tandas": {
@@ -18668,7 +18779,6 @@
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/": "2026-11-23T02:20:14.000Z",
   "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/": "2026-11-24T02:40:13.000Z",
-  "policiales:https://cuartopoderbragado.com.ar/piden-libertad-o-condicional-para-el-preso-que-ayudo-a-esclarecer-el-homicidio-de-mechita-denuncian-amenazas-de-muerte": "2026-11-20T02:20:19.000Z",
   "policiales:https://diariodelujan.com/operativo-por-abuso-sexual-infantil/": "2026-11-21T09:00:22.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/11/un-motociclista-sufrio-una-fractura-tras-un-choque-en-la-avenida-san-martin/": "2026-11-21T02:40:31.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": "2026-12-17T09:00:22.000Z",
@@ -18753,6 +18863,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html": "2026-12-13T09:00:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/hallazgo-sin-vida-en-un-barrio-de.html": "2026-12-16T02:20:23.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html": "2026-12-15T02:20:13.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html": "2026-12-20T02:20:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": "2026-12-07T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html": "2026-12-09T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html": "2026-12-14T02:20:13.000Z",
@@ -18791,7 +18902,7 @@
   "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco": "2026-11-29T09:00:17.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-28-21-14-0-esclarecieron-dos-robos-en-distintos-puntos-de-junin-y-aprehendieron-a-los-autores": "2026-11-29T02:20:12.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales": "2026-12-08T02:20:15.000Z",
-  "policiales:https://www.lamanana.com.ar/perdidas-totales-tras-el-incendio-de-una-vivienda/": "2026-11-20T02:20:19.000Z",
+  "policiales:https://www.lamanana.com.ar/mecheras-esclarecieron-un-hurto-en-una-perfumeria/": "2026-12-20T02:20:19.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/20/felipe-fort-protagonizo-un-accidente-en-la-ruta-5/": "2026-11-21T09:00:22.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/22/insolito-robaron-la-moto-del-globo-de-la-muerte-de-un-circo/": "2026-11-23T09:00:30.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/23/incendio-de-un-automovil-en-la-ruta-5-a-la-altura-de-9-de-julio/": "2026-11-24T09:00:22.000Z",
