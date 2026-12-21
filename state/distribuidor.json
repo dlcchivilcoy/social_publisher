@@ -5199,15 +5199,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|tiktok": {
-   "actualizado": "2026-12-21T15:00:35.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-21T21:00:24.000Z",
+   "buffer_id": "6b299371de49ca2bc5f48658",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|tiktok",
    "creado": "2026-12-21T15:00:35.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-21T21:03:44.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-21T14:57:36.000Z",
    "id": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4",
    "intentos": 0,
@@ -5419,43 +5419,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00411.mp4",
    "viral": false
   },
-  "entrevistas:job00411|x": {
-   "actualizado": "2026-12-11T21:00:22.000Z",
-   "buffer_id": "6b1c5fc4b64bd9c0f1e62ef0",
-   "clave": "entrevistas:job00411|x",
-   "creado": "2026-12-11T20:40:26.000Z",
-   "dueAt": "2026-12-11T20:42:54.000Z",
-   "enviado": "2026-12-11T20:43:06.280Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-11T20:40:26.000Z",
-   "id": "entrevistas:job00411",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2131489975736717807",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 2.38,
-    "impressions": 42,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "",
-   "noticia": "titulo:alta-blanco-cardiacas-cirugias-federico-horas",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Federico Blanco: cirugías cardíacas con alta en 24 horas\n\nEl cardiólogo Federico Blanco destacó que en Chivilcoy realizan intervenciones cardiovasculares de alta complejidad que permiten el alta médica en 24 a 36 horas.\n\nhttps://youtu.be/gZLIi_5eGWY",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Federico Blanco: cirugías cardíacas con alta en 24 horas",
-   "urgente": false,
-   "vence": "2026-12-11T22:40:26.000Z",
-   "video_bytes": 16245747,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00411.mp4",
-   "viral": false
-  },
   "entrevistas:job00412|tiktok": {
    "actualizado": "2026-12-11T22:20:14.000Z",
    "buffer_id": "6b1c646d493a6639d495f9d9",
@@ -5530,43 +5493,6 @@
    "titulo": "Macarena Rienzo: injusticias y logros al competir afuera",
    "urgente": false,
    "vence": "2026-12-13T20:20:13.000Z",
-   "video_bytes": 35187385,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00413.mp4",
-   "viral": false
-  },
-  "entrevistas:job00413|x": {
-   "actualizado": "2026-12-11T21:00:22.000Z",
-   "buffer_id": "6b1c5affb64bd9c0f1e4e7c9",
-   "clave": "entrevistas:job00413|x",
-   "creado": "2026-12-11T20:20:13.000Z",
-   "dueAt": "2026-12-11T20:22:28.000Z",
-   "enviado": "2026-12-11T20:22:37.637Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-11T20:20:13.000Z",
-   "id": "entrevistas:job00413",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2131484822556008907",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 2.13,
-    "impressions": 47,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "",
-   "noticia": "titulo:afuera-competir-injusticias-logros-macarena-rienzo",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Macarena Rienzo: injusticias y logros al competir afuera\n\nMacarena Rienzo, directora de Pies Descalzos Danzas Árabes en Chivilcoy, reflexionó sobre los fallos difíciles en torneos y celebró haber llevado a su delegación a competir a Chile.\n\nhttps://youtu.be/hb0YgeNMZds",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Macarena Rienzo: injusticias y logros al competir afuera",
-   "urgente": false,
-   "vence": "2026-12-11T22:20:13.000Z",
    "video_bytes": 35187385,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00413.mp4",
    "viral": false
@@ -7516,15 +7442,15 @@
    "viral": false
   },
   "entrevistas:job00440|tiktok": {
-   "actualizado": "2026-12-21T17:00:26.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-21T21:00:24.000Z",
+   "buffer_id": "6b299379365ff227253c679e",
    "categoria": "",
    "clave": "entrevistas:job00440|tiktok",
    "creado": "2026-12-21T17:00:26.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-21T22:03:20.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-21T17:00:26.000Z",
    "id": "entrevistas:job00440",
    "intentos": 0,
@@ -7581,15 +7507,15 @@
    "viral": false
   },
   "entrevistas:job00441|tiktok": {
-   "actualizado": "2026-12-21T17:20:16.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-21T21:00:24.000Z",
+   "buffer_id": "6b299378715798936f78e3aa",
    "categoria": "",
    "clave": "entrevistas:job00441|tiktok",
    "creado": "2026-12-21T17:20:16.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-21T21:43:31.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-21T17:20:16.000Z",
    "id": "entrevistas:job00441",
    "intentos": 0,
@@ -7638,15 +7564,15 @@
    "viral": false
   },
   "entrevistas:job00442|tiktok": {
-   "actualizado": "2026-12-21T18:20:22.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-21T21:00:24.000Z",
+   "buffer_id": "6b299375bbee64b4564a52ca",
    "categoria": "",
    "clave": "entrevistas:job00442|tiktok",
    "creado": "2026-12-21T18:20:22.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-21T21:23:39.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-21T18:20:22.000Z",
    "id": "entrevistas:job00442",
    "intentos": 0,
@@ -12791,36 +12717,6 @@
  },
  "registro": [
   {
-   "clave": "bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok",
-   "cuando": "2026-12-13T21:20:21.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7718897201107324212"
-  },
-  {
-   "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|x",
-   "cuando": "2026-12-13T23:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok",
-   "cuando": "2026-12-13T23:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:821d0dfe-fb75-465b-bef5-2e8d85de6131|x",
-   "cuando": "2026-12-13T23:20:17.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
    "buffer_id": "6b1f28325764005428a85aa4",
    "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|x",
    "cuando": "2026-12-13T23:20:18.000Z",
@@ -16944,11 +16840,38 @@
    "cuando": "2026-12-21T19:20:40.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2135078496921600156"
+  },
+  {
+   "buffer_id": "6b299371de49ca2bc5f48658",
+   "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|tiktok",
+   "cuando": "2026-12-21T21:00:41.000Z",
+   "dueAt": "2026-12-21T21:03:44.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b299375bbee64b4564a52ca",
+   "clave": "entrevistas:job00442|tiktok",
+   "cuando": "2026-12-21T21:00:41.000Z",
+   "dueAt": "2026-12-21T21:23:39.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b299378715798936f78e3aa",
+   "clave": "entrevistas:job00441|tiktok",
+   "cuando": "2026-12-21T21:00:41.000Z",
+   "dueAt": "2026-12-21T21:43:31.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b299379365ff227253c679e",
+   "clave": "entrevistas:job00440|tiktok",
+   "cuando": "2026-12-21T21:00:41.000Z",
+   "dueAt": "2026-12-21T22:03:20.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-11 18",
    "2026-12-11 21",
    "2026-12-12 10",
    "2026-12-12 18",
@@ -16977,7 +16900,8 @@
    "2026-12-20 10",
    "2026-12-20 18",
    "2026-12-20 21",
-   "2026-12-21 10"
+   "2026-12-21 10",
+   "2026-12-21 18"
   ]
  },
  "ultima_limpieza_release": "2026-12-21",
