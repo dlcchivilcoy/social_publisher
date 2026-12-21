@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 21/12/2026 19:20 (hora AR) · ACTIVO
+Actualizado: 21/12/2026 19:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-21)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 3 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 3 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -14,7 +14,7 @@ Actualizado: 21/12/2026 19:20 (hora AR) · ACTIVO
 
 ## Canales
 - X: conectado · Buffer: 18 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 1 enviadas + 3 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 4 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 25 con métricas · mediana vistas/impresiones 37 · likes 0
@@ -34,9 +34,6 @@ Actualizado: 21/12/2026 19:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-21T15:00 recibido web:cb75bb29-46a5-46c7-ba1d-25d5a1f7d408|x la misma noticia ya sale en X (Reels del bot, pendiente)
-- 2026-12-21T15:00 programado bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x 
-- 2026-12-21T15:20 enviado bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x 
 - 2026-12-21T17:00 entrevista_aprobada entrevistas:job00440 
 - 2026-12-21T17:00 recibido entrevistas:job00440|x 
 - 2026-12-21T17:00 recibido entrevistas:job00440|tiktok 
@@ -59,3 +56,6 @@ Actualizado: 21/12/2026 19:20 (hora AR) · ACTIVO
 - 2026-12-21T21:00 programado entrevistas:job00441|tiktok 
 - 2026-12-21T21:00 programado entrevistas:job00440|tiktok 
 - 2026-12-21T21:20 enviado bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|tiktok 
+- 2026-12-21T22:40 enviado entrevistas:job00440|tiktok 
+- 2026-12-21T22:40 enviado entrevistas:job00441|tiktok 
+- 2026-12-21T22:40 enviado entrevistas:job00442|tiktok 

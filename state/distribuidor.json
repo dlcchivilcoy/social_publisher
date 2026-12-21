@@ -14,11 +14,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 3,
-    "sent": 1
+    "scheduled": 0,
+    "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-21T21:20:36.000Z"
+   "visto": "2026-12-21T22:40:17.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 18
    },
    "pausado": false,
-   "visto": "2026-12-21T21:20:36.000Z"
+   "visto": "2026-12-21T22:40:17.000Z"
   }
  },
  "contenidos": {
@@ -3399,25 +3399,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/ucr-chivilcoy-chivilcoy-solicitan-explicaciones-por-los-fuertes",
    "volanta": "UCR Chivilcoy"
-  },
-  "web:aa1591d3-179b-41d0-b144-8e0ae205ba1d": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Bomberos Voluntarios acudieron por un incendio de vivienda en Balcarce y Boquerón Un incendio reportado en una vivienda en la zona de Balcarce y Boquerón motivó una salida de Bomberos Voluntarios de Chivilcoy, movilizando a los efectivos hacia ese sector de la ciudad. La información inicial no precisa el alcance del fuego ni si hay personas afectadas. Tampoco se conocen, por el momento, las causas que originaron el episodio.",
-   "generado": "2026-12-11T22:36:48.353Z",
-   "id": "web:aa1591d3-179b-41d0-b144-8e0ae205ba1d",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_525c5a8ee1264adfb02379dac0ac4aea~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-bomberos-voluntarios-acudieron-por-un",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Bomberos Voluntarios acudieron por un incendio de vivienda en Balcarce y Boquerón",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-bomberos-chivilcoy-bomberos-voluntarios-acudieron-por-un",
-   "volanta": "Chivilcoy · Bomberos"
   },
   "web:ab1cdefe-72a0-4564-9a7d-51d1809244a8": {
    "categoria": "",
@@ -7203,19 +7184,20 @@
    "viral": false
   },
   "entrevistas:job00440|tiktok": {
-   "actualizado": "2026-12-21T21:00:24.000Z",
+   "actualizado": "2026-12-21T22:40:17.000Z",
    "buffer_id": "6b299379365ff227253c679e",
    "categoria": "",
    "clave": "entrevistas:job00440|tiktok",
    "creado": "2026-12-21T17:00:26.000Z",
    "dueAt": "2026-12-21T22:03:20.000Z",
+   "enviado": "2026-12-21T22:04:41.338Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-21T17:00:26.000Z",
    "id": "entrevistas:job00440",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7721881493349469446",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7268,19 +7250,20 @@
    "viral": false
   },
   "entrevistas:job00441|tiktok": {
-   "actualizado": "2026-12-21T21:00:24.000Z",
+   "actualizado": "2026-12-21T22:40:17.000Z",
    "buffer_id": "6b299378715798936f78e3aa",
    "categoria": "",
    "clave": "entrevistas:job00441|tiktok",
    "creado": "2026-12-21T17:20:16.000Z",
    "dueAt": "2026-12-21T21:43:31.000Z",
+   "enviado": "2026-12-21T21:45:28.617Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-21T17:20:16.000Z",
    "id": "entrevistas:job00441",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7721876281977081095",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7325,19 +7308,20 @@
    "viral": false
   },
   "entrevistas:job00442|tiktok": {
-   "actualizado": "2026-12-21T21:00:24.000Z",
+   "actualizado": "2026-12-21T22:40:17.000Z",
    "buffer_id": "6b299375bbee64b4564a52ca",
    "categoria": "",
    "clave": "entrevistas:job00442|tiktok",
    "creado": "2026-12-21T18:20:22.000Z",
    "dueAt": "2026-12-21T21:23:39.000Z",
+   "enviado": "2026-12-21T21:25:28.561Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-21T18:20:22.000Z",
    "id": "entrevistas:job00442",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7721871149751176449",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -11143,31 +11127,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:aa1591d3-179b-41d0-b144-8e0ae205ba1d|x": {
-   "actualizado": "2026-12-11T22:40:14.000Z",
-   "buffer_id": "",
-   "clave": "web:aa1591d3-179b-41d0-b144-8e0ae205ba1d|x",
-   "creado": "2026-12-11T22:40:14.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-11T22:36:48.353Z",
-   "id": "web:aa1591d3-179b-41d0-b144-8e0ae205ba1d",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-bomberos-voluntarios-acudieron-por-un",
-   "noticia": "nota:chivilcoy-bomberos-chivilcoy-bomberos-voluntarios-acudieron-por-un",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Bomberos Voluntarios acudieron por un incendio de vivienda en Balcarce y Boquerón",
-   "urgente": false,
-   "vence": "2026-12-12T02:36:48.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:ab1cdefe-72a0-4564-9a7d-51d1809244a8|x": {
    "actualizado": "2026-12-18T12:40:23.000Z",
    "buffer_id": "6b250d92d38ef6b5393378bc",
@@ -12477,27 +12436,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|x",
-   "cuando": "2026-12-13T23:40:16.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132254886334968221"
-  },
-  {
-   "buffer_id": "6b1f3195bee0e9daae0f1a96",
-   "clave": "bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok",
-   "cuando": "2026-12-14T00:00:21.000Z",
-   "dueAt": "2026-12-14T00:03:03.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1|x",
-   "cuando": "2026-12-14T01:00:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1|x",
    "cuando": "2026-12-14T01:00:23.000Z",
@@ -16628,6 +16566,24 @@
    "cuando": "2026-12-21T21:20:36.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7721866698063826184"
+  },
+  {
+   "clave": "entrevistas:job00440|tiktok",
+   "cuando": "2026-12-21T22:40:17.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7721881493349469446"
+  },
+  {
+   "clave": "entrevistas:job00441|tiktok",
+   "cuando": "2026-12-21T22:40:17.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7721876281977081095"
+  },
+  {
+   "clave": "entrevistas:job00442|tiktok",
+   "cuando": "2026-12-21T22:40:17.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7721871149751176449"
   }
  ],
  "tandas": {
@@ -16665,7 +16621,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-21",
- "ultima_sync": "2026-12-21T21:20:36.000Z",
+ "ultima_sync": "2026-12-21T22:40:17.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
