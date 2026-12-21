@@ -331,5 +331,13 @@ chequear("la planilla trae los posteos de la semana, lista para Excel",
              1 for p in est["posteos"].values() if ini.isoformat() <= p["fecha"] < fin.isoformat()))
 chequear("asunto con seguidores y vistas", "seguidores" in INF.asunto(inf) and "vistas" in INF.asunto(inf), INF.asunto(inf))
 
+chequear("21/12/2026: la entrevista de la radio en FB (un párrafo + hashtags) no es una nota en reel",
+         ET.origen_por_texto("Matías Dianda, responsable de Alma Fit en Chivilcoy, contó los avances de la fábrica "
+                             "de suplementos tras un año y medio de actividad.\n\n#Chivilcoy #AlmaFit", "reel")[0]
+         == "Entrevistas de la radio (video)"
+         and ET.origen_por_texto("Una planta industrial dedicada a la elaboración de rebozadores sufrió un importante robo en un predio de cuatro hectáreas.\n\nDelincuentes ingresaron tras "
+                                 "forzar una ventana.\n\n#Chivilcoy #Robo", "reel")[0].startswith("Notas locales")
+         and ET.origen_por_texto("Matías Dianda contó los avances de la fábrica.\n\n#Chivilcoy", "foto")[0] == "Otros")
+
 print(f"\n{len(OK)}/{len(OK) + len(MAL)} ok")
 sys.exit(1 if MAL else 0)

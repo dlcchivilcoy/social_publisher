@@ -177,6 +177,13 @@ def origen_por_texto(texto: str, formato: str) -> tuple:
         # redacción en video (notas web, foto-nota): arrancan directo con el primer párrafo de la nota.
         if len(primera) <= 110 and "\n\n" in t[:200]:
             return "Videos propios (entrevistas y corresponsales)", None
+        # 21/12/2026: las entrevistas de la radio en Facebook (14 a 17 h, video real) van con UN solo párrafo y los
+        # hashtags; las notas de la redacción en reel traen varios párrafos. Antes caían juntas en «Notas locales en
+        # reel» y el informe del 14-20/12 las leyó como reels armados con una foto.
+        bloques = [x.strip() for x in t.strip().split("\n\n") if x.strip()]
+        texto_ = [x for x in bloques if not x.startswith("#")]
+        if len(texto_) == 1 and len(bloques) > 1 and bloques[-1].startswith("#"):
+            return "Entrevistas de la radio (video)", None
         return "Notas locales en reel (redacción)", None
     return "Otros", None
 
