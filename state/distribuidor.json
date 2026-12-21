@@ -34,27 +34,6 @@
   }
  },
  "contenidos": {
-  "bot:video_claudia_mxhsbt7wcu89_01.mp4": {
-   "descripcion": "El Municipio y Cardiovascular Chivilcoy avanzaron en la concreción de un convenio interinstitucional.\n\nEl acuerdo involucra al gobierno local y al centro de salud especializado, en el marco de las acciones conjuntas orientadas a la atención médica en la comunidad.\n\nSe aguardan mayores precisiones sobre los alcances y la implementación del convenio rubricado entre ambas partes.",
-   "duracion_seg": 146.4,
-   "generado": "2026-12-10T16:59:39.000Z",
-   "id": "bot:video_claudia_mxhsbt7wcu89_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Convenio entre el Municipio y Cardiovascular Chivilcoy",
-   "urgente": false,
-   "video_bytes": 16816673,
-   "video_mb": 16.0,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f470e87f74bca9d1.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/2SU3yw0FJgk"
-  },
   "bot:video_claudia_mxls9f2dc4xr_01.mp4": {
    "descripcion": "Se puso en marcha la segunda edición del Triatlón Chivilcoy.\n\nLa competencia deportiva inició formalmente en nuestra ciudad, convocando nuevamente a la actividad vinculada a esta disciplina combinada.",
    "duracion_seg": 43.6,
@@ -4261,45 +4240,6 @@
   }
  },
  "publicaciones": {
-  "bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok": {
-   "actualizado": "2026-12-11T00:40:15.000Z",
-   "buffer_id": "6b1b3d2103cb1d9c11a7fb44",
-   "categoria": "",
-   "clave": "bot:video_claudia_mxhsbt7wcu89_01.mp4|tiktok",
-   "creado": "2026-12-10T17:00:20.000Z",
-   "dueAt": "2026-12-11T00:03:39.000Z",
-   "enviado": "2026-12-11T00:05:53.106Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-10T16:59:39.000Z",
-   "id": "bot:video_claudia_mxhsbt7wcu89_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7717830740242648338",
-   "metricas": {
-    "averageTimeWatched": 7.22,
-    "comments": 0,
-    "engagementRate": 1.15,
-    "reach": 233,
-    "reactions": 3,
-    "shares": 0,
-    "totalTimeWatched": 49.67,
-    "views": 262
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Convenio entre el Municipio y Cardiovascular Chivilcoy\n\nEl Municipio y Cardiovascular Chivilcoy avanzaron en la concreción de un convenio interinstitucional. El acuerdo involucra al gobierno local y al centro de salud especializado, en el marco de las acciones conjuntas orientadas a la atención médica en la comunidad. Se aguardan mayores precisiones sobre los alcances y la implementación del convenio rubricado entre ambas partes.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-salud-convenio-entre-el-municipio-y-cardiovascular-chivilcoy\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Convenio entre el Municipio y Cardiovascular Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-12T16:59:39.000Z",
-   "video_bytes": 16816673,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_f470e87f74bca9d1.mp4",
-   "viral": false
-  },
   "bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok": {
    "actualizado": "2026-12-13T13:40:22.000Z",
    "buffer_id": "6b1e96ed4e5641fbccc1e3f0",
