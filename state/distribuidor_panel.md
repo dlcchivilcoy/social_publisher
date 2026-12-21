@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 20/12/2026 20:40 (hora AR) · ACTIVO
+Actualizado: 20/12/2026 21:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-20)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 20/12/2026 20:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,15 +27,13 @@ Actualizado: 20/12/2026 20:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · El handball de Alsina clasificó a un torneo nacional — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-19T01:20 enviado entrevistas:job00439|tiktok 
 - 2026-12-19T02:20 recibido policiales:https://www.bragadoinforma.com.ar/nota/31364/choq 
 - 2026-12-19T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/bomberos- 
 - 2026-12-19T02:20 programado policiales:https://www.bragadoinforma.com.ar/nota/31364/choq 
@@ -60,3 +58,4 @@ Actualizado: 20/12/2026 20:40 (hora AR) · ACTIVO
 - 2026-12-20T23:00 recibido web:ddeb4aa9-2e71-4285-857e-63ed5bac5ebd|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-20T23:00 programado bot:video_matias-zucchi_mxwey41ddtrq_01.mp4|x 
 - 2026-12-20T23:17 enviado bot:video_matias-zucchi_mxwey41ddtrq_01.mp4|x 
+- 2026-12-21T00:00 programado bot:video_matias-zucchi_mxwey41ddtrq_01.mp4|tiktok 
