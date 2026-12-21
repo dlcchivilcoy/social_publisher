@@ -9135,14 +9135,14 @@
    "viral": false
   },
   "web:154bbe5c-7d9d-42cc-867e-fcefa4d3b027|x": {
-   "actualizado": "2026-12-21T09:05:22.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-21T10:20:17.000Z",
+   "buffer_id": "6b28fd62f099cf28a810274a",
    "clave": "web:154bbe5c-7d9d-42cc-867e-fcefa4d3b027|x",
    "creado": "2026-12-21T09:05:22.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-21T11:39:58.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-21T09:03:01.731Z",
    "id": "web:154bbe5c-7d9d-42cc-867e-fcefa4d3b027",
    "ig_hora": "2026-12-21T11:39:48.000Z",
@@ -13153,12 +13153,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel|x",
-   "cuando": "2026-12-12T09:00:19.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
   {
    "buffer_id": "6b1d45666424bceeb2193243",
    "clave": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|tiktok",
@@ -17318,6 +17312,13 @@
    "cuando": "2026-12-21T10:00:32.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2134939244007129167"
+  },
+  {
+   "buffer_id": "6b28fd62f099cf28a810274a",
+   "clave": "web:154bbe5c-7d9d-42cc-867e-fcefa4d3b027|x",
+   "cuando": "2026-12-21T10:20:18.000Z",
+   "dueAt": "2026-12-21T11:39:58.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {

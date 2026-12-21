@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 21/12/2026 07:00 (hora AR) · ACTIVO
+Actualizado: 21/12/2026 07:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-21)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 21/12/2026 07:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 4 | 3 | 5 | 0 | 0 | 3 |
+| Notas web | X | 15 | 4 | 4 | 4 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,19 +27,17 @@ Actualizado: 21/12/2026 07:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (4 esperando)
 - X · Notas web · Chivilcoy: El Campeonato Regional celebró la coronación de sus campeones 2026 y  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Fiesta de fin de año para el handball: anuncio histórico, memoria y cierre en ca — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Liga Nacional: Racing se hizo fuerte en casa y bajó a San Lorenzo en  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Cerámica Argentina y Huracán representarán a Chivilcoy en la Copa Federación Nor — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Moquehuá e Independiente se metieron en la final de la liguilla tras  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-21T09:06 recibido web:14e811c1-9029-413f-9c81-9e8637ede044|x 
 - 2026-12-21T09:06 recibido web:146c68ad-6ae9-402a-8be2-87bcbfd4a97d|x 
 - 2026-12-21T09:06 recibido web:634d3f09-8ed2-4598-8f66-56b2121940b7|x 
 - 2026-12-21T09:06 recibido web:f6399e45-51cc-43d1-99f7-de37b9440615|x 
@@ -64,3 +62,4 @@ Actualizado: 21/12/2026 07:00 (hora AR) · ACTIVO
 - 2026-12-21T10:00 enviado web:34193e5f-283b-4a43-9ea9-d3566522fad8|x 
 - 2026-12-21T10:00 enviado web:646ae9ef-1fb1-4dd4-b8a6-afe704d344d0|x 
 - 2026-12-21T10:00 enviado web:86924f38-204b-492d-a3df-79df5534b4c6|x 
+- 2026-12-21T10:20 programado web:154bbe5c-7d9d-42cc-867e-fcefa4d3b027|x 
