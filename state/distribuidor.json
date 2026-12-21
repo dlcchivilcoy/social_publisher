@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 1
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-21T00:20:34.000Z"
+   "visto": "2026-12-21T09:00:26.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 1
+    "sent": 2
    },
    "pausado": false,
-   "visto": "2026-12-21T00:20:34.000Z"
+   "visto": "2026-12-21T09:00:26.000Z"
   }
  },
  "contenidos": {
@@ -1061,32 +1061,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-15_0133_08_25-de-mayo_secuestran-motos-y-detienen-a-.mp4",
    "volanta": "Operativo policial en 25 de Mayo",
    "youtube_url": "https://youtube.com/shorts/JVFCtIhQoE8"
-  },
-  "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/": {
-   "categoria": "operativo_policial",
-   "descripcion": "El municipio y la Policía realizaron controles estratégicos en distintos puntos de la ciudad cabecera y accesos, donde retuvieron doce motocicletas por diversas infracciones.",
-   "distancia_km": 61.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-11T02:16:49.000Z",
-   "id": "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/",
-   "localidad": "25 de Mayo",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-secuestraron-doce-motos-durante-operativos-de-5264e1",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 5,
-   "radio_ok": true,
-   "texto_tiktok": "El municipio local y distintas fuerzas de seguridad llevaron a cabo un operativo conjunto durante el fin de semana en varios sectores y accesos de 25 de Mayo.\n\nComo resultado de las inspecciones, las autoridades retuvieron y secuestraron 12 motocicletas debido a ruidos molestos, maniobras peligrosas y falta de documentación obligatoria.\n\nEn los procedimientos trabajaron agentes de tránsito junto con el Grupo GAD, la Comisaría Primera, la Sub DDI y el Comando de Prevención Rural.\n\nLos rodados incautados quedaron a disposición del Juzgado de Faltas municipal para avanzar con las actuaciones legales correspondientes.\n\n📲 Más noticias de 25 de Mayo en www.diariolacampaña.com.ar\n\n#25DeMayo #Operativo #Policia #BuenosAires",
-   "tipo": "video",
-   "titulo": "Secuestraron 12 motos en controles de tránsito durante el fin de semana en 25 de Mayo",
-   "urgente": false,
-   "video_bytes": 88708,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-11_0135_05_roque-perez_secuestraron-12-motos-en-contr.mp4",
-   "volanta": "Operativo en 25 de Mayo",
-   "youtube_url": "https://youtube.com/shorts/pZcXbvGFo7A"
   },
   "policiales:https://www.bragadoinforma.com.ar/nota/31329/una-motociclista-fue-trasladada-al-hospital-tras-chocar-contra-la-puerta-de-una-camioneta.html": {
    "categoria": "accidente_vial",
@@ -7631,34 +7605,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-15_0133_08_25-de-mayo_secuestran-motos-y-detienen-a-.mp4",
    "viral": false
   },
-  "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/|x": {
-   "actualizado": "2026-12-11T09:00:22.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/|x",
-   "creado": "2026-12-11T02:20:15.000Z",
-   "dueAt": "",
-   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "vencido",
-   "generado": "2026-12-11T02:16:49.000Z",
-   "id": "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-secuestraron-doce-motos-durante-operativos-de-5264e1",
-   "noticia": "nota:25-de-mayo-secuestraron-doce-motos-durante-operativos-de-5264e1",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 5,
-   "texto": "Secuestraron 12 motos en controles de tránsito durante el fin de semana en 25 de Mayo\n\nhttps://www.diariolacampaña.com.ar/n/25-de-mayo-secuestraron-doce-motos-durante-operativos-de-5264e1",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Secuestraron 12 motos en controles de tránsito durante el fin de semana en 25 de Mayo",
-   "urgente": false,
-   "vence": "2026-12-11T04:16:49.000Z",
-   "video_bytes": 88708,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-11_0135_05_roque-perez_secuestraron-12-motos-en-contr.mp4",
-   "viral": false
-  },
   "policiales:https://www.bragadoinforma.com.ar/nota/31329/una-motociclista-fue-trasladada-al-hospital-tras-chocar-contra-la-puerta-de-una-camioneta.html|x": {
    "actualizado": "2026-12-14T09:00:20.000Z",
    "buffer_id": "",
@@ -7902,18 +7848,19 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x": {
-   "actualizado": "2026-12-21T02:40:26.000Z",
+   "actualizado": "2026-12-21T09:00:26.000Z",
    "buffer_id": "6b28919b1ade8fa540dddd62",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x",
    "creado": "2026-12-21T02:40:19.000Z",
    "dueAt": "2026-12-21T02:43:30.000Z",
+   "enviado": "2026-12-21T02:43:33.101Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-21T02:32:47.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2134842176152481869",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-de-32-anos-sufrio-una-b4b7ed",
    "noticia": "nota:chacabuco-una-motociclista-de-32-anos-sufrio-una-b4b7ed",
    "origen": "policiales",
@@ -12637,13 +12584,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b1c646d493a6639d495f9d9",
-   "clave": "entrevistas:job00412|tiktok",
-   "cuando": "2026-12-11T21:00:32.000Z",
-   "dueAt": "2026-12-11T21:43:59.000Z",
-   "evento": "programado"
-  },
-  {
    "buffer_id": "6b1c646da005c256b611c119",
    "clave": "entrevistas:job00410|tiktok",
    "cuando": "2026-12-11T21:00:32.000Z",
@@ -16792,6 +16732,12 @@
    "cuando": "2026-12-21T02:40:27.000Z",
    "dueAt": "2026-12-21T02:43:30.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x",
+   "cuando": "2026-12-21T09:00:28.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2134842176152481869"
   }
  ],
  "tandas": {
@@ -16829,7 +16775,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-21",
- "ultima_sync": "2026-12-21T00:20:34.000Z",
+ "ultima_sync": "2026-12-21T09:00:26.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -17005,8 +16951,6 @@
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/": "2026-11-23T02:20:14.000Z",
   "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/": "2026-11-24T02:40:13.000Z",
-  "policiales:https://diariodelujan.com/operativo-por-abuso-sexual-infantil/": "2026-11-21T09:00:22.000Z",
-  "policiales:https://diarioelsalado.com.ar/2026/11/un-motociclista-sufrio-una-fractura-tras-un-choque-en-la-avenida-san-martin/": "2026-11-21T02:40:31.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": "2026-12-17T09:00:22.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/un-automovil-volco-en-el-camino-real-entre-alberti-y-pla/": "2026-12-03T09:00:22.000Z",
   "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/": "2026-12-02T02:20:14.000Z",
@@ -17066,7 +17010,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/dos-salidas-de-bomberos-por-emergencias.html": "2026-11-28T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/emergencia-y-choque-en-chacabuco.html": "2026-11-22T09:00:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/hallazgo-en-un-descampado-de-chacabuco.html": "2026-11-22T02:20:21.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/11/le-robaron-temprano-en-chacabuco.html": "2026-11-21T09:00:22.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/llamativo-intento-de-suplantacion-de.html": "2026-11-22T09:00:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html": "2026-11-30T09:00:17.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/mas-datos-de-un-accidente-ocurrido-en.html": "2026-11-26T02:40:14.000Z",
@@ -17126,7 +17069,6 @@
   "policiales:https://www.junindigital.com/policiales/2026-11-28-21-14-0-esclarecieron-dos-robos-en-distintos-puntos-de-junin-y-aprehendieron-a-los-autores": "2026-11-29T02:20:12.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales": "2026-12-08T02:20:15.000Z",
   "policiales:https://www.lamanana.com.ar/mecheras-esclarecieron-un-hurto-en-una-perfumeria/": "2026-12-20T02:20:19.000Z",
-  "policiales:https://www.latrochadigital.com.ar/2026/11/20/felipe-fort-protagonizo-un-accidente-en-la-ruta-5/": "2026-11-21T09:00:22.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/22/insolito-robaron-la-moto-del-globo-de-la-muerte-de-un-circo/": "2026-11-23T09:00:30.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/23/incendio-de-un-automovil-en-la-ruta-5-a-la-altura-de-9-de-julio/": "2026-11-24T09:00:22.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/": "2026-11-30T09:00:17.000Z",

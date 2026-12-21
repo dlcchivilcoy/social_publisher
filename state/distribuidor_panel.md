@@ -1,20 +1,20 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 20/12/2026 23:40 (hora AR) · ACTIVO
+Actualizado: 21/12/2026 06:00 (hora AR) · ACTIVO
 
-## Hoy (2026-12-20)
+## Hoy (2026-12-21)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 3 |
+| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 1 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 2 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 40 · likes 0
@@ -34,7 +34,6 @@ Actualizado: 20/12/2026 23:40 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-19T02:40 enviado policiales:https://www.bragadoinforma.com.ar/nota/31364/choq 
 - 2026-12-19T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/bomberos- espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-19T16:40 recibido web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x 
 - 2026-12-19T16:40 depurado web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x de la web, a X solo van las notas del diario de la mañana
@@ -59,3 +58,4 @@ Actualizado: 20/12/2026 23:40 (hora AR) · ACTIVO
 - 2026-12-21T00:20 enviado bot:video_matias-zucchi_mxwey41ddtrq_01.mp4|tiktok 
 - 2026-12-21T02:40 recibido policiales:https://www.chacabuquero.com.ar/2026/12/accidente 
 - 2026-12-21T02:40 programado policiales:https://www.chacabuquero.com.ar/2026/12/accidente 
+- 2026-12-21T09:00 enviado policiales:https://www.chacabuquero.com.ar/2026/12/accidente 
