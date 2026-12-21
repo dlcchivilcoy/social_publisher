@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-21T11:20:19.000Z"
+   "visto": "2026-12-21T12:40:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 3,
-    "sent": 9
+    "scheduled": 1,
+    "sent": 13
    },
    "pausado": false,
-   "visto": "2026-12-21T11:20:19.000Z"
+   "visto": "2026-12-21T12:40:20.000Z"
   }
  },
  "contenidos": {
@@ -8947,19 +8947,20 @@
    "viral": false
   },
   "web:154bbe5c-7d9d-42cc-867e-fcefa4d3b027|x": {
-   "actualizado": "2026-12-21T10:20:17.000Z",
+   "actualizado": "2026-12-21T12:40:20.000Z",
    "buffer_id": "6b28fd62f099cf28a810274a",
    "clave": "web:154bbe5c-7d9d-42cc-867e-fcefa4d3b027|x",
    "creado": "2026-12-21T09:05:22.000Z",
    "dueAt": "2026-12-21T11:39:58.000Z",
+   "enviado": "2026-12-21T11:40:04.764Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-21T09:03:01.731Z",
    "id": "web:154bbe5c-7d9d-42cc-867e-fcefa4d3b027",
    "ig_hora": "2026-12-21T11:39:48.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2134977197236527430",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-moquehua-e-independiente-se-metieron-en-la-final-de",
    "noticia": "nota:futbol-chivilcoy-moquehua-e-independiente-se-metieron-en-la-final-de",
    "origen": "web",
@@ -10415,19 +10416,20 @@
    "viral": false
   },
   "web:6d6274df-451b-41e6-9e27-c9e86878d37f|x": {
-   "actualizado": "2026-12-21T10:40:22.000Z",
+   "actualizado": "2026-12-21T12:40:20.000Z",
    "buffer_id": "6b290217e7de651886ba4f9f",
    "clave": "web:6d6274df-451b-41e6-9e27-c9e86878d37f|x",
    "creado": "2026-12-21T09:05:22.000Z",
    "dueAt": "2026-12-21T11:54:16.000Z",
+   "enviado": "2026-12-21T11:54:31.047Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-21T09:03:06.123Z",
    "id": "web:6d6274df-451b-41e6-9e27-c9e86878d37f",
    "ig_hora": "2026-12-21T11:54:48.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2134980830812377292",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-ceramica-argentina-y-huracan-representaran-a-chivilcoy-en-la",
    "noticia": "nota:futbol-ceramica-argentina-y-huracan-representaran-a-chivilcoy-en-la",
    "origen": "web",
@@ -10977,19 +10979,20 @@
    "viral": false
   },
   "web:8e3ab229-1046-4987-9679-6491e420a516|x": {
-   "actualizado": "2026-12-21T10:40:22.000Z",
+   "actualizado": "2026-12-21T12:40:20.000Z",
    "buffer_id": "6b29021718b726ae31c867e1",
    "clave": "web:8e3ab229-1046-4987-9679-6491e420a516|x",
    "creado": "2026-12-21T09:05:22.000Z",
    "dueAt": "2026-12-21T12:09:51.000Z",
+   "enviado": "2026-12-21T12:10:11.122Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-21T09:03:10.507Z",
    "id": "web:8e3ab229-1046-4987-9679-6491e420a516",
    "ig_hora": "2026-12-21T12:09:48.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2134984773550416119",
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-nacional-racing-se-hizo-fuerte-en-casa-y-bajo",
    "noticia": "nota:basquet-chivilcoy-liga-nacional-racing-se-hizo-fuerte-en-casa-y-bajo",
    "origen": "web",
@@ -11237,19 +11240,20 @@
    "viral": false
   },
   "web:9de35ec5-da59-434c-9b30-803e3821e6ca|x": {
-   "actualizado": "2026-12-21T11:20:19.000Z",
+   "actualizado": "2026-12-21T12:40:20.000Z",
    "buffer_id": "6b290b747730a6ffb0e0d352",
    "clave": "web:9de35ec5-da59-434c-9b30-803e3821e6ca|x",
    "creado": "2026-12-21T09:05:22.000Z",
    "dueAt": "2026-12-21T12:39:41.000Z",
+   "enviado": "2026-12-21T12:39:46.694Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-21T09:03:19.028Z",
    "id": "web:9de35ec5-da59-434c-9b30-803e3821e6ca",
    "ig_hora": "2026-12-21T12:39:48.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2134992220038025688",
    "nota_url": "https://www.diariolacampaña.com.ar/n/club-alsina-fiesta-de-fin-de-ano-para-el-handball-anuncio-historico",
    "noticia": "nota:club-alsina-fiesta-de-fin-de-ano-para-el-handball-anuncio-historico",
    "origen": "web",
@@ -12814,32 +12818,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:e70e221d-7af2-405e-8684-fa16ab767945|x",
-   "cuando": "2026-12-13T09:00:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito|x",
-   "cuando": "2026-12-13T09:00:23.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/12/27463-violenta-colision-entre-un-camion-y-un-automovil-sobre-la-ruta-5-no-hubo-heridos|x",
-   "cuando": "2026-12-13T09:00:23.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html|x",
-   "cuando": "2026-12-13T09:00:23.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
   {
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/salida-de-bomberos-en-chacabuco-incendio.html|x",
    "cuando": "2026-12-13T09:00:23.000Z",
@@ -16973,6 +16951,30 @@
    "cuando": "2026-12-21T11:40:19.000Z",
    "dueAt": "2026-12-21T12:54:31.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:154bbe5c-7d9d-42cc-867e-fcefa4d3b027|x",
+   "cuando": "2026-12-21T12:40:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2134977197236527430"
+  },
+  {
+   "clave": "web:6d6274df-451b-41e6-9e27-c9e86878d37f|x",
+   "cuando": "2026-12-21T12:40:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2134980830812377292"
+  },
+  {
+   "clave": "web:8e3ab229-1046-4987-9679-6491e420a516|x",
+   "cuando": "2026-12-21T12:40:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2134984773550416119"
+  },
+  {
+   "clave": "web:9de35ec5-da59-434c-9b30-803e3821e6ca|x",
+   "cuando": "2026-12-21T12:40:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2134992220038025688"
   }
  ],
  "tandas": {
@@ -17010,7 +17012,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-21",
- "ultima_sync": "2026-12-21T11:20:19.000Z",
+ "ultima_sync": "2026-12-21T12:40:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
