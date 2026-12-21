@@ -1036,32 +1036,6 @@
    "volanta": "Controles viales en Salto",
    "youtube_url": "https://youtube.com/shorts/sZeI-fVyHoI"
   },
-  "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/": {
-   "categoria": "robo",
-   "descripcion": "Marcelo Palacios denunció que rescatistas de Mercedes se llevaron a su gato de tres años sin su consentimiento para castrarlo. El animal regresó en mal estado, falleció y luego descubrió que le extirparon los testículos.",
-   "distancia_km": 60.3,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-11T02:01:46.000Z",
-   "id": "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/",
-   "localidad": "Mercedes",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-denuncio-que-le-robaron-su-gato-para-castrarlo-sin-7529e8",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "radio_ok": true,
-   "texto_tiktok": "Un vecino de la ciudad de Mercedes denunció públicamente que un grupo de rescatistas se llevó a su gato de tres años sin su autorización para someterlo a una cirugía de castración.\n\nEl propietario señaló que el felino regresó a su hogar en pésimas condiciones de salud y terminó muriendo a los pocos días, momento en el cual descubrió que le habían extirpado los testículos.\n\nTras realizar su descargo en redes sociales, el damnificado aseguró haber recibido burlas e insultos en lugar de respuestas por parte de los involucrados.\n\n📲 Más noticias de Mercedes en www.diariolacampaña.com.ar\n\n#Mercedes #DenunciaPenal #MaltratoAnimal #BuenosAires",
-   "tipo": "video",
-   "titulo": "Denunció que rescatistas le robaron su gato para castrarlo y el animal murió",
-   "urgente": false,
-   "video_bytes": 151828,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-11_0135_04_mercedes_denunci-que-rescatistas-le-rob.mp4",
-   "volanta": "Hecho policial en Mercedes",
-   "youtube_url": "https://youtube.com/shorts/AntMBQH7_Qo"
-  },
   "policiales:https://www.25digital.com.ar/index.php/2026/12/14/secuestraron-cinco-motocicletas-y-aprehendieron-a-un-hombre-por-presunta-tenencia-de-estupefacientes/": {
    "categoria": "operativo_policial",
    "descripcion": "Durante un control vehicular en la madrugada, la policía interceptó a un conductor con envoltorios de marihuana. Además, retuvieron cinco motocicletas.",
@@ -1321,6 +1295,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_04_chacabuco_una-motociclista-fue-derivada-.mp4",
    "volanta": "Accidente vial en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/rFMVwGMZFyo"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Una mujer de 32 años identificada como Alessandro sufrió una caída en moto este martes por la tarde en el acceso a la ciudad, tras experimentar un problema de presión arterial. Fue asistida por el servicio de emergencias SAME y trasladada consciente al Hospital Municipal.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-21T02:32:47.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-de-32-anos-sufrio-una-b4b7ed",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 4,
+   "radio_ok": true,
+   "texto_tiktok": "Una motociclista de 32 años sufrió una descompensación y protagonizó un accidente este martes por la tarde en uno de los accesos a la ciudad de Chacabuco.\n\nEl episodio ocurrió en la intersección de la avenida Juan XXIII y la calle 641, cuando la conductora, de apellido Alessandro, experimentó un problema de presión arterial que le hizo perder el control del rodado.\n\nTras el llamado de alerta, personal del SAME acudió rápidamente al lugar para brindarle las primeras curaciones y luego la derivó en una ambulancia hacia el hospital local.\n\nDe acuerdo con los datos recabados en el lugar del hecho, la víctima ingresó al centro de salud consciente y quedó en observación para su evaluación médica.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #Accidente #BuenosAires",
+   "tipo": "video",
+   "titulo": "Una motociclista sufrió una descompensación y cayó en un acceso",
+   "urgente": false,
+   "video_bytes": 81291,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-21_0220_01_chacabuco_una-motociclista-sufri-una-des.mp4",
+   "volanta": "Accidente en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/DcgRXcex5vQ"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html": {
    "categoria": "operativo_policial",
@@ -7604,43 +7604,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-13_0132_06_pergamino_salto-tres-alcoholemias-positi.mp4",
    "viral": false
   },
-  "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/|x": {
-   "actualizado": "2026-12-11T02:40:13.000Z",
-   "buffer_id": "6b1b5df2ac1d802c2be8a252",
-   "clave": "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/|x",
-   "creado": "2026-12-11T02:20:15.000Z",
-   "dueAt": "2026-12-11T02:23:40.000Z",
-   "enviado": "2026-12-11T02:23:48.344Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-11T02:01:46.000Z",
-   "id": "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2131213327850254607",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 46,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-denuncio-que-le-robaron-su-gato-para-castrarlo-sin-7529e8",
-   "noticia": "nota:mercedes-denuncio-que-le-robaron-su-gato-para-castrarlo-sin-7529e8",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Denunció que rescatistas le robaron su gato para castrarlo y el animal murió\n\nMarcelo Palacios denunció que rescatistas de Mercedes se llevaron a su gato de tres años sin su consentimiento para castrarlo.\n\nhttps://www.diariolacampaña.com.ar/n/mercedes-denuncio-que-le-robaron-su-gato-para-castrarlo-sin-7529e8",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Denunció que rescatistas le robaron su gato para castrarlo y el animal murió",
-   "urgente": false,
-   "vence": "2026-12-11T04:01:46.000Z",
-   "video_bytes": 151828,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-11_0135_04_mercedes_denunci-que-rescatistas-le-rob.mp4",
-   "viral": false
-  },
   "policiales:https://www.25digital.com.ar/index.php/2026/12/14/secuestraron-cinco-motocicletas-y-aprehendieron-a-un-hombre-por-presunta-tenencia-de-estupefacientes/|x": {
    "actualizado": "2026-12-15T09:00:24.000Z",
    "buffer_id": "",
@@ -7936,6 +7899,34 @@
    "vence": "2026-12-18T04:16:12.000Z",
    "video_bytes": 79092,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_04_chacabuco_una-motociclista-fue-derivada-.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x": {
+   "actualizado": "2026-12-21T02:40:26.000Z",
+   "buffer_id": "6b28919b1ade8fa540dddd62",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x",
+   "creado": "2026-12-21T02:40:19.000Z",
+   "dueAt": "2026-12-21T02:43:30.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-21T02:32:47.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-de-32-anos-sufrio-una-b4b7ed",
+   "noticia": "nota:chacabuco-una-motociclista-de-32-anos-sufrio-una-b4b7ed",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 4,
+   "texto": "Una motociclista sufrió una descompensación y cayó en un acceso\n\nUna mujer de 32 años identificada como Alessandro sufrió una caída en moto este martes por la tarde en el acceso a la ciudad, tras experimentar un problema de presión arterial.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-de-32-anos-sufrio-una-b4b7ed",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Una motociclista sufrió una descompensación y cayó en un acceso",
+   "urgente": false,
+   "vence": "2026-12-21T04:32:47.000Z",
+   "video_bytes": 81291,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-21_0220_01_chacabuco_una-motociclista-sufri-una-des.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html|x": {
@@ -12646,20 +12637,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b1c646ba005c256b611c04a",
-   "clave": "entrevistas:job00411|tiktok",
-   "cuando": "2026-12-11T21:00:32.000Z",
-   "dueAt": "2026-12-11T21:03:13.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1c646c8f298016c66154c6",
-   "clave": "entrevistas:job00413|tiktok",
-   "cuando": "2026-12-11T21:00:32.000Z",
-   "dueAt": "2026-12-11T21:23:15.000Z",
-   "evento": "programado"
-  },
-  {
    "buffer_id": "6b1c646d493a6639d495f9d9",
    "clave": "entrevistas:job00412|tiktok",
    "cuando": "2026-12-11T21:00:32.000Z",
@@ -16800,6 +16777,21 @@
    "cuando": "2026-12-21T00:20:34.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7721541290483109138"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x",
+   "cuando": "2026-12-21T02:40:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b28919b1ade8fa540dddd62",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x",
+   "cuando": "2026-12-21T02:40:27.000Z",
+   "dueAt": "2026-12-21T02:43:30.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17083,6 +17075,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/rescate-en-un-campo-de-junin.html": "2026-11-25T09:00:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/tragedia-en-una-obra-en-construccion-en.html": "2026-11-22T02:20:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html": "2026-12-18T02:20:19.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html": "2026-12-21T02:40:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la-alerta-meteorologica-es-por.html": "2026-12-03T09:00:22.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html": "2026-12-08T02:20:15.000Z",
