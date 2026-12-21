@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 21/12/2026 20:00 (hora AR) · ACTIVO
+Actualizado: 21/12/2026 20:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-21)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -18,10 +18,10 @@ Actualizado: 21/12/2026 20:00 (hora AR) · ACTIVO
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 25 con métricas · mediana vistas/impresiones 37 · likes 0
-- X · Reels del bot: 12 con métricas · mediana vistas/impresiones 45.5 · likes 0
+- X · Reels del bot: 11 con métricas · mediana vistas/impresiones 43 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 61 · likes 0
 - X · Notas web: 71 con métricas · mediana vistas/impresiones 28 · likes 0
-- TikTok · Recortes de entrevistas: 27 con métricas · mediana vistas/impresiones 231 · likes 1
+- TikTok · Recortes de entrevistas: 25 con métricas · mediana vistas/impresiones 209 · likes 1
 - TikTok · Reels del bot: 12 con métricas · mediana vistas/impresiones 410 · likes 3.5
 
 ## Cuota de la API de Buffer
