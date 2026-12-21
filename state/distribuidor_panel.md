@@ -1,19 +1,19 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 21/12/2026 12:00 (hora AR) · ACTIVO
+Actualizado: 21/12/2026 12:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-21)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 14 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -35,7 +35,6 @@ Actualizado: 21/12/2026 12:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-21T09:40 programado web:14e811c1-9029-413f-9c81-9e8637ede044|x 
 - 2026-12-21T10:00 depurado web:51f8a72e-12bc-4c8a-8ed7-ba00029df20d|x no está en el carrusel del diario de hoy
 - 2026-12-21T10:00 depurado web:386c2c7f-8e2e-4854-ad12-8790dfa0bd4d|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-21T10:00 depurado web:f6399e45-51cc-43d1-99f7-de37b9440615|x no está en el carrusel del diario de hoy (sacado de Buffer)
@@ -60,3 +59,4 @@ Actualizado: 21/12/2026 12:00 (hora AR) · ACTIVO
 - 2026-12-21T15:00 recibido bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|tiktok 
 - 2026-12-21T15:00 recibido web:cb75bb29-46a5-46c7-ba1d-25d5a1f7d408|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-21T15:00 programado bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x 
+- 2026-12-21T15:20 enviado bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x 
