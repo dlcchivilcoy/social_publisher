@@ -2849,25 +2849,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-la-primera-de-san-martin-se-consagro",
    "volanta": "Chivilcoy · Deportes"
   },
-  "web:75b023f6-c43a-4d27-a6f5-07531931f0fa": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Dos hombres fueron hospitalizados tras chocar una moto y una bicicleta Dos hombres fueron trasladados al Hospital Municipal tras un choque entre una motocicleta y una bicicleta ocurrido en la intersección de la avenida Güemes y la calle Belgrano, en Chivilcoy. Según la información policial, uno de los vehículos involucrados fue una motocicleta Honda XR de 150 centímetros cúbicos, dominio 178 LMZ. Las identidades del motociclista y del ciclista no fueron difundidas. Una ambulancia...",
-   "generado": "2026-12-11T22:58:24.241Z",
-   "id": "web:75b023f6-c43a-4d27-a6f5-07531931f0fa",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_2064da279c8444a987c7b8dffb169170~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-dos-hombres-fueron-hospitalizados-tras",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Dos hombres fueron hospitalizados tras chocar una moto y una bicicleta",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-dos-hombres-fueron-hospitalizados-tras",
-   "volanta": "Chivilcoy · Accidente"
-  },
   "web:7611107a-0840-4985-8ff8-e000b953223e": {
    "categoria": "",
    "descripcion": "Chivilcoy: “Momento Presente”: Bautista Benzo presentó su primera canción solista, la estrenó en vivo y ya tiene videoclip en su canal de YouTube El actor y cantante chivilcoyano Bautista Benzo visitó los estudios de Radio del Centro para dar a conocer en profundidad su faceta como solista y detallar el lanzamiento de ‘Momento Presente’, su primera composición propia que ya se encuentra disponible a través de su canal en la plataforma YouTube, acompañada por un videoclip de producción y...",
@@ -10154,33 +10135,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:75b023f6-c43a-4d27-a6f5-07531931f0fa|x": {
-   "actualizado": "2026-12-11T23:00:20.000Z",
-   "buffer_id": "",
-   "clave": "web:75b023f6-c43a-4d27-a6f5-07531931f0fa|x",
-   "creado": "2026-12-11T23:00:18.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-12-11T22:58:24.241Z",
-   "id": "web:75b023f6-c43a-4d27-a6f5-07531931f0fa",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-dos-hombres-fueron-hospitalizados-tras",
-   "noticia": "nota:chivilcoy-accidente-chivilcoy-dos-hombres-fueron-hospitalizados-tras",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Dos hombres fueron hospitalizados tras chocar una moto y una bicicleta\n\nEl choque ocurrió en la avenida Güemes y la calle Belgrano. Una motocicleta Honda XR de 150 centímetros cúbicos estuvo involucrada, según la información policial.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-dos-hombres-fueron-hospitalizados-tras",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Dos hombres fueron hospitalizados tras chocar una moto y una bicicleta",
-   "urgente": false,
-   "vence": "2026-12-12T02:58:24.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:7611107a-0840-4985-8ff8-e000b953223e|x": {
    "actualizado": "2026-12-17T10:20:14.000Z",
    "buffer_id": "6b23a629965f1ed12f2251d5",
@@ -17128,7 +17082,6 @@
   "web:6d6274df-451b-41e6-9e27-c9e86878d37f": "2026-12-21T09:05:22.000Z",
   "web:6e2f09de-d674-4f44-b272-6f71bc0bf325": "2026-12-18T11:40:20.000Z",
   "web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376": "2026-12-04T09:07:13.000Z",
-  "web:6f1c27db-98fb-45a0-b31a-9079360edfc6": "2026-11-21T23:00:20.000Z",
   "web:706eae81-2a51-4d9e-98d8-0d5709170bd0": "2026-11-27T11:40:19.000Z",
   "web:708b3dc3-89c1-4021-87b6-cceb80ad74dc": "2026-11-27T09:04:17.000Z",
   "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1": "2026-11-29T17:20:14.000Z",
