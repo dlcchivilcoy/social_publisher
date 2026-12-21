@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 21/12/2026 13:40 (hora AR) · ACTIVO
+Actualizado: 21/12/2026 14:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-21)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,18 +27,15 @@ Actualizado: 21/12/2026 13:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
 - TikTok · Reels del bot · Abrirán las puertas del cine teatro de la Parroquia del Carmen — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- TikTok · Recortes de entrevistas · Juliana Reyna: Obras en la Escuela 14 de Ramón Biaus — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-21T10:00 depurado web:51f8a72e-12bc-4c8a-8ed7-ba00029df20d|x no está en el carrusel del diario de hoy
-- 2026-12-21T10:00 depurado web:386c2c7f-8e2e-4854-ad12-8790dfa0bd4d|x no está en el carrusel del diario de hoy (sacado de Buffer)
-- 2026-12-21T10:00 depurado web:f6399e45-51cc-43d1-99f7-de37b9440615|x no está en el carrusel del diario de hoy (sacado de Buffer)
-- 2026-12-21T10:00 enviado web:29303d1b-0a8b-4f39-a3d3-cc14ae039939|x 
 - 2026-12-21T10:00 enviado web:34193e5f-283b-4a43-9ea9-d3566522fad8|x 
 - 2026-12-21T10:00 enviado web:646ae9ef-1fb1-4dd4-b8a6-afe704d344d0|x 
 - 2026-12-21T10:00 enviado web:86924f38-204b-492d-a3df-79df5534b4c6|x 
@@ -60,3 +57,7 @@ Actualizado: 21/12/2026 13:40 (hora AR) · ACTIVO
 - 2026-12-21T15:00 recibido web:cb75bb29-46a5-46c7-ba1d-25d5a1f7d408|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-21T15:00 programado bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x 
 - 2026-12-21T15:20 enviado bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x 
+- 2026-12-21T17:00 entrevista_aprobada entrevistas:job00440 
+- 2026-12-21T17:00 recibido entrevistas:job00440|x 
+- 2026-12-21T17:00 recibido entrevistas:job00440|tiktok 
+- 2026-12-21T17:00 programado entrevistas:job00440|x 
