@@ -286,6 +286,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_fd746a3af7b6d824.mp4",
    "youtube_url": "https://www.youtube.com/shorts/0vDYqdijYfs"
   },
+  "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4": {
+   "descripcion": "El cine teatro de la Parroquia del Carmen abrirá sus puertas el lunes 21 de diciembre a las 18:30 con el propósito de dar a conocer sus instalaciones y convocar a la comunidad a participar en un proyecto de recuperación.\n\nEl padre Fede explicó que la iniciativa no constituye una reapertura de las actividades del espacio, debido al deterioro que presenta el edificio. La jornada permitirá recorrerlo, conocer sus condiciones actuales y comenzar a reunir voluntades para trabajar en su puesta en valor.\n\nLa propuesta apunta a conformar una comisión que impulse las tareas de restauración durante el próximo año. El objetivo a futuro es recuperar el inmueble y volver a ofrecerlo como un lugar de encuentro y actividades para la comunidad.\n\nEl sacerdote recordó que la sala albergó históricamente proyecciones, obras teatrales y otras propuestas culturales que permanecen en la memoria de los vecinos. La apertura busca dar un primer paso para visibilizar lo que fue el espacio, su situación actual y las posibilidades concretas de su recuperación.",
+   "duracion_seg": 64.4,
+   "generado": "2026-12-21T14:57:36.000Z",
+   "id": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Abrirán las puertas del cine teatro de la Parroquia del Carmen",
+   "urgente": false,
+   "video_bytes": 10171741,
+   "video_mb": 9.7,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_69c7da84195c1adb.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/hgiq72hJepw"
+  },
   "entrevistas:job00408": {
    "descripcion": "Vanesa Vitale, presidenta del Rotary Club Satélite Puente, visibilizó la dura realidad que atraviesan muchos chicos en los clubes de Chivilcoy y el compromiso de la institución para acompañarlos.",
    "duracion_seg": null,
@@ -3780,6 +3801,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-femenino-chivilcoy-asociacion-juninense-argentino-grito",
    "volanta": "Básquet Femenino"
   },
+  "web:cb75bb29-46a5-46c7-ba1d-25d5a1f7d408": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Abrirán las puertas del cine teatro de la Parroquia del Carmen El cine teatro de la Parroquia del Carmen, en Chivilcoy, abrirá sus puertas este lunes 21 de diciembre a las 18:30 con el propósito de dar a conocer sus instalaciones y convocar a la comunidad a participar de un proyecto de recuperación. El padre Fede explicó que la iniciativa no constituye una reapertura de las actividades del espacio, debido al deterioro que presenta. La jornada permitirá recorrerlo, conocer sus...",
+   "generado": "2026-12-21T14:56:52.026Z",
+   "id": "web:cb75bb29-46a5-46c7-ba1d-25d5a1f7d408",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_69ef55cc2ea845f99ef130a723e05416~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Abrirán las puertas del cine teatro de la Parroquia del Carmen",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
+   "volanta": "Chivilcoy · Cultura"
+  },
   "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b": {
    "categoria": "",
    "descripcion": "Chivilcoy: La UCR pide explicaciones por los fuertes olores en la ciudad La Unión Cívica Radical de Chivilcoy presentó un pedido de informes ante el Honorable Concejo Deliberante para que el Departamento Ejecutivo Municipal brinde explicaciones sobre los olores desagradables que desde hace tiempo se perciben en distintos sectores de la ciudad y localidades del partido. Advierten sobre las consecuencias para la calidad de vida de los vecinos y el desarrollo de la actividad comercial. La...",
@@ -5113,6 +5153,62 @@
    "vence": "2026-12-21T00:31:14.000Z",
    "video_bytes": 9693566,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_fd746a3af7b6d824.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|tiktok": {
+   "actualizado": "2026-12-21T15:00:35.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|tiktok",
+   "creado": "2026-12-21T15:00:35.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-21T14:57:36.000Z",
+   "id": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Abrirán las puertas del cine teatro de la Parroquia del Carmen\n\nEl espacio abrirá para mostrar sus instalaciones y convocar a la comunidad a un proyecto de recuperación, con el objetivo de conformar una comisión de restauración. El padre Fede aclaró que la jornada no constituye una reapertura de actividades debido al deterioro del edificio.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Abrirán las puertas del cine teatro de la Parroquia del Carmen",
+   "urgente": false,
+   "vence": "2026-12-23T14:57:36.000Z",
+   "video_bytes": 10171741,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_69c7da84195c1adb.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x": {
+   "actualizado": "2026-12-21T15:00:39.000Z",
+   "buffer_id": "6b293f1b1d0c0faecdb6b889",
+   "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x",
+   "creado": "2026-12-21T15:00:35.000Z",
+   "dueAt": "2026-12-21T15:02:15.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-21T14:57:36.000Z",
+   "id": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
+   "noticia": "nota:chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Abrirán las puertas del cine teatro de la Parroquia del Carmen\n\nConvocan a la comunidad a participar en un proyecto de recuperación del espacio. El padre Fede explicó que la iniciativa no constituye una reapertura por el deterioro del edificio.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Abrirán las puertas del cine teatro de la Parroquia del Carmen",
+   "urgente": false,
+   "vence": "2026-12-21T16:57:36.000Z",
+   "video_bytes": 10171741,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_69c7da84195c1adb.mp4",
    "viral": false
   },
   "entrevistas:job00408|tiktok": {
@@ -11844,6 +11940,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:cb75bb29-46a5-46c7-ba1d-25d5a1f7d408|x": {
+   "actualizado": "2026-12-21T15:00:35.000Z",
+   "buffer_id": "",
+   "clave": "web:cb75bb29-46a5-46c7-ba1d-25d5a1f7d408|x",
+   "creado": "2026-12-21T15:00:35.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-21T14:56:52.026Z",
+   "id": "web:cb75bb29-46a5-46c7-ba1d-25d5a1f7d408",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
+   "noticia": "nota:chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Abrirán las puertas del cine teatro de la Parroquia del Carmen",
+   "urgente": false,
+   "vence": "2026-12-21T18:56:52.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b|x": {
    "actualizado": "2026-12-16T14:20:14.000Z",
    "buffer_id": "6b22901494bffa1db0619310",
@@ -12534,34 +12655,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/choque-en-la-madrugada-de-chacabuco.html|x",
-   "cuando": "2026-12-13T09:00:23.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "web:e70e221d-7af2-405e-8684-fa16ab767945|x",
-   "cuando": "2026-12-13T09:00:23.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "bot:video_claudia_mxls9f2dc4xr_01.mp4|x",
-   "cuando": "2026-12-13T12:20:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok",
-   "cuando": "2026-12-13T12:20:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
   {
    "clave": "web:a6073c29-f1db-440f-af8f-bb068a06f874|x",
    "cuando": "2026-12-13T12:20:20.000Z",
@@ -16691,6 +16784,37 @@
    "cuando": "2026-12-21T13:40:21.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2134995993552670727"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x",
+   "cuando": "2026-12-21T15:00:37.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|tiktok",
+   "cuando": "2026-12-21T15:00:39.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:cb75bb29-46a5-46c7-ba1d-25d5a1f7d408|x",
+   "cuando": "2026-12-21T15:00:39.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b293f1b1d0c0faecdb6b889",
+   "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x",
+   "cuando": "2026-12-21T15:00:43.000Z",
+   "dueAt": "2026-12-21T15:02:15.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -16795,6 +16919,7 @@
   "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4": "2026-12-14T20:00:20.000Z",
   "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4": "2026-12-15T15:00:21.000Z",
   "bot:video_matias-zucchi_mxwey41ddtrq_01.mp4": "2026-12-20T23:00:29.000Z",
+  "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4": "2026-12-21T15:00:35.000Z",
   "entrevistas:job00337": "2026-11-23T17:00:21.000Z",
   "entrevistas:job00338": "2026-11-23T17:00:21.000Z",
   "entrevistas:job00339": "2026-11-23T18:00:23.000Z",
@@ -17396,6 +17521,7 @@
   "web:ca61cfd0-87f2-41f9-bf9d-90f3f6c8578b": "2026-12-14T09:03:59.000Z",
   "web:ca6740a0-8b3c-4402-895d-3e4a1450e101": "2026-11-27T09:04:17.000Z",
   "web:cae8f993-8dcb-468d-8000-3d7a60bcca52": "2026-11-25T09:03:59.000Z",
+  "web:cb75bb29-46a5-46c7-ba1d-25d5a1f7d408": "2026-12-21T15:00:35.000Z",
   "web:cb80b2ce-e29e-48b6-9ec8-be551c23a000": "2026-12-04T21:40:13.000Z",
   "web:cba812cc-7041-41f2-a53e-c09fc784237a": "2026-12-09T09:04:06.000Z",
   "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b": "2026-12-16T13:20:14.000Z",
