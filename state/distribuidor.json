@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-21T15:20:18.000Z"
+   "visto": "2026-12-21T17:20:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 15
+    "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-21T15:20:18.000Z"
+   "visto": "2026-12-21T17:20:20.000Z"
   }
  },
  "contenidos": {
@@ -999,6 +999,27 @@
    "video_mb": 14.7,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00440.mp4",
    "youtube_url": "https://youtu.be/Vs5HbC3vLBA"
+  },
+  "entrevistas:job00441": {
+   "descripcion": "El jugador de Colón de Chivilcoy, Nahuel Del Valle, explicó la compleja situación de su rodilla y la posibilidad de pasar por el quirófano si no logra recuperarse. Mirá los detalles de su evolución física.",
+   "duracion_seg": null,
+   "entrevistado": "Nahuel Del Valle",
+   "generado": "2026-12-21T17:20:16.000Z",
+   "id": "entrevistas:job00441",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Nahuel Del Valle evalúa operarse la rodilla",
+   "urgente": false,
+   "video_bytes": 17643359,
+   "video_mb": 16.8,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00441.mp4",
+   "youtube_url": "https://youtu.be/FSe19CsM0kg"
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": {
    "categoria": "accidente_vial",
@@ -3119,6 +3140,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/acto-de-cierre-chivilcoy-mas-de-300-egresados-recibieron-sus",
    "volanta": "Acto de cierre"
   },
+  "web:84a9d516-da0f-4d38-8e41-4c7894c60c8a": {
+   "categoria": "",
+   "descripcion": "La Bancaria Chivilcoy se sumó al paro nacional de la C.G.T Desde la Asociación Bancaria Seccional Chivilcoy adhirieron al paro convocado por la Confederación General del Trabajo (C.G.T) para este lunes 21 de diciembre en todo el territorio nacional, durante las últimas cuatro horas de trabajo. La decisión de plegarse a la medida de fuerza fue “porque la situación económica y social es insostenible. Desde hace tres años, las trabajadoras y los trabajadores venimos sufriendo el empeoramiento de...",
+   "generado": "2026-12-21T17:10:58.628Z",
+   "id": "web:84a9d516-da0f-4d38-8e41-4c7894c60c8a",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_be94e0aa38a24e2a88d32b409e90a328~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-gremiales-la-bancaria-chivilcoy-se-sumo-al-paro-nacional-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "La Bancaria Chivilcoy se sumó al paro nacional de la C.G.T",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-gremiales-la-bancaria-chivilcoy-se-sumo-al-paro-nacional-de",
+   "volanta": "Chivilcoy · Gremiales"
+  },
   "web:86924f38-204b-492d-a3df-79df5534b4c6": {
    "categoria": "",
    "descripcion": "Tres nuevas muertes en 48 horas reavivan el pedido por la Autovía en la Ruta 5 El ingeniero Oscar Potetti reeditó una carta abierta dirigida al jefe de Gabinete nacional, Diego Santilli, con copia a los gobernadores Axel Kicillof y Sergio Ziliotto. Denuncia que en menos de dos años ya se registraron al menos 54 víctimas fatales entre Luján y Santa Rosa, superando la cifra de la tragedia de Once. A apenas dos días de haber enviado un pedido formal al Gobierno nacional, el ingeniero Oscar...",
@@ -4260,11 +4300,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 38,
+  "con_metricas": 30,
   "disponible": true,
-  "enviados": 38,
+  "enviados": 30,
   "motivo": "",
-  "visto": "2026-12-20T17:00:31.000Z"
+  "visto": "2026-12-21T17:20:19.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -4659,14 +4699,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720799304532675858",
    "metricas": {
-    "averageTimeWatched": 7.49,
+    "averageTimeWatched": 7.15,
     "comments": 0,
-    "engagementRate": 1.3,
+    "engagementRate": 1.39,
     "reach": 0,
-    "reactions": 6,
+    "reactions": 7,
     "shares": 0,
-    "totalTimeWatched": 74.8,
-    "views": 460
+    "totalTimeWatched": 79.35,
+    "views": 505
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-se-realizo-el-acto-de-egresados-de-la",
    "origen": "bot",
@@ -4699,8 +4739,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 3.45,
-    "impressions": 29,
+    "engagementRate": 3.33,
+    "impressions": 30,
     "reactions": 0,
     "reposts": 1
    },
@@ -5114,6 +5154,16 @@
    "id": "bot:video_matias-zucchi_mxwey41ddtrq_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7721541290483109138",
+   "metricas": {
+    "averageTimeWatched": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0,
+    "views": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-handball-de-alsina-clasifico-a-un",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5142,6 +5192,14 @@
    "id": "bot:video_matias-zucchi_mxwey41ddtrq_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134786886820343969",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-handball-de-alsina-clasifico-a-un",
    "noticia": "nota:chivilcoy-deportes-chivilcoy-el-handball-de-alsina-clasifico-a-un",
    "origen": "bot",
@@ -5199,6 +5257,14 @@
    "id": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135030306520412580",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
    "noticia": "nota:chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
    "origen": "bot",
@@ -7196,14 +7262,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720773356798135604",
    "metricas": {
-    "averageTimeWatched": 3.16,
+    "averageTimeWatched": 3.08,
     "comments": 0,
-    "engagementRate": 0.43,
-    "reach": 0,
+    "engagementRate": 0.39,
+    "reach": 31,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 18.17,
-    "views": 233
+    "totalTimeWatched": 19.87,
+    "views": 257
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7272,14 +7338,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720768301902597394",
    "metricas": {
-    "averageTimeWatched": 4.7,
+    "averageTimeWatched": 4.74,
     "comments": 0,
-    "engagementRate": 0.36,
-    "reach": 0,
+    "engagementRate": 0.34,
+    "reach": 43,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 26.53,
-    "views": 277
+    "totalTimeWatched": 28.95,
+    "views": 294
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7312,8 +7378,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 1.03,
-    "impressions": 97,
+    "engagementRate": 0.93,
+    "impressions": 108,
     "reactions": 0,
     "reposts": 1
    },
@@ -7348,14 +7414,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720753026041924885",
    "metricas": {
-    "averageTimeWatched": 5.73,
+    "averageTimeWatched": 6.02,
     "comments": 0,
-    "engagementRate": 0.26,
-    "reach": 0,
+    "engagementRate": 0.25,
+    "reach": 60,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 43,
-    "views": 386
+    "totalTimeWatched": 48.58,
+    "views": 406
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7412,14 +7478,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720763020523212050",
    "metricas": {
-    "averageTimeWatched": 4.97,
+    "averageTimeWatched": 5.28,
     "comments": 0,
-    "engagementRate": 0.74,
-    "reach": 0,
+    "engagementRate": 0.63,
+    "reach": 42,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 28.22,
-    "views": 270
+    "totalTimeWatched": 35.32,
+    "views": 319
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7453,7 +7519,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 116,
+    "impressions": 137,
     "reactions": 0,
     "reposts": 0
    },
@@ -7488,14 +7554,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720757855896341778",
    "metricas": {
-    "averageTimeWatched": 7.85,
+    "averageTimeWatched": 8.02,
     "comments": 2,
-    "engagementRate": 1.44,
-    "reach": 0,
+    "engagementRate": 1.41,
+    "reach": 53,
     "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 78.88,
-    "views": 418
+    "totalTimeWatched": 82.22,
+    "views": 427
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7554,14 +7620,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7720804213604781313",
    "metricas": {
-    "averageTimeWatched": 3.19,
+    "averageTimeWatched": 3.14,
     "comments": 0,
-    "engagementRate": 0.71,
+    "engagementRate": 0.81,
     "reach": 0,
-    "reactions": 2,
+    "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 18.37,
-    "views": 283
+    "totalTimeWatched": 23.67,
+    "views": 369
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7595,7 +7661,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 84,
+    "impressions": 85,
     "reactions": 0,
     "reposts": 0
    },
@@ -7643,18 +7709,27 @@
    "viral": false
   },
   "entrevistas:job00440|x": {
-   "actualizado": "2026-12-21T17:00:26.000Z",
+   "actualizado": "2026-12-21T17:20:20.000Z",
    "buffer_id": "6b295b35187740d85a3555c3",
    "clave": "entrevistas:job00440|x",
    "creado": "2026-12-21T17:00:26.000Z",
    "dueAt": "2026-12-21T17:02:12.000Z",
+   "enviado": "2026-12-21T17:16:43.136Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-21T17:00:26.000Z",
    "id": "entrevistas:job00440",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135061915353141393",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:biaus-escuela-juliana-obras-ramon-reyna",
    "origen": "entrevistas",
@@ -7668,6 +7743,62 @@
    "vence": "2026-12-21T19:00:26.000Z",
    "video_bytes": 15452651,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00440.mp4",
+   "viral": false
+  },
+  "entrevistas:job00441|tiktok": {
+   "actualizado": "2026-12-21T17:20:16.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00441|tiktok",
+   "creado": "2026-12-21T17:20:16.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-21T17:20:16.000Z",
+   "id": "entrevistas:job00441",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Nahuel Del Valle evalúa operarse la rodilla\n\nEl jugador de Colón de Chivilcoy, Nahuel Del Valle, explicó la compleja situación de su rodilla y la posibilidad de pasar por el quirófano si no logra recuperarse. Mirá los detalles de su evolución física.\n\nhttps://youtu.be/FSe19CsM0kg\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Nahuel Del Valle evalúa operarse la rodilla",
+   "urgente": false,
+   "vence": "2026-12-23T17:20:16.000Z",
+   "video_bytes": 17643359,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00441.mp4",
+   "viral": false
+  },
+  "entrevistas:job00441|x": {
+   "actualizado": "2026-12-21T17:20:20.000Z",
+   "buffer_id": "6b295fd54dfb42af070fc1c1",
+   "clave": "entrevistas:job00441|x",
+   "creado": "2026-12-21T17:20:16.000Z",
+   "dueAt": "2026-12-21T17:22:39.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-21T17:20:16.000Z",
+   "id": "entrevistas:job00441",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:evalua-nahuel-operarse-rodilla-valle",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Nahuel Del Valle evalúa operarse la rodilla\n\nEl jugador de Colón de Chivilcoy, Nahuel Del Valle, explicó la compleja situación de su rodilla y la posibilidad de pasar por el quirófano si no logra recuperarse. Mirá los detalles de su evolución física.\n\nhttps://youtu.be/FSe19CsM0kg",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Nahuel Del Valle evalúa operarse la rodilla",
+   "urgente": false,
+   "vence": "2026-12-21T19:20:16.000Z",
+   "video_bytes": 17643359,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00441.mp4",
    "viral": false
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x": {
@@ -7890,7 +8021,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 83,
+    "impressions": 96,
     "reactions": 0,
     "reposts": 0
    },
@@ -8035,6 +8166,14 @@
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134842176152481869",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-de-32-anos-sufrio-una-b4b7ed",
    "noticia": "nota:chacabuco-una-motociclista-de-32-anos-sufrio-una-b4b7ed",
    "origen": "policiales",
@@ -8777,6 +8916,14 @@
    "ig_hora": "2026-12-21T12:54:48.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134995993552670727",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/rally-chivilcoy-el-campeonato-regional-celebro-la-coronacion-de-sus",
    "noticia": "nota:rally-chivilcoy-el-campeonato-regional-celebro-la-coronacion-de-sus",
    "origen": "web",
@@ -8924,6 +9071,14 @@
    "ig_hora": "2026-12-21T10:54:48.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134965731062100109",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/opinion-alfonsin-el-legado-de-una-democracia-sin-amenazas-militares",
    "noticia": "nota:opinion-alfonsin-el-legado-de-una-democracia-sin-amenazas-militares",
    "origen": "web",
@@ -8992,6 +9147,14 @@
    "ig_hora": "2026-12-21T11:09:48.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134969443281252510",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/homenaje-al-maestro-luis-landriscina",
    "noticia": "nota:homenaje-al-maestro-luis-landriscina",
    "origen": "web",
@@ -9022,6 +9185,14 @@
    "ig_hora": "2026-12-21T11:39:48.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134977197236527430",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-moquehua-e-independiente-se-metieron-en-la-final-de",
    "noticia": "nota:futbol-chivilcoy-moquehua-e-independiente-se-metieron-en-la-final-de",
    "origen": "web",
@@ -9297,6 +9468,14 @@
    "ig_hora": "2026-12-21T09:39:48.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134946919642251686",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/acto-de-colacion-chivilcoy-egreso-de-estudiantes-de-la-escuela-de",
    "noticia": "nota:acto-de-colacion-chivilcoy-egreso-de-estudiantes-de-la-escuela-de",
    "origen": "web",
@@ -9486,6 +9665,14 @@
    "ig_hora": "2026-12-21T09:54:48.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134950632486260925",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/delincuencia-juvenil-esclarecimiento-de-hurto-secuestro-de-elementos",
    "noticia": "nota:delincuencia-juvenil-esclarecimiento-de-hurto-secuestro-de-elementos",
    "origen": "web",
@@ -10236,6 +10423,14 @@
    "ig_hora": "2026-12-21T10:39:48.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134962098237034892",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/cuch-untref-chivilcoy-nueva-entrega-de-titulos-correspondiente-a-la",
    "noticia": "nota:cuch-untref-chivilcoy-nueva-entrega-de-titulos-correspondiente-a-la",
    "origen": "web",
@@ -10266,6 +10461,14 @@
    "ig_hora": "2026-12-21T09:24:48.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134943222401056815",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/tragedia-en-el-corredor-vial-chivilcoy-fin-de-semana-luctuoso-en-la",
    "noticia": "nota:tragedia-en-el-corredor-vial-chivilcoy-fin-de-semana-luctuoso-en-la",
    "origen": "web",
@@ -10388,6 +10591,14 @@
    "ig_hora": "2026-12-21T11:54:48.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134980830812377292",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-ceramica-argentina-y-huracan-representaran-a-chivilcoy-en-la",
    "noticia": "nota:futbol-ceramica-argentina-y-huracan-representaran-a-chivilcoy-en-la",
    "origen": "web",
@@ -10775,6 +10986,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:84a9d516-da0f-4d38-8e41-4c7894c60c8a|x": {
+   "actualizado": "2026-12-21T17:20:20.000Z",
+   "buffer_id": "",
+   "clave": "web:84a9d516-da0f-4d38-8e41-4c7894c60c8a|x",
+   "creado": "2026-12-21T17:20:16.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-21T17:10:58.628Z",
+   "id": "web:84a9d516-da0f-4d38-8e41-4c7894c60c8a",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-gremiales-la-bancaria-chivilcoy-se-sumo-al-paro-nacional-de",
+   "noticia": "nota:chivilcoy-gremiales-la-bancaria-chivilcoy-se-sumo-al-paro-nacional-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "La Bancaria Chivilcoy se sumó al paro nacional de la C.G.T\n\nEl gremio adhirió a la medida de fuerza de cuatro horas convocada por la central obrera. Afirmaron que se sumaron porque la situación económica y social es insostenible para los trabajadores.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-gremiales-la-bancaria-chivilcoy-se-sumo-al-paro-nacional-de",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "La Bancaria Chivilcoy se sumó al paro nacional de la C.G.T",
+   "urgente": false,
+   "vence": "2026-12-21T21:10:58.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:86924f38-204b-492d-a3df-79df5534b4c6|x": {
    "actualizado": "2026-12-21T10:00:31.000Z",
    "buffer_id": "6b28ec2a3f4646b74e2664e1",
@@ -10790,6 +11028,14 @@
    "ig_hora": "2026-12-21T09:09:48.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134939244007129167",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/reclamo-regional-tres-nuevas-muertes-en-48-horas-reavivan-el-pedido",
    "noticia": "nota:reclamo-regional-tres-nuevas-muertes-en-48-horas-reavivan-el-pedido",
    "origen": "web",
@@ -10913,6 +11159,14 @@
    "ig_hora": "2026-12-21T12:09:48.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134984773550416119",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-nacional-racing-se-hizo-fuerte-en-casa-y-bajo",
    "noticia": "nota:basquet-chivilcoy-liga-nacional-racing-se-hizo-fuerte-en-casa-y-bajo",
    "origen": "web",
@@ -11136,6 +11390,14 @@
    "ig_hora": "2026-12-21T12:39:48.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134992220038025688",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/club-alsina-fiesta-de-fin-de-ano-para-el-handball-anuncio-historico",
    "noticia": "nota:club-alsina-fiesta-de-fin-de-ano-para-el-handball-anuncio-historico",
    "origen": "web",
@@ -12687,51 +12949,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_claudia_mxls9f2dc4xr_01.mp4|x",
-   "cuando": "2026-12-13T12:40:17.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132088730760474915"
-  },
-  {
-   "buffer_id": "6b1e9231bee0e9daaedde900",
-   "clave": "bot:video_claudia_mxlt0dwuwr2o_01.mp4|x",
-   "cuando": "2026-12-13T12:40:17.000Z",
-   "dueAt": "2026-12-13T12:42:32.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1e96e84e5641fbccc1dcd1",
-   "clave": "bot:video_claudia_mxlt0dwuwr2o_01.mp4|tiktok",
-   "cuando": "2026-12-13T13:00:29.000Z",
-   "dueAt": "2026-12-13T13:03:51.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1e96ed4e5641fbccc1e3f0",
-   "clave": "bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok",
-   "cuando": "2026-12-13T13:00:29.000Z",
-   "dueAt": "2026-12-13T13:23:28.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok",
-   "cuando": "2026-12-13T13:40:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7718778696496139541"
-  },
-  {
-   "clave": "bot:video_claudia_mxlt0dwuwr2o_01.mp4|tiktok",
-   "cuando": "2026-12-13T13:40:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7718774151544065332"
-  },
-  {
-   "clave": "bot:video_claudia_mxlt0dwuwr2o_01.mp4|x",
-   "cuando": "2026-12-13T13:40:22.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132093880916906419"
-  },
   {
    "clave": "bot:video_claudia_mxlvm25bcxkc_01.mp4|x",
    "cuando": "2026-12-13T14:00:20.000Z",
@@ -16842,6 +17059,54 @@
    "cuando": "2026-12-21T17:00:41.000Z",
    "dueAt": "2026-12-21T17:02:12.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00441",
+   "cuando": "2026-12-21T17:20:17.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00441|x",
+   "cuando": "2026-12-21T17:20:17.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00441|tiktok",
+   "cuando": "2026-12-21T17:20:17.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "web:84a9d516-da0f-4d38-8e41-4c7894c60c8a|x",
+   "cuando": "2026-12-21T17:20:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:84a9d516-da0f-4d38-8e41-4c7894c60c8a|x",
+   "cuando": "2026-12-21T17:20:20.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "entrevistas:job00440|x",
+   "cuando": "2026-12-21T17:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135061915353141393"
+  },
+  {
+   "buffer_id": "6b295fd54dfb42af070fc1c1",
+   "clave": "entrevistas:job00441|x",
+   "cuando": "2026-12-21T17:20:21.000Z",
+   "dueAt": "2026-12-21T17:22:39.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -16879,7 +17144,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-21",
- "ultima_sync": "2026-12-21T15:20:18.000Z",
+ "ultima_sync": "2026-12-21T17:20:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -17050,6 +17315,7 @@
   "entrevistas:job00438": "2026-12-18T20:00:33.000Z",
   "entrevistas:job00439": "2026-12-18T22:00:23.000Z",
   "entrevistas:job00440": "2026-12-21T17:00:26.000Z",
+  "entrevistas:job00441": "2026-12-21T17:20:16.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
@@ -17421,6 +17687,7 @@
   "web:8359030b-e332-4b77-ad36-62370dbcff72": "2026-12-08T09:20:17.000Z",
   "web:841d00fd-b214-46ee-a3f1-d72cef071a33": "2026-12-01T09:09:13.000Z",
   "web:84552639-198f-43db-b163-2d62eff50fa0": "2026-12-15T09:05:19.000Z",
+  "web:84a9d516-da0f-4d38-8e41-4c7894c60c8a": "2026-12-21T17:20:16.000Z",
   "web:8618db60-e502-410b-87ae-9eef650d1c8c": "2026-12-10T09:03:36.000Z",
   "web:868253ea-6fff-430f-9c52-5fc4be2a67dc": "2026-12-02T09:19:27.000Z",
   "web:86924f38-204b-492d-a3df-79df5534b4c6": "2026-12-21T09:05:22.000Z",
