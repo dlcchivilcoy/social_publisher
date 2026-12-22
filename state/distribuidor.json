@@ -18,7 +18,7 @@
     "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-22T17:40:18.000Z"
+   "visto": "2026-12-22T18:40:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 17
    },
    "pausado": false,
-   "visto": "2026-12-22T17:40:18.000Z"
+   "visto": "2026-12-22T18:40:20.000Z"
   }
  },
  "contenidos": {
@@ -936,6 +936,27 @@
    "video_mb": 16.1,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00444.mp4",
    "youtube_url": "https://youtu.be/O8Pu0W-iq9s"
+  },
+  "entrevistas:job00445": {
+   "descripcion": "La veterinaria Emilia Romero detalló las actividades del festival solidario de Amor Sin Ataduras en Chivilcoy, que se realizará el 27 de diciembre en Espacio Valerga. La jornada para toda la familia contará con juegos, sorteos y entrada a colaboración.",
+   "duracion_seg": null,
+   "entrevistado": "Emilia Romero",
+   "generado": "2026-12-22T18:40:18.000Z",
+   "id": "entrevistas:job00445",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Emilia Romero invita al festival de Amor Sin Ataduras",
+   "urgente": false,
+   "video_bytes": 16706098,
+   "video_mb": 15.9,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00445.mp4",
+   "youtube_url": "https://youtu.be/D7iQcEfoeDc"
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": {
    "categoria": "accidente_vial",
@@ -7515,18 +7536,19 @@
    "viral": false
   },
   "entrevistas:job00444|x": {
-   "actualizado": "2026-12-22T18:00:41.000Z",
+   "actualizado": "2026-12-22T18:40:20.000Z",
    "buffer_id": "6b2abaccfa9d6c9e04984469",
    "clave": "entrevistas:job00444|x",
    "creado": "2026-12-22T18:00:41.000Z",
    "dueAt": "2026-12-22T18:02:10.000Z",
+   "enviado": "2026-12-22T18:09:29.172Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T18:00:41.000Z",
    "id": "entrevistas:job00444",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135437582850789604",
    "nota_url": "",
    "noticia": "titulo:frisco-habitantes-indacochea-lorena-tres",
    "origen": "entrevistas",
@@ -7540,6 +7562,62 @@
    "vence": "2026-12-22T20:00:41.000Z",
    "video_bytes": 16833183,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00444.mp4",
+   "viral": false
+  },
+  "entrevistas:job00445|tiktok": {
+   "actualizado": "2026-12-22T18:40:18.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00445|tiktok",
+   "creado": "2026-12-22T18:40:18.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-22T18:40:18.000Z",
+   "id": "entrevistas:job00445",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Emilia Romero invita al festival de Amor Sin Ataduras\n\nLa veterinaria Emilia Romero detalló las actividades del festival solidario de Amor Sin Ataduras en Chivilcoy, que se realizará el 27 de diciembre en Espacio Valerga. La jornada para toda la familia contará con juegos, sorteos y entrada a colaboración.\n\nhttps://youtu.be/D7iQcEfoeDc\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Emilia Romero invita al festival de Amor Sin Ataduras",
+   "urgente": false,
+   "vence": "2026-12-24T18:40:18.000Z",
+   "video_bytes": 16706098,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00445.mp4",
+   "viral": false
+  },
+  "entrevistas:job00445|x": {
+   "actualizado": "2026-12-22T18:40:21.000Z",
+   "buffer_id": "6b2ac41624912a5a0932d587",
+   "clave": "entrevistas:job00445|x",
+   "creado": "2026-12-22T18:40:18.000Z",
+   "dueAt": "2026-12-22T18:42:48.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-22T18:40:18.000Z",
+   "id": "entrevistas:job00445",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:amor-ataduras-emilia-festival-invita-romero",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Emilia Romero invita al festival de Amor Sin Ataduras\n\nEl evento solidario para toda la familia será el 27 de diciembre en Espacio Valerga, Chivilcoy. Habrá juegos, sorteos y entrada a colaboración.\n\nhttps://youtu.be/D7iQcEfoeDc",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Emilia Romero invita al festival de Amor Sin Ataduras",
+   "urgente": false,
+   "vence": "2026-12-22T20:40:18.000Z",
+   "video_bytes": 16706098,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00445.mp4",
    "viral": false
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x": {
@@ -13027,40 +13105,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b1fe3c0fd6ba7eb2a0d636c",
-   "clave": "web:c8d16215-9c51-486c-93a5-c5813d004100|x",
-   "cuando": "2026-12-14T12:40:32.000Z",
-   "dueAt": "2026-12-14T12:58:32.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1fe877ceeb3547732bac4b",
-   "clave": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok",
-   "cuando": "2026-12-14T13:00:44.000Z",
-   "dueAt": "2026-12-14T13:03:50.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:bb668a47-25c2-42e6-9e8e-694ed2cca19d|x",
-   "cuando": "2026-12-14T13:40:18.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok",
-   "cuando": "2026-12-14T13:40:18.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7719145752013901077"
-  },
-  {
-   "clave": "web:131f8703-6034-481d-ad5c-9036d325b569|x",
-   "cuando": "2026-12-14T13:40:18.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132451476840575003"
-  },
-  {
    "clave": "web:7782b3f8-10e5-4fdc-b181-a58b34382c68|x",
    "cuando": "2026-12-14T13:40:18.000Z",
    "evento": "enviado",
@@ -17171,6 +17215,40 @@
    "cuando": "2026-12-22T18:00:44.000Z",
    "dueAt": "2026-12-22T18:02:10.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00445",
+   "cuando": "2026-12-22T18:40:18.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00445|x",
+   "cuando": "2026-12-22T18:40:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00445|tiktok",
+   "cuando": "2026-12-22T18:40:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00444|x",
+   "cuando": "2026-12-22T18:40:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135437582850789604"
+  },
+  {
+   "buffer_id": "6b2ac41624912a5a0932d587",
+   "clave": "entrevistas:job00445|x",
+   "cuando": "2026-12-22T18:40:22.000Z",
+   "dueAt": "2026-12-22T18:42:48.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17208,7 +17286,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-22",
- "ultima_sync": "2026-12-22T17:40:18.000Z",
+ "ultima_sync": "2026-12-22T18:40:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -17383,6 +17461,7 @@
   "entrevistas:job00442": "2026-12-21T18:20:22.000Z",
   "entrevistas:job00443": "2026-12-22T17:20:33.000Z",
   "entrevistas:job00444": "2026-12-22T18:00:41.000Z",
+  "entrevistas:job00445": "2026-12-22T18:40:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/": "2026-11-23T02:20:14.000Z",

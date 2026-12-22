@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 22/12/2026 15:20 (hora AR) · ACTIVO
+Actualizado: 22/12/2026 15:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-22)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 22/12/2026 15:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
+- TikTok · Recortes de entrevistas · Emilia Romero invita al festival de Amor Sin Ataduras — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Lorena Frisco: Indacochea hoy tiene tres habitantes — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Lucas Raggi y el pase a la final de Moquehuá — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -36,11 +37,6 @@ Actualizado: 22/12/2026 15:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-22T10:40 enviado web:56281646-9f58-4a6b-b224-eb03f1ffda32|x 
-- 2026-12-22T10:40 enviado web:f958f625-9ebb-4650-bef0-97429fd2547d|x 
-- 2026-12-22T10:40 programado web:8c0ef3d5-3d46-460a-ac4a-609fe9582044|x 
-- 2026-12-22T11:00 programado web:b7e4735e-7dfb-4fd3-ac4b-c71c3eede562|x 
-- 2026-12-22T11:00 programado web:1d2a183a-40d0-46a3-82cc-5ebe7710372d|x 
 - 2026-12-22T11:20 programado web:ca15f185-2945-4784-b18c-ccbbff9270aa|x 
 - 2026-12-22T12:00 enviado web:50de6ecc-c96d-4138-88aa-3959bc6af80c|x 
 - 2026-12-22T12:00 enviado web:79c9a373-dd84-4b3d-a793-47a007f18cf2|x 
@@ -61,3 +57,8 @@ Actualizado: 22/12/2026 15:20 (hora AR) · ACTIVO
 - 2026-12-22T18:00 recibido entrevistas:job00444|x 
 - 2026-12-22T18:00 recibido entrevistas:job00444|tiktok 
 - 2026-12-22T18:00 programado entrevistas:job00444|x 
+- 2026-12-22T18:40 entrevista_aprobada entrevistas:job00445 
+- 2026-12-22T18:40 recibido entrevistas:job00445|x 
+- 2026-12-22T18:40 recibido entrevistas:job00445|tiktok 
+- 2026-12-22T18:40 enviado entrevistas:job00444|x 
+- 2026-12-22T18:40 programado entrevistas:job00445|x 
