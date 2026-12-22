@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 0
+    "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-22T12:00:27.000Z"
+   "visto": "2026-12-22T13:20:19.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 2,
-    "sent": 18
+    "scheduled": 0,
+    "sent": 19
    },
    "pausado": false,
-   "visto": "2026-12-22T12:00:27.000Z"
+   "visto": "2026-12-22T13:20:19.000Z"
   }
  },
  "contenidos": {
@@ -159,27 +159,6 @@
    "video_mb": 18.7,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_c3956979736a4dd2.mp4",
    "youtube_url": "https://www.youtube.com/shorts/8y1lsLyvvxw"
-  },
-  "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4": {
-   "descripcion": "La Asociación Civil Coleccionistas de Chivilcoy inauguró formalmente su nueva sede en avenida Avellaneda 118. El nuevo espacio permitirá ampliar sus actividades y continuar promoviendo el coleccionismo, la cultura y la preservación de objetos que forman parte de la historia.\n\nDurante el acto, el presidente de la entidad, Marcelo Beccaria, repasó la trayectoria de la institución desde los primeros encuentros y muestras organizadas en 1998, la conformación como Asociación Civil en 2017 y la apertura de su primera sede en 2022, ubicada en Yapeyú 156.\n\nEn su mensaje, Beccaria destacó el constante apoyo de los socios, la comisión directiva, las familias y las instituciones. A su vez, agradeció al Municipio, al intendente Guillermo Britos, al secretario de Gobierno, Ezequiel Pinotti, y a la jefa de Gabinete, Viviana Lemme, por las gestiones para concretar el nuevo inmueble.\n\nPor su parte, la jefa de Gabinete, Viviana Lemme, resaltó la labor sostenida de la asociación y el acompañamiento municipal a las entidades que fortalecen la cultura y la identidad local. Como parte de la inauguración, se presentó una muestra con piezas pertenecientes a socios y nuevos coleccionistas.",
-   "duracion_seg": 34.7,
-   "generado": "2026-12-12T02:15:02.000Z",
-   "id": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda",
-   "urgente": false,
-   "video_bytes": 6190544,
-   "video_mb": 5.9,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1de961049eadffd8.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/HQT-fl8qisY"
   },
   "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4": {
    "descripcion": "La escritora y profesora en Letras chivilcoyana Jimena Villar presentó sus dos libros titulados «Cinco historias inquietantes de Argentina». El evento tuvo lugar el viernes 11 de diciembre en el salón del primer piso de la Biblioteca Popular Dr. Antonio Novaro, ubicada en Moreno 30, con entrada libre y gratuita.\n\nLa iniciativa surgió a partir de su labor en la enseñanza de español para extranjeros, en su mayoría procedentes de Europa y Estados Unidos. Con el propósito de ofrecer textos accesibles y difundir las tradiciones de nuestro país, Villar desarrolló este proyecto de forma autogestiva, asumiendo la edición, el diseño y la maquetación independiente de las obras, publicadas tanto en papel como en formato digital a través de Amazon.\n\nLa colección reúne un total de diez relatos distribuidos en dos volúmenes, basados en mitos, leyendas urbanas y rurales, historias familiares y tradiciones populares. Entre las temáticas abordadas figuran la leyenda del remisero y el cementerio, la luz mala en el campo bonaerense y relatos situados durante el terremoto de San Juan.\n\nDurante la jornada, el público participó de una charla abierta y de la adquisición de ejemplares. Además, la autora adelantó que planea continuar con nuevas publicaciones a partir de aportes y vivencias compartidas por sus estudiantes.",
@@ -4780,45 +4759,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_c3956979736a4dd2.mp4",
    "viral": false
   },
-  "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|tiktok": {
-   "actualizado": "2026-12-12T13:20:15.000Z",
-   "buffer_id": "6b1d45666424bceeb2193243",
-   "categoria": "",
-   "clave": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|tiktok",
-   "creado": "2026-12-12T02:20:12.000Z",
-   "dueAt": "2026-12-12T13:03:34.000Z",
-   "enviado": "2026-12-12T13:07:50.497Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-12T02:15:02.000Z",
-   "id": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7718403068232043777",
-   "metricas": {
-    "averageTimeWatched": 7.23,
-    "comments": 0,
-    "engagementRate": 1.6,
-    "reach": 380,
-    "reactions": 8,
-    "shares": 0,
-    "totalTimeWatched": 77.22,
-    "views": 501
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda\n\nLa Asociación Civil Coleccionistas de Chivilcoy formalizó la apertura del espacio ubicado en avenida Avellaneda 118, el cual permitirá ampliar actividades y continuar promoviendo el coleccionismo, la cultura y la preservación histórica. Durante el acto se presentó una muestra con piezas de socios y nuevos coleccionistas, mientras que las autoridades destacaron el acompañamiento municipal a las entidades que fortalecen la identidad local.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda",
-   "urgente": false,
-   "vence": "2026-12-14T02:15:02.000Z",
-   "video_bytes": 6190544,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1de961049eadffd8.mp4",
-   "viral": false
-  },
   "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|tiktok": {
    "actualizado": "2026-12-14T13:40:18.000Z",
    "buffer_id": "6b1fe877ceeb3547732bac4b",
@@ -5190,19 +5130,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|tiktok": {
-   "actualizado": "2026-12-22T13:00:26.000Z",
+   "actualizado": "2026-12-22T13:20:19.000Z",
    "buffer_id": "6b2a7471f8057d7efad1dafa",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|tiktok",
    "creado": "2026-12-22T01:00:25.000Z",
    "dueAt": "2026-12-22T13:03:33.000Z",
+   "enviado": "2026-12-22T13:07:57.423Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T00:55:17.000Z",
    "id": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7722114222112427265",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-impulsan-la-restauracion-del-historico",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -8850,19 +8791,20 @@
    "viral": false
   },
   "web:1d2a183a-40d0-46a3-82cc-5ebe7710372d|x": {
-   "actualizado": "2026-12-22T11:00:28.000Z",
+   "actualizado": "2026-12-22T13:20:19.000Z",
    "buffer_id": "6b2a58594922e6db937fd0c7",
    "clave": "web:1d2a183a-40d0-46a3-82cc-5ebe7710372d|x",
    "creado": "2026-12-22T09:07:33.000Z",
    "dueAt": "2026-12-22T12:27:34.000Z",
+   "enviado": "2026-12-22T12:27:46.053Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T09:02:58.913Z",
    "id": "web:1d2a183a-40d0-46a3-82cc-5ebe7710372d",
    "ig_hora": "2026-12-22T12:27:16.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135351586536759714",
    "nota_url": "https://www.diariolacampaña.com.ar/n/karting-victoria-para-el-piloto-chivilcoyano-bruno-viglietti-y",
    "noticia": "nota:karting-victoria-para-el-piloto-chivilcoyano-bruno-viglietti-y",
    "origen": "web",
@@ -11484,19 +11426,20 @@
    "viral": false
   },
   "web:b7e4735e-7dfb-4fd3-ac4b-c71c3eede562|x": {
-   "actualizado": "2026-12-22T11:00:28.000Z",
+   "actualizado": "2026-12-22T13:20:19.000Z",
    "buffer_id": "6b2a5851450091ed150033c6",
    "clave": "web:b7e4735e-7dfb-4fd3-ac4b-c71c3eede562|x",
    "creado": "2026-12-22T09:07:33.000Z",
    "dueAt": "2026-12-22T12:12:32.000Z",
+   "enviado": "2026-12-22T12:12:45.960Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T09:02:54.366Z",
    "id": "web:b7e4735e-7dfb-4fd3-ac4b-c71c3eede562",
    "ig_hora": "2026-12-22T12:12:16.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135347811407282577",
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-gimnasia-es-bicampeon-la-categoria-u13-se-quedo-con",
    "noticia": "nota:basquet-chivilcoy-gimnasia-es-bicampeon-la-categoria-u13-se-quedo-con",
    "origen": "web",
@@ -11872,19 +11815,20 @@
    "viral": false
   },
   "web:ca15f185-2945-4784-b18c-ccbbff9270aa|x": {
-   "actualizado": "2026-12-22T11:20:41.000Z",
+   "actualizado": "2026-12-22T13:20:19.000Z",
    "buffer_id": "6b2a5d0ac25139f5a6ebefa6",
    "clave": "web:ca15f185-2945-4784-b18c-ccbbff9270aa|x",
    "creado": "2026-12-22T09:07:33.000Z",
    "dueAt": "2026-12-22T12:42:19.000Z",
+   "enviado": "2026-12-22T12:42:30.975Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T09:03:02.990Z",
    "id": "web:ca15f185-2945-4784-b18c-ccbbff9270aa",
    "ig_hora": "2026-12-22T12:42:16.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135355298248315384",
    "nota_url": "https://www.diariolacampaña.com.ar/n/atletismo-chivilcoy-mas-de-600-corredores-le-dieron-vida-a-la-tercera",
    "noticia": "nota:atletismo-chivilcoy-mas-de-600-corredores-le-dieron-vida-a-la-tercera",
    "origen": "web",
@@ -12741,32 +12685,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b1fc78ee71dcbfd3da8cebc",
-   "clave": "web:8ed89210-69b5-4ae4-8cfb-30986b60428e|x",
-   "cuando": "2026-12-14T10:40:14.000Z",
-   "dueAt": "2026-12-14T12:08:51.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1fcc4781ab73bf46d30ba9",
-   "clave": "web:131f8703-6034-481d-ad5c-9036d325b569|x",
-   "cuando": "2026-12-14T11:00:24.000Z",
-   "dueAt": "2026-12-14T12:23:35.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:7b7b48d4-5060-4cbd-b445-cf47cd206b7b|x",
-   "cuando": "2026-12-14T11:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132417440264983016"
-  },
-  {
-   "clave": "web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x",
-   "cuando": "2026-12-14T11:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132425119951655398"
-  },
   {
    "clave": "web:a619668d-1f5e-4694-aab5-5f78c08a1817|x",
    "cuando": "2026-12-14T11:20:15.000Z",
@@ -16885,6 +16803,30 @@
    "cuando": "2026-12-22T13:00:35.000Z",
    "dueAt": "2026-12-22T13:03:33.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|tiktok",
+   "cuando": "2026-12-22T13:20:19.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7722114222112427265"
+  },
+  {
+   "clave": "web:1d2a183a-40d0-46a3-82cc-5ebe7710372d|x",
+   "cuando": "2026-12-22T13:20:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135351586536759714"
+  },
+  {
+   "clave": "web:b7e4735e-7dfb-4fd3-ac4b-c71c3eede562|x",
+   "cuando": "2026-12-22T13:20:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135347811407282577"
+  },
+  {
+   "clave": "web:ca15f185-2945-4784-b18c-ccbbff9270aa|x",
+   "cuando": "2026-12-22T13:20:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135355298248315384"
   }
  ],
  "tandas": {
@@ -16922,7 +16864,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-22",
- "ultima_sync": "2026-12-22T12:00:27.000Z",
+ "ultima_sync": "2026-12-22T13:20:19.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",

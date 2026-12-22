@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 22/12/2026 10:00 (hora AR) · ACTIVO
+Actualizado: 22/12/2026 10:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-22)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,14 +7,14 @@ Actualizado: 22/12/2026 10:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 10 | 3 | 0 | 0 | 0 | 1 |
+| Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 18 enviadas + 2 programadas de 100 por día
-- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 19 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 25 con métricas · mediana vistas/impresiones 37 · likes 0
@@ -22,7 +22,7 @@ Actualizado: 22/12/2026 10:00 (hora AR) · ACTIVO
 - X · Reels policiales: 6 con métricas · mediana vistas/impresiones 59.5 · likes 0
 - X · Notas web: 71 con métricas · mediana vistas/impresiones 28 · likes 0
 - TikTok · Recortes de entrevistas: 25 con métricas · mediana vistas/impresiones 209 · likes 1
-- TikTok · Reels del bot: 11 con métricas · mediana vistas/impresiones 392 · likes 3
+- TikTok · Reels del bot: 10 con métricas · mediana vistas/impresiones 369 · likes 2.5
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
@@ -34,10 +34,6 @@ Actualizado: 22/12/2026 10:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-22T09:08 programado web:21f6a674-6371-40f4-adb0-7afa9181fbb1|x 
-- 2026-12-22T09:08 programado web:2c1d9bfe-ca2a-427e-b4e9-3001aae2c4c1|x 
-- 2026-12-22T09:08 programado web:f958f625-9ebb-4650-bef0-97429fd2547d|x 
-- 2026-12-22T09:08 programado web:1bd6bec4-adbe-44bc-8ce4-abd21542bdd0|x 
 - 2026-12-22T09:08 programado web:56281646-9f58-4a6b-b224-eb03f1ffda32|x 
 - 2026-12-22T09:20 enviado web:21f6a674-6371-40f4-adb0-7afa9181fbb1|x 
 - 2026-12-22T09:20 programado web:b9350bb3-21ac-4f22-9a62-145f037067ba|x 
@@ -59,3 +55,7 @@ Actualizado: 22/12/2026 10:00 (hora AR) · ACTIVO
 - 2026-12-22T12:00 enviado web:b9350bb3-21ac-4f22-9a62-145f037067ba|x 
 - 2026-12-22T12:00 enviado web:ede287d9-edfa-4b31-8115-ecb4e2ad107e|x 
 - 2026-12-22T13:00 programado bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|tiktok 
+- 2026-12-22T13:20 enviado bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|tiktok 
+- 2026-12-22T13:20 enviado web:1d2a183a-40d0-46a3-82cc-5ebe7710372d|x 
+- 2026-12-22T13:20 enviado web:b7e4735e-7dfb-4fd3-ac4b-c71c3eede562|x 
+- 2026-12-22T13:20 enviado web:ca15f185-2945-4784-b18c-ccbbff9270aa|x 
