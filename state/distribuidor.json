@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 4
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-22T02:40:40.000Z"
+   "visto": "2026-12-22T09:20:19.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
-    "sent": 19
+    "scheduled": 4,
+    "sent": 15
    },
    "pausado": false,
-   "visto": "2026-12-22T02:40:40.000Z"
+   "visto": "2026-12-22T09:20:19.000Z"
   }
  },
  "contenidos": {
@@ -8944,19 +8944,20 @@
    "viral": false
   },
   "web:21f6a674-6371-40f4-adb0-7afa9181fbb1|x": {
-   "actualizado": "2026-12-22T09:08:15.000Z",
+   "actualizado": "2026-12-22T09:20:19.000Z",
    "buffer_id": "6b2a3e00ab866dbb53ed699c",
    "clave": "web:21f6a674-6371-40f4-adb0-7afa9181fbb1|x",
    "creado": "2026-12-22T09:07:33.000Z",
    "dueAt": "2026-12-22T09:12:23.000Z",
+   "enviado": "2026-12-22T09:12:31.094Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T09:01:57.283Z",
    "id": "web:21f6a674-6371-40f4-adb0-7afa9181fbb1",
    "ig_hora": "2026-12-22T09:12:16.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135302450265403513",
    "nota_url": "https://www.diariolacampaña.com.ar/n/rumbo-a-2027-chivilcoy-movimientos-en-el-tablero-politico-local",
    "noticia": "nota:rumbo-a-2027-chivilcoy-movimientos-en-el-tablero-politico-local",
    "origen": "web",
@@ -11506,14 +11507,14 @@
    "viral": false
   },
   "web:b9350bb3-21ac-4f22-9a62-145f037067ba|x": {
-   "actualizado": "2026-12-22T09:07:33.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-22T09:20:19.000Z",
+   "buffer_id": "6b2a40d3daea0103b524fc7f",
    "clave": "web:b9350bb3-21ac-4f22-9a62-145f037067ba|x",
    "creado": "2026-12-22T09:07:33.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-22T10:42:06.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-22T09:02:30.375Z",
    "id": "web:b9350bb3-21ac-4f22-9a62-145f037067ba",
    "ig_hora": "2026-12-22T10:42:16.000Z",
@@ -12731,22 +12732,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:a619668d-1f5e-4694-aab5-5f78c08a1817|x",
-   "cuando": "2026-12-14T09:04:38.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:7b7b48d4-5060-4cbd-b445-cf47cd206b7b|x",
-   "cuando": "2026-12-14T09:04:44.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:d2d2187c-29a8-4120-aed3-a74097b94b7e|x",
    "cuando": "2026-12-14T09:04:48.000Z",
@@ -16888,6 +16873,19 @@
    "cuando": "2026-12-22T09:08:19.000Z",
    "dueAt": "2026-12-22T10:27:42.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:21f6a674-6371-40f4-adb0-7afa9181fbb1|x",
+   "cuando": "2026-12-22T09:20:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135302450265403513"
+  },
+  {
+   "buffer_id": "6b2a40d3daea0103b524fc7f",
+   "clave": "web:b9350bb3-21ac-4f22-9a62-145f037067ba|x",
+   "cuando": "2026-12-22T09:20:20.000Z",
+   "dueAt": "2026-12-22T10:42:06.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -16925,7 +16923,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-22",
- "ultima_sync": "2026-12-22T02:40:40.000Z",
+ "ultima_sync": "2026-12-22T09:20:19.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
