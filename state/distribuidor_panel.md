@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 22/12/2026 07:40 (hora AR) · ACTIVO
+Actualizado: 22/12/2026 08:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-22)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 22/12/2026 07:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 5 | 5 | 3 | 0 | 0 | 1 |
+| Notas web | X | 15 | 5 | 7 | 1 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,10 +27,8 @@ Actualizado: 22/12/2026 07:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (2 esperando)
 - X · Notas web · Chivilcoy: Más de 600 corredores le dieron vida a la tercera edición de ‘Bombero — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Victoria para el piloto chivilcoyano Bruno Viglietti y subcampeonato en la Clase — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: ¡Gimnasia es bicampeón! La categoría U13 se quedó con la Copa de Oro  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · Impulsan la restauración del histórico cine teatro de la Parroquia del Carmen — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
@@ -38,8 +36,6 @@ Actualizado: 22/12/2026 07:40 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-22T09:07 recibido web:79c9a373-dd84-4b3d-a793-47a007f18cf2|x 
-- 2026-12-22T09:07 recibido web:50de6ecc-c96d-4138-88aa-3959bc6af80c|x 
 - 2026-12-22T09:07 recibido web:b9350bb3-21ac-4f22-9a62-145f037067ba|x 
 - 2026-12-22T09:07 recibido web:56281646-9f58-4a6b-b224-eb03f1ffda32|x 
 - 2026-12-22T09:08 recibido web:edaed8e9-e586-4bdf-9cab-df696989b238|x 
@@ -63,3 +59,5 @@ Actualizado: 22/12/2026 07:40 (hora AR) · ACTIVO
 - 2026-12-22T10:40 enviado web:56281646-9f58-4a6b-b224-eb03f1ffda32|x 
 - 2026-12-22T10:40 enviado web:f958f625-9ebb-4650-bef0-97429fd2547d|x 
 - 2026-12-22T10:40 programado web:8c0ef3d5-3d46-460a-ac4a-609fe9582044|x 
+- 2026-12-22T11:00 programado web:b7e4735e-7dfb-4fd3-ac4b-c71c3eede562|x 
+- 2026-12-22T11:00 programado web:1d2a183a-40d0-46a3-82cc-5ebe7710372d|x 
