@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 21/12/2026 21:40 (hora AR) · ACTIVO
+Actualizado: 21/12/2026 22:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-21)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 3 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 5 |
+| Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,17 +27,14 @@ Actualizado: 21/12/2026 21:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Reels del bot · Impulsan la restauración del histórico cine teatro de la Parroquia del Carmen — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-21T17:00 entrevista_aprobada entrevistas:job00440 
-- 2026-12-21T17:00 recibido entrevistas:job00440|x 
-- 2026-12-21T17:00 recibido entrevistas:job00440|tiktok 
-- 2026-12-21T17:00 programado entrevistas:job00440|x 
 - 2026-12-21T17:20 entrevista_aprobada entrevistas:job00441 
 - 2026-12-21T17:20 recibido entrevistas:job00441|x 
 - 2026-12-21T17:20 recibido entrevistas:job00441|tiktok 
@@ -59,3 +56,7 @@ Actualizado: 21/12/2026 21:40 (hora AR) · ACTIVO
 - 2026-12-21T22:40 enviado entrevistas:job00440|tiktok 
 - 2026-12-21T22:40 enviado entrevistas:job00441|tiktok 
 - 2026-12-21T22:40 enviado entrevistas:job00442|tiktok 
+- 2026-12-22T01:00 recibido bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|x 
+- 2026-12-22T01:00 recibido bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|tiktok 
+- 2026-12-22T01:00 recibido web:155f0287-c874-439b-8990-af5a64323eb8|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-22T01:00 programado bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|x 
