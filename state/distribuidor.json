@@ -10374,14 +10374,14 @@
    "viral": false
   },
   "web:79c9a373-dd84-4b3d-a793-47a007f18cf2|x": {
-   "actualizado": "2026-12-22T09:07:33.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-22T10:00:24.000Z",
+   "buffer_id": "6b2a4a39273c707208f9f626",
    "clave": "web:79c9a373-dd84-4b3d-a793-47a007f18cf2|x",
    "creado": "2026-12-22T09:07:33.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-22T11:27:59.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-22T09:02:42.144Z",
    "id": "web:79c9a373-dd84-4b3d-a793-47a007f18cf2",
    "ig_hora": "2026-12-22T11:27:16.000Z",
@@ -12320,14 +12320,14 @@
    "viral": false
   },
   "web:edaed8e9-e586-4bdf-9cab-df696989b238|x": {
-   "actualizado": "2026-12-22T09:07:33.000Z",
+   "actualizado": "2026-12-22T10:00:24.000Z",
    "buffer_id": "",
    "clave": "web:edaed8e9-e586-4bdf-9cab-df696989b238|x",
    "creado": "2026-12-22T09:07:33.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-22T09:02:19.992Z",
    "id": "web:edaed8e9-e586-4bdf-9cab-df696989b238",
    "intentos": 0,
@@ -12732,22 +12732,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:f85232a0-d4e5-402b-aa69-1f25976f8c95|x",
-   "cuando": "2026-12-14T09:04:53.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:37d00a19-f544-4321-9d11-f27d7e1738f0|x",
-   "cuando": "2026-12-14T09:04:54.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:4a787e23-945e-49e1-9175-dc0e13690110|x",
    "cuando": "2026-12-14T09:04:56.000Z",
@@ -16884,6 +16868,19 @@
    "clave": "web:50de6ecc-c96d-4138-88aa-3959bc6af80c|x",
    "cuando": "2026-12-22T09:40:21.000Z",
    "dueAt": "2026-12-22T10:57:02.000Z",
+   "evento": "programado"
+  },
+  {
+   "clave": "web:edaed8e9-e586-4bdf-9cab-df696989b238|x",
+   "cuando": "2026-12-22T10:00:24.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "buffer_id": "6b2a4a39273c707208f9f626",
+   "clave": "web:79c9a373-dd84-4b3d-a793-47a007f18cf2|x",
+   "cuando": "2026-12-22T10:00:25.000Z",
+   "dueAt": "2026-12-22T11:27:59.000Z",
    "evento": "programado"
   }
  ],
