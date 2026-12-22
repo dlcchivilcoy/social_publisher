@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 22/12/2026 14:40 (hora AR) · ACTIVO
+Actualizado: 22/12/2026 15:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-22)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 22/12/2026 14:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- TikTok · Recortes de entrevistas · Lorena Frisco: Indacochea hoy tiene tres habitantes — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Lucas Raggi y el pase a la final de Moquehuá — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
@@ -35,10 +36,6 @@ Actualizado: 22/12/2026 14:40 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-22T10:00 programado web:79c9a373-dd84-4b3d-a793-47a007f18cf2|x 
-- 2026-12-22T10:20 programado web:ede287d9-edfa-4b31-8115-ecb4e2ad107e|x 
-- 2026-12-22T10:40 enviado web:1bd6bec4-adbe-44bc-8ce4-abd21542bdd0|x 
-- 2026-12-22T10:40 enviado web:2c1d9bfe-ca2a-427e-b4e9-3001aae2c4c1|x 
 - 2026-12-22T10:40 enviado web:56281646-9f58-4a6b-b224-eb03f1ffda32|x 
 - 2026-12-22T10:40 enviado web:f958f625-9ebb-4650-bef0-97429fd2547d|x 
 - 2026-12-22T10:40 programado web:8c0ef3d5-3d46-460a-ac4a-609fe9582044|x 
@@ -60,3 +57,7 @@ Actualizado: 22/12/2026 14:40 (hora AR) · ACTIVO
 - 2026-12-22T17:20 recibido entrevistas:job00443|tiktok 
 - 2026-12-22T17:20 programado entrevistas:job00443|x 
 - 2026-12-22T17:40 enviado entrevistas:job00443|x 
+- 2026-12-22T18:00 entrevista_aprobada entrevistas:job00444 
+- 2026-12-22T18:00 recibido entrevistas:job00444|x 
+- 2026-12-22T18:00 recibido entrevistas:job00444|tiktok 
+- 2026-12-22T18:00 programado entrevistas:job00444|x 
