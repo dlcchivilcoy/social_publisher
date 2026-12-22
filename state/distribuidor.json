@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-22T09:20:19.000Z"
+   "visto": "2026-12-22T10:40:32.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 4,
-    "sent": 15
+    "scheduled": 1,
+    "sent": 18
    },
    "pausado": false,
-   "visto": "2026-12-22T09:20:19.000Z"
+   "visto": "2026-12-22T10:40:32.000Z"
   }
  },
  "contenidos": {
@@ -8820,19 +8820,20 @@
    "viral": false
   },
   "web:1bd6bec4-adbe-44bc-8ce4-abd21542bdd0|x": {
-   "actualizado": "2026-12-22T09:08:15.000Z",
+   "actualizado": "2026-12-22T10:40:32.000Z",
    "buffer_id": "6b2a3e02daea0103b523b40c",
    "clave": "web:1bd6bec4-adbe-44bc-8ce4-abd21542bdd0|x",
    "creado": "2026-12-22T09:07:33.000Z",
    "dueAt": "2026-12-22T09:57:03.000Z",
+   "enviado": "2026-12-22T09:57:16.041Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T09:02:15.766Z",
    "id": "web:1bd6bec4-adbe-44bc-8ce4-abd21542bdd0",
    "ig_hora": "2026-12-22T09:57:16.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135313711690584285",
    "nota_url": "https://www.diariolacampaña.com.ar/n/ruta-5-violento-choque-entre-un-automovil-y-un-camion-en-jurisdiccion",
    "noticia": "nota:ruta-5-violento-choque-entre-un-automovil-y-un-camion-en-jurisdiccion",
    "origen": "web",
@@ -9181,19 +9182,20 @@
    "viral": false
   },
   "web:2c1d9bfe-ca2a-427e-b4e9-3001aae2c4c1|x": {
-   "actualizado": "2026-12-22T09:08:15.000Z",
+   "actualizado": "2026-12-22T10:40:32.000Z",
    "buffer_id": "6b2a3e0083d86b2a4aef8b43",
    "clave": "web:2c1d9bfe-ca2a-427e-b4e9-3001aae2c4c1|x",
    "creado": "2026-12-22T09:07:33.000Z",
    "dueAt": "2026-12-22T09:27:47.000Z",
+   "enviado": "2026-12-22T09:28:01.424Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T09:02:01.836Z",
    "id": "web:2c1d9bfe-ca2a-427e-b4e9-3001aae2c4c1",
    "ig_hora": "2026-12-22T09:27:16.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135306352486396336",
    "nota_url": "https://www.diariolacampaña.com.ar/n/legislativo-local-chivilcoy-el-concejo-deliberante-convoco-a-la",
    "noticia": "nota:legislativo-local-chivilcoy-el-concejo-deliberante-convoco-a-la",
    "origen": "web",
@@ -9932,19 +9934,20 @@
    "viral": false
   },
   "web:56281646-9f58-4a6b-b224-eb03f1ffda32|x": {
-   "actualizado": "2026-12-22T09:08:15.000Z",
+   "actualizado": "2026-12-22T10:40:32.000Z",
    "buffer_id": "6b2a3e032d3c6270e2bd275f",
    "clave": "web:56281646-9f58-4a6b-b224-eb03f1ffda32|x",
    "creado": "2026-12-22T09:07:33.000Z",
    "dueAt": "2026-12-22T10:27:42.000Z",
+   "enviado": "2026-12-22T10:27:46.055Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T09:02:26.322Z",
    "id": "web:56281646-9f58-4a6b-b224-eb03f1ffda32",
    "ig_hora": "2026-12-22T10:27:16.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135321387468198262",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-y-sus-localidades-chivilcoy-telemedicina-consultas-online",
    "noticia": "nota:chivilcoy-y-sus-localidades-chivilcoy-telemedicina-consultas-online",
    "origen": "web",
@@ -10738,14 +10741,14 @@
    "viral": false
   },
   "web:8c0ef3d5-3d46-460a-ac4a-609fe9582044|x": {
-   "actualizado": "2026-12-22T09:07:33.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-22T10:40:33.000Z",
+   "buffer_id": "6b2a53a10a319e7d22876793",
    "clave": "web:8c0ef3d5-3d46-460a-ac4a-609fe9582044|x",
    "creado": "2026-12-22T09:07:33.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-22T11:57:43.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-22T09:02:50.070Z",
    "id": "web:8c0ef3d5-3d46-460a-ac4a-609fe9582044",
    "ig_hora": "2026-12-22T11:57:16.000Z",
@@ -12537,19 +12540,20 @@
    "viral": false
   },
   "web:f958f625-9ebb-4650-bef0-97429fd2547d|x": {
-   "actualizado": "2026-12-22T09:08:15.000Z",
+   "actualizado": "2026-12-22T10:40:32.000Z",
    "buffer_id": "6b2a3e01d4200784d2d5f5ee",
    "clave": "web:f958f625-9ebb-4650-bef0-97429fd2547d|x",
    "creado": "2026-12-22T09:07:33.000Z",
    "dueAt": "2026-12-22T09:42:13.000Z",
+   "enviado": "2026-12-22T09:42:16.000Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T09:02:11.704Z",
    "id": "web:f958f625-9ebb-4650-bef0-97429fd2547d",
    "ig_hora": "2026-12-22T09:42:16.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135309936787705916",
    "nota_url": "https://www.diariolacampaña.com.ar/n/servicios-para-la-comunidad-chivilcoy-silvina-pico-detallo-los",
    "noticia": "nota:servicios-para-la-comunidad-chivilcoy-silvina-pico-detallo-los",
    "origen": "web",
@@ -12732,41 +12736,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b1fb139409ff95798c2c33c",
-   "clave": "web:4a787e23-945e-49e1-9175-dc0e13690110|x",
-   "cuando": "2026-12-14T09:05:00.000Z",
-   "dueAt": "2026-12-14T09:08:32.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1fb13a409ff95798c2c33f",
-   "clave": "web:d2d2187c-29a8-4120-aed3-a74097b94b7e|x",
-   "cuando": "2026-12-14T09:05:00.000Z",
-   "dueAt": "2026-12-14T09:53:12.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1fb13bbee0e9daae33fc51",
-   "clave": "web:7b7b48d4-5060-4cbd-b445-cf47cd206b7b|x",
-   "cuando": "2026-12-14T09:05:00.000Z",
-   "dueAt": "2026-12-14T10:08:30.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1fb13c4e5641fbcc170e23",
-   "clave": "web:a619668d-1f5e-4694-aab5-5f78c08a1817|x",
-   "cuando": "2026-12-14T09:05:00.000Z",
-   "dueAt": "2026-12-14T10:23:53.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b1fb4cfb4e977580569b082",
-   "clave": "web:978a85aa-5dc6-4f64-8fa7-ccb136c0ecc4|x",
-   "cuando": "2026-12-14T09:20:15.000Z",
-   "dueAt": "2026-12-14T10:38:47.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b1fb980c095d65091afbdc8",
    "clave": "web:c7803730-d1f6-4094-be6c-3946d5eb85f8|x",
@@ -16881,6 +16850,37 @@
    "cuando": "2026-12-22T10:20:18.000Z",
    "dueAt": "2026-12-22T11:42:29.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:1bd6bec4-adbe-44bc-8ce4-abd21542bdd0|x",
+   "cuando": "2026-12-22T10:40:33.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135313711690584285"
+  },
+  {
+   "clave": "web:2c1d9bfe-ca2a-427e-b4e9-3001aae2c4c1|x",
+   "cuando": "2026-12-22T10:40:33.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135306352486396336"
+  },
+  {
+   "clave": "web:56281646-9f58-4a6b-b224-eb03f1ffda32|x",
+   "cuando": "2026-12-22T10:40:33.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135321387468198262"
+  },
+  {
+   "clave": "web:f958f625-9ebb-4650-bef0-97429fd2547d|x",
+   "cuando": "2026-12-22T10:40:33.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135309936787705916"
+  },
+  {
+   "buffer_id": "6b2a53a10a319e7d22876793",
+   "clave": "web:8c0ef3d5-3d46-460a-ac4a-609fe9582044|x",
+   "cuando": "2026-12-22T10:40:33.000Z",
+   "dueAt": "2026-12-22T11:57:43.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -16918,7 +16918,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-22",
- "ultima_sync": "2026-12-22T09:20:19.000Z",
+ "ultima_sync": "2026-12-22T10:40:32.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
