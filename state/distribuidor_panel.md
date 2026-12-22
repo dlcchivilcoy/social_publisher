@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 22/12/2026 07:00 (hora AR) · ACTIVO
+Actualizado: 22/12/2026 07:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-22)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 22/12/2026 07:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 1 | 7 | 5 | 0 | 0 | 1 |
+| Notas web | X | 15 | 1 | 8 | 4 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,12 +27,11 @@ Actualizado: 22/12/2026 07:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (6 esperando)
+## Cola propia (5 esperando)
 - X · Notas web · Chivilcoy: Más de 600 corredores le dieron vida a la tercera edición de ‘Bombero — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Victoria para el piloto chivilcoyano Bruno Viglietti y subcampeonato en la Clase — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: ¡Gimnasia es bicampeón! La categoría U13 se quedó con la Copa de Oro  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · De Pietro, tras la consagración de Colón: "Este equipo no se relajó en ningún mo — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Las repercusiones de las semifinales del Torneo Clausura: Moquehuá e  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · Impulsan la restauración del histórico cine teatro de la Parroquia del Carmen — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
@@ -40,7 +39,6 @@ Actualizado: 22/12/2026 07:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-22T02:40 enviado policiales:https://www.diariodemocracia.com/ciudad/chacabuco 
 - 2026-12-22T09:07 recibido web:ca15f185-2945-4784-b18c-ccbbff9270aa|x 
 - 2026-12-22T09:07 recibido web:1d2a183a-40d0-46a3-82cc-5ebe7710372d|x 
 - 2026-12-22T09:07 recibido web:b7e4735e-7dfb-4fd3-ac4b-c71c3eede562|x 
@@ -65,3 +63,4 @@ Actualizado: 22/12/2026 07:00 (hora AR) · ACTIVO
 - 2026-12-22T09:40 programado web:50de6ecc-c96d-4138-88aa-3959bc6af80c|x 
 - 2026-12-22T10:00 depurado web:edaed8e9-e586-4bdf-9cab-df696989b238|x no está en el carrusel del diario de hoy
 - 2026-12-22T10:00 programado web:79c9a373-dd84-4b3d-a793-47a007f18cf2|x 
+- 2026-12-22T10:20 programado web:ede287d9-edfa-4b31-8115-ecb4e2ad107e|x 
