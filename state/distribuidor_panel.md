@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 21/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 21/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-21)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,18 +8,18 @@ Actualizado: 21/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 18 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 19 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 4 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 25 con métricas · mediana vistas/impresiones 37 · likes 0
-- X · Reels del bot: 11 con métricas · mediana vistas/impresiones 43 · likes 0
-- X · Reels policiales: 7 con métricas · mediana vistas/impresiones 61 · likes 0
+- X · Reels del bot: 10 con métricas · mediana vistas/impresiones 42 · likes 0
+- X · Reels policiales: 6 con métricas · mediana vistas/impresiones 59.5 · likes 0
 - X · Notas web: 71 con métricas · mediana vistas/impresiones 28 · likes 0
 - TikTok · Recortes de entrevistas: 25 con métricas · mediana vistas/impresiones 209 · likes 1
 - TikTok · Reels del bot: 11 con métricas · mediana vistas/impresiones 392 · likes 3
@@ -35,7 +35,6 @@ Actualizado: 21/12/2026 23:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-21T17:20 recibido web:84a9d516-da0f-4d38-8e41-4c7894c60c8a|x 
 - 2026-12-21T17:20 depurado web:84a9d516-da0f-4d38-8e41-4c7894c60c8a|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-21T17:20 enviado entrevistas:job00440|x 
 - 2026-12-21T17:20 programado entrevistas:job00441|x 
@@ -60,3 +59,4 @@ Actualizado: 21/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-22T01:20 enviado bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|x 
 - 2026-12-22T02:20 recibido policiales:https://www.diariodemocracia.com/ciudad/chacabuco 
 - 2026-12-22T02:20 programado policiales:https://www.diariodemocracia.com/ciudad/chacabuco 
+- 2026-12-22T02:40 enviado policiales:https://www.diariodemocracia.com/ciudad/chacabuco 

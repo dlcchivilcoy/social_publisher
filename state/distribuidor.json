@@ -18,7 +18,7 @@
     "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-22T01:20:32.000Z"
+   "visto": "2026-12-22T02:40:40.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 18
+    "sent": 19
    },
    "pausado": false,
-   "visto": "2026-12-22T01:20:32.000Z"
+   "visto": "2026-12-22T02:40:40.000Z"
   }
  },
  "contenidos": {
@@ -1513,32 +1513,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-16_0137_01_chacabuco_una-nena-de-2-a-os-y-su-mam-ho.mp4",
    "volanta": "Accidente vial en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/A_KMWbFo8s4"
-  },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html": {
-   "categoria": "otro_policial",
-   "descripcion": "Ciro Enríquez Rodríguez fue hallado sin vida en una vivienda de Castelli y Azcuénaga. La autopsia confirmó que falleció a causa de las mordeduras de los canes, que pertenecían a su nieto y fueron trasladados al Refugio Canino municipal.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-12T02:01:20.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-un-jubilado-de-87-anos-murio-tras-ser-atacado-por-077725",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 9,
-   "radio_ok": true,
-   "texto_tiktok": "Un vecino de 87 años identificado como Ciro Enríquez Rodríguez fue hallado sin vida en una vivienda ubicada en las inmediaciones de las calles Castelli y Azcuénaga, en la localidad de Chacabuco.\n\nLa autopsia realizada al cuerpo confirmó que la causa del fallecimiento fueron las graves mordeduras provocadas por tres perros de raza pitbull que pertenecían a su nieto.\n\nTras el hecho, personal especializado trasladó a los animales al Refugio Canino de la Municipalidad, donde serán separados, mientras se programó la inhumación de los restos del jubilado para el sábado por la mañana en el cementerio local.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
-   "tipo": "video",
-   "titulo": "Un jubilado de 87 años murió tras ser atacado por tres perros pitbull en Chacabuco",
-   "urgente": false,
-   "video_bytes": 77703,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-12_0136_02_chacabuco_un-jubilado-de-87-a-os-muri-tr.mp4",
-   "volanta": "Tragedia en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/xNVTiUkgzyA"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-barrio-de-chacabuco.html": {
    "categoria": "robo",
@@ -4601,43 +4575,6 @@
    "titulo": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda",
    "urgente": false,
    "vence": "2026-12-14T02:15:02.000Z",
-   "video_bytes": 6190544,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1de961049eadffd8.mp4",
-   "viral": false
-  },
-  "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|x": {
-   "actualizado": "2026-12-12T02:40:14.000Z",
-   "buffer_id": "6b1caf71669944ad5facba35",
-   "clave": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4|x",
-   "creado": "2026-12-12T02:20:12.000Z",
-   "dueAt": "2026-12-12T02:22:10.000Z",
-   "enviado": "2026-12-12T02:22:18.820Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-12T02:15:02.000Z",
-   "id": "bot:video_matias-zucchi_mxjryn7tu02z_01.mp4",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2131575340598214740",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 2.33,
-    "impressions": 43,
-    "reactions": 0,
-    "reposts": 1
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
-   "noticia": "nota:chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda\n\nEl espacio permitirá ampliar actividades y promover la cultura. Además, durante el acto se presentó una muestra con piezas pertenecientes a coleccionistas.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda",
-   "urgente": false,
-   "vence": "2026-12-12T04:15:02.000Z",
    "video_bytes": 6190544,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_1de961049eadffd8.mp4",
    "viral": false
@@ -7888,43 +7825,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-16_0137_01_chacabuco_una-nena-de-2-a-os-y-su-mam-ho.mp4",
    "viral": false
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html|x": {
-   "actualizado": "2026-12-12T02:40:14.000Z",
-   "buffer_id": "6b1caf71f30f22d7069f9d19",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html|x",
-   "creado": "2026-12-12T02:20:12.000Z",
-   "dueAt": "2026-12-12T02:27:31.000Z",
-   "enviado": "2026-12-12T02:27:48.867Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-12T02:01:20.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/policiales-de-chacabuco-muerte-violenta.html",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2131576723967799353",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 62,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-un-jubilado-de-87-anos-murio-tras-ser-atacado-por-077725",
-   "noticia": "nota:chacabuco-un-jubilado-de-87-anos-murio-tras-ser-atacado-por-077725",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 9,
-   "texto": "Un jubilado de 87 años murió tras ser atacado por tres perros pitbull en Chacabuco\n\nCiro Enríquez Rodríguez fue hallado sin vida en una vivienda de Castelli y Azcuénaga.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-un-jubilado-de-87-anos-murio-tras-ser-atacado-por-077725",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Un jubilado de 87 años murió tras ser atacado por tres perros pitbull en Chacabuco",
-   "urgente": false,
-   "vence": "2026-12-12T04:01:20.000Z",
-   "video_bytes": 77703,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-12_0136_02_chacabuco_un-jubilado-de-87-a-os-muri-tr.mp4",
-   "viral": true
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-barrio-de-chacabuco.html|x": {
    "actualizado": "2026-12-14T09:00:20.000Z",
    "buffer_id": "",
@@ -8147,18 +8047,19 @@
    "viral": false
   },
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x": {
-   "actualizado": "2026-12-22T02:20:25.000Z",
+   "actualizado": "2026-12-22T02:40:40.000Z",
    "buffer_id": "6b29de698ce2727aa1143303",
    "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x",
    "creado": "2026-12-22T02:20:19.000Z",
    "dueAt": "2026-12-22T02:23:19.000Z",
+   "enviado": "2026-12-22T02:23:33.154Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T02:02:32.000Z",
    "id": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135199531113324664",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-tres-heridos-uno-grave-tras-un-fuerte-choque-de-motos-ac95c6",
    "noticia": "nota:chacabuco-tres-heridos-uno-grave-tras-un-fuerte-choque-de-motos-ac95c6",
    "origen": "policiales",
@@ -12213,14 +12114,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:111c5593-c774-4405-b667-b226e8e69865|x",
-   "cuando": "2026-12-14T02:00:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:1a1d4b2c-a212-466b-9e1b-3134e9f51245|x",
    "cuando": "2026-12-14T02:00:22.000Z",
@@ -16362,6 +16255,12 @@
    "cuando": "2026-12-22T02:20:25.000Z",
    "dueAt": "2026-12-22T02:23:19.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x",
+   "cuando": "2026-12-22T02:40:40.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135199531113324664"
   }
  ],
  "tandas": {
@@ -16399,7 +16298,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-22",
- "ultima_sync": "2026-12-22T01:20:32.000Z",
+ "ultima_sync": "2026-12-22T02:40:40.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -16574,7 +16473,6 @@
   "entrevistas:job00442": "2026-12-21T18:20:22.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
-  "policiales:https://9dejulio.diariotiempodigital.com/Policiales/actualidad/95811_robaron-una-moto-rouser-en-la-zona-de-levalle-al-100": "2026-11-22T02:40:14.000Z",
   "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/": "2026-11-23T02:20:14.000Z",
   "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/": "2026-11-24T02:40:13.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": "2026-12-17T09:00:22.000Z",
