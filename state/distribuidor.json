@@ -895,6 +895,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00442.mp4",
    "youtube_url": "https://youtu.be/NN8JMALne_c"
   },
+  "entrevistas:job00443": {
+   "descripcion": "Lucas Raggi, DT de Moquehuá, analizó la dramática clasificación por penales ante Colón en el fútbol de Chivilcoy. Destacó la fe del plantel y cómo sostuvieron el partido tras el empate agónico.",
+   "duracion_seg": null,
+   "entrevistado": "Lucas Raggi",
+   "generado": "2026-12-22T17:20:33.000Z",
+   "id": "entrevistas:job00443",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Lucas Raggi y el pase a la final de Moquehuá",
+   "urgente": false,
+   "video_bytes": 29083614,
+   "video_mb": 27.7,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00443.mp4",
+   "youtube_url": "https://youtu.be/5thVN4eLvD8"
+  },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": {
    "categoria": "accidente_vial",
    "descripcion": "Una motocicleta y un automóvil colisionaron en la esquina de Riobamba y Paso. Los dos ocupantes del rodado menor sufrieron lesiones y debieron ser hospitalizados.",
@@ -4300,11 +4321,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 30,
+  "con_metricas": 39,
   "disponible": true,
-  "enviados": 30,
+  "enviados": 39,
   "motivo": "",
-  "visto": "2026-12-21T17:20:19.000Z"
+  "visto": "2026-12-22T17:20:33.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -5003,14 +5024,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7721541290483109138",
    "metricas": {
-    "averageTimeWatched": 0,
+    "averageTimeWatched": 5.24,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 0.81,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 0,
-    "views": 0
+    "totalTimeWatched": 57.05,
+    "views": 494
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-handball-de-alsina-clasifico-a-un",
    "origen": "bot",
@@ -5044,7 +5065,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 137,
     "reactions": 0,
     "reposts": 0
    },
@@ -5078,6 +5099,16 @@
    "id": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7721866698063826184",
+   "metricas": {
+    "averageTimeWatched": 5.45,
+    "comments": 0,
+    "engagementRate": 2.27,
+    "reach": 0,
+    "reactions": 7,
+    "shares": 3,
+    "totalTimeWatched": 52.58,
+    "views": 440
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5107,12 +5138,12 @@
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135030306520412580",
    "metricas": {
-    "clicks": 0,
+    "clicks": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 6.52,
+    "impressions": 46,
+    "reactions": 1,
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
    "noticia": "nota:chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
@@ -5144,6 +5175,16 @@
    "id": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722114222112427265",
+   "metricas": {
+    "averageTimeWatched": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0,
+    "views": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-impulsan-la-restauracion-del-historico",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5172,6 +5213,14 @@
    "id": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135179960448864485",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-impulsan-la-restauracion-del-historico",
    "noticia": "nota:chivilcoy-cultura-chivilcoy-impulsan-la-restauracion-del-historico",
    "origen": "bot",
@@ -7146,6 +7195,16 @@
    "id": "entrevistas:job00440",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7721881493349469446",
+   "metricas": {
+    "averageTimeWatched": 5.29,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 23.37,
+    "views": 215
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7177,10 +7236,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 5.56,
+    "impressions": 18,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "",
    "noticia": "titulo:biaus-escuela-juliana-obras-ramon-reyna",
@@ -7212,6 +7271,16 @@
    "id": "entrevistas:job00441",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7721876281977081095",
+   "metricas": {
+    "averageTimeWatched": 3.24,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 16.18,
+    "views": 221
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7240,6 +7309,14 @@
    "id": "entrevistas:job00441",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135063463575585091",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 15,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:evalua-nahuel-operarse-rodilla-valle",
    "origen": "entrevistas",
@@ -7270,6 +7347,16 @@
    "id": "entrevistas:job00442",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7721871149751176449",
+   "metricas": {
+    "averageTimeWatched": 2.13,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 5.88,
+    "views": 121
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7298,6 +7385,14 @@
    "id": "entrevistas:job00442",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135078496921600156",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 6,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:avisos-empresa-funebres-nicolas-pico-silvina",
    "origen": "entrevistas",
@@ -7311,6 +7406,62 @@
    "vence": "2026-12-21T20:20:22.000Z",
    "video_bytes": 24627463,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00442.mp4",
+   "viral": false
+  },
+  "entrevistas:job00443|tiktok": {
+   "actualizado": "2026-12-22T17:20:33.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00443|tiktok",
+   "creado": "2026-12-22T17:20:33.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-22T17:20:33.000Z",
+   "id": "entrevistas:job00443",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Lucas Raggi y el pase a la final de Moquehuá\n\nLucas Raggi, DT de Moquehuá, analizó la dramática clasificación por penales ante Colón en el fútbol de Chivilcoy. Destacó la fe del plantel y cómo sostuvieron el partido tras el empate agónico.\n\nhttps://youtu.be/5thVN4eLvD8\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Lucas Raggi y el pase a la final de Moquehuá",
+   "urgente": false,
+   "vence": "2026-12-24T17:20:33.000Z",
+   "video_bytes": 29083614,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00443.mp4",
+   "viral": false
+  },
+  "entrevistas:job00443|x": {
+   "actualizado": "2026-12-22T17:20:34.000Z",
+   "buffer_id": "6b2ab1638172c626b19d258c",
+   "clave": "entrevistas:job00443|x",
+   "creado": "2026-12-22T17:20:33.000Z",
+   "dueAt": "2026-12-22T17:22:36.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-22T17:20:33.000Z",
+   "id": "entrevistas:job00443",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:final-lucas-moquehua-pase-raggi",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Lucas Raggi y el pase a la final de Moquehuá\n\nLucas Raggi, DT de Moquehuá, analizó la dramática clasificación por penales ante Colón en el fútbol de Chivilcoy. Destacó la fe del plantel y cómo sostuvieron el partido tras el empate agónico.\n\nhttps://youtu.be/5thVN4eLvD8",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Lucas Raggi y el pase a la final de Moquehuá",
+   "urgente": false,
+   "vence": "2026-12-22T19:20:33.000Z",
+   "video_bytes": 29083614,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00443.mp4",
    "viral": false
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x": {
@@ -7681,8 +7832,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 0.8,
+    "impressions": 125,
     "reactions": 0,
     "reposts": 0
    },
@@ -8241,6 +8392,14 @@
    "id": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135199531113324664",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-tres-heridos-uno-grave-tras-un-fuerte-choque-de-motos-ac95c6",
    "noticia": "nota:chacabuco-tres-heridos-uno-grave-tras-un-fuerte-choque-de-motos-ac95c6",
    "origen": "policiales",
@@ -8395,10 +8554,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 10.53,
+    "impressions": 19,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/rally-chivilcoy-el-campeonato-regional-celebro-la-coronacion-de-sus",
    "noticia": "nota:rally-chivilcoy-el-campeonato-regional-celebro-la-coronacion-de-sus",
@@ -8498,8 +8657,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 7.14,
+    "impressions": 14,
     "reactions": 0,
     "reposts": 0
    },
@@ -8574,10 +8733,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 6.25,
+    "impressions": 16,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/homenaje-al-maestro-luis-landriscina",
    "noticia": "nota:homenaje-al-maestro-luis-landriscina",
@@ -8612,8 +8771,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 9.52,
+    "impressions": 21,
     "reactions": 0,
     "reposts": 0
    },
@@ -8775,6 +8934,14 @@
    "ig_hora": "2026-12-22T09:57:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135313711690584285",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/ruta-5-violento-choque-entre-un-automovil-y-un-camion-en-jurisdiccion",
    "noticia": "nota:ruta-5-violento-choque-entre-un-automovil-y-un-camion-en-jurisdiccion",
    "origen": "web",
@@ -8805,6 +8972,14 @@
    "ig_hora": "2026-12-22T12:27:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135351586536759714",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/karting-victoria-para-el-piloto-chivilcoyano-bruno-viglietti-y",
    "noticia": "nota:karting-victoria-para-el-piloto-chivilcoyano-bruno-viglietti-y",
    "origen": "web",
@@ -8901,6 +9076,14 @@
    "ig_hora": "2026-12-22T09:12:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135302450265403513",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/rumbo-a-2027-chivilcoy-movimientos-en-el-tablero-politico-local",
    "noticia": "nota:rumbo-a-2027-chivilcoy-movimientos-en-el-tablero-politico-local",
    "origen": "web",
@@ -9010,10 +9193,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 11.36,
+    "impressions": 44,
+    "reactions": 2,
+    "reposts": 3
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/acto-de-colacion-chivilcoy-egreso-de-estudiantes-de-la-escuela-de",
    "noticia": "nota:acto-de-colacion-chivilcoy-egreso-de-estudiantes-de-la-escuela-de",
@@ -9138,6 +9321,14 @@
    "ig_hora": "2026-12-22T09:27:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135306352486396336",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/legislativo-local-chivilcoy-el-concejo-deliberante-convoco-a-la",
    "noticia": "nota:legislativo-local-chivilcoy-el-concejo-deliberante-convoco-a-la",
    "origen": "web",
@@ -9237,8 +9428,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 4.76,
+    "impressions": 21,
     "reactions": 0,
     "reposts": 0
    },
@@ -9757,6 +9948,14 @@
    "ig_hora": "2026-12-22T10:57:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135328811361222682",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/cierre-de-actividades-chivilcoy-hicimos-una-amistad-y-no-nos-podemos",
    "noticia": "nota:cierre-de-actividades-chivilcoy-hicimos-una-amistad-y-no-nos-podemos",
    "origen": "web",
@@ -9891,6 +10090,14 @@
    "ig_hora": "2026-12-22T10:27:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135321387468198262",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-y-sus-localidades-chivilcoy-telemedicina-consultas-online",
    "noticia": "nota:chivilcoy-y-sus-localidades-chivilcoy-telemedicina-consultas-online",
    "origen": "web",
@@ -10055,10 +10262,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 28.57,
+    "impressions": 21,
+    "reactions": 1,
+    "reposts": 2
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/cuch-untref-chivilcoy-nueva-entrega-de-titulos-correspondiente-a-la",
    "noticia": "nota:cuch-untref-chivilcoy-nueva-entrega-de-titulos-correspondiente-a-la",
@@ -10093,8 +10300,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 8.82,
+    "impressions": 34,
     "reactions": 0,
     "reposts": 0
    },
@@ -10196,8 +10403,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 5.26,
+    "impressions": 19,
     "reactions": 0,
     "reposts": 0
    },
@@ -10334,6 +10541,14 @@
    "ig_hora": "2026-12-22T11:27:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135336552909713544",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-mapa-completo-para-el-federal-a-2027-cuatro",
    "noticia": "nota:futbol-chivilcoy-mapa-completo-para-el-federal-a-2027-cuatro",
    "origen": "web",
@@ -10636,9 +10851,9 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reactions": 0,
+    "engagementRate": 2.73,
+    "impressions": 110,
+    "reactions": 2,
     "reposts": 0
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/reclamo-regional-tres-nuevas-muertes-en-48-horas-reavivan-el-pedido",
@@ -10699,6 +10914,14 @@
    "ig_hora": "2026-12-22T11:57:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135344036781117738",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-de-pietro-tras-la-consagracion-de-colon-este-equipo-no-se",
    "noticia": "nota:basquet-de-pietro-tras-la-consagracion-de-colon-este-equipo-no-se",
    "origen": "web",
@@ -10768,12 +10991,12 @@
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2134984773550416119",
    "metricas": {
-    "clicks": 0,
+    "clicks": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 9.09,
+    "impressions": 22,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-nacional-racing-se-hizo-fuerte-en-casa-y-bajo",
    "noticia": "nota:basquet-chivilcoy-liga-nacional-racing-se-hizo-fuerte-en-casa-y-bajo",
@@ -11002,7 +11225,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 12,
     "reactions": 0,
     "reposts": 0
    },
@@ -11440,6 +11663,14 @@
    "ig_hora": "2026-12-22T12:12:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135347811407282577",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-gimnasia-es-bicampeon-la-categoria-u13-se-quedo-con",
    "noticia": "nota:basquet-chivilcoy-gimnasia-es-bicampeon-la-categoria-u13-se-quedo-con",
    "origen": "web",
@@ -11470,6 +11701,14 @@
    "ig_hora": "2026-12-22T10:42:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135325036571472300",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/puesta-en-valor-chivilcoy-emocion-y-memoria-barrial-la-parroquia",
    "noticia": "nota:puesta-en-valor-chivilcoy-emocion-y-memoria-barrial-la-parroquia",
    "origen": "web",
@@ -11829,6 +12068,14 @@
    "ig_hora": "2026-12-22T12:42:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135355298248315384",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/atletismo-chivilcoy-mas-de-600-corredores-le-dieron-vida-a-la-tercera",
    "noticia": "nota:atletismo-chivilcoy-mas-de-600-corredores-le-dieron-vida-a-la-tercera",
    "origen": "web",
@@ -12313,6 +12560,14 @@
    "ig_hora": "2026-12-22T11:42:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135340199265685855",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-las-repercusiones-de-las-semifinales-del-torneo",
    "noticia": "nota:futbol-chivilcoy-las-repercusiones-de-las-semifinales-del-torneo",
    "origen": "web",
@@ -12503,6 +12758,14 @@
    "ig_hora": "2026-12-22T09:42:16.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135309936787705916",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/servicios-para-la-comunidad-chivilcoy-silvina-pico-detallo-los",
    "noticia": "nota:servicios-para-la-comunidad-chivilcoy-silvina-pico-detallo-los",
    "origen": "web",
@@ -12685,30 +12948,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:a619668d-1f5e-4694-aab5-5f78c08a1817|x",
-   "cuando": "2026-12-14T11:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132421342070804850"
-  },
-  {
-   "clave": "web:c7803730-d1f6-4094-be6c-3946d5eb85f8|x",
-   "cuando": "2026-12-14T11:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132428701467918573"
-  },
-  {
-   "clave": "web:7e9b72b4-1137-40cd-a3bb-1cafbfa88f03|x",
-   "cuando": "2026-12-14T12:20:28.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132436377497202991"
-  },
-  {
-   "clave": "web:8ed89210-69b5-4ae4-8cfb-30986b60428e|x",
-   "cuando": "2026-12-14T12:20:28.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132447772880072771"
-  },
   {
    "clave": "web:ca61cfd0-87f2-41f9-bf9d-90f3f6c8578b|x",
    "cuando": "2026-12-14T12:20:28.000Z",
@@ -16827,6 +17066,34 @@
    "cuando": "2026-12-22T13:20:19.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2135355298248315384"
+  },
+  {
+   "clave": "entrevistas:job00443",
+   "cuando": "2026-12-22T17:20:33.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00443|x",
+   "cuando": "2026-12-22T17:20:33.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00443|tiktok",
+   "cuando": "2026-12-22T17:20:33.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b2ab1638172c626b19d258c",
+   "clave": "entrevistas:job00443|x",
+   "cuando": "2026-12-22T17:20:35.000Z",
+   "dueAt": "2026-12-22T17:22:36.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17037,6 +17304,7 @@
   "entrevistas:job00440": "2026-12-21T17:00:26.000Z",
   "entrevistas:job00441": "2026-12-21T17:20:16.000Z",
   "entrevistas:job00442": "2026-12-21T18:20:22.000Z",
+  "entrevistas:job00443": "2026-12-22T17:20:33.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/": "2026-11-23T02:20:14.000Z",
