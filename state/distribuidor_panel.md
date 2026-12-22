@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 22/12/2026 06:20 (hora AR) · ACTIVO
+Actualizado: 22/12/2026 06:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-22)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 22/12/2026 06:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 1 | 5 | 8 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 6 | 7 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,14 +27,13 @@ Actualizado: 22/12/2026 06:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (9 esperando)
+## Cola propia (8 esperando)
 - X · Notas web · Chivilcoy: Más de 600 corredores le dieron vida a la tercera edición de ‘Bombero — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Victoria para el piloto chivilcoyano Bruno Viglietti y subcampeonato en la Clase — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: ¡Gimnasia es bicampeón! La categoría U13 se quedó con la Copa de Oro  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · De Pietro, tras la consagración de Colón: "Este equipo no se relajó en ningún mo — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Las repercusiones de las semifinales del Torneo Clausura: Moquehuá e  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Mapa completo para el Federal A 2027: cuatro históricos y debutantes  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: “Hicimos una amistad y no nos podemos separar”: el lado más humano de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Juliana Reyna: “Hacemos un buen balance. Siempre sabemos que falta y  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · Impulsan la restauración del histórico cine teatro de la Parroquia del Carmen — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -43,7 +42,6 @@ Actualizado: 22/12/2026 06:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-22T01:20 enviado bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|x 
 - 2026-12-22T02:20 recibido policiales:https://www.diariodemocracia.com/ciudad/chacabuco 
 - 2026-12-22T02:20 programado policiales:https://www.diariodemocracia.com/ciudad/chacabuco 
 - 2026-12-22T02:40 enviado policiales:https://www.diariodemocracia.com/ciudad/chacabuco 
@@ -68,3 +66,4 @@ Actualizado: 22/12/2026 06:20 (hora AR) · ACTIVO
 - 2026-12-22T09:08 programado web:56281646-9f58-4a6b-b224-eb03f1ffda32|x 
 - 2026-12-22T09:20 enviado web:21f6a674-6371-40f4-adb0-7afa9181fbb1|x 
 - 2026-12-22T09:20 programado web:b9350bb3-21ac-4f22-9a62-145f037067ba|x 
+- 2026-12-22T09:40 programado web:50de6ecc-c96d-4138-88aa-3959bc6af80c|x 
