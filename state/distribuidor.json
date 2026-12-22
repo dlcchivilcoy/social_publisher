@@ -18,7 +18,7 @@
     "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-22T18:40:20.000Z"
+   "visto": "2026-12-22T20:00:28.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 17
+    "sent": 19
    },
    "pausado": false,
-   "visto": "2026-12-22T18:40:20.000Z"
+   "visto": "2026-12-22T20:00:28.000Z"
   }
  },
  "contenidos": {
@@ -978,6 +978,27 @@
    "video_mb": 27.2,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00446.mp4",
    "youtube_url": "https://youtu.be/u8jZxXmyjx8"
+  },
+  "entrevistas:job00447": {
+   "descripcion": "El médico veterinario Juan Enrique Cartier, coordinador de Aprosan Chivilcoy, confirmó que más del 97 % de los productores locales seguirá vacunando a través del ente tradicional.",
+   "duracion_seg": null,
+   "entrevistado": "Juan Enrique Cartier",
+   "generado": "2026-12-22T20:00:27.000Z",
+   "id": "entrevistas:job00447",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Juan Enrique Cartier: Vacunación antiaftosa en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 27840732,
+   "video_mb": 26.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00447.mp4",
+   "youtube_url": "https://youtu.be/fbwUbRTls7c"
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": {
    "categoria": "accidente_vial",
@@ -7614,18 +7635,19 @@
    "viral": false
   },
   "entrevistas:job00445|x": {
-   "actualizado": "2026-12-22T18:40:21.000Z",
+   "actualizado": "2026-12-22T20:00:28.000Z",
    "buffer_id": "6b2ac41624912a5a0932d587",
    "clave": "entrevistas:job00445|x",
    "creado": "2026-12-22T18:40:18.000Z",
    "dueAt": "2026-12-22T18:42:48.000Z",
+   "enviado": "2026-12-22T18:43:08.557Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T18:40:18.000Z",
    "id": "entrevistas:job00445",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135446052920520727",
    "nota_url": "",
    "noticia": "titulo:amor-ataduras-emilia-festival-invita-romero",
    "origen": "entrevistas",
@@ -7670,18 +7692,19 @@
    "viral": false
   },
   "entrevistas:job00446|x": {
-   "actualizado": "2026-12-22T19:20:20.000Z",
+   "actualizado": "2026-12-22T20:00:28.000Z",
    "buffer_id": "6b2acd75ebc0fa7a71e71429",
    "clave": "entrevistas:job00446|x",
    "creado": "2026-12-22T19:20:18.000Z",
    "dueAt": "2026-12-22T19:22:10.000Z",
+   "enviado": "2026-12-22T19:22:21.673Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T19:20:18.000Z",
    "id": "entrevistas:job00446",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135455922621145451",
    "nota_url": "",
    "noticia": "titulo:desfinancio-educacion-garcia-nacion-sebastian-tecnica",
    "origen": "entrevistas",
@@ -7695,6 +7718,62 @@
    "vence": "2026-12-22T21:20:18.000Z",
    "video_bytes": 28505199,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00446.mp4",
+   "viral": false
+  },
+  "entrevistas:job00447|tiktok": {
+   "actualizado": "2026-12-22T20:00:27.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00447|tiktok",
+   "creado": "2026-12-22T20:00:27.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-22T20:00:27.000Z",
+   "id": "entrevistas:job00447",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Juan Enrique Cartier: Vacunación antiaftosa en Chivilcoy\n\nEl médico veterinario Juan Enrique Cartier, coordinador de Aprosan Chivilcoy, confirmó que más del 97 % de los productores locales seguirá vacunando a través del ente tradicional.\n\nhttps://youtu.be/fbwUbRTls7c\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Juan Enrique Cartier: Vacunación antiaftosa en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-24T20:00:27.000Z",
+   "video_bytes": 27840732,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00447.mp4",
+   "viral": false
+  },
+  "entrevistas:job00447|x": {
+   "actualizado": "2026-12-22T20:00:29.000Z",
+   "buffer_id": "6b2ad6e097b6cc55215549c4",
+   "clave": "entrevistas:job00447|x",
+   "creado": "2026-12-22T20:00:27.000Z",
+   "dueAt": "2026-12-22T20:02:42.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-22T20:00:27.000Z",
+   "id": "entrevistas:job00447",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:antiaftosa-cartier-chivilcoy-enrique-juan-vacunacion",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Juan Enrique Cartier: Vacunación antiaftosa en Chivilcoy\n\nEl médico veterinario Juan Enrique Cartier, coordinador de Aprosan Chivilcoy, confirmó que más del 97 % de los productores locales seguirá vacunando a través del ente tradicional.\n\nhttps://youtu.be/fbwUbRTls7c",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Juan Enrique Cartier: Vacunación antiaftosa en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-22T22:00:27.000Z",
+   "video_bytes": 27840732,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00447.mp4",
    "viral": false
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x": {
@@ -13182,47 +13261,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00414",
-   "cuando": "2026-12-14T17:00:30.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00414|x",
-   "cuando": "2026-12-14T17:00:38.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00414|tiktok",
-   "cuando": "2026-12-14T17:00:38.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b2020bbedc6a9429abc5a1b",
-   "clave": "entrevistas:job00414|x",
-   "cuando": "2026-12-14T17:00:44.000Z",
-   "dueAt": "2026-12-14T17:02:11.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00415",
-   "cuando": "2026-12-14T17:20:13.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00415|x",
-   "cuando": "2026-12-14T17:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00415|tiktok",
    "cuando": "2026-12-14T17:20:16.000Z",
    "estado": "pendiente",
@@ -17329,6 +17367,46 @@
    "cuando": "2026-12-22T19:20:21.000Z",
    "dueAt": "2026-12-22T19:22:10.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00447",
+   "cuando": "2026-12-22T20:00:28.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00447|x",
+   "cuando": "2026-12-22T20:00:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00447|tiktok",
+   "cuando": "2026-12-22T20:00:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00445|x",
+   "cuando": "2026-12-22T20:00:29.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135446052920520727"
+  },
+  {
+   "clave": "entrevistas:job00446|x",
+   "cuando": "2026-12-22T20:00:29.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135455922621145451"
+  },
+  {
+   "buffer_id": "6b2ad6e097b6cc55215549c4",
+   "clave": "entrevistas:job00447|x",
+   "cuando": "2026-12-22T20:00:32.000Z",
+   "dueAt": "2026-12-22T20:02:42.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17366,7 +17444,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-22",
- "ultima_sync": "2026-12-22T18:40:20.000Z",
+ "ultima_sync": "2026-12-22T20:00:28.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -17543,6 +17621,7 @@
   "entrevistas:job00444": "2026-12-22T18:00:41.000Z",
   "entrevistas:job00445": "2026-12-22T18:40:18.000Z",
   "entrevistas:job00446": "2026-12-22T19:20:18.000Z",
+  "entrevistas:job00447": "2026-12-22T20:00:27.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/": "2026-11-23T02:20:14.000Z",
