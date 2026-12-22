@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 21/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 21/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-21)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 21/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 12 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -35,8 +35,6 @@ Actualizado: 21/12/2026 23:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-21T17:20 recibido entrevistas:job00441|x 
-- 2026-12-21T17:20 recibido entrevistas:job00441|tiktok 
 - 2026-12-21T17:20 recibido web:84a9d516-da0f-4d38-8e41-4c7894c60c8a|x 
 - 2026-12-21T17:20 depurado web:84a9d516-da0f-4d38-8e41-4c7894c60c8a|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-21T17:20 enviado entrevistas:job00440|x 
@@ -60,3 +58,5 @@ Actualizado: 21/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-22T01:00 recibido web:155f0287-c874-439b-8990-af5a64323eb8|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-22T01:00 programado bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|x 
 - 2026-12-22T01:20 enviado bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|x 
+- 2026-12-22T02:20 recibido policiales:https://www.diariodemocracia.com/ciudad/chacabuco 
+- 2026-12-22T02:20 programado policiales:https://www.diariodemocracia.com/ciudad/chacabuco 

@@ -1748,6 +1748,32 @@
    "volanta": "Vuelco en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/AL-kW4Jg2v8"
   },
+  "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e": {
+   "categoria": "accidente_vial",
+   "descripcion": "El brutal impacto entre dos rodados ocurrió en la madrugada del lunes 21 de diciembre de 2026 en Soler y Pueyrredón. Tres personas fueron hospitalizadas, entre ellas un conductor en terapia intensiva.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-22T02:02:32.000Z",
+   "id": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-tres-heridos-uno-grave-tras-un-fuerte-choque-de-motos-ac95c6",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento choque entre dos motocicletas dejó este lunes tres heridos en la ciudad de Chacabuco.\n\nEl impacto sucedió cerca de las 4 de la madrugada en el cruce de las calles Soler y Pueyrredón.\n\nLos rodados involucrados fueron una Zanella ZR 150 y una Gilera 110.\n\nA raíz del fuerte impacto, los involucrados requirieron asistencia médica de urgencia en el lugar.\n\nTodos los heridos debieron ser trasladados en ambulancia hacia el Hospital Municipal para su atención.\n\nEl conductor de la primera moto quedó internado en terapia intensiva con traumatismo de cráneo.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #Transito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Dos motociclistas graves tras un violento choque en Chacabuco",
+   "urgente": false,
+   "video_bytes": 96594,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-22_0135_05_chacabuco_dos-motociclistas-graves-tras-.mp4",
+   "volanta": "Siniestro vial en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/lfP_H4rFrNA"
+  },
   "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel": {
    "categoria": "judicial",
    "descripcion": "Durante los alegatos de clausura del juicio por el fallecimiento de Ramiro Albornoz, ocurrido en febrero de 2024, la fiscalía y la querella solicitaron la pena efectiva y una década de inhabilitación para conducir.",
@@ -3452,25 +3478,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-servicios-chivilcoy-el-municipio-incorporo-una",
    "volanta": "Chivilcoy · Servicios"
-  },
-  "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6": {
-   "categoria": "",
-   "descripcion": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda La Asociación Civil Coleccionistas de Chivilcoy inauguró su nueva sede, ubicada en avenida Avellaneda 118, un espacio que permitirá ampliar sus actividades y continuar promoviendo el coleccionismo, la cultura y la preservación de objetos que forman parte de la historia. Durante el acto, el presidente de la institución, Marcelo Beccaria, repasó el camino recorrido desde los primeros encuentros y muestras organizadas en...",
-   "generado": "2026-12-12T02:12:53.473Z",
-   "id": "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_71ac2731958e4b608afef058c1a8e05a~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
-   "volanta": "Chivilcoy · Cultura"
   },
   "web:bea7a4bb-43ec-441b-a5b3-b28dc602481d": {
    "categoria": "",
@@ -8139,6 +8146,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_07_chacabuco_volc-una-tolva-con-semillas-de.mp4",
    "viral": false
   },
+  "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x": {
+   "actualizado": "2026-12-22T02:20:25.000Z",
+   "buffer_id": "6b29de698ce2727aa1143303",
+   "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x",
+   "creado": "2026-12-22T02:20:19.000Z",
+   "dueAt": "2026-12-22T02:23:19.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-22T02:02:32.000Z",
+   "id": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-tres-heridos-uno-grave-tras-un-fuerte-choque-de-motos-ac95c6",
+   "noticia": "nota:chacabuco-tres-heridos-uno-grave-tras-un-fuerte-choque-de-motos-ac95c6",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Dos motociclistas graves tras un violento choque en Chacabuco\n\nTres personas fueron hospitalizadas tras un brutal impacto entre dos rodados en Soler y Pueyrredón. Un conductor quedó internado en terapia intensiva.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-tres-heridos-uno-grave-tras-un-fuerte-choque-de-motos-ac95c6",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Dos motociclistas graves tras un violento choque en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-22T04:02:32.000Z",
+   "video_bytes": 96594,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-22_0135_05_chacabuco_dos-motociclistas-graves-tras-.mp4",
+   "viral": false
+  },
   "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel|x": {
    "actualizado": "2026-12-12T09:00:19.000Z",
    "buffer_id": "",
@@ -11133,31 +11168,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6|x": {
-   "actualizado": "2026-12-12T02:20:12.000Z",
-   "buffer_id": "",
-   "clave": "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6|x",
-   "creado": "2026-12-12T02:20:12.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-12T02:12:53.473Z",
-   "id": "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
-   "noticia": "nota:chivilcoy-cultura-coleccionistas-de-chivilcoy-inauguro-su-nueva-sede",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Coleccionistas de Chivilcoy inauguró su nueva sede en avenida Avellaneda",
-   "urgente": false,
-   "vence": "2026-12-12T06:12:53.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:bea7a4bb-43ec-441b-a5b3-b28dc602481d|x": {
    "actualizado": "2026-12-18T10:40:18.000Z",
    "buffer_id": "6b24f7cd4242b7afb63e2ecc",
@@ -12203,21 +12213,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b1f4453cc218f1d97dc25c6",
-   "clave": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x",
-   "cuando": "2026-12-14T01:20:19.000Z",
-   "dueAt": "2026-12-14T01:22:54.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:1a1d4b2c-a212-466b-9e1b-3134e9f51245|x",
-   "cuando": "2026-12-14T02:00:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:111c5593-c774-4405-b667-b226e8e69865|x",
    "cuando": "2026-12-14T02:00:22.000Z",
@@ -16352,6 +16347,21 @@
    "cuando": "2026-12-22T01:20:32.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2135179960448864485"
+  },
+  {
+   "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x",
+   "cuando": "2026-12-22T02:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b29de698ce2727aa1143303",
+   "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x",
+   "cuando": "2026-12-22T02:20:25.000Z",
+   "dueAt": "2026-12-22T02:23:19.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -16425,7 +16435,6 @@
   "bot:video_claudia_mxmfve4mewz4_01.mp4": "2026-12-13T23:20:15.000Z",
   "bot:video_claudia_mxs2lfo4enz1_01.mp4": "2026-12-17T22:00:23.000Z",
   "bot:video_claudia_mxtmbgc3ldw4_01.mp4": "2026-12-18T23:45:29.000Z",
-  "bot:video_matias-zucchi_mwr66auc1o7g_01.mp4": "2026-11-22T02:00:23.000Z",
   "bot:video_matias-zucchi_mwscbcaibvm2_01.mp4": "2026-11-22T21:40:18.000Z",
   "bot:video_matias-zucchi_mwtacmnt6ylu_01.mp4": "2026-11-23T13:20:13.000Z",
   "bot:video_matias-zucchi_mwva3xndaqua_01.mp4": "2026-11-25T00:00:19.000Z",
@@ -16626,14 +16635,12 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/dano-incendiario-en-la-noche-de.html": "2026-11-23T09:00:30.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/dos-salidas-de-bomberos-por-emergencias.html": "2026-11-28T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/emergencia-y-choque-en-chacabuco.html": "2026-11-22T09:00:16.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/11/hallazgo-en-un-descampado-de-chacabuco.html": "2026-11-22T02:20:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/llamativo-intento-de-suplantacion-de.html": "2026-11-22T09:00:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html": "2026-11-30T09:00:17.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/mas-datos-de-un-accidente-ocurrido-en.html": "2026-11-26T02:40:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/noche21112026.html": "2026-11-23T09:00:30.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/nuevo21112026.html": "2026-11-22T09:00:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/rescate-en-un-campo-de-junin.html": "2026-11-25T09:00:19.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/11/tragedia-en-una-obra-en-construccion-en.html": "2026-11-22T02:20:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html": "2026-12-18T02:20:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html": "2026-12-21T02:40:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": "2026-12-05T02:20:13.000Z",
@@ -16670,6 +16677,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html": "2026-12-17T09:00:22.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch": "2026-12-18T02:40:23.000Z",
+  "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e": "2026-12-22T02:20:19.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna": "2026-11-24T09:00:22.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348453-apunalaron-a-un-joven-en-calle-belgrano-y-aprehend": "2026-11-24T02:20:22.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348457-aprehendieron-a-un-menor-de-15-anos-por-el-robo-de": "2026-11-24T02:20:22.000Z",
@@ -16837,7 +16845,6 @@
   "web:4df76dac-c10e-4473-82f5-03f3255f7eb3": "2026-12-02T09:19:27.000Z",
   "web:4fb94b58-2605-4cbb-bc3e-7533aa38482b": "2026-12-02T09:19:27.000Z",
   "web:50a068ec-ce2e-41c7-8252-887d0753db9e": "2026-12-01T09:09:13.000Z",
-  "web:50ef56fd-4c47-4dfd-b6a7-6c243fec43e7": "2026-11-22T02:00:23.000Z",
   "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551": "2026-12-08T09:20:17.000Z",
   "web:51250292-3f3e-4b65-8aa7-227449825ad0": "2026-11-25T23:40:16.000Z",
   "web:5162e6cd-e108-4256-af2d-a246c9d8c866": "2026-11-29T00:40:13.000Z",
