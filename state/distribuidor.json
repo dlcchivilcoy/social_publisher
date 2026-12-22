@@ -18,7 +18,7 @@
     "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-21T22:40:17.000Z"
+   "visto": "2026-12-22T01:20:32.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 18
    },
    "pausado": false,
-   "visto": "2026-12-21T22:40:17.000Z"
+   "visto": "2026-12-22T01:20:32.000Z"
   }
  },
  "contenidos": {
@@ -5034,18 +5034,19 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|x": {
-   "actualizado": "2026-12-22T01:00:31.000Z",
+   "actualizado": "2026-12-22T01:20:32.000Z",
    "buffer_id": "6b29cbb057f52dcb11e9fb68",
    "clave": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|x",
    "creado": "2026-12-22T01:00:25.000Z",
    "dueAt": "2026-12-22T01:02:23.000Z",
+   "enviado": "2026-12-22T01:05:47.167Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-22T00:55:17.000Z",
    "id": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135179960448864485",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-impulsan-la-restauracion-del-historico",
    "noticia": "nota:chivilcoy-cultura-chivilcoy-impulsan-la-restauracion-del-historico",
    "origen": "bot",
@@ -12203,14 +12204,6 @@
  },
  "registro": [
   {
-   "clave": "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f|x",
-   "cuando": "2026-12-14T01:20:18.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
    "buffer_id": "6b1f4453cc218f1d97dc25c6",
    "clave": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x",
    "cuando": "2026-12-14T01:20:19.000Z",
@@ -16353,6 +16346,12 @@
    "cuando": "2026-12-22T01:00:32.000Z",
    "dueAt": "2026-12-22T01:02:23.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|x",
+   "cuando": "2026-12-22T01:20:32.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135179960448864485"
   }
  ],
  "tandas": {
@@ -16390,7 +16389,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-22",
- "ultima_sync": "2026-12-21T22:40:17.000Z",
+ "ultima_sync": "2026-12-22T01:20:32.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
