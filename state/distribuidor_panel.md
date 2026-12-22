@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 22/12/2026 16:00 (hora AR) · ACTIVO
+Actualizado: 22/12/2026 16:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-22)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 22/12/2026 16:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (4 esperando)
+- TikTok · Recortes de entrevistas · Sebastián García: "Nación desfinanció la educación técnica" — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Emilia Romero invita al festival de Amor Sin Ataduras — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Lorena Frisco: Indacochea hoy tiene tres habitantes — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Lucas Raggi y el pase a la final de Moquehuá — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -37,10 +38,6 @@ Actualizado: 22/12/2026 16:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-22T11:20 programado web:ca15f185-2945-4784-b18c-ccbbff9270aa|x 
-- 2026-12-22T12:00 enviado web:50de6ecc-c96d-4138-88aa-3959bc6af80c|x 
-- 2026-12-22T12:00 enviado web:79c9a373-dd84-4b3d-a793-47a007f18cf2|x 
-- 2026-12-22T12:00 enviado web:8c0ef3d5-3d46-460a-ac4a-609fe9582044|x 
 - 2026-12-22T12:00 enviado web:b9350bb3-21ac-4f22-9a62-145f037067ba|x 
 - 2026-12-22T12:00 enviado web:ede287d9-edfa-4b31-8115-ecb4e2ad107e|x 
 - 2026-12-22T13:00 programado bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|tiktok 
@@ -62,3 +59,7 @@ Actualizado: 22/12/2026 16:00 (hora AR) · ACTIVO
 - 2026-12-22T18:40 recibido entrevistas:job00445|tiktok 
 - 2026-12-22T18:40 enviado entrevistas:job00444|x 
 - 2026-12-22T18:40 programado entrevistas:job00445|x 
+- 2026-12-22T19:20 entrevista_aprobada entrevistas:job00446 
+- 2026-12-22T19:20 recibido entrevistas:job00446|x 
+- 2026-12-22T19:20 recibido entrevistas:job00446|tiktok 
+- 2026-12-22T19:20 programado entrevistas:job00446|x 
