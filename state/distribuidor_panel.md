@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 10:40 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 11:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,20 +9,20 @@ Actualizado: 23/12/2026 10:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 13 | 2 | 0 | 0 | 0 | 1 |
+| Notas web | X | 15 | 15 | 0 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 20 enviadas + 1 programadas de 100 por día
+- X: conectado · Buffer: 21 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 27 con métricas · mediana vistas/impresiones 34 · likes 0
-- X · Reels del bot: 10 con métricas · mediana vistas/impresiones 48.5 · likes 0
+- X · Reels del bot: 9 con métricas · mediana vistas/impresiones 48 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 61 · likes 0
 - X · Notas web: 84 con métricas · mediana vistas/impresiones 27 · likes 0
 - TikTok · Recortes de entrevistas: 28 con métricas · mediana vistas/impresiones 212 · likes 1
-- TikTok · Reels del bot: 12 con métricas · mediana vistas/impresiones 410 · likes 3.5
+- TikTok · Reels del bot: 10 con métricas · mediana vistas/impresiones 416 · likes 4
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
@@ -34,8 +34,6 @@ Actualizado: 23/12/2026 10:40 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T09:20 enviado web:a4a04ee6-55d3-4816-a910-3d557e4de19f|x 
-- 2026-12-23T09:20 programado web:0c9880d3-632d-4d7b-94bf-e398229cb999|x 
 - 2026-12-23T09:40 programado web:b5802184-6931-407c-86cd-b6f3c219aada|x 
 - 2026-12-23T10:00 programado web:12ba4dbe-fd5f-4f35-9e9d-7fd35a36e0f3|x 
 - 2026-12-23T10:20 enviado web:406b3cfc-743f-4d4f-9d05-f452f757f12a|x 
@@ -59,3 +57,5 @@ Actualizado: 23/12/2026 10:40 (hora AR) · ACTIVO
 - 2026-12-23T13:00 recibido web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x 
 - 2026-12-23T13:00 programado web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x 
 - 2026-12-23T13:40 depurado web:1a646d65-471f-4aa1-8b70-2fef77938c62|x no está en el carrusel del diario de hoy
+- 2026-12-23T14:00 enviado web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x 
+- 2026-12-23T14:00 enviado web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x 

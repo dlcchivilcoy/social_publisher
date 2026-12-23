@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-23T12:40:40.000Z"
+   "visto": "2026-12-23T14:00:27.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,56 +26,14 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 1,
-    "sent": 20
+    "scheduled": 0,
+    "sent": 21
    },
    "pausado": false,
-   "visto": "2026-12-23T12:40:40.000Z"
+   "visto": "2026-12-23T14:00:27.000Z"
   }
  },
  "contenidos": {
-  "bot:video_claudia_mxls9f2dc4xr_01.mp4": {
-   "descripcion": "Se puso en marcha la segunda edición del Triatlón Chivilcoy.\n\nLa competencia deportiva inició formalmente en nuestra ciudad, convocando nuevamente a la actividad vinculada a esta disciplina combinada.",
-   "duracion_seg": 43.6,
-   "generado": "2026-12-13T12:10:23.000Z",
-   "id": "bot:video_claudia_mxls9f2dc4xr_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Comenzó la segunda edición del Triatlon Chivilcoy",
-   "urgente": false,
-   "video_bytes": 14468714,
-   "video_mb": 13.8,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_828b2865366c7ddc.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/jQgR5ktshgU"
-  },
-  "bot:video_claudia_mxlt0dwuwr2o_01.mp4": {
-   "descripcion": "Se confirmaron las distancias oficiales para una nueva edición del Triatlón Chivilcoy.\n\nLa competencia deportiva incluirá tres modalidades consecutivas para los participantes.\n\nLa prueba comenzará con 750 metros de natación, continuará con un tramo de 20 kilómetros de ciclismo y culminará con 5 kilómetros de running.",
-   "duracion_seg": 22.2,
-   "generado": "2026-12-13T12:29:01.000Z",
-   "id": "bot:video_claudia_mxlt0dwuwr2o_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Presentaron las distancias para una nueva edición del triatlón",
-   "urgente": false,
-   "video_bytes": 4428054,
-   "video_mb": 4.2,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_469cb67c17d4762d.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/yEvD1ASxC_A"
-  },
   "bot:video_claudia_mxlvm25bcxkc_01.mp4": {
    "descripcion": "Se disputa la definición del Triangular Final correspondiente a la categoría Sub 17 Femenino, certamen que reúne a destacados equipos de la región.\n\nEn esta instancia decisiva de la competencia se miden el Club Atlético Argentino de Chivilcoy, Gimnasia de Pergamino y Sportivo Rojas, buscando consagrarse en la categoría.",
    "duracion_seg": 83.3,
@@ -4594,25 +4552,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/adhesion-paro-de-la-cgt-la-bancaria-de-chivilcoy-se-suma-al-cese-de",
    "volanta": "Adhesión"
   },
-  "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Argentino disputa el Triangular Final Sub 17 Femenino Triangular Final Sub 17 Femenino con la participación de Argentino de Chivilcoy, Gimnasia de Pergamino y Sportivo Rojas.",
-   "generado": "2026-12-13T13:41:52.922Z",
-   "id": "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_51513029a85248c7be3c10f4ffca49c3~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Argentino disputa el Triangular Final Sub 17 Femenino",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
-   "volanta": "Chivilcoy · Deportes"
-  },
   "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f": {
    "categoria": "",
    "descripcion": "Chocó una camioneta que transportaba material radiactivo en el peaje Dos hombres sufrieron lesiones leves tras impactar contra una estructura de hormigón en el Acceso Oeste. Se solicitó la intervención de la Policía Ecológica para evaluar la carga. Una Renault Oroch que, según la información policial difundida, transportaba iridio-192 chocó este miércoles por la tarde contra una defensa de hormigón del peaje del Acceso Oeste, a la altura del kilómetro 57,200, en Luján. El vehículo circulaba...",
@@ -4667,121 +4606,6 @@
   }
  },
  "publicaciones": {
-  "bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok": {
-   "actualizado": "2026-12-13T13:40:22.000Z",
-   "buffer_id": "6b1e96ed4e5641fbccc1e3f0",
-   "categoria": "",
-   "clave": "bot:video_claudia_mxls9f2dc4xr_01.mp4|tiktok",
-   "creado": "2026-12-13T12:20:20.000Z",
-   "dueAt": "2026-12-13T13:23:28.000Z",
-   "enviado": "2026-12-13T13:25:13.278Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-13T12:10:23.000Z",
-   "id": "bot:video_claudia_mxls9f2dc4xr_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7718778696496139541",
-   "metricas": {
-    "averageTimeWatched": 3.56,
-    "comments": 0,
-    "engagementRate": 0.59,
-    "reach": 0,
-    "reactions": 2,
-    "shares": 0,
-    "totalTimeWatched": 21.32,
-    "views": 338
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Comenzó la segunda edición del Triatlon Chivilcoy\n\nSe puso en marcha la segunda edición del Triatlón Chivilcoy. La competencia deportiva inició formalmente en nuestra ciudad, convocando nuevamente a la actividad vinculada a esta disciplina combinada.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Comenzó la segunda edición del Triatlon Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-15T12:10:23.000Z",
-   "video_bytes": 14468714,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_828b2865366c7ddc.mp4",
-   "viral": false
-  },
-  "bot:video_claudia_mxlt0dwuwr2o_01.mp4|tiktok": {
-   "actualizado": "2026-12-13T13:40:22.000Z",
-   "buffer_id": "6b1e96e84e5641fbccc1dcd1",
-   "categoria": "",
-   "clave": "bot:video_claudia_mxlt0dwuwr2o_01.mp4|tiktok",
-   "creado": "2026-12-13T12:40:14.000Z",
-   "dueAt": "2026-12-13T13:03:51.000Z",
-   "enviado": "2026-12-13T13:06:49.537Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-13T12:29:01.000Z",
-   "id": "bot:video_claudia_mxlt0dwuwr2o_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7718774151544065332",
-   "metricas": {
-    "averageTimeWatched": 5.49,
-    "comments": 0,
-    "engagementRate": 0.7,
-    "reach": 0,
-    "reactions": 3,
-    "shares": 0,
-    "totalTimeWatched": 37.8,
-    "views": 428
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Presentaron las distancias para una nueva edición del triatlón\n\nSe confirmaron las distancias oficiales para una nueva edición del Triatlón Chivilcoy. La competencia deportiva incluirá tres modalidades consecutivas para los participantes. La prueba comenzará con 750 metros de natación, continuará con un tramo de 20 kilómetros de ciclismo y culminará con 5 kilómetros de running.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Presentaron las distancias para una nueva edición del triatlón",
-   "urgente": false,
-   "vence": "2026-12-15T12:29:01.000Z",
-   "video_bytes": 4428054,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_469cb67c17d4762d.mp4",
-   "viral": false
-  },
-  "bot:video_claudia_mxlt0dwuwr2o_01.mp4|x": {
-   "actualizado": "2026-12-13T13:40:22.000Z",
-   "buffer_id": "6b1e9231bee0e9daaedde900",
-   "clave": "bot:video_claudia_mxlt0dwuwr2o_01.mp4|x",
-   "creado": "2026-12-13T12:40:14.000Z",
-   "dueAt": "2026-12-13T12:42:32.000Z",
-   "enviado": "2026-12-13T12:42:48.485Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-13T12:29:01.000Z",
-   "id": "bot:video_claudia_mxlt0dwuwr2o_01.mp4",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2132093880916906419",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 53,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una",
-   "noticia": "nota:chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Presentaron las distancias para una nueva edición del triatlón\n\nEl Triatlón Chivilcoy tendrá tres modalidades consecutivas. La competencia incluirá 750 metros de natación, 20 kilómetros de ciclismo y 5 kilómetros de running.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Presentaron las distancias para una nueva edición del triatlón",
-   "urgente": false,
-   "vence": "2026-12-13T14:29:01.000Z",
-   "video_bytes": 4428054,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_469cb67c17d4762d.mp4",
-   "viral": false
-  },
   "bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok": {
    "actualizado": "2026-12-13T21:20:21.000Z",
    "buffer_id": "6b1f0763cc218f1d97ca0702",
@@ -10641,19 +10465,20 @@
    "viral": false
   },
   "web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x": {
-   "actualizado": "2026-12-23T11:20:18.000Z",
+   "actualizado": "2026-12-23T14:00:27.000Z",
    "buffer_id": "6b2bae720b284fb40bd5c428",
    "clave": "web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x",
    "creado": "2026-12-23T09:05:45.000Z",
    "dueAt": "2026-12-23T12:40:52.000Z",
+   "enviado": "2026-12-23T12:41:04.162Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-23T09:04:09.106Z",
    "id": "web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f",
    "ig_hora": "2026-12-23T12:40:29.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135717321826062515",
    "nota_url": "https://www.diariolacampaña.com.ar/n/categorias-sub-14-y-sub-16-el-hockey-del-club-social-moquehua-dijo",
    "noticia": "nota:categorias-sub-14-y-sub-16-el-hockey-del-club-social-moquehua-dijo",
    "origen": "web",
@@ -13718,18 +13543,19 @@
    "viral": false
   },
   "web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x": {
-   "actualizado": "2026-12-23T13:00:27.000Z",
+   "actualizado": "2026-12-23T14:00:27.000Z",
    "buffer_id": "6b2bc5f2ddcefce61a01d304",
    "clave": "web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x",
    "creado": "2026-12-23T13:00:23.000Z",
    "dueAt": "2026-12-23T13:03:41.000Z",
+   "enviado": "2026-12-23T13:06:46.164Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-23T12:40:43.969Z",
    "id": "web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135723789136674819",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-adjudicatarios-del-barrio-san-ceferino-3",
    "noticia": "nota:chivilcoy-sociedad-chivilcoy-adjudicatarios-del-barrio-san-ceferino-3",
    "origen": "web",
@@ -13821,31 +13647,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450|x": {
-   "actualizado": "2026-12-13T14:00:19.000Z",
-   "buffer_id": "",
-   "clave": "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450|x",
-   "creado": "2026-12-13T14:00:19.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-13T13:41:52.922Z",
-   "id": "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
-   "noticia": "nota:chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Argentino disputa el Triangular Final Sub 17 Femenino",
-   "urgente": false,
-   "vence": "2026-12-13T17:41:52.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x": {
    "actualizado": "2026-12-17T16:40:20.000Z",
    "buffer_id": "",
@@ -13875,18 +13676,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:023373a0-ccb8-4fe3-9e2d-fe3dd5e2f283|x",
-   "cuando": "2026-12-15T10:00:23.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
-   "clave": "web:88454a99-b325-4cef-a714-9ff33566455a|x",
-   "cuando": "2026-12-15T10:00:23.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
   {
    "clave": "web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd|x",
    "cuando": "2026-12-15T10:00:23.000Z",
@@ -18015,6 +17804,18 @@
    "cuando": "2026-12-23T13:40:21.000Z",
    "evento": "depurado",
    "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x",
+   "cuando": "2026-12-23T14:00:33.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135717321826062515"
+  },
+  {
+   "clave": "web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x",
+   "cuando": "2026-12-23T14:00:33.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135723789136674819"
   }
  ],
  "tandas": {
@@ -18052,7 +17853,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-23",
- "ultima_sync": "2026-12-23T12:40:40.000Z",
+ "ultima_sync": "2026-12-23T14:00:27.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
