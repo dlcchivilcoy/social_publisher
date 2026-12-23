@@ -1,10 +1,10 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 15:40 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 16:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 3 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
@@ -38,8 +38,6 @@ Actualizado: 23/12/2026 15:40 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T13:00 programado web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x 
-- 2026-12-23T13:40 depurado web:1a646d65-471f-4aa1-8b70-2fef77938c62|x no está en el carrusel del diario de hoy
 - 2026-12-23T14:00 enviado web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x 
 - 2026-12-23T14:00 enviado web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x 
 - 2026-12-23T15:40 recibido web:1a70af10-c07c-4761-afb6-4ebb8a1d4330|x 
@@ -63,3 +61,5 @@ Actualizado: 23/12/2026 15:40 (hora AR) · ACTIVO
 - 2026-12-23T18:20 recibido entrevistas:job00450|x 
 - 2026-12-23T18:20 recibido entrevistas:job00450|tiktok 
 - 2026-12-23T18:20 programado entrevistas:job00450|x 
+- 2026-12-23T19:00 enviado entrevistas:job00449|x 
+- 2026-12-23T19:00 enviado entrevistas:job00450|x 
