@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 07:40 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 08:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 23/12/2026 07:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 5 | 6 | 3 | 0 | 0 | 0 |
+| Notas web | X | 15 | 5 | 8 | 1 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,18 +27,14 @@ Actualizado: 23/12/2026 07:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (1 esperando)
 - X · Notas web · El hockey del Club Social Moquehuá dijo presente en el Torneo Nacional de Mar de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: 24° Fiesta Anual: Una noche de emociones, premios históricos y un bal — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Liga Argentina: Con el sello de Alejo Barrales, Ciclista cerró el 2026 con un tr — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T09:06 recibido web:12ba4dbe-fd5f-4f35-9e9d-7fd35a36e0f3|x 
-- 2026-12-23T09:06 recibido web:b5802184-6931-407c-86cd-b6f3c219aada|x 
 - 2026-12-23T09:06 recibido web:0c9880d3-632d-4d7b-94bf-e398229cb999|x 
 - 2026-12-23T09:06 recibido web:7101766b-181c-4ab7-bd87-396248b8c3bc|x 
 - 2026-12-23T09:06 recibido web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d|x 
@@ -62,3 +58,5 @@ Actualizado: 23/12/2026 07:40 (hora AR) · ACTIVO
 - 2026-12-23T10:20 enviado web:aef53369-99ff-4b6c-96fe-d3c07fc5880e|x 
 - 2026-12-23T10:20 programado web:1aa4e718-b0bc-462a-a726-173492694f7b|x 
 - 2026-12-23T10:40 programado web:37ec66a8-2d56-4611-ac20-0bfc66d4a021|x 
+- 2026-12-23T11:00 programado web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987|x 
+- 2026-12-23T11:00 programado web:c076cbcb-62cc-41f3-bcd3-10a98fadab41|x 
