@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 06:40 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 07:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 23/12/2026 06:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 1 | 7 | 6 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 8 | 5 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,20 +27,18 @@ Actualizado: 23/12/2026 06:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (6 esperando)
+## Cola propia (5 esperando)
 - X · Notas web · El hockey del Club Social Moquehuá dijo presente en el Torneo Nacional de Mar de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: 24° Fiesta Anual: Una noche de emociones, premios históricos y un bal — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Liga Argentina: Con el sello de Alejo Barrales, Ciclista cerró el 2026 con un tr — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Morera llegó con gol, pero Pergamino Básquet cerró 2026 con otro tropiezo mínimo — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Supercopa “Agustín Eneas Latanci” 2026: Mayorista El Chily le ganó en — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Otra cita histórica: Gimnasia de Chivilcoy enfrentará a Huracán en los 32avos de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T09:00 vencido policiales:https://chacabucoenred.com/tragedia-enluta-a-una- no hubo lugar antes de su vencimiento
 - 2026-12-23T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/una-vecin no hubo lugar antes de su vencimiento
 - 2026-12-23T09:05 recibido web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x 
 - 2026-12-23T09:05 recibido web:c076cbcb-62cc-41f3-bcd3-10a98fadab41|x 
@@ -65,3 +63,4 @@ Actualizado: 23/12/2026 06:40 (hora AR) · ACTIVO
 - 2026-12-23T09:20 enviado web:a4a04ee6-55d3-4816-a910-3d557e4de19f|x 
 - 2026-12-23T09:20 programado web:0c9880d3-632d-4d7b-94bf-e398229cb999|x 
 - 2026-12-23T09:40 programado web:b5802184-6931-407c-86cd-b6f3c219aada|x 
+- 2026-12-23T10:00 programado web:12ba4dbe-fd5f-4f35-9e9d-7fd35a36e0f3|x 
