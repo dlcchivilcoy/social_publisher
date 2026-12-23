@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 13:40 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 14:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
@@ -27,18 +27,15 @@ Actualizado: 23/12/2026 13:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
 - TikTok · Reels del bot · Independiente cerró su 24ª temporada de handball con títulos y finales — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- TikTok · Recortes de entrevistas · Laura Azcola: qué pasa si se vence el CUD en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T11:00 programado web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987|x 
-- 2026-12-23T11:00 programado web:c076cbcb-62cc-41f3-bcd3-10a98fadab41|x 
-- 2026-12-23T11:20 programado web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x 
-- 2026-12-23T11:40 enviado web:0c9880d3-632d-4d7b-94bf-e398229cb999|x 
 - 2026-12-23T11:40 enviado web:12ba4dbe-fd5f-4f35-9e9d-7fd35a36e0f3|x 
 - 2026-12-23T11:40 enviado web:1aa4e718-b0bc-462a-a726-173492694f7b|x 
 - 2026-12-23T11:40 enviado web:7101766b-181c-4ab7-bd87-396248b8c3bc|x 
@@ -60,3 +57,7 @@ Actualizado: 23/12/2026 13:40 (hora AR) · ACTIVO
 - 2026-12-23T16:20 recibido web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x 
 - 2026-12-23T16:20 depurado web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-23T16:20 enviado bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x 
+- 2026-12-23T17:00 entrevista_aprobada entrevistas:job00448 
+- 2026-12-23T17:00 recibido entrevistas:job00448|x 
+- 2026-12-23T17:00 recibido entrevistas:job00448|tiktok 
+- 2026-12-23T17:00 programado entrevistas:job00448|x 

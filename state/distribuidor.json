@@ -979,6 +979,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00447.mp4",
    "youtube_url": "https://youtu.be/fbwUbRTls7c"
   },
+  "entrevistas:job00448": {
+   "descripcion": "Laura Azcola, Directora Municipal de Discapacidad de Chivilcoy, advirtió sobre la importancia de controlar la fecha de vencimiento del CUD. Explicó que al vencerse se caen los beneficios asociados y detalló el trabajo del equipo para reactivarlos.",
+   "duracion_seg": null,
+   "entrevistado": "Laura Azcola",
+   "generado": "2026-12-23T17:00:27.000Z",
+   "id": "entrevistas:job00448",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Laura Azcola: qué pasa si se vence el CUD en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 20580845,
+   "video_mb": 19.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00448.mp4",
+   "youtube_url": "https://youtu.be/LybasynfnmM"
+  },
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/": {
    "categoria": "otro_policial",
    "descripcion": "Con cuatro meses de diferencia, un padre de 37 años y su hijo de 18 perdieron la vida tras sufrir sendos accidentes viales en motocicleta en la ciudad.",
@@ -7895,6 +7916,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00447.mp4",
    "viral": false
   },
+  "entrevistas:job00448|tiktok": {
+   "actualizado": "2026-12-23T17:00:27.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00448|tiktok",
+   "creado": "2026-12-23T17:00:27.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-23T17:00:27.000Z",
+   "id": "entrevistas:job00448",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Laura Azcola: qué pasa si se vence el CUD en Chivilcoy\n\nLaura Azcola, Directora Municipal de Discapacidad de Chivilcoy, advirtió sobre la importancia de controlar la fecha de vencimiento del CUD. Explicó que al vencerse se caen los beneficios asociados y detalló el trabajo del equipo para reactivarlos.\n\nhttps://youtu.be/LybasynfnmM\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Laura Azcola: qué pasa si se vence el CUD en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-25T17:00:27.000Z",
+   "video_bytes": 20580845,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00448.mp4",
+   "viral": false
+  },
+  "entrevistas:job00448|x": {
+   "actualizado": "2026-12-23T17:00:35.000Z",
+   "buffer_id": "6b2bfe38dd84ee16c20a7ace",
+   "clave": "entrevistas:job00448|x",
+   "creado": "2026-12-23T17:00:27.000Z",
+   "dueAt": "2026-12-23T17:02:03.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-23T17:00:27.000Z",
+   "id": "entrevistas:job00448",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:azcola-chivilcoy-laura-pasa-vence",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Laura Azcola: qué pasa si se vence el CUD en Chivilcoy\n\nLa funcionaria advirtió que al vencer el documento se caen los beneficios asociados. Además, detalló la labor del equipo municipal para reactivarlos.\n\nhttps://youtu.be/LybasynfnmM",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Laura Azcola: qué pasa si se vence el CUD en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-23T19:00:27.000Z",
+   "video_bytes": 20580845,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00448.mp4",
+   "viral": false
+  },
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/|x": {
    "actualizado": "2026-12-23T09:00:35.000Z",
    "buffer_id": "",
@@ -13810,30 +13887,6 @@
  },
  "registro": [
   {
-   "clave": "web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0|x",
-   "cuando": "2026-12-15T12:00:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132803043267584398"
-  },
-  {
-   "clave": "web:84552639-198f-43db-b163-2d62eff50fa0|x",
-   "cuando": "2026-12-15T12:00:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132791655598026992"
-  },
-  {
-   "clave": "web:dcaf5f4d-f94e-43d7-b89e-507e0ee350a6|x",
-   "cuando": "2026-12-15T12:00:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132806818002837700"
-  },
-  {
-   "clave": "web:296a3fec-a530-409a-bdc1-d1839b804ea1|x",
-   "cuando": "2026-12-15T13:00:34.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132818080136913147"
-  },
-  {
    "clave": "web:f646bd84-e2c0-4b24-a62d-20817ca84db9|x",
    "cuando": "2026-12-15T13:00:34.000Z",
    "evento": "enviado",
@@ -17954,6 +18007,34 @@
    "cuando": "2026-12-23T16:20:21.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2135769674193215574"
+  },
+  {
+   "clave": "entrevistas:job00448",
+   "cuando": "2026-12-23T17:00:28.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00448|x",
+   "cuando": "2026-12-23T17:00:35.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00448|tiktok",
+   "cuando": "2026-12-23T17:00:35.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b2bfe38dd84ee16c20a7ace",
+   "clave": "entrevistas:job00448|x",
+   "cuando": "2026-12-23T17:00:40.000Z",
+   "dueAt": "2026-12-23T17:02:03.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18058,8 +18139,6 @@
   "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4": "2026-12-21T15:00:35.000Z",
   "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4": "2026-12-22T01:00:25.000Z",
   "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4": "2026-12-23T16:00:27.000Z",
-  "entrevistas:job00337": "2026-11-23T17:00:21.000Z",
-  "entrevistas:job00338": "2026-11-23T17:00:21.000Z",
   "entrevistas:job00339": "2026-11-23T18:00:23.000Z",
   "entrevistas:job00340": "2026-11-23T18:40:20.000Z",
   "entrevistas:job00341": "2026-11-23T19:20:15.000Z",
@@ -18168,6 +18247,7 @@
   "entrevistas:job00445": "2026-12-22T18:40:18.000Z",
   "entrevistas:job00446": "2026-12-22T19:20:18.000Z",
   "entrevistas:job00447": "2026-12-22T20:00:27.000Z",
+  "entrevistas:job00448": "2026-12-23T17:00:27.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/": "2026-11-24T02:40:13.000Z",
