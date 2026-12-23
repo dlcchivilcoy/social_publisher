@@ -1,13 +1,13 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 12:40 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 13:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Notas web | X | 15 | 15 | 0 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,16 +27,14 @@ Actualizado: 23/12/2026 12:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Reels del bot · Independiente cerró su 24ª temporada de handball con títulos y finales — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T10:20 enviado web:406b3cfc-743f-4d4f-9d05-f452f757f12a|x 
-- 2026-12-23T10:20 enviado web:a3b81408-ff28-4709-b7ba-a3e4ba344527|x 
-- 2026-12-23T10:20 enviado web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d|x 
 - 2026-12-23T10:20 enviado web:aef53369-99ff-4b6c-96fe-d3c07fc5880e|x 
 - 2026-12-23T10:20 programado web:1aa4e718-b0bc-462a-a726-173492694f7b|x 
 - 2026-12-23T10:40 programado web:37ec66a8-2d56-4611-ac20-0bfc66d4a021|x 
@@ -59,3 +57,6 @@ Actualizado: 23/12/2026 12:40 (hora AR) · ACTIVO
 - 2026-12-23T14:00 enviado web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x 
 - 2026-12-23T15:40 recibido web:1a70af10-c07c-4761-afb6-4ebb8a1d4330|x 
 - 2026-12-23T15:40 depurado web:1a70af10-c07c-4761-afb6-4ebb8a1d4330|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-23T16:00 recibido bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x 
+- 2026-12-23T16:00 recibido bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok 
+- 2026-12-23T16:00 programado bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x 

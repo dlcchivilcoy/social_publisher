@@ -244,6 +244,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_244002fb9a88de3d.mp4",
    "youtube_url": "https://www.youtube.com/shorts/wyP6UOP-eeo"
   },
+  "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4": {
+   "descripcion": "El Club Atlético Independiente concluyó su 24ª temporada de handball con un balance sumamente positivo, caracterizado por logros deportivos relevantes y la consolidación de una amplia comunidad formativa.\n\nDurante el año competitivo, la institución sumó títulos en los torneos Apertura, Superliga y Súper 8. Asimismo, las diferentes categorías tuvieron un protagonismo destacado en las definiciones disputadas en Roque Pérez, alcanzando casi todas las instancias finales y ubicándose en diversos podios.\n\nUno de los grandes hitos del ciclo fue la presencia de dos deportistas formados en la entidad dentro de la Selección Argentina. Por un lado, Valentina Cirelli formó parte activa y con un rol importante dentro del seleccionado nacional. A su vez, Simón Domínguez, actualmente en Sedalo pero surgido de la cantera roja, también integró el representativo albiceleste.\n\nDesde el club remarcaron que el objetivo primordial continúa siendo brindar calidad de juego en todas las competencias, celebrando el crecimiento humano y deportivo de los jóvenes que integran la disciplina.",
+   "duracion_seg": 76.9,
+   "generado": "2026-12-23T15:40:24.000Z",
+   "id": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Independiente cerró su 24ª temporada de handball con títulos y finales",
+   "urgente": false,
+   "video_bytes": 8410977,
+   "video_mb": 8.0,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_0b159c8abdd3c524.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/NbLgEW1cY88"
+  },
   "entrevistas:job00414": {
    "descripcion": "En Chivilcoy, el meteorólogo Marcelo Speranza explicó que la NOAA y la OMM confirmaron temperaturas récord en el océano por el fenómeno de El Niño. Anticipó que aún no alcanzó su pico y continuará intensificándose.",
    "duracion_seg": null,
@@ -5334,6 +5355,62 @@
    "vence": "2026-12-22T02:55:17.000Z",
    "video_bytes": 8252836,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_244002fb9a88de3d.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok": {
+   "actualizado": "2026-12-23T16:00:27.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok",
+   "creado": "2026-12-23T16:00:27.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-23T15:40:24.000Z",
+   "id": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Independiente cerró su 24ª temporada de handball con títulos y finales\n\nEl club concluyó su año competitivo con títulos en los torneos Apertura, Superliga y Súper 8, además de alcanzar instancias decisivas en Roque Pérez. Desde la institución destacaron el aporte de dos deportistas formados en su cantera a la Selección Argentina y remarcaron que su objetivo primordial continúa siendo brindar calidad de juego.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Independiente cerró su 24ª temporada de handball con títulos y finales",
+   "urgente": false,
+   "vence": "2026-12-25T15:40:24.000Z",
+   "video_bytes": 8410977,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_0b159c8abdd3c524.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x": {
+   "actualizado": "2026-12-23T16:00:31.000Z",
+   "buffer_id": "6b2bf024fa4d14975cb4113e",
+   "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x",
+   "creado": "2026-12-23T16:00:27.000Z",
+   "dueAt": "2026-12-23T16:02:22.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-23T15:40:24.000Z",
+   "id": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Independiente cerró su 24ª temporada de handball con títulos y finales\n\nEl club sumó títulos en el Apertura, Superliga y Súper 8, con finales en Roque Pérez. Además, dos deportistas formados en la entidad integraron la Selección Argentina.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Independiente cerró su 24ª temporada de handball con títulos y finales",
+   "urgente": false,
+   "vence": "2026-12-23T17:40:24.000Z",
+   "video_bytes": 8410977,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_0b159c8abdd3c524.mp4",
    "viral": false
   },
   "entrevistas:job00414|tiktok": {
@@ -13686,25 +13763,6 @@
  },
  "registro": [
   {
-   "clave": "web:8d8e296d-bf98-4276-a72c-be50e0e404a0|x",
-   "cuando": "2026-12-15T10:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132776556430757934"
-  },
-  {
-   "clave": "web:9ffcb578-5444-4c55-bca3-16c03b2a8813|x",
-   "cuando": "2026-12-15T10:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132772781402030274"
-  },
-  {
-   "buffer_id": "6b211460ec93cebd2f29b7eb",
-   "clave": "web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0|x",
-   "cuando": "2026-12-15T10:20:16.000Z",
-   "dueAt": "2026-12-15T11:40:34.000Z",
-   "evento": "programado"
-  },
-  {
    "buffer_id": "6b211913d886d15729b81ed2",
    "clave": "web:dcaf5f4d-f94e-43d7-b89e-507e0ee350a6|x",
    "cuando": "2026-12-15T10:40:20.000Z",
@@ -17827,6 +17885,29 @@
    "cuando": "2026-12-23T15:40:39.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x",
+   "cuando": "2026-12-23T16:00:29.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok",
+   "cuando": "2026-12-23T16:00:31.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "buffer_id": "6b2bf024fa4d14975cb4113e",
+   "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x",
+   "cuando": "2026-12-23T16:00:37.000Z",
+   "dueAt": "2026-12-23T16:02:22.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17930,6 +18011,7 @@
   "bot:video_matias-zucchi_mxwey41ddtrq_01.mp4": "2026-12-20T23:00:29.000Z",
   "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4": "2026-12-21T15:00:35.000Z",
   "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4": "2026-12-22T01:00:25.000Z",
+  "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4": "2026-12-23T16:00:27.000Z",
   "entrevistas:job00337": "2026-11-23T17:00:21.000Z",
   "entrevistas:job00338": "2026-11-23T17:00:21.000Z",
   "entrevistas:job00339": "2026-11-23T18:00:23.000Z",
