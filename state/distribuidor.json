@@ -1021,6 +1021,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00449.mp4",
    "youtube_url": "https://youtu.be/t-NETCz_Qa4"
   },
+  "entrevistas:job00450": {
+   "descripcion": "Lucía Pérez, coordinadora de Amor Sin Ataduras en Chivilcoy, desmitifica la idea de que criar un cachorro garantiza un perro perfecto como en las películas. Explicó el valor y los beneficios de darle una oportunidad a los perros adultos.",
+   "duracion_seg": null,
+   "entrevistado": "Lucía Pérez",
+   "generado": "2026-12-23T18:20:19.000Z",
+   "id": "entrevistas:job00450",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Lucía Pérez: el mito de adoptar cachorros",
+   "urgente": false,
+   "video_bytes": 30259418,
+   "video_mb": 28.9,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00450.mp4",
+   "youtube_url": "https://youtu.be/w4_m9PGQKBg"
+  },
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/": {
    "categoria": "otro_policial",
    "descripcion": "Con cuatro meses de diferencia, un padre de 37 años y su hijo de 18 perdieron la vida tras sufrir sendos accidentes viales en motocicleta en la ciudad.",
@@ -8156,6 +8177,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00449.mp4",
    "viral": false
   },
+  "entrevistas:job00450|tiktok": {
+   "actualizado": "2026-12-23T18:20:19.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00450|tiktok",
+   "creado": "2026-12-23T18:20:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-23T18:20:19.000Z",
+   "id": "entrevistas:job00450",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Lucía Pérez: el mito de adoptar cachorros\n\nLucía Pérez, coordinadora de Amor Sin Ataduras en Chivilcoy, desmitifica la idea de que criar un cachorro garantiza un perro perfecto como en las películas. Explicó el valor y los beneficios de darle una oportunidad a los perros adultos.\n\nhttps://youtu.be/w4_m9PGQKBg\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Lucía Pérez: el mito de adoptar cachorros",
+   "urgente": false,
+   "vence": "2026-12-25T18:20:19.000Z",
+   "video_bytes": 30259418,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00450.mp4",
+   "viral": false
+  },
+  "entrevistas:job00450|x": {
+   "actualizado": "2026-12-23T18:20:23.000Z",
+   "buffer_id": "6b2c10ea0b6ec8a29c9348e3",
+   "clave": "entrevistas:job00450|x",
+   "creado": "2026-12-23T18:20:19.000Z",
+   "dueAt": "2026-12-23T18:22:42.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-23T18:20:19.000Z",
+   "id": "entrevistas:job00450",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:adoptar-cachorros-lucia-mito-perez",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Lucía Pérez: el mito de adoptar cachorros\n\nLucía Pérez, de Amor Sin Ataduras en Chivilcoy, desmitifica que criar un cachorro garantice un perro perfecto. Explicó los beneficios de darles una oportunidad a los perros adultos.\n\nhttps://youtu.be/w4_m9PGQKBg",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Lucía Pérez: el mito de adoptar cachorros",
+   "urgente": false,
+   "vence": "2026-12-23T20:20:19.000Z",
+   "video_bytes": 30259418,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00450.mp4",
+   "viral": false
+  },
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/|x": {
    "actualizado": "2026-12-23T09:00:35.000Z",
    "buffer_id": "",
@@ -14199,33 +14276,6 @@
  },
  "registro": [
   {
-   "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x",
-   "cuando": "2026-12-15T15:20:28.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132855771180245394"
-  },
-  {
-   "clave": "entrevistas:job00420",
-   "cuando": "2026-12-15T17:20:14.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00420|x",
-   "cuando": "2026-12-15T17:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00420|tiktok",
-   "cuando": "2026-12-15T17:20:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "buffer_id": "6b2176d3905097f712a5ffe2",
    "clave": "entrevistas:job00420|x",
    "cuando": "2026-12-15T17:20:19.000Z",
@@ -18344,6 +18394,34 @@
    "cuando": "2026-12-23T18:00:50.000Z",
    "dueAt": "2026-12-23T18:02:13.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00450",
+   "cuando": "2026-12-23T18:20:19.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00450|x",
+   "cuando": "2026-12-23T18:20:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00450|tiktok",
+   "cuando": "2026-12-23T18:20:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b2c10ea0b6ec8a29c9348e3",
+   "clave": "entrevistas:job00450|x",
+   "cuando": "2026-12-23T18:20:26.000Z",
+   "dueAt": "2026-12-23T18:22:42.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18557,6 +18635,7 @@
   "entrevistas:job00447": "2026-12-22T20:00:27.000Z",
   "entrevistas:job00448": "2026-12-23T17:00:27.000Z",
   "entrevistas:job00449": "2026-12-23T18:00:40.000Z",
+  "entrevistas:job00450": "2026-12-23T18:20:19.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/": "2026-11-24T02:40:13.000Z",

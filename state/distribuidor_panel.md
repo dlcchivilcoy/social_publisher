@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 15:00 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 15:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 23/12/2026 15:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (4 esperando)
+- TikTok · Recortes de entrevistas · Lucía Pérez: el mito de adoptar cachorros — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Independiente cerró su 24ª temporada de handball con títulos y finales — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Gustavo Faccinetti y el proyecto del cine en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Laura Azcola: qué pasa si se vence el CUD en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -37,10 +38,6 @@ Actualizado: 23/12/2026 15:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T12:40 enviado web:c076cbcb-62cc-41f3-bcd3-10a98fadab41|x 
-- 2026-12-23T12:40 enviado web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987|x 
-- 2026-12-23T13:00 recibido web:1a646d65-471f-4aa1-8b70-2fef77938c62|x 
-- 2026-12-23T13:00 recibido web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x 
 - 2026-12-23T13:00 programado web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x 
 - 2026-12-23T13:40 depurado web:1a646d65-471f-4aa1-8b70-2fef77938c62|x no está en el carrusel del diario de hoy
 - 2026-12-23T14:00 enviado web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x 
@@ -62,3 +59,7 @@ Actualizado: 23/12/2026 15:00 (hora AR) · ACTIVO
 - 2026-12-23T18:00 recibido entrevistas:job00449|x 
 - 2026-12-23T18:00 recibido entrevistas:job00449|tiktok 
 - 2026-12-23T18:00 programado entrevistas:job00449|x 
+- 2026-12-23T18:20 entrevista_aprobada entrevistas:job00450 
+- 2026-12-23T18:20 recibido entrevistas:job00450|x 
+- 2026-12-23T18:20 recibido entrevistas:job00450|tiktok 
+- 2026-12-23T18:20 programado entrevistas:job00450|x 
