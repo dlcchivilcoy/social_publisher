@@ -1,10 +1,10 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 14:20 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 14:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
@@ -17,12 +17,12 @@ Actualizado: 23/12/2026 14:20 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 27 con métricas · mediana vistas/impresiones 34 · likes 0
-- X · Reels del bot: 8 con métricas · mediana vistas/impresiones 47.5 · likes 0
-- X · Reels policiales: 7 con métricas · mediana vistas/impresiones 61 · likes 0
-- X · Notas web: 84 con métricas · mediana vistas/impresiones 27 · likes 0
-- TikTok · Recortes de entrevistas: 28 con métricas · mediana vistas/impresiones 212 · likes 1
-- TikTok · Reels del bot: 10 con métricas · mediana vistas/impresiones 416 · likes 4
+- X · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 39 · likes 0
+- X · Reels del bot: 9 con métricas · mediana vistas/impresiones 49 · likes 0
+- X · Reels policiales: 8 con métricas · mediana vistas/impresiones 69.5 · likes 0
+- X · Notas web: 99 con métricas · mediana vistas/impresiones 30 · likes 0
+- TikTok · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 179 · likes 1
+- TikTok · Reels del bot: 10 con métricas · mediana vistas/impresiones 434.5 · likes 4
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
@@ -36,7 +36,6 @@ Actualizado: 23/12/2026 14:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T11:40 enviado web:12ba4dbe-fd5f-4f35-9e9d-7fd35a36e0f3|x 
 - 2026-12-23T11:40 enviado web:1aa4e718-b0bc-462a-a726-173492694f7b|x 
 - 2026-12-23T11:40 enviado web:7101766b-181c-4ab7-bd87-396248b8c3bc|x 
 - 2026-12-23T11:40 enviado web:b5802184-6931-407c-86cd-b6f3c219aada|x 
@@ -61,3 +60,4 @@ Actualizado: 23/12/2026 14:20 (hora AR) · ACTIVO
 - 2026-12-23T17:00 recibido entrevistas:job00448|x 
 - 2026-12-23T17:00 recibido entrevistas:job00448|tiktok 
 - 2026-12-23T17:00 programado entrevistas:job00448|x 
+- 2026-12-23T17:40 enviado entrevistas:job00448|x 

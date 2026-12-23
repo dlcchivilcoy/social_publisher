@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-23T16:20:21.000Z"
+   "visto": "2026-12-23T17:40:28.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 22
    },
    "pausado": false,
-   "visto": "2026-12-23T16:20:21.000Z"
+   "visto": "2026-12-23T17:40:28.000Z"
   }
  },
  "contenidos": {
@@ -4671,11 +4671,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 39,
+  "con_metricas": 67,
   "disponible": true,
-  "enviados": 39,
+  "enviados": 67,
   "motivo": "",
-  "visto": "2026-12-22T17:20:33.000Z"
+  "visto": "2026-12-23T17:40:28.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -5185,14 +5185,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7721541290483109138",
    "metricas": {
-    "averageTimeWatched": 5.24,
+    "averageTimeWatched": 5.23,
     "comments": 0,
-    "engagementRate": 0.81,
+    "engagementRate": 0.8,
     "reach": 0,
     "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 57.05,
-    "views": 494
+    "totalTimeWatched": 57.4,
+    "views": 499
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-handball-de-alsina-clasifico-a-un",
    "origen": "bot",
@@ -5226,7 +5226,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 137,
+    "impressions": 144,
     "reactions": 0,
     "reposts": 0
    },
@@ -5261,14 +5261,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7721866698063826184",
    "metricas": {
-    "averageTimeWatched": 5.45,
+    "averageTimeWatched": 6.09,
     "comments": 0,
-    "engagementRate": 2.27,
+    "engagementRate": 2.06,
     "reach": 0,
-    "reactions": 7,
+    "reactions": 8,
     "shares": 3,
-    "totalTimeWatched": 52.58,
-    "views": 440
+    "totalTimeWatched": 70.6,
+    "views": 533
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
    "origen": "bot",
@@ -5301,10 +5301,10 @@
    "metricas": {
     "clicks": 1,
     "comments": 0,
-    "engagementRate": 6.52,
-    "impressions": 46,
-    "reactions": 1,
-    "reposts": 1
+    "engagementRate": 9.09,
+    "impressions": 66,
+    "reactions": 3,
+    "reposts": 2
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
    "noticia": "nota:chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
@@ -5337,14 +5337,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722114222112427265",
    "metricas": {
-    "averageTimeWatched": 0,
+    "averageTimeWatched": 4.1,
     "comments": 0,
-    "engagementRate": 0,
+    "engagementRate": 1.68,
     "reach": 0,
-    "reactions": 0,
+    "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 0,
-    "views": 0
+    "totalTimeWatched": 14.2,
+    "views": 179
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-impulsan-la-restauracion-del-historico",
    "origen": "bot",
@@ -5377,10 +5377,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 3.57,
+    "impressions": 28,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-impulsan-la-restauracion-del-historico",
    "noticia": "nota:chivilcoy-cultura-chivilcoy-impulsan-la-restauracion-del-historico",
@@ -5439,6 +5439,14 @@
    "id": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135769674193215574",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 4.35,
+    "impressions": 23,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
    "noticia": "nota:chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
    "origen": "bot",
@@ -7414,14 +7422,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7721881493349469446",
    "metricas": {
-    "averageTimeWatched": 5.29,
+    "averageTimeWatched": 4.92,
     "comments": 0,
     "engagementRate": 0,
     "reach": 0,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 23.37,
-    "views": 215
+    "totalTimeWatched": 26.97,
+    "views": 272
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7454,8 +7462,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5.56,
-    "impressions": 18,
+    "engagementRate": 2.63,
+    "impressions": 38,
     "reactions": 0,
     "reposts": 1
    },
@@ -7490,14 +7498,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7721876281977081095",
    "metricas": {
-    "averageTimeWatched": 3.24,
+    "averageTimeWatched": 3.07,
     "comments": 0,
     "engagementRate": 0,
     "reach": 0,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 16.18,
-    "views": 221
+    "totalTimeWatched": 23.08,
+    "views": 314
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7530,9 +7538,9 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 15,
-    "reactions": 0,
+    "engagementRate": 1.61,
+    "impressions": 62,
+    "reactions": 1,
     "reposts": 0
    },
    "nota_url": "",
@@ -7566,14 +7574,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7721871149751176449",
    "metricas": {
-    "averageTimeWatched": 2.13,
+    "averageTimeWatched": 2.46,
     "comments": 0,
     "engagementRate": 0,
     "reach": 0,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 5.88,
-    "views": 121
+    "totalTimeWatched": 8.57,
+    "views": 152
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7607,7 +7615,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 6,
+    "impressions": 39,
     "reactions": 0,
     "reposts": 0
    },
@@ -7641,6 +7649,16 @@
    "id": "entrevistas:job00443",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722257596786216212",
+   "metricas": {
+    "averageTimeWatched": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0,
+    "views": 0
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7669,6 +7687,14 @@
    "id": "entrevistas:job00443",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135425850208067866",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 71,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:final-lucas-moquehua-pase-raggi",
    "origen": "entrevistas",
@@ -7699,6 +7725,16 @@
    "id": "entrevistas:job00444",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722252516703980806",
+   "metricas": {
+    "averageTimeWatched": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0,
+    "views": 0
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7727,6 +7763,14 @@
    "id": "entrevistas:job00444",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135437582850789604",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 47,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:frisco-habitantes-indacochea-lorena-tres",
    "origen": "entrevistas",
@@ -7757,6 +7801,16 @@
    "id": "entrevistas:job00445",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722247216861105460",
+   "metricas": {
+    "averageTimeWatched": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0,
+    "views": 0
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7785,6 +7839,14 @@
    "id": "entrevistas:job00445",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135446052920520727",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 52,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:amor-ataduras-emilia-festival-invita-romero",
    "origen": "entrevistas",
@@ -7815,6 +7877,16 @@
    "id": "entrevistas:job00446",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722242148741025042",
+   "metricas": {
+    "averageTimeWatched": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0,
+    "views": 0
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7843,6 +7915,14 @@
    "id": "entrevistas:job00446",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135455922621145451",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 18,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:desfinancio-educacion-garcia-nacion-sebastian-tecnica",
    "origen": "entrevistas",
@@ -7873,6 +7953,16 @@
    "id": "entrevistas:job00447",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722237197755125012",
+   "metricas": {
+    "averageTimeWatched": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0,
+    "views": 0
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7901,6 +7991,14 @@
    "id": "entrevistas:job00447",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135466867447771618",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 4.35,
+    "impressions": 23,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "",
    "noticia": "titulo:antiaftosa-cartier-chivilcoy-enrique-juan-vacunacion",
    "origen": "entrevistas",
@@ -7945,18 +8043,27 @@
    "viral": false
   },
   "entrevistas:job00448|x": {
-   "actualizado": "2026-12-23T17:00:35.000Z",
+   "actualizado": "2026-12-23T17:40:28.000Z",
    "buffer_id": "6b2bfe38dd84ee16c20a7ace",
    "clave": "entrevistas:job00448|x",
    "creado": "2026-12-23T17:00:27.000Z",
    "dueAt": "2026-12-23T17:02:03.000Z",
+   "enviado": "2026-12-23T17:13:35.228Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-23T17:00:27.000Z",
    "id": "entrevistas:job00448",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135785903456952812",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 1,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:azcola-chivilcoy-laura-pasa-vence",
    "origen": "entrevistas",
@@ -8339,8 +8446,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0.8,
-    "impressions": 125,
+    "engagementRate": 0.63,
+    "impressions": 158,
     "reactions": 0,
     "reposts": 0
    },
@@ -8550,6 +8657,14 @@
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135561981939597694",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 82,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-ladrones-danaron-el-perimetro-de-una-obra-y-se-49c25b",
    "noticia": "nota:chacabuco-ladrones-danaron-el-perimetro-de-una-obra-y-se-49c25b",
    "origen": "policiales",
@@ -8905,7 +9020,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 48,
     "reactions": 0,
     "reposts": 0
    },
@@ -9063,8 +9178,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 10.53,
-    "impressions": 19,
+    "engagementRate": 9.38,
+    "impressions": 32,
     "reactions": 0,
     "reposts": 1
    },
@@ -9098,6 +9213,14 @@
    "ig_hora": "2026-12-23T10:40:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135687112041038175",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 16,
+    "impressions": 25,
+    "reactions": 1,
+    "reposts": 2
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/nuevo-espacio-ludico-chivilcoy-el-jardin-maternal-estrellita-de-belen",
    "noticia": "nota:nuevo-espacio-ludico-chivilcoy-el-jardin-maternal-estrellita-de-belen",
    "origen": "web",
@@ -9155,6 +9278,14 @@
    "ig_hora": "2026-12-23T11:25:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135698371843080364",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 23,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-otra-cita-historica-gimnasia-de-chivilcoy-enfrentara-a-huracan",
    "noticia": "nota:futbol-otra-cita-historica-gimnasia-de-chivilcoy-enfrentara-a-huracan",
    "origen": "web",
@@ -9226,8 +9357,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 7.14,
-    "impressions": 14,
+    "engagementRate": 5.56,
+    "impressions": 18,
     "reactions": 0,
     "reposts": 0
    },
@@ -9302,8 +9433,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 6.25,
-    "impressions": 16,
+    "engagementRate": 4.55,
+    "impressions": 22,
     "reactions": 0,
     "reposts": 1
    },
@@ -9340,8 +9471,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 9.52,
-    "impressions": 21,
+    "engagementRate": 9.68,
+    "impressions": 31,
     "reactions": 0,
     "reposts": 0
    },
@@ -9558,6 +9689,14 @@
    "ig_hora": "2026-12-23T11:40:29.000Z",
    "intentos": 0,
    "link": "https://twitter.com/diarioyradio/status/2135702020812120385",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 6.25,
+    "impressions": 16,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-amateur-chivilcoy-supercopa-agustin-eneas-latanci-2026",
    "noticia": "nota:futbol-amateur-chivilcoy-supercopa-agustin-eneas-latanci-2026",
    "origen": "web",
@@ -9589,10 +9728,10 @@
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135313711690584285",
    "metricas": {
-    "clicks": 0,
+    "clicks": 6,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 5,
+    "impressions": 120,
     "reactions": 0,
     "reposts": 0
    },
@@ -9629,8 +9768,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 3.23,
+    "impressions": 31,
     "reactions": 0,
     "reposts": 0
    },
@@ -9731,10 +9870,10 @@
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135302450265403513",
    "metricas": {
-    "clicks": 0,
+    "clicks": 5,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 25,
+    "impressions": 32,
     "reactions": 0,
     "reposts": 0
    },
@@ -9847,10 +9986,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 11.36,
-    "impressions": 44,
-    "reactions": 2,
-    "reposts": 3
+    "engagementRate": 13.24,
+    "impressions": 68,
+    "reactions": 4,
+    "reposts": 5
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/acto-de-colacion-chivilcoy-egreso-de-estudiantes-de-la-escuela-de",
    "noticia": "nota:acto-de-colacion-chivilcoy-egreso-de-estudiantes-de-la-escuela-de",
@@ -9979,7 +10118,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 26,
     "reactions": 0,
     "reposts": 0
    },
@@ -10082,8 +10221,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 4.76,
-    "impressions": 21,
+    "engagementRate": 6.25,
+    "impressions": 32,
     "reactions": 0,
     "reposts": 0
    },
@@ -10183,6 +10322,14 @@
    "ig_hora": "2026-12-23T11:55:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135705795148865824",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 14,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/liga-argentina-morera-llego-con-gol-pero-pergamino-basquet-cerro-2026",
    "noticia": "nota:liga-argentina-morera-llego-con-gol-pero-pergamino-basquet-cerro-2026",
    "origen": "web",
@@ -10345,6 +10492,14 @@
    "ig_hora": "2026-12-23T09:25:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135668172623651160",
+   "metricas": {
+    "clicks": 1,
+    "comments": 0,
+    "engagementRate": 11.11,
+    "impressions": 9,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/incremento-de-los-ilicitos-piden-incluir-las-fiscalias-especializadas",
    "noticia": "nota:incremento-de-los-ilicitos-piden-incluir-las-fiscalias-especializadas",
    "origen": "web",
@@ -10662,6 +10817,14 @@
    "ig_hora": "2026-12-23T12:40:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135717321826062515",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 15.79,
+    "impressions": 19,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/categorias-sub-14-y-sub-16-el-hockey-del-club-social-moquehua-dijo",
    "noticia": "nota:categorias-sub-14-y-sub-16-el-hockey-del-club-social-moquehua-dijo",
    "origen": "web",
@@ -10695,10 +10858,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 4.84,
+    "impressions": 62,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/cierre-de-actividades-chivilcoy-hicimos-una-amistad-y-no-nos-podemos",
    "noticia": "nota:cierre-de-actividades-chivilcoy-hicimos-una-amistad-y-no-nos-podemos",
@@ -10837,10 +11000,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 2.94,
+    "impressions": 34,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-y-sus-localidades-chivilcoy-telemedicina-consultas-online",
    "noticia": "nota:chivilcoy-y-sus-localidades-chivilcoy-telemedicina-consultas-online",
@@ -11006,8 +11169,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 28.57,
-    "impressions": 21,
+    "engagementRate": 18.18,
+    "impressions": 33,
     "reactions": 1,
     "reposts": 2
    },
@@ -11044,8 +11207,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 8.82,
-    "impressions": 34,
+    "engagementRate": 4.41,
+    "impressions": 68,
     "reactions": 0,
     "reposts": 0
    },
@@ -11147,8 +11310,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5.26,
-    "impressions": 19,
+    "engagementRate": 12,
+    "impressions": 25,
     "reactions": 0,
     "reposts": 0
    },
@@ -11210,6 +11373,14 @@
    "ig_hora": "2026-12-23T10:25:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135683272180973649",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 12.5,
+    "impressions": 16,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/despedida-de-ano-el-equipo-terapeutico-interdisciplinario-cerro-el",
    "noticia": "nota:despedida-de-ano-el-equipo-terapeutico-interdisciplinario-cerro-el",
    "origen": "web",
@@ -11319,7 +11490,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 25,
     "reactions": 0,
     "reposts": 0
    },
@@ -11625,8 +11796,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 2.73,
-    "impressions": 110,
+    "engagementRate": 2.31,
+    "impressions": 130,
     "reactions": 2,
     "reposts": 0
    },
@@ -11692,7 +11863,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 23,
     "reactions": 0,
     "reposts": 0
    },
@@ -11767,8 +11938,8 @@
    "metricas": {
     "clicks": 1,
     "comments": 0,
-    "engagementRate": 9.09,
-    "impressions": 22,
+    "engagementRate": 5.13,
+    "impressions": 39,
     "reactions": 0,
     "reposts": 1
    },
@@ -11999,7 +12170,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 12,
+    "impressions": 21,
     "reactions": 0,
     "reposts": 0
    },
@@ -12109,6 +12280,14 @@
    "ig_hora": "2026-12-23T09:40:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135671821366092107",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 7.69,
+    "impressions": 26,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/inclusion-y-comunidad-chivilcoy-lorena-frisco-repaso-la-labor-en",
    "noticia": "nota:inclusion-y-comunidad-chivilcoy-lorena-frisco-repaso-la-labor-en",
    "origen": "web",
@@ -12139,6 +12318,14 @@
    "ig_hora": "2026-12-23T09:10:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135664397611598306",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 17,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/de-cara-a-navidad-y-ano-nuevo-chivilcoy-pirotecnia-sonora-y",
    "noticia": "nota:de-cara-a-navidad-y-ano-nuevo-chivilcoy-pirotecnia-sonora-y",
    "origen": "web",
@@ -12245,6 +12432,14 @@
    "ig_hora": "2026-12-23T10:10:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135679497550569690",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 34,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/veterinarias-crazy-pet-chivilcoy-emilia-romero-recomendaciones-para",
    "noticia": "nota:veterinarias-crazy-pet-chivilcoy-emilia-romero-recomendaciones-para",
    "origen": "web",
@@ -12338,6 +12533,14 @@
    "ig_hora": "2026-12-23T09:55:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135675722253422651",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 18.18,
+    "impressions": 22,
+    "reactions": 2,
+    "reposts": 2
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/acuerdos-para-el-futuro-chivilcoy-matias-carrettoni-destaco-la",
    "noticia": "nota:acuerdos-para-el-futuro-chivilcoy-matias-carrettoni-destaco-la",
    "origen": "web",
@@ -12532,6 +12735,14 @@
    "ig_hora": "2026-12-23T10:55:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135690822930579574",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 13.33,
+    "impressions": 15,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/aniversario-38-la-escuela-de-educacion-temprana-n-1-cerro-el-ano-en",
    "noticia": "nota:aniversario-38-la-escuela-de-educacion-temprana-n-1-cerro-el-ano-en",
    "origen": "web",
@@ -12565,10 +12776,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 9.38,
+    "impressions": 32,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-gimnasia-es-bicampeon-la-categoria-u13-se-quedo-con",
    "noticia": "nota:basquet-chivilcoy-gimnasia-es-bicampeon-la-categoria-u13-se-quedo-con",
@@ -12603,10 +12814,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 17.86,
+    "impressions": 28,
+    "reactions": 1,
+    "reposts": 2
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/puesta-en-valor-chivilcoy-emocion-y-memoria-barrial-la-parroquia",
    "noticia": "nota:puesta-en-valor-chivilcoy-emocion-y-memoria-barrial-la-parroquia",
@@ -12750,6 +12961,14 @@
    "ig_hora": "2026-12-23T12:25:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135713539901800798",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 5.26,
+    "impressions": 19,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/handball-chivilcoy-24-fiesta-anual-una-noche-de-emociones-premios",
    "noticia": "nota:handball-chivilcoy-24-fiesta-anual-una-noche-de-emociones-premios",
    "origen": "web",
@@ -13000,10 +13219,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 9.68,
+    "impressions": 31,
+    "reactions": 1,
+    "reposts": 2
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/atletismo-chivilcoy-mas-de-600-corredores-le-dieron-vida-a-la-tercera",
    "noticia": "nota:atletismo-chivilcoy-mas-de-600-corredores-le-dieron-vida-a-la-tercera",
@@ -13354,6 +13573,14 @@
    "ig_hora": "2026-12-23T12:10:29.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135709570425081929",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 11,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-liga-argentina-con-el-sello-de-alejo-barrales-ciclista-cerro",
    "noticia": "nota:basquet-liga-argentina-con-el-sello-de-alejo-barrales-ciclista-cerro",
    "origen": "web",
@@ -13498,7 +13725,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 24,
     "reactions": 0,
     "reposts": 0
    },
@@ -13695,10 +13922,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 2.5,
+    "impressions": 40,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/servicios-para-la-comunidad-chivilcoy-silvina-pico-detallo-los",
    "noticia": "nota:servicios-para-la-comunidad-chivilcoy-silvina-pico-detallo-los",
@@ -13766,6 +13993,14 @@
    "id": "web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2135723789136674819",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 13,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-adjudicatarios-del-barrio-san-ceferino-3",
    "noticia": "nota:chivilcoy-sociedad-chivilcoy-adjudicatarios-del-barrio-san-ceferino-3",
    "origen": "web",
@@ -13886,12 +14121,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:f646bd84-e2c0-4b24-a62d-20817ca84db9|x",
-   "cuando": "2026-12-15T13:00:34.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132810594193474046"
-  },
   {
    "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x",
    "cuando": "2026-12-15T15:00:23.000Z",
@@ -18035,6 +18264,12 @@
    "cuando": "2026-12-23T17:00:40.000Z",
    "dueAt": "2026-12-23T17:02:03.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00448|x",
+   "cuando": "2026-12-23T17:40:28.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135785903456952812"
   }
  ],
  "tandas": {
@@ -18072,7 +18307,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-23",
- "ultima_sync": "2026-12-23T16:20:21.000Z",
+ "ultima_sync": "2026-12-23T17:40:28.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
