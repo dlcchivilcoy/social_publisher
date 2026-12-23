@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 19:20 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 19:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 5 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 4 | 1 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
@@ -14,7 +14,7 @@ Actualizado: 23/12/2026 19:20 (hora AR) · ACTIVO
 
 ## Canales
 - X: conectado · Buffer: 22 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 1 enviadas + 5 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 5 enviadas + 1 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 39 · likes 0
@@ -34,10 +34,6 @@ Actualizado: 23/12/2026 19:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T19:00 enviado entrevistas:job00449|x 
-- 2026-12-23T19:00 enviado entrevistas:job00450|x 
-- 2026-12-23T19:20 entrevista_aprobada entrevistas:job00451 
-- 2026-12-23T19:20 recibido entrevistas:job00451|x 
 - 2026-12-23T19:20 recibido entrevistas:job00451|tiktok 
 - 2026-12-23T19:20 programado entrevistas:job00451|x 
 - 2026-12-23T20:00 entrevista_aprobada entrevistas:job00452 
@@ -59,3 +55,7 @@ Actualizado: 23/12/2026 19:20 (hora AR) · ACTIVO
 - 2026-12-23T21:00 programado entrevistas:job00448|tiktok 
 - 2026-12-23T21:20 enviado bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok 
 - 2026-12-23T21:20 enviado entrevistas:job00452|x 
+- 2026-12-23T22:40 enviado entrevistas:job00449|tiktok 
+- 2026-12-23T22:40 enviado entrevistas:job00450|tiktok 
+- 2026-12-23T22:40 enviado entrevistas:job00451|tiktok 
+- 2026-12-23T22:40 enviado entrevistas:job00452|tiktok 
