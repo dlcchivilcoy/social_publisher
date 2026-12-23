@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 09:40 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 10:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 23/12/2026 09:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 13 | 1 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 13 | 2 | 1 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,14 @@ Actualizado: 23/12/2026 09:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Notas web · Chivilcoy: Aprehendieron a un menor tras una serie de robos armados — cupo diario de Notas web en X completo (15)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T09:06 programado web:a3b81408-ff28-4709-b7ba-a3e4ba344527|x 
-- 2026-12-23T09:06 programado web:aef53369-99ff-4b6c-96fe-d3c07fc5880e|x 
-- 2026-12-23T09:06 programado web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d|x 
 - 2026-12-23T09:06 programado web:7101766b-181c-4ab7-bd87-396248b8c3bc|x 
 - 2026-12-23T09:20 enviado web:a4a04ee6-55d3-4816-a910-3d557e4de19f|x 
 - 2026-12-23T09:20 programado web:0c9880d3-632d-4d7b-94bf-e398229cb999|x 
@@ -59,3 +57,6 @@ Actualizado: 23/12/2026 09:40 (hora AR) · ACTIVO
 - 2026-12-23T12:40 enviado web:37ec66a8-2d56-4611-ac20-0bfc66d4a021|x 
 - 2026-12-23T12:40 enviado web:c076cbcb-62cc-41f3-bcd3-10a98fadab41|x 
 - 2026-12-23T12:40 enviado web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987|x 
+- 2026-12-23T13:00 recibido web:1a646d65-471f-4aa1-8b70-2fef77938c62|x 
+- 2026-12-23T13:00 recibido web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x 
+- 2026-12-23T13:00 programado web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x 
