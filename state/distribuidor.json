@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-23T19:00:22.000Z"
+   "visto": "2026-12-23T20:00:47.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 22
    },
    "pausado": false,
-   "visto": "2026-12-23T19:00:22.000Z"
+   "visto": "2026-12-23T20:00:47.000Z"
   }
  },
  "contenidos": {
@@ -1062,6 +1062,27 @@
    "video_mb": 21.7,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00451.mp4",
    "youtube_url": "https://youtu.be/KmVdbwZb2S0"
+  },
+  "entrevistas:job00452": {
+   "descripcion": "Lola García, directora de la batucada Sambeleza, invita a sumarse al grupo en Chivilcoy y palpita la gran despedida de año. Remarcó que son una familia y que la pausa les permitió volver con más fuerza.",
+   "duracion_seg": null,
+   "entrevistado": "Lola García",
+   "generado": "2026-12-23T20:00:22.000Z",
+   "id": "entrevistas:job00452",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Lola García: Sambeleza abre sus puertas en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 20074999,
+   "video_mb": 19.1,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00452.mp4",
+   "youtube_url": "https://youtu.be/vh5sM3QjPAI"
   },
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/": {
    "categoria": "otro_policial",
@@ -2681,6 +2702,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/criticas-a-las-politicas-nacionales-el-dirigente-sindical-julio",
    "volanta": "Críticas a las políticas nacionales"
   },
+  "web:3d49fec9-4ae8-4cfd-a4e3-c60f994695cf": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Dos menores fueron aprehendidos tras cometer cuatro robos armados CHIVILCOY.– Gracias al rápido accionar policial, dos jóvenes de 17 años con frondosos antecedentes penales fueron aprehendidos, logrando además recuperar las pertenencias robadas en pocas horas. Los jóvenes cometieron cuatro robos durante la madrugada de este miércoles utilizando un arma de utilería. Tras una rápida investigación policial y dos allanamientos, se logró recuperar la totalidad de los elementos...",
+   "generado": "2026-12-23T19:48:37.120Z",
+   "id": "web:3d49fec9-4ae8-4cfd-a4e3-c60f994695cf",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_c684d6189c82429884a4aed0d2a3b4c6~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-dos-menores-fueron-aprehendidos-tras",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Dos menores fueron aprehendidos tras cometer cuatro robos armados",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-dos-menores-fueron-aprehendidos-tras",
+   "volanta": "Chivilcoy · Policiales"
+  },
   "web:3e8aea2a-8407-46a3-8f5f-81467214f656": {
    "categoria": "",
    "descripcion": "Barrio San Ceferino 3 y 4: “Persisten serias fallas estructurales que impiden a varias familias instalarse de manera definitiva en sus casas”, advirtió Rosario…",
@@ -3383,6 +3423,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-argentino-se-consagro-campeon-en-la",
    "volanta": "Chivilcoy · Deportes"
+  },
+  "web:82821121-5399-45e3-9825-db4977a5d256": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Hugo Kübler detalló el rechazo a las ordenanzas Fiscal e Impositiva CHIVILCOY.– Hugo Kübler detalló la votación de la Fiscal e Impositiva: \"Se necesitaban 19 votos, hubo 18 a favor y los mayores contribuyentes definieron el rechazo\". Aclaración del director de Gobierno, Hugo Kübler, tras la votación de las ordenanzas Fiscal e Impositiva en el Concejo Deliberante. El funcionario explicó: \"Ante la ignominia vivida en la noche de ayer en el Concejo Deliberante, queremos dejar expresa...",
+   "generado": "2026-12-23T19:45:16.502Z",
+   "id": "web:82821121-5399-45e3-9825-db4977a5d256",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_8214eca091454b8aa055e5ee69fdbbdd~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-hugo-kubler-detallo-el-rechazo-a-las",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Hugo Kübler detalló el rechazo a las ordenanzas Fiscal e Impositiva",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-politica-chivilcoy-hugo-kubler-detallo-el-rechazo-a-las",
+   "volanta": "Chivilcoy · Política"
   },
   "web:84552639-198f-43db-b163-2d62eff50fa0": {
    "categoria": "",
@@ -4618,6 +4677,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/servicios-para-la-comunidad-chivilcoy-silvina-pico-detallo-los",
    "volanta": "Servicios para la comunidad"
+  },
+  "web:f973980f-901e-4bbc-a048-b85b87093489": {
+   "categoria": "",
+   "descripcion": "Una mujer murió al caer en un pozo ciego en una vivienda Un lamentable episodio conmueve nuevamente a la comunidad. A las 19:20 horas de la tarde de hoy, martes, se convocó a Bomberos Voluntarios a raíz de la caída de una mujer a un pozo séptico en la zona céntrica de Suipacha. El siniestro ocurrió en un domicilio ubicado sobre la calle Combate de San Lorenzo 515, entre 1° de Mayo y Belgrano, cuando una cuidadora de la dueña del inmueble se hallaba en el patio de la propiedad cortando el...",
+   "generado": "2026-12-23T19:57:14.990Z",
+   "id": "web:f973980f-901e-4bbc-a048-b85b87093489",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_b1ff2643051d4bce89c0ae2e0020abe7~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/suipacha-accidente-una-mujer-murio-al-caer-en-un-pozo-ciego-en-una",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Una mujer murió al caer en un pozo ciego en una vivienda",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/suipacha-accidente-una-mujer-murio-al-caer-en-un-pozo-ciego-en-una",
+   "volanta": "Suipacha · Accidente"
   },
   "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042": {
    "categoria": "",
@@ -8285,18 +8363,19 @@
    "viral": false
   },
   "entrevistas:job00451|x": {
-   "actualizado": "2026-12-23T19:20:39.000Z",
+   "actualizado": "2026-12-23T20:00:47.000Z",
    "buffer_id": "6b2c1f083bd26f9f13f21159",
    "clave": "entrevistas:job00451|x",
    "creado": "2026-12-23T19:20:38.000Z",
    "dueAt": "2026-12-23T19:22:40.000Z",
+   "enviado": "2026-12-23T19:22:52.015Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-23T19:20:38.000Z",
    "id": "entrevistas:job00451",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135818437767127081",
    "nota_url": "",
    "noticia": "titulo:analia-mito-tolosa-total-yoga",
    "origen": "entrevistas",
@@ -8310,6 +8389,62 @@
    "vence": "2026-12-23T21:20:38.000Z",
    "video_bytes": 22794212,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00451.mp4",
+   "viral": false
+  },
+  "entrevistas:job00452|tiktok": {
+   "actualizado": "2026-12-23T20:00:22.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00452|tiktok",
+   "creado": "2026-12-23T20:00:22.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-23T20:00:22.000Z",
+   "id": "entrevistas:job00452",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Lola García: Sambeleza abre sus puertas en Chivilcoy\n\nLola García, directora de la batucada Sambeleza, invita a sumarse al grupo en Chivilcoy y palpita la gran despedida de año. Remarcó que son una familia y que la pausa les permitió volver con más fuerza.\n\nhttps://youtu.be/vh5sM3QjPAI\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Lola García: Sambeleza abre sus puertas en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-25T20:00:22.000Z",
+   "video_bytes": 20074999,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00452.mp4",
+   "viral": false
+  },
+  "entrevistas:job00452|x": {
+   "actualizado": "2026-12-23T20:00:50.000Z",
+   "buffer_id": "6b2c28742880381f190dca7b",
+   "clave": "entrevistas:job00452|x",
+   "creado": "2026-12-23T20:00:22.000Z",
+   "dueAt": "2026-12-23T20:02:44.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-23T20:00:22.000Z",
+   "id": "entrevistas:job00452",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:abre-chivilcoy-garcia-lola-puertas-sambeleza",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Lola García: Sambeleza abre sus puertas en Chivilcoy\n\nLola García, directora de la batucada Sambeleza, invita a sumarse al grupo en Chivilcoy y palpita la gran despedida de año.\n\nhttps://youtu.be/vh5sM3QjPAI",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Lola García: Sambeleza abre sus puertas en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-23T22:00:22.000Z",
+   "video_bytes": 20074999,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00452.mp4",
    "viral": false
   },
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/|x": {
@@ -10682,6 +10817,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:3d49fec9-4ae8-4cfd-a4e3-c60f994695cf|x": {
+   "actualizado": "2026-12-23T20:00:47.000Z",
+   "buffer_id": "",
+   "clave": "web:3d49fec9-4ae8-4cfd-a4e3-c60f994695cf|x",
+   "creado": "2026-12-23T20:00:22.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-23T19:48:37.120Z",
+   "id": "web:3d49fec9-4ae8-4cfd-a4e3-c60f994695cf",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-dos-menores-fueron-aprehendidos-tras",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-dos-menores-fueron-aprehendidos-tras",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Dos menores fueron aprehendidos tras cometer cuatro robos armados\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-dos-menores-fueron-aprehendidos-tras",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Dos menores fueron aprehendidos tras cometer cuatro robos armados",
+   "urgente": false,
+   "vence": "2026-12-23T23:48:37.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:3e8aea2a-8407-46a3-8f5f-81467214f656|x": {
    "actualizado": "2026-12-17T10:00:20.000Z",
    "buffer_id": "",
@@ -11942,6 +12104,33 @@
    "titulo": "Chivilcoy: Argentino se consagró campeón en la categoría femenino Sub-17",
    "urgente": false,
    "vence": "2026-12-14T03:08:34.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:82821121-5399-45e3-9825-db4977a5d256|x": {
+   "actualizado": "2026-12-23T20:00:47.000Z",
+   "buffer_id": "",
+   "clave": "web:82821121-5399-45e3-9825-db4977a5d256|x",
+   "creado": "2026-12-23T20:00:22.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-23T19:45:16.502Z",
+   "id": "web:82821121-5399-45e3-9825-db4977a5d256",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-hugo-kubler-detallo-el-rechazo-a-las",
+   "noticia": "nota:chivilcoy-politica-chivilcoy-hugo-kubler-detallo-el-rechazo-a-las",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Hugo Kübler detalló el rechazo a las ordenanzas Fiscal e Impositiva\n\nEl director de Gobierno, Hugo Kübler, explicó que faltó un voto para aprobar las ordenanzas y que los mayores contribuyentes definieron su rechazo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-hugo-kubler-detallo-el-rechazo-a-las",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Hugo Kübler detalló el rechazo a las ordenanzas Fiscal e Impositiva",
+   "urgente": false,
+   "vence": "2026-12-23T23:45:16.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -14175,6 +14364,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:f973980f-901e-4bbc-a048-b85b87093489|x": {
+   "actualizado": "2026-12-23T20:00:47.000Z",
+   "buffer_id": "",
+   "clave": "web:f973980f-901e-4bbc-a048-b85b87093489|x",
+   "creado": "2026-12-23T20:00:22.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-23T19:57:14.990Z",
+   "id": "web:f973980f-901e-4bbc-a048-b85b87093489",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/suipacha-accidente-una-mujer-murio-al-caer-en-un-pozo-ciego-en-una",
+   "noticia": "nota:suipacha-accidente-una-mujer-murio-al-caer-en-un-pozo-ciego-en-una",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Una mujer murió al caer en un pozo ciego en una vivienda\n\nBomberos Voluntarios fueron convocados tras la caída de una mujer a un pozo séptico en Suipacha. El hecho ocurrió en el patio de una vivienda mientras la víctima realizaba tareas.\n\nhttps://www.diariolacampaña.com.ar/n/suipacha-accidente-una-mujer-murio-al-caer-en-un-pozo-ciego-en-una",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Una mujer murió al caer en un pozo ciego en una vivienda",
+   "urgente": false,
+   "vence": "2026-12-23T23:57:14.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042|x": {
    "actualizado": "2026-12-16T15:20:14.000Z",
    "buffer_id": "6b229e1f8afa257ee5083586",
@@ -14354,80 +14570,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00422",
-   "cuando": "2026-12-15T18:40:14.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00422|x",
-   "cuando": "2026-12-15T18:40:14.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00422|tiktok",
-   "cuando": "2026-12-15T18:40:14.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00421|x",
-   "cuando": "2026-12-15T18:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132901735802814488"
-  },
-  {
-   "buffer_id": "6b21898f354c4ab91728abc7",
-   "clave": "entrevistas:job00422|x",
-   "cuando": "2026-12-15T18:40:16.000Z",
-   "dueAt": "2026-12-15T18:42:04.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00423",
-   "cuando": "2026-12-15T19:20:14.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00423|x",
-   "cuando": "2026-12-15T19:20:14.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00423|tiktok",
-   "cuando": "2026-12-15T19:20:14.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b2192ef53996d8aa2f85fd2",
-   "clave": "entrevistas:job00423|x",
-   "cuando": "2026-12-15T19:20:16.000Z",
-   "dueAt": "2026-12-15T19:22:59.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00422|x",
-   "cuando": "2026-12-15T19:40:17.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132909147624497618"
-  },
-  {
-   "clave": "entrevistas:job00423|x",
-   "cuando": "2026-12-15T19:40:17.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132919411140882894"
-  },
   {
    "clave": "entrevistas:job00424",
    "cuando": "2026-12-15T20:00:18.000Z",
@@ -18500,6 +18642,82 @@
    "cuando": "2026-12-23T19:20:40.000Z",
    "dueAt": "2026-12-23T19:22:40.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00452",
+   "cuando": "2026-12-23T20:00:22.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00452|x",
+   "cuando": "2026-12-23T20:00:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00452|tiktok",
+   "cuando": "2026-12-23T20:00:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "web:f973980f-901e-4bbc-a048-b85b87093489|x",
+   "cuando": "2026-12-23T20:00:34.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:3d49fec9-4ae8-4cfd-a4e3-c60f994695cf|x",
+   "cuando": "2026-12-23T20:00:42.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:82821121-5399-45e3-9825-db4977a5d256|x",
+   "cuando": "2026-12-23T20:00:47.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:f973980f-901e-4bbc-a048-b85b87093489|x",
+   "cuando": "2026-12-23T20:00:47.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:3d49fec9-4ae8-4cfd-a4e3-c60f994695cf|x",
+   "cuando": "2026-12-23T20:00:47.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:82821121-5399-45e3-9825-db4977a5d256|x",
+   "cuando": "2026-12-23T20:00:47.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "entrevistas:job00451|x",
+   "cuando": "2026-12-23T20:00:50.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135818437767127081"
+  },
+  {
+   "buffer_id": "6b2c28742880381f190dca7b",
+   "clave": "entrevistas:job00452|x",
+   "cuando": "2026-12-23T20:00:53.000Z",
+   "dueAt": "2026-12-23T20:02:44.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18537,7 +18755,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-23",
- "ultima_sync": "2026-12-23T19:00:22.000Z",
+ "ultima_sync": "2026-12-23T20:00:47.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -18713,6 +18931,7 @@
   "entrevistas:job00449": "2026-12-23T18:00:40.000Z",
   "entrevistas:job00450": "2026-12-23T18:20:19.000Z",
   "entrevistas:job00451": "2026-12-23T19:20:38.000Z",
+  "entrevistas:job00452": "2026-12-23T20:00:22.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/": "2026-11-24T02:40:13.000Z",
@@ -18945,6 +19164,7 @@
   "web:3812d180-9a3a-414e-98ab-56c81459279b": "2026-12-11T09:06:32.000Z",
   "web:386c2c7f-8e2e-4854-ad12-8790dfa0bd4d": "2026-12-21T09:05:22.000Z",
   "web:3c23914c-2538-4084-b425-633a6bbcaf4f": "2026-12-16T09:05:08.000Z",
+  "web:3d49fec9-4ae8-4cfd-a4e3-c60f994695cf": "2026-12-23T20:00:22.000Z",
   "web:3d70f17c-b05e-4872-8c59-16896900e2d9": "2026-12-09T09:04:06.000Z",
   "web:3e30bac7-6cae-49f8-9258-347ccbb5faf6": "2026-11-27T09:04:17.000Z",
   "web:3e668e19-c4df-4209-9137-7d7c001394da": "2026-11-25T09:03:59.000Z",
@@ -19075,6 +19295,7 @@
   "web:80364ba0-4c1a-45c6-9d40-06eb53d67897": "2026-11-27T23:20:14.000Z",
   "web:8162da88-01db-46d7-87fa-726c1c5296b5": "2026-12-07T09:03:19.000Z",
   "web:821d0dfe-fb75-465b-bef5-2e8d85de6131": "2026-12-13T23:20:15.000Z",
+  "web:82821121-5399-45e3-9825-db4977a5d256": "2026-12-23T20:00:22.000Z",
   "web:8359030b-e332-4b77-ad36-62370dbcff72": "2026-12-08T09:20:17.000Z",
   "web:841d00fd-b214-46ee-a3f1-d72cef071a33": "2026-12-01T09:09:13.000Z",
   "web:84552639-198f-43db-b163-2d62eff50fa0": "2026-12-15T09:05:19.000Z",
@@ -19290,6 +19511,7 @@
   "web:f85232a0-d4e5-402b-aa69-1f25976f8c95": "2026-12-14T09:03:59.000Z",
   "web:f949cd3a-20b5-4eff-981f-52a316b0ff85": "2026-11-25T12:00:16.000Z",
   "web:f958f625-9ebb-4650-bef0-97429fd2547d": "2026-12-22T09:07:33.000Z",
+  "web:f973980f-901e-4bbc-a048-b85b87093489": "2026-12-23T20:00:22.000Z",
   "web:f9d89116-1d9c-4c4a-85f0-c8b4fa1baeb2": "2026-11-26T12:20:13.000Z",
   "web:fa35a155-46da-4d7d-addc-e13920928906": "2026-12-04T09:07:13.000Z",
   "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042": "2026-12-16T14:00:22.000Z",

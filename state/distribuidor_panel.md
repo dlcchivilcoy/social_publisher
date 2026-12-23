@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 16:40 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 17:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 3 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 4 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 15 | 0 | 0 | 0 | 0 | 3 |
+| Notas web | X | 15 | 15 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,7 +27,8 @@ Actualizado: 23/12/2026 16:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (6 esperando)
+- TikTok · Recortes de entrevistas · Lola García: Sambeleza abre sus puertas en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Analía Tolosa: El mito de la paz total en el yoga — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Lucía Pérez: el mito de adoptar cachorros — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Independiente cerró su 24ª temporada de handball con títulos y finales — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -39,17 +40,6 @@ Actualizado: 23/12/2026 16:40 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T16:00 recibido bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x 
-- 2026-12-23T16:00 recibido bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok 
-- 2026-12-23T16:00 programado bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x 
-- 2026-12-23T16:20 recibido web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x 
-- 2026-12-23T16:20 depurado web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-23T16:20 enviado bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x 
-- 2026-12-23T17:00 entrevista_aprobada entrevistas:job00448 
-- 2026-12-23T17:00 recibido entrevistas:job00448|x 
-- 2026-12-23T17:00 recibido entrevistas:job00448|tiktok 
-- 2026-12-23T17:00 programado entrevistas:job00448|x 
-- 2026-12-23T17:40 enviado entrevistas:job00448|x 
 - 2026-12-23T18:00 entrevista_aprobada entrevistas:job00449 
 - 2026-12-23T18:00 recibido entrevistas:job00449|x 
 - 2026-12-23T18:00 recibido entrevistas:job00449|tiktok 
@@ -64,3 +54,14 @@ Actualizado: 23/12/2026 16:40 (hora AR) · ACTIVO
 - 2026-12-23T19:20 recibido entrevistas:job00451|x 
 - 2026-12-23T19:20 recibido entrevistas:job00451|tiktok 
 - 2026-12-23T19:20 programado entrevistas:job00451|x 
+- 2026-12-23T20:00 entrevista_aprobada entrevistas:job00452 
+- 2026-12-23T20:00 recibido entrevistas:job00452|x 
+- 2026-12-23T20:00 recibido entrevistas:job00452|tiktok 
+- 2026-12-23T20:00 recibido web:f973980f-901e-4bbc-a048-b85b87093489|x 
+- 2026-12-23T20:00 recibido web:3d49fec9-4ae8-4cfd-a4e3-c60f994695cf|x 
+- 2026-12-23T20:00 recibido web:82821121-5399-45e3-9825-db4977a5d256|x 
+- 2026-12-23T20:00 depurado web:f973980f-901e-4bbc-a048-b85b87093489|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-23T20:00 depurado web:3d49fec9-4ae8-4cfd-a4e3-c60f994695cf|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-23T20:00 depurado web:82821121-5399-45e3-9825-db4977a5d256|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-23T20:00 enviado entrevistas:job00451|x 
+- 2026-12-23T20:00 programado entrevistas:job00452|x 
