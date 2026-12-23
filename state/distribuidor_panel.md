@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 08:20 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 08:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 23/12/2026 08:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 5 | 9 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 10 | 4 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 20 enviadas + 1 programadas de 100 por día
+- X: conectado · Buffer: 21 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -34,11 +34,6 @@ Actualizado: 23/12/2026 08:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T09:06 recibido web:7101766b-181c-4ab7-bd87-396248b8c3bc|x 
-- 2026-12-23T09:06 recibido web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d|x 
-- 2026-12-23T09:06 recibido web:aef53369-99ff-4b6c-96fe-d3c07fc5880e|x 
-- 2026-12-23T09:06 recibido web:a3b81408-ff28-4709-b7ba-a3e4ba344527|x 
-- 2026-12-23T09:06 recibido web:406b3cfc-743f-4d4f-9d05-f452f757f12a|x 
 - 2026-12-23T09:06 recibido web:a4a04ee6-55d3-4816-a910-3d557e4de19f|x 
 - 2026-12-23T09:06 programado web:a4a04ee6-55d3-4816-a910-3d557e4de19f|x 
 - 2026-12-23T09:06 programado web:406b3cfc-743f-4d4f-9d05-f452f757f12a|x 
@@ -59,3 +54,8 @@ Actualizado: 23/12/2026 08:20 (hora AR) · ACTIVO
 - 2026-12-23T11:00 programado web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987|x 
 - 2026-12-23T11:00 programado web:c076cbcb-62cc-41f3-bcd3-10a98fadab41|x 
 - 2026-12-23T11:20 programado web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x 
+- 2026-12-23T11:40 enviado web:0c9880d3-632d-4d7b-94bf-e398229cb999|x 
+- 2026-12-23T11:40 enviado web:12ba4dbe-fd5f-4f35-9e9d-7fd35a36e0f3|x 
+- 2026-12-23T11:40 enviado web:1aa4e718-b0bc-462a-a726-173492694f7b|x 
+- 2026-12-23T11:40 enviado web:7101766b-181c-4ab7-bd87-396248b8c3bc|x 
+- 2026-12-23T11:40 enviado web:b5802184-6931-407c-86cd-b6f3c219aada|x 
