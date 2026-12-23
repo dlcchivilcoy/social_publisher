@@ -1,13 +1,13 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 17:40 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 18:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 4 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 5 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 5 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Notas web | X | 15 | 15 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,25 +27,13 @@ Actualizado: 23/12/2026 17:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (6 esperando)
-- TikTok · Recortes de entrevistas · Lola García: Sambeleza abre sus puertas en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Analía Tolosa: El mito de la paz total en el yoga — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Lucía Pérez: el mito de adoptar cachorros — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Reels del bot · Independiente cerró su 24ª temporada de handball con títulos y finales — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Gustavo Faccinetti y el proyecto del cine en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- TikTok · Recortes de entrevistas · Laura Azcola: qué pasa si se vence el CUD en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T18:00 entrevista_aprobada entrevistas:job00449 
-- 2026-12-23T18:00 recibido entrevistas:job00449|x 
-- 2026-12-23T18:00 recibido entrevistas:job00449|tiktok 
-- 2026-12-23T18:00 programado entrevistas:job00449|x 
-- 2026-12-23T18:20 entrevista_aprobada entrevistas:job00450 
-- 2026-12-23T18:20 recibido entrevistas:job00450|x 
 - 2026-12-23T18:20 recibido entrevistas:job00450|tiktok 
 - 2026-12-23T18:20 programado entrevistas:job00450|x 
 - 2026-12-23T19:00 enviado entrevistas:job00449|x 
@@ -65,3 +53,9 @@ Actualizado: 23/12/2026 17:40 (hora AR) · ACTIVO
 - 2026-12-23T20:00 depurado web:82821121-5399-45e3-9825-db4977a5d256|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-23T20:00 enviado entrevistas:job00451|x 
 - 2026-12-23T20:00 programado entrevistas:job00452|x 
+- 2026-12-23T21:00 programado bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok 
+- 2026-12-23T21:00 programado entrevistas:job00452|tiktok 
+- 2026-12-23T21:00 programado entrevistas:job00451|tiktok 
+- 2026-12-23T21:00 programado entrevistas:job00450|tiktok 
+- 2026-12-23T21:00 programado entrevistas:job00449|tiktok 
+- 2026-12-23T21:00 programado entrevistas:job00448|tiktok 
