@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-23T09:20:19.000Z"
+   "visto": "2026-12-23T10:20:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 5,
-    "sent": 16
+    "scheduled": 1,
+    "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-23T09:20:19.000Z"
+   "visto": "2026-12-23T10:20:20.000Z"
   }
  },
  "contenidos": {
@@ -9544,14 +9544,14 @@
    "viral": false
   },
   "web:1aa4e718-b0bc-462a-a726-173492694f7b|x": {
-   "actualizado": "2026-12-23T09:05:45.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-23T10:20:20.000Z",
+   "buffer_id": "6b2ba064d2c51bc38259a8d2",
    "clave": "web:1aa4e718-b0bc-462a-a726-173492694f7b|x",
    "creado": "2026-12-23T09:05:45.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-23T11:40:14.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-23T09:03:45.714Z",
    "id": "web:1aa4e718-b0bc-462a-a726-173492694f7b",
    "ig_hora": "2026-12-23T11:40:29.000Z",
@@ -10329,19 +10329,20 @@
    "viral": false
   },
   "web:406b3cfc-743f-4d4f-9d05-f452f757f12a|x": {
-   "actualizado": "2026-12-23T09:06:37.000Z",
+   "actualizado": "2026-12-23T10:20:20.000Z",
    "buffer_id": "6b2b8f1e17fd51e0afc8b07a",
    "clave": "web:406b3cfc-743f-4d4f-9d05-f452f757f12a|x",
    "creado": "2026-12-23T09:05:45.000Z",
    "dueAt": "2026-12-23T09:25:40.000Z",
+   "enviado": "2026-12-23T09:25:46.081Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-23T09:02:55.211Z",
    "id": "web:406b3cfc-743f-4d4f-9d05-f452f757f12a",
    "ig_hora": "2026-12-23T09:25:29.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135668172623651160",
    "nota_url": "https://www.diariolacampaña.com.ar/n/incremento-de-los-ilicitos-piden-incluir-las-fiscalias-especializadas",
    "noticia": "nota:incremento-de-los-ilicitos-piden-incluir-las-fiscalias-especializadas",
    "origen": "web",
@@ -12090,19 +12091,20 @@
    "viral": false
   },
   "web:a3b81408-ff28-4709-b7ba-a3e4ba344527|x": {
-   "actualizado": "2026-12-23T09:06:37.000Z",
+   "actualizado": "2026-12-23T10:20:20.000Z",
    "buffer_id": "6b2b8f1fb205fc5c2e2fe564",
    "clave": "web:a3b81408-ff28-4709-b7ba-a3e4ba344527|x",
    "creado": "2026-12-23T09:05:45.000Z",
    "dueAt": "2026-12-23T09:40:03.000Z",
+   "enviado": "2026-12-23T09:40:16.198Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-23T09:03:00.569Z",
    "id": "web:a3b81408-ff28-4709-b7ba-a3e4ba344527",
    "ig_hora": "2026-12-23T09:40:29.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135671821366092107",
    "nota_url": "https://www.diariolacampaña.com.ar/n/inclusion-y-comunidad-chivilcoy-lorena-frisco-repaso-la-labor-en",
    "noticia": "nota:inclusion-y-comunidad-chivilcoy-lorena-frisco-repaso-la-labor-en",
    "origen": "web",
@@ -12250,19 +12252,20 @@
    "viral": false
   },
   "web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d|x": {
-   "actualizado": "2026-12-23T09:06:37.000Z",
+   "actualizado": "2026-12-23T10:20:20.000Z",
    "buffer_id": "6b2b8f2097ccd0c07ee23b6e",
    "clave": "web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d|x",
    "creado": "2026-12-23T09:05:45.000Z",
    "dueAt": "2026-12-23T10:10:38.000Z",
+   "enviado": "2026-12-23T10:10:46.154Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-23T09:03:16.476Z",
    "id": "web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d",
    "ig_hora": "2026-12-23T10:10:29.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135679497550569690",
    "nota_url": "https://www.diariolacampaña.com.ar/n/veterinarias-crazy-pet-chivilcoy-emilia-romero-recomendaciones-para",
    "noticia": "nota:veterinarias-crazy-pet-chivilcoy-emilia-romero-recomendaciones-para",
    "origen": "web",
@@ -12342,19 +12345,20 @@
    "viral": false
   },
   "web:aef53369-99ff-4b6c-96fe-d3c07fc5880e|x": {
-   "actualizado": "2026-12-23T09:06:37.000Z",
+   "actualizado": "2026-12-23T10:20:20.000Z",
    "buffer_id": "6b2b8f1f17fd51e0afc8b07d",
    "clave": "web:aef53369-99ff-4b6c-96fe-d3c07fc5880e|x",
    "creado": "2026-12-23T09:05:45.000Z",
    "dueAt": "2026-12-23T09:55:32.000Z",
+   "enviado": "2026-12-23T09:55:46.103Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-23T09:03:11.412Z",
    "id": "web:aef53369-99ff-4b6c-96fe-d3c07fc5880e",
    "ig_hora": "2026-12-23T09:55:29.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135675722253422651",
    "nota_url": "https://www.diariolacampaña.com.ar/n/acuerdos-para-el-futuro-chivilcoy-matias-carrettoni-destaco-la",
    "noticia": "nota:acuerdos-para-el-futuro-chivilcoy-matias-carrettoni-destaco-la",
    "origen": "web",
@@ -13894,46 +13898,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:f646bd84-e2c0-4b24-a62d-20817ca84db9|x",
-   "cuando": "2026-12-15T09:05:39.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:dcaf5f4d-f94e-43d7-b89e-507e0ee350a6|x",
-   "cuando": "2026-12-15T09:05:41.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0|x",
-   "cuando": "2026-12-15T09:05:46.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:88454a99-b325-4cef-a714-9ff33566455a|x",
-   "cuando": "2026-12-15T09:05:48.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:84552639-198f-43db-b163-2d62eff50fa0|x",
-   "cuando": "2026-12-15T09:05:56.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd|x",
    "cuando": "2026-12-15T09:06:04.000Z",
@@ -18054,6 +18018,37 @@
    "cuando": "2026-12-23T10:00:30.000Z",
    "dueAt": "2026-12-23T11:25:42.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:406b3cfc-743f-4d4f-9d05-f452f757f12a|x",
+   "cuando": "2026-12-23T10:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135668172623651160"
+  },
+  {
+   "clave": "web:a3b81408-ff28-4709-b7ba-a3e4ba344527|x",
+   "cuando": "2026-12-23T10:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135671821366092107"
+  },
+  {
+   "clave": "web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d|x",
+   "cuando": "2026-12-23T10:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135679497550569690"
+  },
+  {
+   "clave": "web:aef53369-99ff-4b6c-96fe-d3c07fc5880e|x",
+   "cuando": "2026-12-23T10:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135675722253422651"
+  },
+  {
+   "buffer_id": "6b2ba064d2c51bc38259a8d2",
+   "clave": "web:1aa4e718-b0bc-462a-a726-173492694f7b|x",
+   "cuando": "2026-12-23T10:20:20.000Z",
+   "dueAt": "2026-12-23T11:40:14.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18091,7 +18086,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-23",
- "ultima_sync": "2026-12-23T09:20:19.000Z",
+ "ultima_sync": "2026-12-23T10:20:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
