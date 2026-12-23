@@ -1,19 +1,19 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 13:00 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 13:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 15 | 0 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 15 | 0 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 21 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 22 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -35,9 +35,6 @@ Actualizado: 23/12/2026 13:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T10:20 enviado web:aef53369-99ff-4b6c-96fe-d3c07fc5880e|x 
-- 2026-12-23T10:20 programado web:1aa4e718-b0bc-462a-a726-173492694f7b|x 
-- 2026-12-23T10:40 programado web:37ec66a8-2d56-4611-ac20-0bfc66d4a021|x 
 - 2026-12-23T11:00 programado web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987|x 
 - 2026-12-23T11:00 programado web:c076cbcb-62cc-41f3-bcd3-10a98fadab41|x 
 - 2026-12-23T11:20 programado web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x 
@@ -60,3 +57,6 @@ Actualizado: 23/12/2026 13:00 (hora AR) · ACTIVO
 - 2026-12-23T16:00 recibido bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x 
 - 2026-12-23T16:00 recibido bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok 
 - 2026-12-23T16:00 programado bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x 
+- 2026-12-23T16:20 recibido web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x 
+- 2026-12-23T16:20 depurado web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-23T16:20 enviado bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x 

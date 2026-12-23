@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-23T14:00:27.000Z"
+   "visto": "2026-12-23T16:20:21.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 21
+    "sent": 22
    },
    "pausado": false,
-   "visto": "2026-12-23T14:00:27.000Z"
+   "visto": "2026-12-23T16:20:21.000Z"
   }
  },
  "contenidos": {
@@ -4231,6 +4231,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-asociacion-chivilcoyana-argentino-cerro-un-ano-dorado-campeon",
    "volanta": "Básquet"
   },
+  "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Britos y De Lillo repudiaron el rechazo a la Ordenanza Fiscal e Impositiva CHIVILCOY.– El intendente Guillermo Britos y el secretario de Hacienda, Eduardo De Lillo, brindaron una conferencia de prensa tras la sesión del Concejo Deliberante en la que fijaron la postura del Ejecutivo municipal luego de lo que calificaron como un hecho “insólito”: el rechazo de la Ordenanza Fiscal e Impositiva en el Honorable Concejo Deliberante. Además, confirmaron el retiro del Presupuesto y...",
+   "generado": "2026-12-23T16:18:54.224Z",
+   "id": "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_1ea17ec70ef34839bdd3b44985b1b75f~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-britos-y-de-lillo-repudiaron-el-rechazo",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Britos y De Lillo repudiaron el rechazo a la Ordenanza Fiscal e Impositiva",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-politica-chivilcoy-britos-y-de-lillo-repudiaron-el-rechazo",
+   "volanta": "Chivilcoy · Política"
+  },
   "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f": {
    "categoria": "",
    "descripcion": "Chivilcoy: Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro La escritora y profesora en Letras chivilcoyana Jimena Villar presentó sus dos libros de «Cinco historias inquietantes de Argentina» el viernes en el salón del primer piso de la Biblioteca Popular Dr. Antonio Novaro (Moreno 30, Chivilcoy), con entrada libre y gratuita. El origen del proyecto nació de su trabajo como profesora de español para extranjeros —en su mayoría de Europa y Estados Unidos—, con la idea...",
@@ -5386,18 +5405,19 @@
    "viral": false
   },
   "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x": {
-   "actualizado": "2026-12-23T16:00:31.000Z",
+   "actualizado": "2026-12-23T16:20:21.000Z",
    "buffer_id": "6b2bf024fa4d14975cb4113e",
    "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x",
    "creado": "2026-12-23T16:00:27.000Z",
    "dueAt": "2026-12-23T16:02:22.000Z",
+   "enviado": "2026-12-23T16:09:05.899Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-23T15:40:24.000Z",
    "id": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135769674193215574",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
    "noticia": "nota:chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
    "origen": "bot",
@@ -13127,6 +13147,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x": {
+   "actualizado": "2026-12-23T16:20:21.000Z",
+   "buffer_id": "",
+   "clave": "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x",
+   "creado": "2026-12-23T16:20:17.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-23T16:18:54.224Z",
+   "id": "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-britos-y-de-lillo-repudiaron-el-rechazo",
+   "noticia": "nota:chivilcoy-politica-chivilcoy-britos-y-de-lillo-repudiaron-el-rechazo",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Britos y De Lillo repudiaron el rechazo a la Ordenanza Fiscal e Impositiva\n\nEl Ejecutivo municipal calificó de insólito el rechazo a la norma en el Concejo Deliberante. Además, confirmó el retiro del Presupuesto.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-britos-y-de-lillo-repudiaron-el-rechazo",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Britos y De Lillo repudiaron el rechazo a la Ordenanza Fiscal e Impositiva",
+   "urgente": false,
+   "vence": "2026-12-23T20:18:54.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f|x": {
    "actualizado": "2026-12-14T01:20:13.000Z",
    "buffer_id": "",
@@ -13762,27 +13809,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b211913d886d15729b81ed2",
-   "clave": "web:dcaf5f4d-f94e-43d7-b89e-507e0ee350a6|x",
-   "cuando": "2026-12-15T10:40:20.000Z",
-   "dueAt": "2026-12-15T11:55:41.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b211914db2b2670abc6471a",
-   "clave": "web:f646bd84-e2c0-4b24-a62d-20817ca84db9|x",
-   "cuando": "2026-12-15T10:40:20.000Z",
-   "dueAt": "2026-12-15T12:10:42.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b21226dbc6befd01e3571cb",
-   "clave": "web:296a3fec-a530-409a-bdc1-d1839b804ea1|x",
-   "cuando": "2026-12-15T11:20:13.000Z",
-   "dueAt": "2026-12-15T12:40:22.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0|x",
    "cuando": "2026-12-15T12:00:23.000Z",
@@ -17908,6 +17934,26 @@
    "cuando": "2026-12-23T16:00:37.000Z",
    "dueAt": "2026-12-23T16:02:22.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x",
+   "cuando": "2026-12-23T16:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x",
+   "cuando": "2026-12-23T16:20:21.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x",
+   "cuando": "2026-12-23T16:20:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135769674193215574"
   }
  ],
  "tandas": {
@@ -17945,7 +17991,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-23",
- "ultima_sync": "2026-12-23T14:00:27.000Z",
+ "ultima_sync": "2026-12-23T16:20:21.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -18648,6 +18694,7 @@
   "web:da6057ad-9d3e-4a56-aa72-0f8864675bcb": "2026-12-03T22:40:15.000Z",
   "web:dcaf5f4d-f94e-43d7-b89e-507e0ee350a6": "2026-12-15T09:05:19.000Z",
   "web:dccdfeaa-048b-4164-bbe4-ca81ace4bd05": "2026-12-06T16:00:28.000Z",
+  "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb": "2026-12-23T16:20:17.000Z",
   "web:dd26c1de-1db2-455c-bbfd-932e8bff9491": "2026-11-29T15:00:20.000Z",
   "web:dd73165f-97fa-44c4-a931-0cc77c9c80f5": "2026-11-27T09:04:17.000Z",
   "web:ddb4bc54-794b-4b92-8f34-46b1c1e25b4a": "2026-11-25T09:03:59.000Z",
