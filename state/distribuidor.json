@@ -34,27 +34,6 @@
   }
  },
  "contenidos": {
-  "bot:video_claudia_mxlvm25bcxkc_01.mp4": {
-   "descripcion": "Se disputa la definición del Triangular Final correspondiente a la categoría Sub 17 Femenino, certamen que reúne a destacados equipos de la región.\n\nEn esta instancia decisiva de la competencia se miden el Club Atlético Argentino de Chivilcoy, Gimnasia de Pergamino y Sportivo Rojas, buscando consagrarse en la categoría.",
-   "duracion_seg": 83.3,
-   "generado": "2026-12-13T13:42:48.000Z",
-   "id": "bot:video_claudia_mxlvm25bcxkc_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Argentino disputa el Triangular Final Sub 17 Femenino",
-   "urgente": false,
-   "video_bytes": 14038521,
-   "video_mb": 13.4,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_4343a8b817ae9a66.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/iFiSojntOCQ"
-  },
   "bot:video_claudia_mxmfve4mewz4_01.mp4": {
    "descripcion": "El Club Atlético Argentino se consagró campeón en la categoría femenino Sub-17.\n\nEl equipo local alcanzó el título tras coronar su destacada participación en el certamen de la división formativa.",
    "duracion_seg": 63.9,
@@ -4827,45 +4806,6 @@
   }
  },
  "publicaciones": {
-  "bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok": {
-   "actualizado": "2026-12-13T21:20:21.000Z",
-   "buffer_id": "6b1f0763cc218f1d97ca0702",
-   "categoria": "",
-   "clave": "bot:video_claudia_mxlvm25bcxkc_01.mp4|tiktok",
-   "creado": "2026-12-13T14:00:19.000Z",
-   "dueAt": "2026-12-13T21:03:15.000Z",
-   "enviado": "2026-12-13T21:05:01.982Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-13T13:42:48.000Z",
-   "id": "bot:video_claudia_mxlvm25bcxkc_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7718897201107324212",
-   "metricas": {
-    "averageTimeWatched": 4.45,
-    "comments": 0,
-    "engagementRate": 0.64,
-    "reach": 32,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 10.68,
-    "views": 156
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Argentino disputa el Triangular Final Sub 17 Femenino\n\nSe disputa la definición del Triangular Final correspondiente a la categoría Sub 17 Femenino, certamen que reúne a destacados equipos de la región. En esta instancia decisiva de la competencia se miden el Club Atlético Argentino de Chivilcoy, Gimnasia de Pergamino y Sportivo Rojas, buscando consagrarse en la categoría.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-argentino-disputa-el-triangular-final\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Argentino disputa el Triangular Final Sub 17 Femenino",
-   "urgente": false,
-   "vence": "2026-12-15T13:42:48.000Z",
-   "video_bytes": 14038521,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_4343a8b817ae9a66.mp4",
-   "viral": false
-  },
   "bot:video_claudia_mxmfve4mewz4_01.mp4|tiktok": {
    "actualizado": "2026-12-14T01:00:23.000Z",
    "buffer_id": "6b1f3195bee0e9daae0f1a96",
