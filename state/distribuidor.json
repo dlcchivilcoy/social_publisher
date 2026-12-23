@@ -9509,14 +9509,14 @@
    "viral": false
   },
   "web:1a646d65-471f-4aa1-8b70-2fef77938c62|x": {
-   "actualizado": "2026-12-23T13:00:23.000Z",
+   "actualizado": "2026-12-23T13:40:21.000Z",
    "buffer_id": "",
    "clave": "web:1a646d65-471f-4aa1-8b70-2fef77938c62|x",
    "creado": "2026-12-23T13:00:23.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "cupo diario de Notas web en X completo (15)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-23T12:43:21.816Z",
    "id": "web:1a646d65-471f-4aa1-8b70-2fef77938c62",
    "intentos": 0,
@@ -13876,12 +13876,6 @@
  },
  "registro": [
   {
-   "clave": "web:217e713a-d19e-4878-adbf-db1faf9a4cfd|x",
-   "cuando": "2026-12-15T10:00:19.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
-  {
    "clave": "web:023373a0-ccb8-4fe3-9e2d-fe3dd5e2f283|x",
    "cuando": "2026-12-15T10:00:23.000Z",
    "evento": "depurado",
@@ -18015,6 +18009,12 @@
    "cuando": "2026-12-23T13:00:37.000Z",
    "dueAt": "2026-12-23T13:03:41.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:1a646d65-471f-4aa1-8b70-2fef77938c62|x",
+   "cuando": "2026-12-23T13:40:21.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
   }
  ],
  "tandas": {
