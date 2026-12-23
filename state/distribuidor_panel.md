@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 22/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 22/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-22)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,12 +8,12 @@ Actualizado: 22/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 1 | 0 | 2 | 0 | 0 | 0 |
 | Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 20 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 19 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 6 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,16 +27,15 @@ Actualizado: 22/12/2026 23:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (2 esperando)
+- X · Reels policiales · Alerta Naranja en Salto por tormentas fuertes tras el temporal — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Reels policiales · Le robaron 20 gorras y 30 pulseras a Paola en la plaza San Martín — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-22T18:40 enviado entrevistas:job00444|x 
-- 2026-12-22T18:40 programado entrevistas:job00445|x 
-- 2026-12-22T19:20 entrevista_aprobada entrevistas:job00446 
 - 2026-12-22T19:20 recibido entrevistas:job00446|x 
 - 2026-12-22T19:20 recibido entrevistas:job00446|tiktok 
 - 2026-12-22T19:20 programado entrevistas:job00446|x 
@@ -59,3 +58,6 @@ Actualizado: 22/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-22T23:40 enviado entrevistas:job00443|tiktok 
 - 2026-12-23T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/ladrones- 
 - 2026-12-23T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/ladrones- 
+- 2026-12-23T02:40 recibido policiales:https://www.chacabuquero.com.ar/2026/12/le-robaro 
+- 2026-12-23T02:40 recibido policiales:https://unoarrecifes.com/informe-sobre-el-tempora 
+- 2026-12-23T02:40 enviado policiales:https://www.chacabuquero.com.ar/2026/12/ladrones- 
