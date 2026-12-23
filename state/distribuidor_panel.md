@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 06:06 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 06:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,12 +9,12 @@ Actualizado: 23/12/2026 06:06 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 0 | 6 | 8 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 6 | 7 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 19 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 6 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 16 enviadas + 5 programadas de 100 por día
+- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 27 con métricas · mediana vistas/impresiones 34 · likes 0
@@ -27,7 +27,7 @@ Actualizado: 23/12/2026 06:06 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (8 esperando)
+## Cola propia (7 esperando)
 - X · Notas web · El hockey del Club Social Moquehuá dijo presente en el Torneo Nacional de Mar de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: 24° Fiesta Anual: Una noche de emociones, premios históricos y un bal — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Liga Argentina: Con el sello de Alejo Barrales, Ciclista cerró el 2026 con un tr — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -35,15 +35,12 @@ Actualizado: 23/12/2026 06:06 (hora AR) · ACTIVO
 - X · Notas web · Chivilcoy: Supercopa “Agustín Eneas Latanci” 2026: Mayorista El Chily le ganó en — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Otra cita histórica: Gimnasia de Chivilcoy enfrentará a Huracán en los 32avos de — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · La Escuela de Educación Temprana Nº 1 cerró el año en Chivilcoy y proyecta ampli — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: El Jardín Maternal ‘Estrellita de Belén’ inauguró una jugoteca pensad — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T09:00 recibido policiales:https://www.chacabuquero.com.ar/2026/12/una-vecin 
-- 2026-12-23T09:00 vencido policiales:https://unoarrecifes.com/informe-sobre-el-tempora espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-23T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/le-robaro espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-23T09:00 vencido policiales:https://chacabucoenred.com/tragedia-enluta-a-una- no hubo lugar antes de su vencimiento
 - 2026-12-23T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/una-vecin no hubo lugar antes de su vencimiento
@@ -67,3 +64,5 @@ Actualizado: 23/12/2026 06:06 (hora AR) · ACTIVO
 - 2026-12-23T09:06 programado web:aef53369-99ff-4b6c-96fe-d3c07fc5880e|x 
 - 2026-12-23T09:06 programado web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d|x 
 - 2026-12-23T09:06 programado web:7101766b-181c-4ab7-bd87-396248b8c3bc|x 
+- 2026-12-23T09:20 enviado web:a4a04ee6-55d3-4816-a910-3d557e4de19f|x 
+- 2026-12-23T09:20 programado web:0c9880d3-632d-4d7b-94bf-e398229cb999|x 
