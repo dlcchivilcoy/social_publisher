@@ -1000,6 +1000,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00448.mp4",
    "youtube_url": "https://youtu.be/LybasynfnmM"
   },
+  "entrevistas:job00449": {
+   "descripcion": "Gustavo Faccinetti, de la Comisión Parroquia Del Carmen en Chivilcoy, reveló por qué se frustró una obra millonaria de la Provincia para restaurar el cine-teatro. Conocé los detalles de esta historia.",
+   "duracion_seg": null,
+   "entrevistado": "Gustavo Faccinetti",
+   "generado": "2026-12-23T18:00:40.000Z",
+   "id": "entrevistas:job00449",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Gustavo Faccinetti y el proyecto del cine en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 30685298,
+   "video_mb": 29.3,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00449.mp4",
+   "youtube_url": "https://youtu.be/t-NETCz_Qa4"
+  },
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/": {
    "categoria": "otro_policial",
    "descripcion": "Con cuatro meses de diferencia, un padre de 37 años y su hijo de 18 perdieron la vida tras sufrir sendos accidentes viales en motocicleta en la ciudad.",
@@ -8079,6 +8100,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00448.mp4",
    "viral": false
   },
+  "entrevistas:job00449|tiktok": {
+   "actualizado": "2026-12-23T18:00:40.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00449|tiktok",
+   "creado": "2026-12-23T18:00:40.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-23T18:00:40.000Z",
+   "id": "entrevistas:job00449",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Gustavo Faccinetti y el proyecto del cine en Chivilcoy\n\nGustavo Faccinetti, de la Comisión Parroquia Del Carmen en Chivilcoy, reveló por qué se frustró una obra millonaria de la Provincia para restaurar el cine-teatro. Conocé los detalles de esta historia.\n\nhttps://youtu.be/t-NETCz_Qa4\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Gustavo Faccinetti y el proyecto del cine en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-25T18:00:40.000Z",
+   "video_bytes": 30685298,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00449.mp4",
+   "viral": false
+  },
+  "entrevistas:job00449|x": {
+   "actualizado": "2026-12-23T18:00:48.000Z",
+   "buffer_id": "6b2c0c5245634be0ca2a8357",
+   "clave": "entrevistas:job00449|x",
+   "creado": "2026-12-23T18:00:40.000Z",
+   "dueAt": "2026-12-23T18:02:13.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-23T18:00:40.000Z",
+   "id": "entrevistas:job00449",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:chivilcoy-cine-faccinetti-gustavo-proyecto",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Gustavo Faccinetti y el proyecto del cine en Chivilcoy\n\nGustavo Faccinetti, de la Comisión Parroquia Del Carmen en Chivilcoy, reveló por qué se frustró una obra millonaria de la Provincia para restaurar el cine-teatro.\n\nhttps://youtu.be/t-NETCz_Qa4",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Gustavo Faccinetti y el proyecto del cine en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-23T20:00:40.000Z",
+   "video_bytes": 30685298,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00449.mp4",
+   "viral": false
+  },
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/|x": {
    "actualizado": "2026-12-23T09:00:35.000Z",
    "buffer_id": "",
@@ -14123,37 +14200,6 @@
  "registro": [
   {
    "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x",
-   "cuando": "2026-12-15T15:00:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|tiktok",
-   "cuando": "2026-12-15T15:00:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:af7e2c6d-adc5-4e8b-9da1-19ac09169cec|x",
-   "cuando": "2026-12-15T15:00:29.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b21561e844a1085c3b0e473",
-   "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x",
-   "cuando": "2026-12-15T15:00:48.000Z",
-   "dueAt": "2026-12-15T15:02:06.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|x",
    "cuando": "2026-12-15T15:20:28.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2132855771180245394"
@@ -18270,6 +18316,34 @@
    "cuando": "2026-12-23T17:40:28.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2135785903456952812"
+  },
+  {
+   "clave": "entrevistas:job00449",
+   "cuando": "2026-12-23T18:00:40.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00449|x",
+   "cuando": "2026-12-23T18:00:48.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00449|tiktok",
+   "cuando": "2026-12-23T18:00:48.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b2c0c5245634be0ca2a8357",
+   "clave": "entrevistas:job00449|x",
+   "cuando": "2026-12-23T18:00:50.000Z",
+   "dueAt": "2026-12-23T18:02:13.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18374,7 +18448,6 @@
   "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4": "2026-12-21T15:00:35.000Z",
   "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4": "2026-12-22T01:00:25.000Z",
   "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4": "2026-12-23T16:00:27.000Z",
-  "entrevistas:job00339": "2026-11-23T18:00:23.000Z",
   "entrevistas:job00340": "2026-11-23T18:40:20.000Z",
   "entrevistas:job00341": "2026-11-23T19:20:15.000Z",
   "entrevistas:job00342": "2026-11-24T17:00:25.000Z",
@@ -18483,6 +18556,7 @@
   "entrevistas:job00446": "2026-12-22T19:20:18.000Z",
   "entrevistas:job00447": "2026-12-22T20:00:27.000Z",
   "entrevistas:job00448": "2026-12-23T17:00:27.000Z",
+  "entrevistas:job00449": "2026-12-23T18:00:40.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/": "2026-11-24T02:40:13.000Z",

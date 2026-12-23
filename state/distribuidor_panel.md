@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 14:40 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 15:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
@@ -27,8 +27,9 @@ Actualizado: 23/12/2026 14:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
 - TikTok · Reels del bot · Independiente cerró su 24ª temporada de handball con títulos y finales — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- TikTok · Recortes de entrevistas · Gustavo Faccinetti y el proyecto del cine en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Laura Azcola: qué pasa si se vence el CUD en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
@@ -36,10 +37,6 @@ Actualizado: 23/12/2026 14:40 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T11:40 enviado web:1aa4e718-b0bc-462a-a726-173492694f7b|x 
-- 2026-12-23T11:40 enviado web:7101766b-181c-4ab7-bd87-396248b8c3bc|x 
-- 2026-12-23T11:40 enviado web:b5802184-6931-407c-86cd-b6f3c219aada|x 
-- 2026-12-23T12:40 enviado web:37ec66a8-2d56-4611-ac20-0bfc66d4a021|x 
 - 2026-12-23T12:40 enviado web:c076cbcb-62cc-41f3-bcd3-10a98fadab41|x 
 - 2026-12-23T12:40 enviado web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987|x 
 - 2026-12-23T13:00 recibido web:1a646d65-471f-4aa1-8b70-2fef77938c62|x 
@@ -61,3 +58,7 @@ Actualizado: 23/12/2026 14:40 (hora AR) · ACTIVO
 - 2026-12-23T17:00 recibido entrevistas:job00448|tiktok 
 - 2026-12-23T17:00 programado entrevistas:job00448|x 
 - 2026-12-23T17:40 enviado entrevistas:job00448|x 
+- 2026-12-23T18:00 entrevista_aprobada entrevistas:job00449 
+- 2026-12-23T18:00 recibido entrevistas:job00449|x 
+- 2026-12-23T18:00 recibido entrevistas:job00449|tiktok 
+- 2026-12-23T18:00 programado entrevistas:job00449|x 
