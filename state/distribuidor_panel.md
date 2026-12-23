@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 20:20 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 20:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 4 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
@@ -14,11 +14,11 @@ Actualizado: 23/12/2026 20:20 (hora AR) · ACTIVO
 
 ## Canales
 - X: conectado · Buffer: 22 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 5 enviadas + 1 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 6 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 39 · likes 0
-- X · Reels del bot: 9 con métricas · mediana vistas/impresiones 49 · likes 0
+- X · Reels del bot: 8 con métricas · mediana vistas/impresiones 40.5 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 69.5 · likes 0
 - X · Notas web: 99 con métricas · mediana vistas/impresiones 30 · likes 0
 - TikTok · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 179 · likes 1
@@ -34,7 +34,6 @@ Actualizado: 23/12/2026 20:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T20:00 entrevista_aprobada entrevistas:job00452 
 - 2026-12-23T20:00 recibido entrevistas:job00452|x 
 - 2026-12-23T20:00 recibido entrevistas:job00452|tiktok 
 - 2026-12-23T20:00 recibido web:f973980f-901e-4bbc-a048-b85b87093489|x 
@@ -59,3 +58,4 @@ Actualizado: 23/12/2026 20:20 (hora AR) · ACTIVO
 - 2026-12-23T22:40 enviado entrevistas:job00452|tiktok 
 - 2026-12-23T23:20 recibido web:9b1726eb-a852-407e-a3f6-e72ebc9d38a5|x 
 - 2026-12-23T23:20 depurado web:9b1726eb-a852-407e-a3f6-e72ebc9d38a5|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-23T23:40 enviado entrevistas:job00448|tiktok 
