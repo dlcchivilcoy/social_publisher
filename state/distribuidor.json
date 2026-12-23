@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-23T11:40:22.000Z"
+   "visto": "2026-12-23T12:40:40.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
-    "sent": 21
+    "scheduled": 1,
+    "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-23T11:40:22.000Z"
+   "visto": "2026-12-23T12:40:40.000Z"
   }
  },
  "contenidos": {
@@ -3625,25 +3625,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/de-cara-a-navidad-y-ano-nuevo-chivilcoy-pirotecnia-sonora-y",
    "volanta": "De cara a Navidad y Año Nuevo"
   },
-  "web:a6073c29-f1db-440f-af8f-bb068a06f874": {
-   "categoria": "",
-   "descripcion": "Comenzó la segunda edición del Triatlon Chivilcoy Comenzó la segunda edición del Triatlon Chivilcoy.",
-   "generado": "2026-12-13T12:07:25.358Z",
-   "id": "web:a6073c29-f1db-440f-af8f-bb068a06f874",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_debcb909f7a346b0b0930413046bf6bf~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Comenzó la segunda edición del Triatlon Chivilcoy",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
-   "volanta": "Chivilcoy · Deportes"
-  },
   "web:a619668d-1f5e-4694-aab5-5f78c08a1817": {
    "categoria": "",
    "descripcion": "Chivilcoy: Festejaron el 120° aniversario de Palemón Huergo CHIVILCOY.– Con participación de vecinos, instituciones educativas, fuerzas de seguridad y entidades intermedias, la localidad rural de Palemón Huergo celebró su 120º aniversario. El acto protocolar estuvo encabezado por el intendente municipal Guillermo Britos y la delegada local Natalia Serrano, acompañados por la jefa de Gabinete Viviana Lemme, el secretario de Gobierno Ezequiel Pinotti y la Jefa Inspectora Distrital Liliana...",
@@ -4176,25 +4157,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-politica-chivilcoy-la-ucr-pide-explicaciones-por-los",
    "volanta": "Chivilcoy · Política"
   },
-  "web:cd227c43-f240-48bf-aed8-125c3917cf1a": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Presentaron las distancias para una nueva edición del triatlón Triatlón Chivilcoy: • Natación: 750 metros • Ciclismo: 20 km • Running: 5 km",
-   "generado": "2026-12-13T12:27:33.014Z",
-   "id": "web:cd227c43-f240-48bf-aed8-125c3917cf1a",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_e8ce149962524832b097151454c8d187~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Presentaron las distancias para una nueva edición del triatlón",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una",
-   "volanta": "Chivilcoy · Deportes"
-  },
   "web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd": {
    "categoria": "",
    "descripcion": "Chivilcoy: Federico y Rodrigo Blanco: precisiones sobre los alcances del acuerdo con las autoridades locales más una exhaustiva mirada acerca del presente y futuro de la especialidad A partir de la firma de un convenio con la Municipalidad de Chivilcoy, se proyecta la creación y puesta en funcionamiento de un servicio de cardiología intervencionista y recuperación cardiovascular en las instalaciones del Hospital Municipal. La trascendental iniciativa sanitaria tiene como propósito central...",
@@ -4702,43 +4664,6 @@
    "titulo": "Comenzó la segunda edición del Triatlon Chivilcoy",
    "urgente": false,
    "vence": "2026-12-15T12:10:23.000Z",
-   "video_bytes": 14468714,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_828b2865366c7ddc.mp4",
-   "viral": false
-  },
-  "bot:video_claudia_mxls9f2dc4xr_01.mp4|x": {
-   "actualizado": "2026-12-13T12:40:16.000Z",
-   "buffer_id": "6b1e8d854e5641fbccbe2ade",
-   "clave": "bot:video_claudia_mxls9f2dc4xr_01.mp4|x",
-   "creado": "2026-12-13T12:20:20.000Z",
-   "dueAt": "2026-12-13T12:22:05.000Z",
-   "enviado": "2026-12-13T12:22:20.571Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-13T12:10:23.000Z",
-   "id": "bot:video_claudia_mxls9f2dc4xr_01.mp4",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2132088730760474915",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 36,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
-   "noticia": "nota:chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Comenzó la segunda edición del Triatlon Chivilcoy\n\nSe puso en marcha la segunda edición del Triatlón Chivilcoy. La competencia deportiva inició formalmente en nuestra ciudad, convocando nuevamente a la actividad vinculada a esta disciplina combinada.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Comenzó la segunda edición del Triatlon Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-13T14:10:23.000Z",
    "video_bytes": 14468714,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_828b2865366c7ddc.mp4",
    "viral": false
@@ -10171,19 +10096,20 @@
    "viral": false
   },
   "web:37ec66a8-2d56-4611-ac20-0bfc66d4a021|x": {
-   "actualizado": "2026-12-23T10:40:18.000Z",
+   "actualizado": "2026-12-23T12:40:40.000Z",
    "buffer_id": "6b2ba512b205fc5c2e38f314",
    "clave": "web:37ec66a8-2d56-4611-ac20-0bfc66d4a021|x",
    "creado": "2026-12-23T09:05:45.000Z",
    "dueAt": "2026-12-23T11:55:01.000Z",
+   "enviado": "2026-12-23T11:55:16.010Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-23T09:03:49.661Z",
    "id": "web:37ec66a8-2d56-4611-ac20-0bfc66d4a021",
    "ig_hora": "2026-12-23T11:55:29.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135705795148865824",
    "nota_url": "https://www.diariolacampaña.com.ar/n/liga-argentina-morera-llego-con-gol-pero-pergamino-basquet-cerro-2026",
    "noticia": "nota:liga-argentina-morera-llego-con-gol-pero-pergamino-basquet-cerro-2026",
    "origen": "web",
@@ -12154,31 +12080,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:a6073c29-f1db-440f-af8f-bb068a06f874|x": {
-   "actualizado": "2026-12-13T12:20:20.000Z",
-   "buffer_id": "",
-   "clave": "web:a6073c29-f1db-440f-af8f-bb068a06f874|x",
-   "creado": "2026-12-13T12:20:20.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-13T12:07:25.358Z",
-   "id": "web:a6073c29-f1db-440f-af8f-bb068a06f874",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
-   "noticia": "nota:chivilcoy-deportes-comenzo-la-segunda-edicion-del-triatlon-chivilcoy",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Comenzó la segunda edición del Triatlon Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-13T16:07:25.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:a619668d-1f5e-4694-aab5-5f78c08a1817|x": {
    "actualizado": "2026-12-14T11:20:15.000Z",
    "buffer_id": "6b1fb13c4e5641fbcc170e23",
@@ -12761,19 +12662,20 @@
    "viral": false
   },
   "web:c076cbcb-62cc-41f3-bcd3-10a98fadab41|x": {
-   "actualizado": "2026-12-23T11:00:31.000Z",
+   "actualizado": "2026-12-23T12:40:40.000Z",
    "buffer_id": "6b2ba9de97ccd0c07eeddaec",
    "clave": "web:c076cbcb-62cc-41f3-bcd3-10a98fadab41|x",
    "creado": "2026-12-23T09:05:45.000Z",
    "dueAt": "2026-12-23T12:25:48.000Z",
+   "enviado": "2026-12-23T12:26:02.499Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-23T09:04:05.202Z",
    "id": "web:c076cbcb-62cc-41f3-bcd3-10a98fadab41",
    "ig_hora": "2026-12-23T12:25:29.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135713539901800798",
    "nota_url": "https://www.diariolacampaña.com.ar/n/handball-chivilcoy-24-fiesta-anual-una-noche-de-emociones-premios",
    "noticia": "nota:handball-chivilcoy-24-fiesta-anual-una-noche-de-emociones-premios",
    "origen": "web",
@@ -13144,31 +13046,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:cd227c43-f240-48bf-aed8-125c3917cf1a|x": {
-   "actualizado": "2026-12-13T12:40:14.000Z",
-   "buffer_id": "",
-   "clave": "web:cd227c43-f240-48bf-aed8-125c3917cf1a|x",
-   "creado": "2026-12-13T12:40:14.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-13T12:27:33.014Z",
-   "id": "web:cd227c43-f240-48bf-aed8-125c3917cf1a",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una",
-   "noticia": "nota:chivilcoy-deportes-chivilcoy-presentaron-las-distancias-para-una",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Presentaron las distancias para una nueva edición del triatlón",
-   "urgente": false,
-   "vence": "2026-12-13T16:27:33.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd|x": {
    "actualizado": "2026-12-15T10:00:19.000Z",
    "buffer_id": "6b21030ae8a49a7f8b85b962",
@@ -13362,19 +13239,20 @@
    "viral": false
   },
   "web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987|x": {
-   "actualizado": "2026-12-23T11:00:31.000Z",
+   "actualizado": "2026-12-23T12:40:40.000Z",
    "buffer_id": "6b2ba9d7f246ed45ed13875d",
    "clave": "web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987|x",
    "creado": "2026-12-23T09:05:45.000Z",
    "dueAt": "2026-12-23T12:10:11.000Z",
+   "enviado": "2026-12-23T12:10:16.115Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-23T09:03:53.641Z",
    "id": "web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987",
    "ig_hora": "2026-12-23T12:10:29.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135709570425081929",
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-liga-argentina-con-el-sello-de-alejo-barrales-ciclista-cerro",
    "noticia": "nota:basquet-liga-argentina-con-el-sello-de-alejo-barrales-ciclista-cerro",
    "origen": "web",
@@ -13903,27 +13781,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b210308e8a49a7f8b85b95e",
-   "clave": "web:8d8e296d-bf98-4276-a72c-be50e0e404a0|x",
-   "cuando": "2026-12-15T09:06:18.000Z",
-   "dueAt": "2026-12-15T09:55:22.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b210309d3d7766111904f85",
-   "clave": "web:023373a0-ccb8-4fe3-9e2d-fe3dd5e2f283|x",
-   "cuando": "2026-12-15T09:06:18.000Z",
-   "dueAt": "2026-12-15T10:10:32.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b21030ae8a49a7f8b85b962",
-   "clave": "web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd|x",
-   "cuando": "2026-12-15T09:06:18.000Z",
-   "dueAt": "2026-12-15T10:25:02.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "web:1e47f37e-6f9f-44be-b578-88aec6ddeac5|x",
    "cuando": "2026-12-15T09:20:14.000Z",
@@ -18043,6 +17900,24 @@
    "cuando": "2026-12-23T11:40:22.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2135690822930579574"
+  },
+  {
+   "clave": "web:37ec66a8-2d56-4611-ac20-0bfc66d4a021|x",
+   "cuando": "2026-12-23T12:40:41.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135705795148865824"
+  },
+  {
+   "clave": "web:c076cbcb-62cc-41f3-bcd3-10a98fadab41|x",
+   "cuando": "2026-12-23T12:40:41.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135713539901800798"
+  },
+  {
+   "clave": "web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987|x",
+   "cuando": "2026-12-23T12:40:41.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135709570425081929"
   }
  ],
  "tandas": {
@@ -18080,7 +17955,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-23",
- "ultima_sync": "2026-12-23T11:40:22.000Z",
+ "ultima_sync": "2026-12-23T12:40:40.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
