@@ -2139,6 +2139,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-aprehendieron-a-un-menor-tras-una",
    "volanta": "Chivilcoy · Policiales"
   },
+  "web:1a70af10-c07c-4761-afb6-4ebb8a1d4330": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Independiente cerró su 24ª temporada de handball con títulos y finales CHIVILCOY.– Independiente cerró su 24ª temporada de handball con un balance muy positivo, no solamente por los resultados, sino también por la comunidad que se formó entre los chicos. “Pudimos disfrutar el cierre de este año en el que, la verdad, nos fue muy bien desde lo deportivo, no solamente por los títulos logrados en el Apertura, Superliga y Súper 8, sino porque tenemos una comunidad handbolera muy grande...",
+   "generado": "2026-12-23T15:39:30.967Z",
+   "id": "web:1a70af10-c07c-4761-afb6-4ebb8a1d4330",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_bcef0a9f03c34279a0326f7f9b86ab7d~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Independiente cerró su 24ª temporada de handball con títulos y finales",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
+   "volanta": "Chivilcoy · Deportes"
+  },
   "web:1aa4e718-b0bc-462a-a726-173492694f7b": {
    "categoria": "",
    "descripcion": "Chivilcoy: Supercopa “Agustín Eneas Latanci” 2026: Mayorista El Chily le ganó en la final a El Olimpo por penales CHIVILCOY.– En una definición apasionante tras el 2 a 2 en el tiempo reglamentario, el equipo se impuso 6 a 5 desde los doce pasos y levantó la copa por segunda vez en su historia. El fútbol amateur de Chivilcoy volvió a regalar una tarde inolvidable. En el marco de la gran final de la Supercopa “Agustín Eneas Latanci” 2026, Mayorista El Chily se consagró campeón tras vencer en la...",
@@ -9323,6 +9342,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:1a70af10-c07c-4761-afb6-4ebb8a1d4330|x": {
+   "actualizado": "2026-12-23T15:40:39.000Z",
+   "buffer_id": "",
+   "clave": "web:1a70af10-c07c-4761-afb6-4ebb8a1d4330|x",
+   "creado": "2026-12-23T15:40:37.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-23T15:39:30.967Z",
+   "id": "web:1a70af10-c07c-4761-afb6-4ebb8a1d4330",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Independiente cerró su 24ª temporada de handball con títulos y finales\n\nEl club concluyó su año con un balance positivo por sus resultados deportivos y por la gran comunidad que se formó entre los chicos.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Independiente cerró su 24ª temporada de handball con títulos y finales",
+   "urgente": false,
+   "vence": "2026-12-23T19:39:30.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:1aa4e718-b0bc-462a-a726-173492694f7b|x": {
    "actualizado": "2026-12-23T11:40:22.000Z",
    "buffer_id": "6b2ba064d2c51bc38259a8d2",
@@ -13640,18 +13686,6 @@
  },
  "registro": [
   {
-   "clave": "web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd|x",
-   "cuando": "2026-12-15T10:00:23.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
-   "clave": "web:472627b1-530a-419e-a794-631264afc0b8|x",
-   "cuando": "2026-12-15T10:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2132769138988793913"
-  },
-  {
    "clave": "web:8d8e296d-bf98-4276-a72c-be50e0e404a0|x",
    "cuando": "2026-12-15T10:20:15.000Z",
    "evento": "enviado",
@@ -17779,6 +17813,20 @@
    "cuando": "2026-12-23T14:00:33.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2135723789136674819"
+  },
+  {
+   "clave": "web:1a70af10-c07c-4761-afb6-4ebb8a1d4330|x",
+   "cuando": "2026-12-23T15:40:39.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:1a70af10-c07c-4761-afb6-4ebb8a1d4330|x",
+   "cuando": "2026-12-23T15:40:39.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -18168,6 +18216,7 @@
   "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47": "2026-12-18T09:06:29.000Z",
   "web:1a1d4b2c-a212-466b-9e1b-3134e9f51245": "2026-12-14T02:00:19.000Z",
   "web:1a646d65-471f-4aa1-8b70-2fef77938c62": "2026-12-23T13:00:23.000Z",
+  "web:1a70af10-c07c-4761-afb6-4ebb8a1d4330": "2026-12-23T15:40:37.000Z",
   "web:1a88d719-afc2-400f-bc73-55e3c2bf38fc": "2026-11-30T09:07:10.000Z",
   "web:1aa4e718-b0bc-462a-a726-173492694f7b": "2026-12-23T09:05:45.000Z",
   "web:1afcd512-3a37-4dc0-bb3c-2ef89d740d1b": "2026-11-24T09:03:24.000Z",
