@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 22/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 22/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-22)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 22/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 13 | 0 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -34,8 +34,6 @@ Actualizado: 22/12/2026 23:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-22T18:40 recibido entrevistas:job00445|x 
-- 2026-12-22T18:40 recibido entrevistas:job00445|tiktok 
 - 2026-12-22T18:40 enviado entrevistas:job00444|x 
 - 2026-12-22T18:40 programado entrevistas:job00445|x 
 - 2026-12-22T19:20 entrevista_aprobada entrevistas:job00446 
@@ -59,3 +57,5 @@ Actualizado: 22/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-22T22:20 enviado entrevistas:job00446|tiktok 
 - 2026-12-22T22:20 enviado entrevistas:job00447|tiktok 
 - 2026-12-22T23:40 enviado entrevistas:job00443|tiktok 
+- 2026-12-23T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/ladrones- 
+- 2026-12-23T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/ladrones- 

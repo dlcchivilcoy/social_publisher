@@ -1520,6 +1520,32 @@
    "volanta": "Incendio en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/p_piE_sD7uQ"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Desconocidos dañaron el perímetro de una obra en construcción en la zona de Sarmiento y 642, y se llevaron varios elementos. Un vecino descubrió el faltante y alertó a las autoridades policiales.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-23T02:05:17.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-ladrones-danaron-el-perimetro-de-una-obra-y-se-49c25b",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 4,
+   "radio_ok": true,
+   "texto_tiktok": "Un vecino de Chacabuco descubrió un robo en una obra en construcción ubicada en las inmediaciones de las calles Sarmiento y 642.\n\nLos autores rompieron el alambrado perimetral del predio para ingresar y lograron sustraer baldes y tablones, aunque no habrían alcanzado a llevarse otras herramientas.\n\nTras detectar el faltante, el frentista dio aviso inmediato a la Policía para que intervenga en el hecho.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Inseguridad #Robo #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Delincuentes robaron baldes y tablones de una obra en construcción en Chacabuco",
+   "urgente": false,
+   "video_bytes": 90678,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_01_chacabuco_delincuentes-robaron-baldes-y-.mp4",
+   "volanta": "Robo en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/921yD_QlJhI"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html": {
    "categoria": "otro_policial",
    "descripcion": "Un vecino de 87 años falleció luego de ser mordido por tres perros de raza pitbull en Chacabuco. El caso generó conmoción nacional y un especialista indicó que el dueño podría ser acusado de homicidio culposo.",
@@ -8374,6 +8400,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_06_chacabuco_una-cosechadora-y-cultivos-se-.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html|x": {
+   "actualizado": "2026-12-23T02:20:18.000Z",
+   "buffer_id": "6b2b2fe3e4cc67a486dbe173",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html|x",
+   "creado": "2026-12-23T02:20:16.000Z",
+   "dueAt": "2026-12-23T02:23:32.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-23T02:05:17.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-ladrones-danaron-el-perimetro-de-una-obra-y-se-49c25b",
+   "noticia": "nota:chacabuco-ladrones-danaron-el-perimetro-de-una-obra-y-se-49c25b",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 4,
+   "texto": "Delincuentes robaron baldes y tablones de una obra en construcción en Chacabuco\n\nDesconocidos dañaron el perímetro de una obra en Sarmiento y 642 y se llevaron varios elementos. Un vecino descubrió el faltante y alertó a la Policía.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-ladrones-danaron-el-perimetro-de-una-obra-y-se-49c25b",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Delincuentes robaron baldes y tablones de una obra en construcción en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-23T04:05:17.000Z",
+   "video_bytes": 90678,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_01_chacabuco_delincuentes-robaron-baldes-y-.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html|x": {
    "actualizado": "2026-12-14T09:00:20.000Z",
    "buffer_id": "6b1f5266409ff95798a750d1",
@@ -13267,21 +13321,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00417|tiktok",
-   "cuando": "2026-12-14T19:00:34.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b203cda64d50d49a90e9ad9",
-   "clave": "entrevistas:job00417|x",
-   "cuando": "2026-12-14T19:00:44.000Z",
-   "dueAt": "2026-12-14T19:02:43.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "entrevistas:job00418",
    "cuando": "2026-12-14T19:40:16.000Z",
    "evento": "entrevista_aprobada"
@@ -17410,6 +17449,21 @@
    "cuando": "2026-12-22T23:40:20.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7722257596786216212"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html|x",
+   "cuando": "2026-12-23T02:20:18.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b2b2fe3e4cc67a486dbe173",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html|x",
+   "cuando": "2026-12-23T02:20:19.000Z",
+   "dueAt": "2026-12-23T02:23:32.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17626,7 +17680,6 @@
   "entrevistas:job00447": "2026-12-22T20:00:27.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
-  "policiales:https://boscoproducciones.com.ar/dos-personas-murieron-tras-un-choque-y-posterior-incendio-de-un-automovil-en-la-autovia-8/": "2026-11-23T02:20:14.000Z",
   "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/": "2026-11-24T02:40:13.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": "2026-12-17T09:00:22.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/un-automovil-volco-en-el-camino-real-entre-alberti-y-pla/": "2026-12-03T09:00:22.000Z",
@@ -17682,7 +17735,6 @@
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha": "2026-12-14T02:40:15.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/14/27502-tension-en-la-planta-de-reciclado-de-alberti-trabajadoras-denuncian-hostigamiento-amenazas-de-despido-y-violencia-de-genero": "2026-12-15T02:40:17.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": "2026-12-01T09:00:20.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/11/choque-entre-autos-en-chacabuco.html": "2026-11-23T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/dano-incendiario-en-la-noche-de.html": "2026-11-23T09:00:30.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/dos-salidas-de-bomberos-por-emergencias.html": "2026-11-28T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html": "2026-11-30T09:00:17.000Z",
@@ -17703,6 +17755,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html": "2026-12-15T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html": "2026-12-20T02:20:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": "2026-12-07T02:20:14.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html": "2026-12-23T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html": "2026-12-09T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html": "2026-12-14T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html": "2026-12-08T09:00:21.000Z",
