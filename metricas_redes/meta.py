@@ -54,7 +54,8 @@ class Meta:
                 d = r.json()
             except (requests.RequestException, ValueError) as e:
                 if intento == 2:
-                    raise ErrorMeta("red", str(e)[:200]) from None
+                    # el error de red trae la dirección entera, con el token: se tapa ANTES de cortar (los logs son públicos)
+                    raise ErrorMeta("red", str(e).replace(self.token or "\0", "***")[:200]) from None
                 time.sleep(3 * (intento + 1))
                 continue
             err = d.get("error") if isinstance(d, dict) else None

@@ -269,7 +269,7 @@ def _seccion_formato(r) -> str:
             out.append(_tabla(["", "Rendimiento por formato (posteos)", "Veredicto"], filas))
     if out:
         out.append(_p("Rendimiento 1,0 = un posteo típico de la red en el último mes; 2,0 = el doble. Se recomienda "
-                      f"cambiar solo si la diferencia es de {round((A.VENTAJA - 1) * 100)} % o más y hay {A.MIN_N} posteos "
+                      f"cambiar solo si la diferencia es de {round((A.VENTAJA - 1) * 100)} % o más y hay {A.MIN_N_FORMATO} posteos "
                       "o más de cada formato. En naranja: lo que conviene cambiar.", True))
     return "".join(out) or _p("Todavía no hay suficientes posteos de distintos formatos para comparar.", True)
 

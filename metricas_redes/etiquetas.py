@@ -91,6 +91,11 @@ PRUEBA_VIRALES = "Reels de prueba · virales"
 PRUEBA_POLICIALES = "Reels de prueba · policiales"
 VIRALES = "Virales nacionales (reel)"
 COPIA_POLICIALES = "Policiales nacionales (copia en FB de los de prueba)"
+ENTREVISTAS = "Entrevistas de la radio (video)"
+NOTAS_REEL = "Notas locales en reel (redacción)"
+# 23/12/2026: hasta acá salían como «Otros», y eran lo que mejor anda (las notas de la redacción con foto).
+NOTAS_FOTO = "Notas locales con foto (redacción)"
+SERVICIOS = "Servicios (tapa, farmacias, clima, sepelios)"
 
 
 def indice(registros: dict) -> dict:
@@ -183,8 +188,10 @@ def origen_por_texto(texto: str, formato: str) -> tuple:
         bloques = [x.strip() for x in t.strip().split("\n\n") if x.strip()]
         texto_ = [x for x in bloques if not x.startswith("#")]
         if len(texto_) == 1 and len(bloques) > 1 and bloques[-1].startswith("#"):
-            return "Entrevistas de la radio (video)", None
-        return "Notas locales en reel (redacción)", None
+            return ENTREVISTAS, None
+        return NOTAS_REEL, None
+    if formato in ("foto", "carrusel"):
+        return NOTAS_FOTO, None
     return "Otros", None
 
 

@@ -249,9 +249,50 @@ def reetiquetar(d: dict, idx: dict) -> int:
     for p in (d.get("posteos") or {}).values():
         mid = str(p.get("id") or "")
         et = idx.get(mid) or (idx.get(mid.split("_", 1)[1]) if "_" in mid else None)
-        if et and et.get("origen") and p.get("origen") != et["origen"]:
-            p["origen"] = et["origen"]
+        if et and et.get("origen"):
+            nuevo = et["origen"]
+        elif p.get("origen") == "Otros" and p.get("formato") in ("foto", "carrusel"):
+            # 23/12/2026: «Otros» tenía nombre: las notas de la redacción con foto (y «El clima hoy» de antes del 16/12).
+            clima = (p.get("titulo") or "").startswith("El clima hoy en")
+            nuevo = ET.SERVICIOS if clima else ET.NOTAS_FOTO
+            if clima:
+                p["categoria"] = "servicios"
+        else:
+            continue
+        if p.get("origen") != nuevo:
+            p["origen"] = nuevo
             n += 1
+    return n
+
+
+VERSION_ETIQUETAS = 2
+
+
+def reetiquetar_entrevistas(meta, d: dict, fb_id: str, ahora: datetime | None = None) -> int | None:
+    """Una sola vez (23/12/2026): las entrevistas de la radio en Facebook medidas antes del 21/12 quedaron como «Notas
+    locales en reel». El estado no guarda el texto entero, así que se vuelve a leer (5 semanas) y se decide con la misma
+    regla que lo nuevo. Devuelve cuántas cambió; None si ya estaba hecho o si Facebook no contestó (reintenta mañana)."""
+    if (d.get("version_etiquetas") or 0) >= VERSION_ETIQUETAS:
+        return None
+    desde = (ahora or datetime.now(timezone.utc)) - timedelta(days=DIAS_PRIMERA)
+    textos = {}
+    try:
+        for v in meta.paginas(f"{fb_id}/video_reels", desde, "created_time", fields="id,created_time,description"):
+            textos[str(v["id"])] = v.get("description") or ""
+        for x in meta.paginas(f"{fb_id}/published_posts", desde, "created_time", fields="id,created_time,message"):
+            textos[str(x["id"])] = x.get("message") or ""
+    except (ErrorMeta, SinPermiso) as e:
+        print(f"Entrevistas de la radio: no pude releer los textos ({e}); se reintenta en la próxima foto")
+        return None
+    n = 0
+    for p in (d.get("posteos") or {}).values():
+        if p.get("red") != "facebook" or p.get("origen") != ET.NOTAS_REEL:
+            continue
+        texto = textos.get(str(p.get("id"))) or textos.get(str(p.get("reel_id")))
+        if texto and ET.origen_por_texto(texto, p.get("formato"))[0] == ET.ENTREVISTAS:
+            p["origen"] = ET.ENTREVISTAS
+            n += 1
+    d["version_etiquetas"] = VERSION_ETIQUETAS
     return n
 
 

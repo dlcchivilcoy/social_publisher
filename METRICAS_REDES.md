@@ -20,8 +20,10 @@ informe compara posteos de la misma edad. Por eso el informe sale el miércoles:
 
 - **Corrida (origen):** por el id, desde los registros de policiales-bsas (Policiales, Nacionales, carrusel
   de las 22, Pregunta del día, Archivo). Lo demás, por el texto: Notas del diario (carrusel de la mañana, «📰»),
-  Videos propios (entrevistas y corresponsales: título corto arriba), Notas locales en reel (redacción),
-  Agro colab («EL CAMPO HOY»), Servicios (farmacias, sepelios, tapa), Videos de YouTube en Facebook, Otros.
+  Videos propios (entrevistas y corresponsales: título corto arriba), Entrevistas de la radio (video: un solo
+  párrafo y los hashtags), Notas locales en reel (redacción), Notas locales con foto (redacción; hasta el 23/12/2026
+  figuraban como «Otros»), Agro colab («EL CAMPO HOY»), Servicios (tapa, farmacias, clima, sepelios), Videos de YouTube
+  en Facebook, Otros.
 - **Categoría:** la del registro cuando la hay; si no, palabras clave del texto (`etiquetas._CLAVES`).
 - **Formato:** reel, carrusel, foto, video, link o historia, según Meta.
 - **Hora y día** en hora de Argentina.
@@ -42,7 +44,7 @@ informe compara posteos de la misma edad. Por eso el informe sale el miércoles:
    visualizaciones, nuevos seguidores, espectadores, guardados), el tipo (categoría · formato) y la corrida
    que más y menos genera. Va también lo negativo. Usa las últimas 4 semanas y solo tipos con 3 posteos o más.
 5. **¿El formato es el correcto?:** por corrida y por categoría, el rendimiento de cada formato y el veredicto.
-   Recomienda cambiar solo con 15 % de diferencia o más.
+   Recomienda cambiar solo con 15 % de diferencia o más y con 8 posteos o más de cada formato (`MIN_N_FORMATO`).
 6. **Mejor horario por corrida:** a qué horas sale ahora, qué hora rinde mejor y qué formato. En Instagram
    suma las horas en que más seguidores están conectados.
 7. **Los 5 mejores y los 5 peores posteos** de la semana, y las historias.

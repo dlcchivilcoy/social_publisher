@@ -28,6 +28,7 @@ PESOS = {"vistas": 1, "alcance": 1, "likes": 1, "comentarios": 2, "compartidas":
 TOPE_RATIO = 10
 MIN_N = 3                 # posteos mínimos de un grupo para entrar en un ranking
 MIN_N_HORA = 8            # posteos mínimos en una hora para recomendar pasarse a esa hora
+MIN_N_FORMATO = 8         # posteos mínimos de CADA formato para recomendar uno (23/12/2026: decía «conviene video» con 3)
 VENTAJA = 1.15            # cuánto mejor tiene que rendir algo para recomendar cambiarlo
 DIAS_RANKING = 28
 DIAS_REGRESION = 35
@@ -336,10 +337,18 @@ def mejor_formato(posteos, clave, misma_corrida: bool = False) -> list:
         if not por_formato:
             continue
         orden = sorted(por_formato.items(), key=lambda kv: -kv[1][0])
+        # 23/12/2026: con pocos posteos se muestra el número, pero no se aconseja ni se compara.
+        firmes = [x for x in orden if x[1][1] >= MIN_N_FORMATO]
+        pocos = len(orden) > 1 and len(firmes) < 2
+        if not pocos and len(orden) > 1:
+            orden = firmes + [x for x in orden if x not in firmes]
         if de_corridas == set() and len(orden) > 1:
             veredicto = "no se puede comparar: cada formato sale de una corrida distinta"
         elif len(orden) == 1:
             veredicto = f"solo hay {ET.FORMATOS.get(orden[0][0], orden[0][0]).lower()}: no hay contra qué comparar"
+        elif pocos:
+            f, (_, n) = min(orden, key=lambda x: x[1][1])
+            veredicto = f"todavía no se puede comparar: hay solo {n} de {ET.FORMATOS.get(f, f).lower()}"
         elif orden[0][1][0] >= orden[1][1][0] * VENTAJA:
             veredicto = (f"conviene {ET.FORMATOS.get(orden[0][0], orden[0][0]).lower()} "
                          f"({cuanto_mas(orden[0][1][0], orden[1][1][0])} que "
@@ -349,7 +358,7 @@ def mejor_formato(posteos, clave, misma_corrida: bool = False) -> list:
         usado = max(por_formato.items(), key=lambda kv: kv[1][1])[0]
         out.append({"grupo": g, "formatos": {f: v for f, v in orden}, "veredicto": veredicto,
                     "mas_usado": usado, "mejor": orden[0][0],
-                    "cambiar": de_corridas != set() and len(orden) > 1 and orden[0][0] != usado and orden[0][1][0] >= por_formato[usado][0] * VENTAJA})
+                    "cambiar": de_corridas != set() and not pocos and len(orden) > 1 and orden[0][0] != usado and orden[0][1][0] >= por_formato[usado][0] * VENTAJA})
     return out
 
 
@@ -448,6 +457,8 @@ def informe(d: dict, hoy: date) -> dict:
         r["formato_corrida"] = mejor_formato(hist_red, lambda p: p.get("origen"))
         r["horarios"] = horarios(hist_red, desde=ini.isoformat())
         r["horas_general"] = horarios(hist_red, clave=lambda p: "Todas las publicaciones", desde=ini.isoformat())
+        for h in r["horas_general"]:                 # 23/12/2026: mezcla corridas: rinde lo que sale, no la hora
+            h["recomendacion"] = "mezcla todas las corridas: mirar el horario de cada una"
         con = [p for p in act if p.get("_rend") is not None]
         # El puntaje tiene tope: los que explotan empatan. Entre ellos mandan las vistas (16/12/2026: el de 114.471
         # vistas de Facebook había quedado afuera de los cinco).

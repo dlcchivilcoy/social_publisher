@@ -337,7 +337,82 @@ chequear("21/12/2026: la entrevista de la radio en FB (un párrafo + hashtags) n
          == "Entrevistas de la radio (video)"
          and ET.origen_por_texto("Una planta industrial dedicada a la elaboración de rebozadores sufrió un importante robo en un predio de cuatro hectáreas.\n\nDelincuentes ingresaron tras "
                                  "forzar una ventana.\n\n#Chivilcoy #Robo", "reel")[0].startswith("Notas locales")
-         and ET.origen_por_texto("Matías Dianda contó los avances de la fábrica.\n\n#Chivilcoy", "foto")[0] == "Otros")
+         and ET.origen_por_texto("Matías Dianda contó los avances de la fábrica.\n\n#Chivilcoy", "foto")[0] == ET.NOTAS_FOTO)
+
+# 23/12/2026: lo ya medido también se separa, y los consejos piden más casos
+from datetime import datetime as _dt, timezone as _tz  # noqa: E402
+
+from metricas_redes.meta import ErrorMeta as _EM  # noqa: E402
+
+_ent = "Matías Dianda, responsable de Alma Fit en Chivilcoy, contó los avances de la fábrica de suplementos tras un año " \
+       "y medio de actividad.\n\n#Chivilcoy"
+_not = "Una planta industrial dedicada a la elaboración de rebozadores sufrió un importante robo en un predio de cuatro " \
+       "hectáreas.\n\nDelincuentes ingresaron tras forzar una ventana.\n\n#Chivilcoy"
+
+
+class _MetaTextos:
+    def __init__(self, falla=False):
+        self.falla, self.llamadas = falla, 0
+
+    def paginas(self, ruta, desde, campo, **k):
+        self.llamadas += 1
+        if self.falla:
+            raise _EM(1, "caído")
+        return [{"id": "r1", "description": _ent}, {"id": "r2", "description": _not}] if "video_reels" in ruta else [
+            {"id": "pag_9", "message": _ent}]
+
+
+def _estado():
+    return {"posteos": {
+        "fb:r1": {"id": "pag_1", "reel_id": "r1", "red": "facebook", "formato": "reel", "origen": ET.NOTAS_REEL},
+        "fb:r2": {"id": "pag_2", "reel_id": "r2", "red": "facebook", "formato": "reel", "origen": ET.NOTAS_REEL},
+        "fb:pag_9": {"id": "pag_9", "red": "facebook", "formato": "video", "origen": ET.NOTAS_REEL},
+        "fb:c": {"id": "c", "red": "facebook", "formato": "foto", "origen": "Otros", "titulo": "El clima hoy en Chivilcoy — Lunes"},
+        "ig:n": {"id": "n", "red": "instagram", "formato": "carrusel", "origen": "Otros", "titulo": "Un choque"},
+        "fb:l": {"id": "l", "red": "facebook", "formato": "link", "origen": "Otros", "titulo": "Un link"}}}
+
+
+_e1, _m1 = _estado(), _MetaTextos()
+_ahora = _dt(2026, 12, 23, tzinfo=_tz.utc)
+chequear("las entrevistas ya medidas se separan (reel y video) y la nota de la redacción queda",
+         _REC.reetiquetar_entrevistas(_m1, _e1, "pag", _ahora) == 2
+         and _e1["posteos"]["fb:r1"]["origen"] == _e1["posteos"]["fb:pag_9"]["origen"] == ET.ENTREVISTAS
+         and _e1["posteos"]["fb:r2"]["origen"] == ET.NOTAS_REEL)
+chequear("se hace una sola vez", _REC.reetiquetar_entrevistas(_m1, _e1, "pag", _ahora) is None and _m1.llamadas == 2)
+import requests as _rq  # noqa: E402
+
+from metricas_redes import meta as _MM  # noqa: E402
+
+_get, _sleep = _MM.requests.get, _MM.time.sleep
+
+
+def _sin_red(url, params=None, timeout=0):
+    raise _rq.ConnectionError(f"Max retries: /v26.0/1?access_token={params['access_token']}")
+
+
+_MM.requests.get, _MM.time.sleep = _sin_red, lambda s: None
+try:
+    _MM.Meta("CLAVE-DE-MENTIRA", pausa=0).get("1")
+    _msj = ""
+except _EM as _x:
+    _msj = str(_x)
+finally:
+    _MM.requests.get, _MM.time.sleep = _get, _sleep
+chequear("un error de red no muestra el token", "***" in _msj and "MENTIRA" not in _msj, _msj)
+_e2 = _estado()
+chequear("si Facebook no contesta, no toca nada y reintenta al otro día",
+         _REC.reetiquetar_entrevistas(_MetaTextos(True), _e2, "pag", _ahora) is None and "version_etiquetas" not in _e2
+         and _e2["posteos"]["fb:r1"]["origen"] == ET.NOTAS_REEL)
+_REC.reetiquetar(_e2, {})
+chequear("«Otros» con foto pasa a notas locales, el clima a servicios y un link queda en «Otros»",
+         _e2["posteos"]["ig:n"]["origen"] == ET.NOTAS_FOTO and _e2["posteos"]["fb:c"]["origen"] == ET.SERVICIOS
+         and _e2["posteos"]["fb:l"]["origen"] == "Otros")
+_f3 = A.mejor_formato([_p("Mañana", "video", 2.0)] * 3 + [_p("Mañana", "reel", 0.5)] * 40, _cat)[0]
+chequear("con 3 videos contra 40 reels no aconseja", not _f3["cambiar"] and "solo 3 de video" in _f3["veredicto"], _f3)
+_f8 = A.mejor_formato([_p("Mañana", "foto", 2.0)] * 8 + [_p("Mañana", "reel", 0.5)] * 40
+                      + [_p("Mañana", "video", 9.0)] * 3, _cat)[0]
+chequear("con 8 de cada uno sí, y un tercero con pocos casos no gana", _f8["cambiar"] and "conviene foto" in _f8["veredicto"]
+         and _f8["mejor"] == "foto", _f8)
 
 print(f"\n{len(OK)}/{len(OK) + len(MAL)} ok")
 sys.exit(1 if MAL else 0)
