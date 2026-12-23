@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 16:00 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 16:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 3 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 3 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 23/12/2026 16:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (5 esperando)
+- TikTok · Recortes de entrevistas · Analía Tolosa: El mito de la paz total en el yoga — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Lucía Pérez: el mito de adoptar cachorros — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Independiente cerró su 24ª temporada de handball con títulos y finales — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Gustavo Faccinetti y el proyecto del cine en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -38,10 +39,6 @@ Actualizado: 23/12/2026 16:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T14:00 enviado web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x 
-- 2026-12-23T14:00 enviado web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x 
-- 2026-12-23T15:40 recibido web:1a70af10-c07c-4761-afb6-4ebb8a1d4330|x 
-- 2026-12-23T15:40 depurado web:1a70af10-c07c-4761-afb6-4ebb8a1d4330|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-23T16:00 recibido bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x 
 - 2026-12-23T16:00 recibido bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok 
 - 2026-12-23T16:00 programado bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x 
@@ -63,3 +60,7 @@ Actualizado: 23/12/2026 16:00 (hora AR) · ACTIVO
 - 2026-12-23T18:20 programado entrevistas:job00450|x 
 - 2026-12-23T19:00 enviado entrevistas:job00449|x 
 - 2026-12-23T19:00 enviado entrevistas:job00450|x 
+- 2026-12-23T19:20 entrevista_aprobada entrevistas:job00451 
+- 2026-12-23T19:20 recibido entrevistas:job00451|x 
+- 2026-12-23T19:20 recibido entrevistas:job00451|tiktok 
+- 2026-12-23T19:20 programado entrevistas:job00451|x 
