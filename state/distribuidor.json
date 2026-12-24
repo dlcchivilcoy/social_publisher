@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-24T11:00:28.000Z"
+   "visto": "2026-12-24T12:20:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 2,
-    "sent": 24
+    "scheduled": 0,
+    "sent": 23
    },
    "pausado": false,
-   "visto": "2026-12-24T11:00:28.000Z"
+   "visto": "2026-12-24T12:20:20.000Z"
   }
  },
  "contenidos": {
@@ -12266,19 +12266,20 @@
    "viral": false
   },
   "web:7f34beec-b9d8-491e-8618-18ba917fff8a|x": {
-   "actualizado": "2026-12-24T09:40:19.000Z",
+   "actualizado": "2026-12-24T12:20:20.000Z",
    "buffer_id": "6b2ce883b187c1e57cb0cb35",
    "clave": "web:7f34beec-b9d8-491e-8618-18ba917fff8a|x",
    "creado": "2026-12-24T09:05:14.000Z",
    "dueAt": "2026-12-24T11:09:12.000Z",
+   "enviado": "2026-12-24T11:09:15.962Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T09:02:35.340Z",
    "id": "web:7f34beec-b9d8-491e-8618-18ba917fff8a",
    "ig_hora": "2026-12-24T11:09:57.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2136056606693425324",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-femenino-campeona-del-clausura-con-boca-brisa-campos-fue",
    "noticia": "nota:futbol-femenino-campeona-del-clausura-con-boca-brisa-campos-fue",
    "origen": "web",
@@ -13252,19 +13253,20 @@
    "viral": false
   },
   "web:aba99957-002b-4f80-9a50-cc95e7fabcd0|x": {
-   "actualizado": "2026-12-24T10:00:27.000Z",
+   "actualizado": "2026-12-24T12:20:20.000Z",
    "buffer_id": "6b2ced3cfbf01ead7304fd4a",
    "clave": "web:aba99957-002b-4f80-9a50-cc95e7fabcd0|x",
    "creado": "2026-12-24T09:05:14.000Z",
    "dueAt": "2026-12-24T11:24:22.000Z",
+   "enviado": "2026-12-24T11:24:30.920Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T09:02:39.070Z",
    "id": "web:aba99957-002b-4f80-9a50-cc95e7fabcd0",
    "ig_hora": "2026-12-24T11:24:57.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2136060444347408548",
    "nota_url": "https://www.diariolacampaña.com.ar/n/automovilismo-chivilcoy-arrecifes-confirmo-su-fecha-en-el-calendario",
    "noticia": "nota:automovilismo-chivilcoy-arrecifes-confirmo-su-fecha-en-el-calendario",
    "origen": "web",
@@ -14328,19 +14330,20 @@
    "viral": false
   },
   "web:e4d5a6cf-e865-4387-b88f-88947f820604|x": {
-   "actualizado": "2026-12-24T10:40:18.000Z",
+   "actualizado": "2026-12-24T12:20:20.000Z",
    "buffer_id": "6b2cf692cf4001168b6f2490",
    "clave": "web:e4d5a6cf-e865-4387-b88f-88947f820604|x",
    "creado": "2026-12-24T09:05:14.000Z",
    "dueAt": "2026-12-24T11:54:09.000Z",
+   "enviado": "2026-12-24T11:54:16.143Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T09:02:46.621Z",
    "id": "web:e4d5a6cf-e865-4387-b88f-88947f820604",
    "ig_hora": "2026-12-24T11:54:57.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2136067932178284747",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-tomas-damelio-tras-llevar-a-independiente-a-la-final-teniamos",
    "noticia": "nota:futbol-tomas-damelio-tras-llevar-a-independiente-a-la-final-teniamos",
    "origen": "web",
@@ -14918,25 +14921,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:29fcf1e5-fe71-4235-8810-0c7987612db8|x",
-   "cuando": "2026-12-16T16:40:17.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "entrevistas:job00425",
-   "cuando": "2026-12-16T17:20:16.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00425|x",
-   "cuando": "2026-12-16T17:20:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "clave": "entrevistas:job00425|tiktok",
    "cuando": "2026-12-16T17:20:25.000Z",
@@ -19076,6 +19060,24 @@
    "cuando": "2026-12-24T11:00:30.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2136045473307742528"
+  },
+  {
+   "clave": "web:7f34beec-b9d8-491e-8618-18ba917fff8a|x",
+   "cuando": "2026-12-24T12:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2136056606693425324"
+  },
+  {
+   "clave": "web:aba99957-002b-4f80-9a50-cc95e7fabcd0|x",
+   "cuando": "2026-12-24T12:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2136060444347408548"
+  },
+  {
+   "clave": "web:e4d5a6cf-e865-4387-b88f-88947f820604|x",
+   "cuando": "2026-12-24T12:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2136067932178284747"
   }
  ],
  "tandas": {
@@ -19113,7 +19115,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-24",
- "ultima_sync": "2026-12-24T11:00:28.000Z",
+ "ultima_sync": "2026-12-24T12:20:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -19528,7 +19530,6 @@
   "web:3d70f17c-b05e-4872-8c59-16896900e2d9": "2026-12-09T09:04:06.000Z",
   "web:3e30bac7-6cae-49f8-9258-347ccbb5faf6": "2026-11-27T09:04:17.000Z",
   "web:3e668e19-c4df-4209-9137-7d7c001394da": "2026-11-25T09:03:59.000Z",
-  "web:3e764d05-c40e-4a27-9a3a-b330f6736f0a": "2026-11-24T12:20:17.000Z",
   "web:3e8aea2a-8407-46a3-8f5f-81467214f656": "2026-12-17T09:05:55.000Z",
   "web:3fee8411-5d50-47b5-96b3-cbd99103bc59": "2026-12-10T13:20:15.000Z",
   "web:40370f15-69bb-4609-9a65-1d78bdc86e28": "2026-12-02T17:20:13.000Z",
