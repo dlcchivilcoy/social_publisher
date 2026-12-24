@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 24/12/2026 15:00 (hora AR) · ACTIVO
+Actualizado: 24/12/2026 15:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-24)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 24/12/2026 15:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- TikTok · Recortes de entrevistas · Gianfranco Vaccaro: "Separados no podemos ir más" — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Carla Tomasini: el cambio de butacas en Teatro La Cueva — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
@@ -35,10 +36,6 @@ Actualizado: 24/12/2026 15:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T10:00 enviado web:54f88131-67e0-4065-a74d-4572887c4a5c|x 
-- 2026-12-24T10:00 enviado web:df68a9b3-bac5-4a78-b220-97167d2c01c5|x 
-- 2026-12-24T10:00 programado web:aba99957-002b-4f80-9a50-cc95e7fabcd0|x 
-- 2026-12-24T10:40 programado web:e4d5a6cf-e865-4387-b88f-88947f820604|x 
 - 2026-12-24T11:00 enviado web:2d986b62-9f02-474d-8274-03c7ab88a953|x 
 - 2026-12-24T11:00 enviado web:994a4234-4a1e-46cd-8e99-3246ac05b538|x 
 - 2026-12-24T12:20 enviado web:7f34beec-b9d8-491e-8618-18ba917fff8a|x 
@@ -60,3 +57,7 @@ Actualizado: 24/12/2026 15:00 (hora AR) · ACTIVO
 - 2026-12-24T17:40 recibido entrevistas:job00453|tiktok 
 - 2026-12-24T17:40 programado entrevistas:job00453|x 
 - 2026-12-24T18:00 enviado entrevistas:job00453|x 
+- 2026-12-24T18:20 entrevista_aprobada entrevistas:job00454 
+- 2026-12-24T18:20 recibido entrevistas:job00454|x 
+- 2026-12-24T18:20 recibido entrevistas:job00454|tiktok 
+- 2026-12-24T18:20 programado entrevistas:job00454|x 

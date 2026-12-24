@@ -1126,6 +1126,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00453.mp4",
    "youtube_url": "https://youtu.be/5ru27Yo-hmM"
   },
+  "entrevistas:job00454": {
+   "descripcion": "Gianfranco Vaccaro, presidente del Comité de la UCR de Chivilcoy, planteó una fuerte autocrítica partidaria y remarcó la necesidad de construir una alternativa seria para volver a gobernar. Señaló que el radicalismo debe dejar de estar cómodo en el rol opositor y terminar con las disputas internas.",
+   "duracion_seg": null,
+   "entrevistado": "Gianfranco Vaccaro",
+   "generado": "2026-12-24T18:20:18.000Z",
+   "id": "entrevistas:job00454",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Gianfranco Vaccaro: \"Separados no podemos ir más\"",
+   "urgente": false,
+   "video_bytes": 30045243,
+   "video_mb": 28.7,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00454.mp4",
+   "youtube_url": "https://youtu.be/1PNvGDSAcvM"
+  },
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": {
    "categoria": "otro_policial",
    "descripcion": "El siniestro ocurrió este miércoles por la noche en el acceso Juan Domingo Perón. La moto que conducía el adolescente impactó contra una camioneta Toyota Hilux. El chico debió ser trasladado al hospital local.",
@@ -8710,6 +8731,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00453.mp4",
    "viral": false
   },
+  "entrevistas:job00454|tiktok": {
+   "actualizado": "2026-12-24T18:20:18.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00454|tiktok",
+   "creado": "2026-12-24T18:20:18.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-24T18:20:18.000Z",
+   "id": "entrevistas:job00454",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Gianfranco Vaccaro: \"Separados no podemos ir más\"\n\nGianfranco Vaccaro, presidente del Comité de la UCR de Chivilcoy, planteó una fuerte autocrítica partidaria y remarcó la necesidad de construir una alternativa seria para volver a gobernar. Señaló que el radicalismo debe dejar de estar cómodo en el rol opositor y terminar con las disputas internas.\n\nhttps://youtu.be/1PNvGDSAcvM\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Gianfranco Vaccaro: \"Separados no podemos ir más\"",
+   "urgente": false,
+   "vence": "2026-12-26T18:20:18.000Z",
+   "video_bytes": 30045243,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00454.mp4",
+   "viral": false
+  },
+  "entrevistas:job00454|x": {
+   "actualizado": "2026-12-24T18:20:21.000Z",
+   "buffer_id": "6b2d6265780f48bf2a76a73e",
+   "clave": "entrevistas:job00454|x",
+   "creado": "2026-12-24T18:20:18.000Z",
+   "dueAt": "2026-12-24T18:22:05.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-24T18:20:18.000Z",
+   "id": "entrevistas:job00454",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:gianfranco-podemos-separados-vaccaro",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Gianfranco Vaccaro: \"Separados no podemos ir más\"\n\nGianfranco Vaccaro planteó una fuerte autocrítica partidaria en la UCR. Señaló la necesidad de construir una alternativa seria y terminar con las disputas internas.\n\nhttps://youtu.be/1PNvGDSAcvM",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Gianfranco Vaccaro: \"Separados no podemos ir más\"",
+   "urgente": false,
+   "vence": "2026-12-24T20:20:18.000Z",
+   "video_bytes": 30045243,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00454.mp4",
+   "viral": false
+  },
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/|x": {
    "actualizado": "2026-12-24T09:00:24.000Z",
    "buffer_id": "6b2c816e03970872cc94ab14",
@@ -14762,31 +14839,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00427|x",
-   "cuando": "2026-12-16T19:40:39.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133271728306389243"
-  },
-  {
-   "clave": "entrevistas:job00428|x",
-   "cuando": "2026-12-16T19:40:39.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133278126641688606"
-  },
-  {
-   "clave": "entrevistas:job00429",
-   "cuando": "2026-12-16T20:00:32.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00429|x",
-   "cuando": "2026-12-16T20:00:32.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00429|tiktok",
    "cuando": "2026-12-16T20:00:32.000Z",
    "estado": "pendiente",
@@ -18914,6 +18966,34 @@
    "cuando": "2026-12-24T18:00:30.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2136155598030856694"
+  },
+  {
+   "clave": "entrevistas:job00454",
+   "cuando": "2026-12-24T18:20:18.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00454|x",
+   "cuando": "2026-12-24T18:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00454|tiktok",
+   "cuando": "2026-12-24T18:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b2d6265780f48bf2a76a73e",
+   "clave": "entrevistas:job00454|x",
+   "cuando": "2026-12-24T18:20:22.000Z",
+   "dueAt": "2026-12-24T18:22:05.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19022,7 +19102,6 @@
   "bot:video_matias-zucchi_my0udaqiilka_01.mp4": "2026-12-24T01:00:24.000Z",
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
-  "entrevistas:job00344": "2026-11-24T18:20:14.000Z",
   "entrevistas:job00345": "2026-11-24T19:00:18.000Z",
   "entrevistas:job00346": "2026-11-24T19:40:27.000Z",
   "entrevistas:job00347": "2026-11-25T17:20:13.000Z",
@@ -19131,6 +19210,7 @@
   "entrevistas:job00451": "2026-12-23T19:20:38.000Z",
   "entrevistas:job00452": "2026-12-23T20:00:22.000Z",
   "entrevistas:job00453": "2026-12-24T17:40:19.000Z",
+  "entrevistas:job00454": "2026-12-24T18:20:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": "2026-12-24T02:20:20.000Z",
