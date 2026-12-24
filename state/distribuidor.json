@@ -18,7 +18,7 @@
     "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-24T01:20:22.000Z"
+   "visto": "2026-12-24T02:20:29.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 24
+    "sent": 25
    },
    "pausado": false,
-   "visto": "2026-12-24T01:20:22.000Z"
+   "visto": "2026-12-24T02:20:29.000Z"
   }
  },
  "contenidos": {
@@ -1104,6 +1104,58 @@
    "video_mb": 19.1,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00452.mp4",
    "youtube_url": "https://youtu.be/vh5sM3QjPAI"
+  },
+  "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": {
+   "categoria": "otro_policial",
+   "descripcion": "El siniestro ocurrió este miércoles por la noche en el acceso Juan Domingo Perón. La moto que conducía el adolescente impactó contra una camioneta Toyota Hilux. El chico debió ser trasladado al hospital local.",
+   "distancia_km": 49.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-24T02:05:11.000Z",
+   "id": "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/",
+   "localidad": "Bragado",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-joven-de-15-anos-hospitalizado-tras-chocar-en-moto-b4f4f4",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un menor de 15 años que circulaba en moto debió ser hospitalizado este miércoles por la noche tras chocar contra una camioneta en el acceso Juan Domingo Perón de Bragado.\n\nEl siniestro vial involucró a una camioneta Toyota Hilux, al mando de Luciano Citate de 27 años, y a un rodado menor Corven 110 cc en el que se desplazaba el adolescente.\n\nTras el impacto, el joven herido fue trasladado de urgencia al centro de salud local para evaluar el grado de las lesiones sufridas.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #SiniestroVial #Choque #BuenosAires",
+   "tipo": "video",
+   "titulo": "Un menor de 15 años resultó herido tras chocar en moto contra una camioneta",
+   "urgente": false,
+   "video_bytes": 95076,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-24_0135_01_bragado_un-menor-de-15-a-os-result-her.mp4",
+   "volanta": "Siniestro vial en Bragado",
+   "youtube_url": "https://youtube.com/shorts/yuWydq9lKy0"
+  },
+  "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/": {
+   "categoria": "robo",
+   "descripcion": "Personal policial logró recuperar dos motocicletas que habían sido sustraídas en la ciudad. Por el hecho identificaron a dos menores de 14 y 17 años y hallaron uno de los vehículos desguazado en un descampado.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-24T02:16:34.000Z",
+   "id": "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-recuperaron-dos-motos-robadas-y-la-policia-identifico-5c5f4f",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "La Policía Comunal de Chacabuco logró recuperar dos motocicletas que habían sido robadas en las últimas horas.\n\nPor el hecho fueron identificados dos menores de 14 y 17 años como los presuntos autores del delito.\n\nUno de los rodados fue encontrado en un descampado cerca del cementerio local, con faltantes y modificaciones en su estructura.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #Inseguridad #RoboDeMotos #BuenosAires",
+   "tipo": "video",
+   "titulo": "Recuperan dos motos robadas y demoran a dos menores en Chacabuco",
+   "urgente": false,
+   "video_bytes": 112950,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-24_0135_02_chacabuco_recuperan-dos-motos-robadas-y-.mp4",
+   "volanta": "Robos en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/rImTDkDVQmo"
   },
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/": {
    "categoria": "otro_policial",
@@ -5084,43 +5136,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_89147a7a51b5ea9d.mp4",
    "viral": false
   },
-  "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x": {
-   "actualizado": "2026-12-14T02:20:21.000Z",
-   "buffer_id": "6b1f4453cc218f1d97dc25c6",
-   "clave": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4|x",
-   "creado": "2026-12-14T01:20:13.000Z",
-   "dueAt": "2026-12-14T01:22:54.000Z",
-   "enviado": "2026-12-14T01:23:05.087Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-14T01:11:46.000Z",
-   "id": "bot:video_matias-zucchi_mxmklqg6s7bz_01.mp4",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2132285210888638733",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 66,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
-   "noticia": "nota:chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro\n\nLa obra reúne diez relatos sobre mitos y leyendas locales. La autora desarrolló el proyecto de forma autogestiva a partir de su labor docente con extranjeros.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-jimena-villar-presento-sus-libros-en-la",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Jimena Villar presentó sus libros en la Biblioteca Popular Antonio Novaro",
-   "urgente": false,
-   "vence": "2026-12-14T03:11:46.000Z",
-   "video_bytes": 3969297,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_89147a7a51b5ea9d.mp4",
-   "viral": false
-  },
   "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|tiktok": {
    "actualizado": "2026-12-14T22:20:14.000Z",
    "buffer_id": "6b2058ea716257528b9f631a",
@@ -5653,18 +5668,19 @@
    "viral": false
   },
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4|x": {
-   "actualizado": "2026-12-24T01:20:22.000Z",
+   "actualizado": "2026-12-24T02:20:29.000Z",
    "buffer_id": "6b2c73573bd26f9f130e6605",
    "clave": "bot:video_matias-zucchi_my0uphxf9df7_01.mp4|x",
    "creado": "2026-12-24T01:20:17.000Z",
    "dueAt": "2026-12-24T01:22:04.000Z",
+   "enviado": "2026-12-24T01:22:20.252Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T01:03:32.000Z",
    "id": "bot:video_matias-zucchi_my0uphxf9df7_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2135908901400855017",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-patricia-mangino-destaco-las-mejoras-en-el",
    "noticia": "nota:chivilcoy-salud-chivilcoy-patricia-mangino-destaco-las-mejoras-en-el",
    "origen": "bot",
@@ -8528,6 +8544,62 @@
    "vence": "2026-12-23T22:00:22.000Z",
    "video_bytes": 20074999,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00452.mp4",
+   "viral": false
+  },
+  "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/|x": {
+   "actualizado": "2026-12-24T02:20:29.000Z",
+   "buffer_id": "6b2c816e03970872cc94ab14",
+   "clave": "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/|x",
+   "creado": "2026-12-24T02:20:20.000Z",
+   "dueAt": "2026-12-24T02:23:33.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-24T02:05:11.000Z",
+   "id": "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-joven-de-15-anos-hospitalizado-tras-chocar-en-moto-b4f4f4",
+   "noticia": "nota:bragado-un-joven-de-15-anos-hospitalizado-tras-chocar-en-moto-b4f4f4",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Un menor de 15 años resultó herido tras chocar en moto contra una camioneta\n\nEl siniestro ocurrió este miércoles por la noche en el acceso Juan Domingo Perón. El chico impactó contra una camioneta Toyota Hilux y debió ser trasladado al hospital local.\n\nhttps://www.diariolacampaña.com.ar/n/bragado-un-joven-de-15-anos-hospitalizado-tras-chocar-en-moto-b4f4f4",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Un menor de 15 años resultó herido tras chocar en moto contra una camioneta",
+   "urgente": false,
+   "vence": "2026-12-24T04:05:11.000Z",
+   "video_bytes": 95076,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-24_0135_01_bragado_un-menor-de-15-a-os-result-her.mp4",
+   "viral": false
+  },
+  "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/|x": {
+   "actualizado": "2026-12-24T02:20:20.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/|x",
+   "creado": "2026-12-24T02:20:20.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-24T02:16:34.000Z",
+   "id": "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-recuperaron-dos-motos-robadas-y-la-policia-identifico-5c5f4f",
+   "noticia": "nota:chacabuco-recuperaron-dos-motos-robadas-y-la-policia-identifico-5c5f4f",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Recuperan dos motos robadas y demoran a dos menores en Chacabuco\n\nPersonal policial logró recuperar dos motocicletas que habían sido sustraídas en la ciudad.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-recuperaron-dos-motos-robadas-y-la-policia-identifico-5c5f4f",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Recuperan dos motos robadas y demoran a dos menores en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-24T04:16:34.000Z",
+   "video_bytes": 112950,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-24_0135_02_chacabuco_recuperan-dos-motos-robadas-y-.mp4",
    "viral": false
   },
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/|x": {
@@ -14652,38 +14724,6 @@
  },
  "registro": [
   {
-   "clave": "web:b4f7f1d7-69d5-46f7-b4bc-9c3354e8bc5f|x",
-   "cuando": "2026-12-16T09:05:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:2fcf6a81-6865-47f3-b525-ff735e56a302|x",
-   "cuando": "2026-12-16T09:05:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:7be276f7-5c0d-4867-bc2e-2275f74ae2e0|x",
-   "cuando": "2026-12-16T09:05:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:678fa5cc-397d-4423-ba89-e56d0184f018|x",
-   "cuando": "2026-12-16T09:05:32.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x",
    "cuando": "2026-12-16T09:05:34.000Z",
    "estado": "pendiente",
@@ -18803,6 +18843,35 @@
    "cuando": "2026-12-24T01:20:23.000Z",
    "dueAt": "2026-12-24T01:22:04.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/|x",
+   "cuando": "2026-12-24T02:20:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/|x",
+   "cuando": "2026-12-24T02:20:29.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_my0uphxf9df7_01.mp4|x",
+   "cuando": "2026-12-24T02:20:29.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2135908901400855017"
+  },
+  {
+   "buffer_id": "6b2c816e03970872cc94ab14",
+   "clave": "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/|x",
+   "cuando": "2026-12-24T02:20:30.000Z",
+   "dueAt": "2026-12-24T02:23:33.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18840,7 +18909,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-24",
- "ultima_sync": "2026-12-24T01:20:22.000Z",
+ "ultima_sync": "2026-12-24T02:20:29.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -19023,6 +19092,8 @@
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/": "2026-11-24T02:40:13.000Z",
+  "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": "2026-12-24T02:20:20.000Z",
+  "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/": "2026-12-24T02:20:20.000Z",
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/": "2026-12-23T09:00:26.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": "2026-12-17T09:00:22.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/un-automovil-volco-en-el-camino-real-entre-alberti-y-pla/": "2026-12-03T09:00:22.000Z",
@@ -19123,8 +19194,6 @@
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch": "2026-12-18T02:40:23.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e": "2026-12-22T02:20:19.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348404-investigan-la-muerte-de-un-hombre-en-la-laguna": "2026-11-24T09:00:22.000Z",
-  "policiales:https://www.diariodemocracia.com/policiales/348453-apunalaron-a-un-joven-en-calle-belgrano-y-aprehend": "2026-11-24T02:20:22.000Z",
-  "policiales:https://www.diariodemocracia.com/policiales/348457-aprehendieron-a-un-menor-de-15-anos-por-el-robo-de": "2026-11-24T02:20:22.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348578-un-incendio-destruyo-tres-contenedores-de-basura-y": "2026-11-27T09:00:20.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348582-dos-aprehendidos-por-tenencia-de-marihuana-y-una-m": "2026-11-27T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348584-detuvieron-a-un-sospechoso-tras-un-robo-en-la-esqu": "2026-11-27T02:20:16.000Z",

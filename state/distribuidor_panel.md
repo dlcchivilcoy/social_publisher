@@ -1,24 +1,24 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 3 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 3 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 2 | 0 |
 | Notas web | X | 15 | 15 | 0 | 0 | 0 | 0 | 11 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 24 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 25 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 6 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 39 · likes 0
-- X · Reels del bot: 8 con métricas · mediana vistas/impresiones 40.5 · likes 0
+- X · Reels del bot: 7 con métricas · mediana vistas/impresiones 32 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 69.5 · likes 0
 - X · Notas web: 99 con métricas · mediana vistas/impresiones 30 · likes 0
 - TikTok · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 179 · likes 1
@@ -27,20 +27,17 @@ Actualizado: 23/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (4 esperando)
 - TikTok · Reels del bot · Patricia Mangino destacó las mejoras en el Hospital Municipal — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Bomberos y el Parque Industrial acordaron aportes para capacitaciones — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Firmaron un convenio entre Bomberos y el Parque Industrial — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- X · Reels policiales · Recuperan dos motos robadas y demoran a dos menores en Chacabuco — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T21:20 enviado bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok 
-- 2026-12-23T21:20 enviado entrevistas:job00452|x 
-- 2026-12-23T22:40 enviado entrevistas:job00449|tiktok 
-- 2026-12-23T22:40 enviado entrevistas:job00450|tiktok 
 - 2026-12-23T22:40 enviado entrevistas:job00451|tiktok 
 - 2026-12-23T22:40 enviado entrevistas:job00452|tiktok 
 - 2026-12-23T23:20 recibido web:9b1726eb-a852-407e-a3f6-e72ebc9d38a5|x 
@@ -62,3 +59,7 @@ Actualizado: 23/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-24T01:20 enviado bot:video_claudia_my0tq8lolz9a_01.mp4|x 
 - 2026-12-24T01:20 enviado bot:video_matias-zucchi_my0udaqiilka_01.mp4|x 
 - 2026-12-24T01:20 programado bot:video_matias-zucchi_my0uphxf9df7_01.mp4|x 
+- 2026-12-24T02:20 recibido policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-an 
+- 2026-12-24T02:20 recibido policiales:https://chacabucoenred.com/recuperaron-dos-motos- 
+- 2026-12-24T02:20 enviado bot:video_matias-zucchi_my0uphxf9df7_01.mp4|x 
+- 2026-12-24T02:20 programado policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-an 
