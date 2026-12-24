@@ -14,11 +14,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 5,
-    "sent": 5
+    "scheduled": 2,
+    "sent": 8
    },
    "pausado": false,
-   "visto": "2026-12-24T21:20:25.000Z"
+   "visto": "2026-12-24T22:20:30.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 21
    },
    "pausado": false,
-   "visto": "2026-12-24T21:20:25.000Z"
+   "visto": "2026-12-24T22:20:30.000Z"
   }
  },
  "contenidos": {
@@ -117,27 +117,6 @@
    "video_mb": 18.6,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d6f4e7bf003f06b0.mp4",
    "youtube_url": "https://www.youtube.com/shorts/tLpxY4cVFi4"
-  },
-  "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4": {
-   "descripcion": "Una planta industrial dedicada a la elaboración de rebozadores sufrió un importante robo en un predio de cuatro hectáreas situado detrás del camping del Club La Pampa.\n\nDelincuentes ingresaron a las instalaciones tras forzar una ventana y sustrajeron un rollo de aproximadamente 120 metros de cable. Según estimaciones, el material tiene un valor cercano a los 200 dólares por metro, por lo que la pérdida económica total ronda los 24.000 dólares.\n\nUno de los responsables de la firma, Fernando Maidana, señaló que los implicados actuaron con un objetivo preciso al dirigirse directamente hacia el tendido guardado en el lugar. La empresa produce principalmente panko y este perjuicio afecta de manera directa a la actividad productiva del establecimiento.\n\nEl sistema de videovigilancia de la firma registró el accionar de dos personas, aparentemente mayores de edad, mientras se desplazaban por el interior del predio al momento del hecho.\n\nLas grabaciones de las cámaras de seguridad forman parte de los elementos aportados para intentar individualizar a los sospechosos. Hasta el momento no se informaron novedades sobre la identificación de los autores.",
-   "duracion_seg": 42.8,
-   "generado": "2026-12-14T19:43:24.000Z",
-   "id": "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-robaron-120-metros-de-cable-de-una",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Robaron 120 metros de cable de una fábrica de rebozadores",
-   "urgente": false,
-   "video_bytes": 1667293,
-   "video_mb": 1.6,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9bf09849be3578c4.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/g1o054vS_zM"
   },
   "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4": {
    "descripcion": "Instalaron un Banco Amarillo en la Plaza España de Chivilcoy en el marco de una jornada comunitaria enfocada en la concientización sobre salud mental y la prevención del suicidio. La actividad fue presentada e impulsada por Federico Molina, integrante de Red Habitar.\n\nLa convocatoria abierta al público contó con una mateada comunitaria, la intervención artística del banco y una charla que estuvo a cargo de Lorena Capobianco. La propuesta busca fomentar la escucha comunitaria y transmitir el mensaje de que nadie está solo, tomando como referencia antecedentes similares implementados en lugares como Puerto Madryn.\n\nEstos bancos se pintan de color amarillo e incorporan frases motivacionales junto con números de contacto y líneas de emergencia para la asistencia en salud mental. Además, funcionan como disparador para el desarrollo de charlas, talleres y capacitaciones sobre la temática.\n\nA nivel local, la iniciativa cuenta con el respaldo del Concejo Deliberante de Chivilcoy, organismo que en mayo de 2026 aprobó por unanimidad el proyecto de «Bancos Amarillos» con el fin de extender estas intervenciones a diversos espacios públicos y establecimientos educativos del partido.",
@@ -348,69 +327,6 @@
    "video_mb": 22.4,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00415.mp4",
    "youtube_url": "https://youtu.be/lHAh07TUr44"
-  },
-  "entrevistas:job00416": {
-   "descripcion": "Florencia Rodríguez Palazzo, titular de Muy Sienna en Chivilcoy, relató las dificultades que enfrentó desde chica para conseguir ropa moderna en talles grandes. A partir de esa experiencia personal impulsó su propio local con opciones para todas.",
-   "duracion_seg": null,
-   "entrevistado": "Florencia Rodríguez Palazzo",
-   "generado": "2026-12-14T18:20:14.000Z",
-   "id": "entrevistas:job00416",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Florencia Rodríguez Palazzo: conseguir talles reales en Chivilcoy",
-   "urgente": false,
-   "video_bytes": 29920684,
-   "video_mb": 28.5,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00416.mp4",
-   "youtube_url": "https://youtu.be/lY9E2pYOgkw"
-  },
-  "entrevistas:job00417": {
-   "descripcion": "Matías Dianda, de la fábrica Alma Fit en Chivilcoy, reveló el sacrificio de apostar al proyecto con deudas bancarias y sin cobrar sueldo. Explicó por qué eligieron quemar las naves para obligarse a crecer a largo plazo.",
-   "duracion_seg": null,
-   "entrevistado": "Matías Dianda",
-   "generado": "2026-12-14T19:00:28.000Z",
-   "id": "entrevistas:job00417",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Matías Dianda: El costo de emprender en Chivilcoy",
-   "urgente": false,
-   "video_bytes": 30017486,
-   "video_mb": 28.6,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00417.mp4",
-   "youtube_url": "https://youtu.be/8cl1jn4VYEk"
-  },
-  "entrevistas:job00418": {
-   "descripcion": "Virginia Da Victoria explicó cómo este retiro permite reconectar con la fe y abrirse a los demás.",
-   "duracion_seg": null,
-   "entrevistado": "Virginia Da Victoria",
-   "generado": "2026-12-14T19:40:16.000Z",
-   "id": "entrevistas:job00418",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Virginia Da Victoria sobre Cursillos de Cristiandad en Chivilcoy",
-   "urgente": false,
-   "video_bytes": 28377960,
-   "video_mb": 27.1,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00418.mp4",
-   "youtube_url": "https://youtu.be/XJuie_lDSU8"
   },
   "entrevistas:job00420": {
    "descripcion": "En Chivilcoy, el dirigente sindical Julio Alvarez cuestionó el impacto de los aumentos de tarifas y detalló lo que gasta en servicios básicos pese a estar casi todo el día fuera de su casa.",
@@ -5229,45 +5145,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d6f4e7bf003f06b0.mp4",
    "viral": false
   },
-  "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|tiktok": {
-   "actualizado": "2026-12-14T22:20:14.000Z",
-   "buffer_id": "6b2058ea716257528b9f631a",
-   "categoria": "",
-   "clave": "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|tiktok",
-   "creado": "2026-12-14T20:00:20.000Z",
-   "dueAt": "2026-12-14T21:03:46.000Z",
-   "enviado": "2026-12-14T21:06:14.579Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-14T19:43:24.000Z",
-   "id": "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7719268817599237394",
-   "metricas": {
-    "averageTimeWatched": 8.33,
-    "comments": 0,
-    "engagementRate": 0.84,
-    "reach": 162,
-    "reactions": 4,
-    "shares": 0,
-    "totalTimeWatched": 95.97,
-    "views": 477
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-robaron-120-metros-de-cable-de-una",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Robaron 120 metros de cable de una fábrica de rebozadores\n\nDelincuentes forzaron una ventana de la planta y sustrajeron el material valuado en unos 24.000 dólares. El responsable de la firma, Fernando Maidana, señaló que actuaron con un objetivo preciso y la empresa advirtió que el hecho afecta su actividad productiva.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-robaron-120-metros-de-cable-de-una\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Robaron 120 metros de cable de una fábrica de rebozadores",
-   "urgente": false,
-   "vence": "2026-12-16T19:43:24.000Z",
-   "video_bytes": 1667293,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9bf09849be3578c4.mp4",
-   "viral": false
-  },
   "bot:video_matias-zucchi_mxot5sa1r5fa_01.mp4|tiktok": {
    "actualizado": "2026-12-15T22:20:15.000Z",
    "buffer_id": "6b21aa7518d2555c38255477",
@@ -5952,123 +5829,6 @@
    "vence": "2026-12-16T17:20:13.000Z",
    "video_bytes": 23517533,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00415.mp4",
-   "viral": false
-  },
-  "entrevistas:job00416|tiktok": {
-   "actualizado": "2026-12-14T22:20:14.000Z",
-   "buffer_id": "6b2058f457d19cfb16575ee1",
-   "categoria": "",
-   "clave": "entrevistas:job00416|tiktok",
-   "creado": "2026-12-14T18:20:14.000Z",
-   "dueAt": "2026-12-14T22:03:15.000Z",
-   "enviado": "2026-12-14T22:08:23.866Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-14T18:20:14.000Z",
-   "id": "entrevistas:job00416",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7719284693790706965",
-   "metricas": {
-    "averageTimeWatched": 5.05,
-    "comments": 0,
-    "engagementRate": 0.39,
-    "reach": 26,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 25.63,
-    "views": 256
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Florencia Rodríguez Palazzo, titular de Muy Sienna en Chivilcoy, relató las dificultades que enfrentó desde chica para conseguir ropa moderna en talles grandes. A partir de esa experiencia personal impulsó su propio local con opciones para todas.\n\nhttps://youtu.be/lY9E2pYOgkw\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Florencia Rodríguez Palazzo: conseguir talles reales en Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-16T18:20:14.000Z",
-   "video_bytes": 29920684,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00416.mp4",
-   "viral": false
-  },
-  "entrevistas:job00417|tiktok": {
-   "actualizado": "2026-12-14T22:20:14.000Z",
-   "buffer_id": "6b2058ecf889dc38eb81a6de",
-   "categoria": "",
-   "clave": "entrevistas:job00417|tiktok",
-   "creado": "2026-12-14T19:00:28.000Z",
-   "dueAt": "2026-12-14T21:43:16.000Z",
-   "enviado": "2026-12-14T21:45:13.596Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-14T19:00:28.000Z",
-   "id": "entrevistas:job00417",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7719278607125728533",
-   "metricas": {
-    "averageTimeWatched": 5,
-    "comments": 0,
-    "engagementRate": 0.35,
-    "reach": 22,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 36.02,
-    "views": 282
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Matías Dianda: El costo de emprender en Chivilcoy\n\nMatías Dianda, de la fábrica Alma Fit en Chivilcoy, reveló el sacrificio de apostar al proyecto con deudas bancarias y sin cobrar sueldo. Explicó por qué eligieron quemar las naves para obligarse a crecer a largo plazo.\n\nhttps://youtu.be/8cl1jn4VYEk\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Matías Dianda: El costo de emprender en Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-16T19:00:28.000Z",
-   "video_bytes": 30017486,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00417.mp4",
-   "viral": false
-  },
-  "entrevistas:job00418|tiktok": {
-   "actualizado": "2026-12-14T22:20:14.000Z",
-   "buffer_id": "6b2058ebf889dc38eb81a60b",
-   "categoria": "",
-   "clave": "entrevistas:job00418|tiktok",
-   "creado": "2026-12-14T19:40:16.000Z",
-   "dueAt": "2026-12-14T21:23:23.000Z",
-   "enviado": "2026-12-14T21:25:13.491Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-14T19:40:16.000Z",
-   "id": "entrevistas:job00418",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7719273487021428020",
-   "metricas": {
-    "averageTimeWatched": 2.96,
-    "comments": 0,
-    "engagementRate": 0,
-    "reach": 30,
-    "reactions": 0,
-    "shares": 0,
-    "totalTimeWatched": 7.73,
-    "views": 138
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Virginia Da Victoria sobre Cursillos de Cristiandad en Chivilcoy\n\nVirginia Da Victoria explicó cómo este retiro permite reconectar con la fe y abrirse a los demás.\n\nhttps://youtu.be/XJuie_lDSU8\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Virginia Da Victoria sobre Cursillos de Cristiandad en Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-16T19:40:16.000Z",
-   "video_bytes": 28377960,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00418.mp4",
    "viral": false
   },
   "entrevistas:job00420|tiktok": {
@@ -8746,19 +8506,20 @@
    "viral": false
   },
   "entrevistas:job00455|tiktok": {
-   "actualizado": "2026-12-24T21:00:25.000Z",
+   "actualizado": "2026-12-24T22:20:30.000Z",
    "buffer_id": "6b2d87f0a2e9933895095713",
    "categoria": "",
    "clave": "entrevistas:job00455|tiktok",
    "creado": "2026-12-24T18:40:20.000Z",
    "dueAt": "2026-12-24T22:03:04.000Z",
+   "enviado": "2026-12-24T22:04:37.869Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T18:40:20.000Z",
    "id": "entrevistas:job00455",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7722994655595384071",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -8803,19 +8564,20 @@
    "viral": false
   },
   "entrevistas:job00456|tiktok": {
-   "actualizado": "2026-12-24T21:00:25.000Z",
+   "actualizado": "2026-12-24T22:20:30.000Z",
    "buffer_id": "6b2d87ee855b5306310d19e6",
    "categoria": "",
    "clave": "entrevistas:job00456|tiktok",
    "creado": "2026-12-24T19:20:16.000Z",
    "dueAt": "2026-12-24T21:43:18.000Z",
+   "enviado": "2026-12-24T21:47:13.691Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T19:20:16.000Z",
    "id": "entrevistas:job00456",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7722989396923862293",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -8860,19 +8622,20 @@
    "viral": false
   },
   "entrevistas:job00457|tiktok": {
-   "actualizado": "2026-12-24T21:00:25.000Z",
+   "actualizado": "2026-12-24T22:20:30.000Z",
    "buffer_id": "6b2d87edbc1a406ff0c2bd4e",
    "categoria": "",
    "clave": "entrevistas:job00457|tiktok",
    "creado": "2026-12-24T20:20:19.000Z",
    "dueAt": "2026-12-24T21:23:20.000Z",
+   "enviado": "2026-12-24T21:25:13.742Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T20:20:19.000Z",
    "id": "entrevistas:job00457",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7722984308557843732",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -14968,30 +14731,6 @@
  },
  "registro": [
   {
-   "clave": "web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985|x",
-   "cuando": "2026-12-17T09:06:03.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:eca02e20-8222-4516-975f-ddc0f1693e63|x",
-   "cuando": "2026-12-17T09:06:08.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:b33b722f-6649-4e9e-b2e2-15ecc9edd5b5|x",
-   "cuando": "2026-12-17T09:06:11.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:51df0080-9b0a-48dc-ba16-1c886d3d2474|x",
    "cuando": "2026-12-17T09:06:12.000Z",
    "estado": "pendiente",
@@ -19125,6 +18864,24 @@
    "cuando": "2026-12-24T21:20:25.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2136195933649977475"
+  },
+  {
+   "clave": "entrevistas:job00455|tiktok",
+   "cuando": "2026-12-24T22:20:31.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7722994655595384071"
+  },
+  {
+   "clave": "entrevistas:job00456|tiktok",
+   "cuando": "2026-12-24T22:20:31.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7722989396923862293"
+  },
+  {
+   "clave": "entrevistas:job00457|tiktok",
+   "cuando": "2026-12-24T22:20:31.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7722984308557843732"
   }
  ],
  "tandas": {
@@ -19162,7 +18919,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-24",
- "ultima_sync": "2026-12-24T21:20:25.000Z",
+ "ultima_sync": "2026-12-24T22:20:30.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",

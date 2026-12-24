@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 24/12/2026 19:00 (hora AR) · ACTIVO
+Actualizado: 24/12/2026 19:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-24)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 5 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 3 | 2 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -14,15 +14,15 @@ Actualizado: 24/12/2026 19:00 (hora AR) · ACTIVO
 
 ## Canales
 - X: conectado · Buffer: 21 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 5 enviadas + 5 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 8 enviadas + 2 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 39 · likes 0
 - X · Reels del bot: 10 con métricas · mediana vistas/impresiones 71.5 · likes 0
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 61 · likes 0
 - X · Notas web: 94 con métricas · mediana vistas/impresiones 29.5 · likes 0
-- TikTok · Recortes de entrevistas: 38 con métricas · mediana vistas/impresiones 251.5 · likes 1
-- TikTok · Reels del bot: 12 con métricas · mediana vistas/impresiones 381 · likes 4
+- TikTok · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 247 · likes 1
+- TikTok · Reels del bot: 11 con métricas · mediana vistas/impresiones 289 · likes 4
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
@@ -34,9 +34,6 @@ Actualizado: 24/12/2026 19:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T18:40 programado entrevistas:job00455|x 
-- 2026-12-24T19:20 entrevista_aprobada entrevistas:job00456 
-- 2026-12-24T19:20 recibido bot:video_claudia_my1xfz7k9ers_01.mp4|x 
 - 2026-12-24T19:20 recibido bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok 
 - 2026-12-24T19:20 recibido entrevistas:job00456|x 
 - 2026-12-24T19:20 recibido entrevistas:job00456|tiktok 
@@ -59,3 +56,6 @@ Actualizado: 24/12/2026 19:00 (hora AR) · ACTIVO
 - 2026-12-24T21:00 programado entrevistas:job00453|tiktok 
 - 2026-12-24T21:20 enviado bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok 
 - 2026-12-24T21:20 enviado entrevistas:job00457|x 
+- 2026-12-24T22:20 enviado entrevistas:job00455|tiktok 
+- 2026-12-24T22:20 enviado entrevistas:job00456|tiktok 
+- 2026-12-24T22:20 enviado entrevistas:job00457|tiktok 
