@@ -286,6 +286,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_5c4d8b53a0713f54.mp4",
    "youtube_url": "https://www.youtube.com/shorts/VoSkkue5aho"
   },
+  "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": {
+   "descripcion": "El Teatro La Cueva concretó una importante renovación de su equipamiento a través de la Fundación Honorio Bigand, tras la aprobación de una solicitud que incluyó la presentación de los presupuestos correspondientes.\n\nLa donación abarcó cien sillas nuevas, un proyector, una consola de luces y una consola de sonido. Se trata de elementos que la institución teatral no tenía y que resultaban necesarios para el funcionamiento regular de la sala.\n\nLa confirmación para acceder a estos materiales llegó hace un mes, luego de que el presidente de la mencionada fundación autorizara la totalidad de lo peticionado.\n\nEl nuevo mobiliario ya está en uso por parte de los asistentes. Las sillas fueron elegidas especialmente en lugar de butacas fijas para brindar versatilidad al espacio, lo que permite despejar la sala, montar obras en el piso o sobre el escenario y optimizar las clases de los talleres formativos, que albergan a numerosos alumnos.\n\nDe este modo, el espacio cultural optimiza sus comodidades para las funciones artísticas y amplía las posibilidades operativas de sus instalaciones.",
+   "duracion_seg": 75.4,
+   "generado": "2026-12-24T02:33:26.000Z",
+   "id": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "El Teatro La Cueva recibió nuevo equipamiento de la Fundación Honorio Bigand",
+   "urgente": false,
+   "video_bytes": 6354290,
+   "video_mb": 6.1,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_564e8498bb693212.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/Efpa2JZRWGg"
+  },
   "entrevistas:job00414": {
    "descripcion": "En Chivilcoy, el meteorólogo Marcelo Speranza explicó que la NOAA y la OMM confirmaron temperaturas récord en el océano por el fenómeno de El Niño. Anticipó que aún no alcanzó su pico y continuará intensificándose.",
    "duracion_seg": null,
@@ -1130,6 +1151,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-24_0135_01_bragado_un-menor-de-15-a-os-result-her.mp4",
    "volanta": "Siniestro vial en Bragado",
    "youtube_url": "https://youtube.com/shorts/yuWydq9lKy0"
+  },
+  "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/": {
+   "categoria": "robo",
+   "descripcion": "Un vecino denunció el robo de su motocicleta Gilera Smash 110cc de color azul, sustraída en la madrugada, entre las 02:00 y las 05:00 horas, en inmediaciones de calle Tonelli entre Moreno y San Martín. Solicitan colaboración con cámaras de seguridad.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-24T02:33:23.000Z",
+   "id": "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-robaron-una-moto-gilera-smash-azul-en-la-madrugada-dbe03a",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un vecino de Chacabuco sufrió el robo de su motocicleta durante la madrugada de este día.\n\nEl rodado, una Gilera Smash 110cc de color azul, estaba ubicado en la vía pública.\n\nEl ilícito se produjo en la madrugada, entre las 02hs y las 05hs, sobre la calle Tonelli entre Moreno y San Martín.\n\nEl damnificado pidió a los frentistas que cuenten con cámaras de seguridad que aporten registros para dar con el autor.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #RoboDeMoto #Inseguridad #BuenosAires",
+   "tipo": "video",
+   "titulo": "Robaron una moto Gilera Smash azul en la madrugada de Chacabuco",
+   "urgente": false,
+   "video_bytes": 105791,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-24_0135_05_chacabuco_robaron-una-moto-gilera-smash-.mp4",
+   "volanta": "Robo en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/EU49SAVSV4s"
   },
   "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/": {
    "categoria": "robo",
@@ -3535,6 +3582,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/finales-anuales-as-am-bal-el-handball-de-chivilcoy-celebro-en-roque",
    "volanta": "Finales anuales"
   },
+  "web:88dcf3ca-df6f-4867-b4db-00cc465090e8": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: El Teatro La Cueva recibió nuevo equipamiento de la Fundación Honorio Bigand CHIVILCOY.– La Sala del Teatro La Cueva concretó la renovación de su equipamiento a través de la Fundación Honorio Bigand, luego de la aprobación del pedido presentado con los presupuestos correspondientes. La entrega incluyó 100 sillas nuevas, un proyector, una consola de luces y una consola de sonido, elementos que la institución no tenía y que eran necesarios para el funcionamiento de la sala. La...",
+   "generado": "2026-12-24T02:32:43.587Z",
+   "id": "web:88dcf3ca-df6f-4867-b4db-00cc465090e8",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_ac3370f9230247a8b85e069d5d679d24~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El Teatro La Cueva recibió nuevo equipamiento de la Fundación Honorio Bigand",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo",
+   "volanta": "Chivilcoy · Cultura"
+  },
   "web:8c0ef3d5-3d46-460a-ac4a-609fe9582044": {
    "categoria": "",
    "descripcion": "De Pietro, tras la consagración de Colón: \"Este equipo no se relajó en ningún momento del año\" El goleador y una de las figuras del conjunto chivilcoyano analizó la obtención de la Supercopa frente a San Martín de Junín, destacó la entrega del grupo en un 2026 repleto de títulos y valoró el aporte de todo el plantel de cara a lo que viene. La alegría de los festejos todavía retumbaba en la cancha cuando Erbel De Pietro tomó el micrófono para poner en palabras otro capítulo inolvidable en el...",
@@ -5694,6 +5760,62 @@
    "vence": "2026-12-24T03:03:32.000Z",
    "video_bytes": 10357834,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_5c4d8b53a0713f54.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|tiktok": {
+   "actualizado": "2026-12-24T02:40:40.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|tiktok",
+   "creado": "2026-12-24T02:40:40.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-24T02:33:26.000Z",
+   "id": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "El Teatro La Cueva recibió nuevo equipamiento de la Fundación Honorio Bigand\n\nLa donación incluyó cien sillas nuevas, un proyector y consolas de luces y de sonido tras la aprobación de la solicitud por parte del presidente de la entidad benefactora. El nuevo mobiliario ya está en uso y permite brindar versatilidad al espacio tanto para las funciones artísticas como para los talleres formativos.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "El Teatro La Cueva recibió nuevo equipamiento de la Fundación Honorio Bigand",
+   "urgente": false,
+   "vence": "2026-12-26T02:33:26.000Z",
+   "video_bytes": 6354290,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_564e8498bb693212.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|x": {
+   "actualizado": "2026-12-24T02:40:47.000Z",
+   "buffer_id": "6b2c86302880381f192c8205",
+   "clave": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|x",
+   "creado": "2026-12-24T02:40:40.000Z",
+   "dueAt": "2026-12-24T02:42:00.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-24T02:33:26.000Z",
+   "id": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo",
+   "noticia": "nota:chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "El Teatro La Cueva recibió nuevo equipamiento de la Fundación Honorio Bigand\n\nLa donación incluyó cien sillas, un proyector y consolas de luces y sonido. Estos elementos resultaban necesarios para el funcionamiento regular de la sala.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "El Teatro La Cueva recibió nuevo equipamiento de la Fundación Honorio Bigand",
+   "urgente": false,
+   "vence": "2026-12-24T04:33:26.000Z",
+   "video_bytes": 6354290,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_564e8498bb693212.mp4",
    "viral": false
   },
   "entrevistas:job00414|tiktok": {
@@ -8574,15 +8696,43 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-24_0135_01_bragado_un-menor-de-15-a-os-result-her.mp4",
    "viral": false
   },
-  "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/|x": {
-   "actualizado": "2026-12-24T02:20:20.000Z",
+  "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/|x": {
+   "actualizado": "2026-12-24T02:40:40.000Z",
    "buffer_id": "",
-   "clave": "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/|x",
-   "creado": "2026-12-24T02:20:20.000Z",
+   "clave": "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/|x",
+   "creado": "2026-12-24T02:40:40.000Z",
    "dueAt": "",
    "error": "",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "estado": "pendiente",
+   "generado": "2026-12-24T02:33:23.000Z",
+   "id": "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-robaron-una-moto-gilera-smash-azul-en-la-madrugada-dbe03a",
+   "noticia": "nota:chacabuco-robaron-una-moto-gilera-smash-azul-en-la-madrugada-dbe03a",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Robaron una moto Gilera Smash azul en la madrugada de Chacabuco\n\nUn vecino denunció que le sustrajeron el vehículo entre las 02:00 y las 05:00 horas en calle Tonelli. Solicitan colaboración con cámaras de seguridad.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-robaron-una-moto-gilera-smash-azul-en-la-madrugada-dbe03a",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Robaron una moto Gilera Smash azul en la madrugada de Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-24T04:33:23.000Z",
+   "video_bytes": 105791,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-24_0135_05_chacabuco_robaron-una-moto-gilera-smash-.mp4",
+   "viral": false
+  },
+  "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/|x": {
+   "actualizado": "2026-12-24T02:40:47.000Z",
+   "buffer_id": "6b2c863103970872cc960f9a",
+   "clave": "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/|x",
+   "creado": "2026-12-24T02:20:20.000Z",
+   "dueAt": "2026-12-24T02:47:27.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-24T02:16:34.000Z",
    "id": "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/",
    "intentos": 0,
@@ -12342,6 +12492,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:88dcf3ca-df6f-4867-b4db-00cc465090e8|x": {
+   "actualizado": "2026-12-24T02:40:40.000Z",
+   "buffer_id": "",
+   "clave": "web:88dcf3ca-df6f-4867-b4db-00cc465090e8|x",
+   "creado": "2026-12-24T02:40:40.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-24T02:32:43.587Z",
+   "id": "web:88dcf3ca-df6f-4867-b4db-00cc465090e8",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo",
+   "noticia": "nota:chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El Teatro La Cueva recibió nuevo equipamiento de la Fundación Honorio Bigand",
+   "urgente": false,
+   "vence": "2026-12-24T06:32:43.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:8c0ef3d5-3d46-460a-ac4a-609fe9582044|x": {
    "actualizado": "2026-12-22T12:00:27.000Z",
    "buffer_id": "6b2a53a10a319e7d22876793",
@@ -14723,54 +14898,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0|x",
-   "cuando": "2026-12-16T09:05:34.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8|x",
-   "cuando": "2026-12-16T09:05:40.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:c2f2c947-11d3-475a-93dd-80b79110f7a6|x",
-   "cuando": "2026-12-16T09:05:48.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:f1e36cd7-4e48-4813-ba90-c5b4af2623c4|x",
-   "cuando": "2026-12-16T09:05:56.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:3c23914c-2538-4084-b425-633a6bbcaf4f|x",
-   "cuando": "2026-12-16T09:06:05.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:583f8f2e-0e57-43ac-a35e-42e373842e34|x",
-   "cuando": "2026-12-16T09:06:13.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "buffer_id": "6b225485745a6a9f9f69688e",
    "clave": "web:583f8f2e-0e57-43ac-a35e-42e373842e34|x",
@@ -18872,6 +18999,52 @@
    "cuando": "2026-12-24T02:20:30.000Z",
    "dueAt": "2026-12-24T02:23:33.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|x",
+   "cuando": "2026-12-24T02:40:43.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|tiktok",
+   "cuando": "2026-12-24T02:40:45.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/|x",
+   "cuando": "2026-12-24T02:40:47.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "web:88dcf3ca-df6f-4867-b4db-00cc465090e8|x",
+   "cuando": "2026-12-24T02:40:47.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b2c86302880381f192c8205",
+   "clave": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|x",
+   "cuando": "2026-12-24T02:40:49.000Z",
+   "dueAt": "2026-12-24T02:42:00.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b2c863103970872cc960f9a",
+   "clave": "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/|x",
+   "cuando": "2026-12-24T02:40:49.000Z",
+   "dueAt": "2026-12-24T02:47:27.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18979,6 +19152,7 @@
   "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4": "2026-12-23T16:00:27.000Z",
   "bot:video_matias-zucchi_my0udaqiilka_01.mp4": "2026-12-24T01:00:24.000Z",
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
+  "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
   "entrevistas:job00342": "2026-11-24T17:00:25.000Z",
   "entrevistas:job00343": "2026-11-24T17:40:18.000Z",
   "entrevistas:job00344": "2026-11-24T18:20:14.000Z",
@@ -19091,8 +19265,8 @@
   "entrevistas:job00452": "2026-12-23T20:00:22.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
-  "policiales:https://bragadoesnoticia.com.ar/desarticulan-una-presunta-banda-dedicada-a-estafas-bancarias-que-tambien-operaba-en-bragado/": "2026-11-24T02:40:13.000Z",
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": "2026-12-24T02:20:20.000Z",
+  "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/": "2026-12-24T02:40:40.000Z",
   "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/": "2026-12-24T02:20:20.000Z",
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/": "2026-12-23T09:00:26.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": "2026-12-17T09:00:22.000Z",
@@ -19461,6 +19635,7 @@
   "web:86924f38-204b-492d-a3df-79df5534b4c6": "2026-12-21T09:05:22.000Z",
   "web:86d44e99-7320-4ee4-bcfb-52ce147d042c": "2026-11-25T19:20:14.000Z",
   "web:88454a99-b325-4cef-a714-9ff33566455a": "2026-12-15T09:05:19.000Z",
+  "web:88dcf3ca-df6f-4867-b4db-00cc465090e8": "2026-12-24T02:40:40.000Z",
   "web:89c96ed9-c426-472a-871c-1cd0c5575680": "2026-12-07T09:03:19.000Z",
   "web:8b10d292-9c09-4b23-af31-8a3268e37c10": "2026-11-25T12:40:23.000Z",
   "web:8bab1cce-2b2a-4883-99b7-a4921e1c962f": "2026-11-27T09:00:20.000Z",
