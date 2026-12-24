@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 23/12/2026 21:40 (hora AR) · ACTIVO
+Actualizado: 23/12/2026 22:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-23)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 1 | 2 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 2 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 2 | 0 |
-| Notas web | X | 15 | 15 | 0 | 0 | 0 | 0 | 8 |
+| Notas web | X | 15 | 15 | 0 | 0 | 0 | 0 | 10 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -22,26 +22,20 @@ Actualizado: 23/12/2026 21:40 (hora AR) · ACTIVO
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 69.5 · likes 0
 - X · Notas web: 99 con métricas · mediana vistas/impresiones 30 · likes 0
 - TikTok · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 179 · likes 1
-- TikTok · Reels del bot: 9 con métricas · mediana vistas/impresiones 477 · likes 4
+- TikTok · Reels del bot: 8 con métricas · mediana vistas/impresiones 488 · likes 4
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (2 esperando)
+- TikTok · Reels del bot · Bomberos y el Parque Industrial acordaron aportes para capacitaciones — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- TikTok · Reels del bot · Firmaron un convenio entre Bomberos y el Parque Industrial — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-23T20:00 recibido web:f973980f-901e-4bbc-a048-b85b87093489|x 
-- 2026-12-23T20:00 recibido web:3d49fec9-4ae8-4cfd-a4e3-c60f994695cf|x 
-- 2026-12-23T20:00 recibido web:82821121-5399-45e3-9825-db4977a5d256|x 
-- 2026-12-23T20:00 depurado web:f973980f-901e-4bbc-a048-b85b87093489|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-23T20:00 depurado web:3d49fec9-4ae8-4cfd-a4e3-c60f994695cf|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-23T20:00 depurado web:82821121-5399-45e3-9825-db4977a5d256|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-23T20:00 enviado entrevistas:job00451|x 
-- 2026-12-23T20:00 programado entrevistas:job00452|x 
 - 2026-12-23T21:00 programado bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok 
 - 2026-12-23T21:00 programado entrevistas:job00452|tiktok 
 - 2026-12-23T21:00 programado entrevistas:job00451|tiktok 
@@ -59,3 +53,11 @@ Actualizado: 23/12/2026 21:40 (hora AR) · ACTIVO
 - 2026-12-23T23:40 enviado entrevistas:job00448|tiktok 
 - 2026-12-24T00:40 recibido web:28f7dcc8-cc5e-4501-96d2-17e131389a1c|x 
 - 2026-12-24T00:40 depurado web:28f7dcc8-cc5e-4501-96d2-17e131389a1c|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-24T01:00 recibido bot:video_claudia_my0tq8lolz9a_01.mp4|x 
+- 2026-12-24T01:00 recibido bot:video_claudia_my0tq8lolz9a_01.mp4|tiktok 
+- 2026-12-24T01:00 recibido bot:video_matias-zucchi_my0udaqiilka_01.mp4|x 
+- 2026-12-24T01:00 recibido bot:video_matias-zucchi_my0udaqiilka_01.mp4|tiktok 
+- 2026-12-24T01:00 recibido web:da8bab22-f33f-484f-82ac-71d4668397ba|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-24T01:00 recibido web:be283bd9-37f3-41ce-b927-d1aaf1a56ff9|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-24T01:00 programado bot:video_claudia_my0tq8lolz9a_01.mp4|x 
+- 2026-12-24T01:00 programado bot:video_matias-zucchi_my0udaqiilka_01.mp4|x 
