@@ -14,11 +14,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 0,
-    "sent": 4
+    "scheduled": 5,
+    "sent": 5
    },
    "pausado": false,
-   "visto": "2026-12-24T20:20:21.000Z"
+   "visto": "2026-12-24T21:20:25.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 20
+    "sent": 21
    },
    "pausado": false,
-   "visto": "2026-12-24T20:20:21.000Z"
+   "visto": "2026-12-24T21:20:25.000Z"
   }
  },
  "contenidos": {
@@ -5172,19 +5172,20 @@
    "viral": false
   },
   "bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok": {
-   "actualizado": "2026-12-24T21:00:25.000Z",
+   "actualizado": "2026-12-24T21:20:25.000Z",
    "buffer_id": "6b2d87ec9b795f9a8dc59ad5",
    "categoria": "",
    "clave": "bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok",
    "creado": "2026-12-24T19:20:16.000Z",
    "dueAt": "2026-12-24T21:03:59.000Z",
+   "enviado": "2026-12-24T21:06:24.834Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T19:18:34.000Z",
    "id": "bot:video_claudia_my1xfz7k9ers_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7722979465625603348",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -8887,18 +8888,19 @@
    "viral": false
   },
   "entrevistas:job00457|x": {
-   "actualizado": "2026-12-24T20:20:21.000Z",
+   "actualizado": "2026-12-24T21:20:25.000Z",
    "buffer_id": "6b2d7e86780f48bf2a813909",
    "clave": "entrevistas:job00457|x",
    "creado": "2026-12-24T20:20:19.000Z",
    "dueAt": "2026-12-24T20:22:35.000Z",
+   "enviado": "2026-12-24T20:22:54.040Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T20:20:19.000Z",
    "id": "entrevistas:job00457",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2136195933649977475",
    "nota_url": "",
    "noticia": "titulo:aumento-bingos-chivilcoy-felice-ignacio-juan-remiserias",
    "origen": "entrevistas",
@@ -14966,18 +14968,6 @@
  },
  "registro": [
   {
-   "clave": "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio|x",
-   "cuando": "2026-12-17T09:00:29.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x",
-   "cuando": "2026-12-17T09:00:29.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
    "clave": "web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985|x",
    "cuando": "2026-12-17T09:06:03.000Z",
    "estado": "pendiente",
@@ -19123,6 +19113,18 @@
    "cuando": "2026-12-24T21:00:34.000Z",
    "dueAt": "2026-12-24T22:43:59.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok",
+   "cuando": "2026-12-24T21:20:25.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7722979465625603348"
+  },
+  {
+   "clave": "entrevistas:job00457|x",
+   "cuando": "2026-12-24T21:20:25.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2136195933649977475"
   }
  ],
  "tandas": {
@@ -19160,7 +19162,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-24",
- "ultima_sync": "2026-12-24T20:20:21.000Z",
+ "ultima_sync": "2026-12-24T21:20:25.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
