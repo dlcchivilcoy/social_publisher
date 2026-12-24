@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 24/12/2026 15:20 (hora AR) · ACTIVO
+Actualizado: 24/12/2026 15:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-24)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -17,7 +17,7 @@ Actualizado: 24/12/2026 15:20 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 4 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 37 con métricas · mediana vistas/impresiones 41 · likes 0
+- X · Recortes de entrevistas: 35 con métricas · mediana vistas/impresiones 41 · likes 0
 - X · Reels del bot: 11 con métricas · mediana vistas/impresiones 69 · likes 0
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 61 · likes 0
 - X · Notas web: 94 con métricas · mediana vistas/impresiones 29.5 · likes 0
@@ -27,7 +27,8 @@ Actualizado: 24/12/2026 15:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
+- TikTok · Recortes de entrevistas · Eduardo De Lillo: Sin apoyo de Nación ni Provincia — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Gianfranco Vaccaro: "Separados no podemos ir más" — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Carla Tomasini: el cambio de butacas en Teatro La Cueva — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -36,10 +37,6 @@ Actualizado: 24/12/2026 15:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T11:00 enviado web:2d986b62-9f02-474d-8274-03c7ab88a953|x 
-- 2026-12-24T11:00 enviado web:994a4234-4a1e-46cd-8e99-3246ac05b538|x 
-- 2026-12-24T12:20 enviado web:7f34beec-b9d8-491e-8618-18ba917fff8a|x 
-- 2026-12-24T12:20 enviado web:aba99957-002b-4f80-9a50-cc95e7fabcd0|x 
 - 2026-12-24T12:20 enviado web:e4d5a6cf-e865-4387-b88f-88947f820604|x 
 - 2026-12-24T13:00 recibido web:8208fb57-9141-4a13-b91d-87707e6c0e21|x 
 - 2026-12-24T13:00 programado web:8208fb57-9141-4a13-b91d-87707e6c0e21|x 
@@ -61,3 +58,7 @@ Actualizado: 24/12/2026 15:20 (hora AR) · ACTIVO
 - 2026-12-24T18:20 recibido entrevistas:job00454|x 
 - 2026-12-24T18:20 recibido entrevistas:job00454|tiktok 
 - 2026-12-24T18:20 programado entrevistas:job00454|x 
+- 2026-12-24T18:40 entrevista_aprobada entrevistas:job00455 
+- 2026-12-24T18:40 recibido entrevistas:job00455|x 
+- 2026-12-24T18:40 recibido entrevistas:job00455|tiktok 
+- 2026-12-24T18:40 programado entrevistas:job00455|x 

@@ -1147,6 +1147,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00454.mp4",
    "youtube_url": "https://youtu.be/1PNvGDSAcvM"
   },
+  "entrevistas:job00455": {
+   "descripcion": "El secretario de Hacienda de Chivilcoy, Eduardo De Lillo, se refirió al impacto financiero tras el rechazo de la Ordenanza Fiscal Impositiva y remarcó que el Municipio se sostiene con recursos propios.",
+   "duracion_seg": null,
+   "entrevistado": "Eduardo De Lillo",
+   "generado": "2026-12-24T18:40:20.000Z",
+   "id": "entrevistas:job00455",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Eduardo De Lillo: Sin apoyo de Nación ni Provincia",
+   "urgente": false,
+   "video_bytes": 26584532,
+   "video_mb": 25.4,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00455.mp4",
+   "youtube_url": "https://youtu.be/N0bWQK_xnBk"
+  },
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": {
    "categoria": "otro_policial",
    "descripcion": "El siniestro ocurrió este miércoles por la noche en el acceso Juan Domingo Perón. La moto que conducía el adolescente impactó contra una camioneta Toyota Hilux. El chico debió ser trasladado al hospital local.",
@@ -5849,43 +5870,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00415.mp4",
    "viral": false
   },
-  "entrevistas:job00415|x": {
-   "actualizado": "2026-12-14T18:40:12.000Z",
-   "buffer_id": "6b202550ef52fe405562e1a0",
-   "clave": "entrevistas:job00415|x",
-   "creado": "2026-12-14T17:20:13.000Z",
-   "dueAt": "2026-12-14T17:22:15.000Z",
-   "enviado": "2026-12-14T17:22:22.636Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-14T17:20:13.000Z",
-   "id": "entrevistas:job00415",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2132526624478257320",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 31,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:aguanta-celular-chiesa-fernandez-nadie",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Fernández Chiesa: Nadie aguanta más de un día sin celular\n\nJoaquín Fernández Chiesa, titular de JFC Tecno, analizó la dependencia actual al móvil y cómo cambió la comunicación. Explicó que ante una rotura la gente busca reponerlo de inmediato.\n\nhttps://youtu.be/lHAh07TUr44",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Fernández Chiesa: Nadie aguanta más de un día sin celular",
-   "urgente": false,
-   "vence": "2026-12-14T19:20:13.000Z",
-   "video_bytes": 23517533,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00415.mp4",
-   "viral": false
-  },
   "entrevistas:job00416|tiktok": {
    "actualizado": "2026-12-14T22:20:14.000Z",
    "buffer_id": "6b2058f457d19cfb16575ee1",
@@ -5921,43 +5905,6 @@
    "titulo": "Florencia Rodríguez Palazzo: conseguir talles reales en Chivilcoy",
    "urgente": false,
    "vence": "2026-12-16T18:20:14.000Z",
-   "video_bytes": 29920684,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00416.mp4",
-   "viral": false
-  },
-  "entrevistas:job00416|x": {
-   "actualizado": "2026-12-14T18:40:12.000Z",
-   "buffer_id": "6b203360092222675d454100",
-   "clave": "entrevistas:job00416|x",
-   "creado": "2026-12-14T18:20:14.000Z",
-   "dueAt": "2026-12-14T18:22:13.000Z",
-   "enviado": "2026-12-14T18:22:22.987Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-14T18:20:14.000Z",
-   "id": "entrevistas:job00416",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2132541725746831541",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 1,
-    "impressions": 100,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:chivilcoy-conseguir-florencia-palazzo-reales-rodriguez-talles",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Florencia Rodríguez Palazzo, titular de Muy Sienna en Chivilcoy, relató las dificultades que enfrentó desde chica para conseguir ropa moderna en talles grandes. A partir de esa experiencia personal impulsó su propio local con opciones para todas.\n\nhttps://youtu.be/lY9E2pYOgkw",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Florencia Rodríguez Palazzo: conseguir talles reales en Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-14T20:20:14.000Z",
    "video_bytes": 29920684,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00416.mp4",
    "viral": false
@@ -8785,6 +8732,62 @@
    "vence": "2026-12-24T20:20:18.000Z",
    "video_bytes": 30045243,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00454.mp4",
+   "viral": false
+  },
+  "entrevistas:job00455|tiktok": {
+   "actualizado": "2026-12-24T18:40:20.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00455|tiktok",
+   "creado": "2026-12-24T18:40:20.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-24T18:40:20.000Z",
+   "id": "entrevistas:job00455",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Eduardo De Lillo: Sin apoyo de Nación ni Provincia\n\nEl secretario de Hacienda de Chivilcoy, Eduardo De Lillo, se refirió al impacto financiero tras el rechazo de la Ordenanza Fiscal Impositiva y remarcó que el Municipio se sostiene con recursos propios.\n\nhttps://youtu.be/N0bWQK_xnBk\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Eduardo De Lillo: Sin apoyo de Nación ni Provincia",
+   "urgente": false,
+   "vence": "2026-12-26T18:40:20.000Z",
+   "video_bytes": 26584532,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00455.mp4",
+   "viral": false
+  },
+  "entrevistas:job00455|x": {
+   "actualizado": "2026-12-24T18:40:21.000Z",
+   "buffer_id": "6b2d67167d6a8c0c22887720",
+   "clave": "entrevistas:job00455|x",
+   "creado": "2026-12-24T18:40:20.000Z",
+   "dueAt": "2026-12-24T18:42:43.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-24T18:40:20.000Z",
+   "id": "entrevistas:job00455",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:apoyo-eduardo-lillo-nacion-provincia",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Eduardo De Lillo: Sin apoyo de Nación ni Provincia\n\nEl secretario de Hacienda de Chivilcoy, Eduardo De Lillo, se refirió al impacto financiero tras el rechazo de la Ordenanza Fiscal Impositiva y remarcó que el Municipio se sostiene con recursos propios.\n\nhttps://youtu.be/N0bWQK_xnBk",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Eduardo De Lillo: Sin apoyo de Nación ni Provincia",
+   "urgente": false,
+   "vence": "2026-12-24T20:40:20.000Z",
+   "video_bytes": 26584532,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00455.mp4",
    "viral": false
   },
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/|x": {
@@ -14839,34 +14842,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00429|tiktok",
-   "cuando": "2026-12-16T20:00:32.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b22ede15ee1b74468d5a0be",
-   "clave": "entrevistas:job00429|x",
-   "cuando": "2026-12-16T20:00:34.000Z",
-   "dueAt": "2026-12-16T20:02:00.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00429|x",
-   "cuando": "2026-12-16T21:00:26.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133292741517803805"
-  },
-  {
-   "buffer_id": "6b22fbec34bd0f5efd5f240b",
-   "clave": "entrevistas:job00429|tiktok",
-   "cuando": "2026-12-16T21:01:02.000Z",
-   "dueAt": "2026-12-16T21:03:58.000Z",
-   "evento": "programado"
-  },
-  {
    "buffer_id": "6b22fbed8a10d733170abfff",
    "clave": "entrevistas:job00428|tiktok",
    "cuando": "2026-12-16T21:01:02.000Z",
@@ -18994,6 +18969,34 @@
    "cuando": "2026-12-24T18:20:22.000Z",
    "dueAt": "2026-12-24T18:22:05.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00455",
+   "cuando": "2026-12-24T18:40:20.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00455|x",
+   "cuando": "2026-12-24T18:40:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00455|tiktok",
+   "cuando": "2026-12-24T18:40:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b2d67167d6a8c0c22887720",
+   "clave": "entrevistas:job00455|x",
+   "cuando": "2026-12-24T18:40:22.000Z",
+   "dueAt": "2026-12-24T18:42:43.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19211,6 +19214,7 @@
   "entrevistas:job00452": "2026-12-23T20:00:22.000Z",
   "entrevistas:job00453": "2026-12-24T17:40:19.000Z",
   "entrevistas:job00454": "2026-12-24T18:20:18.000Z",
+  "entrevistas:job00455": "2026-12-24T18:40:20.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": "2026-12-24T02:20:20.000Z",
