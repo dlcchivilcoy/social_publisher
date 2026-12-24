@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 24/12/2026 07:20 (hora AR) · ACTIVO
+Actualizado: 24/12/2026 07:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-24)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 24/12/2026 07:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 3 | 4 | 1 | 0 | 0 | 5 |
+| Notas web | X | 15 | 3 | 5 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,9 +27,8 @@ Actualizado: 24/12/2026 07:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (4 esperando)
 - TikTok · Reels del bot · El Teatro La Cueva recibió nuevo equipamiento de la Fundación Honorio Bigand — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
-- X · Notas web · Tomás Damelio, tras llevar a Independiente a la final: “Teníamos que ganar sin i — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · Patricia Mangino destacó las mejoras en el Hospital Municipal — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Bomberos y el Parque Industrial acordaron aportes para capacitaciones — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Firmaron un convenio entre Bomberos y el Parque Industrial — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -39,7 +38,6 @@ Actualizado: 24/12/2026 07:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T09:05 recibido web:3945f7a6-b9aa-42ac-ad32-40ad584d2cf1|x 
 - 2026-12-24T09:05 recibido web:aba99957-002b-4f80-9a50-cc95e7fabcd0|x 
 - 2026-12-24T09:05 recibido web:7f34beec-b9d8-491e-8618-18ba917fff8a|x 
 - 2026-12-24T09:05 recibido web:2d986b62-9f02-474d-8274-03c7ab88a953|x 
@@ -64,3 +62,4 @@ Actualizado: 24/12/2026 07:20 (hora AR) · ACTIVO
 - 2026-12-24T10:00 enviado web:54f88131-67e0-4065-a74d-4572887c4a5c|x 
 - 2026-12-24T10:00 enviado web:df68a9b3-bac5-4a78-b220-97167d2c01c5|x 
 - 2026-12-24T10:00 programado web:aba99957-002b-4f80-9a50-cc95e7fabcd0|x 
+- 2026-12-24T10:40 programado web:e4d5a6cf-e865-4387-b88f-88947f820604|x 
