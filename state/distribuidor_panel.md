@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 24/12/2026 06:05 (hora AR) · ACTIVO
+Actualizado: 24/12/2026 06:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-24)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 24/12/2026 06:05 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 0 | 4 | 9 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 5 | 8 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,7 +27,7 @@ Actualizado: 24/12/2026 06:05 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (13 esperando)
+## Cola propia (12 esperando)
 - TikTok · Reels del bot · El Teatro La Cueva recibió nuevo equipamiento de la Fundación Honorio Bigand — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - X · Notas web · Bernardo Rosito: “Es un placer y un desafío enorme tener que representar a nivel — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Nahuel Del Valle: “Cerrar el año dentro de una cancha, jugando unos m — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -35,7 +35,6 @@ Actualizado: 24/12/2026 06:05 (hora AR) · ACTIVO
 - X · Notas web · Chivilcoy: Lucas Raggi: “Tuvimos que ir por otro camino que es más largo, pero t — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Arrecifes confirmó su fecha en el calendario 2027 del Campeonato Regi — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Campeona del Clausura con Boca: Brisa Campos fue declarada Personalidad Destacad — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Batucada Sambeleza despide el año con un festival musical con entrada — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Organizan un festival solidario para visibilizar el bienestar animal, — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Sebastián García expresó que el establecimiento contabilizó más de 70 — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · Patricia Mangino destacó las mejoras en el Hospital Municipal — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -47,7 +46,6 @@ Actualizado: 24/12/2026 06:05 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T02:40 programado bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|x 
 - 2026-12-24T02:40 programado policiales:https://chacabucoenred.com/recuperaron-dos-motos- 
 - 2026-12-24T09:00 recibido policiales:https://www.bragadoinforma.com.ar/nota/31389/choq 
 - 2026-12-24T09:00 vencido policiales:https://chacabucoenred.com/le-robaron-la-moto-46/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -72,3 +70,4 @@ Actualizado: 24/12/2026 06:05 (hora AR) · ACTIVO
 - 2026-12-24T09:05 programado web:54f88131-67e0-4065-a74d-4572887c4a5c|x 
 - 2026-12-24T09:05 programado web:0a3da178-675e-4af7-b417-cba2a80f789c|x 
 - 2026-12-24T09:05 programado web:994a4234-4a1e-46cd-8e99-3246ac05b538|x 
+- 2026-12-24T09:20 programado web:2d986b62-9f02-474d-8274-03c7ab88a953|x 
