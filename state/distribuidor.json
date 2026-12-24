@@ -18,7 +18,7 @@
     "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-24T18:00:28.000Z"
+   "visto": "2026-12-24T19:20:19.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 20
    },
    "pausado": false,
-   "visto": "2026-12-24T18:00:28.000Z"
+   "visto": "2026-12-24T19:20:19.000Z"
   }
  },
  "contenidos": {
@@ -96,6 +96,27 @@
    "video_mb": 8.7,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_54ed8c99357d3556.mp4",
    "youtube_url": "https://www.youtube.com/shorts/I64B5Hp6VEU"
+  },
+  "bot:video_claudia_my1xfz7k9ers_01.mp4": {
+   "descripcion": "El Centro Comercial e Industrial de Chivilcoy (CECOINSE) llevó a cabo su tradicional brindis de fin de año para despedir el período en curso.\n\nDurante el encuentro institucional, se compartieron las palabras alusivas del presidente de la entidad, Jorge Ballerini, en el marco de la habitual celebración que reúne a la comunidad mercantil y productiva local.\n\nLa actividad formó parte del cierre de las acciones anuales desarrolladas por la institución.",
+   "duracion_seg": 138.2,
+   "generado": "2026-12-24T19:18:34.000Z",
+   "id": "bot:video_claudia_my1xfz7k9ers_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "CECOINSE realizó su tradicional brindis de fin de año",
+   "urgente": false,
+   "video_bytes": 19544487,
+   "video_mb": 18.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d6f4e7bf003f06b0.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/tLpxY4cVFi4"
   },
   "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4": {
    "descripcion": "Una planta industrial dedicada a la elaboración de rebozadores sufrió un importante robo en un predio de cuatro hectáreas situado detrás del camping del Club La Pampa.\n\nDelincuentes ingresaron a las instalaciones tras forzar una ventana y sustrajeron un rollo de aproximadamente 120 metros de cable. Según estimaciones, el material tiene un valor cercano a los 200 dólares por metro, por lo que la pérdida económica total ronda los 24.000 dólares.\n\nUno de los responsables de la firma, Fernando Maidana, señaló que los implicados actuaron con un objetivo preciso al dirigirse directamente hacia el tendido guardado en el lugar. La empresa produce principalmente panko y este perjuicio afecta de manera directa a la actividad productiva del establecimiento.\n\nEl sistema de videovigilancia de la firma registró el accionar de dos personas, aparentemente mayores de edad, mientras se desplazaban por el interior del predio al momento del hecho.\n\nLas grabaciones de las cámaras de seguridad forman parte de los elementos aportados para intentar individualizar a los sospechosos. Hasta el momento no se informaron novedades sobre la identificación de los autores.",
@@ -1167,6 +1188,27 @@
    "video_mb": 25.4,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00455.mp4",
    "youtube_url": "https://youtu.be/N0bWQK_xnBk"
+  },
+  "entrevistas:job00456": {
+   "descripcion": "Tomás Damelio, DT de Independiente de Chivilcoy, explicó cómo maneja la titularidad y la frustración de los futbolistas en el plantel. Mirá la nota completa en nuestro canal.",
+   "duracion_seg": null,
+   "entrevistado": "Tomás Damelio",
+   "generado": "2026-12-24T19:20:16.000Z",
+   "id": "entrevistas:job00456",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Tomás Damelio: la competencia interna en Independiente",
+   "urgente": false,
+   "video_bytes": 25353270,
+   "video_mb": 24.2,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00456.mp4",
+   "youtube_url": "https://youtu.be/EXpTcWA9_48"
   },
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": {
    "categoria": "otro_policial",
@@ -3337,6 +3379,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/despedida-de-ano-el-equipo-terapeutico-interdisciplinario-cerro-el",
    "volanta": "Despedida de año"
   },
+  "web:72fca624-712e-4479-bbeb-7454462b9be6": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: CECOINSE realizó su tradicional brindis de fin de año CHIVILCOY.– Brindis de fin de año en CECOINSE, con las palabras de su presidente, Jorge Ballerini.",
+   "generado": "2026-12-24T19:17:42.147Z",
+   "id": "web:72fca624-712e-4479-bbeb-7454462b9be6",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_5ad774b065f9466f920d31315f8d66ec~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: CECOINSE realizó su tradicional brindis de fin de año",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
+   "volanta": "Chivilcoy · Institucionales"
+  },
   "web:7611107a-0840-4985-8ff8-e000b953223e": {
    "categoria": "",
    "descripcion": "Chivilcoy: “Momento Presente”: Bautista Benzo presentó su primera canción solista, la estrenó en vivo y ya tiene videoclip en su canal de YouTube El actor y cantante chivilcoyano Bautista Benzo visitó los estudios de Radio del Centro para dar a conocer en profundidad su faceta como solista y detallar el lanzamiento de ‘Momento Presente’, su primera composición propia que ya se encuentra disponible a través de su canal en la plataforma YouTube, acompañada por un videoclip de producción y...",
@@ -5106,6 +5167,62 @@
    "vence": "2026-12-24T02:46:47.000Z",
    "video_bytes": 9171985,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_54ed8c99357d3556.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok": {
+   "actualizado": "2026-12-24T19:20:16.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok",
+   "creado": "2026-12-24T19:20:16.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-24T19:18:34.000Z",
+   "id": "bot:video_claudia_my1xfz7k9ers_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "CECOINSE realizó su tradicional brindis de fin de año\n\nEl Centro Comercial e Industrial de Chivilcoy (CECOINSE) llevó a cabo su tradicional brindis de fin de año para despedir el período en curso. Durante el encuentro institucional, se compartieron las palabras alusivas del presidente de la entidad, Jorge Ballerini, en el marco de la habitual celebración que reúne a la comunidad mercantil y productiva local. La actividad formó parte del cierre de las acciones anuales desarrolladas por la institución.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "CECOINSE realizó su tradicional brindis de fin de año",
+   "urgente": false,
+   "vence": "2026-12-26T19:18:34.000Z",
+   "video_bytes": 19544487,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d6f4e7bf003f06b0.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_my1xfz7k9ers_01.mp4|x": {
+   "actualizado": "2026-12-24T19:20:20.000Z",
+   "buffer_id": "6b2d707a17c09749fe160a13",
+   "clave": "bot:video_claudia_my1xfz7k9ers_01.mp4|x",
+   "creado": "2026-12-24T19:20:16.000Z",
+   "dueAt": "2026-12-24T19:22:43.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-24T19:18:34.000Z",
+   "id": "bot:video_claudia_my1xfz7k9ers_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
+   "noticia": "nota:chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "CECOINSE realizó su tradicional brindis de fin de año\n\nLa entidad despidió el año reuniendo a la comunidad mercantil y productiva local. El presidente Jorge Ballerini brindó unas palabras durante el cierre de las actividades institucionales.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "CECOINSE realizó su tradicional brindis de fin de año",
+   "urgente": false,
+   "vence": "2026-12-24T21:18:34.000Z",
+   "video_bytes": 19544487,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d6f4e7bf003f06b0.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|tiktok": {
@@ -8707,18 +8824,19 @@
    "viral": false
   },
   "entrevistas:job00454|x": {
-   "actualizado": "2026-12-24T18:20:21.000Z",
+   "actualizado": "2026-12-24T19:20:19.000Z",
    "buffer_id": "6b2d6265780f48bf2a76a73e",
    "clave": "entrevistas:job00454|x",
    "creado": "2026-12-24T18:20:18.000Z",
    "dueAt": "2026-12-24T18:22:05.000Z",
+   "enviado": "2026-12-24T18:22:23.017Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T18:20:18.000Z",
    "id": "entrevistas:job00454",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2136165604604231815",
    "nota_url": "",
    "noticia": "titulo:gianfranco-podemos-separados-vaccaro",
    "origen": "entrevistas",
@@ -8763,18 +8881,19 @@
    "viral": false
   },
   "entrevistas:job00455|x": {
-   "actualizado": "2026-12-24T18:40:21.000Z",
+   "actualizado": "2026-12-24T19:20:19.000Z",
    "buffer_id": "6b2d67167d6a8c0c22887720",
    "clave": "entrevistas:job00455|x",
    "creado": "2026-12-24T18:40:20.000Z",
    "dueAt": "2026-12-24T18:42:43.000Z",
+   "enviado": "2026-12-24T18:42:52.018Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T18:40:20.000Z",
    "id": "entrevistas:job00455",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2136170759303106968",
    "nota_url": "",
    "noticia": "titulo:apoyo-eduardo-lillo-nacion-provincia",
    "origen": "entrevistas",
@@ -8788,6 +8907,62 @@
    "vence": "2026-12-24T20:40:20.000Z",
    "video_bytes": 26584532,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00455.mp4",
+   "viral": false
+  },
+  "entrevistas:job00456|tiktok": {
+   "actualizado": "2026-12-24T19:20:16.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00456|tiktok",
+   "creado": "2026-12-24T19:20:16.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-24T19:20:16.000Z",
+   "id": "entrevistas:job00456",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Tomás Damelio: la competencia interna en Independiente\n\nTomás Damelio, DT de Independiente de Chivilcoy, explicó cómo maneja la titularidad y la frustración de los futbolistas en el plantel. Mirá la nota completa en nuestro canal.\n\nhttps://youtu.be/EXpTcWA9_48\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Tomás Damelio: la competencia interna en Independiente",
+   "urgente": false,
+   "vence": "2026-12-26T19:20:16.000Z",
+   "video_bytes": 25353270,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00456.mp4",
+   "viral": false
+  },
+  "entrevistas:job00456|x": {
+   "actualizado": "2026-12-24T19:20:20.000Z",
+   "buffer_id": "6b2d707ca2e99338950130bb",
+   "clave": "entrevistas:job00456|x",
+   "creado": "2026-12-24T19:20:16.000Z",
+   "dueAt": "2026-12-24T19:28:01.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-24T19:20:16.000Z",
+   "id": "entrevistas:job00456",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:competencia-damelio-independiente-interna-tomas",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Tomás Damelio: la competencia interna en Independiente\n\nTomás Damelio, DT de Independiente de Chivilcoy, explicó cómo maneja la titularidad y la frustración de los futbolistas en el plantel. Mirá la nota completa en nuestro canal.\n\nhttps://youtu.be/EXpTcWA9_48",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Tomás Damelio: la competencia interna en Independiente",
+   "urgente": false,
+   "vence": "2026-12-24T21:20:16.000Z",
+   "video_bytes": 25353270,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00456.mp4",
    "viral": false
   },
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/|x": {
@@ -12155,6 +12330,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:72fca624-712e-4479-bbeb-7454462b9be6|x": {
+   "actualizado": "2026-12-24T19:20:16.000Z",
+   "buffer_id": "",
+   "clave": "web:72fca624-712e-4479-bbeb-7454462b9be6|x",
+   "creado": "2026-12-24T19:20:16.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-24T19:17:42.147Z",
+   "id": "web:72fca624-712e-4479-bbeb-7454462b9be6",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
+   "noticia": "nota:chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: CECOINSE realizó su tradicional brindis de fin de año",
+   "urgente": false,
+   "vence": "2026-12-24T23:17:42.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:7611107a-0840-4985-8ff8-e000b953223e|x": {
    "actualizado": "2026-12-17T10:20:14.000Z",
    "buffer_id": "6b23a629965f1ed12f2251d5",
@@ -14841,72 +15041,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b22fbed8a10d733170abfff",
-   "clave": "entrevistas:job00428|tiktok",
-   "cuando": "2026-12-16T21:01:02.000Z",
-   "dueAt": "2026-12-16T21:23:44.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b22fbee34bd0f5efd5f245f",
-   "clave": "entrevistas:job00427|tiktok",
-   "cuando": "2026-12-16T21:01:02.000Z",
-   "dueAt": "2026-12-16T21:43:52.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b22fbf837b0bb60c26e65a8",
-   "clave": "entrevistas:job00426|tiktok",
-   "cuando": "2026-12-16T21:01:02.000Z",
-   "dueAt": "2026-12-16T22:03:41.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b22fc0a749bf374db600c31",
-   "clave": "entrevistas:job00425|tiktok",
-   "cuando": "2026-12-16T21:01:02.000Z",
-   "dueAt": "2026-12-16T22:23:01.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00426|tiktok",
-   "cuando": "2026-12-16T22:20:14.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7720026007780052276"
-  },
-  {
-   "clave": "entrevistas:job00427|tiktok",
-   "cuando": "2026-12-16T22:20:14.000Z",
-   "evento": "error_publicacion",
-   "motivo": "There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again."
-  },
-  {
-   "clave": "entrevistas:job00428|tiktok",
-   "cuando": "2026-12-16T22:20:14.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7720015688798194952"
-  },
-  {
-   "clave": "entrevistas:job00429|tiktok",
-   "cuando": "2026-12-16T22:20:14.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7720012851879873798"
-  },
-  {
-   "clave": "entrevistas:job00425|tiktok",
-   "cuando": "2026-12-16T23:20:16.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7720030943767006472"
-  },
-  {
-   "clave": "web:7b51dff5-6f59-452a-b674-3a5b79ea8a1d|x",
-   "cuando": "2026-12-16T23:40:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:7b51dff5-6f59-452a-b674-3a5b79ea8a1d|x",
    "cuando": "2026-12-16T23:40:20.000Z",
@@ -18997,6 +19131,77 @@
    "cuando": "2026-12-24T18:40:22.000Z",
    "dueAt": "2026-12-24T18:42:43.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00456",
+   "cuando": "2026-12-24T19:20:17.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "bot:video_claudia_my1xfz7k9ers_01.mp4|x",
+   "cuando": "2026-12-24T19:20:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok",
+   "cuando": "2026-12-24T19:20:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "entrevistas:job00456|x",
+   "cuando": "2026-12-24T19:20:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00456|tiktok",
+   "cuando": "2026-12-24T19:20:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "web:72fca624-712e-4479-bbeb-7454462b9be6|x",
+   "cuando": "2026-12-24T19:20:19.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "clave": "entrevistas:job00454|x",
+   "cuando": "2026-12-24T19:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2136165604604231815"
+  },
+  {
+   "clave": "entrevistas:job00455|x",
+   "cuando": "2026-12-24T19:20:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2136170759303106968"
+  },
+  {
+   "buffer_id": "6b2d707a17c09749fe160a13",
+   "clave": "bot:video_claudia_my1xfz7k9ers_01.mp4|x",
+   "cuando": "2026-12-24T19:20:29.000Z",
+   "dueAt": "2026-12-24T19:22:43.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b2d707ca2e99338950130bb",
+   "clave": "entrevistas:job00456|x",
+   "cuando": "2026-12-24T19:20:29.000Z",
+   "dueAt": "2026-12-24T19:28:01.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -19034,7 +19239,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-24",
- "ultima_sync": "2026-12-24T18:00:28.000Z",
+ "ultima_sync": "2026-12-24T19:20:19.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -19071,6 +19276,7 @@
   "bot:video_claudia_mxs2lfo4enz1_01.mp4": "2026-12-17T22:00:23.000Z",
   "bot:video_claudia_mxtmbgc3ldw4_01.mp4": "2026-12-18T23:45:29.000Z",
   "bot:video_claudia_my0tq8lolz9a_01.mp4": "2026-12-24T01:00:24.000Z",
+  "bot:video_claudia_my1xfz7k9ers_01.mp4": "2026-12-24T19:20:16.000Z",
   "bot:video_matias-zucchi_mwva3xndaqua_01.mp4": "2026-11-25T00:00:19.000Z",
   "bot:video_matias-zucchi_mwve046qdarc_01.mp4": "2026-11-25T00:40:14.000Z",
   "bot:video_matias-zucchi_mwvhqnrgy18u_01.mp4": "2026-11-25T02:40:13.000Z",
@@ -19214,6 +19420,7 @@
   "entrevistas:job00453": "2026-12-24T17:40:19.000Z",
   "entrevistas:job00454": "2026-12-24T18:20:18.000Z",
   "entrevistas:job00455": "2026-12-24T18:40:20.000Z",
+  "entrevistas:job00456": "2026-12-24T19:20:16.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": "2026-12-24T02:20:20.000Z",
@@ -19541,6 +19748,7 @@
   "web:7101766b-181c-4ab7-bd87-396248b8c3bc": "2026-12-23T09:05:45.000Z",
   "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1": "2026-11-29T17:20:14.000Z",
   "web:727e6776-f95c-4ca6-9bc9-7a49983b5c25": "2026-12-04T09:07:13.000Z",
+  "web:72fca624-712e-4479-bbeb-7454462b9be6": "2026-12-24T19:20:16.000Z",
   "web:75b023f6-c43a-4d27-a6f5-07531931f0fa": "2026-12-11T23:00:18.000Z",
   "web:7611107a-0840-4985-8ff8-e000b953223e": "2026-12-17T09:05:55.000Z",
   "web:76d78df8-82db-4fc0-a620-c4cf336c4400": "2026-12-08T14:00:34.000Z",
