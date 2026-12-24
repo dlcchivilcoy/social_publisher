@@ -5172,15 +5172,15 @@
    "viral": false
   },
   "bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok": {
-   "actualizado": "2026-12-24T19:20:16.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-24T21:00:25.000Z",
+   "buffer_id": "6b2d87ec9b795f9a8dc59ad5",
    "categoria": "",
    "clave": "bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok",
    "creado": "2026-12-24T19:20:16.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-24T21:03:59.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-24T19:18:34.000Z",
    "id": "bot:video_claudia_my1xfz7k9ers_01.mp4",
    "intentos": 0,
@@ -5263,43 +5263,6 @@
    "titulo": "Robaron 120 metros de cable de una fábrica de rebozadores",
    "urgente": false,
    "vence": "2026-12-16T19:43:24.000Z",
-   "video_bytes": 1667293,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9bf09849be3578c4.mp4",
-   "viral": false
-  },
-  "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|x": {
-   "actualizado": "2026-12-14T21:00:22.000Z",
-   "buffer_id": "6b204adc37086d870910aaa0",
-   "clave": "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4|x",
-   "creado": "2026-12-14T20:00:20.000Z",
-   "dueAt": "2026-12-14T20:02:37.000Z",
-   "enviado": "2026-12-14T20:07:57.928Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-14T19:43:24.000Z",
-   "id": "bot:video_matias-zucchi_mxnocb6oz6e3_01.mp4",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2132568296213848573",
-   "metricas": {
-    "clicks": 0,
-    "comments": 1,
-    "engagementRate": 2.04,
-    "impressions": 49,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-robaron-120-metros-de-cable-de-una",
-   "noticia": "nota:chivilcoy-policiales-chivilcoy-robaron-120-metros-de-cable-de-una",
-   "origen": "bot",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Robaron 120 metros de cable de una fábrica de rebozadores\n\nDelincuentes forzaron una ventana y causaron una pérdida de 24.000 dólares. Según Fernando Maidana, uno de los responsables de la firma, los implicados actuaron con un objetivo preciso.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-robaron-120-metros-de-cable-de-una",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Robaron 120 metros de cable de una fábrica de rebozadores",
-   "urgente": false,
-   "vence": "2026-12-14T21:43:24.000Z",
    "video_bytes": 1667293,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_9bf09849be3578c4.mp4",
    "viral": false
@@ -6103,43 +6066,6 @@
    "titulo": "Virginia Da Victoria sobre Cursillos de Cristiandad en Chivilcoy",
    "urgente": false,
    "vence": "2026-12-16T19:40:16.000Z",
-   "video_bytes": 28377960,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00418.mp4",
-   "viral": false
-  },
-  "entrevistas:job00418|x": {
-   "actualizado": "2026-12-14T21:00:22.000Z",
-   "buffer_id": "6b204621f65e51a1c2a8bc2c",
-   "clave": "entrevistas:job00418|x",
-   "creado": "2026-12-14T19:40:16.000Z",
-   "dueAt": "2026-12-14T19:42:53.000Z",
-   "enviado": "2026-12-14T19:43:11.931Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-14T19:40:16.000Z",
-   "id": "entrevistas:job00418",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2132562063637565880",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 41,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:chivilcoy-cristiandad-cursillos-victoria-virginia",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Virginia Da Victoria sobre Cursillos de Cristiandad en Chivilcoy\n\nVirginia Da Victoria explicó cómo este retiro permite reconectar con la fe y abrirse a los demás.\n\nhttps://youtu.be/XJuie_lDSU8",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Virginia Da Victoria sobre Cursillos de Cristiandad en Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-14T21:40:16.000Z",
    "video_bytes": 28377960,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00418.mp4",
    "viral": false
@@ -8697,15 +8623,15 @@
    "viral": false
   },
   "entrevistas:job00453|tiktok": {
-   "actualizado": "2026-12-24T17:40:19.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-24T21:00:25.000Z",
+   "buffer_id": "6b2d87f2799bc4be8f3c3022",
    "categoria": "",
    "clave": "entrevistas:job00453|tiktok",
    "creado": "2026-12-24T17:40:19.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-24T22:43:59.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-24T17:40:19.000Z",
    "id": "entrevistas:job00453",
    "intentos": 0,
@@ -8762,15 +8688,15 @@
    "viral": false
   },
   "entrevistas:job00454|tiktok": {
-   "actualizado": "2026-12-24T18:20:18.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-24T21:00:25.000Z",
+   "buffer_id": "6b2d87f17d6a8c0c22945e55",
    "categoria": "",
    "clave": "entrevistas:job00454|tiktok",
    "creado": "2026-12-24T18:20:18.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-24T22:23:53.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-24T18:20:18.000Z",
    "id": "entrevistas:job00454",
    "intentos": 0,
@@ -8819,15 +8745,15 @@
    "viral": false
   },
   "entrevistas:job00455|tiktok": {
-   "actualizado": "2026-12-24T18:40:20.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-24T21:00:25.000Z",
+   "buffer_id": "6b2d87f0a2e9933895095713",
    "categoria": "",
    "clave": "entrevistas:job00455|tiktok",
    "creado": "2026-12-24T18:40:20.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-24T22:03:04.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-24T18:40:20.000Z",
    "id": "entrevistas:job00455",
    "intentos": 0,
@@ -8876,15 +8802,15 @@
    "viral": false
   },
   "entrevistas:job00456|tiktok": {
-   "actualizado": "2026-12-24T19:20:16.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-24T21:00:25.000Z",
+   "buffer_id": "6b2d87ee855b5306310d19e6",
    "categoria": "",
    "clave": "entrevistas:job00456|tiktok",
    "creado": "2026-12-24T19:20:16.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-24T21:43:18.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-24T19:20:16.000Z",
    "id": "entrevistas:job00456",
    "intentos": 0,
@@ -8933,15 +8859,15 @@
    "viral": false
   },
   "entrevistas:job00457|tiktok": {
-   "actualizado": "2026-12-24T20:20:19.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-24T21:00:25.000Z",
+   "buffer_id": "6b2d87edbc1a406ff0c2bd4e",
    "categoria": "",
    "clave": "entrevistas:job00457|tiktok",
    "creado": "2026-12-24T20:20:19.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-24T21:23:20.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-24T20:20:19.000Z",
    "id": "entrevistas:job00457",
    "intentos": 0,
@@ -15040,48 +14966,6 @@
  },
  "registro": [
   {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html|x",
-   "cuando": "2026-12-17T09:00:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio|x",
-   "cuando": "2026-12-17T09:00:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x",
-   "cuando": "2026-12-17T09:00:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html|x",
-   "cuando": "2026-12-17T09:00:29.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html|x",
-   "cuando": "2026-12-17T09:00:29.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html|x",
-   "cuando": "2026-12-17T09:00:29.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
    "clave": "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio|x",
    "cuando": "2026-12-17T09:00:29.000Z",
    "evento": "vencido",
@@ -19197,11 +19081,52 @@
    "cuando": "2026-12-24T20:20:22.000Z",
    "dueAt": "2026-12-24T20:22:35.000Z",
    "evento": "programado"
+  },
+  {
+   "buffer_id": "6b2d87ec9b795f9a8dc59ad5",
+   "clave": "bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok",
+   "cuando": "2026-12-24T21:00:34.000Z",
+   "dueAt": "2026-12-24T21:03:59.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b2d87edbc1a406ff0c2bd4e",
+   "clave": "entrevistas:job00457|tiktok",
+   "cuando": "2026-12-24T21:00:34.000Z",
+   "dueAt": "2026-12-24T21:23:20.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b2d87ee855b5306310d19e6",
+   "clave": "entrevistas:job00456|tiktok",
+   "cuando": "2026-12-24T21:00:34.000Z",
+   "dueAt": "2026-12-24T21:43:18.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b2d87f0a2e9933895095713",
+   "clave": "entrevistas:job00455|tiktok",
+   "cuando": "2026-12-24T21:00:34.000Z",
+   "dueAt": "2026-12-24T22:03:04.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b2d87f17d6a8c0c22945e55",
+   "clave": "entrevistas:job00454|tiktok",
+   "cuando": "2026-12-24T21:00:34.000Z",
+   "dueAt": "2026-12-24T22:23:53.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b2d87f2799bc4be8f3c3022",
+   "clave": "entrevistas:job00453|tiktok",
+   "cuando": "2026-12-24T21:00:34.000Z",
+   "dueAt": "2026-12-24T22:43:59.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-14 18",
    "2026-12-14 21",
    "2026-12-15 10",
    "2026-12-15 18",
@@ -19230,7 +19155,8 @@
    "2026-12-23 10",
    "2026-12-23 18",
    "2026-12-23 21",
-   "2026-12-24 10"
+   "2026-12-24 10",
+   "2026-12-24 18"
   ]
  },
  "ultima_limpieza_release": "2026-12-24",
@@ -19678,7 +19604,6 @@
   "web:4cbe23f8-ac92-4b41-b265-90c24213b091": "2026-12-17T14:00:18.000Z",
   "web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f": "2026-12-23T09:05:45.000Z",
   "web:4d3b3336-0196-4573-bc56-16f0ccee22a4": "2026-12-04T15:00:20.000Z",
-  "web:4d9a51a7-7f3a-4bbe-b7ec-c36d06e56f5c": "2026-11-24T21:00:18.000Z",
   "web:4df76dac-c10e-4473-82f5-03f3255f7eb3": "2026-12-02T09:19:27.000Z",
   "web:4fb94b58-2605-4cbb-bc3e-7533aa38482b": "2026-12-02T09:19:27.000Z",
   "web:50a068ec-ce2e-41c7-8252-887d0753db9e": "2026-12-01T09:09:13.000Z",
