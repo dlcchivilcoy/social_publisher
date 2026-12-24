@@ -3447,6 +3447,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/investigacion-esclarecimiento-de-robo-agravado-de-vehiculo",
    "volanta": "Investigación"
   },
+  "web:8208fb57-9141-4a13-b91d-87707e6c0e21": {
+   "categoria": "",
+   "descripcion": "El tercer premio del Gordo de Navidad se vendió en Chivilcoy Chivilcoy quedó entre las localidades favorecidas por el Gordo de Navidad de la Lotería de la Provincia de Buenos Aires. El número 57.999, correspondiente al tercer premio, fue vendido en una agencia de la ciudad, luego del sorteo realizado el miércoles por la noche. Ese puesto tenía asignado un premio de $100 millones. La información difundida no detalla cuántas fracciones se comercializaron en Chivilcoy ni identifica a sus...",
+   "generado": "2026-12-24T12:40:19.800Z",
+   "id": "web:8208fb57-9141-4a13-b91d-87707e6c0e21",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_2ea8f147d9214f1f8db65485ffed11a4~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-el-tercer-premio-del-gordo-de-navidad-se-vendio-en",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "El tercer premio del Gordo de Navidad se vendió en Chivilcoy",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-sociedad-el-tercer-premio-del-gordo-de-navidad-se-vendio-en",
+   "volanta": "Chivilcoy · Sociedad"
+  },
   "web:82821121-5399-45e3-9825-db4977a5d256": {
    "categoria": "",
    "descripcion": "Chivilcoy: Hugo Kübler detalló el rechazo a las ordenanzas Fiscal e Impositiva CHIVILCOY.– Hugo Kübler detalló la votación de la Fiscal e Impositiva: \"Se necesitaban 19 votos, hubo 18 a favor y los mayores contribuyentes definieron el rechazo\". Aclaración del director de Gobierno, Hugo Kübler, tras la votación de las ordenanzas Fiscal e Impositiva en el Concejo Deliberante. El funcionario explicó: \"Ante la ignominia vivida en la noche de ayer en el Concejo Deliberante, queremos dejar expresa...",
@@ -5048,15 +5067,15 @@
    "viral": false
   },
   "bot:video_claudia_my0tq8lolz9a_01.mp4|tiktok": {
-   "actualizado": "2026-12-24T01:00:24.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-24T13:00:26.000Z",
+   "buffer_id": "6b2d1771a67e7d5caa932702",
    "categoria": "",
    "clave": "bot:video_claudia_my0tq8lolz9a_01.mp4|tiktok",
    "creado": "2026-12-24T01:00:24.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-24T14:03:41.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-24T00:46:47.000Z",
    "id": "bot:video_claudia_my0tq8lolz9a_01.mp4",
    "intentos": 0,
@@ -5590,15 +5609,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_my0udaqiilka_01.mp4|tiktok": {
-   "actualizado": "2026-12-24T01:00:24.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-24T13:00:26.000Z",
+   "buffer_id": "6b2d1770cf4001168b7aba31",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_my0udaqiilka_01.mp4|tiktok",
    "creado": "2026-12-24T01:00:24.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-24T13:43:43.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-24T00:52:47.000Z",
    "id": "bot:video_matias-zucchi_my0udaqiilka_01.mp4",
    "intentos": 0,
@@ -5647,15 +5666,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4|tiktok": {
-   "actualizado": "2026-12-24T01:20:17.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-24T13:00:26.000Z",
+   "buffer_id": "6b2d176efbf01ead731375be",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_my0uphxf9df7_01.mp4|tiktok",
    "creado": "2026-12-24T01:20:17.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-24T13:23:06.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-24T01:03:32.000Z",
    "id": "bot:video_matias-zucchi_my0uphxf9df7_01.mp4",
    "intentos": 0,
@@ -5704,15 +5723,15 @@
    "viral": false
   },
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|tiktok": {
-   "actualizado": "2026-12-24T02:40:40.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-24T13:00:26.000Z",
+   "buffer_id": "6b2d176ef3f624c49fe10c6b",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|tiktok",
    "creado": "2026-12-24T02:40:40.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-24T13:03:25.000Z",
    "error": "",
-   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-24T02:33:26.000Z",
    "id": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4",
    "intentos": 0,
@@ -12219,6 +12238,34 @@
    "video_url": "",
    "viral": false
   },
+  "web:8208fb57-9141-4a13-b91d-87707e6c0e21|x": {
+   "actualizado": "2026-12-24T13:00:26.000Z",
+   "buffer_id": "6b2d176c19ced2050ab6ac1d",
+   "clave": "web:8208fb57-9141-4a13-b91d-87707e6c0e21|x",
+   "creado": "2026-12-24T13:00:24.000Z",
+   "dueAt": "2026-12-24T13:03:45.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-24T12:40:19.800Z",
+   "id": "web:8208fb57-9141-4a13-b91d-87707e6c0e21",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-el-tercer-premio-del-gordo-de-navidad-se-vendio-en",
+   "noticia": "nota:chivilcoy-sociedad-el-tercer-premio-del-gordo-de-navidad-se-vendio-en",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "El tercer premio del Gordo de Navidad se vendió en Chivilcoy\n\nEl número 57.999 fue vendido en una agencia de la ciudad tras el sorteo de la Lotería de la Provincia de Buenos Aires. El puesto tenía asignado un premio de $100 millones.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-el-tercer-premio-del-gordo-de-navidad-se-vendio-en",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "El tercer premio del Gordo de Navidad se vendió en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-24T16:40:19.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:82821121-5399-45e3-9825-db4977a5d256|x": {
    "actualizado": "2026-12-23T20:00:47.000Z",
    "buffer_id": "",
@@ -14693,48 +14740,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00425|tiktok",
-   "cuando": "2026-12-16T17:20:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b22c85a830846c5019842b5",
-   "clave": "entrevistas:job00425|x",
-   "cuando": "2026-12-16T17:20:26.000Z",
-   "dueAt": "2026-12-16T17:22:37.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00426",
-   "cuando": "2026-12-16T17:40:22.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00426|x",
-   "cuando": "2026-12-16T17:40:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00426|tiktok",
-   "cuando": "2026-12-16T17:40:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00425|x",
-   "cuando": "2026-12-16T17:40:24.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133251533915505002"
-  },
   {
    "buffer_id": "6b22cd0921b8bd297ee7eb95",
    "clave": "entrevistas:job00426|x",
@@ -18850,11 +18855,53 @@
    "cuando": "2026-12-24T12:20:20.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2136067932178284747"
+  },
+  {
+   "clave": "web:8208fb57-9141-4a13-b91d-87707e6c0e21|x",
+   "cuando": "2026-12-24T13:00:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b2d176c19ced2050ab6ac1d",
+   "clave": "web:8208fb57-9141-4a13-b91d-87707e6c0e21|x",
+   "cuando": "2026-12-24T13:00:33.000Z",
+   "dueAt": "2026-12-24T13:03:45.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b2d176ef3f624c49fe10c6b",
+   "clave": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|tiktok",
+   "cuando": "2026-12-24T13:00:33.000Z",
+   "dueAt": "2026-12-24T13:03:25.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b2d176efbf01ead731375be",
+   "clave": "bot:video_matias-zucchi_my0uphxf9df7_01.mp4|tiktok",
+   "cuando": "2026-12-24T13:00:33.000Z",
+   "dueAt": "2026-12-24T13:23:06.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b2d1770cf4001168b7aba31",
+   "clave": "bot:video_matias-zucchi_my0udaqiilka_01.mp4|tiktok",
+   "cuando": "2026-12-24T13:00:33.000Z",
+   "dueAt": "2026-12-24T13:43:43.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b2d1771a67e7d5caa932702",
+   "clave": "bot:video_claudia_my0tq8lolz9a_01.mp4|tiktok",
+   "cuando": "2026-12-24T13:00:33.000Z",
+   "dueAt": "2026-12-24T14:03:41.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-14 10",
    "2026-12-14 18",
    "2026-12-14 21",
    "2026-12-15 10",
@@ -18883,7 +18930,8 @@
    "2026-12-22 21",
    "2026-12-23 10",
    "2026-12-23 18",
-   "2026-12-23 21"
+   "2026-12-23 21",
+   "2026-12-24 10"
   ]
  },
  "ultima_limpieza_release": "2026-12-24",
@@ -19422,6 +19470,7 @@
   "web:800be62d-e480-4d36-9e09-65200164fb8d": "2026-12-07T09:03:19.000Z",
   "web:80364ba0-4c1a-45c6-9d40-06eb53d67897": "2026-11-27T23:20:14.000Z",
   "web:8162da88-01db-46d7-87fa-726c1c5296b5": "2026-12-07T09:03:19.000Z",
+  "web:8208fb57-9141-4a13-b91d-87707e6c0e21": "2026-12-24T13:00:24.000Z",
   "web:821d0dfe-fb75-465b-bef5-2e8d85de6131": "2026-12-13T23:20:15.000Z",
   "web:82821121-5399-45e3-9825-db4977a5d256": "2026-12-23T20:00:22.000Z",
   "web:8359030b-e332-4b77-ad36-62370dbcff72": "2026-12-08T09:20:17.000Z",
