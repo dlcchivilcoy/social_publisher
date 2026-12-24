@@ -14,11 +14,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 0,
-    "sent": 0
+    "scheduled": 3,
+    "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-24T12:20:20.000Z"
+   "visto": "2026-12-24T13:20:36.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 23
+    "sent": 21
    },
    "pausado": false,
-   "visto": "2026-12-24T12:20:20.000Z"
+   "visto": "2026-12-24T13:20:36.000Z"
   }
  },
  "contenidos": {
@@ -5723,19 +5723,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|tiktok": {
-   "actualizado": "2026-12-24T13:00:26.000Z",
+   "actualizado": "2026-12-24T13:20:36.000Z",
    "buffer_id": "6b2d176ef3f624c49fe10c6b",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|tiktok",
    "creado": "2026-12-24T02:40:40.000Z",
    "dueAt": "2026-12-24T13:03:25.000Z",
+   "enviado": "2026-12-24T13:08:06.583Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T02:33:26.000Z",
    "id": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7722856369656810773",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -12239,18 +12240,19 @@
    "viral": false
   },
   "web:8208fb57-9141-4a13-b91d-87707e6c0e21|x": {
-   "actualizado": "2026-12-24T13:00:26.000Z",
+   "actualizado": "2026-12-24T13:20:36.000Z",
    "buffer_id": "6b2d176c19ced2050ab6ac1d",
    "clave": "web:8208fb57-9141-4a13-b91d-87707e6c0e21|x",
    "creado": "2026-12-24T13:00:24.000Z",
    "dueAt": "2026-12-24T13:03:45.000Z",
+   "enviado": "2026-12-24T13:06:38.469Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T12:40:19.800Z",
    "id": "web:8208fb57-9141-4a13-b91d-87707e6c0e21",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2136086144504697031",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-el-tercer-premio-del-gordo-de-navidad-se-vendio-en",
    "noticia": "nota:chivilcoy-sociedad-el-tercer-premio-del-gordo-de-navidad-se-vendio-en",
    "origen": "web",
@@ -14740,18 +14742,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b22cd0921b8bd297ee7eb95",
-   "clave": "entrevistas:job00426|x",
-   "cuando": "2026-12-16T17:40:25.000Z",
-   "dueAt": "2026-12-16T17:42:07.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00427",
-   "cuando": "2026-12-16T18:40:25.000Z",
-   "evento": "entrevista_aprobada"
-  },
   {
    "clave": "entrevistas:job00427|x",
    "cuando": "2026-12-16T18:40:25.000Z",
@@ -18898,6 +18888,18 @@
    "cuando": "2026-12-24T13:00:33.000Z",
    "dueAt": "2026-12-24T14:03:41.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4|tiktok",
+   "cuando": "2026-12-24T13:20:39.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7722856369656810773"
+  },
+  {
+   "clave": "web:8208fb57-9141-4a13-b91d-87707e6c0e21|x",
+   "cuando": "2026-12-24T13:20:39.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2136086144504697031"
   }
  ],
  "tandas": {
@@ -18935,7 +18937,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-24",
- "ultima_sync": "2026-12-24T12:20:20.000Z",
+ "ultima_sync": "2026-12-24T13:20:36.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
