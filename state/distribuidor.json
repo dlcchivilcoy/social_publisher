@@ -14,11 +14,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 3,
-    "sent": 1
+    "scheduled": 0,
+    "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-24T13:20:36.000Z"
+   "visto": "2026-12-24T14:40:19.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 21
    },
    "pausado": false,
-   "visto": "2026-12-24T13:20:36.000Z"
+   "visto": "2026-12-24T14:40:19.000Z"
   }
  },
  "contenidos": {
@@ -4989,19 +4989,20 @@
    "viral": false
   },
   "bot:video_claudia_my0tq8lolz9a_01.mp4|tiktok": {
-   "actualizado": "2026-12-24T13:00:26.000Z",
+   "actualizado": "2026-12-24T14:40:19.000Z",
    "buffer_id": "6b2d1771a67e7d5caa932702",
    "categoria": "",
    "clave": "bot:video_claudia_my0tq8lolz9a_01.mp4|tiktok",
    "creado": "2026-12-24T01:00:24.000Z",
    "dueAt": "2026-12-24T14:03:41.000Z",
+   "enviado": "2026-12-24T14:10:46.409Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T00:46:47.000Z",
    "id": "bot:video_claudia_my0tq8lolz9a_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7722872381991030017",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-firmaron-un-convenio-entre",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5492,19 +5493,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_my0udaqiilka_01.mp4|tiktok": {
-   "actualizado": "2026-12-24T13:00:26.000Z",
+   "actualizado": "2026-12-24T14:40:19.000Z",
    "buffer_id": "6b2d1770cf4001168b7aba31",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_my0udaqiilka_01.mp4|tiktok",
    "creado": "2026-12-24T01:00:24.000Z",
    "dueAt": "2026-12-24T13:43:43.000Z",
+   "enviado": "2026-12-24T13:45:28.631Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T00:52:47.000Z",
    "id": "bot:video_matias-zucchi_my0udaqiilka_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7722865853053586708",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-bomberos-y-el-parque-industrial",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5549,19 +5551,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4|tiktok": {
-   "actualizado": "2026-12-24T13:00:26.000Z",
+   "actualizado": "2026-12-24T14:40:19.000Z",
    "buffer_id": "6b2d176efbf01ead731375be",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_my0uphxf9df7_01.mp4|tiktok",
    "creado": "2026-12-24T01:20:17.000Z",
    "dueAt": "2026-12-24T13:23:06.000Z",
+   "enviado": "2026-12-24T13:24:58.108Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T01:03:32.000Z",
    "id": "bot:video_matias-zucchi_my0uphxf9df7_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7722860572785593608",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-patricia-mangino-destaco-las-mejoras-en-el",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -14514,28 +14517,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00427|x",
-   "cuando": "2026-12-16T18:40:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00427|tiktok",
-   "cuando": "2026-12-16T18:40:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00426|x",
-   "cuando": "2026-12-16T18:40:25.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133256431176462357"
-  },
-  {
    "buffer_id": "6b22db1af9e71677b4f98280",
    "clave": "entrevistas:job00427|x",
    "cuando": "2026-12-16T18:40:26.000Z",
@@ -18671,6 +18652,24 @@
    "cuando": "2026-12-24T13:20:39.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2136086144504697031"
+  },
+  {
+   "clave": "bot:video_claudia_my0tq8lolz9a_01.mp4|tiktok",
+   "cuando": "2026-12-24T14:40:20.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7722872381991030017"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_my0udaqiilka_01.mp4|tiktok",
+   "cuando": "2026-12-24T14:40:20.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7722865853053586708"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_my0uphxf9df7_01.mp4|tiktok",
+   "cuando": "2026-12-24T14:40:20.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7722860572785593608"
   }
  ],
  "tandas": {
@@ -18708,7 +18707,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-24",
- "ultima_sync": "2026-12-24T13:20:36.000Z",
+ "ultima_sync": "2026-12-24T14:40:19.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
