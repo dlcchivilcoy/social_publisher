@@ -4101,25 +4101,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-salud-chivilcoy-instalaron-un-banco-amarillo-en-la-plaza",
    "volanta": "Chivilcoy · Salud"
   },
-  "web:b2996679-194a-48fb-b57e-cc87948a825c": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Robaron 120 metros de cable de una fábrica de rebozadores CHIVILCOY.– Un golpe delictivo afectó a una planta industrial dedicada a la elaboración de rebozadores —cuyo producto principal es el panko—, ubicada en un predio de cuatro hectáreas detrás del camping del Club La Pampa. Delincuentes ingresaron al establecimiento y sustrajeron un rollo de aproximadamente 120 metros de cable de alto valor económico, estimado en unos 200 dólares por metro, lo que representa una pérdida cercana...",
-   "generado": "2026-12-14T19:41:28.922Z",
-   "id": "web:b2996679-194a-48fb-b57e-cc87948a825c",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_13308c76345842218adc650eba7aacc9~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-robaron-120-metros-de-cable-de-una",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Robaron 120 metros de cable de una fábrica de rebozadores",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-robaron-120-metros-de-cable-de-una",
-   "volanta": "Chivilcoy · Policiales"
-  },
   "web:b33b722f-6649-4e9e-b2e2-15ecc9edd5b5": {
    "categoria": "",
    "descripcion": "Chivilcoy: Super Copa Li.Ch.F.A.: El Olimpo y Mayorista El Chily van por la gloria en Benítez Este sábado se disputará la definición de la Súper Copa ‘Agustín Latanci’ de la Liga Chivilcoyana de Fútbol Amateur, con el campeón anual en juego y un aspirante decidido a dar el golpe. La localidad de Benítez será este sábado el escenario de la gran final de la Súper Copa ‘Agustín Latanci’ de la Liga Chivilcoyana de Fútbol Amateur, un cruce que enfrenta al gran dominador de la temporada con un...",
@@ -13562,31 +13543,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:b2996679-194a-48fb-b57e-cc87948a825c|x": {
-   "actualizado": "2026-12-14T20:00:20.000Z",
-   "buffer_id": "",
-   "clave": "web:b2996679-194a-48fb-b57e-cc87948a825c|x",
-   "creado": "2026-12-14T20:00:20.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-14T19:41:28.922Z",
-   "id": "web:b2996679-194a-48fb-b57e-cc87948a825c",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-robaron-120-metros-de-cable-de-una",
-   "noticia": "nota:chivilcoy-policiales-chivilcoy-robaron-120-metros-de-cable-de-una",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Robaron 120 metros de cable de una fábrica de rebozadores",
-   "urgente": false,
-   "vence": "2026-12-14T23:41:28.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:b33b722f-6649-4e9e-b2e2-15ecc9edd5b5|x": {
    "actualizado": "2026-12-17T12:40:34.000Z",
    "buffer_id": "6b23c0cbc4a09de3c85b77d8",
@@ -19274,7 +19230,6 @@
   "bot:video_matias-zucchi_my0udaqiilka_01.mp4": "2026-12-24T01:00:24.000Z",
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
-  "entrevistas:job00346": "2026-11-24T19:40:27.000Z",
   "entrevistas:job00347": "2026-11-25T17:20:13.000Z",
   "entrevistas:job00348": "2026-11-25T18:00:31.000Z",
   "entrevistas:job00349": "2026-11-25T19:00:22.000Z",
