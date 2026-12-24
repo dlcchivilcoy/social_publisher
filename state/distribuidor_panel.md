@@ -1,10 +1,10 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 24/12/2026 14:40 (hora AR) · ACTIVO
+Actualizado: 24/12/2026 15:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-24)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 4 | 0 | 0 | 0 | 0 | 0 |
@@ -13,16 +13,16 @@ Actualizado: 24/12/2026 14:40 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 21 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 20 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 4 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 32 con métricas · mediana vistas/impresiones 39 · likes 0
-- X · Reels del bot: 7 con métricas · mediana vistas/impresiones 32 · likes 0
-- X · Reels policiales: 7 con métricas · mediana vistas/impresiones 61 · likes 0
-- X · Notas web: 85 con métricas · mediana vistas/impresiones 28 · likes 0
-- TikTok · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 179 · likes 1
-- TikTok · Reels del bot: 7 con métricas · mediana vistas/impresiones 499 · likes 4
+- X · Recortes de entrevistas: 37 con métricas · mediana vistas/impresiones 41 · likes 0
+- X · Reels del bot: 11 con métricas · mediana vistas/impresiones 69 · likes 0
+- X · Reels policiales: 9 con métricas · mediana vistas/impresiones 61 · likes 0
+- X · Notas web: 94 con métricas · mediana vistas/impresiones 29.5 · likes 0
+- TikTok · Recortes de entrevistas: 38 con métricas · mediana vistas/impresiones 251.5 · likes 1
+- TikTok · Reels del bot: 12 con métricas · mediana vistas/impresiones 381 · likes 4
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
@@ -35,7 +35,6 @@ Actualizado: 24/12/2026 14:40 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T10:00 enviado web:0a3da178-675e-4af7-b417-cba2a80f789c|x 
 - 2026-12-24T10:00 enviado web:54f88131-67e0-4065-a74d-4572887c4a5c|x 
 - 2026-12-24T10:00 enviado web:df68a9b3-bac5-4a78-b220-97167d2c01c5|x 
 - 2026-12-24T10:00 programado web:aba99957-002b-4f80-9a50-cc95e7fabcd0|x 
@@ -60,3 +59,4 @@ Actualizado: 24/12/2026 14:40 (hora AR) · ACTIVO
 - 2026-12-24T17:40 recibido entrevistas:job00453|x 
 - 2026-12-24T17:40 recibido entrevistas:job00453|tiktok 
 - 2026-12-24T17:40 programado entrevistas:job00453|x 
+- 2026-12-24T18:00 enviado entrevistas:job00453|x 
