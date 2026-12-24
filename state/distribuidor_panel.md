@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 24/12/2026 14:20 (hora AR) · ACTIVO
+Actualizado: 24/12/2026 14:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-24)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -27,17 +27,14 @@ Actualizado: 24/12/2026 14:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Recortes de entrevistas · Carla Tomasini: el cambio de butacas en Teatro La Cueva — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T10:00 depurado web:3945f7a6-b9aa-42ac-ad32-40ad584d2cf1|x no está en el carrusel del diario de hoy
-- 2026-12-24T10:00 depurado web:8feee52e-5b64-461c-ad87-8113f6605c8a|x no está en el carrusel del diario de hoy
-- 2026-12-24T10:00 depurado web:a85781ce-522f-4703-8496-070409ca770c|x no está en el carrusel del diario de hoy
-- 2026-12-24T10:00 depurado web:d295d37a-bb89-4abe-a456-43c5d798b1e3|x no está en el carrusel del diario de hoy
 - 2026-12-24T10:00 enviado web:0a3da178-675e-4af7-b417-cba2a80f789c|x 
 - 2026-12-24T10:00 enviado web:54f88131-67e0-4065-a74d-4572887c4a5c|x 
 - 2026-12-24T10:00 enviado web:df68a9b3-bac5-4a78-b220-97167d2c01c5|x 
@@ -59,3 +56,7 @@ Actualizado: 24/12/2026 14:20 (hora AR) · ACTIVO
 - 2026-12-24T14:40 enviado bot:video_claudia_my0tq8lolz9a_01.mp4|tiktok 
 - 2026-12-24T14:40 enviado bot:video_matias-zucchi_my0udaqiilka_01.mp4|tiktok 
 - 2026-12-24T14:40 enviado bot:video_matias-zucchi_my0uphxf9df7_01.mp4|tiktok 
+- 2026-12-24T17:40 entrevista_aprobada entrevistas:job00453 
+- 2026-12-24T17:40 recibido entrevistas:job00453|x 
+- 2026-12-24T17:40 recibido entrevistas:job00453|tiktok 
+- 2026-12-24T17:40 programado entrevistas:job00453|x 
