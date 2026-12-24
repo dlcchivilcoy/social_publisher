@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 24/12/2026 07:40 (hora AR) · ACTIVO
+Actualizado: 24/12/2026 08:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-24)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 24/12/2026 07:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 3 | 5 | 0 | 0 | 0 | 5 |
+| Notas web | X | 15 | 5 | 3 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 26 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 24 enviadas + 2 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -38,8 +38,6 @@ Actualizado: 24/12/2026 07:40 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T09:05 recibido web:aba99957-002b-4f80-9a50-cc95e7fabcd0|x 
-- 2026-12-24T09:05 recibido web:7f34beec-b9d8-491e-8618-18ba917fff8a|x 
 - 2026-12-24T09:05 recibido web:2d986b62-9f02-474d-8274-03c7ab88a953|x 
 - 2026-12-24T09:05 recibido web:994a4234-4a1e-46cd-8e99-3246ac05b538|x 
 - 2026-12-24T09:05 recibido web:d295d37a-bb89-4abe-a456-43c5d798b1e3|x 
@@ -63,3 +61,5 @@ Actualizado: 24/12/2026 07:40 (hora AR) · ACTIVO
 - 2026-12-24T10:00 enviado web:df68a9b3-bac5-4a78-b220-97167d2c01c5|x 
 - 2026-12-24T10:00 programado web:aba99957-002b-4f80-9a50-cc95e7fabcd0|x 
 - 2026-12-24T10:40 programado web:e4d5a6cf-e865-4387-b88f-88947f820604|x 
+- 2026-12-24T11:00 enviado web:2d986b62-9f02-474d-8274-03c7ab88a953|x 
+- 2026-12-24T11:00 enviado web:994a4234-4a1e-46cd-8e99-3246ac05b538|x 

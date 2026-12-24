@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-24T10:00:25.000Z"
+   "visto": "2026-12-24T11:00:28.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
-    "sent": 26
+    "scheduled": 2,
+    "sent": 24
    },
    "pausado": false,
-   "visto": "2026-12-24T10:00:25.000Z"
+   "visto": "2026-12-24T11:00:28.000Z"
   }
  },
  "contenidos": {
@@ -10873,19 +10873,20 @@
    "viral": false
   },
   "web:2d986b62-9f02-474d-8274-03c7ab88a953|x": {
-   "actualizado": "2026-12-24T09:20:26.000Z",
+   "actualizado": "2026-12-24T11:00:28.000Z",
    "buffer_id": "6b2ce3dba67e7d5caa81e6a8",
    "clave": "web:2d986b62-9f02-474d-8274-03c7ab88a953|x",
    "creado": "2026-12-24T09:05:14.000Z",
    "dueAt": "2026-12-24T10:39:05.000Z",
+   "enviado": "2026-12-24T10:39:15.958Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T09:02:27.470Z",
    "id": "web:2d986b62-9f02-474d-8274-03c7ab88a953",
    "ig_hora": "2026-12-24T10:39:57.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2136049057076281537",
    "nota_url": "https://www.diariolacampaña.com.ar/n/festejo-barrial-chivilcoy-batucada-sambeleza-despide-el-ano-con-un",
    "noticia": "nota:festejo-barrial-chivilcoy-batucada-sambeleza-despide-el-ano-con-un",
    "origen": "web",
@@ -12874,19 +12875,20 @@
    "viral": false
   },
   "web:994a4234-4a1e-46cd-8e99-3246ac05b538|x": {
-   "actualizado": "2026-12-24T09:05:49.000Z",
+   "actualizado": "2026-12-24T11:00:28.000Z",
    "buffer_id": "6b2ce070f4651c6202e80b37",
    "clave": "web:994a4234-4a1e-46cd-8e99-3246ac05b538|x",
    "creado": "2026-12-24T09:05:14.000Z",
    "dueAt": "2026-12-24T10:24:59.000Z",
+   "enviado": "2026-12-24T10:25:01.633Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-24T09:02:23.200Z",
    "id": "web:994a4234-4a1e-46cd-8e99-3246ac05b538",
    "ig_hora": "2026-12-24T10:24:57.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2136045473307742528",
    "nota_url": "https://www.diariolacampaña.com.ar/n/aporte-mensual-bomberos-voluntarios-y-el-parque-industrial-de",
    "noticia": "nota:aporte-mensual-bomberos-voluntarios-y-el-parque-industrial-de",
    "origen": "web",
@@ -15144,20 +15146,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5|x",
-   "cuando": "2026-12-16T16:20:20.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "web:29fcf1e5-fe71-4235-8810-0c7987612db8|x",
-   "cuando": "2026-12-16T16:40:17.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:29fcf1e5-fe71-4235-8810-0c7987612db8|x",
    "cuando": "2026-12-16T16:40:17.000Z",
@@ -19304,6 +19292,18 @@
    "cuando": "2026-12-24T10:40:18.000Z",
    "dueAt": "2026-12-24T11:54:09.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:2d986b62-9f02-474d-8274-03c7ab88a953|x",
+   "cuando": "2026-12-24T11:00:30.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2136049057076281537"
+  },
+  {
+   "clave": "web:994a4234-4a1e-46cd-8e99-3246ac05b538|x",
+   "cuando": "2026-12-24T11:00:30.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2136045473307742528"
   }
  ],
  "tandas": {
@@ -19341,7 +19341,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-24",
- "ultima_sync": "2026-12-24T10:00:25.000Z",
+ "ultima_sync": "2026-12-24T11:00:28.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
