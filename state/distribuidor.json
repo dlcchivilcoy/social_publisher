@@ -2415,6 +2415,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/proyectos-y-concreciones-ruben-cruz-repaso-los-logros-y-desafios-de",
    "volanta": "Proyectos y concreciones"
   },
+  "web:28f7dcc8-cc5e-4501-96d2-17e131389a1c": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Realizaron una nueva Mesa de Interacción del 911 en Bomberos Voluntarios CHIVILCOY.– Se llevó a cabo una nueva Mesa de Interacción de los agentes del 911 en la sede de Bomberos. Encabezado por el secretario de Seguridad, Néstor Dabi, y el director del área, Luis Antonelli, el encuentro reunió a todas las fuerzas de seguridad, áreas municipales y servicios de emergencia que integran el sistema de respuesta en Chivilcoy, con el objetivo central de optimizar la coordinación operativa...",
+   "generado": "2026-12-24T00:22:23.113Z",
+   "id": "web:28f7dcc8-cc5e-4501-96d2-17e131389a1c",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_f87f96e20e464fcf8646b270fd050dcd~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-seguridad-chivilcoy-realizaron-una-nueva-mesa-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Realizaron una nueva Mesa de Interacción del 911 en Bomberos Voluntarios",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-seguridad-chivilcoy-realizaron-una-nueva-mesa-de",
+   "volanta": "Chivilcoy · Seguridad"
+  },
   "web:29303d1b-0a8b-4f39-a3d3-cc14ae039939": {
    "categoria": "",
    "descripcion": "Chivilcoy: Egreso de estudiantes de la Escuela de Educación Técnica N° 1: Anuncios de obras y nueva diplomatura en Domótica para 2027 CHIVILCOY.– En el acto de colación 2026 egresaron nuevas promociones de Técnicos en Electromecánica, Técnicos en Informática y la primera cohorte de Educación Profesional Secundaria en Energías Eléctricas. Además, se anunciaron la segunda etapa de obras en el edificio y una diplomatura en Domótica para febrero. La Escuela de Educación Secundaria Técnica N° 1...",
@@ -10246,6 +10265,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:28f7dcc8-cc5e-4501-96d2-17e131389a1c|x": {
+   "actualizado": "2026-12-24T00:40:37.000Z",
+   "buffer_id": "",
+   "clave": "web:28f7dcc8-cc5e-4501-96d2-17e131389a1c|x",
+   "creado": "2026-12-24T00:40:35.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-24T00:22:23.113Z",
+   "id": "web:28f7dcc8-cc5e-4501-96d2-17e131389a1c",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-seguridad-chivilcoy-realizaron-una-nueva-mesa-de",
+   "noticia": "nota:chivilcoy-seguridad-chivilcoy-realizaron-una-nueva-mesa-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Realizaron una nueva Mesa de Interacción del 911 en Bomberos Voluntarios\n\nEl secretario de Seguridad y el director del área encabezaron el encuentro de fuerzas y servicios de emergencia para optimizar la coordinación operativa.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-seguridad-chivilcoy-realizaron-una-nueva-mesa-de",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Realizaron una nueva Mesa de Interacción del 911 en Bomberos Voluntarios",
+   "urgente": false,
+   "vence": "2026-12-24T04:22:23.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:29303d1b-0a8b-4f39-a3d3-cc14ae039939|x": {
    "actualizado": "2026-12-21T10:00:31.000Z",
    "buffer_id": "6b28ec2c82eed0c95fff67b5",
@@ -14483,18 +14529,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00423|tiktok",
-   "cuando": "2026-12-15T22:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7719649568303992084"
-  },
-  {
-   "clave": "entrevistas:job00424|tiktok",
-   "cuando": "2026-12-15T22:20:15.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7719644377622138118"
-  },
-  {
    "clave": "entrevistas:job00420|tiktok",
    "cuando": "2026-12-15T23:20:16.000Z",
    "evento": "enviado",
@@ -18626,6 +18660,20 @@
    "cuando": "2026-12-23T23:40:23.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7722633976162045204"
+  },
+  {
+   "clave": "web:28f7dcc8-cc5e-4501-96d2-17e131389a1c|x",
+   "cuando": "2026-12-24T00:40:37.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:28f7dcc8-cc5e-4501-96d2-17e131389a1c|x",
+   "cuando": "2026-12-24T00:40:37.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -19041,6 +19089,7 @@
   "web:26ada5c9-0420-490f-9b5e-4fe3e7c41ba8": "2026-11-24T09:20:14.000Z",
   "web:26e5378f-986e-4dcc-b701-dd9b37849acc": "2026-12-18T09:06:29.000Z",
   "web:27eb28c4-2751-4c80-b82e-4a577cf9c30e": "2026-12-07T09:03:19.000Z",
+  "web:28f7dcc8-cc5e-4501-96d2-17e131389a1c": "2026-12-24T00:40:35.000Z",
   "web:28fcf2c2-34c5-4f5d-8ca8-4c4948bcb7ed": "2026-12-04T16:00:22.000Z",
   "web:29303d1b-0a8b-4f39-a3d3-cc14ae039939": "2026-12-21T09:05:22.000Z",
   "web:29486b4a-cb57-4e22-902c-589d7ff385b1": "2026-11-26T16:00:22.000Z",
