@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 24/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 24/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-24)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,8 +8,8 @@ Actualizado: 24/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 6 |
+| Reels policiales | X | 6 | 0 | 1 | 0 | 0 | 1 | 1 |
+| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 7 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -34,11 +34,6 @@ Actualizado: 24/12/2026 23:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T19:20 recibido entrevistas:job00456|tiktok 
-- 2026-12-24T19:20 recibido web:72fca624-712e-4479-bbeb-7454462b9be6|x la misma noticia ya sale en X (Reels del bot, pendiente)
-- 2026-12-24T19:20 enviado entrevistas:job00454|x 
-- 2026-12-24T19:20 enviado entrevistas:job00455|x 
-- 2026-12-24T19:20 programado bot:video_claudia_my1xfz7k9ers_01.mp4|x 
 - 2026-12-24T19:20 programado entrevistas:job00456|x 
 - 2026-12-24T20:20 entrevista_aprobada entrevistas:job00457 
 - 2026-12-24T20:20 recibido entrevistas:job00457|x 
@@ -59,3 +54,8 @@ Actualizado: 24/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-24T22:20 enviado entrevistas:job00457|tiktok 
 - 2026-12-24T23:40 enviado entrevistas:job00453|tiktok 
 - 2026-12-24T23:40 enviado entrevistas:job00454|tiktok 
+- 2026-12-25T02:20 recibido policiales:https://bragadoesnoticia.com.ar/atropello-una-muj 
+- 2026-12-25T02:20 recibido policiales:https://www.bragadoinforma.com.ar/nota/31397/vuel el video da HTTP 404
+- 2026-12-25T02:20 recibido web:4a173ce4-86fc-488b-a2e3-e129cb613589|x 
+- 2026-12-25T02:20 depurado web:4a173ce4-86fc-488b-a2e3-e129cb613589|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-25T02:20 programado policiales:https://bragadoesnoticia.com.ar/atropello-una-muj 
