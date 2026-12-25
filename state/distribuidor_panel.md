@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 24/12/2026 23:40 (hora AR) · ACTIVO
+Actualizado: 25/12/2026 06:00 (hora AR) · ACTIVO
 
-## Hoy (2026-12-24)
+## Hoy (2026-12-25)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 1 | 0 | 1 | 0 | 1 | 1 |
-| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 7 |
+| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,15 +27,13 @@ Actualizado: 24/12/2026 23:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- X · Reels policiales · Detuvieron a un sujeto de 35 años y hay otro de 18 imputado por estafas a pizzer — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T20:20 recibido entrevistas:job00457|x 
 - 2026-12-24T20:20 recibido entrevistas:job00457|tiktok 
 - 2026-12-24T20:20 enviado bot:video_claudia_my1xfz7k9ers_01.mp4|x 
 - 2026-12-24T20:20 enviado entrevistas:job00456|x 
@@ -60,3 +58,4 @@ Actualizado: 24/12/2026 23:40 (hora AR) · ACTIVO
 - 2026-12-25T02:20 programado policiales:https://bragadoesnoticia.com.ar/atropello-una-muj 
 - 2026-12-25T02:40 recibido policiales:https://elnuevocronista.com/encargaron-comida-man 
 - 2026-12-25T02:40 enviado policiales:https://bragadoesnoticia.com.ar/atropello-una-muj 
+- 2026-12-25T09:00 vencido policiales:https://elnuevocronista.com/encargaron-comida-man espera su momento (se programa cerca de la hora en que sale en las otras redes)
