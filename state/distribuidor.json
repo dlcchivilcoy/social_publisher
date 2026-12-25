@@ -18,7 +18,7 @@
     "sent": 10
    },
    "pausado": false,
-   "visto": "2026-12-24T23:40:28.000Z"
+   "visto": "2026-12-25T02:40:21.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 21
+    "sent": 18
    },
    "pausado": false,
-   "visto": "2026-12-24T23:40:28.000Z"
+   "visto": "2026-12-25T02:40:21.000Z"
   }
  },
  "contenidos": {
@@ -1260,6 +1260,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_09_alberti_dos-heridos-tras-chocar-una-mo.mp4",
    "volanta": "Choque en Alberti",
    "youtube_url": "https://youtube.com/shorts/-LeMni91d0o"
+  },
+  "policiales:https://elnuevocronista.com/encargaron-comida-mandaron-un-comprobante-de-transferencia-falso-y-fueron-atrapados/": {
+   "categoria": "otro_policial",
+   "descripcion": "Un sujeto de 35 años fue detenido y otro de 18 resultó imputado tras realizar pedidos gastronómicos y enviar comprobantes de pago truchos en Mercedes.",
+   "distancia_km": 60.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-25T02:31:45.000Z",
+   "id": "policiales:https://elnuevocronista.com/encargaron-comida-mandaron-un-comprobante-de-transferencia-falso-y-fueron-atrapados/",
+   "localidad": "Mercedes",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-cayo-un-sujeto-de-35-anos-y-hay-otro-de-18-imputado-cec747",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un operativo policial en Mercedes culminó con la detención de un hombre de 35 años y la imputación de un joven de 18.\n\nAmbos están acusados de engañar a un comercio gastronómico mediante comprobantes de pago falsos.\n\nEl caso es investigado por la justicia local bajo la carátula de estafas reiteradas.\n\n📲 Más noticias de Mercedes en www.diariolacampaña.com.ar\n\n#Mercedes #EstafaVirtual #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Detuvieron a un sujeto de 35 años y hay otro de 18 imputado por estafas a pizzerías",
+   "urgente": false,
+   "video_bytes": 100386,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-25_0135_03_mercedes_detuvieron-a-un-sujeto-de-35-a.mp4",
+   "volanta": "Estafas con falsas transferencias en Mercedes",
+   "youtube_url": "https://youtube.com/shorts/ucVKNYFInm0"
   },
   "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio": {
    "categoria": "otro_policial",
@@ -8631,18 +8657,19 @@
    "viral": false
   },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x": {
-   "actualizado": "2026-12-25T02:20:20.000Z",
+   "actualizado": "2026-12-25T02:40:21.000Z",
    "buffer_id": "6b2dd2e41190b2fe8469bdac",
    "clave": "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x",
    "creado": "2026-12-25T02:20:17.000Z",
    "dueAt": "2026-12-25T02:23:11.000Z",
+   "enviado": "2026-12-25T02:23:18.089Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-25T02:01:31.000Z",
    "id": "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2136286631468367909",
    "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-atropellaron-a-una-mujer-de-70-anos-en-navidad-y-el-a20fae",
    "noticia": "nota:bragado-atropellaron-a-una-mujer-de-70-anos-en-navidad-y-el-a20fae",
    "origen": "policiales",
@@ -8812,6 +8839,34 @@
    "vence": "2026-12-17T05:18:27.000Z",
    "video_bytes": 100343,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_09_alberti_dos-heridos-tras-chocar-una-mo.mp4",
+   "viral": false
+  },
+  "policiales:https://elnuevocronista.com/encargaron-comida-mandaron-un-comprobante-de-transferencia-falso-y-fueron-atrapados/|x": {
+   "actualizado": "2026-12-25T02:40:20.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://elnuevocronista.com/encargaron-comida-mandaron-un-comprobante-de-transferencia-falso-y-fueron-atrapados/|x",
+   "creado": "2026-12-25T02:40:20.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-25T02:31:45.000Z",
+   "id": "policiales:https://elnuevocronista.com/encargaron-comida-mandaron-un-comprobante-de-transferencia-falso-y-fueron-atrapados/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-cayo-un-sujeto-de-35-anos-y-hay-otro-de-18-imputado-cec747",
+   "noticia": "nota:mercedes-cayo-un-sujeto-de-35-anos-y-hay-otro-de-18-imputado-cec747",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Detuvieron a un sujeto de 35 años y hay otro de 18 imputado por estafas a pizzerías\n\nUn sujeto de 35 años fue detenido y otro de 18 resultó imputado tras realizar pedidos gastronómicos y enviar comprobantes de pago truchos en Mercedes.\n\nhttps://www.diariolacampaña.com.ar/n/mercedes-cayo-un-sujeto-de-35-anos-y-hay-otro-de-18-imputado-cec747",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Detuvieron a un sujeto de 35 años y hay otro de 18 imputado por estafas a pizzerías",
+   "urgente": false,
+   "vence": "2026-12-25T04:31:45.000Z",
+   "video_bytes": 100386,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-25_0135_03_mercedes_detuvieron-a-un-sujeto-de-35-a.mp4",
    "viral": false
   },
   "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio|x": {
@@ -14762,22 +14817,6 @@
  },
  "registro": [
   {
-   "clave": "web:7fa1929b-0758-4808-9484-5b2abaf52cac|x",
-   "cuando": "2026-12-17T09:06:42.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:3e8aea2a-8407-46a3-8f5f-81467214f656|x",
-   "cuando": "2026-12-17T09:06:45.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:a8b165a0-65ee-4418-a59d-5e93f7a29e93|x",
    "cuando": "2026-12-17T09:06:45.000Z",
    "estado": "descartado",
@@ -18906,6 +18945,20 @@
    "cuando": "2026-12-25T02:20:20.000Z",
    "dueAt": "2026-12-25T02:23:11.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://elnuevocronista.com/encargaron-comida-mandaron-un-comprobante-de-transferencia-falso-y-fueron-atrapados/|x",
+   "cuando": "2026-12-25T02:40:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x",
+   "cuando": "2026-12-25T02:40:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2136286631468367909"
   }
  ],
  "tandas": {
@@ -18943,7 +18996,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-25",
- "ultima_sync": "2026-12-24T23:40:28.000Z",
+ "ultima_sync": "2026-12-25T02:40:21.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -18981,7 +19034,6 @@
   "bot:video_claudia_mxtmbgc3ldw4_01.mp4": "2026-12-18T23:45:29.000Z",
   "bot:video_claudia_my0tq8lolz9a_01.mp4": "2026-12-24T01:00:24.000Z",
   "bot:video_claudia_my1xfz7k9ers_01.mp4": "2026-12-24T19:20:16.000Z",
-  "bot:video_matias-zucchi_mwvhqnrgy18u_01.mp4": "2026-11-25T02:40:13.000Z",
   "bot:video_matias-zucchi_mwwi0l704484_01.mp4": "2026-11-25T19:40:15.000Z",
   "bot:video_matias-zucchi_mwwremu73j5t_01.mp4": "2026-11-25T23:40:16.000Z",
   "bot:video_matias-zucchi_mwy2j2otveye_01.mp4": "2026-11-26T21:40:15.000Z",
@@ -19134,6 +19186,7 @@
   "policiales:https://diarioelsalado.com.ar/2026/12/un-automovil-volco-en-el-camino-real-entre-alberti-y-pla/": "2026-12-03T09:00:22.000Z",
   "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/": "2026-12-02T02:20:14.000Z",
   "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/": "2026-12-03T02:20:14.000Z",
+  "policiales:https://elnuevocronista.com/encargaron-comida-mandaron-un-comprobante-de-transferencia-falso-y-fueron-atrapados/": "2026-12-25T02:40:20.000Z",
   "policiales:https://elregionaldigital.com.ar/un-nuevo-hecho-de-abigeato-en-un-campo-de-9-de-julio-mataron-dos-terneros-de-240-kilos/": "2026-11-28T02:20:15.000Z",
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada": "2026-12-06T02:20:20.000Z",
   "policiales:https://junin24.com/locales/lastimo-con-un-arma-blanca-a-un-taxista-le-robo-dinero-telefono-y-hasta-las-llaves-del-auto": "2026-12-03T02:20:14.000Z",
@@ -19161,7 +19214,6 @@
   "policiales:https://unoarrecifes.com/informe-sobre-el-temporal-en-salto-rio-estable-y-sin-evacuados/": "2026-12-23T02:40:16.000Z",
   "policiales:https://www.25digital.com.ar/index.php/2026/12/14/secuestraron-cinco-motocicletas-y-aprehendieron-a-un-hombre-por-presunta-tenencia-de-estupefacientes/": "2026-12-15T09:00:23.000Z",
   "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/": "2026-12-11T02:20:15.000Z",
-  "policiales:https://www.bragadoinforma.com.ar/nota/31220/tension-en-el-acceso-elizondo-redujeron-a-un-automovilista-que-se-resistio-al-secuestro-de-su-vehiculo.html": "2026-11-25T02:40:13.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31240/volvio-el-calor-y-regreso-el-humo-nuevo-incendio-en-el-basural-municipal-en-medio-de-la-polemica-por-los-fondos-para-obras.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31241/fuerte-descargo-del-automovilista-aprehendido-denuncio-maltratos-una-multa-de-702-mil-pesos-y-acusaciones-falsas.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html": "2026-11-29T02:40:14.000Z",
