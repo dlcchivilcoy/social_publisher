@@ -4539,11 +4539,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 79,
+  "con_metricas": 69,
   "disponible": true,
-  "enviados": 79,
+  "enviados": 69,
   "motivo": "",
-  "visto": "2026-12-24T18:00:26.000Z"
+  "visto": "2026-12-25T18:00:41.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -4710,14 +4710,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722872381991030017",
    "metricas": {
-    "averageTimeWatched": 8.43,
+    "averageTimeWatched": 5.12,
     "comments": 0,
-    "engagementRate": 1.94,
+    "engagementRate": 0.55,
     "reach": 0,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 20.07,
-    "views": 103
+    "totalTimeWatched": 51.38,
+    "views": 365
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-firmaron-un-convenio-entre",
    "origen": "bot",
@@ -4751,7 +4751,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 77,
+    "impressions": 81,
     "reactions": 0,
     "reposts": 0
    },
@@ -4785,6 +4785,16 @@
    "id": "bot:video_claudia_my1xfz7k9ers_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722979465625603348",
+   "metricas": {
+    "averageTimeWatched": 3.88,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 37.65,
+    "views": 366
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -4813,6 +4823,14 @@
    "id": "bot:video_claudia_my1xfz7k9ers_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2136180824600887531",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 22,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
    "noticia": "nota:chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
    "origen": "bot",
@@ -5111,14 +5129,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722608314915310866",
    "metricas": {
-    "averageTimeWatched": 3.56,
+    "averageTimeWatched": 3.55,
     "comments": 0,
-    "engagementRate": 1.9,
-    "reach": 0,
+    "engagementRate": 1.89,
+    "reach": 101,
     "reactions": 9,
     "shares": 0,
-    "totalTimeWatched": 33,
-    "views": 473
+    "totalTimeWatched": 33.07,
+    "views": 475
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
    "origen": "bot",
@@ -5187,14 +5205,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722865853053586708",
    "metricas": {
-    "averageTimeWatched": 3.82,
+    "averageTimeWatched": 3.78,
     "comments": 0,
-    "engagementRate": 0.73,
+    "engagementRate": 0.28,
     "reach": 0,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 9.8,
-    "views": 137
+    "totalTimeWatched": 34.73,
+    "views": 356
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-bomberos-y-el-parque-industrial",
    "origen": "bot",
@@ -5228,7 +5246,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 88,
+    "impressions": 92,
     "reactions": 0,
     "reposts": 0
    },
@@ -5263,14 +5281,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722860572785593608",
    "metricas": {
-    "averageTimeWatched": 4.03,
+    "averageTimeWatched": 3.84,
     "comments": 0,
-    "engagementRate": 0.58,
+    "engagementRate": 1.15,
     "reach": 0,
-    "reactions": 1,
+    "reactions": 6,
     "shares": 0,
-    "totalTimeWatched": 12.1,
-    "views": 173
+    "totalTimeWatched": 37.15,
+    "views": 523
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-patricia-mangino-destaco-las-mejoras-en-el",
    "origen": "bot",
@@ -5304,7 +5322,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 69,
+    "impressions": 72,
     "reactions": 0,
     "reposts": 0
    },
@@ -5339,14 +5357,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722856369656810773",
    "metricas": {
-    "averageTimeWatched": 4.93,
+    "averageTimeWatched": 4.39,
     "comments": 0,
-    "engagementRate": 2.5,
+    "engagementRate": 1.51,
     "reach": 0,
-    "reactions": 5,
+    "reactions": 7,
     "shares": 0,
-    "totalTimeWatched": 18.22,
-    "views": 200
+    "totalTimeWatched": 39.45,
+    "views": 464
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo",
    "origen": "bot",
@@ -5380,7 +5398,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 74,
+    "impressions": 77,
     "reactions": 0,
     "reposts": 0
    },
@@ -7170,14 +7188,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722257596786216212",
    "metricas": {
-    "averageTimeWatched": 4.58,
+    "averageTimeWatched": 4.59,
     "comments": 0,
     "engagementRate": 0.68,
-    "reach": 44,
+    "reach": 432,
     "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 42.13,
-    "views": 439
+    "totalTimeWatched": 42.53,
+    "views": 442
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7246,14 +7264,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722252516703980806",
    "metricas": {
-    "averageTimeWatched": 9.01,
+    "averageTimeWatched": 8.95,
     "comments": 0,
-    "engagementRate": 2.15,
-    "reach": 56,
+    "engagementRate": 2.13,
+    "reach": 707,
     "reactions": 15,
     "shares": 1,
-    "totalTimeWatched": 130.35,
-    "views": 744
+    "totalTimeWatched": 130.87,
+    "views": 751
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7287,7 +7305,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 53,
+    "impressions": 57,
     "reactions": 0,
     "reposts": 0
    },
@@ -7325,11 +7343,11 @@
     "averageTimeWatched": 3.71,
     "comments": 0,
     "engagementRate": 0.54,
-    "reach": 58,
+    "reach": 182,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 14.7,
-    "views": 184
+    "totalTimeWatched": 14.75,
+    "views": 185
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7401,7 +7419,7 @@
     "averageTimeWatched": 3.27,
     "comments": 0,
     "engagementRate": 1.57,
-    "reach": 56,
+    "reach": 190,
     "reactions": 3,
     "shares": 0,
     "totalTimeWatched": 15.55,
@@ -7439,7 +7457,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 20,
+    "impressions": 21,
     "reactions": 0,
     "reposts": 0
    },
@@ -7474,14 +7492,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722237197755125012",
    "metricas": {
-    "averageTimeWatched": 3.25,
+    "averageTimeWatched": 3.23,
     "comments": 0,
-    "engagementRate": 0.66,
-    "reach": 70,
+    "engagementRate": 0.65,
+    "reach": 151,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 10.32,
-    "views": 152
+    "totalTimeWatched": 10.38,
+    "views": 154
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7550,14 +7568,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722633976162045204",
    "metricas": {
-    "averageTimeWatched": 4.07,
+    "averageTimeWatched": 4.03,
     "comments": 0,
     "engagementRate": 0.24,
-    "reach": 0,
+    "reach": 35,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 41.12,
-    "views": 409
+    "totalTimeWatched": 41.37,
+    "views": 414
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7591,7 +7609,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 62,
+    "impressions": 63,
     "reactions": 0,
     "reposts": 0
    },
@@ -7626,14 +7644,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722628659525209364",
    "metricas": {
-    "averageTimeWatched": 4.88,
+    "averageTimeWatched": 4.77,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 37,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 14.88,
-    "views": 127
+    "totalTimeWatched": 16.92,
+    "views": 148
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7666,10 +7684,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 79,
+    "engagementRate": 1.22,
+    "impressions": 82,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "",
    "noticia": "titulo:chivilcoy-cine-faccinetti-gustavo-proyecto",
@@ -7702,14 +7720,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722623708870872341",
    "metricas": {
-    "averageTimeWatched": 5.98,
+    "averageTimeWatched": 5.99,
     "comments": 0,
-    "engagementRate": 1.04,
-    "reach": 0,
+    "engagementRate": 1.03,
+    "reach": 56,
     "reactions": 5,
     "shares": 0,
-    "totalTimeWatched": 55.82,
-    "views": 482
+    "totalTimeWatched": 56.47,
+    "views": 485
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7742,8 +7760,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0.75,
-    "impressions": 134,
+    "engagementRate": 0.71,
+    "impressions": 140,
     "reactions": 1,
     "reposts": 0
    },
@@ -7778,14 +7796,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722618307467070772",
    "metricas": {
-    "averageTimeWatched": 4.64,
+    "averageTimeWatched": 4.62,
     "comments": 0,
-    "engagementRate": 0.79,
-    "reach": 0,
+    "engagementRate": 0.78,
+    "reach": 57,
     "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 44.32,
-    "views": 509
+    "totalTimeWatched": 44.4,
+    "views": 513
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7819,7 +7837,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 84,
+    "impressions": 97,
     "reactions": 0,
     "reposts": 0
    },
@@ -7857,11 +7875,11 @@
     "averageTimeWatched": 3.01,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 52,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 20.13,
-    "views": 247
+    "totalTimeWatched": 22.08,
+    "views": 272
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7895,7 +7913,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 34,
+    "impressions": 37,
     "reactions": 0,
     "reposts": 0
    },
@@ -7929,6 +7947,16 @@
    "id": "entrevistas:job00453",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7723005024833391893",
+   "metricas": {
+    "averageTimeWatched": 5.55,
+    "comments": 0,
+    "engagementRate": 0.86,
+    "reach": 0,
+    "reactions": 2,
+    "shares": 0,
+    "totalTimeWatched": 24.23,
+    "views": 233
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7961,7 +7989,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 21,
     "reactions": 0,
     "reposts": 0
    },
@@ -7995,6 +8023,16 @@
    "id": "entrevistas:job00454",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722999872386829586",
+   "metricas": {
+    "averageTimeWatched": 4.82,
+    "comments": 2,
+    "engagementRate": 1.68,
+    "reach": 0,
+    "reactions": 2,
+    "shares": 0,
+    "totalTimeWatched": 25.22,
+    "views": 238
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -8023,6 +8061,14 @@
    "id": "entrevistas:job00454",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2136165604604231815",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 30,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:gianfranco-podemos-separados-vaccaro",
    "origen": "entrevistas",
@@ -8053,6 +8099,16 @@
    "id": "entrevistas:job00455",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722994655595384071",
+   "metricas": {
+    "averageTimeWatched": 5.52,
+    "comments": 0,
+    "engagementRate": 1.03,
+    "reach": 0,
+    "reactions": 3,
+    "shares": 0,
+    "totalTimeWatched": 45.3,
+    "views": 290
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -8081,6 +8137,14 @@
    "id": "entrevistas:job00455",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2136170759303106968",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 28,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:apoyo-eduardo-lillo-nacion-provincia",
    "origen": "entrevistas",
@@ -8111,6 +8175,16 @@
    "id": "entrevistas:job00456",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722989396923862293",
+   "metricas": {
+    "averageTimeWatched": 3.91,
+    "comments": 0,
+    "engagementRate": 2.25,
+    "reach": 0,
+    "reactions": 4,
+    "shares": 0,
+    "totalTimeWatched": 12.83,
+    "views": 178
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -8139,6 +8213,14 @@
    "id": "entrevistas:job00456",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2136182212496146516",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 44,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:competencia-damelio-independiente-interna-tomas",
    "origen": "entrevistas",
@@ -8169,6 +8251,16 @@
    "id": "entrevistas:job00457",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722984308557843732",
+   "metricas": {
+    "averageTimeWatched": 6.72,
+    "comments": 1,
+    "engagementRate": 1.67,
+    "reach": 0,
+    "reactions": 7,
+    "shares": 0,
+    "totalTimeWatched": 62.87,
+    "views": 480
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -8197,6 +8289,14 @@
    "id": "entrevistas:job00457",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2136195933649977475",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 20,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:aumento-bingos-chivilcoy-felice-ignacio-juan-remiserias",
    "origen": "entrevistas",
@@ -8226,6 +8326,14 @@
    "id": "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2136286631468367909",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 121,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-atropellaron-a-una-mujer-de-70-anos-en-navidad-y-el-a20fae",
    "noticia": "nota:bragado-atropellaron-a-una-mujer-de-70-anos-en-navidad-y-el-a20fae",
    "origen": "policiales",
@@ -8258,8 +8366,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0.67,
-    "impressions": 150,
+    "engagementRate": 2.31,
+    "impressions": 173,
     "reactions": 0,
     "reposts": 0
    },
@@ -8324,7 +8432,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 18,
+    "impressions": 22,
     "reactions": 0,
     "reposts": 0
    },
@@ -8838,7 +8946,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 85,
+    "impressions": 86,
     "reactions": 0,
     "reposts": 0
    },
@@ -9301,8 +9409,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 26.47,
-    "impressions": 34,
+    "engagementRate": 14.52,
+    "impressions": 62,
     "reactions": 4,
     "reposts": 5
    },
@@ -9339,8 +9447,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 12.7,
-    "impressions": 63,
+    "engagementRate": 11.76,
+    "impressions": 68,
     "reactions": 3,
     "reposts": 4
    },
@@ -9406,7 +9514,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 38,
+    "impressions": 42,
     "reactions": 0,
     "reposts": 0
    },
@@ -9749,10 +9857,10 @@
    "intentos": 0,
    "link": "https://twitter.com/diarioyradio/status/2135702020812120385",
    "metricas": {
-    "clicks": 0,
+    "clicks": 1,
     "comments": 0,
-    "engagementRate": 4.44,
-    "impressions": 45,
+    "engagementRate": 6.12,
+    "impressions": 49,
     "reactions": 0,
     "reposts": 0
    },
@@ -10165,8 +10273,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 9.09,
-    "impressions": 11,
+    "engagementRate": 5.26,
+    "impressions": 19,
     "reactions": 0,
     "reposts": 1
    },
@@ -10318,7 +10426,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 22,
+    "impressions": 23,
     "reactions": 0,
     "reposts": 0
    },
@@ -10818,8 +10926,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 11.54,
-    "impressions": 26,
+    "engagementRate": 11.11,
+    "impressions": 27,
     "reactions": 0,
     "reposts": 1
    },
@@ -10960,8 +11068,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 10,
+    "engagementRate": 5.88,
+    "impressions": 17,
     "reactions": 0,
     "reposts": 0
    },
@@ -11551,10 +11659,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 1,
-    "engagementRate": 11.11,
-    "impressions": 18,
+    "engagementRate": 14.29,
+    "impressions": 35,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-femenino-campeona-del-clausura-con-boca-brisa-campos-fue",
    "noticia": "nota:futbol-femenino-campeona-del-clausura-con-boca-brisa-campos-fue",
@@ -11627,7 +11735,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 6,
+    "impressions": 14,
     "reactions": 0,
     "reposts": 0
    },
@@ -11913,7 +12021,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 10,
+    "impressions": 18,
     "reactions": 0,
     "reposts": 0
    },
@@ -12143,8 +12251,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 6.9,
-    "impressions": 29,
+    "engagementRate": 6.25,
+    "impressions": 32,
     "reactions": 0,
     "reposts": 1
    },
@@ -12207,7 +12315,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 24,
+    "impressions": 26,
     "reactions": 0,
     "reposts": 0
    },
@@ -12411,9 +12519,9 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 7,
-    "reactions": 0,
+    "engagementRate": 5,
+    "impressions": 20,
+    "reactions": 1,
     "reposts": 0
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/automovilismo-chivilcoy-arrecifes-confirmo-su-fecha-en-el-calendario",
@@ -12449,8 +12557,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 10.53,
-    "impressions": 38,
+    "engagementRate": 10.26,
+    "impressions": 39,
     "reactions": 2,
     "reposts": 2
    },
@@ -12815,8 +12923,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 2.7,
-    "impressions": 37,
+    "engagementRate": 2.5,
+    "impressions": 40,
     "reactions": 0,
     "reposts": 1
    },
@@ -13201,7 +13309,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 31,
+    "impressions": 49,
     "reactions": 0,
     "reposts": 0
    },
@@ -13277,7 +13385,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 11,
+    "impressions": 30,
     "reactions": 0,
     "reposts": 0
    },
@@ -13314,10 +13422,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 20,
+    "engagementRate": 4.55,
+    "impressions": 22,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-liga-argentina-con-el-sello-de-alejo-barrales-ciclista-cerro",
    "noticia": "nota:basquet-liga-argentina-con-el-sello-de-alejo-barrales-ciclista-cerro",
@@ -18029,7 +18137,6 @@
   "bot:video_matias-zucchi_my0udaqiilka_01.mp4": "2026-12-24T01:00:24.000Z",
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
-  "entrevistas:job00348": "2026-11-25T18:00:31.000Z",
   "entrevistas:job00349": "2026-11-25T19:00:22.000Z",
   "entrevistas:job00350": "2026-11-25T19:40:15.000Z",
   "entrevistas:job00351": "2026-11-25T20:20:15.000Z",
