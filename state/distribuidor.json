@@ -5612,43 +5612,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00424.mp4",
    "viral": false
   },
-  "entrevistas:job00424|x": {
-   "actualizado": "2026-12-15T21:00:28.000Z",
-   "buffer_id": "6b219c60653045a6cdc36bee",
-   "clave": "entrevistas:job00424|x",
-   "creado": "2026-12-15T20:00:18.000Z",
-   "dueAt": "2026-12-15T20:02:03.000Z",
-   "enviado": "2026-12-15T20:06:57.155Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-15T20:00:18.000Z",
-   "id": "entrevistas:job00424",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2132930429053174128",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 28,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:emilio-internacional-marianela-mercado-trigo",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Marianela De Emilio: Trigo y mercado internacional\n\nLa ingeniera agrónoma Marianela De Emilio analizó la situación del trigo y advirtió sobre la oferta global. Explicó por qué los productores no deben confiarse pese al conflicto bélico.\n\nhttps://youtu.be/cXSDeMbK4Q8",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Marianela De Emilio: Trigo y mercado internacional",
-   "urgente": false,
-   "vence": "2026-12-15T22:00:18.000Z",
-   "video_bytes": 26908638,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00424.mp4",
-   "viral": false
-  },
   "entrevistas:job00425|tiktok": {
    "actualizado": "2026-12-16T23:20:15.000Z",
    "buffer_id": "6b22fc0a749bf374db600c31",
@@ -17924,7 +17887,6 @@
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-15 18",
    "2026-12-15 21",
    "2026-12-16 10",
    "2026-12-16 18",
@@ -17953,7 +17915,8 @@
    "2026-12-24 10",
    "2026-12-24 18",
    "2026-12-24 21",
-   "2026-12-25 10"
+   "2026-12-25 10",
+   "2026-12-25 18"
   ]
  },
  "ultima_limpieza_release": "2026-12-25",
@@ -18025,7 +17988,6 @@
   "bot:video_matias-zucchi_my0udaqiilka_01.mp4": "2026-12-24T01:00:24.000Z",
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
-  "entrevistas:job00352": "2026-11-25T21:00:19.000Z",
   "entrevistas:job00353": "2026-11-26T17:00:19.000Z",
   "entrevistas:job00354": "2026-11-26T17:40:13.000Z",
   "entrevistas:job00355": "2026-11-26T18:20:14.000Z",
