@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 25/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 25/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-25)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 25/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,15 @@ Actualizado: 25/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (2 esperando)
+- X · Reels policiales · Hallaron el cuerpo del hombre buscado en el río Salto este viernes — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Reels policiales · Dos aprehendidos y destrozos tras una pelea a la salida de un boliche en Bragado — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T20:20 recibido entrevistas:job00457|tiktok 
-- 2026-12-24T20:20 enviado bot:video_claudia_my1xfz7k9ers_01.mp4|x 
 - 2026-12-24T20:20 enviado entrevistas:job00456|x 
 - 2026-12-24T20:20 programado entrevistas:job00457|x 
 - 2026-12-24T21:00 programado bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok 
@@ -59,3 +59,5 @@ Actualizado: 25/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-25T02:40 recibido policiales:https://elnuevocronista.com/encargaron-comida-man 
 - 2026-12-25T02:40 enviado policiales:https://bragadoesnoticia.com.ar/atropello-una-muj 
 - 2026-12-25T09:00 vencido policiales:https://elnuevocronista.com/encargaron-comida-man espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-26T02:20 recibido policiales:https://losprincipios.com.ar/2026/12/25/fue-halla 
+- 2026-12-26T02:20 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/25/ 
