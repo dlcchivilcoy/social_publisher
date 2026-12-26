@@ -5095,43 +5095,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00429.mp4",
    "viral": false
   },
-  "entrevistas:job00429|x": {
-   "actualizado": "2026-12-16T21:00:19.000Z",
-   "buffer_id": "6b22ede15ee1b74468d5a0be",
-   "clave": "entrevistas:job00429|x",
-   "creado": "2026-12-16T20:00:32.000Z",
-   "dueAt": "2026-12-16T20:02:00.000Z",
-   "enviado": "2026-12-16T20:06:39.102Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-16T20:00:32.000Z",
-   "id": "entrevistas:job00429",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2133292741517803805",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 46,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:desafio-hacer-improvisacion-laura-lemme-teatro",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Laura Lemme: El desafío de hacer teatro de improvisación\n\nLaura Lemme, integrante del elenco Impro y Aparte de Chivilcoy, explica por qué la improvisación teatral exige un timing único que no se logra con guiones tradicionales.\n\nhttps://youtu.be/clDryXV1c4w",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Laura Lemme: El desafío de hacer teatro de improvisación",
-   "urgente": false,
-   "vence": "2026-12-16T22:00:32.000Z",
-   "video_bytes": 32250134,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00429.mp4",
-   "viral": false
-  },
   "entrevistas:job00430|tiktok": {
    "actualizado": "2026-12-17T22:40:13.000Z",
    "buffer_id": "6b244d9c7d760e3e98631461",
@@ -16392,7 +16355,6 @@
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-16 18",
    "2026-12-16 21",
    "2026-12-17 10",
    "2026-12-17 18",
@@ -16421,7 +16383,8 @@
    "2026-12-25 10",
    "2026-12-25 18",
    "2026-12-25 21",
-   "2026-12-26 10"
+   "2026-12-26 10",
+   "2026-12-26 18"
   ]
  },
  "ultima_limpieza_release": "2026-12-26",
