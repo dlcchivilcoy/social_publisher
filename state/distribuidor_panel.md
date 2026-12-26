@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 26/12/2026 16:40 (hora AR) · ACTIVO
+Actualizado: 26/12/2026 17:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-26)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 26/12/2026 16:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -17,7 +17,7 @@ Actualizado: 26/12/2026 16:40 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 10 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 42.5 · likes 0
+- X · Recortes de entrevistas: 28 con métricas · mediana vistas/impresiones 42.5 · likes 0
 - X · Reels del bot: 10 con métricas · mediana vistas/impresiones 77 · likes 0
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 86 · likes 0
 - X · Notas web: 71 con métricas · mediana vistas/impresiones 32 · likes 0
@@ -34,8 +34,6 @@ Actualizado: 26/12/2026 16:40 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T21:00 programado entrevistas:job00454|tiktok 
-- 2026-12-24T21:00 programado entrevistas:job00453|tiktok 
 - 2026-12-24T21:20 enviado bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok 
 - 2026-12-24T21:20 enviado entrevistas:job00457|x 
 - 2026-12-24T22:20 enviado entrevistas:job00455|tiktok 
@@ -59,3 +57,5 @@ Actualizado: 26/12/2026 16:40 (hora AR) · ACTIVO
 - 2026-12-26T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/25/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-26T19:40 recibido web:acedef4e-8507-488b-ad00-ee00c6ab4aac|x 
 - 2026-12-26T19:40 depurado web:acedef4e-8507-488b-ad00-ee00c6ab4aac|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-26T20:00 recibido web:555b7ee7-1595-401d-95bc-f99990d139b9|x 
+- 2026-12-26T20:00 depurado web:555b7ee7-1595-401d-95bc-f99990d139b9|x de la web, a X solo van las notas del diario de la mañana

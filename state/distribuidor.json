@@ -2683,6 +2683,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/otro-mes-sin-respuestas-chivilcoy-vecinos-del-barrio-san-ceferino-3",
    "volanta": "Otro mes sin respuestas"
   },
+  "web:555b7ee7-1595-401d-95bc-f99990d139b9": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: El Municipio aclaró su postura tras el rechazo a las guardias veterinarias CHIVILCOY.– Desde la Dirección de Gobierno elevaron un comunicado a los vecinos por un proyecto de Fuerza Patria sobre urgencias veterinarias, el cual fue rechazado en el Concejo Deliberante local. En Chivilcoy, las políticas públicas de bienestar y protección animal son una cuestión de Estado municipal. El proyecto que fue denegado en la sesión pasada no es novedoso: tuvo tratamiento en recientes...",
+   "generado": "2026-12-26T19:45:46.261Z",
+   "id": "web:555b7ee7-1595-401d-95bc-f99990d139b9",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_b6c37d590d964dcd94816ba95a357d48~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-el-municipio-aclaro-su-postura-tras-el",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El Municipio aclaró su postura tras el rechazo a las guardias veterinarias",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-politica-chivilcoy-el-municipio-aclaro-su-postura-tras-el",
+   "volanta": "Chivilcoy · Política"
+  },
   "web:56281646-9f58-4a6b-b224-eb03f1ffda32": {
    "categoria": "",
    "descripcion": "Chivilcoy: Telemedicina: consultas online durante las 24 horas y tótems para ampliar el acceso a la salud CHIVILCOY.– El esquema local combina atención remota las 24 horas con puestos presenciales en la ciudad cabecera y localidades rurales, mientras el Dr. Claudio Zin destacó el rol de los tótems y la prevención de fin de año. El sistema de telemedicina del Partido de Chivilcoy busca acortar tiempos de espera, descomprimir guardias y facilitar el contacto con profesionales de la salud sin...",
@@ -4998,43 +5017,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00427.mp4",
    "viral": false
   },
-  "entrevistas:job00427|x": {
-   "actualizado": "2026-12-16T19:40:39.000Z",
-   "buffer_id": "6b22db1af9e71677b4f98280",
-   "clave": "entrevistas:job00427|x",
-   "creado": "2026-12-16T18:40:25.000Z",
-   "dueAt": "2026-12-16T18:42:56.000Z",
-   "enviado": "2026-12-16T18:43:09.175Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-16T18:40:25.000Z",
-   "id": "entrevistas:job00427",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2133271728306389243",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 61,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:equipar-error-gimnasio-manuel-zunino",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Manuel Zunino: El error al equipar un gimnasio\n\nManuel Zunino, titular de Entretiempo Materiales Deportivos en Chivilcoy, advirtió sobre el malgasto de dinero al elegir materiales de entrenamiento sin asesoramiento profesional.\n\nhttps://youtu.be/fwdLmjnryCw",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Manuel Zunino: El error al equipar un gimnasio",
-   "urgente": false,
-   "vence": "2026-12-16T20:40:25.000Z",
-   "video_bytes": 24130699,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00427.mp4",
-   "viral": false
-  },
   "entrevistas:job00428|tiktok": {
    "actualizado": "2026-12-16T22:20:14.000Z",
    "buffer_id": "6b22fbed8a10d733170abfff",
@@ -5070,43 +5052,6 @@
    "titulo": "Gerardo Garófalo: Cierres y más demanda de ayuda en Chivilcoy",
    "urgente": false,
    "vence": "2026-12-18T19:00:18.000Z",
-   "video_bytes": 7305313,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00428.mp4",
-   "viral": false
-  },
-  "entrevistas:job00428|x": {
-   "actualizado": "2026-12-16T19:40:39.000Z",
-   "buffer_id": "6b22dfdc95cc2090e9e1ba60",
-   "clave": "entrevistas:job00428|x",
-   "creado": "2026-12-16T19:00:18.000Z",
-   "dueAt": "2026-12-16T19:02:27.000Z",
-   "enviado": "2026-12-16T19:08:34.647Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-16T19:00:18.000Z",
-   "id": "entrevistas:job00428",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2133278126641688606",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 21,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:ayuda-chivilcoy-cierres-demanda-garofalo-gerardo",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Gerardo Garófalo: Cierres y más demanda de ayuda en Chivilcoy\n\nGerardo Garófalo advirtió sobre la pérdida de empleos por cierres en Chivilcoy. Señaló que sectores de clase media hacen fila para pedir alimentos ante la falta de respuestas.\n\nhttps://youtu.be/jUntuP_1xTA",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Gerardo Garófalo: Cierres y más demanda de ayuda en Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-16T21:00:18.000Z",
    "video_bytes": 7305313,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00428.mp4",
    "viral": false
@@ -9903,6 +9848,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:555b7ee7-1595-401d-95bc-f99990d139b9|x": {
+   "actualizado": "2026-12-26T20:00:25.000Z",
+   "buffer_id": "",
+   "clave": "web:555b7ee7-1595-401d-95bc-f99990d139b9|x",
+   "creado": "2026-12-26T20:00:20.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-26T19:45:46.261Z",
+   "id": "web:555b7ee7-1595-401d-95bc-f99990d139b9",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-el-municipio-aclaro-su-postura-tras-el",
+   "noticia": "nota:chivilcoy-politica-chivilcoy-el-municipio-aclaro-su-postura-tras-el",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: El Municipio aclaró su postura tras el rechazo a las guardias veterinarias\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-el-municipio-aclaro-su-postura-tras-el",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El Municipio aclaró su postura tras el rechazo a las guardias veterinarias",
+   "urgente": false,
+   "vence": "2026-12-26T23:45:46.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:56281646-9f58-4a6b-b224-eb03f1ffda32|x": {
    "actualizado": "2026-12-22T10:40:32.000Z",
    "buffer_id": "6b2a3e032d3c6270e2bd275f",
@@ -12272,18 +12244,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:c68500bb-06c4-428a-8cbb-c13aa3b27944|x",
-   "cuando": "2026-12-17T10:00:20.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
-  {
-   "clave": "web:eca02e20-8222-4516-975f-ddc0f1693e63|x",
-   "cuando": "2026-12-17T10:00:20.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
   {
    "clave": "web:5749e7c0-d563-4dea-b469-6b729f218f35|x",
    "cuando": "2026-12-17T10:00:24.000Z",
@@ -16414,6 +16374,20 @@
    "cuando": "2026-12-26T19:40:26.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:555b7ee7-1595-401d-95bc-f99990d139b9|x",
+   "cuando": "2026-12-26T20:00:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:555b7ee7-1595-401d-95bc-f99990d139b9|x",
+   "cuando": "2026-12-26T20:00:25.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -16877,6 +16851,7 @@
   "web:52a28f77-a860-462f-af2d-79aa96ef1597": "2026-12-02T09:19:27.000Z",
   "web:5435be82-97d9-475e-81eb-78651627db55": "2026-11-30T18:40:13.000Z",
   "web:54f88131-67e0-4065-a74d-4572887c4a5c": "2026-12-24T09:05:14.000Z",
+  "web:555b7ee7-1595-401d-95bc-f99990d139b9": "2026-12-26T20:00:20.000Z",
   "web:558f0d94-273c-4721-81b6-81b89b26deeb": "2026-12-02T09:19:27.000Z",
   "web:55b73e13-b51e-4a1e-86c4-e55e154ac0f0": "2026-12-15T09:05:19.000Z",
   "web:560c35a9-e513-4d0e-8c1d-2d0990bc98d1": "2026-12-05T00:00:20.000Z",
