@@ -2797,25 +2797,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/tragedia-en-el-corredor-vial-chivilcoy-fin-de-semana-luctuoso-en-la",
    "volanta": "Tragedia en el corredor vial"
   },
-  "web:6894e5f8-a7ca-4943-830a-26af430585b8": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Hugo Kübler llamó a respetar el voto ciudadano frente a los vaticinios políticos CHIVILCOY.– Ante expresiones y pronósticos de referentes políticos que vaticinan distintos escenarios en torno a decisiones que solo le corresponden al intendente Guillermo Britos, el director de Gobierno, Hugo Kübler, llevó claridad a la comunidad y apuntó contra los \"gurúes\" políticos locales ante versiones sobre el futuro de la gestión. El funcionario salió al cruce de las distintas manifestaciones...",
-   "generado": "2026-12-16T15:56:32.158Z",
-   "id": "web:6894e5f8-a7ca-4943-830a-26af430585b8",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_2642e8042dc24cc79eaff2575ab3fa0f~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-hugo-kubler-llamo-a-respetar-el-voto",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Hugo Kübler llamó a respetar el voto ciudadano frente a los vaticinios políticos",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-politica-chivilcoy-hugo-kubler-llamo-a-respetar-el-voto",
-   "volanta": "Chivilcoy · Política"
-  },
   "web:6d6274df-451b-41e6-9e27-c9e86878d37f": {
    "categoria": "",
    "descripcion": "Cerámica Argentina y Huracán representarán a Chivilcoy en la Copa Federación Norte 2027 Ambos clubes locales ultiman detalles para el inicio del tradicional certamen estival, previsto para el fin de semana del 23 y 24 de enero. Además de la puesta a punto para la temporada local, el torneo otorga una plaza para el Regional Federal Amateur 2027.El fútbol de Chivilcoy ya tiene confirmada su doble representación para la Copa Federación Norte de Fútbol 2027, el certamen organizado por la...",
@@ -10211,33 +10192,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:6894e5f8-a7ca-4943-830a-26af430585b8|x": {
-   "actualizado": "2026-12-16T16:00:30.000Z",
-   "buffer_id": "",
-   "clave": "web:6894e5f8-a7ca-4943-830a-26af430585b8|x",
-   "creado": "2026-12-16T16:00:21.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-12-16T15:56:32.158Z",
-   "id": "web:6894e5f8-a7ca-4943-830a-26af430585b8",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-hugo-kubler-llamo-a-respetar-el-voto",
-   "noticia": "nota:chivilcoy-politica-chivilcoy-hugo-kubler-llamo-a-respetar-el-voto",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Hugo Kübler llamó a respetar el voto ciudadano frente a los vaticinios políticos\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-hugo-kubler-llamo-a-respetar-el-voto",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Hugo Kübler llamó a respetar el voto ciudadano frente a los vaticinios políticos",
-   "urgente": false,
-   "vence": "2026-12-16T19:56:32.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:6d6274df-451b-41e6-9e27-c9e86878d37f|x": {
    "actualizado": "2026-12-21T12:40:20.000Z",
    "buffer_id": "6b290217e7de651886ba4f9f",
@@ -16975,7 +16929,6 @@
   "web:28f7dcc8-cc5e-4501-96d2-17e131389a1c": "2026-12-24T00:40:35.000Z",
   "web:28fcf2c2-34c5-4f5d-8ca8-4c4948bcb7ed": "2026-12-04T16:00:22.000Z",
   "web:29303d1b-0a8b-4f39-a3d3-cc14ae039939": "2026-12-21T09:05:22.000Z",
-  "web:29486b4a-cb57-4e22-902c-589d7ff385b1": "2026-11-26T16:00:22.000Z",
   "web:296a3fec-a530-409a-bdc1-d1839b804ea1": "2026-12-15T09:05:19.000Z",
   "web:29fcf1e5-fe71-4235-8810-0c7987612db8": "2026-12-16T16:40:15.000Z",
   "web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5": "2026-12-18T09:06:29.000Z",
