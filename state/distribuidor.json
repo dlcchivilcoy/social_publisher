@@ -1005,6 +1005,32 @@
    "volanta": "Siniestro vial en Bragado",
    "youtube_url": "https://youtube.com/shorts/gX7EXgZ1ZGM"
   },
+  "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": {
+   "categoria": "otro_policial",
+   "descripcion": "El conductor perdió el control de su Peugeot 208 en la zona de Barrera y San Martín. No hubo heridos y le realizaron el test de alcoholemia.",
+   "distancia_km": 49.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-26T02:31:15.000Z",
+   "id": "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/",
+   "localidad": "Bragado",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-joven-choco-contra-una-columna-y-resulto-ileso-db436c",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 4,
+   "radio_ok": true,
+   "texto_tiktok": "Un automovilista protagonizó un siniestro vial esta mañana en las inmediaciones de las calles Barrera y San Martín.\n\nEl conductor perdió el control de su Peugeot 208 y terminó impactando de lleno contra una columna del tendido de fibra óptica.\n\nPersonal de Tránsito se hizo presente en el lugar para realizar los peritajes y el test de alcoholemia correspondiente.\n\nAfortunadamente no se registraron personas heridas ni otros vehículos involucrados en el hecho.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #SiniestroVial #Tránsito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Chocó contra una columna de fibra óptica y salió ileso",
+   "urgente": false,
+   "video_bytes": 99710,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-26_0134_07_bragado_choc-contra-una-columna-de-fib.mp4",
+   "volanta": "Choque en Bragado",
+   "youtube_url": "https://youtube.com/shorts/yyHzOuTxYkk"
+  },
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": {
    "categoria": "otro_policial",
    "descripcion": "El siniestro ocurrió este miércoles por la noche en el acceso Juan Domingo Perón. La moto que conducía el adolescente impactó contra una camioneta Toyota Hilux. El chico debió ser trasladado al hospital local.",
@@ -1626,32 +1652,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_10_chacabuco_accidente-demorado-y-agresione.mp4",
    "volanta": "Madrugada agitada en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/x8mKcpYBcO0"
-  },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/menor-accidentada-en-un-barrio.html": {
-   "categoria": "otro_policial",
-   "descripcion": "Una menor y su madre debieron ser trasladadas en ambulancia por el SAME al nosocomio local tras sufrir una caída en la motocicleta en la que circulaban.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-16T02:04:49.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/menor-accidentada-en-un-barrio.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-nena-de-2-anos-y-su-madre-hospitalizadas-tras-8f9844",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Una nena de 2 años y su mamá de 22 años, de apellido Astudillo, sufrieron un accidente de tránsito al caer de la moto en la que circulaban por la ciudad de Chacabuco.\n\nEl hecho se registró durante la tarde en las inmediaciones de las calles Ituzaingó y Mateo Muro, cuando por motivos que se tratan de establecer el rodado de 110 cc terminó sobre el pavimento.\n\nComo consecuencia del impacto, ambas ocupantes requirieron asistencia médica y fueron trasladadas de urgencia al hospital local en una ambulancia del SAME.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #AccidenteEnMoto #BuenosAires",
-   "tipo": "video",
-   "titulo": "Una nena de 2 años y su mamá hospitalizadas tras caer de una moto",
-   "urgente": false,
-   "video_bytes": 82064,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-16_0137_01_chacabuco_una-nena-de-2-a-os-y-su-mam-ho.mp4",
-   "volanta": "Accidente vial en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/A_KMWbFo8s4"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html": {
    "categoria": "robo",
@@ -3342,25 +3342,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/cfp-n-401-chivilcoy-sebastian-garcia-expreso-que-el-establecimiento",
    "volanta": "CFP Nº 401"
-  },
-  "web:95638ded-8f63-4586-b101-15df2c345063": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Mal olor en la ciudad y las diez teorías de los vecinos Mal olor en Chivilcoy: las diez teorías de los vecinos mientras esperan explicaciones de Medio Ambiente. Los comentarios en las redes de Diario La Campaña y Radio del Centro reflejan molestias en distintos barrios. Cloacas, actividad avícola y granos en descomposición aparecen entre las posibles causas que plantean los vecinos. Hasta el momento, no hay una explicación pública de las autoridades de Medio Ambiente sobre el...",
-   "generado": "2026-12-16T02:20:18.673Z",
-   "id": "web:95638ded-8f63-4586-b101-15df2c345063",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_6ca226e78c644baabe6205072213561e~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-mal-olor-en-la-ciudad-y-las-diez-teorias",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Mal olor en la ciudad y las diez teorías de los vecinos",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-sociedad-chivilcoy-mal-olor-en-la-ciudad-y-las-diez-teorias",
-   "volanta": "Chivilcoy · Sociedad"
   },
   "web:994a4234-4a1e-46cd-8e99-3246ac05b538": {
    "categoria": "",
@@ -7874,6 +7855,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-25_0135_01_bragado_una-mujer-de-70-a-os-fue-atrop.mp4",
    "viral": false
   },
+  "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/|x": {
+   "actualizado": "2026-12-26T02:40:19.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/|x",
+   "creado": "2026-12-26T02:40:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-26T02:31:15.000Z",
+   "id": "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-joven-choco-contra-una-columna-y-resulto-ileso-db436c",
+   "noticia": "nota:bragado-un-joven-choco-contra-una-columna-y-resulto-ileso-db436c",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 4,
+   "texto": "Chocó contra una columna de fibra óptica y salió ileso\n\nEl conductor perdió el control de su Peugeot 208 en la zona de Barrera y San Martín. No hubo heridos y le realizaron el test de alcoholemia.\n\nhttps://www.diariolacampaña.com.ar/n/bragado-un-joven-choco-contra-una-columna-y-resulto-ileso-db436c",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Chocó contra una columna de fibra óptica y salió ileso",
+   "urgente": false,
+   "vence": "2026-12-26T04:31:15.000Z",
+   "video_bytes": 99710,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-26_0134_07_bragado_choc-contra-una-columna-de-fib.mp4",
+   "viral": false
+  },
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/|x": {
    "actualizado": "2026-12-24T09:00:24.000Z",
    "buffer_id": "6b2c816e03970872cc94ab14",
@@ -8599,43 +8608,6 @@
    "vence": "2026-12-20T04:46:40.000Z",
    "video_bytes": 105685,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_10_chacabuco_accidente-demorado-y-agresione.mp4",
-   "viral": false
-  },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/menor-accidentada-en-un-barrio.html|x": {
-   "actualizado": "2026-12-16T02:40:16.000Z",
-   "buffer_id": "6b21f57011a78920f85d75e3",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/menor-accidentada-en-un-barrio.html|x",
-   "creado": "2026-12-16T02:20:23.000Z",
-   "dueAt": "2026-12-16T02:23:10.000Z",
-   "enviado": "2026-12-16T02:23:18.352Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-16T02:04:49.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/menor-accidentada-en-un-barrio.html",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2133025141491720703",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 61,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-nena-de-2-anos-y-su-madre-hospitalizadas-tras-8f9844",
-   "noticia": "nota:chacabuco-una-nena-de-2-anos-y-su-madre-hospitalizadas-tras-8f9844",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Una nena de 2 años y su mamá hospitalizadas tras caer de una moto\n\nUna menor y su madre debieron ser trasladadas en ambulancia por el SAME al nosocomio local tras sufrir una caída en la motocicleta en la que circulaban.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-una-nena-de-2-anos-y-su-madre-hospitalizadas-tras-8f9844",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Una nena de 2 años y su mamá hospitalizadas tras caer de una moto",
-   "urgente": false,
-   "vence": "2026-12-16T04:04:49.000Z",
-   "video_bytes": 82064,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-16_0137_01_chacabuco_una-nena-de-2-a-os-y-su-mam-ho.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html|x": {
@@ -11529,33 +11501,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:95638ded-8f63-4586-b101-15df2c345063|x": {
-   "actualizado": "2026-12-16T02:20:32.000Z",
-   "buffer_id": "",
-   "clave": "web:95638ded-8f63-4586-b101-15df2c345063|x",
-   "creado": "2026-12-16T02:20:23.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-12-16T02:20:18.673Z",
-   "id": "web:95638ded-8f63-4586-b101-15df2c345063",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-mal-olor-en-la-ciudad-y-las-diez-teorias",
-   "noticia": "nota:chivilcoy-sociedad-chivilcoy-mal-olor-en-la-ciudad-y-las-diez-teorias",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: Mal olor en la ciudad y las diez teorías de los vecinos\n\nVecinos de distintos barrios esperan explicaciones de Medio Ambiente ante el hedor. Cloacas, actividad avícola y granos en descomposición surgen entre las posibles causas planteadas.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-mal-olor-en-la-ciudad-y-las-diez-teorias",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Mal olor en la ciudad y las diez teorías de los vecinos",
-   "urgente": false,
-   "vence": "2026-12-16T06:20:18.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:994a4234-4a1e-46cd-8e99-3246ac05b538|x": {
    "actualizado": "2026-12-24T11:00:28.000Z",
    "buffer_id": "6b2ce070f4651c6202e80b37",
@@ -13444,13 +13389,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b23a629965f1ed12f2251d5",
-   "clave": "web:7611107a-0840-4985-8ff8-e000b953223e|x",
-   "cuando": "2026-12-17T09:06:49.000Z",
-   "dueAt": "2026-12-17T10:10:49.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b23a629965f1ed12f2252c4",
    "clave": "web:5749e7c0-d563-4dea-b469-6b729f218f35|x",
@@ -17586,6 +17524,14 @@
    "evento": "recibido",
    "motivo": "",
    "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/|x",
+   "cuando": "2026-12-26T02:40:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
   }
  ],
  "tandas": {
@@ -17797,6 +17743,7 @@
   "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
+  "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": "2026-12-24T02:20:20.000Z",
   "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/": "2026-12-24T02:40:40.000Z",
   "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/": "2026-12-24T02:20:20.000Z",
@@ -17856,7 +17803,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/dos-salidas-de-bomberos-por-emergencias.html": "2026-11-28T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html": "2026-11-30T09:00:17.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/11/mas-datos-de-un-accidente-ocurrido-en.html": "2026-11-26T02:40:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html": "2026-12-18T02:20:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html": "2026-12-21T02:40:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": "2026-12-05T02:20:13.000Z",
@@ -18192,7 +18138,6 @@
   "web:a3d42149-dee5-45b1-afa6-b20f9760d616": "2026-11-26T22:40:15.000Z",
   "web:a3de0060-ca99-49da-81b3-d1332d640333": "2026-12-09T09:04:06.000Z",
   "web:a422d85e-f533-4299-ac23-3caa379ec2ad": "2026-11-26T09:06:23.000Z",
-  "web:a47c8a2a-b376-4038-9b42-02e8ecd93f81": "2026-11-26T02:40:14.000Z",
   "web:a4823f3c-46dd-4a8c-9a71-501999b7f1fe": "2026-12-07T09:03:19.000Z",
   "web:a49488b6-766f-4e7e-aab2-f0568dce9d31": "2026-12-24T01:20:17.000Z",
   "web:a4a04ee6-55d3-4816-a910-3d557e4de19f": "2026-12-23T09:05:45.000Z",
@@ -18260,7 +18205,6 @@
   "web:c5b04ac6-c15f-4e18-ba6b-84d4602024ed": "2026-12-18T09:06:29.000Z",
   "web:c66c0930-d138-4fc8-8d12-3e032d463aa5": "2026-11-27T09:04:17.000Z",
   "web:c68500bb-06c4-428a-8cbb-c13aa3b27944": "2026-12-17T09:05:55.000Z",
-  "web:c7200b69-c4a4-4390-8574-2b79c3aead55": "2026-11-26T02:40:14.000Z",
   "web:c7803730-d1f6-4094-be6c-3946d5eb85f8": "2026-12-14T09:03:59.000Z",
   "web:c8d16215-9c51-486c-93a5-c5813d004100": "2026-12-14T12:40:26.000Z",
   "web:c91bc088-0d49-4f4c-a169-e379e875c3c6": "2026-11-30T09:07:10.000Z",
