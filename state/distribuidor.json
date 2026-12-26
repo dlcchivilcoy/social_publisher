@@ -265,27 +265,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_564e8498bb693212.mp4",
    "youtube_url": "https://www.youtube.com/shorts/Efpa2JZRWGg"
   },
-  "entrevistas:job00425": {
-   "descripcion": "La concejal Rosario Galland presentó un proyecto de ordenanza para crear un régimen de control municipal sobre obras de vivienda en Chivilcoy. Busca auditar las construcciones mixtas y evitar casos donde los vecinos pierdan sus ahorros como en el Barrio Federación.",
-   "duracion_seg": null,
-   "entrevistado": "Rosario Galland",
-   "generado": "2026-12-16T17:20:15.000Z",
-   "id": "entrevistas:job00425",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Rosario Galland y su proyecto de control de viviendas en Chivilcoy",
-   "urgente": false,
-   "video_bytes": 29225750,
-   "video_mb": 27.9,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00425.mp4",
-   "youtube_url": "https://youtu.be/4JynFMX4uMg"
-  },
   "entrevistas:job00430": {
    "descripcion": "Rubén Cruz, director de la Escuela de Educación Técnica N°1 de Chivilcoy, advirtió sobre la falta de presupuesto y remarcó que las escuelas técnicas no representan un gasto sino una inversión para el futuro.",
    "duracion_seg": null,
@@ -4881,45 +4860,6 @@
    "vence": "2026-12-24T04:33:26.000Z",
    "video_bytes": 6354290,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_564e8498bb693212.mp4",
-   "viral": false
-  },
-  "entrevistas:job00425|tiktok": {
-   "actualizado": "2026-12-16T23:20:15.000Z",
-   "buffer_id": "6b22fc0a749bf374db600c31",
-   "categoria": "",
-   "clave": "entrevistas:job00425|tiktok",
-   "creado": "2026-12-16T17:20:15.000Z",
-   "dueAt": "2026-12-16T22:23:01.000Z",
-   "enviado": "2026-12-16T22:24:58.563Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-16T17:20:15.000Z",
-   "id": "entrevistas:job00425",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7720030943767006472",
-   "metricas": {
-    "averageTimeWatched": 8.44,
-    "comments": 0,
-    "engagementRate": 0.61,
-    "reach": 12,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 28.68,
-    "views": 165
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Rosario Galland y su proyecto de control de viviendas en Chivilcoy\n\nLa concejal Rosario Galland presentó un proyecto de ordenanza para crear un régimen de control municipal sobre obras de vivienda en Chivilcoy. Busca auditar las construcciones mixtas y evitar casos donde los vecinos pierdan sus ahorros como en el Barrio Federación.\n\nhttps://youtu.be/4JynFMX4uMg\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Rosario Galland y su proyecto de control de viviendas en Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-18T17:20:15.000Z",
-   "video_bytes": 29225750,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00425.mp4",
    "viral": false
   },
   "entrevistas:job00430|tiktok": {
