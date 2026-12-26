@@ -4033,11 +4033,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 69,
+  "con_metricas": 41,
   "disponible": true,
-  "enviados": 69,
+  "enviados": 41,
   "motivo": "",
-  "visto": "2026-12-25T18:00:41.000Z"
+  "visto": "2026-12-26T18:20:18.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -4204,14 +4204,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722872381991030017",
    "metricas": {
-    "averageTimeWatched": 5.12,
+    "averageTimeWatched": 5.08,
     "comments": 0,
-    "engagementRate": 0.55,
-    "reach": 0,
+    "engagementRate": 0.54,
+    "reach": 346,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 51.38,
-    "views": 365
+    "totalTimeWatched": 51.77,
+    "views": 372
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-firmaron-un-convenio-entre",
    "origen": "bot",
@@ -4245,7 +4245,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 81,
+    "impressions": 83,
     "reactions": 0,
     "reposts": 0
    },
@@ -4280,14 +4280,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722979465625603348",
    "metricas": {
-    "averageTimeWatched": 3.88,
+    "averageTimeWatched": 3.86,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 64,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 37.65,
-    "views": 366
+    "totalTimeWatched": 38.82,
+    "views": 380
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
    "origen": "bot",
@@ -4321,7 +4321,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 22,
+    "impressions": 27,
     "reactions": 0,
     "reposts": 0
    },
@@ -4584,14 +4584,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722608314915310866",
    "metricas": {
-    "averageTimeWatched": 3.55,
+    "averageTimeWatched": 3.57,
     "comments": 0,
-    "engagementRate": 1.89,
-    "reach": 101,
-    "reactions": 9,
+    "engagementRate": 2.1,
+    "reach": 475,
+    "reactions": 10,
     "shares": 0,
-    "totalTimeWatched": 33.07,
-    "views": 475
+    "totalTimeWatched": 33.47,
+    "views": 477
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-independiente-cerro-su-24-temporada-de",
    "origen": "bot",
@@ -4663,11 +4663,11 @@
     "averageTimeWatched": 3.78,
     "comments": 0,
     "engagementRate": 0.28,
-    "reach": 0,
+    "reach": 354,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 34.73,
-    "views": 356
+    "totalTimeWatched": 35.28,
+    "views": 361
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-bomberos-y-el-parque-industrial",
    "origen": "bot",
@@ -4701,7 +4701,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 92,
+    "impressions": 95,
     "reactions": 0,
     "reposts": 0
    },
@@ -4738,12 +4738,12 @@
    "metricas": {
     "averageTimeWatched": 3.84,
     "comments": 0,
-    "engagementRate": 1.15,
-    "reach": 0,
+    "engagementRate": 1.13,
+    "reach": 519,
     "reactions": 6,
     "shares": 0,
-    "totalTimeWatched": 37.15,
-    "views": 523
+    "totalTimeWatched": 37.57,
+    "views": 529
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-salud-chivilcoy-patricia-mangino-destaco-las-mejoras-en-el",
    "origen": "bot",
@@ -4777,7 +4777,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 72,
+    "impressions": 75,
     "reactions": 0,
     "reposts": 0
    },
@@ -4812,14 +4812,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722856369656810773",
    "metricas": {
-    "averageTimeWatched": 4.39,
+    "averageTimeWatched": 4.37,
     "comments": 0,
-    "engagementRate": 1.51,
-    "reach": 0,
+    "engagementRate": 1.49,
+    "reach": 460,
     "reactions": 7,
     "shares": 0,
-    "totalTimeWatched": 39.45,
-    "views": 464
+    "totalTimeWatched": 39.62,
+    "views": 469
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-cultura-chivilcoy-el-teatro-la-cueva-recibio-nuevo",
    "origen": "bot",
@@ -4853,7 +4853,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 77,
+    "impressions": 79,
     "reactions": 0,
     "reposts": 0
    },
@@ -6643,14 +6643,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722633976162045204",
    "metricas": {
-    "averageTimeWatched": 4.03,
+    "averageTimeWatched": 4.06,
     "comments": 0,
     "engagementRate": 0.24,
-    "reach": 35,
+    "reach": 411,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 41.37,
-    "views": 414
+    "totalTimeWatched": 42.2,
+    "views": 421
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6719,14 +6719,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722628659525209364",
    "metricas": {
-    "averageTimeWatched": 4.77,
+    "averageTimeWatched": 4.76,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 37,
+    "reach": 148,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 16.92,
-    "views": 148
+    "totalTimeWatched": 16.97,
+    "views": 149
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6795,14 +6795,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722623708870872341",
    "metricas": {
-    "averageTimeWatched": 5.99,
+    "averageTimeWatched": 5.93,
     "comments": 0,
-    "engagementRate": 1.03,
-    "reach": 56,
+    "engagementRate": 1.01,
+    "reach": 483,
     "reactions": 5,
     "shares": 0,
-    "totalTimeWatched": 56.47,
-    "views": 485
+    "totalTimeWatched": 56.92,
+    "views": 493
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6835,8 +6835,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0.71,
-    "impressions": 140,
+    "engagementRate": 0.69,
+    "impressions": 145,
     "reactions": 1,
     "reposts": 0
    },
@@ -6871,14 +6871,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722618307467070772",
    "metricas": {
-    "averageTimeWatched": 4.62,
+    "averageTimeWatched": 4.59,
     "comments": 0,
     "engagementRate": 0.78,
-    "reach": 57,
+    "reach": 511,
     "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 44.4,
-    "views": 513
+    "totalTimeWatched": 44.45,
+    "views": 516
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6912,7 +6912,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 97,
+    "impressions": 107,
     "reactions": 0,
     "reposts": 0
    },
@@ -6947,14 +6947,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722613252588326145",
    "metricas": {
-    "averageTimeWatched": 3.01,
+    "averageTimeWatched": 3,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 52,
+    "reach": 270,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 22.08,
-    "views": 272
+    "totalTimeWatched": 22.12,
+    "views": 274
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6988,7 +6988,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 37,
+    "impressions": 39,
     "reactions": 0,
     "reposts": 0
    },
@@ -7023,14 +7023,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7723005024833391893",
    "metricas": {
-    "averageTimeWatched": 5.55,
+    "averageTimeWatched": 6.68,
     "comments": 0,
-    "engagementRate": 0.86,
-    "reach": 0,
-    "reactions": 2,
+    "engagementRate": 0.78,
+    "reach": 25,
+    "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 24.23,
-    "views": 233
+    "totalTimeWatched": 62.73,
+    "views": 511
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7064,7 +7064,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 21,
+    "impressions": 22,
     "reactions": 0,
     "reposts": 0
    },
@@ -7099,14 +7099,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722999872386829586",
    "metricas": {
-    "averageTimeWatched": 4.82,
+    "averageTimeWatched": 4.9,
     "comments": 2,
-    "engagementRate": 1.68,
-    "reach": 0,
+    "engagementRate": 0.96,
+    "reach": 41,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 25.22,
-    "views": 238
+    "totalTimeWatched": 47.07,
+    "views": 416
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7140,7 +7140,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 30,
+    "impressions": 36,
     "reactions": 0,
     "reposts": 0
    },
@@ -7175,14 +7175,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722994655595384071",
    "metricas": {
-    "averageTimeWatched": 5.52,
+    "averageTimeWatched": 6,
     "comments": 0,
-    "engagementRate": 1.03,
-    "reach": 0,
-    "reactions": 3,
+    "engagementRate": 1.16,
+    "reach": 48,
+    "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 45.3,
-    "views": 290
+    "totalTimeWatched": 59.12,
+    "views": 345
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7216,7 +7216,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 28,
+    "impressions": 40,
     "reactions": 0,
     "reposts": 0
    },
@@ -7251,14 +7251,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722989396923862293",
    "metricas": {
-    "averageTimeWatched": 3.91,
+    "averageTimeWatched": 4.45,
     "comments": 0,
-    "engagementRate": 2.25,
-    "reach": 0,
-    "reactions": 4,
+    "engagementRate": 1.65,
+    "reach": 58,
+    "reactions": 5,
     "shares": 0,
-    "totalTimeWatched": 12.83,
-    "views": 178
+    "totalTimeWatched": 24.75,
+    "views": 303
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7292,7 +7292,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 44,
+    "impressions": 54,
     "reactions": 0,
     "reposts": 0
    },
@@ -7327,14 +7327,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722984308557843732",
    "metricas": {
-    "averageTimeWatched": 6.72,
+    "averageTimeWatched": 6.74,
     "comments": 1,
-    "engagementRate": 1.67,
-    "reach": 0,
+    "engagementRate": 1.59,
+    "reach": 84,
     "reactions": 7,
     "shares": 0,
-    "totalTimeWatched": 62.87,
-    "views": 480
+    "totalTimeWatched": 66.17,
+    "views": 504
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7368,7 +7368,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 20,
+    "impressions": 31,
     "reactions": 0,
     "reposts": 0
    },
@@ -7405,7 +7405,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 121,
+    "impressions": 181,
     "reactions": 0,
     "reposts": 0
    },
@@ -7469,8 +7469,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 2.31,
-    "impressions": 173,
+    "engagementRate": 2.21,
+    "impressions": 181,
     "reactions": 0,
     "reposts": 0
    },
@@ -8475,10 +8475,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 14.52,
-    "impressions": 62,
-    "reactions": 4,
-    "reposts": 5
+    "engagementRate": 15.28,
+    "impressions": 72,
+    "reactions": 5,
+    "reposts": 6
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/sin-los-votos-necesarios-tension-institucional-en-chivilcoy-tras-el",
    "noticia": "nota:sin-los-votos-necesarios-tension-institucional-en-chivilcoy-tras-el",
@@ -9236,8 +9236,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5.26,
-    "impressions": 19,
+    "engagementRate": 5,
+    "impressions": 20,
     "reactions": 0,
     "reposts": 1
    },
@@ -9901,8 +9901,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5.88,
-    "impressions": 17,
+    "engagementRate": 5.56,
+    "impressions": 18,
     "reactions": 0,
     "reposts": 0
    },
@@ -10313,8 +10313,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 1,
-    "engagementRate": 14.29,
-    "impressions": 35,
+    "engagementRate": 15.79,
+    "impressions": 38,
     "reactions": 0,
     "reposts": 1
    },
@@ -10389,7 +10389,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 14,
+    "impressions": 15,
     "reactions": 0,
     "reposts": 0
    },
@@ -10647,10 +10647,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 18,
+    "engagementRate": 5,
+    "impressions": 20,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/aporte-mensual-bomberos-voluntarios-y-el-parque-industrial-de",
    "noticia": "nota:aporte-mensual-bomberos-voluntarios-y-el-parque-industrial-de",
@@ -11108,8 +11108,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 5,
-    "impressions": 20,
+    "engagementRate": 4.55,
+    "impressions": 22,
     "reactions": 1,
     "reposts": 0
    },
@@ -11785,7 +11785,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 49,
+    "impressions": 55,
     "reactions": 0,
     "reposts": 0
    },
@@ -11823,7 +11823,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 30,
+    "impressions": 33,
     "reactions": 0,
     "reposts": 0
    },
@@ -16507,7 +16507,6 @@
   "bot:video_matias-zucchi_my0udaqiilka_01.mp4": "2026-12-24T01:00:24.000Z",
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
-  "entrevistas:job00355": "2026-11-26T18:20:14.000Z",
   "entrevistas:job00356": "2026-11-26T19:00:17.000Z",
   "entrevistas:job00357": "2026-11-26T19:40:15.000Z",
   "entrevistas:job00358": "2026-11-27T16:40:13.000Z",
