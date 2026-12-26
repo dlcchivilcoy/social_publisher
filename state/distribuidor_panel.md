@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 26/12/2026 19:00 (hora AR) · ACTIVO
+Actualizado: 26/12/2026 19:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-26)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 26/12/2026 19:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 4 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -21,7 +21,7 @@ Actualizado: 26/12/2026 19:00 (hora AR) · ACTIVO
 - X · Reels del bot: 10 con métricas · mediana vistas/impresiones 77 · likes 0
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 86 · likes 0
 - X · Notas web: 71 con métricas · mediana vistas/impresiones 32 · likes 0
-- TikTok · Recortes de entrevistas: 33 con métricas · mediana vistas/impresiones 294 · likes 1
+- TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 308.5 · likes 1.5
 - TikTok · Reels del bot: 11 con métricas · mediana vistas/impresiones 469 · likes 4
 
 ## Cuota de la API de Buffer
@@ -30,12 +30,9 @@ Actualizado: 26/12/2026 19:00 (hora AR) · ACTIVO
 ## Cola propia (0 esperando)
 
 ## Errores recientes
-- TikTok · Manuel Zunino: El error al equipar un gimnasio — There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again.
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T22:20 enviado entrevistas:job00457|tiktok 
-- 2026-12-24T23:40 enviado entrevistas:job00453|tiktok 
 - 2026-12-24T23:40 enviado entrevistas:job00454|tiktok 
 - 2026-12-25T02:20 recibido policiales:https://bragadoesnoticia.com.ar/atropello-una-muj 
 - 2026-12-25T02:20 recibido policiales:https://www.bragadoinforma.com.ar/nota/31397/vuel el video da HTTP 404
@@ -59,3 +56,5 @@ Actualizado: 26/12/2026 19:00 (hora AR) · ACTIVO
 - 2026-12-26T21:20 recibido web:46d8af73-c8a9-4b83-b85c-f0f8f3fa74ff|x 
 - 2026-12-26T21:20 depurado web:e4aae5fd-301f-473f-bf0b-13fd01102b0e|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-26T21:20 depurado web:46d8af73-c8a9-4b83-b85c-f0f8f3fa74ff|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-26T22:20 recibido web:c62fee8f-7735-472b-b83b-3d1976037826|x 
+- 2026-12-26T22:20 depurado web:c62fee8f-7735-472b-b83b-3d1976037826|x de la web, a X solo van las notas del diario de la mañana
