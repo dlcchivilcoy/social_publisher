@@ -1523,32 +1523,6 @@
    "volanta": "Incendio en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/eRzJmnSXo3g"
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/hallazgo-sin-vida-en-un-barrio-de.html": {
-   "categoria": "desaparicion",
-   "descripcion": "Un hombre de 33 años, identificado como Diego Ismael Décima, fue encontrado sin vida esta tarde en una vivienda situada entre los barrios La Ilusión y Ubaldo Martínez. La policía y el SAME acudieron al lugar. Se inició un sumario por averiguación de causales de muerte.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-16T02:19:45.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/hallazgo-sin-vida-en-un-barrio-de.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-hallaron-sin-vida-a-un-hombre-de-33-anos-en-una-80a2eb",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "radio_ok": true,
-   "texto_tiktok": "Un vecino de 33 años fue hallado sin vida esta tarde en una vivienda de Chacabuco.\n\nEl cuerpo fue encontrado por un familiar en una propiedad ubicada entre los barrios La Ilusión y Ubaldo Martínez.\n\nTras el aviso, efectivos policiales y personal del SAME se presentaron en la escena para constatar la situación.\n\nLa justicia caratuló el hecho como averiguación de causales de muerte y se ordenó la realización de una autopsia.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
-   "tipo": "video",
-   "titulo": "Hallaron sin vida a un vecino de 33 años en una vivienda de Chacabuco",
-   "urgente": false,
-   "video_bytes": 114247,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-16_0137_02_chacabuco_hallaron-sin-vida-a-un-vecino-.mp4",
-   "volanta": "Hallazgo sin vida en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/YxUWydzL_hg"
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html": {
    "categoria": "incendio",
    "descripcion": "Los bomberos voluntarios acudieron esta tarde a combatir las llamas que afectaron a una maquinaria agrícola y a los sembradíos en una zona rural cercana a la Ruta 30.",
@@ -1652,32 +1626,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_10_chacabuco_accidente-demorado-y-agresione.mp4",
    "volanta": "Madrugada agitada en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/x8mKcpYBcO0"
-  },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html": {
-   "categoria": "robo",
-   "descripcion": "Un delincuente con el rostro cubierto sustrajo una motocicleta de una vivienda ubicada sobre la calle Alberdi, en un sector monitoreado por dispositivos de vigilancia.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-16T02:34:44.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/robaron-una-moto-de-un-garaje-en-un-sector-vigilado-por-camaras-7dcf47",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Un delincuente encapuchado robó una motocicleta durante la madrugada en un domicilio situado sobre la calle Alberdi, entre Solís y Corrientes.\n\nEl rodado sustraído es una Mondial 110 de color rojo que se encontraba guardada dentro de la propiedad.\n\nLa propietaria descubrió el faltante y dio aviso inmediato a las autoridades policiales para iniciar la búsqueda.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Inseguridad #RoboDeMoto #Policiales #BuenosAires",
-   "tipo": "video",
-   "titulo": "Robaron una moto de un garaje en la zona céntrica",
-   "urgente": false,
-   "video_bytes": 91130,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-16_0137_06_chacabuco_robaron-una-moto-de-un-garaje-.mp4",
-   "volanta": "Robo en Chacabuco",
-   "youtube_url": ""
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/sabado19122026.html": {
    "categoria": "robo",
@@ -7856,14 +7804,14 @@
    "viral": false
   },
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/|x": {
-   "actualizado": "2026-12-26T02:40:19.000Z",
+   "actualizado": "2026-12-26T09:00:40.000Z",
    "buffer_id": "",
    "clave": "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/|x",
    "creado": "2026-12-26T02:40:19.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-26T02:31:15.000Z",
    "id": "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/",
    "intentos": 0,
@@ -8095,14 +8043,14 @@
    "viral": false
   },
   "policiales:https://losprincipios.com.ar/2026/12/25/fue-hallado-el-cuerpo-de-la-persona-que-se-buscaba-en-el-rio-salto/|x": {
-   "actualizado": "2026-12-26T02:20:18.000Z",
+   "actualizado": "2026-12-26T09:00:40.000Z",
    "buffer_id": "",
    "clave": "policiales:https://losprincipios.com.ar/2026/12/25/fue-hallado-el-cuerpo-de-la-persona-que-se-buscaba-en-el-rio-salto/|x",
    "creado": "2026-12-26T02:20:18.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-26T02:04:43.000Z",
    "id": "policiales:https://losprincipios.com.ar/2026/12/25/fue-hallado-el-cuerpo-de-la-persona-que-se-buscaba-en-el-rio-salto/",
    "intentos": 0,
@@ -8277,14 +8225,14 @@
    "viral": false
   },
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/25/27702-navidad-dos-aprehendidos-tras-una-pelea-a-la-salida-de-una-discoteca|x": {
-   "actualizado": "2026-12-26T02:20:18.000Z",
+   "actualizado": "2026-12-26T09:00:40.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/25/27702-navidad-dos-aprehendidos-tras-una-pelea-a-la-salida-de-una-discoteca|x",
    "creado": "2026-12-26T02:20:18.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-26T02:15:57.000Z",
    "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/25/27702-navidad-dos-aprehendidos-tras-una-pelea-a-la-salida-de-una-discoteca",
    "intentos": 0,
@@ -8462,34 +8410,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-19_0135_08_chacabuco_se-prendi-fuego-una-camioneta-.mp4",
    "viral": false
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/hallazgo-sin-vida-en-un-barrio-de.html|x": {
-   "actualizado": "2026-12-16T09:00:28.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/hallazgo-sin-vida-en-un-barrio-de.html|x",
-   "creado": "2026-12-16T02:20:23.000Z",
-   "dueAt": "",
-   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "vencido",
-   "generado": "2026-12-16T02:19:45.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/hallazgo-sin-vida-en-un-barrio-de.html",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-hallaron-sin-vida-a-un-hombre-de-33-anos-en-una-80a2eb",
-   "noticia": "nota:chacabuco-hallaron-sin-vida-a-un-hombre-de-33-anos-en-una-80a2eb",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Hallaron sin vida a un vecino de 33 años en una vivienda de Chacabuco\n\nLa policía y el SAME acudieron a una vivienda donde encontraron a un hombre fallecido. Se inició un sumario por averiguación de causales de muerte.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-hallaron-sin-vida-a-un-hombre-de-33-anos-en-una-80a2eb",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Hallaron sin vida a un vecino de 33 años en una vivienda de Chacabuco",
-   "urgente": false,
-   "vence": "2026-12-16T04:19:45.000Z",
-   "video_bytes": 114247,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-16_0137_02_chacabuco_hallaron-sin-vida-a-un-vecino-.mp4",
-   "viral": false
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html|x": {
    "actualizado": "2026-12-20T09:00:39.000Z",
    "buffer_id": "",
@@ -8608,34 +8528,6 @@
    "vence": "2026-12-20T04:46:40.000Z",
    "video_bytes": 105685,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_10_chacabuco_accidente-demorado-y-agresione.mp4",
-   "viral": false
-  },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html|x": {
-   "actualizado": "2026-12-16T09:00:28.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html|x",
-   "creado": "2026-12-16T02:40:15.000Z",
-   "dueAt": "",
-   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "vencido",
-   "generado": "2026-12-16T02:34:44.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/robo-en-un-sector-muy-vigilado-de.html",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/robaron-una-moto-de-un-garaje-en-un-sector-vigilado-por-camaras-7dcf47",
-   "noticia": "nota:robaron-una-moto-de-un-garaje-en-un-sector-vigilado-por-camaras-7dcf47",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Robaron una moto de un garaje en la zona céntrica\n\nUn delincuente con el rostro cubierto sustrajo una motocicleta de una vivienda ubicada sobre la calle Alberdi, en un sector monitoreado por dispositivos de vigilancia.\n\nhttps://www.diariolacampaña.com.ar/n/robaron-una-moto-de-un-garaje-en-un-sector-vigilado-por-camaras-7dcf47",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Robaron una moto de un garaje en la zona céntrica",
-   "urgente": false,
-   "vence": "2026-12-16T04:34:44.000Z",
-   "video_bytes": 91130,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-16_0137_06_chacabuco_robaron-una-moto-de-un-garaje-.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/sabado19122026.html|x": {
@@ -13390,27 +13282,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b23a629965f1ed12f2252c4",
-   "clave": "web:5749e7c0-d563-4dea-b469-6b729f218f35|x",
-   "cuando": "2026-12-17T09:06:49.000Z",
-   "dueAt": "2026-12-17T10:25:25.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b23a95692ff9b69bfb59f91",
-   "clave": "web:b4bb14b2-15fc-4ed2-916d-958724e4ca7b|x",
-   "cuando": "2026-12-17T09:20:22.000Z",
-   "dueAt": "2026-12-17T10:40:10.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b23ae0026a59315b97d407e",
-   "clave": "web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x",
-   "cuando": "2026-12-17T09:40:16.000Z",
-   "dueAt": "2026-12-17T10:55:18.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "web:2d026266-e27f-43ae-8ff5-e83358c35d39|x",
    "cuando": "2026-12-17T10:00:20.000Z",
    "evento": "depurado",
@@ -17532,6 +17403,24 @@
    "evento": "recibido",
    "motivo": "",
    "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/|x",
+   "cuando": "2026-12-26T09:00:40.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://losprincipios.com.ar/2026/12/25/fue-hallado-el-cuerpo-de-la-persona-que-se-buscaba-en-el-rio-salto/|x",
+   "cuando": "2026-12-26T09:00:40.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/25/27702-navidad-dos-aprehendidos-tras-una-pelea-a-la-salida-de-una-discoteca|x",
+   "cuando": "2026-12-26T09:00:40.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
   }
  ],
  "tandas": {
