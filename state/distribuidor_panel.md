@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 26/12/2026 16:20 (hora AR) · ACTIVO
+Actualizado: 26/12/2026 16:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-26)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 26/12/2026 16:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -34,8 +34,6 @@ Actualizado: 26/12/2026 16:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T21:00 programado entrevistas:job00456|tiktok 
-- 2026-12-24T21:00 programado entrevistas:job00455|tiktok 
 - 2026-12-24T21:00 programado entrevistas:job00454|tiktok 
 - 2026-12-24T21:00 programado entrevistas:job00453|tiktok 
 - 2026-12-24T21:20 enviado bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok 
@@ -59,3 +57,5 @@ Actualizado: 26/12/2026 16:20 (hora AR) · ACTIVO
 - 2026-12-26T09:00 vencido policiales:https://bragadoesnoticia.com.ar/choco-una-columna espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-26T09:00 vencido policiales:https://losprincipios.com.ar/2026/12/25/fue-halla espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-26T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/25/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-26T19:40 recibido web:acedef4e-8507-488b-ad00-ee00c6ab4aac|x 
+- 2026-12-26T19:40 depurado web:acedef4e-8507-488b-ad00-ee00c6ab4aac|x de la web, a X solo van las notas del diario de la mañana
