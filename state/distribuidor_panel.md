@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 26/12/2026 18:00 (hora AR) · ACTIVO
+Actualizado: 26/12/2026 18:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-26)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 26/12/2026 18:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 2 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -34,10 +34,6 @@ Actualizado: 26/12/2026 18:00 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T21:20 enviado bot:video_claudia_my1xfz7k9ers_01.mp4|tiktok 
-- 2026-12-24T21:20 enviado entrevistas:job00457|x 
-- 2026-12-24T22:20 enviado entrevistas:job00455|tiktok 
-- 2026-12-24T22:20 enviado entrevistas:job00456|tiktok 
 - 2026-12-24T22:20 enviado entrevistas:job00457|tiktok 
 - 2026-12-24T23:40 enviado entrevistas:job00453|tiktok 
 - 2026-12-24T23:40 enviado entrevistas:job00454|tiktok 
@@ -59,3 +55,7 @@ Actualizado: 26/12/2026 18:00 (hora AR) · ACTIVO
 - 2026-12-26T19:40 depurado web:acedef4e-8507-488b-ad00-ee00c6ab4aac|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-26T20:00 recibido web:555b7ee7-1595-401d-95bc-f99990d139b9|x 
 - 2026-12-26T20:00 depurado web:555b7ee7-1595-401d-95bc-f99990d139b9|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-26T21:20 recibido web:e4aae5fd-301f-473f-bf0b-13fd01102b0e|x 
+- 2026-12-26T21:20 recibido web:46d8af73-c8a9-4b83-b85c-f0f8f3fa74ff|x 
+- 2026-12-26T21:20 depurado web:e4aae5fd-301f-473f-bf0b-13fd01102b0e|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-26T21:20 depurado web:46d8af73-c8a9-4b83-b85c-f0f8f3fa74ff|x de la web, a X solo van las notas del diario de la mañana
