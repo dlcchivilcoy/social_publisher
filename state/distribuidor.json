@@ -952,6 +952,32 @@
    "volanta": "Siniestro vial en Bragado",
    "youtube_url": "https://youtube.com/shorts/yuWydq9lKy0"
   },
+  "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/": {
+   "categoria": "incendio",
+   "descripcion": "Las llamas afectaron a una cosechadora y a un sector sembrado con trigo este sábado por la tarde. El siniestro ocurrió sobre el kilómetro 190 de la Ruta Nacional 7, con la intervención de los Bomberos Voluntarios.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-27T02:17:08.000Z",
+   "id": "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-incendio-de-una-cosechadora-y-un-campo-de-trigo-en-la-03217b",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un incendio de gran magnitud afectó a una cosechadora y a un cultivo de trigo este sábado por la tarde.\n\nEl episodio ocurrió a la altura del kilómetro 190 de la Ruta Nacional 7.\n\nPersonal de Bomberos Voluntarios trabajó en el lugar para controlar las llamas.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Incendio #BomberosVoluntarios #Ruta7 #BuenosAires",
+   "tipo": "video",
+   "titulo": "Fuego destruyó una cosechadora y un campo de trigo en la Ruta 7",
+   "urgente": false,
+   "video_bytes": 94028,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_04_chacabuco_fuego-destruy-una-cosechadora-.mp4",
+   "volanta": "Incendio en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/7F8Ue0ErRDM"
+  },
   "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/": {
    "categoria": "robo",
    "descripcion": "Un vecino denunció el robo de su motocicleta Gilera Smash 110cc de color azul, sustraída en la madrugada, entre las 02:00 y las 05:00 horas, en inmediaciones de calle Tonelli entre Moreno y San Martín. Solicitan colaboración con cámaras de seguridad.",
@@ -1029,6 +1055,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_09_chacabuco_muri-el-padre-de-un-joven-fall.mp4",
    "volanta": "Tragedia vial en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/20VWBwZbBDo"
+  },
+  "policiales:https://chacabucoenred.com/un-herido-en-accidente-de-transito-13/": {
+   "categoria": "accidente_vial",
+   "descripcion": "El siniestro vial ocurrió esta tarde en la esquina de las calles Domínguez y Ucrania. El conductor de un Renault Megane sufrió lesiones y fue trasladado en ambulancia al Hospital Municipal.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-27T02:05:00.000Z",
+   "id": "policiales:https://chacabucoenred.com/un-herido-en-accidente-de-transito-13/",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-un-joven-de-21-anos-herido-tras-un-choque-en-calle-6a1c88",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 5,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento impacto entre una camioneta y un automóvil se registró durante la tarde en las calles Domínguez y Ucrania de la ciudad de Chacabuco.\n\nComo consecuencia del choque, el conductor del vehículo menor, de 21 años, sufrió una lesión en uno de sus codos y necesitó asistencia médica.\n\nUna ambulancia se hizo presente en el lugar para trasladarlo de urgencia hacia las instalaciones del Hospital Municipal para su atención.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #Transito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Un joven de 21 años herido tras un choque entre una camioneta y un auto en Chacabuco",
+   "urgente": false,
+   "video_bytes": 90182,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_02_chacabuco_un-joven-de-21-a-os-herido-tra.mp4",
+   "volanta": "Choque en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/v-l7ZDlItJc"
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": {
    "categoria": "accidente_vial",
@@ -7127,6 +7179,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-24_0135_01_bragado_un-menor-de-15-a-os-result-her.mp4",
    "viral": false
   },
+  "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/|x": {
+   "actualizado": "2026-12-27T02:20:16.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/|x",
+   "creado": "2026-12-27T02:20:16.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-27T02:17:08.000Z",
+   "id": "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-incendio-de-una-cosechadora-y-un-campo-de-trigo-en-la-03217b",
+   "noticia": "nota:chacabuco-incendio-de-una-cosechadora-y-un-campo-de-trigo-en-la-03217b",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Fuego destruyó una cosechadora y un campo de trigo en la Ruta 7\n\nUn siniestro afectó a una cosechadora y a un sector sembrado este sábado por la tarde. Ocurrió en el kilómetro 190 de la Ruta Nacional 7 e intervinieron Bomberos Voluntarios.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-incendio-de-una-cosechadora-y-un-campo-de-trigo-en-la-03217b",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Fuego destruyó una cosechadora y un campo de trigo en la Ruta 7",
+   "urgente": false,
+   "vence": "2026-12-27T04:17:08.000Z",
+   "video_bytes": 94028,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_04_chacabuco_fuego-destruy-una-cosechadora-.mp4",
+   "viral": false
+  },
   "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/|x": {
    "actualizado": "2026-12-24T09:00:24.000Z",
    "buffer_id": "",
@@ -7218,6 +7298,34 @@
    "video_bytes": 144525,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_09_chacabuco_muri-el-padre-de-un-joven-fall.mp4",
    "viral": true
+  },
+  "policiales:https://chacabucoenred.com/un-herido-en-accidente-de-transito-13/|x": {
+   "actualizado": "2026-12-27T02:20:16.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://chacabucoenred.com/un-herido-en-accidente-de-transito-13/|x",
+   "creado": "2026-12-27T02:20:16.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-27T02:05:00.000Z",
+   "id": "policiales:https://chacabucoenred.com/un-herido-en-accidente-de-transito-13/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-un-joven-de-21-anos-herido-tras-un-choque-en-calle-6a1c88",
+   "noticia": "nota:chacabuco-un-joven-de-21-anos-herido-tras-un-choque-en-calle-6a1c88",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 5,
+   "texto": "Un joven de 21 años herido tras un choque entre una camioneta y un auto en Chacabuco\n\nEl hecho ocurrió en la esquina de Domínguez y Ucrania.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-un-joven-de-21-anos-herido-tras-un-choque-en-calle-6a1c88",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Un joven de 21 años herido tras un choque entre una camioneta y un auto en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-27T04:05:00.000Z",
+   "video_bytes": 90182,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_02_chacabuco_un-joven-de-21-a-os-herido-tra.mp4",
+   "viral": false
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/|x": {
    "actualizado": "2026-12-17T09:00:29.000Z",
@@ -12010,19 +12118,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b23c56e6c3e598857377aa1",
-   "clave": "web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985|x",
-   "cuando": "2026-12-17T11:20:14.000Z",
-   "dueAt": "2026-12-17T12:40:29.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:0176ce2d-a132-48f0-af88-1a780d51e040|x",
-   "cuando": "2026-12-17T11:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133520206551023633"
-  },
-  {
    "clave": "web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x",
    "cuando": "2026-12-17T11:40:15.000Z",
    "evento": "enviado",
@@ -16156,6 +16251,22 @@
    "cuando": "2026-12-26T22:20:19.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "policiales:https://chacabucoenred.com/un-herido-en-accidente-de-transito-13/|x",
+   "cuando": "2026-12-27T02:20:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/|x",
+   "cuando": "2026-12-27T02:20:30.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
   }
  ],
  "tandas": {
@@ -16363,9 +16474,11 @@
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": "2026-12-24T02:20:20.000Z",
+  "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/": "2026-12-27T02:20:16.000Z",
   "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/": "2026-12-24T02:40:40.000Z",
   "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/": "2026-12-24T02:20:20.000Z",
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/": "2026-12-23T09:00:26.000Z",
+  "policiales:https://chacabucoenred.com/un-herido-en-accidente-de-transito-13/": "2026-12-27T02:20:16.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": "2026-12-17T09:00:22.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/un-automovil-volco-en-el-camino-real-entre-alberti-y-pla/": "2026-12-03T09:00:22.000Z",
   "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/": "2026-12-02T02:20:14.000Z",
@@ -16377,7 +16490,6 @@
   "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7": "2026-12-09T02:20:16.000Z",
   "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica": "2026-12-06T02:20:20.000Z",
   "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio": "2026-12-17T09:00:22.000Z",
-  "policiales:https://junin24.com/noticias/violento-choque-entre-un-camion-y-un-automovil-en-la-ruta-5-dejo-el-saldo-de-una-victima-fatal": "2026-11-27T02:20:16.000Z",
   "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin": "2026-11-30T09:00:17.000Z",
   "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto": "2026-11-30T02:20:12.000Z",
   "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto": "2026-12-05T02:40:17.000Z",
@@ -16463,7 +16575,6 @@
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e": "2026-12-22T02:20:19.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348578-un-incendio-destruyo-tres-contenedores-de-basura-y": "2026-11-27T09:00:20.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348582-dos-aprehendidos-por-tenencia-de-marihuana-y-una-m": "2026-11-27T02:40:14.000Z",
-  "policiales:https://www.diariodemocracia.com/policiales/348584-detuvieron-a-un-sospechoso-tras-un-robo-en-la-esqu": "2026-11-27T02:20:16.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un": "2026-11-30T02:20:12.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h": "2026-12-01T02:20:16.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c": "2026-12-05T02:20:13.000Z",

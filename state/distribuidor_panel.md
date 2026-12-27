@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 26/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 26/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-26)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 26/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,14 +27,14 @@ Actualizado: 26/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (2 esperando)
+- X · Reels policiales · Fuego destruyó una cosechadora y un campo de trigo en la Ruta 7 — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- X · Reels policiales · Un joven de 21 años herido tras un choque entre una camioneta y un auto en Chaca — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-24T23:40 enviado entrevistas:job00454|tiktok 
-- 2026-12-25T02:20 recibido policiales:https://bragadoesnoticia.com.ar/atropello-una-muj 
 - 2026-12-25T02:20 recibido policiales:https://www.bragadoinforma.com.ar/nota/31397/vuel el video da HTTP 404
 - 2026-12-25T02:20 recibido web:4a173ce4-86fc-488b-a2e3-e129cb613589|x 
 - 2026-12-25T02:20 depurado web:4a173ce4-86fc-488b-a2e3-e129cb613589|x de la web, a X solo van las notas del diario de la mañana
@@ -58,3 +58,5 @@ Actualizado: 26/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-26T21:20 depurado web:46d8af73-c8a9-4b83-b85c-f0f8f3fa74ff|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-26T22:20 recibido web:c62fee8f-7735-472b-b83b-3d1976037826|x 
 - 2026-12-26T22:20 depurado web:c62fee8f-7735-472b-b83b-3d1976037826|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-27T02:20 recibido policiales:https://chacabucoenred.com/un-herido-en-accidente 
+- 2026-12-27T02:20 recibido policiales:https://chacabucoenred.com/incendio-de-una-cosech 
