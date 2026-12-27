@@ -3650,11 +3650,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 41,
+  "con_metricas": 12,
   "disponible": true,
-  "enviados": 41,
+  "enviados": 12,
   "motivo": "",
-  "visto": "2026-12-26T18:20:18.000Z"
+  "visto": "2026-12-27T18:40:19.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -3897,14 +3897,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722979465625603348",
    "metricas": {
-    "averageTimeWatched": 3.86,
+    "averageTimeWatched": 3.84,
     "comments": 0,
     "engagementRate": 0,
     "reach": 64,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 38.82,
-    "views": 380
+    "totalTimeWatched": 39.4,
+    "views": 387
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
    "origen": "bot",
@@ -3999,6 +3999,14 @@
    "id": "bot:video_claudia_my5ubytozfhz_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137177322616709178",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
    "noticia": "nota:chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
    "origen": "bot",
@@ -6327,14 +6335,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7723005024833391893",
    "metricas": {
-    "averageTimeWatched": 6.68,
+    "averageTimeWatched": 6.64,
     "comments": 0,
-    "engagementRate": 0.78,
+    "engagementRate": 0.76,
     "reach": 25,
     "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 62.73,
-    "views": 511
+    "totalTimeWatched": 64.1,
+    "views": 526
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6403,14 +6411,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722999872386829586",
    "metricas": {
-    "averageTimeWatched": 4.9,
+    "averageTimeWatched": 4.89,
     "comments": 2,
-    "engagementRate": 0.96,
+    "engagementRate": 0.95,
     "reach": 41,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 47.07,
-    "views": 416
+    "totalTimeWatched": 47.78,
+    "views": 423
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6479,14 +6487,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722994655595384071",
    "metricas": {
-    "averageTimeWatched": 6,
+    "averageTimeWatched": 5.93,
     "comments": 0,
-    "engagementRate": 1.16,
+    "engagementRate": 1.11,
     "reach": 48,
     "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 59.12,
-    "views": 345
+    "totalTimeWatched": 60.38,
+    "views": 359
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6520,7 +6528,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 40,
+    "impressions": 41,
     "reactions": 0,
     "reposts": 0
    },
@@ -6555,14 +6563,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722989396923862293",
    "metricas": {
-    "averageTimeWatched": 4.45,
+    "averageTimeWatched": 4.44,
     "comments": 0,
-    "engagementRate": 1.65,
+    "engagementRate": 1.64,
     "reach": 58,
     "reactions": 5,
     "shares": 0,
-    "totalTimeWatched": 24.75,
-    "views": 303
+    "totalTimeWatched": 24.88,
+    "views": 305
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6596,7 +6604,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 54,
+    "impressions": 56,
     "reactions": 0,
     "reposts": 0
    },
@@ -6631,14 +6639,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7722984308557843732",
    "metricas": {
-    "averageTimeWatched": 6.74,
+    "averageTimeWatched": 6.79,
     "comments": 1,
-    "engagementRate": 1.59,
+    "engagementRate": 1.54,
     "reach": 84,
     "reactions": 7,
     "shares": 0,
-    "totalTimeWatched": 66.17,
-    "views": 504
+    "totalTimeWatched": 68.57,
+    "views": 520
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6672,7 +6680,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 31,
+    "impressions": 33,
     "reactions": 0,
     "reposts": 0
    },
@@ -6709,7 +6717,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 181,
+    "impressions": 194,
     "reactions": 0,
     "reposts": 0
    },
@@ -15307,7 +15315,6 @@
   "bot:video_matias-zucchi_my0udaqiilka_01.mp4": "2026-12-24T01:00:24.000Z",
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
-  "entrevistas:job00361": "2026-11-27T18:20:25.000Z",
   "entrevistas:job00362": "2026-11-27T19:00:18.000Z",
   "entrevistas:job00363": "2026-11-30T16:40:15.000Z",
   "entrevistas:job00364": "2026-11-30T17:40:22.000Z",
