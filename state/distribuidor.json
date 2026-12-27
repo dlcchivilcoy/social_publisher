@@ -1262,6 +1262,32 @@
    "volanta": "Navidad en Bragado",
    "youtube_url": "https://youtube.com/shorts/2Tj5QQJrfEw"
   },
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/27717-choque-entre-dos-vehiculos-y-vuelco-sobre-la-ruta-5-un-hombre-sufrio-lesiones-leves": {
+   "categoria": "accidente_vial",
+   "descripcion": "Dos vehículos colisionaron en el kilómetro 187 de la Ruta Nacional 5 el 26/12/2026. Un hombre de 59 años sufrió lesiones leves tras el vuelvo de su rodado.",
+   "distancia_km": 28.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-27T02:46:48.000Z",
+   "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/27717-choque-entre-dos-vehiculos-y-vuelco-sobre-la-ruta-5-un-hombre-sufrio-lesiones-leves",
+   "localidad": "Alberti",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/alberti-chocaron-dos-autos-y-uno-volco-en-la-ruta-5-el-26-12-f0cc94",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 5,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento impacto entre dos automóviles en la Ruta Nacional 5 derivó en el vuelco de uno de los rodados el 26/12/2026.\n\nEl siniestro vial sucedió a la altura del kilómetro 187, dentro del partido de Alberti, e involucró a un Peugeot 308 y a un Fiat Spazio.\n\nComo consecuencia del fuerte choque, el conductor del Fiat sufrió heridas de carácter leve, mientras que las dos ocupantes del otro vehículo resultaron ilesas.\n\nLas autoridades determinaron que no se labraran actuaciones judiciales al tratarse de un episodio con lesiones menores.\n\n📲 Más noticias de Alberti en www.diariolacampaña.com.ar\n\n#Alberti #SiniestroVial #Transito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Choque y vuelco en la Ruta 5: un hombre herido levemente el 26/12/2026",
+   "urgente": false,
+   "video_bytes": 119149,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_08_bragado_choque-y-vuelco-en-la-ruta-5-u.mp4",
+   "volanta": "Siniestro vial en Alberti",
+   "youtube_url": "https://youtube.com/shorts/Zh_LwE-AhpA"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html": {
    "categoria": "otro_policial",
    "descripcion": "Una mujer que manejaba una moto debió ser trasladada en ambulancia al Hospital municipal este mediodía, luego de impactar contra un automóvil en la zona céntrica de la ciudad. El tránsito permaneció demorado.",
@@ -7379,6 +7405,33 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-26_0134_06_bragado_dos-aprehendidos-y-destrozos-t.mp4",
    "viral": false
   },
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/27717-choque-entre-dos-vehiculos-y-vuelco-sobre-la-ruta-5-un-hombre-sufrio-lesiones-leves|x": {
+   "actualizado": "2026-12-27T09:40:22.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/27717-choque-entre-dos-vehiculos-y-vuelco-sobre-la-ruta-5-un-hombre-sufrio-lesiones-leves|x",
+   "creado": "2026-12-27T09:40:21.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-27T02:46:48.000Z",
+   "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/27717-choque-entre-dos-vehiculos-y-vuelco-sobre-la-ruta-5-un-hombre-sufrio-lesiones-leves",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/alberti-chocaron-dos-autos-y-uno-volco-en-la-ruta-5-el-26-12-f0cc94",
+   "noticia": "nota:alberti-chocaron-dos-autos-y-uno-volco-en-la-ruta-5-el-26-12-f0cc94",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 5,
+   "texto": "Choque y vuelco en la Ruta 5: un hombre herido levemente el 26/12/2026\n\nDos vehículos colisionaron en el kilómetro 187 de la Ruta Nacional 5 el 26/12/2026. Un hombre de 59 años sufrió lesiones leves tras el vuelvo de su rodado.\n\nhttps://www.diariolacampaña.com.ar/n/alberti-chocaron-dos-autos-y-uno-volco-en-la-ruta-5-el-26-12-f0cc94",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Choque y vuelco en la Ruta 5: un hombre herido levemente el 26/12/2026",
+   "urgente": false,
+   "vence": "2026-12-27T04:46:48.000Z",
+   "video_bytes": 119149,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_08_bragado_choque-y-vuelco-en-la-ruta-5-u.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html|x": {
    "actualizado": "2026-12-18T09:00:26.000Z",
    "buffer_id": "",
@@ -11798,20 +11851,6 @@
  },
  "registro": [
   {
-   "clave": "web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985|x",
-   "cuando": "2026-12-17T12:40:35.000Z",
-   "evento": "enviado",
-   "link": "https://twitter.com/diarioyradio/status/2133542857113780248"
-  },
-  {
-   "clave": "web:c0126553-13df-4223-a119-a3f2aa085b3f|x",
-   "cuando": "2026-12-17T13:20:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "buffer_id": "6b23e198eec4f32944ccdeb7",
    "clave": "web:c0126553-13df-4223-a119-a3f2aa085b3f|x",
    "cuando": "2026-12-17T13:20:25.000Z",
@@ -15949,6 +15988,20 @@
    "cuando": "2026-12-27T09:00:24.000Z",
    "evento": "vencido",
    "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/27717-choque-entre-dos-vehiculos-y-vuelco-sobre-la-ruta-5-un-hombre-sufrio-lesiones-leves|x",
+   "cuando": "2026-12-27T09:40:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/27717-choque-entre-dos-vehiculos-y-vuelco-sobre-la-ruta-5-un-hombre-sufrio-lesiones-leves|x",
+   "cuando": "2026-12-27T09:40:22.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
   }
  ],
  "tandas": {
@@ -16212,6 +16265,7 @@
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/13/27469-un-automovil-se-incendio-por-completo-en-la-ruta-5-a-la-altura-de-suipacha": "2026-12-14T02:40:15.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/14/27502-tension-en-la-planta-de-reciclado-de-alberti-trabajadoras-denuncian-hostigamiento-amenazas-de-despido-y-violencia-de-genero": "2026-12-15T02:40:17.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/25/27702-navidad-dos-aprehendidos-tras-una-pelea-a-la-salida-de-una-discoteca": "2026-12-26T02:20:18.000Z",
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/27717-choque-entre-dos-vehiculos-y-vuelco-sobre-la-ruta-5-un-hombre-sufrio-lesiones-leves": "2026-12-27T09:40:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/dos-salidas-de-bomberos-por-emergencias.html": "2026-11-28T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html": "2026-11-30T09:00:17.000Z",

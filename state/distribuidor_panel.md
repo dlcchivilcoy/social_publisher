@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 27/12/2026 06:20 (hora AR) · ACTIVO
+Actualizado: 27/12/2026 06:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-27)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 27/12/2026 06:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -33,8 +33,6 @@ Actualizado: 27/12/2026 06:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-25T02:40 recibido policiales:https://elnuevocronista.com/encargaron-comida-man 
-- 2026-12-25T02:40 enviado policiales:https://bragadoesnoticia.com.ar/atropello-una-muj 
 - 2026-12-25T09:00 vencido policiales:https://elnuevocronista.com/encargaron-comida-man espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-26T02:20 recibido policiales:https://losprincipios.com.ar/2026/12/25/fue-halla 
 - 2026-12-26T02:20 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/25/ 
@@ -58,3 +56,5 @@ Actualizado: 27/12/2026 06:20 (hora AR) · ACTIVO
 - 2026-12-27T09:00 vencido policiales:https://chacabucoenred.com/incendio-de-una-cosech espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-27T09:00 vencido policiales:https://chacabucoenred.com/un-herido-en-accidente espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-27T09:00 vencido policiales:https://www.diariodemocracia.com/policiales/34997 espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-27T09:40 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/ 
+- 2026-12-27T09:40 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/ no hubo lugar antes de su vencimiento
