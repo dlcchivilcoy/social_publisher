@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 27/12/2026 17:40 (hora AR) · ACTIVO
+Actualizado: 27/12/2026 18:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-27)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 27/12/2026 17:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,14 +27,12 @@ Actualizado: 27/12/2026 17:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · Coleccionistas de Chivilcoy celebró su noveno aniversario — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-26T09:00 vencido policiales:https://losprincipios.com.ar/2026/12/25/fue-halla espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-26T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/25/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-26T19:40 recibido web:acedef4e-8507-488b-ad00-ee00c6ab4aac|x 
 - 2026-12-26T19:40 depurado web:acedef4e-8507-488b-ad00-ee00c6ab4aac|x de la web, a X solo van las notas del diario de la mañana
@@ -59,3 +57,4 @@ Actualizado: 27/12/2026 17:40 (hora AR) · ACTIVO
 - 2026-12-27T13:20 recibido web:7276674f-340c-45b4-8682-f2c1270548e2|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-27T13:20 programado bot:video_claudia_my5ubytozfhz_01.mp4|x 
 - 2026-12-27T13:40 enviado bot:video_claudia_my5ubytozfhz_01.mp4|x 
+- 2026-12-27T21:00 programado bot:video_claudia_my5ubytozfhz_01.mp4|tiktok 
