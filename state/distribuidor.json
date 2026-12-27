@@ -118,6 +118,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d6f4e7bf003f06b0.mp4",
    "youtube_url": "https://www.youtube.com/shorts/tLpxY4cVFi4"
   },
+  "bot:video_claudia_my5ubytozfhz_01.mp4": {
+   "descripcion": "Coleccionistas de Chivilcoy Asociación Civil celebró su noveno aniversario con una reunión que convocó a socios y amigos de la institución.\n\nEl encuentro se llevó a cabo en las instalaciones de su sede, ubicada en la avenida Avellaneda 118, donde los presentes compartieron la jornada conmemorativa.\n\nDe esta manera, la entidad celebró sus nueve años de actividad y trayectoria comunitaria en la ciudad.",
+   "duracion_seg": 93.2,
+   "generado": "2026-12-27T13:04:40.000Z",
+   "id": "bot:video_claudia_my5ubytozfhz_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Coleccionistas de Chivilcoy celebró su noveno aniversario",
+   "urgente": false,
+   "video_bytes": 14985943,
+   "video_mb": 14.3,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_549f8b634368e004.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/dQh5y0d4NIs"
+  },
   "bot:video_matias-zucchi_mxwey41ddtrq_01.mp4": {
    "descripcion": "El handball del Club Alsina vivió una jornada histórica durante su fiesta de fin de año, donde se anunció oficialmente la clasificación del equipo a un torneo nacional para la próxima temporada.\n\nLa confirmación llegó tras consagrarse en la final disputada en Roque Pérez, resultado que le permitirá a la institución representar tanto a la ciudad como a su asociación en la máxima categoría de la disciplina.\n\nEste logro deportivo se concreta en la cuarta temporada del proyecto institucional. Durante este año, el plantel compitió en el torneo regional de Olavarría que otorgaba plazas nacionales, alcanzando una clasificación directa que sorprendió positivamente a la disciplina por la rapidez con la que se dieron los resultados.\n\nLa posibilidad de acceder al certamen se fundamenta en la plaza Nivel A que sostiene la asociación, producto del desempeño de los distintos equipos en años anteriores. De esta manera, el año próximo Alsina competirá contra representativos de FeMeBal, Mendoza, Córdoba capital y los planteles ganadores de las distintas asociaciones del país.",
    "duracion_seg": 76.9,
@@ -2602,6 +2623,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/despedida-de-ano-el-equipo-terapeutico-interdisciplinario-cerro-el",
    "volanta": "Despedida de año"
   },
+  "web:7276674f-340c-45b4-8682-f2c1270548e2": {
+   "categoria": "",
+   "descripcion": "Coleccionistas de Chivilcoy celebró su noveno aniversario Coleccionistas de Chivilcoy Asociación Civil celebró sus 9 años con un encuentro de socios y amigos en su sede de avenida Avellaneda 118.",
+   "generado": "2026-12-27T13:03:57.316Z",
+   "id": "web:7276674f-340c-45b4-8682-f2c1270548e2",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_3bf7fdf43c80489f815d14108a51cab9~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Coleccionistas de Chivilcoy celebró su noveno aniversario",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
+   "volanta": "Chivilcoy · Sociedad"
+  },
   "web:72fca624-712e-4479-bbeb-7454462b9be6": {
    "categoria": "",
    "descripcion": "Chivilcoy: CECOINSE realizó su tradicional brindis de fin de año CHIVILCOY.– Brindis de fin de año en CECOINSE, con las palabras de su presidente, Jorge Ballerini.",
@@ -3991,6 +4031,62 @@
    "vence": "2026-12-24T21:18:34.000Z",
    "video_bytes": 19544487,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d6f4e7bf003f06b0.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_my5ubytozfhz_01.mp4|tiktok": {
+   "actualizado": "2026-12-27T13:20:23.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_my5ubytozfhz_01.mp4|tiktok",
+   "creado": "2026-12-27T13:20:23.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-27T13:04:40.000Z",
+   "id": "bot:video_claudia_my5ubytozfhz_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Coleccionistas de Chivilcoy celebró su noveno aniversario\n\nColeccionistas de Chivilcoy Asociación Civil celebró su noveno aniversario con una reunión que convocó a socios y amigos de la institución. El encuentro se llevó a cabo en las instalaciones de su sede, ubicada en la avenida Avellaneda 118, donde los presentes compartieron la jornada conmemorativa. De esta manera, la entidad celebró sus nueve años de actividad y trayectoria comunitaria en la ciudad.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Coleccionistas de Chivilcoy celebró su noveno aniversario",
+   "urgente": false,
+   "vence": "2026-12-29T13:04:40.000Z",
+   "video_bytes": 14985943,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_549f8b634368e004.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_my5ubytozfhz_01.mp4|x": {
+   "actualizado": "2026-12-27T13:20:26.000Z",
+   "buffer_id": "6b31109bcd21efd262906a11",
+   "clave": "bot:video_claudia_my5ubytozfhz_01.mp4|x",
+   "creado": "2026-12-27T13:20:23.000Z",
+   "dueAt": "2026-12-27T13:22:27.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-27T13:04:40.000Z",
+   "id": "bot:video_claudia_my5ubytozfhz_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
+   "noticia": "nota:chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Coleccionistas de Chivilcoy celebró su noveno aniversario\n\nLa asociación civil reunió a socios y amigos en su sede de avenida Avellaneda 118. De esta manera, la entidad conmemoró sus nueve años de trayectoria comunitaria en la ciudad.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Coleccionistas de Chivilcoy celebró su noveno aniversario",
+   "urgente": false,
+   "vence": "2026-12-27T15:04:40.000Z",
+   "video_bytes": 14985943,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_549f8b634368e004.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mxwey41ddtrq_01.mp4|tiktok": {
@@ -9318,6 +9414,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:7276674f-340c-45b4-8682-f2c1270548e2|x": {
+   "actualizado": "2026-12-27T13:20:23.000Z",
+   "buffer_id": "",
+   "clave": "web:7276674f-340c-45b4-8682-f2c1270548e2|x",
+   "creado": "2026-12-27T13:20:23.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-27T13:03:57.316Z",
+   "id": "web:7276674f-340c-45b4-8682-f2c1270548e2",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
+   "noticia": "nota:chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Coleccionistas de Chivilcoy celebró su noveno aniversario",
+   "urgente": false,
+   "vence": "2026-12-27T17:03:57.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:72fca624-712e-4479-bbeb-7454462b9be6|x": {
    "actualizado": "2026-12-24T19:20:16.000Z",
    "buffer_id": "",
@@ -11159,33 +11280,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b23e198eec4f32944ccdeb7",
-   "clave": "web:c0126553-13df-4223-a119-a3f2aa085b3f|x",
-   "cuando": "2026-12-17T13:20:25.000Z",
-   "dueAt": "2026-12-17T13:23:38.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:4cbe23f8-ac92-4b41-b265-90c24213b091|x",
-   "cuando": "2026-12-17T14:00:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:4cbe23f8-ac92-4b41-b265-90c24213b091|x",
-   "cuando": "2026-12-17T14:00:25.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "web:c0126553-13df-4223-a119-a3f2aa085b3f|x",
-   "cuando": "2026-12-17T14:00:32.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133553740971901387"
-  },
   {
    "clave": "web:ed06f49e-d6b4-4903-b57e-090178b516f6|x",
    "cuando": "2026-12-17T16:20:20.000Z",
@@ -15311,6 +15405,37 @@
    "cuando": "2026-12-27T09:40:22.000Z",
    "evento": "vencido",
    "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "bot:video_claudia_my5ubytozfhz_01.mp4|x",
+   "cuando": "2026-12-27T13:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_my5ubytozfhz_01.mp4|tiktok",
+   "cuando": "2026-12-27T13:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:7276674f-340c-45b4-8682-f2c1270548e2|x",
+   "cuando": "2026-12-27T13:20:26.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b31109bcd21efd262906a11",
+   "clave": "bot:video_claudia_my5ubytozfhz_01.mp4|x",
+   "cuando": "2026-12-27T13:20:27.000Z",
+   "dueAt": "2026-12-27T13:22:27.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -15386,6 +15511,7 @@
   "bot:video_claudia_mxtmbgc3ldw4_01.mp4": "2026-12-18T23:45:29.000Z",
   "bot:video_claudia_my0tq8lolz9a_01.mp4": "2026-12-24T01:00:24.000Z",
   "bot:video_claudia_my1xfz7k9ers_01.mp4": "2026-12-24T19:20:16.000Z",
+  "bot:video_claudia_my5ubytozfhz_01.mp4": "2026-12-27T13:20:23.000Z",
   "bot:video_matias-zucchi_mwziihamszrj_01.mp4": "2026-11-27T22:00:18.000Z",
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4": "2026-11-29T00:20:13.000Z",
   "bot:video_matias-zucchi_mx13npcg2h28_01.mp4": "2026-11-29T00:40:13.000Z",
@@ -15817,6 +15943,7 @@
   "web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376": "2026-12-04T09:07:13.000Z",
   "web:7101766b-181c-4ab7-bd87-396248b8c3bc": "2026-12-23T09:05:45.000Z",
   "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1": "2026-11-29T17:20:14.000Z",
+  "web:7276674f-340c-45b4-8682-f2c1270548e2": "2026-12-27T13:20:23.000Z",
   "web:727e6776-f95c-4ca6-9bc9-7a49983b5c25": "2026-12-04T09:07:13.000Z",
   "web:72fca624-712e-4479-bbeb-7454462b9be6": "2026-12-24T19:20:16.000Z",
   "web:75b023f6-c43a-4d27-a6f5-07531931f0fa": "2026-12-11T23:00:18.000Z",
