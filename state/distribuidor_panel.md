@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 26/12/2026 23:40 (hora AR) · ACTIVO
+Actualizado: 27/12/2026 06:00 (hora AR) · ACTIVO
 
-## Hoy (2026-12-26)
+## Hoy (2026-12-27)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 3 | 0 | 0 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 5 |
+| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,18 +27,12 @@ Actualizado: 26/12/2026 23:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
-- X · Reels policiales · Murió un hombre de 76 años tras una feroz pelea familiar en el Barrio San Cayeta — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Reels policiales · Fuego destruyó una cosechadora y un campo de trigo en la Ruta 7 — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Reels policiales · Un joven de 21 años herido tras un choque entre una camioneta y un auto en Chaca — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-25T02:20 recibido web:4a173ce4-86fc-488b-a2e3-e129cb613589|x 
-- 2026-12-25T02:20 depurado web:4a173ce4-86fc-488b-a2e3-e129cb613589|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-25T02:20 programado policiales:https://bragadoesnoticia.com.ar/atropello-una-muj 
 - 2026-12-25T02:40 recibido policiales:https://elnuevocronista.com/encargaron-comida-man 
 - 2026-12-25T02:40 enviado policiales:https://bragadoesnoticia.com.ar/atropello-una-muj 
 - 2026-12-25T09:00 vencido policiales:https://elnuevocronista.com/encargaron-comida-man espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -61,3 +55,6 @@ Actualizado: 26/12/2026 23:40 (hora AR) · ACTIVO
 - 2026-12-27T02:20 recibido policiales:https://chacabucoenred.com/un-herido-en-accidente 
 - 2026-12-27T02:20 recibido policiales:https://chacabucoenred.com/incendio-de-una-cosech 
 - 2026-12-27T02:40 recibido policiales:https://www.diariodemocracia.com/policiales/34997 
+- 2026-12-27T09:00 vencido policiales:https://chacabucoenred.com/incendio-de-una-cosech espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-27T09:00 vencido policiales:https://chacabucoenred.com/un-herido-en-accidente espera su momento (se programa cerca de la hora en que sale en las otras redes)
+- 2026-12-27T09:00 vencido policiales:https://www.diariodemocracia.com/policiales/34997 espera su momento (se programa cerca de la hora en que sale en las otras redes)
