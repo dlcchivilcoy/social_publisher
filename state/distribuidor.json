@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 0
+    "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-27T13:40:32.000Z"
+   "visto": "2026-12-27T21:20:17.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-27T13:40:32.000Z"
+   "visto": "2026-12-27T21:20:17.000Z"
   }
  },
  "contenidos": {
@@ -3958,19 +3958,20 @@
    "viral": false
   },
   "bot:video_claudia_my5ubytozfhz_01.mp4|tiktok": {
-   "actualizado": "2026-12-27T21:00:24.000Z",
+   "actualizado": "2026-12-27T21:20:17.000Z",
    "buffer_id": "6b317c6b7b4f623d929af8cf",
    "categoria": "",
    "clave": "bot:video_claudia_my5ubytozfhz_01.mp4|tiktok",
    "creado": "2026-12-27T13:20:23.000Z",
    "dueAt": "2026-12-27T21:03:35.000Z",
+   "enviado": "2026-12-27T21:06:07.270Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-27T13:04:40.000Z",
    "id": "bot:video_claudia_my5ubytozfhz_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7724092597282606388",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -10913,14 +10914,6 @@
   {
    "clave": "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x",
    "cuando": "2026-12-17T16:40:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x",
-   "cuando": "2026-12-17T16:40:20.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
   },
@@ -15065,6 +15058,12 @@
    "cuando": "2026-12-27T21:00:27.000Z",
    "dueAt": "2026-12-27T21:03:35.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_my5ubytozfhz_01.mp4|tiktok",
+   "cuando": "2026-12-27T21:20:18.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7724092597282606388"
   }
  ],
  "tandas": {
@@ -15102,7 +15101,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-27",
- "ultima_sync": "2026-12-27T13:40:32.000Z",
+ "ultima_sync": "2026-12-27T21:20:17.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
