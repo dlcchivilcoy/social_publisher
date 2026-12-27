@@ -1212,32 +1212,6 @@
    "volanta": "Temporal en Salto",
    "youtube_url": "https://youtube.com/shorts/Lsmt4v8Cvt0"
   },
-  "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html": {
-   "categoria": "incendio",
-   "descripcion": "Un cortocircuito habría provocado el fuego en una propiedad ubicada sobre la calle Ecuador. Dos dotaciones de bomberos trabajaron en el lugar.",
-   "distancia_km": 49.3,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-17T02:02:20.000Z",
-   "id": "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html",
-   "localidad": "Bragado",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-cortocircuito-provoco-un-incendio-en-el-quincho-de-edb519",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Un incendio se desató durante la tarde del miércoles en una quinta situada sobre la calle Ecuador, muy cerca del puente que conecta las rutas 5 y 46.\n\nLas llamas afectaron principalmente el sector del quincho de la propiedad perteneciente a la familia Delgado.\n\nDos dotaciones de Bomberos Voluntarios acudieron con rapidez al lugar para contener el foco ígneo y evitar que el fuego se extendiera hacia otras zonas de la finca.\n\nDe acuerdo con las primeras evaluaciones, el siniestro se habría originado a raíz de un cortocircuito.\n\nPor el momento no se informaron mayores precisiones acerca de la dimensión total de los daños materiales registrados en el predio.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #Incendio #BomberosVoluntarios #BuenosAires",
-   "tipo": "video",
-   "titulo": "Feroz incendio en el quincho de una quinta cerca de las rutas 5 y 46",
-   "urgente": false,
-   "video_bytes": 156714,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_04_bragado_feroz-incendio-en-el-quincho-d.mp4",
-   "volanta": "Incendio en Bragado",
-   "youtube_url": "https://youtube.com/shorts/ZLxxx6SbMuM"
-  },
   "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html": {
    "categoria": "accidente_vial",
    "descripcion": "Una moto Honda Biz y otro vehículo colisionaron en la esquina de Palacios y Del Busto. El conductor lesionado fue trasladado al hospital local, mientras que el otro rodado escapó antes de la llegada de la policía.",
@@ -1729,6 +1703,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-22_0135_05_chacabuco_dos-motociclistas-graves-tras-.mp4",
    "volanta": "Siniestro vial en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/lfP_H4rFrNA"
+  },
+  "policiales:https://www.diariodemocracia.com/policiales/349975-murio-un-hombre-de-76-anos-tras-un-enfrentamiento": {
+   "categoria": "otro_policial",
+   "descripcion": "Oscar Rafael Cejas tenía 76 años y agonizó internado en Junín luego de ser agredido en la Nochebuena. Hay cuatro sospechosos apresados y una mujer investigada por drogas.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-27T02:31:18.000Z",
+   "id": "policiales:https://www.diariodemocracia.com/policiales/349975-murio-un-hombre-de-76-anos-tras-un-enfrentamiento",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-murio-un-hombre-de-76-anos-tras-un-violento-4dbab1",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 9,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento altercado entre dos grupos familiares terminó con la vida de un vecino de 76 años en el Barrio San Cayetano.\n\nEl ataque sucedió en la víspera de Navidad sobre la calle Italia, donde la policía halló a varios heridos tras un llamado de emergencia.\n\nLa víctima agonizó en terapia intensiva con graves heridas y la causa judicial fue recaratulada como homicidio por orden de la fiscalía interviniente.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #Investigacion #BuenosAires",
+   "tipo": "video",
+   "titulo": "Murió un hombre de 76 años tras una feroz pelea familiar en el Barrio San Cayetano",
+   "urgente": false,
+   "video_bytes": 93024,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_06_chacabuco_muri-un-hombre-de-76-a-os-tras.mp4",
+   "volanta": "Trágico enfrentamiento en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/GRqg0l1mEw0"
   },
   "policiales:https://www.lamanana.com.ar/mecheras-esclarecieron-un-hurto-en-una-perfumeria/": {
    "categoria": "robo",
@@ -7465,43 +7465,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_03_arrecifes_alerta-naranja-en-salto-por-to.mp4",
    "viral": false
   },
-  "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html|x": {
-   "actualizado": "2026-12-17T02:40:13.000Z",
-   "buffer_id": "6b2346e4df101201b0c86f20",
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html|x",
-   "creado": "2026-12-17T02:20:16.000Z",
-   "dueAt": "2026-12-17T02:23:03.000Z",
-   "enviado": "2026-12-17T02:23:18.263Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-17T02:02:20.000Z",
-   "id": "policiales:https://www.bragadoinforma.com.ar/nota/31349/incendio-en-el-quincho-de-una-quinta-ubicada-cerca-de-la-ruta-5-y-46.html",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2133387529256587446",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 3.45,
-    "impressions": 58,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-cortocircuito-provoco-un-incendio-en-el-quincho-de-edb519",
-   "noticia": "nota:bragado-un-cortocircuito-provoco-un-incendio-en-el-quincho-de-edb519",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Feroz incendio en el quincho de una quinta cerca de las rutas 5 y 46\n\nUn cortocircuito habría provocado el fuego en una propiedad ubicada sobre la calle Ecuador. Dos dotaciones de bomberos trabajaron en el lugar.\n\nhttps://www.diariolacampaña.com.ar/n/bragado-un-cortocircuito-provoco-un-incendio-en-el-quincho-de-edb519",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Feroz incendio en el quincho de una quinta cerca de las rutas 5 y 46",
-   "urgente": false,
-   "vence": "2026-12-17T04:02:20.000Z",
-   "video_bytes": 156714,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-17_0133_04_bragado_feroz-incendio-en-el-quincho-d.mp4",
-   "viral": false
-  },
   "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html|x": {
    "actualizado": "2026-12-19T02:40:20.000Z",
    "buffer_id": "6b25e9f22b6ec5ec49539757",
@@ -8071,6 +8034,34 @@
    "video_bytes": 96594,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-22_0135_05_chacabuco_dos-motociclistas-graves-tras-.mp4",
    "viral": false
+  },
+  "policiales:https://www.diariodemocracia.com/policiales/349975-murio-un-hombre-de-76-anos-tras-un-enfrentamiento|x": {
+   "actualizado": "2026-12-27T02:40:16.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/349975-murio-un-hombre-de-76-anos-tras-un-enfrentamiento|x",
+   "creado": "2026-12-27T02:40:16.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-27T02:31:18.000Z",
+   "id": "policiales:https://www.diariodemocracia.com/policiales/349975-murio-un-hombre-de-76-anos-tras-un-enfrentamiento",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-murio-un-hombre-de-76-anos-tras-un-violento-4dbab1",
+   "noticia": "nota:chacabuco-murio-un-hombre-de-76-anos-tras-un-violento-4dbab1",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 9,
+   "texto": "Murió un hombre de 76 años tras una feroz pelea familiar en el Barrio San Cayetano\n\nOscar Rafael Cejas tenía 76 años y agonizó internado en Junín luego de ser agredido en la Nochebuena. Hay cuatro sospechosos apresados y una mujer investigada por drogas.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-murio-un-hombre-de-76-anos-tras-un-violento-4dbab1",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Murió un hombre de 76 años tras una feroz pelea familiar en el Barrio San Cayetano",
+   "urgente": false,
+   "vence": "2026-12-27T04:31:18.000Z",
+   "video_bytes": 93024,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_06_chacabuco_muri-un-hombre-de-76-a-os-tras.mp4",
+   "viral": true
   },
   "policiales:https://www.lamanana.com.ar/mecheras-esclarecieron-un-hurto-en-una-perfumeria/|x": {
    "actualizado": "2026-12-20T09:00:39.000Z",
@@ -12117,12 +12108,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:a3a97e8d-e129-4ce5-875c-3f0a12a44123|x",
-   "cuando": "2026-12-17T11:40:15.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133516431664795735"
-  },
   {
    "clave": "web:b4bb14b2-15fc-4ed2-916d-958724e4ca7b|x",
    "cuando": "2026-12-17T11:40:15.000Z",
@@ -16267,6 +16252,14 @@
    "evento": "recibido",
    "motivo": "",
    "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.diariodemocracia.com/policiales/349975-murio-un-hombre-de-76-anos-tras-un-enfrentamiento|x",
+   "cuando": "2026-12-27T02:40:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
   }
  ],
  "tandas": {
@@ -16574,12 +16567,12 @@
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch": "2026-12-18T02:40:23.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e": "2026-12-22T02:20:19.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348578-un-incendio-destruyo-tres-contenedores-de-basura-y": "2026-11-27T09:00:20.000Z",
-  "policiales:https://www.diariodemocracia.com/policiales/348582-dos-aprehendidos-por-tenencia-de-marihuana-y-una-m": "2026-11-27T02:40:14.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un": "2026-11-30T02:20:12.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h": "2026-12-01T02:20:16.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob": "2026-12-10T02:20:15.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel": "2026-12-12T02:20:12.000Z",
+  "policiales:https://www.diariodemocracia.com/policiales/349975-murio-un-hombre-de-76-anos-tras-un-enfrentamiento": "2026-12-27T02:40:16.000Z",
   "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171": "2026-11-29T09:00:17.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco": "2026-11-29T09:00:17.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-11-28-21-14-0-esclarecieron-dos-robos-en-distintos-puntos-de-junin-y-aprehendieron-a-los-autores": "2026-11-29T02:20:12.000Z",

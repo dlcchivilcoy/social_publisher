@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 26/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 26/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-26)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 26/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -19,7 +19,7 @@ Actualizado: 26/12/2026 23:20 (hora AR) · ACTIVO
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 27 con métricas · mediana vistas/impresiones 40 · likes 0
 - X · Reels del bot: 10 con métricas · mediana vistas/impresiones 77 · likes 0
-- X · Reels policiales: 9 con métricas · mediana vistas/impresiones 86 · likes 0
+- X · Reels policiales: 8 con métricas · mediana vistas/impresiones 91 · likes 0
 - X · Notas web: 71 con métricas · mediana vistas/impresiones 32 · likes 0
 - TikTok · Recortes de entrevistas: 29 con métricas · mediana vistas/impresiones 314 · likes 2
 - TikTok · Reels del bot: 11 con métricas · mediana vistas/impresiones 469 · likes 4
@@ -27,7 +27,8 @@ Actualizado: 26/12/2026 23:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
+- X · Reels policiales · Murió un hombre de 76 años tras una feroz pelea familiar en el Barrio San Cayeta — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Reels policiales · Fuego destruyó una cosechadora y un campo de trigo en la Ruta 7 — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Reels policiales · Un joven de 21 años herido tras un choque entre una camioneta y un auto en Chaca — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
@@ -35,7 +36,6 @@ Actualizado: 26/12/2026 23:20 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-25T02:20 recibido policiales:https://www.bragadoinforma.com.ar/nota/31397/vuel el video da HTTP 404
 - 2026-12-25T02:20 recibido web:4a173ce4-86fc-488b-a2e3-e129cb613589|x 
 - 2026-12-25T02:20 depurado web:4a173ce4-86fc-488b-a2e3-e129cb613589|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-25T02:20 programado policiales:https://bragadoesnoticia.com.ar/atropello-una-muj 
@@ -60,3 +60,4 @@ Actualizado: 26/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-26T22:20 depurado web:c62fee8f-7735-472b-b83b-3d1976037826|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-27T02:20 recibido policiales:https://chacabucoenred.com/un-herido-en-accidente 
 - 2026-12-27T02:20 recibido policiales:https://chacabucoenred.com/incendio-de-una-cosech 
+- 2026-12-27T02:40 recibido policiales:https://www.diariodemocracia.com/policiales/34997 
