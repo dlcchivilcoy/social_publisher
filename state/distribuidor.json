@@ -370,27 +370,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00433.mp4",
    "youtube_url": "https://youtu.be/VddxwOyv6YM"
   },
-  "entrevistas:job00434": {
-   "descripcion": "Mariana Avelino, directora del Conservatorio de Música Alberto Williams de Chivilcoy, confirmó la apertura del Profesorado y la Tecnicatura en Canto Popular Folclore.",
-   "duracion_seg": null,
-   "entrevistado": "Mariana Avelino",
-   "generado": "2026-12-17T19:40:15.000Z",
-   "id": "entrevistas:job00434",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Nuevas carreras de Folclore en Conservatorio Alberto Williams",
-   "urgente": false,
-   "video_bytes": 18300132,
-   "video_mb": 17.5,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00434.mp4",
-   "youtube_url": "https://youtu.be/aurVgFvZVpA"
-  },
   "entrevistas:job00435": {
    "descripcion": "En Chivilcoy, el ingeniero agrónomo Pablo Abbate analizó cómo influye la fertilización con nitrógeno en la calidad del trigo y las dificultades que esto genera para su comercialización.",
    "duracion_seg": null,
@@ -4709,45 +4688,6 @@
    "vence": "2026-12-19T19:00:30.000Z",
    "video_bytes": 25831013,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00433.mp4",
-   "viral": false
-  },
-  "entrevistas:job00434|tiktok": {
-   "actualizado": "2026-12-17T21:20:34.000Z",
-   "buffer_id": "6b244d700c365b8729113d27",
-   "categoria": "",
-   "clave": "entrevistas:job00434|tiktok",
-   "creado": "2026-12-17T19:40:15.000Z",
-   "dueAt": "2026-12-17T21:03:31.000Z",
-   "enviado": "2026-12-17T21:15:42.490Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-17T19:40:15.000Z",
-   "id": "entrevistas:job00434",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7720384376462347538",
-   "metricas": {
-    "averageTimeWatched": 4.01,
-    "comments": 0,
-    "engagementRate": 1.55,
-    "reach": 36,
-    "reactions": 3,
-    "shares": 0,
-    "totalTimeWatched": 14.7,
-    "views": 193
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Nuevas carreras de Folclore en Conservatorio Alberto Williams\n\nMariana Avelino, directora del Conservatorio de Música Alberto Williams de Chivilcoy, confirmó la apertura del Profesorado y la Tecnicatura en Canto Popular Folclore.\n\nhttps://youtu.be/aurVgFvZVpA\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Nuevas carreras de Folclore en Conservatorio Alberto Williams",
-   "urgente": false,
-   "vence": "2026-12-19T19:40:15.000Z",
-   "video_bytes": 18300132,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00434.mp4",
    "viral": false
   },
   "entrevistas:job00435|tiktok": {
