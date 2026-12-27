@@ -3629,25 +3629,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/adhesion-paro-de-la-cgt-la-bancaria-de-chivilcoy-se-suma-al-cese-de",
    "volanta": "Adhesión"
-  },
-  "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f": {
-   "categoria": "",
-   "descripcion": "Chocó una camioneta que transportaba material radiactivo en el peaje Dos hombres sufrieron lesiones leves tras impactar contra una estructura de hormigón en el Acceso Oeste. Se solicitó la intervención de la Policía Ecológica para evaluar la carga. Una Renault Oroch que, según la información policial difundida, transportaba iridio-192 chocó este miércoles por la tarde contra una defensa de hormigón del peaje del Acceso Oeste, a la altura del kilómetro 57,200, en Luján. El vehículo circulaba...",
-   "generado": "2026-12-17T16:23:21.030Z",
-   "id": "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_c5f16be586954dd789ec11e53d64746f~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/lujan-accidente-choco-una-camioneta-que-transportaba-material",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chocó una camioneta que transportaba material radiactivo en el peaje",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/lujan-accidente-choco-una-camioneta-que-transportaba-material",
-   "volanta": "Luján · Accidente"
   }
  },
  "cuota": {
@@ -11103,33 +11084,6 @@
    "video_bytes": 0,
    "video_url": "",
    "viral": false
-  },
-  "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x": {
-   "actualizado": "2026-12-17T16:40:20.000Z",
-   "buffer_id": "",
-   "clave": "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x",
-   "creado": "2026-12-17T16:40:17.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-12-17T16:23:21.030Z",
-   "id": "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/lujan-accidente-choco-una-camioneta-que-transportaba-material",
-   "noticia": "nota:lujan-accidente-choco-una-camioneta-que-transportaba-material",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chocó una camioneta que transportaba material radiactivo en el peaje\n\nDos hombres sufrieron lesiones leves tras chocar contra una estructura de hormigón en el Acceso Oeste. Se solicitó la intervención de la Policía Ecológica para evaluar la carga.\n\nhttps://www.diariolacampaña.com.ar/n/lujan-accidente-choco-una-camioneta-que-transportaba-material",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chocó una camioneta que transportaba material radiactivo en el peaje",
-   "urgente": false,
-   "vence": "2026-12-17T20:23:21.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
   }
  },
  "registro": [
@@ -15390,7 +15344,6 @@
   "bot:video_matias-zucchi_my0udaqiilka_01.mp4": "2026-12-24T01:00:24.000Z",
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
-  "entrevistas:job00358": "2026-11-27T16:40:13.000Z",
   "entrevistas:job00359": "2026-11-27T17:20:13.000Z",
   "entrevistas:job00360": "2026-11-27T17:40:15.000Z",
   "entrevistas:job00361": "2026-11-27T18:20:25.000Z",
