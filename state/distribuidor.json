@@ -1024,6 +1024,32 @@
    "volanta": "Estafas con falsas transferencias en Mercedes",
    "youtube_url": "https://youtube.com/shorts/ucVKNYFInm0"
   },
+  "policiales:https://junin24.com/noticias/murio-motociclista-que-sufrio-un-grave-siniestro-vial-en-el-acceso-hipolito-yrigoyen-en-chacabuco": {
+   "categoria": "accidente_vial",
+   "descripcion": "El conductor de una moto falleció luego de perder el control y golpear contra un poste de alumbrado en el acceso a la ciudad. Tenía 45 años.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-28T03:04:41.000Z",
+   "id": "policiales:https://junin24.com/noticias/murio-motociclista-que-sufrio-un-grave-siniestro-vial-en-el-acceso-hipolito-yrigoyen-en-chacabuco",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-murio-un-motociclista-de-45-anos-tras-chocar-contra-39aade",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 8,
+   "radio_ok": true,
+   "texto_tiktok": "Un motociclista de 45 años falleció este miércoles tras protagonizar un violento siniestro vial en el Acceso Hipólito Yrigoyen, en la ciudad de Chacabuco.\n\nEl hombre circulaba a bordo de su vehículo cuando, por motivos que aún se intentan esclarecer, cayó al pavimento e impactó de manera violenta contra una columna de alumbrado público.\n\nComo consecuencia del fuerte golpe, sufrió heridas de extrema gravedad que le provocaron la muerte en el lugar del hecho.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #Transito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Murió un motociclista al chocar contra una columna en el Acceso Hipólito Yrigoyen",
+   "urgente": false,
+   "video_bytes": 85931,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_05_junin_muri-un-motociclista-al-chocar.mp4",
+   "volanta": "Tragedia en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/kv6Ngct8Erc"
+  },
   "policiales:https://losprincipios.com.ar/2026/12/25/fue-hallado-el-cuerpo-de-la-persona-que-se-buscaba-en-el-rio-salto/": {
    "categoria": "otro_policial",
    "descripcion": "Tras casi 48 horas de intensa búsqueda, hallaron este viernes 25 de diciembre el cuerpo del hombre que había caído al río Salto en inmediaciones del parque Tobin.",
@@ -1204,32 +1230,6 @@
    "volanta": "Siniestro vial en Alberti",
    "youtube_url": "https://youtube.com/shorts/Zh_LwE-AhpA"
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html": {
-   "categoria": "otro_policial",
-   "descripcion": "Una mujer que manejaba una moto debió ser trasladada en ambulancia al Hospital municipal este mediodía, luego de impactar contra un automóvil en la zona céntrica de la ciudad. El tránsito permaneció demorado.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-18T02:16:12.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-fue-hospitalizada-tras-chocar-contra-098329",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 5,
-   "radio_ok": true,
-   "texto_tiktok": "Una motociclista debió ser trasladada de urgencia al Hospital municipal este mediodía tras protagonizar un violento choque contra un automóvil en pleno centro de Chacabuco.\n\nEl siniestro vial ocurrió en la intersección de las calles Italia y Rivadavia, según la información recabada en el lugar por el electricista Nacho Espejo.\n\nComo consecuencia del impacto, la conductora del rodado menor cayó pesadamente sobre el pavimento y recibió asistencia médica inmediata por parte del servicio de emergencias.\n\nLas autoridades locales labraron las actuaciones correspondientes para determinar la mecánica exacta que derivó en la colisión entre ambos rodados en esa esquina céntrica.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #AccidenteDeTránsito #BuenosAires",
-   "tipo": "video",
-   "titulo": "Una motociclista fue derivada al Hospital tras chocar con un auto en Chacabuco",
-   "urgente": false,
-   "video_bytes": 79092,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_04_chacabuco_una-motociclista-fue-derivada-.mp4",
-   "volanta": "Accidente vial en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/rFMVwGMZFyo"
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html": {
    "categoria": "otro_policial",
    "descripcion": "Una mujer de 32 años identificada como Alessandro sufrió una caída en moto este martes por la tarde en el acceso a la ciudad, tras experimentar un problema de presión arterial. Fue asistida por el servicio de emergencias SAME y trasladada consciente al Hospital Municipal.",
@@ -1360,6 +1360,32 @@
    "volanta": "Robo en feria de Chacabuco",
    "youtube_url": "https://youtube.com/shorts/GmxrQ1fJXcg"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-su-carro-en-la-noche-de.html": {
+   "categoria": "robo",
+   "descripcion": "Un vecino sufrió el robo de su carro durante la madrugada en Chacabuco. Tras un operativo policial con dos patrulleros, el vehículo fue hallado abandonado a varias cuadras del lugar del hecho.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-28T03:19:49.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-su-carro-en-la-noche-de.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-le-robaron-el-carro-a-un-vecino-y-lo-recuperaron-tras-f1b12a",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 4,
+   "radio_ok": true,
+   "texto_tiktok": "Un vecino de Chacabuco sufrió el robo de su carro durante la madrugada en la zona de las calles 9 de Julio y Gutiérrez.\n\nTras darse aviso a las fuerzas de seguridad, dos móviles policiales desplegaron un operativo de búsqueda por la zona.\n\nFinalmente, el vehículo fue localizado y secuestrado en estado de abandono en la intersección de 320 y Máximo Gil.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Robo #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Le robaron el carro a un vecino y hubo persecución policial",
+   "urgente": false,
+   "video_bytes": 94374,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_07_chacabuco_le-robaron-el-carro-a-un-vecin.mp4",
+   "volanta": "Robo en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/0zWhiPIq5wY"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html": {
    "categoria": "robo",
    "descripcion": "Un vecino denunció que delincuentes ingresaron a una propiedad sin moradores ubicada en el cuartel I y le sustrajeron diversas pertenencias.",
@@ -1464,6 +1490,32 @@
    "volanta": "Tragedia en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/xrCeeMMI2pg"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/una-persona-fue-demorada-en-un-barrio.html": {
+   "categoria": "otro_policial",
+   "descripcion": "El sujeto fue interceptado por la policía a bordo de un auto en el barrio Alcira de La Peña. La víctima denunció que la intimidó en la vía pública y que portaba un arma, aunque el operativo dio resultado negativo en ese aspecto.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-28T02:49:46.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/una-persona-fue-demorada-en-un-barrio.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-un-hombre-de-53-anos-por-violar-una-67d4c0",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un hombre de 53 años fue demorado este lunes por la tarde en un barrio de Chacabuco tras ser acusado de desobedecer una orden de restricción perimetral respecto a su expareja, de 51.\n\nEl operativo se desplegó en las inmediaciones de la esquina de Insiarte y pasaje 3, en el barrio Alcira de La Peña, donde los efectivos policiales interceptaron al sospechoso a bordo de un automóvil Fiat Uno.\n\nLa intervención se originó luego de que la víctima alertara a las autoridades y una vecina señalara que el sujeto la había intimidado en la vía pública tras enterarse de que ella había dado aviso de su presencia en la zona.\n\nDurante el procedimiento, los uniformados requisaron el rodado ante los dichos de la mujer, quien sostuvo que el individuo armado la había amenazado, aunque el registro vehicular finalizó sin el hallazgo de armas de fuego.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Demoraron a un hombre de 53 años por violar una perimetral y amenazar a su expareja",
+   "urgente": false,
+   "video_bytes": 78543,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_04_chacabuco_demoraron-a-un-hombre-de-53-a-.mp4",
+   "volanta": "Operativo en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/9cYbXASNaQ0"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/una-vecina-pidio-auxilio-por-una.html": {
    "categoria": "otro_policial",
    "descripcion": "Una vecina de Chacabuco llamó a la Policía tras sentir miedo cuando dos jóvenes en bicicleta tocaron su puerta para vender plantas alrededor de las 2.00 en inmediaciones de Larrea y Catamarca.",
@@ -1489,32 +1541,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_10_chacabuco_vecina-pidi-auxilio-tras-una-e.mp4",
    "volanta": "Chacabuco",
    "youtube_url": "https://youtube.com/shorts/-LTKK_P7wqA"
-  },
-  "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch": {
-   "categoria": "accidente_vial",
-   "descripcion": "El accidente ocurrió en el Camino del Medio. La maquinaria agrícola transportaba semillas de soja y quedó recostada sobre uno de sus laterales.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-18T02:32:09.000Z",
-   "id": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-volco-una-tolva-con-semillas-de-soja-en-el-camino-del-e59543",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 4,
-   "radio_ok": true,
-   "texto_tiktok": "Una tolva que transportaba semillas de soja sufrió un vuelco este jueves 17 de diciembre de 2026 en la zona rural de Chacabuco.\n\nEl siniestro ocurrió en el Camino del Medio, ubicado en el Cuartel III, según informó el medio Del Campo al Mundo.\n\nEl vehículo agrícola continuaba tumbado sobre uno de sus laterales a la vera de la traza, mientras se investigan los motivos que provocaron el accidente.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #Transito #BuenosAires",
-   "tipo": "video",
-   "titulo": "Volcó una tolva con semillas de soja en un camino rural del Cuartel III",
-   "urgente": false,
-   "video_bytes": 92115,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_07_chacabuco_volc-una-tolva-con-semillas-de.mp4",
-   "volanta": "Vuelco en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/AL-kW4Jg2v8"
   },
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e": {
    "categoria": "accidente_vial",
@@ -1828,6 +1854,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-impulsan-la-restauracion-del-historico",
    "volanta": "Chivilcoy · Cultura"
+  },
+  "web:182b2aac-4485-4e1a-a146-1158d481ef6c": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: El debate por las urgencias en la atención de animales dividió al Concejo Deliberante y abrió un cruce político con el Ejecutivo CHIVILCOY.– La ordenanza impulsada por Fuerza Patria no prosperó tras el rechazo del oficialismo local y La Libertad Avanza. Hubo igualdad cantidad de manos levantadas y ante la paridad, el presidente del cuerpo legislativo tuvo la última palabras y se manifestó en contra de la iniciativa opositora. Entre la falta de financiamiento, los límites legales y...",
+   "generado": "2026-12-28T09:02:30.140Z",
+   "id": "web:182b2aac-4485-4e1a-a146-1158d481ef6c",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_f5d6891bb0804e32b40c889a0b42c35a~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/guardias-veterinarias-en-chivilcoy-chivilcoy-el-debate-por-las",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El debate por las urgencias en la atención de animales dividió al Concejo Deliberante y abrió un cruce político con el Ejecutivo",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/guardias-veterinarias-en-chivilcoy-chivilcoy-el-debate-por-las",
+   "volanta": "Guardias veterinarias en Chivilcoy"
   },
   "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47": {
    "categoria": "",
@@ -2247,6 +2292,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/copa-presidente-y-clausura-nicolas-yovovich-la-revelacion-del-golf",
    "volanta": "Copa Presidente y Clausura"
   },
+  "web:46581b5e-5247-4193-9557-69e4e7a32f6f": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Liga Nacional: Racing Club cierra el año ante Argentino en el clásico zonal buscando su cuarto éxito en fila de la temporada CHIVILCOY.– La Academia recibe este lunes a las 21 al Turco en el Grilon Arena, con el objetivo de estirar su buen momento en casa y terminar el 2026 con balance positivo. La visita llega urgida por cortar una racha negativa de cinco caídas consecutivas. Este lunes, desde las 21, el estadio Grilon Arena será el escenario de un atractivo duelo bonaerense que...",
+   "generado": "2026-12-28T09:02:58.073Z",
+   "id": "web:46581b5e-5247-4193-9557-69e4e7a32f6f",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_e515a301a920463296abe2305b9e85a9~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-nacional-racing-club-cierra-el-ano-ante",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Liga Nacional: Racing Club cierra el año ante Argentino en el clásico zonal buscando su cuarto éxito en fila de la temporada",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-chivilcoy-liga-nacional-racing-club-cierra-el-ano-ante",
+   "volanta": "Básquet"
+  },
   "web:467f3ca8-9066-4194-82bb-4cfa939e2727": {
    "categoria": "",
    "descripcion": "Chivilcoy: Designaron a Sebastián Medina al frente de la Coordinación de Policía Rural Por disposición del Ministerio de Seguridad de la Provincia de Buenos Aires, en el día de ayer se concretó el relevo del jefe coordinador zonal de Policía Rural de Chivilcoy y la zona, Maximiliano Tonello, quien fue destinado a cumplir funciones en la Coordinación Rural de Olavarría. En su reemplazo, fue designado el comisario inspector Sebastián Medina, procedente de la Coordinación Rural de Pergamino. A...",
@@ -2437,6 +2501,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-y-sus-localidades-chivilcoy-telemedicina-consultas-online",
    "volanta": "Chivilcoy y sus localidades"
   },
+  "web:5b06eb88-4850-4f85-b474-e967c2bfc186": {
+   "categoria": "",
+   "descripcion": "El balance de Jonathan de los Ríos tras el cierre de año de Gimnasia: \"Llegamos a semifinales en los dos torneos y eso no es casualidad\" El capitán del \"Verde\" utilizó sus redes sociales para despedir la temporada 2026 luego de la eliminación. Destacó el rendimiento deportivo del equipo y valoró especialmente la calidad humana del grupo. Luego de que finalizara la participación de Gimnasia y Esgrima en la temporada 2026, su capitán, Jonathan de los Ríos, eligió las redes sociales para hacer...",
+   "generado": "2026-12-28T09:03:01.944Z",
+   "id": "web:5b06eb88-4850-4f85-b474-e967c2bfc186",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_1daa1ca204624e34bd32afea06e0f268~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-el-balance-de-jonathan-de-los-rios-tras-el-cierre-de-ano-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "El balance de Jonathan de los Ríos tras el cierre de año de Gimnasia: \"Llegamos a semifinales en los dos torneos y eso no es casualidad\"",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-el-balance-de-jonathan-de-los-rios-tras-el-cierre-de-ano-de",
+   "volanta": "Básquet"
+  },
   "web:634d3f09-8ed2-4598-8f66-56b2121940b7": {
    "categoria": "",
    "descripcion": "Chivilcoy: Nueva entrega de títulos correspondiente a la Tecnicatura Universitaria en Turismo El Centro Universitario Chivilcoy (CUCH) celebró una nueva entrega de títulos correspondiente a la Tecnicatura Universitaria en Turismo, una propuesta académica dictada de manera conjunta con la Universidad Nacional de Tres de Febrero (UNTREF). La ceremonia contó con la presencia del director de Gobierno y docente universitario, Hugo Kübler, junto a autoridades y referentes locales. Durante su...",
@@ -2475,6 +2558,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/tragedia-en-el-corredor-vial-chivilcoy-fin-de-semana-luctuoso-en-la",
    "volanta": "Tragedia en el corredor vial"
   },
+  "web:6953ddc0-f882-4858-9d67-49074a7b5217": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: “No dejamos sin ninguna herramienta al municipio; el Ejecutivo puede seguir con los aumentos que tenían previstos si realmente eran menores a la inflación”, sostuvo Juan Ignacio Felice El concejal y presidente del bloque de La Libertad Avanza en Chivilcoy, Juan Ignacio Felice, brindó un extenso balance en los estudios de Radio del Centro sobre el debate legislativo en torno a la Ordenanza Fiscal e Impositiva y el proyecto de presupuesto municipal. Durante la entrevista, el edil...",
+   "generado": "2026-12-28T09:02:09.938Z",
+   "id": "web:6953ddc0-f882-4858-9d67-49074a7b5217",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_37aef619ec4b45e2a4f91bc18f35ac2b~mv2.jpeg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/la-libertad-avanza-chivilcoy-no-dejamos-sin-ninguna-herramienta-al",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: “No dejamos sin ninguna herramienta al municipio; el Ejecutivo puede seguir con los aumentos que tenían previstos si realmente eran menores a la inflación”, sostuvo…",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/la-libertad-avanza-chivilcoy-no-dejamos-sin-ninguna-herramienta-al",
+   "volanta": "La Libertad Avanza"
+  },
   "web:6d6274df-451b-41e6-9e27-c9e86878d37f": {
    "categoria": "",
    "descripcion": "Cerámica Argentina y Huracán representarán a Chivilcoy en la Copa Federación Norte 2027 Ambos clubes locales ultiman detalles para el inicio del tradicional certamen estival, previsto para el fin de semana del 23 y 24 de enero. Además de la puesta a punto para la temporada local, el torneo otorga una plaza para el Regional Federal Amateur 2027.El fútbol de Chivilcoy ya tiene confirmada su doble representación para la Copa Federación Norte de Fútbol 2027, el certamen organizado por la...",
@@ -2512,6 +2614,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-la-primera-de-san-martin-se-consagro",
    "volanta": "Chivilcoy · Deportes"
+  },
+  "web:6e7795cf-4246-4b09-a2a1-5117f29d143f": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Diecisiete años y el círculo de la reincidencia: la cronología del delito juvenil y tres palabras que se reiteran: frondosos antecedentes penales CHIVILCOY.– A lo largo de 2026, una seguidilla de raids delictivos en comercios, agencias de juego y viviendas tuvo como denominador común la edad de sus autores y la reiteración de causas. Desde allanamientos con secuestro de botines hasta el traslado de menores con \"frondosos antecedentes\" a institutos de régimen cerrado en Malvinas...",
+   "generado": "2026-12-28T09:01:57.206Z",
+   "id": "web:6e7795cf-4246-4b09-a2a1-5117f29d143f",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_49b936e50f2f4145b45ea8b93c8e3b70~mv2.jpeg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/raids-delictivos-chivilcoy-diecisiete-anos-y-el-circulo-de-la",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Diecisiete años y el círculo de la reincidencia: la cronología del delito juvenil y tres palabras que se reiteran: frondosos antecedentes penales",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/raids-delictivos-chivilcoy-diecisiete-anos-y-el-circulo-de-la",
+   "volanta": "Raids delictivos"
   },
   "web:7101766b-181c-4ab7-bd87-396248b8c3bc": {
    "categoria": "",
@@ -2779,6 +2900,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/cfp-n-401-chivilcoy-sebastian-garcia-expreso-que-el-establecimiento",
    "volanta": "CFP Nº 401"
   },
+  "web:94918320-df53-4bb8-aa27-0a139ba7ec50": {
+   "categoria": "",
+   "descripcion": "Proponen crear una Guardia Urbana en bicicleta y reconvertir áreas municipales con IA Un proyecto de ordenanza ingresado al Concejo Deliberante busca reforzar el patrullaje preventivo en plazas, escuelas y barrios sin ampliar la planta ni el gasto en personal, bajo el principio de no afectar derechos laborales. El concejal del unibloque Juan Martín Etcheverría presentó ante el Honorable Concejo Deliberante un proyecto de ordenanza para crear el “Programa Municipal Guardia Urbana en Bicicleta...",
+   "generado": "2026-12-28T09:02:02.958Z",
+   "id": "web:94918320-df53-4bb8-aa27-0a139ba7ec50",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_94a95bf60b45472ca3df84643fcac75b~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/seguridad-ciudadana-proponen-crear-una-guardia-urbana-en-bicicleta-y",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Proponen crear una Guardia Urbana en bicicleta y reconvertir áreas municipales con IA",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/seguridad-ciudadana-proponen-crear-una-guardia-urbana-en-bicicleta-y",
+   "volanta": "Seguridad Ciudadana"
+  },
   "web:994a4234-4a1e-46cd-8e99-3246ac05b538": {
    "categoria": "",
    "descripcion": "Bomberos Voluntarios y el Parque Industrial de Chivilcoy firmaron un convenio para financiar capacitaciones Los Bomberos Voluntarios de Chivilcoy y el Consejo de Administración de la Asociación de Propietarios del Parque Industrial firmaron un convenio mediante el cual las empresas del predio destinarán un aporte mensual exclusivo para la capacitación del cuerpo activo, con énfasis en la respuesta ante emergencias e incendios industriales. Según lo detallado en el encuentro, la contribución...",
@@ -2893,6 +3033,44 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/club-alsina-fiesta-de-fin-de-ano-para-el-handball-anuncio-historico",
    "volanta": "Club Alsina"
   },
+  "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b": {
+   "categoria": "",
+   "descripcion": "Una República de ciudadanos libres Quizás la mayor deuda de nuestra democracia sea comprender que no alcanza con tener ciudadanos formalmente iguales. Necesitamos ciudadanos materialmente capaces de ejercer su libertad. Y el conocimiento es una de las condiciones fundamentales para conquistarla. La educación no consiste solamente en transmitir conocimientos. Su misión más trascendente es formar hombres libres, ciudadanos capaces de pensar por sí mismos, construir un criterio propio,...",
+   "generado": "2026-12-28T09:02:37.662Z",
+   "id": "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_b3e70ab81673409fb54f82b20151ee62~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/opinion-una-republica-de-ciudadanos-libres",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Una República de ciudadanos libres",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/opinion-una-republica-de-ciudadanos-libres",
+   "volanta": "Opinión"
+  },
+  "web:a33828c2-aa34-4795-acde-a85407b0cee0": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Moquehuá se quedó con la liguilla por penales y va por la Copa Centenario ante Gimnasia CHIVILCOY.– En el Estadio \"Walter Biondo\", el local igualó 0-0 ante Independiente en un cierre caliente y se impuso 4-2 desde los doce pasos. La serie decisiva por el título comenzará en Moquehuá y se definirá en el \"José María Paz\". Social de Moquehuá se consagró ganador de la liguilla del Torneo Clausura de la Primera División de la Liga Chivilcoyana de Fútbol y sacó pasaje a la final del...",
+   "generado": "2026-12-28T09:02:50.144Z",
+   "id": "web:a33828c2-aa34-4795-acde-a85407b0cee0",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_adc7ef61f58749b1a6cc90fd1e6747e4~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-moquehua-se-quedo-con-la-liguilla-por-penales-y-va",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Moquehuá se quedó con la liguilla por penales y va por la Copa Centenario ante Gimnasia",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-chivilcoy-moquehua-se-quedo-con-la-liguilla-por-penales-y-va",
+   "volanta": "Fútbol"
+  },
   "web:a3b81408-ff28-4709-b7ba-a3e4ba344527": {
    "categoria": "",
    "descripcion": "Chivilcoy: Lorena Frisco repasó la labor en Lengua de Señas y el crecimiento de ‘La Ramona’ Equinoterapia En su paso por los estudios de Radio del Centro durante el programa La Mañana del Centro, Lorena Frisco compartió un balance exhaustivo sobre los dos ejes centrales que marcan su labor cotidiana vinculada a la inclusión y a la comunidad: los talleres formativos de Lengua de Señas dictados en Chivilcoy y el sostenido desarrollo del centro ‘La Ramona Equinoterapia’, emplazado en la...",
@@ -2949,6 +3127,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/de-cara-a-navidad-y-ano-nuevo-chivilcoy-pirotecnia-sonora-y",
    "volanta": "De cara a Navidad y Año Nuevo"
+  },
+  "web:a5ab6175-eea2-4bef-ad3e-da03c748f023": {
+   "categoria": "",
+   "descripcion": "El Concejo Deliberante declaró de interés municipal al Museo Dinámico de Chivilcoy En la última sesión ordinaria del año, celebrada el pasado 23 de diciembre, el Concejo Deliberante aprobó por unanimidad la ordenanza que declara de interés municipal —en sus dimensiones cultural, histórica, educativa y patrimonial— al Museo Dinámico de Chivilcoy. La iniciativa fue presentada por la concejal Rosario Galland, del bloque Fuerza Chivilcoyana, y busca poner en valor la preservación de la historia...",
+   "generado": "2026-12-28T09:02:33.949Z",
+   "id": "web:a5ab6175-eea2-4bef-ad3e-da03c748f023",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_72fada7fcbc0496f8866016cdfc75576~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/reconocimiento-el-concejo-deliberante-declaro-de-interes-municipal-al",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "El Concejo Deliberante declaró de interés municipal al Museo Dinámico de Chivilcoy",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/reconocimiento-el-concejo-deliberante-declaro-de-interes-municipal-al",
+   "volanta": "Reconocimiento"
   },
   "web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d": {
    "categoria": "",
@@ -3254,6 +3451,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-cultura-chivilcoy-abriran-las-puertas-del-cine-teatro-de-la",
    "volanta": "Chivilcoy · Cultura"
   },
+  "web:cf5dff24-b989-44b0-8041-1540f37580c0": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Otro gran año para el Handball de Independiente: De los títulos en As.Am.Bal. a la Selección Argentina CHIVILCOY.– La temporada 2026 quedará grabada a fuego en la historia del handball del Club Atlético Independiente. No solo por la cosecha de títulos domésticos y regionales, sino por un salto de escala que llevó a la institución a medir fuerzas en el exterior y a colocar nombres propios en el radar de la Selección Argentina. En el cierre del año, la disciplina distinguió a sus...",
+   "generado": "2026-12-28T09:03:05.576Z",
+   "id": "web:cf5dff24-b989-44b0-8041-1540f37580c0",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_7ece6dfdcee74a4ea1e7ac9ceb751027~mv2.jpeg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/a-nivel-regional-e-internacional-chivilcoy-otro-gran-ano-para-el",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Otro gran año para el Handball de Independiente: De los títulos en As.Am.Bal. a la Selección Argentina",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/a-nivel-regional-e-internacional-chivilcoy-otro-gran-ano-para-el",
+   "volanta": "A nivel regional e internacional"
+  },
   "web:d295d37a-bb89-4abe-a456-43c5d798b1e3": {
    "categoria": "",
    "descripcion": "Chivilcoy: Organizan un festival solidario para visibilizar el bienestar animal, promover la adopción y tenencia responsable La organización Amor Sin Ataduras llevará a cabo el próximo domingo 27 de diciembre una nueva edición de su festival en las instalaciones de Espacio Valerga, a partir de las 18 horas. Se trata de un encuentro denominado ‘Hasta que el mundo sea como lo soñamos’, pensado con la premisa central de posicionar a los animales en situación de vulnerabilidad social dentro de la...",
@@ -3272,6 +3488,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/amor-sin-ataduras-chivilcoy-organizan-un-festival-solidario-para",
    "volanta": "Amor Sin Ataduras"
+  },
+  "web:d820e538-81ba-45a6-858c-878b51adf53b": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Eduardo De Lillo: “Evaluaremos si vale la pena hacer una nueva ordenanza fiscal o no, porque lo que no se puede volver a presentar es el mismo proyecto, hay que hacer algunos cambios” Luego de la sesión en el Honorable Concejo Deliberante junto a los mayores contribuyentes en la que no se logró la aprobación de la ordenanza fiscal impositiva, el secretario de Hacienda de la Municipalidad de Chivilcoy, Eduardo De Lillo, brindó precisiones sobre el escenario administrativo y...",
+   "generado": "2026-12-28T09:02:20.120Z",
+   "id": "web:d820e538-81ba-45a6-858c-878b51adf53b",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_80647ea8a0ac444b9f7b53a882565f2d~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/tasas-y-presupuesto-chivilcoy-eduardo-de-lillo-evaluaremos-si-vale-la",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Eduardo De Lillo: “Evaluaremos si vale la pena hacer una nueva ordenanza fiscal o no, porque lo que no se puede volver a presentar es el mismo proyecto, hay que…",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/tasas-y-presupuesto-chivilcoy-eduardo-de-lillo-evaluaremos-si-vale-la",
+   "volanta": "Tasas y Presupuesto"
   },
   "web:da8bab22-f33f-484f-82ac-71d4668397ba": {
    "categoria": "",
@@ -3349,6 +3584,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/recuperan-lo-robado-chivilcoy-los-dos-menores-de-17-anos-detenidos-e",
    "volanta": "Recuperan lo robado"
   },
+  "web:e1cd7b71-7d93-49fa-b4a4-4319fc4c3134": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van por la Copa de Campeones 2026 El campeón de Alberti y el dueño del Clausura se miden este martes desde las 20 en el Estadio “José María Paz” de Gimnasia y Esgrima, en el cierre de año de la Liga Chivilcoyana de Fútbol Amateur. Cuando parecía que el telón ya estaba bajado, la Liga Chivilcoyana de Fútbol Amateur (Li.Ch.F.A.) guardó una función más. La Copa de Campeones 2026 pondrá cara a cara a Saludent y El Olimpo F.A. este...",
+   "generado": "2026-12-28T09:02:53.816Z",
+   "id": "web:e1cd7b71-7d93-49fa-b4a4-4319fc4c3134",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_8d80964955194f51a57fa885851f11ad~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-el-ultimo-baile-de-la-li-ch-f-a-saludent-y-el-olimpo-van",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van por la Copa de Campeones 2026",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-el-ultimo-baile-de-la-li-ch-f-a-saludent-y-el-olimpo-van",
+   "volanta": ""
+  },
   "web:e4aae5fd-301f-473f-bf0b-13fd01102b0e": {
    "categoria": "",
    "descripcion": "Brian Fernández fue presentado como nuevo refuerzo de Gimnasia de Chivilcoy Brian Fernández vuelve al fútbol: fue presentado en Gimnasia de Chivilcoy y debutará contra un club de Primera. El delantero, que no juega desde marzo tras quedar libre de Fénix de Uruguay, fue anunciado como nuevo refuerzo del club que compite en el Federal A. El fútbol le dio una nueva oportunidad a Brian Fernández para relanzar su carrera y demostrar su talento inagotable. Sin club desde marzo, cuando quedó libre...",
@@ -3406,6 +3660,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-liga-argentina-con-el-sello-de-alejo-barrales-ciclista-cerro",
    "volanta": "Básquet"
   },
+  "web:e75f0686-072d-4567-b814-d67a86efd568": {
+   "categoria": "",
+   "descripcion": "Rechazo a la Ordenanza Fiscal 2027: “Una tasa se cobra a cambio de un servicio. Cuando ese servicio no aparece, hay que discutir qué se cobra y qué reciben los vecinos” La presidenta del bloque, Constanza Alonso, emitió un comunicado tras la sesión en el Concejo Deliberante. Cuestionó los aumentos de tasas propuestos, el impacto en los comercios y la falta de ejecución en obra pública. Además, aclaró que el Ejecutivo decidió retirar el Presupuesto 2027. Tras la sesión del pasado martes en el...",
+   "generado": "2026-12-28T09:02:14.117Z",
+   "id": "web:e75f0686-072d-4567-b814-d67a86efd568",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_e217aee749d549c49d97564335736d72~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/fuerza-patria-rechazo-a-la-ordenanza-fiscal-2027-una-tasa-se-cobra-a",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Rechazo a la Ordenanza Fiscal 2027: “Una tasa se cobra a cambio de un servicio. Cuando ese servicio no aparece, hay que discutir qué se cobra y qué reciben los vecinos”",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/fuerza-patria-rechazo-a-la-ordenanza-fiscal-2027-una-tasa-se-cobra-a",
+   "volanta": "Fuerza Patria"
+  },
   "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de": {
    "categoria": "",
    "descripcion": "Un joven murió tras chocar un auto y un camión sobre la ruta 5 A las 5:50 horas de la mañana de hoy domingo se produjo un lamentable siniestro vial sobre el trazado de la RUTA 5, en jurisdicción del partido de Suipacha. El hecho ocurrió a la altura del kilómetro 128,100, frente al predio de la Sociedad Rural, donde colisionaron un automóvil y un camión con el trágico saldo de un joven suipachense fallecido. Allí, un camión Mercedes-Benz Atego 1726, color blanco, dominio AD952JS, con caja...",
@@ -3424,6 +3697,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/suipacha-accidente-un-joven-murio-tras-chocar-un-auto-y-un-camion",
    "volanta": "Suipacha · Accidente"
+  },
+  "web:ec35a6e8-6320-4488-8ed6-c4c055f081d0": {
+   "categoria": "",
+   "descripcion": "Comunicado Frente Grande Chivilcoy: ACUERDO ARGENTINA / EEUU: CONSECUENCIAS  PARA EL PEQUEÑO Y MEDIANO PRODUCTOR El siguiente es un texto esplicativo sobre las consecuencias del acuerdo que Milei está intentando firmar, proporcionado por el senador del MDF, Dr Fernando Coronel. Coronel es abogado y vicepresidente del Frente Grande conducido por el actual intendente de Ensenada Mario Secco, éste espacio integra al MDF e impulsa la candidatura de Axel a Presidente 2027. El espacio tiene como...",
+   "generado": "2026-12-28T09:02:41.506Z",
+   "id": "web:ec35a6e8-6320-4488-8ed6-c4c055f081d0",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_3a98077214504edb9e07d9447735c1ea~mv2.jpeg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/pedido-de-publicacion-comunicado-frente-grande-chivilcoy-acuerdo",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Comunicado Frente Grande Chivilcoy: ACUERDO ARGENTINA / EEUU: CONSECUENCIAS PARA EL PEQUEÑO Y MEDIANO PRODUCTOR",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/pedido-de-publicacion-comunicado-frente-grande-chivilcoy-acuerdo",
+   "volanta": "Pedido de Publicación"
   },
   "web:edaed8e9-e586-4bdf-9cab-df696989b238": {
    "categoria": "",
@@ -3462,6 +3754,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-chivilcoy-las-repercusiones-de-las-semifinales-del-torneo",
    "volanta": "Fútbol"
+  },
+  "web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Balance positivo y proyección: repaso del torneo local más cierre de año para festejar campeonato y subcampeonato Las categorías +40 y +50 del torneo local de newcom tuvieron recientemente su definición, dejando un balance favorable con un campeonato y un subcampeonato para Newcoy Chivilcoy, además de la proyección de proyectos para el próximo año. EL CIERRE DEL TORNEO Y LA EXPERIENCIA EN +40 Durante la jornada del domingo se completaron las instancias decisivas de las categorías...",
+   "generado": "2026-12-28T09:03:09.429Z",
+   "id": "web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_0251f541afae400cb3b3d2d44ea9d43c~mv2.png",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/newcom-chivilcoy-balance-positivo-y-proyeccion-repaso-del-torneo",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Balance positivo y proyección: repaso del torneo local más cierre de año para festejar campeonato y subcampeonato",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/newcom-chivilcoy-balance-positivo-y-proyeccion-repaso-del-torneo",
+   "volanta": "Newcom"
   },
   "web:f6399e45-51cc-43d1-99f7-de37b9440615": {
    "categoria": "",
@@ -6575,6 +6886,33 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-25_0135_03_mercedes_detuvieron-a-un-sujeto-de-35-a.mp4",
    "viral": false
   },
+  "policiales:https://junin24.com/noticias/murio-motociclista-que-sufrio-un-grave-siniestro-vial-en-el-acceso-hipolito-yrigoyen-en-chacabuco|x": {
+   "actualizado": "2026-12-28T09:08:26.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://junin24.com/noticias/murio-motociclista-que-sufrio-un-grave-siniestro-vial-en-el-acceso-hipolito-yrigoyen-en-chacabuco|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-28T03:04:41.000Z",
+   "id": "policiales:https://junin24.com/noticias/murio-motociclista-que-sufrio-un-grave-siniestro-vial-en-el-acceso-hipolito-yrigoyen-en-chacabuco",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-murio-un-motociclista-de-45-anos-tras-chocar-contra-39aade",
+   "noticia": "nota:chacabuco-murio-un-motociclista-de-45-anos-tras-chocar-contra-39aade",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 8,
+   "texto": "Murió un motociclista al chocar contra una columna en el Acceso Hipólito Yrigoyen\n\nEl conductor de una moto falleció luego de perder el control y golpear contra un poste de alumbrado en el acceso a la ciudad. Tenía 45 años.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-murio-un-motociclista-de-45-anos-tras-chocar-contra-39aade",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Murió un motociclista al chocar contra una columna en el Acceso Hipólito Yrigoyen",
+   "urgente": false,
+   "vence": "2026-12-28T05:04:41.000Z",
+   "video_bytes": 85931,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_05_junin_muri-un-motociclista-al-chocar.mp4",
+   "viral": false
+  },
   "policiales:https://losprincipios.com.ar/2026/12/25/fue-hallado-el-cuerpo-de-la-persona-que-se-buscaba-en-el-rio-salto/|x": {
    "actualizado": "2026-12-26T09:00:40.000Z",
    "buffer_id": "",
@@ -6775,34 +7113,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_08_bragado_choque-y-vuelco-en-la-ruta-5-u.mp4",
    "viral": false
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html|x": {
-   "actualizado": "2026-12-18T09:00:26.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html|x",
-   "creado": "2026-12-18T02:20:19.000Z",
-   "dueAt": "",
-   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "vencido",
-   "generado": "2026-12-18T02:16:12.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-fue-hospitalizada-tras-chocar-contra-098329",
-   "noticia": "nota:chacabuco-una-motociclista-fue-hospitalizada-tras-chocar-contra-098329",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 5,
-   "texto": "Una motociclista fue derivada al Hospital tras chocar con un auto en Chacabuco\n\nUna mujer que manejaba una moto fue trasladada en ambulancia al centro de salud este mediodía, tras un choque en la zona céntrica. El tránsito permaneció demorado.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-fue-hospitalizada-tras-chocar-contra-098329",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Una motociclista fue derivada al Hospital tras chocar con un auto en Chacabuco",
-   "urgente": false,
-   "vence": "2026-12-18T04:16:12.000Z",
-   "video_bytes": 79092,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_04_chacabuco_una-motociclista-fue-derivada-.mp4",
-   "viral": false
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x": {
    "actualizado": "2026-12-21T09:00:26.000Z",
    "buffer_id": "6b28919b1ade8fa540dddd62",
@@ -6961,6 +7271,33 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_02_chacabuco_le-robaron-20-gorras-y-30-puls.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-su-carro-en-la-noche-de.html|x": {
+   "actualizado": "2026-12-28T09:08:26.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-su-carro-en-la-noche-de.html|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-28T03:19:49.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-su-carro-en-la-noche-de.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-le-robaron-el-carro-a-un-vecino-y-lo-recuperaron-tras-f1b12a",
+   "noticia": "nota:chacabuco-le-robaron-el-carro-a-un-vecino-y-lo-recuperaron-tras-f1b12a",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 4,
+   "texto": "Le robaron el carro a un vecino y hubo persecución policial\n\nUn vecino sufrió el robo de su carro durante la madrugada en Chacabuco. Tras un operativo policial con dos patrulleros, el vehículo fue hallado abandonado a varias cuadras del lugar del hecho.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-le-robaron-el-carro-a-un-vecino-y-lo-recuperaron-tras-f1b12a",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Le robaron el carro a un vecino y hubo persecución policial",
+   "urgente": false,
+   "vence": "2026-12-28T05:19:49.000Z",
+   "video_bytes": 94374,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_07_chacabuco_le-robaron-el-carro-a-un-vecin.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html|x": {
    "actualizado": "2026-12-28T09:00:25.000Z",
    "buffer_id": "",
@@ -7072,6 +7409,33 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_03_chacabuco_hallan-sin-vida-a-una-joven-de.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/una-persona-fue-demorada-en-un-barrio.html|x": {
+   "actualizado": "2026-12-28T09:08:26.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/una-persona-fue-demorada-en-un-barrio.html|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-28T02:49:46.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/una-persona-fue-demorada-en-un-barrio.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-un-hombre-de-53-anos-por-violar-una-67d4c0",
+   "noticia": "nota:chacabuco-demoraron-a-un-hombre-de-53-anos-por-violar-una-67d4c0",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Demoraron a un hombre de 53 años por violar una perimetral y amenazar a su expareja\n\nEl sujeto fue interceptado por la policía a bordo de un auto en el barrio Alcira de La Peña.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-demoraron-a-un-hombre-de-53-anos-por-violar-una-67d4c0",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Demoraron a un hombre de 53 años por violar una perimetral y amenazar a su expareja",
+   "urgente": false,
+   "vence": "2026-12-28T04:49:46.000Z",
+   "video_bytes": 78543,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_04_chacabuco_demoraron-a-un-hombre-de-53-a-.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/una-vecina-pidio-auxilio-por-una.html|x": {
    "actualizado": "2026-12-23T09:00:35.000Z",
    "buffer_id": "",
@@ -7097,34 +7461,6 @@
    "vence": "2026-12-23T05:05:10.000Z",
    "video_bytes": 97055,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_10_chacabuco_vecina-pidi-auxilio-tras-una-e.mp4",
-   "viral": false
-  },
-  "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch|x": {
-   "actualizado": "2026-12-18T09:00:26.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch|x",
-   "creado": "2026-12-18T02:40:23.000Z",
-   "dueAt": "",
-   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "vencido",
-   "generado": "2026-12-18T02:32:09.000Z",
-   "id": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-volco-una-tolva-con-semillas-de-soja-en-el-camino-del-e59543",
-   "noticia": "nota:chacabuco-volco-una-tolva-con-semillas-de-soja-en-el-camino-del-e59543",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 4,
-   "texto": "Volcó una tolva con semillas de soja en un camino rural del Cuartel III\n\nEl accidente ocurrió en el Camino del Medio. La maquinaria agrícola transportaba semillas de soja y quedó recostada sobre uno de sus laterales.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-volco-una-tolva-con-semillas-de-soja-en-el-camino-del-e59543",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Volcó una tolva con semillas de soja en un camino rural del Cuartel III",
-   "urgente": false,
-   "vence": "2026-12-18T04:32:09.000Z",
-   "video_bytes": 92115,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_07_chacabuco_volc-una-tolva-con-semillas-de.mp4",
    "viral": false
   },
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x": {
@@ -7629,6 +7965,34 @@
    "titulo": "Chivilcoy: Impulsan la restauración del histórico cine teatro de la Parroquia del Carmen",
    "urgente": false,
    "vence": "2026-12-22T04:54:35.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:182b2aac-4485-4e1a-a146-1158d481ef6c|x": {
+   "actualizado": "2026-12-28T09:07:02.000Z",
+   "buffer_id": "",
+   "clave": "web:182b2aac-4485-4e1a-a146-1158d481ef6c|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T09:02:30.140Z",
+   "id": "web:182b2aac-4485-4e1a-a146-1158d481ef6c",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/guardias-veterinarias-en-chivilcoy-chivilcoy-el-debate-por-las",
+   "noticia": "nota:guardias-veterinarias-en-chivilcoy-chivilcoy-el-debate-por-las",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: El debate por las urgencias en la atención de animales dividió al Concejo Deliberante y abrió un cruce político con el Ejecutivo\n\nhttps://www.diariolacampaña.com.ar/n/guardias-veterinarias-en-chivilcoy-chivilcoy-el-debate-por-las",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El debate por las urgencias en la atención de animales dividió al Concejo Deliberante y abrió un cruce político con el Ejecutivo",
+   "urgente": false,
+   "vence": "2026-12-28T13:02:30.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -8396,6 +8760,35 @@
    "video_url": "",
    "viral": false
   },
+  "web:46581b5e-5247-4193-9557-69e4e7a32f6f|x": {
+   "actualizado": "2026-12-28T09:07:02.000Z",
+   "buffer_id": "",
+   "clave": "web:46581b5e-5247-4193-9557-69e4e7a32f6f|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T09:02:58.073Z",
+   "id": "web:46581b5e-5247-4193-9557-69e4e7a32f6f",
+   "ig_hora": "2026-12-28T12:11:40.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-nacional-racing-club-cierra-el-ano-ante",
+   "noticia": "nota:basquet-chivilcoy-liga-nacional-racing-club-cierra-el-ano-ante",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Liga Nacional: Racing Club cierra el año ante Argentino en el clásico zonal buscando su cuarto éxito en fila de la temporada\n\nLa Academia recibe al Turco para estirar su buen momento. La visita busca cortar cinco caídas consecutivas.\n\nhttps://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-nacional-racing-club-cierra-el-ano-ante",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Liga Nacional: Racing Club cierra el año ante Argentino en el clásico zonal buscando su cuarto éxito en fila de la temporada",
+   "urgente": false,
+   "vence": "2026-12-28T13:11:40.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:467f3ca8-9066-4194-82bb-4cfa939e2727|x": {
    "actualizado": "2026-12-18T14:20:21.000Z",
    "buffer_id": "",
@@ -8722,6 +9115,35 @@
    "video_url": "",
    "viral": false
   },
+  "web:5b06eb88-4850-4f85-b474-e967c2bfc186|x": {
+   "actualizado": "2026-12-28T09:07:02.000Z",
+   "buffer_id": "",
+   "clave": "web:5b06eb88-4850-4f85-b474-e967c2bfc186|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T09:03:01.944Z",
+   "id": "web:5b06eb88-4850-4f85-b474-e967c2bfc186",
+   "ig_hora": "2026-12-28T12:26:40.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-el-balance-de-jonathan-de-los-rios-tras-el-cierre-de-ano-de",
+   "noticia": "nota:basquet-el-balance-de-jonathan-de-los-rios-tras-el-cierre-de-ano-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "El balance de Jonathan de los Ríos tras el cierre de año de Gimnasia: \"Llegamos a semifinales en los dos torneos y eso no es casualidad\"\n\nEl capitán del \"Verde\" utilizó sus redes sociales para despedir la temporada 2026 luego de la eliminación.\n\nhttps://www.diariolacampaña.com.ar/n/basquet-el-balance-de-jonathan-de-los-rios-tras-el-cierre-de-ano-de",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "El balance de Jonathan de los Ríos tras el cierre de año de Gimnasia: \"Llegamos a semifinales en los dos torneos y eso no es casualidad\"",
+   "urgente": false,
+   "vence": "2026-12-28T13:26:40.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:634d3f09-8ed2-4598-8f66-56b2121940b7|x": {
    "actualizado": "2026-12-21T11:20:19.000Z",
    "buffer_id": "6b28ef53f788f77f36f35903",
@@ -8798,6 +9220,34 @@
    "video_url": "",
    "viral": false
   },
+  "web:6953ddc0-f882-4858-9d67-49074a7b5217|x": {
+   "actualizado": "2026-12-28T09:08:26.000Z",
+   "buffer_id": "6b32270c566862e1b5b98726",
+   "clave": "web:6953ddc0-f882-4858-9d67-49074a7b5217|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "2026-12-28T10:15:19.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-28T09:02:09.938Z",
+   "id": "web:6953ddc0-f882-4858-9d67-49074a7b5217",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/la-libertad-avanza-chivilcoy-no-dejamos-sin-ninguna-herramienta-al",
+   "noticia": "nota:la-libertad-avanza-chivilcoy-no-dejamos-sin-ninguna-herramienta-al",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: “No dejamos sin ninguna herramienta al municipio; el Ejecutivo puede seguir con los aumentos que tenían previstos si realmente eran menores a la inflación”, sostuvo…\n\nFelice hizo un balance sobre el presupuesto.\n\nhttps://www.diariolacampaña.com.ar/n/la-libertad-avanza-chivilcoy-no-dejamos-sin-ninguna-herramienta-al",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: “No dejamos sin ninguna herramienta al municipio; el Ejecutivo puede seguir con los aumentos que tenían previstos si realmente eran menores a la inflación”, sostuvo…",
+   "urgente": false,
+   "vence": "2026-12-28T13:02:09.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:6d6274df-451b-41e6-9e27-c9e86878d37f|x": {
    "actualizado": "2026-12-21T12:40:20.000Z",
    "buffer_id": "6b290217e7de651886ba4f9f",
@@ -8860,6 +9310,34 @@
    "titulo": "Chivilcoy: La Primera de San Martín se consagró campeona del Torneo Clausura",
    "urgente": false,
    "vence": "2026-12-18T15:24:45.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:6e7795cf-4246-4b09-a2a1-5117f29d143f|x": {
+   "actualizado": "2026-12-28T09:08:26.000Z",
+   "buffer_id": "6b32270b5e47106afe599436",
+   "clave": "web:6e7795cf-4246-4b09-a2a1-5117f29d143f|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "2026-12-28T10:00:44.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-28T09:01:57.206Z",
+   "id": "web:6e7795cf-4246-4b09-a2a1-5117f29d143f",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/raids-delictivos-chivilcoy-diecisiete-anos-y-el-circulo-de-la",
+   "noticia": "nota:raids-delictivos-chivilcoy-diecisiete-anos-y-el-circulo-de-la",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Diecisiete años y el círculo de la reincidencia: la cronología del delito juvenil y tres palabras que se reiteran: frondosos antecedentes penales\n\nHubo raids delictivos con menores y traslados a institutos cerrados.\n\nhttps://www.diariolacampaña.com.ar/n/raids-delictivos-chivilcoy-diecisiete-anos-y-el-circulo-de-la",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Diecisiete años y el círculo de la reincidencia: la cronología del delito juvenil y tres palabras que se reiteran: frondosos antecedentes penales",
+   "urgente": false,
+   "vence": "2026-12-28T13:01:57.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -9311,6 +9789,35 @@
    "video_url": "",
    "viral": false
   },
+  "web:94918320-df53-4bb8-aa27-0a139ba7ec50|x": {
+   "actualizado": "2026-12-28T09:08:26.000Z",
+   "buffer_id": "6b32270bdb0813d082bc9dc0",
+   "clave": "web:94918320-df53-4bb8-aa27-0a139ba7ec50|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "2026-12-28T09:26:19.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-28T09:02:02.958Z",
+   "id": "web:94918320-df53-4bb8-aa27-0a139ba7ec50",
+   "ig_hora": "2026-12-28T09:26:40.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/seguridad-ciudadana-proponen-crear-una-guardia-urbana-en-bicicleta-y",
+   "noticia": "nota:seguridad-ciudadana-proponen-crear-una-guardia-urbana-en-bicicleta-y",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Proponen crear una Guardia Urbana en bicicleta y reconvertir áreas municipales con IA\n\nEl concejal Juan Martín Etcheverría presentó un proyecto de ordenanza para reforzar el patrullaje preventivo sin ampliar la planta ni el gasto en personal.\n\nhttps://www.diariolacampaña.com.ar/n/seguridad-ciudadana-proponen-crear-una-guardia-urbana-en-bicicleta-y",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Proponen crear una Guardia Urbana en bicicleta y reconvertir áreas municipales con IA",
+   "urgente": false,
+   "vence": "2026-12-28T13:02:02.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:994a4234-4a1e-46cd-8e99-3246ac05b538|x": {
    "actualizado": "2026-12-24T11:00:28.000Z",
    "buffer_id": "6b2ce070f4651c6202e80b37",
@@ -9504,6 +10011,64 @@
    "video_url": "",
    "viral": false
   },
+  "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b|x": {
+   "actualizado": "2026-12-28T09:07:02.000Z",
+   "buffer_id": "",
+   "clave": "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T09:02:37.662Z",
+   "id": "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b",
+   "ig_hora": "2026-12-28T10:56:40.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/opinion-una-republica-de-ciudadanos-libres",
+   "noticia": "nota:opinion-una-republica-de-ciudadanos-libres",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Una República de ciudadanos libres\n\nNo alcanza con tener ciudadanos formalmente iguales, sino capaces de ejercer su libertad. Para conquistarla, la misión de la educación es formar personas capaces de pensar por sí mismas.\n\nhttps://www.diariolacampaña.com.ar/n/opinion-una-republica-de-ciudadanos-libres",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Una República de ciudadanos libres",
+   "urgente": false,
+   "vence": "2026-12-28T13:02:37.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:a33828c2-aa34-4795-acde-a85407b0cee0|x": {
+   "actualizado": "2026-12-28T09:07:02.000Z",
+   "buffer_id": "",
+   "clave": "web:a33828c2-aa34-4795-acde-a85407b0cee0|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T09:02:50.144Z",
+   "id": "web:a33828c2-aa34-4795-acde-a85407b0cee0",
+   "ig_hora": "2026-12-28T11:41:40.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-moquehua-se-quedo-con-la-liguilla-por-penales-y-va",
+   "noticia": "nota:futbol-chivilcoy-moquehua-se-quedo-con-la-liguilla-por-penales-y-va",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Moquehuá se quedó con la liguilla por penales y va por la Copa Centenario ante Gimnasia\n\nSocial de Moquehuá empató 0-0 ante Independiente y ganó 4-2 por penales en el Walter Biondo. La final se definirá en el José María Paz.\n\nhttps://www.diariolacampaña.com.ar/n/futbol-chivilcoy-moquehua-se-quedo-con-la-liguilla-por-penales-y-va",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Moquehuá se quedó con la liguilla por penales y va por la Copa Centenario ante Gimnasia",
+   "urgente": false,
+   "vence": "2026-12-28T13:02:50.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:a3b81408-ff28-4709-b7ba-a3e4ba344527|x": {
    "actualizado": "2026-12-23T10:20:20.000Z",
    "buffer_id": "6b2b8f1fb205fc5c2e2fe564",
@@ -9601,6 +10166,35 @@
    "titulo": "Chivilcoy: Pirotecnia sonora y prevención en las fiestas: controles municipales y alertas en el hogar",
    "urgente": false,
    "vence": "2026-12-23T13:02:51.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:a5ab6175-eea2-4bef-ad3e-da03c748f023|x": {
+   "actualizado": "2026-12-28T09:07:02.000Z",
+   "buffer_id": "",
+   "clave": "web:a5ab6175-eea2-4bef-ad3e-da03c748f023|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T09:02:33.949Z",
+   "id": "web:a5ab6175-eea2-4bef-ad3e-da03c748f023",
+   "ig_hora": "2026-12-28T10:41:40.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/reconocimiento-el-concejo-deliberante-declaro-de-interes-municipal-al",
+   "noticia": "nota:reconocimiento-el-concejo-deliberante-declaro-de-interes-municipal-al",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "El Concejo Deliberante declaró de interés municipal al Museo Dinámico de Chivilcoy\n\nLa ordenanza fue aprobada por unanimidad tras ser presentada por la concejal Rosario Galland. Busca poner en valor la preservación de la historia.\n\nhttps://www.diariolacampaña.com.ar/n/reconocimiento-el-concejo-deliberante-declaro-de-interes-municipal-al",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "El Concejo Deliberante declaró de interés municipal al Museo Dinámico de Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-28T13:02:33.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -10155,6 +10749,35 @@
    "video_url": "",
    "viral": false
   },
+  "web:cf5dff24-b989-44b0-8041-1540f37580c0|x": {
+   "actualizado": "2026-12-28T09:07:02.000Z",
+   "buffer_id": "",
+   "clave": "web:cf5dff24-b989-44b0-8041-1540f37580c0|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T09:03:05.576Z",
+   "id": "web:cf5dff24-b989-44b0-8041-1540f37580c0",
+   "ig_hora": "2026-12-28T12:41:40.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/a-nivel-regional-e-internacional-chivilcoy-otro-gran-ano-para-el",
+   "noticia": "nota:a-nivel-regional-e-internacional-chivilcoy-otro-gran-ano-para-el",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Otro gran año para el Handball de Independiente: De los títulos en As.Am.Bal. a la Selección Argentina\n\nEl club cosechó títulos regionales y compitió en el exterior. Además, sumó deportistas a la Selección Argentina.\n\nhttps://www.diariolacampaña.com.ar/n/a-nivel-regional-e-internacional-chivilcoy-otro-gran-ano-para-el",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Otro gran año para el Handball de Independiente: De los títulos en As.Am.Bal. a la Selección Argentina",
+   "urgente": false,
+   "vence": "2026-12-28T13:41:40.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:d295d37a-bb89-4abe-a456-43c5d798b1e3|x": {
    "actualizado": "2026-12-24T10:00:25.000Z",
    "buffer_id": "",
@@ -10179,6 +10802,34 @@
    "titulo": "Chivilcoy: Organizan un festival solidario para visibilizar el bienestar animal, promover la adopción y tenencia responsable",
    "urgente": false,
    "vence": "2026-12-24T13:02:16.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:d820e538-81ba-45a6-858c-878b51adf53b|x": {
+   "actualizado": "2026-12-28T09:07:02.000Z",
+   "buffer_id": "",
+   "clave": "web:d820e538-81ba-45a6-858c-878b51adf53b|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T09:02:20.120Z",
+   "id": "web:d820e538-81ba-45a6-858c-878b51adf53b",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/tasas-y-presupuesto-chivilcoy-eduardo-de-lillo-evaluaremos-si-vale-la",
+   "noticia": "nota:tasas-y-presupuesto-chivilcoy-eduardo-de-lillo-evaluaremos-si-vale-la",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Eduardo De Lillo: “Evaluaremos si vale la pena hacer una nueva ordenanza fiscal o no, porque lo que no se puede volver a presentar es el mismo proyecto, hay que…\n\nhttps://www.diariolacampaña.com.ar/n/tasas-y-presupuesto-chivilcoy-eduardo-de-lillo-evaluaremos-si-vale-la",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Eduardo De Lillo: “Evaluaremos si vale la pena hacer una nueva ordenanza fiscal o no, porque lo que no se puede volver a presentar es el mismo proyecto, hay que…",
+   "urgente": false,
+   "vence": "2026-12-28T13:02:20.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -10298,6 +10949,35 @@
    "video_url": "",
    "viral": false
   },
+  "web:e1cd7b71-7d93-49fa-b4a4-4319fc4c3134|x": {
+   "actualizado": "2026-12-28T09:07:02.000Z",
+   "buffer_id": "",
+   "clave": "web:e1cd7b71-7d93-49fa-b4a4-4319fc4c3134|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T09:02:53.816Z",
+   "id": "web:e1cd7b71-7d93-49fa-b4a4-4319fc4c3134",
+   "ig_hora": "2026-12-28T11:56:40.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-el-ultimo-baile-de-la-li-ch-f-a-saludent-y-el-olimpo-van",
+   "noticia": "nota:chivilcoy-el-ultimo-baile-de-la-li-ch-f-a-saludent-y-el-olimpo-van",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van por la Copa de Campeones 2026\n\nEl campeón de Alberti y el dueño del Clausura se miden este martes a las 20 en el Estadio José María Paz, en el cierre de año de la liga chivilcoyana.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-el-ultimo-baile-de-la-li-ch-f-a-saludent-y-el-olimpo-van",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van por la Copa de Campeones 2026",
+   "urgente": false,
+   "vence": "2026-12-28T13:02:53.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:e4aae5fd-301f-473f-bf0b-13fd01102b0e|x": {
    "actualizado": "2026-12-26T21:20:28.000Z",
    "buffer_id": "",
@@ -10401,6 +11081,34 @@
    "video_url": "",
    "viral": false
   },
+  "web:e75f0686-072d-4567-b814-d67a86efd568|x": {
+   "actualizado": "2026-12-28T09:08:26.000Z",
+   "buffer_id": "6b32270d1ba997d51638b62e",
+   "clave": "web:e75f0686-072d-4567-b814-d67a86efd568|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "2026-12-28T10:30:45.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-28T09:02:14.117Z",
+   "id": "web:e75f0686-072d-4567-b814-d67a86efd568",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/fuerza-patria-rechazo-a-la-ordenanza-fiscal-2027-una-tasa-se-cobra-a",
+   "noticia": "nota:fuerza-patria-rechazo-a-la-ordenanza-fiscal-2027-una-tasa-se-cobra-a",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Rechazo a la Ordenanza Fiscal 2027: “Una tasa se cobra a cambio de un servicio. Cuando ese servicio no aparece, hay que discutir qué se cobra y qué reciben los vecinos”\n\nConstanza Alonso cuestionó los aumentos de tasas propuestos.\n\nhttps://www.diariolacampaña.com.ar/n/fuerza-patria-rechazo-a-la-ordenanza-fiscal-2027-una-tasa-se-cobra-a",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Rechazo a la Ordenanza Fiscal 2027: “Una tasa se cobra a cambio de un servicio. Cuando ese servicio no aparece, hay que discutir qué se cobra y qué reciben los vecinos”",
+   "urgente": false,
+   "vence": "2026-12-28T13:02:14.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de|x": {
    "actualizado": "2026-12-20T20:40:21.000Z",
    "buffer_id": "",
@@ -10424,6 +11132,34 @@
    "titulo": "Un joven murió tras chocar un auto y un camión sobre la ruta 5",
    "urgente": false,
    "vence": "2026-12-21T00:36:23.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:ec35a6e8-6320-4488-8ed6-c4c055f081d0|x": {
+   "actualizado": "2026-12-28T09:07:02.000Z",
+   "buffer_id": "",
+   "clave": "web:ec35a6e8-6320-4488-8ed6-c4c055f081d0|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T09:02:41.506Z",
+   "id": "web:ec35a6e8-6320-4488-8ed6-c4c055f081d0",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/pedido-de-publicacion-comunicado-frente-grande-chivilcoy-acuerdo",
+   "noticia": "nota:pedido-de-publicacion-comunicado-frente-grande-chivilcoy-acuerdo",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Comunicado Frente Grande Chivilcoy: ACUERDO ARGENTINA / EEUU: CONSECUENCIAS PARA EL PEQUEÑO Y MEDIANO PRODUCTOR\n\nFernando Coronel difundió un texto sobre los efectos del acuerdo que busca Milei. Coronel integra el espacio de Mario Secco.\n\nhttps://www.diariolacampaña.com.ar/n/pedido-de-publicacion-comunicado-frente-grande-chivilcoy-acuerdo",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Comunicado Frente Grande Chivilcoy: ACUERDO ARGENTINA / EEUU: CONSECUENCIAS PARA EL PEQUEÑO Y MEDIANO PRODUCTOR",
+   "urgente": false,
+   "vence": "2026-12-28T13:02:41.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -10490,6 +11226,35 @@
    "titulo": "Chivilcoy: Las repercusiones de las semifinales del Torneo Clausura: Moquehuá e Independiente finalistas de la liguilla",
    "urgente": false,
    "vence": "2026-12-22T13:02:46.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x": {
+   "actualizado": "2026-12-28T09:07:02.000Z",
+   "buffer_id": "",
+   "clave": "web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x",
+   "creado": "2026-12-28T09:07:02.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T09:03:09.429Z",
+   "id": "web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9",
+   "ig_hora": "2026-12-28T12:56:40.000Z",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/newcom-chivilcoy-balance-positivo-y-proyeccion-repaso-del-torneo",
+   "noticia": "nota:newcom-chivilcoy-balance-positivo-y-proyeccion-repaso-del-torneo",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Balance positivo y proyección: repaso del torneo local más cierre de año para festejar campeonato y subcampeonato\n\nNewcoy Chivilcoy logró un campeonato y un subcampeonato en el torneo local de newcom tras la definición en +40 y +50.\n\nhttps://www.diariolacampaña.com.ar/n/newcom-chivilcoy-balance-positivo-y-proyeccion-repaso-del-torneo",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Balance positivo y proyección: repaso del torneo local más cierre de año para festejar campeonato y subcampeonato",
+   "urgente": false,
+   "vence": "2026-12-28T13:56:40.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -10702,178 +11467,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00432|tiktok",
-   "cuando": "2026-12-17T18:40:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00431|x",
-   "cuando": "2026-12-17T18:40:29.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133626137230062014"
-  },
-  {
-   "buffer_id": "6b242c9ee9232525cb4f6e8d",
-   "clave": "entrevistas:job00432|x",
-   "cuando": "2026-12-17T18:40:30.000Z",
-   "dueAt": "2026-12-17T18:42:00.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00433",
-   "cuando": "2026-12-17T19:00:30.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00433|x",
-   "cuando": "2026-12-17T19:00:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00433|tiktok",
-   "cuando": "2026-12-17T19:00:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b24314fadff9e63dda4ddc6",
-   "clave": "entrevistas:job00433|x",
-   "cuando": "2026-12-17T19:00:31.000Z",
-   "dueAt": "2026-12-17T19:02:02.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00434",
-   "cuando": "2026-12-17T19:40:15.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00434|x",
-   "cuando": "2026-12-17T19:40:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00434|tiktok",
-   "cuando": "2026-12-17T19:40:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b243aa092cfc3eb97a43a79",
-   "clave": "entrevistas:job00434|x",
-   "cuando": "2026-12-17T19:40:16.000Z",
-   "dueAt": "2026-12-17T19:42:36.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00432|x",
-   "cuando": "2026-12-17T20:00:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133633858117448064"
-  },
-  {
-   "clave": "entrevistas:job00433|x",
-   "cuando": "2026-12-17T20:00:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133640344470278249"
-  },
-  {
-   "clave": "entrevistas:job00434|x",
-   "cuando": "2026-12-17T20:00:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133649138503807267"
-  },
-  {
-   "buffer_id": "6b244d700c365b8729113d27",
-   "clave": "entrevistas:job00434|tiktok",
-   "cuando": "2026-12-17T21:01:16.000Z",
-   "dueAt": "2026-12-17T21:03:31.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b244d7b95d4454f0413670c",
-   "clave": "entrevistas:job00433|tiktok",
-   "cuando": "2026-12-17T21:01:16.000Z",
-   "dueAt": "2026-12-17T21:23:59.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b244d9795d4454f041377fd",
-   "clave": "entrevistas:job00432|tiktok",
-   "cuando": "2026-12-17T21:01:16.000Z",
-   "dueAt": "2026-12-17T21:43:38.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b244d9bff6fe2967a5c4ee0",
-   "clave": "entrevistas:job00431|tiktok",
-   "cuando": "2026-12-17T21:01:16.000Z",
-   "dueAt": "2026-12-17T22:03:23.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b244d9c7d760e3e98631461",
-   "clave": "entrevistas:job00430|tiktok",
-   "cuando": "2026-12-17T21:01:16.000Z",
-   "dueAt": "2026-12-17T22:23:23.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00434|tiktok",
-   "cuando": "2026-12-17T21:20:34.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7720384376462347538"
-  },
-  {
-   "clave": "bot:video_claudia_mxs2lfo4enz1_01.mp4|x",
-   "cuando": "2026-12-17T22:00:23.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "dura 165 s y X admite 140 s sin suscripción",
-   "origen": "bot"
-  },
-  {
-   "clave": "bot:video_claudia_mxs2lfo4enz1_01.mp4|tiktok",
-   "cuando": "2026-12-17T22:00:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:496ac1c0-9b8f-43a5-9eed-6fbaa4557906|x",
-   "cuando": "2026-12-17T22:00:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:496ac1c0-9b8f-43a5-9eed-6fbaa4557906|x",
-   "cuando": "2026-12-17T22:00:24.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "entrevistas:job00430|tiktok",
-   "cuando": "2026-12-17T22:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7720402174114647317"
-  },
   {
    "clave": "entrevistas:job00431|tiktok",
    "cuando": "2026-12-17T22:40:14.000Z",
@@ -14860,6 +15453,196 @@
    "cuando": "2026-12-28T09:00:25.000Z",
    "evento": "vencido",
    "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/una-persona-fue-demorada-en-un-barrio.html|x",
+   "cuando": "2026-12-28T09:07:09.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://junin24.com/noticias/murio-motociclista-que-sufrio-un-grave-siniestro-vial-en-el-acceso-hipolito-yrigoyen-en-chacabuco|x",
+   "cuando": "2026-12-28T09:07:10.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-su-carro-en-la-noche-de.html|x",
+   "cuando": "2026-12-28T09:07:10.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x",
+   "cuando": "2026-12-28T09:07:12.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:cf5dff24-b989-44b0-8041-1540f37580c0|x",
+   "cuando": "2026-12-28T09:07:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:5b06eb88-4850-4f85-b474-e967c2bfc186|x",
+   "cuando": "2026-12-28T09:07:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:46581b5e-5247-4193-9557-69e4e7a32f6f|x",
+   "cuando": "2026-12-28T09:07:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:e1cd7b71-7d93-49fa-b4a4-4319fc4c3134|x",
+   "cuando": "2026-12-28T09:07:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:a33828c2-aa34-4795-acde-a85407b0cee0|x",
+   "cuando": "2026-12-28T09:07:32.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:ec35a6e8-6320-4488-8ed6-c4c055f081d0|x",
+   "cuando": "2026-12-28T09:07:39.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b|x",
+   "cuando": "2026-12-28T09:07:45.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:a5ab6175-eea2-4bef-ad3e-da03c748f023|x",
+   "cuando": "2026-12-28T09:07:47.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:182b2aac-4485-4e1a-a146-1158d481ef6c|x",
+   "cuando": "2026-12-28T09:07:55.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:d820e538-81ba-45a6-858c-878b51adf53b|x",
+   "cuando": "2026-12-28T09:08:03.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:e75f0686-072d-4567-b814-d67a86efd568|x",
+   "cuando": "2026-12-28T09:08:11.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:6953ddc0-f882-4858-9d67-49074a7b5217|x",
+   "cuando": "2026-12-28T09:08:19.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:94918320-df53-4bb8-aa27-0a139ba7ec50|x",
+   "cuando": "2026-12-28T09:08:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:6e7795cf-4246-4b09-a2a1-5117f29d143f|x",
+   "cuando": "2026-12-28T09:08:26.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/una-persona-fue-demorada-en-un-barrio.html|x",
+   "cuando": "2026-12-28T09:08:26.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://junin24.com/noticias/murio-motociclista-que-sufrio-un-grave-siniestro-vial-en-el-acceso-hipolito-yrigoyen-en-chacabuco|x",
+   "cuando": "2026-12-28T09:08:26.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-su-carro-en-la-noche-de.html|x",
+   "cuando": "2026-12-28T09:08:26.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "buffer_id": "6b32270bdb0813d082bc9dc0",
+   "clave": "web:94918320-df53-4bb8-aa27-0a139ba7ec50|x",
+   "cuando": "2026-12-28T09:08:29.000Z",
+   "dueAt": "2026-12-28T09:26:19.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b32270b5e47106afe599436",
+   "clave": "web:6e7795cf-4246-4b09-a2a1-5117f29d143f|x",
+   "cuando": "2026-12-28T09:08:29.000Z",
+   "dueAt": "2026-12-28T10:00:44.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b32270c566862e1b5b98726",
+   "clave": "web:6953ddc0-f882-4858-9d67-49074a7b5217|x",
+   "cuando": "2026-12-28T09:08:29.000Z",
+   "dueAt": "2026-12-28T10:15:19.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b32270d1ba997d51638b62e",
+   "clave": "web:e75f0686-072d-4567-b814-d67a86efd568|x",
+   "cuando": "2026-12-28T09:08:29.000Z",
+   "dueAt": "2026-12-28T10:30:45.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -15075,6 +15858,7 @@
   "policiales:https://junin24.com/locales/lastimo-con-un-arma-blanca-a-un-taxista-le-robo-dinero-telefono-y-hasta-las-llaves-del-auto": "2026-12-03T02:20:14.000Z",
   "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7": "2026-12-09T02:20:16.000Z",
   "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica": "2026-12-06T02:20:20.000Z",
+  "policiales:https://junin24.com/noticias/murio-motociclista-que-sufrio-un-grave-siniestro-vial-en-el-acceso-hipolito-yrigoyen-en-chacabuco": "2026-12-28T09:07:02.000Z",
   "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio": "2026-12-17T09:00:22.000Z",
   "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin": "2026-11-30T09:00:17.000Z",
   "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto": "2026-11-30T02:20:12.000Z",
@@ -15133,6 +15917,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html": "2026-12-23T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html": "2026-12-09T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-en-la-feria-de-chacabuco-y.html": "2026-12-23T02:40:16.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-su-carro-en-la-noche-de.html": "2026-12-28T09:07:02.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html": "2026-12-28T02:20:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html": "2026-12-14T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html": "2026-12-08T09:00:21.000Z",
@@ -15154,6 +15939,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco.html": "2026-12-07T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html": "2026-12-17T02:40:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/una-persona-fue-demorada-en-un-barrio.html": "2026-12-28T09:07:02.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/una-vecina-pidio-auxilio-por-una.html": "2026-12-23T09:00:26.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html": "2026-12-17T09:00:22.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch": "2026-12-18T02:40:23.000Z",
@@ -15213,6 +15999,7 @@
   "web:155f0287-c874-439b-8990-af5a64323eb8": "2026-12-22T01:00:25.000Z",
   "web:1711cba7-88d4-47f8-9b81-d241de7f3871": "2026-12-16T09:05:08.000Z",
   "web:17311e83-a947-4ded-bccf-476490c8666c": "2026-11-29T21:00:19.000Z",
+  "web:182b2aac-4485-4e1a-a146-1158d481ef6c": "2026-12-28T09:07:02.000Z",
   "web:18312bee-8e95-4449-9a91-442acb194d17": "2026-12-10T09:03:36.000Z",
   "web:1997c0d8-0f86-41c8-81bd-221df186a57e": "2026-12-09T19:20:25.000Z",
   "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47": "2026-12-18T09:06:29.000Z",
@@ -15281,6 +16068,7 @@
   "web:44017885-e5f4-4282-bf4c-1b53b4401717": "2026-12-11T09:06:32.000Z",
   "web:450a8b6a-e575-4358-a6b9-e8276d08b077": "2026-12-03T09:14:26.000Z",
   "web:45cd9e63-9b4f-4cae-925e-5d35b83eaeb5": "2026-12-16T16:20:15.000Z",
+  "web:46581b5e-5247-4193-9557-69e4e7a32f6f": "2026-12-28T09:07:02.000Z",
   "web:467f3ca8-9066-4194-82bb-4cfa939e2727": "2026-12-18T14:20:19.000Z",
   "web:46d8af73-c8a9-4b83-b85c-f0f8f3fa74ff": "2026-12-26T21:20:18.000Z",
   "web:46f2b7da-c004-44e3-9506-517c9ca5055e": "2026-12-18T09:06:29.000Z",
@@ -15328,6 +16116,7 @@
   "web:589d13f5-5995-4fe9-ab48-beed09ce7376": "2026-12-08T09:20:17.000Z",
   "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1": "2026-12-14T01:00:20.000Z",
   "web:5aada20c-d99e-4653-98ee-bb06a636ad80": "2026-11-29T20:20:15.000Z",
+  "web:5b06eb88-4850-4f85-b474-e967c2bfc186": "2026-12-28T09:07:02.000Z",
   "web:5c35f867-6719-4f2d-b0b6-464bcc162d64": "2026-12-07T09:03:19.000Z",
   "web:5cc6491b-8b43-499d-87aa-bcacd93b61dc": "2026-12-05T23:00:19.000Z",
   "web:5d0ac9b6-430e-4c06-a3e8-f63e12371c95": "2026-12-01T21:40:26.000Z",
@@ -15346,6 +16135,7 @@
   "web:6894e5f8-a7ca-4943-830a-26af430585b8": "2026-12-16T16:00:21.000Z",
   "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095": "2026-12-08T09:04:18.000Z",
   "web:690fdd49-f2bd-4b38-9d66-e67ab27981a4": "2026-12-09T22:20:14.000Z",
+  "web:6953ddc0-f882-4858-9d67-49074a7b5217": "2026-12-28T09:07:02.000Z",
   "web:69b468b2-aac1-43b0-aba0-22fa6ad9ea59": "2026-12-10T21:40:15.000Z",
   "web:6aa3fc75-ed7f-4100-b099-6b11426478f3": "2026-12-09T09:04:06.000Z",
   "web:6b968f59-dc78-440a-b959-dde514b3fd1f": "2026-11-29T17:40:14.000Z",
@@ -15355,6 +16145,7 @@
   "web:6d283061-6416-49a8-a193-4a05990f948d": "2026-12-11T18:00:19.000Z",
   "web:6d6274df-451b-41e6-9e27-c9e86878d37f": "2026-12-21T09:05:22.000Z",
   "web:6e2f09de-d674-4f44-b272-6f71bc0bf325": "2026-12-18T11:40:20.000Z",
+  "web:6e7795cf-4246-4b09-a2a1-5117f29d143f": "2026-12-28T09:07:02.000Z",
   "web:6ef2c9f2-0ab9-4fc0-acb6-e2e1fd994376": "2026-12-04T09:07:13.000Z",
   "web:7101766b-181c-4ab7-bd87-396248b8c3bc": "2026-12-23T09:05:45.000Z",
   "web:71ae1b8a-e5af-43aa-88e0-f74b425ffcf1": "2026-11-29T17:20:14.000Z",
@@ -15409,6 +16200,7 @@
   "web:8feee52e-5b64-461c-ad87-8113f6605c8a": "2026-12-24T09:05:14.000Z",
   "web:92f4ad99-193f-454c-a3a7-3bea882f4111": "2026-12-04T22:00:20.000Z",
   "web:93b1d182-73cf-487a-a073-090281118317": "2026-12-08T09:04:18.000Z",
+  "web:94918320-df53-4bb8-aa27-0a139ba7ec50": "2026-12-28T09:07:02.000Z",
   "web:95638ded-8f63-4586-b101-15df2c345063": "2026-12-16T09:00:28.000Z",
   "web:95eded41-832a-488d-b158-b1cdbf628bae": "2026-12-11T09:06:32.000Z",
   "web:96abf834-8713-4342-84e2-e2457f8b7222": "2026-12-02T09:19:27.000Z",
@@ -15427,10 +16219,12 @@
   "web:9cbff326-d0a2-428c-bbb4-1d485ae2d8a4": "2026-12-18T23:45:29.000Z",
   "web:9d32eff7-194e-46c8-8ce8-b4d200a5e608": "2026-12-10T21:40:15.000Z",
   "web:9de35ec5-da59-434c-9b30-803e3821e6ca": "2026-12-21T09:05:22.000Z",
+  "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b": "2026-12-28T09:07:02.000Z",
   "web:9fdeaafc-25af-4a45-9acb-9ac2147ac796": "2026-12-09T09:04:06.000Z",
   "web:9ffcb578-5444-4c55-bca3-16c03b2a8813": "2026-12-15T09:05:19.000Z",
   "web:a25794ab-a67b-4158-92c9-041e59f45209": "2026-12-09T10:20:13.000Z",
   "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae": "2026-12-08T14:20:16.000Z",
+  "web:a33828c2-aa34-4795-acde-a85407b0cee0": "2026-12-28T09:07:02.000Z",
   "web:a3a97e8d-e129-4ce5-875c-3f0a12a44123": "2026-12-17T09:05:55.000Z",
   "web:a3b81408-ff28-4709-b7ba-a3e4ba344527": "2026-12-23T09:05:45.000Z",
   "web:a3de0060-ca99-49da-81b3-d1332d640333": "2026-12-09T09:04:06.000Z",
@@ -15439,6 +16233,7 @@
   "web:a4a04ee6-55d3-4816-a910-3d557e4de19f": "2026-12-23T09:05:45.000Z",
   "web:a4e25ed5-1c88-4302-98e1-8c2d3b25eb57": "2026-12-04T15:00:20.000Z",
   "web:a55e4150-4491-450e-9e82-437500829286": "2026-11-29T00:20:13.000Z",
+  "web:a5ab6175-eea2-4bef-ad3e-da03c748f023": "2026-12-28T09:07:02.000Z",
   "web:a6073c29-f1db-440f-af8f-bb068a06f874": "2026-12-13T12:20:20.000Z",
   "web:a619668d-1f5e-4694-aab5-5f78c08a1817": "2026-12-14T09:03:59.000Z",
   "web:a6297221-3fa5-4dc9-a0b6-ccc66751f10c": "2026-12-07T16:00:23.000Z",
@@ -15506,6 +16301,7 @@
   "web:ccc16e52-a177-4af9-b56a-aa00e1155a8b": "2026-12-16T13:20:14.000Z",
   "web:cd227c43-f240-48bf-aed8-125c3917cf1a": "2026-12-13T12:40:14.000Z",
   "web:cd7fdbf3-c3da-41cc-9094-fd534ac958cd": "2026-12-15T09:05:19.000Z",
+  "web:cf5dff24-b989-44b0-8041-1540f37580c0": "2026-12-28T09:07:02.000Z",
   "web:cf6aad73-b37d-47d6-8ec9-4a0ea0fc9297": "2026-12-02T09:19:27.000Z",
   "web:d0822ed1-e51c-4d9f-a6c4-dae7d13dd7c5": "2026-12-09T09:04:06.000Z",
   "web:d0c9f608-f103-41c1-b88b-6d3bdc854567": "2026-12-03T09:14:26.000Z",
@@ -15518,6 +16314,7 @@
   "web:d49317bd-83ce-4615-ad07-f4481ff0335f": "2026-12-11T09:06:32.000Z",
   "web:d5012b9b-5925-490b-847f-67db73646be7": "2026-12-08T09:20:17.000Z",
   "web:d52114a0-5690-4542-9a19-6af2a869a8e7": "2026-12-06T00:00:21.000Z",
+  "web:d820e538-81ba-45a6-858c-878b51adf53b": "2026-12-28T09:07:02.000Z",
   "web:d94a4a39-4f31-49c6-bde6-f77839cb3d1f": "2026-12-04T09:07:13.000Z",
   "web:da6057ad-9d3e-4a56-aa72-0f8864675bcb": "2026-12-03T22:40:15.000Z",
   "web:da8bab22-f33f-484f-82ac-71d4668397ba": "2026-12-24T01:00:24.000Z",
@@ -15531,6 +16328,7 @@
   "web:dfac3d90-bb0d-4d04-98c0-a2f1d2137d00": "2026-12-10T17:00:20.000Z",
   "web:dff2919f-87e9-412c-b3c3-1059030baf2e": "2026-12-04T09:07:13.000Z",
   "web:e0188ef8-b817-4a46-87c8-21c64ca78416": "2026-12-05T23:40:24.000Z",
+  "web:e1cd7b71-7d93-49fa-b4a4-4319fc4c3134": "2026-12-28T09:07:02.000Z",
   "web:e2ac7a39-6ac0-4259-b2ab-eb11d59e6a6a": "2026-12-08T09:20:17.000Z",
   "web:e4102c5f-a4b0-41cb-8ef5-cbcf731dfee8": "2026-12-16T09:05:08.000Z",
   "web:e47dbd70-9724-402c-9335-9662f887e219": "2026-12-10T09:03:36.000Z",
@@ -15542,15 +16340,18 @@
   "web:e65d07cf-0ed8-4388-82e8-10fc894fadf6": "2026-11-30T09:07:10.000Z",
   "web:e70e221d-7af2-405e-8684-fa16ab767945": "2026-12-13T09:00:19.000Z",
   "web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987": "2026-12-23T09:05:45.000Z",
+  "web:e75f0686-072d-4567-b814-d67a86efd568": "2026-12-28T09:07:02.000Z",
   "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de": "2026-12-20T20:40:19.000Z",
   "web:eb14ea24-9896-4b8b-929e-6df366469f91": "2026-12-06T18:00:19.000Z",
   "web:ebf5b9f8-f9b6-4fdb-9590-b83843460bc0": "2026-12-09T09:04:06.000Z",
+  "web:ec35a6e8-6320-4488-8ed6-c4c055f081d0": "2026-12-28T09:07:02.000Z",
   "web:eca02e20-8222-4516-975f-ddc0f1693e63": "2026-12-17T09:05:55.000Z",
   "web:ed06f49e-d6b4-4903-b57e-090178b516f6": "2026-12-17T16:20:17.000Z",
   "web:edaed8e9-e586-4bdf-9cab-df696989b238": "2026-12-22T09:07:33.000Z",
   "web:ede287d9-edfa-4b31-8115-ecb4e2ad107e": "2026-12-22T09:07:33.000Z",
   "web:f0059e1c-a96f-45e8-925b-77465c0d6ebf": "2026-12-04T09:07:13.000Z",
   "web:f07dc3c5-2972-481e-9f8b-2126f7299a34": "2026-12-03T09:14:26.000Z",
+  "web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9": "2026-12-28T09:07:02.000Z",
   "web:f1795120-00de-4124-b4c2-164e5c49e42e": "2026-12-10T13:20:15.000Z",
   "web:f1e36cd7-4e48-4813-ba90-c5b4af2623c4": "2026-12-16T09:05:08.000Z",
   "web:f226a0a5-934a-41e4-b499-b6370eb728a6": "2026-12-01T09:09:13.000Z",
