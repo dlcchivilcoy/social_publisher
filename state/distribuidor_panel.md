@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 15:00 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 15:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -13,11 +13,11 @@ Actualizado: 28/12/2026 15:00 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 12 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 13 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 22 con métricas · mediana vistas/impresiones 55.5 · likes 0
+- X · Recortes de entrevistas: 21 con métricas · mediana vistas/impresiones 56 · likes 0
 - X · Reels del bot: 11 con métricas · mediana vistas/impresiones 75 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 96 · likes 0
 - X · Notas web: 49 con métricas · mediana vistas/impresiones 32 · likes 0
@@ -27,7 +27,8 @@ Actualizado: 28/12/2026 15:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
+- TikTok · Recortes de entrevistas · Valentín Miranda: desgarrador reclamo tras choque en Pehuajó — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Victoria Barros: Récord para Administración Agropecuaria — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Jesica Cofré: Primeras marcas en comedores escolares — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -36,11 +37,6 @@ Actualizado: 28/12/2026 15:00 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-28T11:20 reencolado web:5b06eb88-4850-4f85-b474-e967c2bfc186|x 
-- 2026-12-28T11:20 enviado web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b|x 
-- 2026-12-28T11:20 enviado web:a5ab6175-eea2-4bef-ad3e-da03c748f023|x 
-- 2026-12-28T11:20 programado web:46581b5e-5247-4193-9557-69e4e7a32f6f|x 
-- 2026-12-28T11:20 programado web:5b06eb88-4850-4f85-b474-e967c2bfc186|x 
 - 2026-12-28T11:20 programado web:cf5dff24-b989-44b0-8041-1540f37580c0|x 
 - 2026-12-28T11:40 programado web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x 
 - 2026-12-28T12:20 enviado web:46581b5e-5247-4193-9557-69e4e7a32f6f|x 
@@ -61,3 +57,8 @@ Actualizado: 28/12/2026 15:00 (hora AR) · ACTIVO
 - 2026-12-28T17:40 recibido entrevistas:job00459|x 
 - 2026-12-28T17:40 recibido entrevistas:job00459|tiktok 
 - 2026-12-28T17:40 programado entrevistas:job00459|x 
+- 2026-12-28T18:20 entrevista_aprobada entrevistas:job00460 
+- 2026-12-28T18:20 recibido entrevistas:job00460|x 
+- 2026-12-28T18:20 recibido entrevistas:job00460|tiktok 
+- 2026-12-28T18:20 enviado entrevistas:job00459|x 
+- 2026-12-28T18:20 programado entrevistas:job00460|x 
