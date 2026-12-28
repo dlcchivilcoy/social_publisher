@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 13:40 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 14:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,17 +27,14 @@ Actualizado: 28/12/2026 13:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Recortes de entrevistas · Jesica Cofré: Primeras marcas en comedores escolares — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-28T10:00 depurado web:182b2aac-4485-4e1a-a146-1158d481ef6c|x no está en el carrusel del diario de hoy
-- 2026-12-28T10:00 depurado web:d820e538-81ba-45a6-858c-878b51adf53b|x no está en el carrusel del diario de hoy
-- 2026-12-28T10:00 depurado web:ec35a6e8-6320-4488-8ed6-c4c055f081d0|x no está en el carrusel del diario de hoy
-- 2026-12-28T10:00 depurado web:6953ddc0-f882-4858-9d67-49074a7b5217|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-28T10:00 depurado web:e75f0686-072d-4567-b814-d67a86efd568|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-28T10:20 programado web:a33828c2-aa34-4795-acde-a85407b0cee0|x 
 - 2026-12-28T10:40 enviado web:6e7795cf-4246-4b09-a2a1-5117f29d143f|x 
@@ -59,3 +56,7 @@ Actualizado: 28/12/2026 13:40 (hora AR) · ACTIVO
 - 2026-12-28T13:40 enviado web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x 
 - 2026-12-28T15:40 recibido web:daa84f32-6fb0-4079-a95a-8e01a6b97e05|x 
 - 2026-12-28T15:40 depurado web:daa84f32-6fb0-4079-a95a-8e01a6b97e05|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-28T17:00 entrevista_aprobada entrevistas:job00458 
+- 2026-12-28T17:00 recibido entrevistas:job00458|x 
+- 2026-12-28T17:00 recibido entrevistas:job00458|tiktok 
+- 2026-12-28T17:00 programado entrevistas:job00458|x 

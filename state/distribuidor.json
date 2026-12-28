@@ -790,6 +790,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00457.mp4",
    "youtube_url": "https://youtu.be/QwDGHWrxCqU"
   },
+  "entrevistas:job00458": {
+   "descripcion": "La consejera escolar Jesica Cofré explicó cómo se exige calidad y primeras marcas en los alimentos del Servicio Alimentario Escolar de Chivilcoy.",
+   "duracion_seg": null,
+   "entrevistado": "Jesica Cofré",
+   "generado": "2026-12-28T17:00:43.000Z",
+   "id": "entrevistas:job00458",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Jesica Cofré: Primeras marcas en comedores escolares",
+   "urgente": false,
+   "video_bytes": 18151278,
+   "video_mb": 17.3,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00458.mp4",
+   "youtube_url": "https://youtu.be/4EK2l2-FJFY"
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": {
    "categoria": "accidente_vial",
    "descripcion": "Ocurrió en la noche del 24 de diciembre en la calle Pellegrini. La víctima fue hospitalizada.",
@@ -6324,6 +6345,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00457.mp4",
    "viral": false
   },
+  "entrevistas:job00458|tiktok": {
+   "actualizado": "2026-12-28T17:00:43.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00458|tiktok",
+   "creado": "2026-12-28T17:00:43.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-28T17:00:43.000Z",
+   "id": "entrevistas:job00458",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Jesica Cofré: Primeras marcas en comedores escolares\n\nLa consejera escolar Jesica Cofré explicó cómo se exige calidad y primeras marcas en los alimentos del Servicio Alimentario Escolar de Chivilcoy.\n\nhttps://youtu.be/4EK2l2-FJFY\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Jesica Cofré: Primeras marcas en comedores escolares",
+   "urgente": false,
+   "vence": "2026-12-30T17:00:43.000Z",
+   "video_bytes": 18151278,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00458.mp4",
+   "viral": false
+  },
+  "entrevistas:job00458|x": {
+   "actualizado": "2026-12-28T17:00:44.000Z",
+   "buffer_id": "6b3295c961da62bb5d1a2a76",
+   "clave": "entrevistas:job00458|x",
+   "creado": "2026-12-28T17:00:43.000Z",
+   "dueAt": "2026-12-28T17:02:04.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-28T17:00:43.000Z",
+   "id": "entrevistas:job00458",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:cofre-comedores-escolares-jesica-marcas-primeras",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Jesica Cofré: Primeras marcas en comedores escolares\n\nLa consejera escolar Jesica Cofré explicó cómo se exige calidad y primeras marcas en los alimentos del Servicio Alimentario Escolar de Chivilcoy.\n\nhttps://youtu.be/4EK2l2-FJFY",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Jesica Cofré: Primeras marcas en comedores escolares",
+   "urgente": false,
+   "vence": "2026-12-28T19:00:43.000Z",
+   "video_bytes": 18151278,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00458.mp4",
+   "viral": false
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x": {
    "actualizado": "2026-12-25T02:40:21.000Z",
    "buffer_id": "6b2dd2e41190b2fe8469bdac",
@@ -10643,34 +10720,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b24f7cd93eccca857c5db29",
-   "clave": "web:26e5378f-986e-4dcc-b701-dd9b37849acc|x",
-   "cuando": "2026-12-18T09:07:27.000Z",
-   "dueAt": "2026-12-18T09:41:08.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b24f7ce4242b7afb63e2fab",
-   "clave": "web:14b92d7c-53f0-4f37-84a0-db7cb388e8b4|x",
-   "cuando": "2026-12-18T09:07:27.000Z",
-   "dueAt": "2026-12-18T09:56:37.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b24f7cf53ff05cb2914e9ca",
-   "clave": "web:ff3f9c82-5c38-4fd9-91ff-01956efbc4b2|x",
-   "cuando": "2026-12-18T09:07:27.000Z",
-   "dueAt": "2026-12-18T10:11:24.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b24f7cf93eccca857c5db2f",
-   "clave": "web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5|x",
-   "cuando": "2026-12-18T09:07:27.000Z",
-   "dueAt": "2026-12-18T10:26:42.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x",
    "cuando": "2026-12-18T09:20:31.000Z",
    "evento": "enviado",
@@ -14788,6 +14837,34 @@
    "cuando": "2026-12-28T15:40:25.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "entrevistas:job00458",
+   "cuando": "2026-12-28T17:00:43.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00458|x",
+   "cuando": "2026-12-28T17:00:44.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00458|tiktok",
+   "cuando": "2026-12-28T17:00:44.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b3295c961da62bb5d1a2a76",
+   "clave": "entrevistas:job00458|x",
+   "cuando": "2026-12-28T17:00:59.000Z",
+   "dueAt": "2026-12-28T17:02:04.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -14985,6 +15062,7 @@
   "entrevistas:job00455": "2026-12-24T18:40:20.000Z",
   "entrevistas:job00456": "2026-12-24T19:20:16.000Z",
   "entrevistas:job00457": "2026-12-24T20:20:19.000Z",
+  "entrevistas:job00458": "2026-12-28T17:00:43.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
