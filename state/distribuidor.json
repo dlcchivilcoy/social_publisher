@@ -18,7 +18,7 @@
     "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-28T13:40:18.000Z"
+   "visto": "2026-12-28T17:20:19.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 11
+    "sent": 12
    },
    "pausado": false,
-   "visto": "2026-12-28T13:40:18.000Z"
+   "visto": "2026-12-28T17:20:19.000Z"
   }
  },
  "contenidos": {
@@ -6374,18 +6374,19 @@
    "viral": false
   },
   "entrevistas:job00458|x": {
-   "actualizado": "2026-12-28T17:00:44.000Z",
+   "actualizado": "2026-12-28T17:20:19.000Z",
    "buffer_id": "6b3295c961da62bb5d1a2a76",
    "clave": "entrevistas:job00458|x",
    "creado": "2026-12-28T17:00:43.000Z",
    "dueAt": "2026-12-28T17:02:04.000Z",
+   "enviado": "2026-12-28T17:14:53.070Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T17:00:43.000Z",
    "id": "entrevistas:job00458",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137598169248583819",
    "nota_url": "",
    "noticia": "titulo:cofre-comedores-escolares-jesica-marcas-primeras",
    "origen": "entrevistas",
@@ -10720,12 +10721,6 @@
  },
  "registro": [
   {
-   "clave": "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x",
-   "cuando": "2026-12-18T09:20:31.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133852780288741572"
-  },
-  {
    "buffer_id": "6b24fae0081fd37b14b72866",
    "clave": "web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x",
    "cuando": "2026-12-18T09:20:32.000Z",
@@ -14865,6 +14860,12 @@
    "cuando": "2026-12-28T17:00:59.000Z",
    "dueAt": "2026-12-28T17:02:04.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00458|x",
+   "cuando": "2026-12-28T17:20:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137598169248583819"
   }
  ],
  "tandas": {
@@ -14902,7 +14903,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-28",
- "ultima_sync": "2026-12-28T13:40:18.000Z",
+ "ultima_sync": "2026-12-28T17:20:19.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
