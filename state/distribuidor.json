@@ -9938,14 +9938,14 @@
    "viral": false
   },
   "web:a33828c2-aa34-4795-acde-a85407b0cee0|x": {
-   "actualizado": "2026-12-28T09:07:02.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-28T10:20:18.000Z",
+   "buffer_id": "6b3237e3c62895d0de648b7d",
    "clave": "web:a33828c2-aa34-4795-acde-a85407b0cee0|x",
    "creado": "2026-12-28T09:07:02.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-28T11:41:08.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-28T09:02:50.144Z",
    "id": "web:a33828c2-aa34-4795-acde-a85407b0cee0",
    "ig_hora": "2026-12-28T11:41:40.000Z",
@@ -11364,14 +11364,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch|x",
-   "cuando": "2026-12-18T02:40:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
   {
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html|x",
    "cuando": "2026-12-18T02:40:23.000Z",
@@ -15536,6 +15528,13 @@
    "cuando": "2026-12-28T10:00:34.000Z",
    "evento": "depurado",
    "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
+  },
+  {
+   "buffer_id": "6b3237e3c62895d0de648b7d",
+   "clave": "web:a33828c2-aa34-4795-acde-a85407b0cee0|x",
+   "cuando": "2026-12-28T10:20:19.000Z",
+   "dueAt": "2026-12-28T11:41:08.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
