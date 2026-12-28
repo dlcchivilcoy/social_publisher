@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 07:20 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 07:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,38 +9,36 @@ Actualizado: 28/12/2026 07:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 1 | 4 | 5 | 0 | 0 | 5 |
+| Notas web | X | 15 | 2 | 3 | 4 | 1 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 4 enviadas + 4 programadas de 100 por día
+- X: conectado · Buffer: 5 enviadas + 3 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 22 con métricas · mediana vistas/impresiones 55.5 · likes 0
 - X · Reels del bot: 11 con métricas · mediana vistas/impresiones 75 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 96 · likes 0
-- X · Notas web: 61 con métricas · mediana vistas/impresiones 32 · likes 0
+- X · Notas web: 57 con métricas · mediana vistas/impresiones 32 · likes 0
 - TikTok · Recortes de entrevistas: 24 con métricas · mediana vistas/impresiones 364 · likes 2
 - TikTok · Reels del bot: 10 con métricas · mediana vistas/impresiones 473 · likes 5
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (6 esperando)
+## Cola propia (5 esperando)
 - X · Notas web · Chivilcoy: Balance positivo y proyección: repaso del torneo local más cierre de  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Otro gran año para el Handball de Independiente: De los títulos en As — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · El balance de Jonathan de los Ríos tras el cierre de año de Gimnasia: "Llegamos  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Liga Nacional: Racing Club cierra el año ante Argentino en el clásico — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van por la Cop — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · El Club Atlético Ciclón realizó su cierre de año — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
+- X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-28T09:07 recibido web:ec35a6e8-6320-4488-8ed6-c4c055f081d0|x 
-- 2026-12-28T09:07 recibido web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b|x 
 - 2026-12-28T09:07 recibido web:a5ab6175-eea2-4bef-ad3e-da03c748f023|x 
 - 2026-12-28T09:07 recibido web:182b2aac-4485-4e1a-a146-1158d481ef6c|x 
 - 2026-12-28T09:08 recibido web:d820e538-81ba-45a6-858c-878b51adf53b|x 
@@ -64,3 +62,5 @@ Actualizado: 28/12/2026 07:20 (hora AR) · ACTIVO
 - 2026-12-28T10:00 depurado web:6953ddc0-f882-4858-9d67-49074a7b5217|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-28T10:00 depurado web:e75f0686-072d-4567-b814-d67a86efd568|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-28T10:20 programado web:a33828c2-aa34-4795-acde-a85407b0cee0|x 
+- 2026-12-28T10:40 enviado web:6e7795cf-4246-4b09-a2a1-5117f29d143f|x 
+- 2026-12-28T10:40 error_programar web:e1cd7b71-7d93-49fa-b4a4-4319fc4c3134|x Invalid post: Twitter / X posts cannot exceed 280 characters.
