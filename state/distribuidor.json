@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-28T10:40:36.000Z"
+   "visto": "2026-12-28T11:20:18.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 3,
-    "sent": 5
+    "scheduled": 1,
+    "sent": 7
    },
    "pausado": false,
-   "visto": "2026-12-28T10:40:36.000Z"
+   "visto": "2026-12-28T11:20:18.000Z"
   }
  },
  "contenidos": {
@@ -8505,14 +8505,14 @@
    "viral": false
   },
   "web:46581b5e-5247-4193-9557-69e4e7a32f6f|x": {
-   "actualizado": "2026-12-28T09:07:02.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-28T11:20:18.000Z",
+   "buffer_id": "6b3245f3f9cc51f51ed35aa1",
    "clave": "web:46581b5e-5247-4193-9557-69e4e7a32f6f|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "2026-12-28T12:11:59.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "enviando",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-28T09:02:58.073Z",
    "id": "web:46581b5e-5247-4193-9557-69e4e7a32f6f",
    "ig_hora": "2026-12-28T12:11:40.000Z",
@@ -8860,14 +8860,14 @@
    "viral": false
   },
   "web:5b06eb88-4850-4f85-b474-e967c2bfc186|x": {
-   "actualizado": "2026-12-28T09:07:02.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-28T11:20:18.000Z",
+   "buffer_id": "6b3245f3c2d107f90361acf9",
    "clave": "web:5b06eb88-4850-4f85-b474-e967c2bfc186|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "2026-12-28T12:26:55.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "enviando",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-28T09:03:01.944Z",
    "id": "web:5b06eb88-4850-4f85-b474-e967c2bfc186",
    "ig_hora": "2026-12-28T12:26:40.000Z",
@@ -9758,19 +9758,20 @@
    "viral": false
   },
   "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b|x": {
-   "actualizado": "2026-12-28T09:40:17.000Z",
+   "actualizado": "2026-12-28T11:20:18.000Z",
    "buffer_id": "6b322e82566862e1b5bc783e",
    "clave": "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "2026-12-28T10:56:28.000Z",
+   "enviado": "2026-12-28T10:56:30.958Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T09:02:37.662Z",
    "id": "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b",
    "ig_hora": "2026-12-28T10:56:40.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137502949588787546",
    "nota_url": "https://www.diariolacampaña.com.ar/n/opinion-una-republica-de-ciudadanos-libres",
    "noticia": "nota:opinion-una-republica-de-ciudadanos-libres",
    "origen": "web",
@@ -9917,19 +9918,20 @@
    "viral": false
   },
   "web:a5ab6175-eea2-4bef-ad3e-da03c748f023|x": {
-   "actualizado": "2026-12-28T09:20:19.000Z",
+   "actualizado": "2026-12-28T11:20:18.000Z",
    "buffer_id": "6b3229d35e47106afe5ae13d",
    "clave": "web:a5ab6175-eea2-4bef-ad3e-da03c748f023|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "2026-12-28T10:41:06.000Z",
+   "enviado": "2026-12-28T10:41:16.043Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T09:02:33.949Z",
    "id": "web:a5ab6175-eea2-4bef-ad3e-da03c748f023",
    "ig_hora": "2026-12-28T10:41:40.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137499112090050800",
    "nota_url": "https://www.diariolacampaña.com.ar/n/reconocimiento-el-concejo-deliberante-declaro-de-interes-municipal-al",
    "noticia": "nota:reconocimiento-el-concejo-deliberante-declaro-de-interes-municipal-al",
    "origen": "web",
@@ -10458,14 +10460,14 @@
    "viral": false
   },
   "web:cf5dff24-b989-44b0-8041-1540f37580c0|x": {
-   "actualizado": "2026-12-28T09:07:02.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-28T11:20:18.000Z",
+   "buffer_id": "6b3245f471989f39881788a5",
    "clave": "web:cf5dff24-b989-44b0-8041-1540f37580c0|x",
    "creado": "2026-12-28T09:07:02.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-28T12:41:58.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-28T09:03:05.576Z",
    "id": "web:cf5dff24-b989-44b0-8041-1540f37580c0",
    "ig_hora": "2026-12-28T12:41:40.000Z",
@@ -11137,60 +11139,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch|x",
-   "cuando": "2026-12-18T09:00:26.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "web:41a52b41-438d-44e7-b95d-83f89caf31a1|x",
-   "cuando": "2026-12-18T09:06:31.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:367e1fab-763c-4d97-bd73-3b4a8009bd27|x",
-   "cuando": "2026-12-18T09:06:39.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5|x",
-   "cuando": "2026-12-18T09:06:45.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:c5b04ac6-c15f-4e18-ba6b-84d4602024ed|x",
-   "cuando": "2026-12-18T09:06:47.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:ab1cdefe-72a0-4564-9a7d-51d1809244a8|x",
-   "cuando": "2026-12-18T09:06:54.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:380c47e6-ca4d-473f-bf60-209a5ba92fba|x",
-   "cuando": "2026-12-18T09:06:56.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:99963eae-bd3e-41cd-9c22-abde291a3a5b|x",
    "cuando": "2026-12-18T09:07:03.000Z",
@@ -15308,6 +15256,49 @@
    "cuando": "2026-12-28T10:40:37.000Z",
    "evento": "error_programar",
    "motivo": "Invalid post: Twitter / X posts cannot exceed 280 characters."
+  },
+  {
+   "clave": "web:46581b5e-5247-4193-9557-69e4e7a32f6f|x",
+   "cuando": "2026-12-28T11:20:18.000Z",
+   "evento": "reencolado"
+  },
+  {
+   "clave": "web:5b06eb88-4850-4f85-b474-e967c2bfc186|x",
+   "cuando": "2026-12-28T11:20:18.000Z",
+   "evento": "reencolado"
+  },
+  {
+   "clave": "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b|x",
+   "cuando": "2026-12-28T11:20:18.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137502949588787546"
+  },
+  {
+   "clave": "web:a5ab6175-eea2-4bef-ad3e-da03c748f023|x",
+   "cuando": "2026-12-28T11:20:18.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137499112090050800"
+  },
+  {
+   "buffer_id": "6b3245f3f9cc51f51ed35aa1",
+   "clave": "web:46581b5e-5247-4193-9557-69e4e7a32f6f|x",
+   "cuando": "2026-12-28T11:20:20.000Z",
+   "dueAt": "2026-12-28T12:11:59.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b3245f3c2d107f90361acf9",
+   "clave": "web:5b06eb88-4850-4f85-b474-e967c2bfc186|x",
+   "cuando": "2026-12-28T11:20:20.000Z",
+   "dueAt": "2026-12-28T12:26:55.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b3245f471989f39881788a5",
+   "clave": "web:cf5dff24-b989-44b0-8041-1540f37580c0|x",
+   "cuando": "2026-12-28T11:20:20.000Z",
+   "dueAt": "2026-12-28T12:41:58.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -15345,7 +15336,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-28",
- "ultima_sync": "2026-12-28T10:40:36.000Z",
+ "ultima_sync": "2026-12-28T11:20:18.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
