@@ -14,11 +14,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 3,
-    "sent": 3
+    "scheduled": 0,
+    "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-28T21:40:31.000Z"
+   "visto": "2026-12-28T23:00:34.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-28T21:40:31.000Z"
+   "visto": "2026-12-28T23:00:34.000Z"
   }
  },
  "contenidos": {
@@ -285,69 +285,6 @@
    "video_mb": 6.1,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_564e8498bb693212.mp4",
    "youtube_url": "https://www.youtube.com/shorts/Efpa2JZRWGg"
-  },
-  "entrevistas:job00435": {
-   "descripcion": "En Chivilcoy, el ingeniero agrónomo Pablo Abbate analizó cómo influye la fertilización con nitrógeno en la calidad del trigo y las dificultades que esto genera para su comercialización.",
-   "duracion_seg": null,
-   "entrevistado": "Pablo Abbate",
-   "generado": "2026-12-18T17:40:39.000Z",
-   "id": "entrevistas:job00435",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Pablo Abbate advierte por la calidad del trigo",
-   "urgente": false,
-   "video_bytes": 20161034,
-   "video_mb": 19.2,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00435.mp4",
-   "youtube_url": "https://youtu.be/48CfqoooM8M"
-  },
-  "entrevistas:job00436": {
-   "descripcion": "La actriz Ornella Martínez Marcelo explicó la propuesta de microteatro al aire libre en Chivilcoy con 'El patrimonio de las viejas' en el Teatro El Chasqui. El público puede circular, consumir en la cantina y disfrutar la obra en movimiento.",
-   "duracion_seg": null,
-   "entrevistado": "Ornella Martínez Marcelo",
-   "generado": "2026-12-18T18:40:20.000Z",
-   "id": "entrevistas:job00436",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Ornella Martínez Marcelo y el formato de 'El patrimonio de las viejas'",
-   "urgente": false,
-   "video_bytes": 36503842,
-   "video_mb": 34.8,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00436.mp4",
-   "youtube_url": "https://youtu.be/zaTpYJtKuN8"
-  },
-  "entrevistas:job00437": {
-   "descripcion": "Omar Pérez, titular de Mikhuna Chivilcoy, recordó cómo insistió para traer la franquicia de sushi libre a la ciudad pese a las dudas iniciales sobre el interior. Tras un año de apertura, el local consolidó su éxito entre los vecinos.",
-   "duracion_seg": null,
-   "entrevistado": "Omar Pérez",
-   "generado": "2026-12-18T19:20:17.000Z",
-   "id": "entrevistas:job00437",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Omar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy",
-   "urgente": false,
-   "video_bytes": 29137627,
-   "video_mb": 27.8,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437.mp4",
-   "youtube_url": "https://youtu.be/S1W2TmeGI9w"
   },
   "entrevistas:job00439": {
    "descripcion": "En diálogo con Radio del Centro, el periodista y productor Facundo Sánchez recordó cómo fueron sus comienzos en los medios y su paso de Splendid a Radio La Red. Repasó las enseñanzas que marcaron sus primeros pasos en la televisión y la producción.",
@@ -2089,6 +2026,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/legislativo-local-chivilcoy-el-concejo-deliberante-convoco-a-la",
    "volanta": "Legislativo local"
   },
+  "web:2c764890-d2c6-4f10-b69d-93577d11274b": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Eduardo De Lillo analizó el impacto del rechazo a las ordenanzas Tras el rechazo de las ordenanzas Fiscal e Impositiva en el Concejo Deliberante, el secretario de Hacienda de Chivilcoy, Eduardo De Lillo, analizó el impacto financiero en el municipio, apuntó contra acuerdos políticos de La Cámpora y La Libertad Avanza, y confirmó que deberán recalibrar gastos, postergar paritarias y reprogramar obras de salud mental. La no aprobación de las ordenanzas Fiscal e Impositiva en el...",
+   "generado": "2026-12-28T22:44:46.449Z",
+   "id": "web:2c764890-d2c6-4f10-b69d-93577d11274b",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_515df196087e49bd80eb7abd6adb2057~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-eduardo-de-lillo-analizo-el-impacto-del",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Eduardo De Lillo analizó el impacto del rechazo a las ordenanzas",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-politica-chivilcoy-eduardo-de-lillo-analizo-el-impacto-del",
+   "volanta": "Chivilcoy · Política"
+  },
   "web:2d986b62-9f02-474d-8274-03c7ab88a953": {
    "categoria": "",
    "descripcion": "Chivilcoy: Batucada Sambeleza despide el año con un festival musical con entrada a voluntad La agrupación Sambeleza prepara un festejo para cerrar el año en la ciudad de Chivilcoy. La propuesta cultural y comunitaria se desarrollará el sábado 26 de diciembre a partir de las 19:00 en el espacio ubicado en la calle Pirán 1368, entre 104 y 106, en la zona sur de la localidad. La jornada contará con una amplia grilla de cantantes invitados de diversos géneros, un esmerado servicio de cantina y...",
@@ -2601,6 +2557,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-chivilcoy-mapa-completo-para-el-federal-a-2027-cuatro",
    "volanta": "Fútbol"
+  },
+  "web:7d06ad91-b354-4498-b836-b085a1ff0d09": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: RECUPERARON una moto robada y aprehendieron a un menor CHIVILCOY.– Personal del Grupo Táctico Operativo (GTO) logró recuperar una motocicleta que registraba pedido de secuestro activo en el marco de una investigación por hurto de vehículo dejado en la vía pública. El procedimiento se llevó a cabo en la intersección de las calles 135 y 544, donde los efectivos procedieron a la aprehensión de un menor de 15 años que circulaba a bordo de una motocicleta Honda XR 150. Al cursar los...",
+   "generado": "2026-12-28T22:42:19Z",
+   "id": "web:7d06ad91-b354-4498-b836-b085a1ff0d09",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_ee294c5b6d7b4b93ab8067817ca823b5~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-recuperaron-una-moto-robada-y-1",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: RECUPERARON una moto robada y aprehendieron a un menor",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-recuperaron-una-moto-robada-y-1",
+   "volanta": "Chivilcoy · Policiales"
   },
   "web:7f34beec-b9d8-491e-8618-18ba917fff8a": {
    "categoria": "",
@@ -4613,123 +4588,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_564e8498bb693212.mp4",
    "viral": false
   },
-  "entrevistas:job00435|tiktok": {
-   "actualizado": "2026-12-18T23:00:22.000Z",
-   "buffer_id": "6b259ef3a59049041a5f1e67",
-   "categoria": "",
-   "clave": "entrevistas:job00435|tiktok",
-   "creado": "2026-12-18T17:40:39.000Z",
-   "dueAt": "2026-12-18T22:23:57.000Z",
-   "enviado": "2026-12-18T22:25:45.266Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-18T17:40:39.000Z",
-   "id": "entrevistas:job00435",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7720773356798135604",
-   "metricas": {
-    "averageTimeWatched": 3.08,
-    "comments": 0,
-    "engagementRate": 0.39,
-    "reach": 31,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 19.87,
-    "views": 257
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Pablo Abbate advierte por la calidad del trigo\n\nEn Chivilcoy, el ingeniero agrónomo Pablo Abbate analizó cómo influye la fertilización con nitrógeno en la calidad del trigo y las dificultades que esto genera para su comercialización.\n\nhttps://youtu.be/48CfqoooM8M\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Pablo Abbate advierte por la calidad del trigo",
-   "urgente": false,
-   "vence": "2026-12-20T17:40:39.000Z",
-   "video_bytes": 20161034,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00435.mp4",
-   "viral": false
-  },
-  "entrevistas:job00436|tiktok": {
-   "actualizado": "2026-12-18T23:00:22.000Z",
-   "buffer_id": "6b259ef0025ce1998cb7a8d3",
-   "categoria": "",
-   "clave": "entrevistas:job00436|tiktok",
-   "creado": "2026-12-18T18:40:20.000Z",
-   "dueAt": "2026-12-18T22:03:45.000Z",
-   "enviado": "2026-12-18T22:06:22.578Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-18T18:40:20.000Z",
-   "id": "entrevistas:job00436",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7720768301902597394",
-   "metricas": {
-    "averageTimeWatched": 4.74,
-    "comments": 0,
-    "engagementRate": 0.34,
-    "reach": 43,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 28.95,
-    "views": 294
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Ornella Martínez Marcelo y el formato de 'El patrimonio de las viejas'\n\nLa actriz Ornella Martínez Marcelo explicó la propuesta de microteatro al aire libre en Chivilcoy con 'El patrimonio de las viejas' en el Teatro El Chasqui. El público puede circular, consumir en la cantina y disfrutar la obra en movimiento.\n\nhttps://youtu.be/zaTpYJtKuN8\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Ornella Martínez Marcelo y el formato de 'El patrimonio de las viejas'",
-   "urgente": false,
-   "vence": "2026-12-20T18:40:20.000Z",
-   "video_bytes": 36503842,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00436.mp4",
-   "viral": false
-  },
-  "entrevistas:job00437|tiktok": {
-   "actualizado": "2026-12-18T23:00:22.000Z",
-   "buffer_id": "6b259eef1b94594abeb3638b",
-   "categoria": "",
-   "clave": "entrevistas:job00437|tiktok",
-   "creado": "2026-12-18T19:20:17.000Z",
-   "dueAt": "2026-12-18T21:43:34.000Z",
-   "enviado": "2026-12-18T21:45:29.171Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-18T19:20:17.000Z",
-   "id": "entrevistas:job00437",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7720763020523212050",
-   "metricas": {
-    "averageTimeWatched": 5.28,
-    "comments": 0,
-    "engagementRate": 0.63,
-    "reach": 42,
-    "reactions": 2,
-    "shares": 0,
-    "totalTimeWatched": 35.32,
-    "views": 319
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Omar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy\n\nOmar Pérez, titular de Mikhuna Chivilcoy, recordó cómo insistió para traer la franquicia de sushi libre a la ciudad pese a las dudas iniciales sobre el interior. Tras un año de apertura, el local consolidó su éxito entre los vecinos.\n\nhttps://youtu.be/S1W2TmeGI9w\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Omar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-20T19:20:17.000Z",
-   "video_bytes": 29137627,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437.mp4",
-   "viral": false
-  },
   "entrevistas:job00439|tiktok": {
    "actualizado": "2026-12-19T01:20:35.000Z",
    "buffer_id": "6b25c9252b6ec5ec49493465",
@@ -4765,43 +4623,6 @@
    "titulo": "Facundo Sánchez: sus inicios en Radio La Red",
    "urgente": false,
    "vence": "2026-12-20T22:00:23.000Z",
-   "video_bytes": 31118983,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00439.mp4",
-   "viral": false
-  },
-  "entrevistas:job00439|x": {
-   "actualizado": "2026-12-18T23:00:22.000Z",
-   "buffer_id": "6b25acfa1b94594abeb83b17",
-   "clave": "entrevistas:job00439|x",
-   "creado": "2026-12-18T22:00:23.000Z",
-   "dueAt": "2026-12-18T22:02:53.000Z",
-   "enviado": "2026-12-18T22:04:45.679Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-18T22:00:23.000Z",
-   "id": "entrevistas:job00439",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2134047240507310569",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 85,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:facundo-inicios-radio-sanchez",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Facundo Sánchez: sus inicios en Radio La Red\n\nEn diálogo con Radio del Centro, el periodista y productor Facundo Sánchez recordó sus comienzos en los medios y su paso a Radio La Red. También repasó las enseñanzas que marcaron sus primeros pasos.\n\nhttps://youtu.be/_EmqDq3qNoQ",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Facundo Sánchez: sus inicios en Radio La Red",
-   "urgente": false,
-   "vence": "2026-12-19T00:00:23.000Z",
    "video_bytes": 31118983,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00439.mp4",
    "viral": false
@@ -6175,19 +5996,20 @@
    "viral": false
   },
   "entrevistas:job00458|tiktok": {
-   "actualizado": "2026-12-28T21:00:26.000Z",
+   "actualizado": "2026-12-28T23:00:34.000Z",
    "buffer_id": "6b32ce0f61da62bb5d329a88",
    "categoria": "",
    "clave": "entrevistas:job00458|tiktok",
    "creado": "2026-12-28T17:00:43.000Z",
    "dueAt": "2026-12-28T22:23:51.000Z",
+   "enviado": "2026-12-28T22:24:43.840Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T17:00:43.000Z",
    "id": "entrevistas:job00458",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7724484187734019334",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -6240,19 +6062,20 @@
    "viral": false
   },
   "entrevistas:job00459|tiktok": {
-   "actualizado": "2026-12-28T21:00:26.000Z",
+   "actualizado": "2026-12-28T23:00:34.000Z",
    "buffer_id": "6b32ce0d342c77b8815379a5",
    "categoria": "",
    "clave": "entrevistas:job00459|tiktok",
    "creado": "2026-12-28T17:40:24.000Z",
    "dueAt": "2026-12-28T22:03:20.000Z",
+   "enviado": "2026-12-28T22:06:56.886Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T17:40:24.000Z",
    "id": "entrevistas:job00459",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7724479365257415956",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -6371,19 +6194,20 @@
    "viral": false
   },
   "entrevistas:job00461|tiktok": {
-   "actualizado": "2026-12-28T21:00:26.000Z",
+   "actualizado": "2026-12-28T23:00:34.000Z",
    "buffer_id": "6b32cdfe26472f34b88412c8",
    "categoria": "",
    "clave": "entrevistas:job00461|tiktok",
    "creado": "2026-12-28T18:40:18.000Z",
    "dueAt": "2026-12-28T21:43:19.000Z",
+   "enviado": "2026-12-28T21:44:13.491Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T18:40:18.000Z",
    "id": "entrevistas:job00461",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7724473833486322945",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -8154,6 +7978,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:2c764890-d2c6-4f10-b69d-93577d11274b|x": {
+   "actualizado": "2026-12-28T23:00:34.000Z",
+   "buffer_id": "",
+   "clave": "web:2c764890-d2c6-4f10-b69d-93577d11274b|x",
+   "creado": "2026-12-28T23:00:30.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-28T22:44:46.449Z",
+   "id": "web:2c764890-d2c6-4f10-b69d-93577d11274b",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-eduardo-de-lillo-analizo-el-impacto-del",
+   "noticia": "nota:chivilcoy-politica-chivilcoy-eduardo-de-lillo-analizo-el-impacto-del",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Eduardo De Lillo analizó el impacto del rechazo a las ordenanzas\n\nEduardo De Lillo analizó el impacto del rechazo a las ordenanzas y confirmó que postergarán paritarias y reprogramarán obras. Además, apuntó contra acuerdos de la oposición.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-eduardo-de-lillo-analizo-el-impacto-del",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Eduardo De Lillo analizó el impacto del rechazo a las ordenanzas",
+   "urgente": false,
+   "vence": "2026-12-29T02:44:46.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:2d986b62-9f02-474d-8274-03c7ab88a953|x": {
    "actualizado": "2026-12-24T11:00:28.000Z",
    "buffer_id": "6b2ce3dba67e7d5caa81e6a8",
@@ -9052,6 +8903,33 @@
    "titulo": "Chivilcoy: Mapa completo para el Federal A 2027: cuatro históricos y debutantes se suman a un torneo renovado",
    "urgente": false,
    "vence": "2026-12-22T13:02:42.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:7d06ad91-b354-4498-b836-b085a1ff0d09|x": {
+   "actualizado": "2026-12-28T23:00:34.000Z",
+   "buffer_id": "",
+   "clave": "web:7d06ad91-b354-4498-b836-b085a1ff0d09|x",
+   "creado": "2026-12-28T23:00:30.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-28T22:42:19Z",
+   "id": "web:7d06ad91-b354-4498-b836-b085a1ff0d09",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-recuperaron-una-moto-robada-y-1",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-recuperaron-una-moto-robada-y-1",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: RECUPERARON una moto robada y aprehendieron a un menor\n\nEl Grupo Táctico Operativo secuestró una motocicleta Honda XR 150 con pedido de secuestro activo por hurto. Efectivos aprehendieron a un menor de 15 años en calles 135 y 544.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-recuperaron-una-moto-robada-y-1",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: RECUPERARON una moto robada y aprehendieron a un menor",
+   "urgente": false,
+   "vence": "2026-12-29T02:42:19.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -10883,56 +10761,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00435|x",
-   "cuando": "2026-12-18T17:40:40.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00435|tiktok",
-   "cuando": "2026-12-18T17:40:40.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b2570196fd6c774bcbbd700",
-   "clave": "entrevistas:job00435|x",
-   "cuando": "2026-12-18T17:40:42.000Z",
-   "dueAt": "2026-12-18T17:42:48.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00435|x",
-   "cuando": "2026-12-18T18:00:31.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133981416035643627"
-  },
-  {
-   "clave": "entrevistas:job00436",
-   "cuando": "2026-12-18T18:40:21.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00436|x",
-   "cuando": "2026-12-18T18:40:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00436|tiktok",
-   "cuando": "2026-12-18T18:40:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "buffer_id": "6b257e1e81f4f96425e0e0f5",
    "clave": "entrevistas:job00436|x",
@@ -15038,6 +14866,52 @@
    "cuando": "2026-12-28T21:40:32.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7724468704410340609"
+  },
+  {
+   "clave": "web:2c764890-d2c6-4f10-b69d-93577d11274b|x",
+   "cuando": "2026-12-28T23:00:32.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:7d06ad91-b354-4498-b836-b085a1ff0d09|x",
+   "cuando": "2026-12-28T23:00:34.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:2c764890-d2c6-4f10-b69d-93577d11274b|x",
+   "cuando": "2026-12-28T23:00:34.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:7d06ad91-b354-4498-b836-b085a1ff0d09|x",
+   "cuando": "2026-12-28T23:00:34.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "entrevistas:job00458|tiktok",
+   "cuando": "2026-12-28T23:00:36.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7724484187734019334"
+  },
+  {
+   "clave": "entrevistas:job00459|tiktok",
+   "cuando": "2026-12-28T23:00:36.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7724479365257415956"
+  },
+  {
+   "clave": "entrevistas:job00461|tiktok",
+   "cuando": "2026-12-28T23:00:36.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7724473833486322945"
   }
  ],
  "tandas": {
@@ -15075,7 +14949,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-28",
- "ultima_sync": "2026-12-28T21:40:31.000Z",
+ "ultima_sync": "2026-12-28T23:00:34.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -15435,6 +15309,7 @@
   "web:2bd542c5-b3a3-4e12-8540-bdef9445baf3": "2026-11-29T13:00:22.000Z",
   "web:2c11593b-0cdf-42ad-9906-1320e44772ea": "2026-12-03T20:40:27.000Z",
   "web:2c1d9bfe-ca2a-427e-b4e9-3001aae2c4c1": "2026-12-22T09:07:33.000Z",
+  "web:2c764890-d2c6-4f10-b69d-93577d11274b": "2026-12-28T23:00:30.000Z",
   "web:2d026266-e27f-43ae-8ff5-e83358c35d39": "2026-12-17T09:05:55.000Z",
   "web:2d986b62-9f02-474d-8274-03c7ab88a953": "2026-12-24T09:05:14.000Z",
   "web:2d9d2197-435f-4fa7-acf1-93faf8b06c5c": "2026-12-11T15:40:26.000Z",
@@ -15562,6 +15437,7 @@
   "web:7b7b48d4-5060-4cbd-b445-cf47cd206b7b": "2026-12-14T09:03:59.000Z",
   "web:7be276f7-5c0d-4867-bc2e-2275f74ae2e0": "2026-12-16T09:05:08.000Z",
   "web:7c1c337a-8e66-498e-ba74-eb58c99a2275": "2026-12-01T09:09:13.000Z",
+  "web:7d06ad91-b354-4498-b836-b085a1ff0d09": "2026-12-28T23:00:30.000Z",
   "web:7d10824b-4783-4a19-b5af-6f7e216929c2": "2026-12-04T09:07:13.000Z",
   "web:7d3b7492-563b-442e-b806-babd17f89020": "2026-12-03T09:14:26.000Z",
   "web:7d771fdc-4aca-4a6a-918c-20da0ea3f76a": "2026-12-10T09:03:36.000Z",

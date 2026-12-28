@@ -1,27 +1,27 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 19:40 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 20:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 2 | 3 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 9 | 0 | 0 | 1 | 0 | 6 |
+| Notas web | X | 15 | 9 | 0 | 0 | 1 | 0 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
 - X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 3 enviadas + 3 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 6 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 22 con métricas · mediana vistas/impresiones 40 · likes 0
+- X · Recortes de entrevistas: 21 con métricas · mediana vistas/impresiones 39 · likes 0
 - X · Reels del bot: 12 con métricas · mediana vistas/impresiones 78 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 100 · likes 0
 - X · Notas web: 58 con métricas · mediana vistas/impresiones 26.5 · likes 0
-- TikTok · Recortes de entrevistas: 22 con métricas · mediana vistas/impresiones 339 · likes 2
+- TikTok · Recortes de entrevistas: 19 con métricas · mediana vistas/impresiones 369 · likes 3
 - TikTok · Reels del bot: 12 con métricas · mediana vistas/impresiones 462 · likes 4
 
 ## Cuota de la API de Buffer
@@ -33,13 +33,6 @@ Actualizado: 28/12/2026 19:40 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-28T17:40 recibido entrevistas:job00459|tiktok 
-- 2026-12-28T17:40 programado entrevistas:job00459|x 
-- 2026-12-28T18:20 entrevista_aprobada entrevistas:job00460 
-- 2026-12-28T18:20 recibido entrevistas:job00460|x 
-- 2026-12-28T18:20 recibido entrevistas:job00460|tiktok 
-- 2026-12-28T18:20 enviado entrevistas:job00459|x 
-- 2026-12-28T18:20 programado entrevistas:job00460|x 
 - 2026-12-28T18:40 entrevista_aprobada entrevistas:job00461 
 - 2026-12-28T18:40 recibido entrevistas:job00461|x 
 - 2026-12-28T18:40 recibido entrevistas:job00461|tiktok 
@@ -58,3 +51,10 @@ Actualizado: 28/12/2026 19:40 (hora AR) · ACTIVO
 - 2026-12-28T21:01 programado entrevistas:job00458|tiktok 
 - 2026-12-28T21:40 enviado entrevistas:job00460|tiktok 
 - 2026-12-28T21:40 enviado entrevistas:job00462|tiktok 
+- 2026-12-28T23:00 recibido web:2c764890-d2c6-4f10-b69d-93577d11274b|x 
+- 2026-12-28T23:00 recibido web:7d06ad91-b354-4498-b836-b085a1ff0d09|x 
+- 2026-12-28T23:00 depurado web:2c764890-d2c6-4f10-b69d-93577d11274b|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-28T23:00 depurado web:7d06ad91-b354-4498-b836-b085a1ff0d09|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-28T23:00 enviado entrevistas:job00458|tiktok 
+- 2026-12-28T23:00 enviado entrevistas:job00459|tiktok 
+- 2026-12-28T23:00 enviado entrevistas:job00461|tiktok 
