@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 10:20 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 10:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,14 +7,14 @@ Actualizado: 28/12/2026 10:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 6 | 3 | 0 | 1 | 0 | 5 |
+| Notas web | X | 15 | 9 | 0 | 0 | 1 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 9 enviadas + 3 programadas de 100 por día
-- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 11 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 22 con métricas · mediana vistas/impresiones 55.5 · likes 0
@@ -34,10 +34,6 @@ Actualizado: 28/12/2026 10:20 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-28T09:08 programado web:6e7795cf-4246-4b09-a2a1-5117f29d143f|x 
-- 2026-12-28T09:08 programado web:6953ddc0-f882-4858-9d67-49074a7b5217|x 
-- 2026-12-28T09:08 programado web:e75f0686-072d-4567-b814-d67a86efd568|x 
-- 2026-12-28T09:20 programado web:a5ab6175-eea2-4bef-ad3e-da03c748f023|x 
 - 2026-12-28T09:40 enviado web:94918320-df53-4bb8-aa27-0a139ba7ec50|x 
 - 2026-12-28T09:40 programado web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b|x 
 - 2026-12-28T10:00 depurado web:182b2aac-4485-4e1a-a146-1158d481ef6c|x no está en el carrusel del diario de hoy
@@ -59,3 +55,7 @@ Actualizado: 28/12/2026 10:20 (hora AR) · ACTIVO
 - 2026-12-28T12:20 enviado web:46581b5e-5247-4193-9557-69e4e7a32f6f|x 
 - 2026-12-28T12:20 enviado web:a33828c2-aa34-4795-acde-a85407b0cee0|x 
 - 2026-12-28T13:00 programado bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok 
+- 2026-12-28T13:40 enviado bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok 
+- 2026-12-28T13:40 enviado web:5b06eb88-4850-4f85-b474-e967c2bfc186|x 
+- 2026-12-28T13:40 enviado web:cf5dff24-b989-44b0-8041-1540f37580c0|x 
+- 2026-12-28T13:40 enviado web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x 

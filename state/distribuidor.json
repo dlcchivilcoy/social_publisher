@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 0
+    "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-28T12:20:21.000Z"
+   "visto": "2026-12-28T13:40:18.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 3,
-    "sent": 9
+    "scheduled": 0,
+    "sent": 11
    },
    "pausado": false,
-   "visto": "2026-12-28T12:20:21.000Z"
+   "visto": "2026-12-28T13:40:18.000Z"
   }
  },
  "contenidos": {
@@ -3971,19 +3971,20 @@
    "viral": false
   },
   "bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok": {
-   "actualizado": "2026-12-28T13:00:29.000Z",
+   "actualizado": "2026-12-28T13:40:18.000Z",
    "buffer_id": "6b325d7008cb2b40c1138e64",
    "categoria": "",
    "clave": "bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok",
    "creado": "2026-12-28T00:40:19.000Z",
    "dueAt": "2026-12-28T13:03:54.000Z",
+   "enviado": "2026-12-28T13:09:39.768Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T00:38:02.000Z",
    "id": "bot:video_claudia_my6j7zz04gyy_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7724340924637007156",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -8652,19 +8653,20 @@
    "viral": false
   },
   "web:5b06eb88-4850-4f85-b474-e967c2bfc186|x": {
-   "actualizado": "2026-12-28T11:20:18.000Z",
+   "actualizado": "2026-12-28T13:40:18.000Z",
    "buffer_id": "6b3245f3c2d107f90361acf9",
    "clave": "web:5b06eb88-4850-4f85-b474-e967c2bfc186|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "2026-12-28T12:26:55.000Z",
+   "enviado": "2026-12-28T12:27:01.797Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T09:03:01.944Z",
    "id": "web:5b06eb88-4850-4f85-b474-e967c2bfc186",
    "ig_hora": "2026-12-28T12:26:40.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137525728090464710",
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-el-balance-de-jonathan-de-los-rios-tras-el-cierre-de-ano-de",
    "noticia": "nota:basquet-el-balance-de-jonathan-de-los-rios-tras-el-cierre-de-ano-de",
    "origen": "web",
@@ -10111,19 +10113,20 @@
    "viral": false
   },
   "web:cf5dff24-b989-44b0-8041-1540f37580c0|x": {
-   "actualizado": "2026-12-28T11:20:18.000Z",
+   "actualizado": "2026-12-28T13:40:18.000Z",
    "buffer_id": "6b3245f471989f39881788a5",
    "clave": "web:cf5dff24-b989-44b0-8041-1540f37580c0|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "2026-12-28T12:41:58.000Z",
+   "enviado": "2026-12-28T12:42:03.565Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T09:03:05.576Z",
    "id": "web:cf5dff24-b989-44b0-8041-1540f37580c0",
    "ig_hora": "2026-12-28T12:41:40.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137529510199206118",
    "nota_url": "https://www.diariolacampaña.com.ar/n/a-nivel-regional-e-internacional-chivilcoy-otro-gran-ano-para-el",
    "noticia": "nota:a-nivel-regional-e-internacional-chivilcoy-otro-gran-ano-para-el",
    "origen": "web",
@@ -10592,19 +10595,20 @@
    "viral": false
   },
   "web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x": {
-   "actualizado": "2026-12-28T11:40:20.000Z",
+   "actualizado": "2026-12-28T13:40:18.000Z",
    "buffer_id": "6b324aa7c62895d0de6c8cd7",
    "clave": "web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "2026-12-28T12:56:05.000Z",
+   "enviado": "2026-12-28T12:56:16.097Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T09:03:09.429Z",
    "id": "web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9",
    "ig_hora": "2026-12-28T12:56:40.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137533086132765099",
    "nota_url": "https://www.diariolacampaña.com.ar/n/newcom-chivilcoy-balance-positivo-y-proyeccion-repaso-del-torneo",
    "noticia": "nota:newcom-chivilcoy-balance-positivo-y-proyeccion-repaso-del-torneo",
    "origen": "web",
@@ -10752,38 +10756,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:14b92d7c-53f0-4f37-84a0-db7cb388e8b4|x",
-   "cuando": "2026-12-18T09:07:12.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:26e5378f-986e-4dcc-b701-dd9b37849acc|x",
-   "cuando": "2026-12-18T09:07:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:bea7a4bb-43ec-441b-a5b3-b28dc602481d|x",
-   "cuando": "2026-12-18T09:07:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x",
-   "cuando": "2026-12-18T09:07:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "buffer_id": "6b24f7cc87fe2d6a447d5973",
    "clave": "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x",
@@ -14906,6 +14878,30 @@
    "cuando": "2026-12-28T13:00:32.000Z",
    "dueAt": "2026-12-28T13:03:54.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok",
+   "cuando": "2026-12-28T13:40:18.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7724340924637007156"
+  },
+  {
+   "clave": "web:5b06eb88-4850-4f85-b474-e967c2bfc186|x",
+   "cuando": "2026-12-28T13:40:18.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137525728090464710"
+  },
+  {
+   "clave": "web:cf5dff24-b989-44b0-8041-1540f37580c0|x",
+   "cuando": "2026-12-28T13:40:18.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137529510199206118"
+  },
+  {
+   "clave": "web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x",
+   "cuando": "2026-12-28T13:40:18.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137533086132765099"
   }
  ],
  "tandas": {
@@ -14943,7 +14939,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-28",
- "ultima_sync": "2026-12-28T12:20:21.000Z",
+ "ultima_sync": "2026-12-28T13:40:18.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
