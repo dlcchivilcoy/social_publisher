@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 09:40 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 10:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 28/12/2026 09:40 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 1 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
 | Notas web | X | 15 | 6 | 3 | 0 | 1 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -20,22 +20,20 @@ Actualizado: 28/12/2026 09:40 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 22 con métricas · mediana vistas/impresiones 55.5 · likes 0
 - X · Reels del bot: 11 con métricas · mediana vistas/impresiones 75 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 96 · likes 0
-- X · Notas web: 54 con métricas · mediana vistas/impresiones 32 · likes 0
+- X · Notas web: 51 con métricas · mediana vistas/impresiones 32 · likes 0
 - TikTok · Recortes de entrevistas: 24 con métricas · mediana vistas/impresiones 364 · likes 2
 - TikTok · Reels del bot: 10 con métricas · mediana vistas/impresiones 473 · likes 5
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · El Club Atlético Ciclón realizó su cierre de año — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-28T09:08 programado web:94918320-df53-4bb8-aa27-0a139ba7ec50|x 
 - 2026-12-28T09:08 programado web:6e7795cf-4246-4b09-a2a1-5117f29d143f|x 
 - 2026-12-28T09:08 programado web:6953ddc0-f882-4858-9d67-49074a7b5217|x 
 - 2026-12-28T09:08 programado web:e75f0686-072d-4567-b814-d67a86efd568|x 
@@ -60,3 +58,4 @@ Actualizado: 28/12/2026 09:40 (hora AR) · ACTIVO
 - 2026-12-28T11:40 programado web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x 
 - 2026-12-28T12:20 enviado web:46581b5e-5247-4193-9557-69e4e7a32f6f|x 
 - 2026-12-28T12:20 enviado web:a33828c2-aa34-4795-acde-a85407b0cee0|x 
+- 2026-12-28T13:00 programado bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok 
