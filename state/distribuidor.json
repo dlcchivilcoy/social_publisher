@@ -3261,6 +3261,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-institucionales-chivilcoy-bomberos-y-el-parque-industrial",
    "volanta": "Chivilcoy · Institucionales"
   },
+  "web:daa84f32-6fb0-4079-a95a-8e01a6b97e05": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Trasladaron inconsciente a un motociclista tras caer en Deán Funes Un motociclista fue trasladado inconsciente al Hospital Municipal de Chivilcoy durante la mañana de este lunes, luego de caer sobre la calzada en la calle Deán Funes al 21. De acuerdo con la información preliminar, el hombre circulaba a bordo de una motocicleta Zanella cuando habría sufrido un desvanecimiento, apoyándose sobre una camioneta Toyota Hilux para luego caer sobre el pavimento. Las circunstancias del...",
+   "generado": "2026-12-28T15:35:42.692Z",
+   "id": "web:daa84f32-6fb0-4079-a95a-8e01a6b97e05",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_d6bef6475e214ad285f799e56b36209b~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-trasladaron-inconsciente-a-un",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Trasladaron inconsciente a un motociclista tras caer en Deán Funes",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-accidente-chivilcoy-trasladaron-inconsciente-a-un",
+   "volanta": "Chivilcoy · Accidente"
+  },
   "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb": {
    "categoria": "",
    "descripcion": "Chivilcoy: Britos y De Lillo repudiaron el rechazo a la Ordenanza Fiscal e Impositiva CHIVILCOY.– El intendente Guillermo Britos y el secretario de Hacienda, Eduardo De Lillo, brindaron una conferencia de prensa tras la sesión del Concejo Deliberante en la que fijaron la postura del Ejecutivo municipal luego de lo que calificaron como un hecho “insólito”: el rechazo de la Ordenanza Fiscal e Impositiva en el Honorable Concejo Deliberante. Además, confirmaron el retiro del Presupuesto y...",
@@ -10063,6 +10082,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:daa84f32-6fb0-4079-a95a-8e01a6b97e05|x": {
+   "actualizado": "2026-12-28T15:40:25.000Z",
+   "buffer_id": "",
+   "clave": "web:daa84f32-6fb0-4079-a95a-8e01a6b97e05|x",
+   "creado": "2026-12-28T15:40:22.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-28T15:35:42.692Z",
+   "id": "web:daa84f32-6fb0-4079-a95a-8e01a6b97e05",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-trasladaron-inconsciente-a-un",
+   "noticia": "nota:chivilcoy-accidente-chivilcoy-trasladaron-inconsciente-a-un",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Trasladaron inconsciente a un motociclista tras caer en Deán Funes\n\nSegún información preliminar, el hombre circulaba en una Zanella cuando habría sufrido un desvanecimiento, apoyándose en una Toyota Hilux para luego caer sobre el pavimento.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-accidente-chivilcoy-trasladaron-inconsciente-a-un",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Trasladaron inconsciente a un motociclista tras caer en Deán Funes",
+   "urgente": false,
+   "vence": "2026-12-28T19:35:42.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x": {
    "actualizado": "2026-12-23T16:20:21.000Z",
    "buffer_id": "",
@@ -10596,20 +10642,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b24f7cc87fe2d6a447d5973",
-   "clave": "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x",
-   "cuando": "2026-12-18T09:07:27.000Z",
-   "dueAt": "2026-12-18T09:11:52.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b24f7cd4242b7afb63e2ecc",
-   "clave": "web:bea7a4bb-43ec-441b-a5b3-b28dc602481d|x",
-   "cuando": "2026-12-18T09:07:27.000Z",
-   "dueAt": "2026-12-18T09:26:28.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b24f7cd93eccca857c5db29",
    "clave": "web:26e5378f-986e-4dcc-b701-dd9b37849acc|x",
@@ -14742,6 +14774,20 @@
    "cuando": "2026-12-28T13:40:18.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2137533086132765099"
+  },
+  {
+   "clave": "web:daa84f32-6fb0-4079-a95a-8e01a6b97e05|x",
+   "cuando": "2026-12-28T15:40:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:daa84f32-6fb0-4079-a95a-8e01a6b97e05|x",
+   "cuando": "2026-12-28T15:40:25.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -15414,6 +15460,7 @@
   "web:d94a4a39-4f31-49c6-bde6-f77839cb3d1f": "2026-12-04T09:07:13.000Z",
   "web:da6057ad-9d3e-4a56-aa72-0f8864675bcb": "2026-12-03T22:40:15.000Z",
   "web:da8bab22-f33f-484f-82ac-71d4668397ba": "2026-12-24T01:00:24.000Z",
+  "web:daa84f32-6fb0-4079-a95a-8e01a6b97e05": "2026-12-28T15:40:22.000Z",
   "web:dcaf5f4d-f94e-43d7-b89e-507e0ee350a6": "2026-12-15T09:05:19.000Z",
   "web:dccdfeaa-048b-4164-bbe4-ca81ace4bd05": "2026-12-06T16:00:28.000Z",
   "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb": "2026-12-23T16:20:17.000Z",
