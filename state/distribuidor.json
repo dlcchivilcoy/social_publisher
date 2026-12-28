@@ -811,6 +811,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00458.mp4",
    "youtube_url": "https://youtu.be/4EK2l2-FJFY"
   },
+  "entrevistas:job00459": {
+   "descripcion": "Victoria Barros, coordinadora del CUCH, confirmó que 114 ingresantes completaron la inscripción presencial para la nueva carrera de Administración Agropecuaria en Chivilcoy. Destacó el prestigio de la universidad convocante y la enorme repercusión de la propuesta.",
+   "duracion_seg": null,
+   "entrevistado": "Victoria Barros",
+   "generado": "2026-12-28T17:40:24.000Z",
+   "id": "entrevistas:job00459",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Victoria Barros: Récord para Administración Agropecuaria",
+   "urgente": false,
+   "video_bytes": 16194459,
+   "video_mb": 15.4,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00459.mp4",
+   "youtube_url": "https://youtu.be/49gskDYqNLg"
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": {
    "categoria": "accidente_vial",
    "descripcion": "Ocurrió en la noche del 24 de diciembre en la calle Pellegrini. La víctima fue hospitalizada.",
@@ -6402,6 +6423,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00458.mp4",
    "viral": false
   },
+  "entrevistas:job00459|tiktok": {
+   "actualizado": "2026-12-28T17:40:24.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00459|tiktok",
+   "creado": "2026-12-28T17:40:24.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-28T17:40:24.000Z",
+   "id": "entrevistas:job00459",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Victoria Barros: Récord para Administración Agropecuaria\n\nVictoria Barros, coordinadora del CUCH, confirmó que 114 ingresantes completaron la inscripción presencial para la nueva carrera de Administración Agropecuaria en Chivilcoy. Destacó el prestigio de la universidad convocante y la enorme repercusión de la propuesta.\n\nhttps://youtu.be/49gskDYqNLg\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Victoria Barros: Récord para Administración Agropecuaria",
+   "urgente": false,
+   "vence": "2026-12-30T17:40:24.000Z",
+   "video_bytes": 16194459,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00459.mp4",
+   "viral": false
+  },
+  "entrevistas:job00459|x": {
+   "actualizado": "2026-12-28T17:40:32.000Z",
+   "buffer_id": "6b329f1161da62bb5d1e8ee2",
+   "clave": "entrevistas:job00459|x",
+   "creado": "2026-12-28T17:40:24.000Z",
+   "dueAt": "2026-12-28T17:42:05.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-28T17:40:24.000Z",
+   "id": "entrevistas:job00459",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:administracion-agropecuaria-barros-record-victoria",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Victoria Barros: Récord para Administración Agropecuaria\n\nVictoria Barros, coordinadora del CUCH, confirmó que 114 ingresantes completaron la inscripción presencial para la nueva carrera de Administración Agropecuaria en Chivilcoy.\n\nhttps://youtu.be/49gskDYqNLg",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Victoria Barros: Récord para Administración Agropecuaria",
+   "urgente": false,
+   "vence": "2026-12-28T19:40:24.000Z",
+   "video_bytes": 16194459,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00459.mp4",
+   "viral": false
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x": {
    "actualizado": "2026-12-25T02:40:21.000Z",
    "buffer_id": "6b2dd2e41190b2fe8469bdac",
@@ -10721,33 +10798,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b24fae0081fd37b14b72866",
-   "clave": "web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x",
-   "cuando": "2026-12-18T09:20:32.000Z",
-   "dueAt": "2026-12-18T10:41:44.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b24ff8d7876aa1f7941ca70",
-   "clave": "web:46f2b7da-c004-44e3-9506-517c9ca5055e|x",
-   "cuando": "2026-12-18T09:40:29.000Z",
-   "dueAt": "2026-12-18T10:56:45.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5|x",
-   "cuando": "2026-12-18T10:00:24.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
-  },
-  {
-   "buffer_id": "6b25043947b7af4606769cf6",
-   "clave": "web:99963eae-bd3e-41cd-9c22-abde291a3a5b|x",
-   "cuando": "2026-12-18T10:00:25.000Z",
-   "dueAt": "2026-12-18T11:11:43.000Z",
-   "evento": "programado"
-  },
-  {
    "buffer_id": "6b2508e2ca3630c14d76f30f",
    "clave": "web:380c47e6-ca4d-473f-bf60-209a5ba92fba|x",
    "cuando": "2026-12-18T10:20:18.000Z",
@@ -14866,6 +14916,34 @@
    "cuando": "2026-12-28T17:20:19.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2137598169248583819"
+  },
+  {
+   "clave": "entrevistas:job00459",
+   "cuando": "2026-12-28T17:40:24.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00459|x",
+   "cuando": "2026-12-28T17:40:32.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00459|tiktok",
+   "cuando": "2026-12-28T17:40:32.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b329f1161da62bb5d1e8ee2",
+   "clave": "entrevistas:job00459|x",
+   "cuando": "2026-12-28T17:40:33.000Z",
+   "dueAt": "2026-12-28T17:42:05.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -15064,6 +15142,7 @@
   "entrevistas:job00456": "2026-12-24T19:20:16.000Z",
   "entrevistas:job00457": "2026-12-24T20:20:19.000Z",
   "entrevistas:job00458": "2026-12-28T17:00:43.000Z",
+  "entrevistas:job00459": "2026-12-28T17:40:24.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
