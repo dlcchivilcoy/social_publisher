@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 1
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-28T02:40:20.000Z"
+   "visto": "2026-12-28T09:40:17.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
-    "sent": 3
+    "scheduled": 4,
+    "sent": 4
    },
    "pausado": false,
-   "visto": "2026-12-28T02:40:20.000Z"
+   "visto": "2026-12-28T09:40:17.000Z"
   }
  },
  "contenidos": {
@@ -1873,25 +1873,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/guardias-veterinarias-en-chivilcoy-chivilcoy-el-debate-por-las",
    "volanta": "Guardias veterinarias en Chivilcoy"
-  },
-  "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47": {
-   "categoria": "",
-   "descripcion": "Iván Bothin brindó recomendaciones de cuidado para los menores de edad durante el verano Con la llegada del verano y el comienzo de las vacaciones escolares, se incrementa notablemente el tiempo de permanencia de los niños en los hogares, al cuidado de abuelos o niñeras, lo que genera escenarios de potenciales peligros que demandan precauciones específicas. Al respecto, Iván Bothin, referente de la iniciativa Papá Previene, dialogó en el aire de Radio del Centro sobre las principales medidas...",
-   "generado": "2026-12-18T09:02:53.543Z",
-   "id": "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_7ff4362691f34810a3fb64337db4c45b~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/prevencion-y-seguridad-ivan-bothin-brindo-recomendaciones-de-cuidado",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Iván Bothin brindó recomendaciones de cuidado para los menores de edad durante el verano",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/prevencion-y-seguridad-ivan-bothin-brindo-recomendaciones-de-cuidado",
-   "volanta": "Prevención y Seguridad"
   },
   "web:1a646d65-471f-4aa1-8b70-2fef77938c62": {
    "categoria": "",
@@ -7997,44 +7978,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x": {
-   "actualizado": "2026-12-18T09:20:31.000Z",
-   "buffer_id": "6b24f7cc87fe2d6a447d5973",
-   "clave": "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47|x",
-   "creado": "2026-12-18T09:06:29.000Z",
-   "dueAt": "2026-12-18T09:11:52.000Z",
-   "enviado": "2026-12-18T09:12:02.822Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-18T09:02:53.543Z",
-   "id": "web:19f8a939-28e8-4ea7-8521-bcd57b5ccd47",
-   "ig_hora": "2026-12-18T09:11:13.000Z",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2133852780288741572",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 27,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/prevencion-y-seguridad-ivan-bothin-brindo-recomendaciones-de-cuidado",
-   "noticia": "nota:prevencion-y-seguridad-ivan-bothin-brindo-recomendaciones-de-cuidado",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Iván Bothin brindó recomendaciones de cuidado para los menores de edad durante el verano\n\nCon las vacaciones escolares crece el tiempo de los niños en casa. Iván Bothin, de Papá Previene, dialogó sobre precauciones necesarias.\n\nhttps://www.diariolacampaña.com.ar/n/prevencion-y-seguridad-ivan-bothin-brindo-recomendaciones-de-cuidado",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Iván Bothin brindó recomendaciones de cuidado para los menores de edad durante el verano",
-   "urgente": false,
-   "vence": "2026-12-18T13:02:53.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:1a646d65-471f-4aa1-8b70-2fef77938c62|x": {
    "actualizado": "2026-12-23T13:40:21.000Z",
    "buffer_id": "",
@@ -9790,19 +9733,20 @@
    "viral": false
   },
   "web:94918320-df53-4bb8-aa27-0a139ba7ec50|x": {
-   "actualizado": "2026-12-28T09:08:26.000Z",
+   "actualizado": "2026-12-28T09:40:17.000Z",
    "buffer_id": "6b32270bdb0813d082bc9dc0",
    "clave": "web:94918320-df53-4bb8-aa27-0a139ba7ec50|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "2026-12-28T09:26:19.000Z",
+   "enviado": "2026-12-28T09:26:30.915Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T09:02:02.958Z",
    "id": "web:94918320-df53-4bb8-aa27-0a139ba7ec50",
    "ig_hora": "2026-12-28T09:26:40.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137480300133339167",
    "nota_url": "https://www.diariolacampaña.com.ar/n/seguridad-ciudadana-proponen-crear-una-guardia-urbana-en-bicicleta-y",
    "noticia": "nota:seguridad-ciudadana-proponen-crear-una-guardia-urbana-en-bicicleta-y",
    "origen": "web",
@@ -10012,14 +9956,14 @@
    "viral": false
   },
   "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b|x": {
-   "actualizado": "2026-12-28T09:07:02.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-28T09:40:17.000Z",
+   "buffer_id": "6b322e82566862e1b5bc783e",
    "clave": "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b|x",
    "creado": "2026-12-28T09:07:02.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-28T10:56:28.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-28T09:02:37.662Z",
    "id": "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b",
    "ig_hora": "2026-12-28T10:56:40.000Z",
@@ -11467,18 +11411,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00432|tiktok",
-   "cuando": "2026-12-17T22:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7720391939366964488"
-  },
-  {
-   "clave": "entrevistas:job00433|tiktok",
-   "cuando": "2026-12-17T22:40:14.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7720386852737371412"
-  },
   {
    "buffer_id": "6b24779c4487d8c9690bfc0e",
    "clave": "bot:video_claudia_mxs2lfo4enz1_01.mp4|tiktok",
@@ -15644,6 +15576,19 @@
    "cuando": "2026-12-28T09:20:20.000Z",
    "dueAt": "2026-12-28T10:41:06.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:94918320-df53-4bb8-aa27-0a139ba7ec50|x",
+   "cuando": "2026-12-28T09:40:17.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137480300133339167"
+  },
+  {
+   "buffer_id": "6b322e82566862e1b5bc783e",
+   "clave": "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b|x",
+   "cuando": "2026-12-28T09:40:18.000Z",
+   "dueAt": "2026-12-28T10:56:28.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -15681,7 +15626,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-28",
- "ultima_sync": "2026-12-28T02:40:20.000Z",
+ "ultima_sync": "2026-12-28T09:40:17.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
