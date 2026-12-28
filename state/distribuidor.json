@@ -18,7 +18,7 @@
     "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-28T19:20:20.000Z"
+   "visto": "2026-12-28T20:20:22.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 15
+    "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-28T19:20:20.000Z"
+   "visto": "2026-12-28T20:20:22.000Z"
   }
  },
  "contenidos": {
@@ -4912,33 +4912,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00438.mp4",
    "viral": false
   },
-  "entrevistas:job00438|x": {
-   "actualizado": "2026-12-18T20:00:41.000Z",
-   "buffer_id": "",
-   "clave": "entrevistas:job00438|x",
-   "creado": "2026-12-18T20:00:33.000Z",
-   "dueAt": "2026-12-18T20:02:11.000Z",
-   "error": "Invalid post: Video could not be read from its URL.",
-   "estado": "error",
-   "generado": "2026-12-18T20:00:33.000Z",
-   "id": "entrevistas:job00438",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "",
-   "noticia": "titulo:carrettoni-chivilcoy-detras-matias-otros-partidos",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Matías Carrettoni en Chivilcoy: No más detrás de otros partidos\n\nhttps://youtu.be/I8vzm0m48tE",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Matías Carrettoni en Chivilcoy: No más detrás de otros partidos",
-   "urgente": false,
-   "vence": "2026-12-18T22:00:33.000Z",
-   "video_bytes": 34091818,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00438.mp4",
-   "viral": false
-  },
   "entrevistas:job00439|tiktok": {
    "actualizado": "2026-12-19T01:20:35.000Z",
    "buffer_id": "6b25c9252b6ec5ec49493465",
@@ -6664,18 +6637,19 @@
    "viral": false
   },
   "entrevistas:job00462|x": {
-   "actualizado": "2026-12-28T19:40:26.000Z",
+   "actualizado": "2026-12-28T20:20:22.000Z",
    "buffer_id": "6b32bb2bbea3262700fe51d8",
    "clave": "entrevistas:job00462|x",
    "creado": "2026-12-28T19:40:25.000Z",
    "dueAt": "2026-12-28T19:42:16.000Z",
+   "enviado": "2026-12-28T19:42:37.890Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T19:40:25.000Z",
    "id": "entrevistas:job00462",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137635351002845415",
    "nota_url": "",
    "noticia": "titulo:brian-fernandez-gimnasia-llegada-rimola",
    "origen": "entrevistas",
@@ -11090,12 +11064,6 @@
  },
  "registro": [
   {
-   "clave": "web:380c47e6-ca4d-473f-bf60-209a5ba92fba|x",
-   "cuando": "2026-12-18T12:40:23.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133890532791255327"
-  },
-  {
    "clave": "web:ab1cdefe-72a0-4564-9a7d-51d1809244a8|x",
    "cuando": "2026-12-18T12:40:23.000Z",
    "evento": "enviado",
@@ -15240,6 +15208,12 @@
    "cuando": "2026-12-28T19:40:27.000Z",
    "dueAt": "2026-12-28T19:42:16.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00462|x",
+   "cuando": "2026-12-28T20:20:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137635351002845415"
   }
  ],
  "tandas": {
@@ -15277,7 +15251,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-28",
- "ultima_sync": "2026-12-28T19:20:20.000Z",
+ "ultima_sync": "2026-12-28T20:20:22.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
