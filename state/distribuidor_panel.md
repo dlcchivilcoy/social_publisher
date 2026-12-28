@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 27/12/2026 21:20 (hora AR) · ACTIVO
+Actualizado: 27/12/2026 21:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-27)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,13 @@ Actualizado: 27/12/2026 21:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Reels del bot · El Club Atlético Ciclón realizó su cierre de año — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-26T19:40 recibido web:acedef4e-8507-488b-ad00-ee00c6ab4aac|x 
-- 2026-12-26T19:40 depurado web:acedef4e-8507-488b-ad00-ee00c6ab4aac|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-26T20:00 recibido web:555b7ee7-1595-401d-95bc-f99990d139b9|x 
-- 2026-12-26T20:00 depurado web:555b7ee7-1595-401d-95bc-f99990d139b9|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-26T21:20 recibido web:e4aae5fd-301f-473f-bf0b-13fd01102b0e|x 
 - 2026-12-26T21:20 recibido web:46d8af73-c8a9-4b83-b85c-f0f8f3fa74ff|x 
 - 2026-12-26T21:20 depurado web:e4aae5fd-301f-473f-bf0b-13fd01102b0e|x de la web, a X solo van las notas del diario de la mañana
@@ -58,3 +55,7 @@ Actualizado: 27/12/2026 21:20 (hora AR) · ACTIVO
 - 2026-12-27T13:40 enviado bot:video_claudia_my5ubytozfhz_01.mp4|x 
 - 2026-12-27T21:00 programado bot:video_claudia_my5ubytozfhz_01.mp4|tiktok 
 - 2026-12-27T21:20 enviado bot:video_claudia_my5ubytozfhz_01.mp4|tiktok 
+- 2026-12-28T00:40 recibido bot:video_claudia_my6j7zz04gyy_01.mp4|x 
+- 2026-12-28T00:40 recibido bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok 
+- 2026-12-28T00:40 recibido web:765c09f0-34ba-4996-b8f4-fa9add6949fb|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-28T00:40 programado bot:video_claudia_my6j7zz04gyy_01.mp4|x 

@@ -118,6 +118,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_549f8b634368e004.mp4",
    "youtube_url": "https://www.youtube.com/shorts/dQh5y0d4NIs"
   },
+  "bot:video_claudia_my6j7zz04gyy_01.mp4": {
+   "descripcion": "El Club Atlético Ciclón llevó a cabo su tradicional cierre de año institucional, en una jornada pensada para compartir en comunidad.\n\nDurante la actividad se desarrolló un encuentro familiar que convocó a allegados y miembros de la entidad deportiva, en el marco de las celebraciones por el final de la temporada.\n\nA lo largo de la jornada se realizó además una muestra integral de las distintas disciplinas que forman parte de la institución, permitiendo visibilizar la labor desarrollada a lo largo del período por los deportistas y profesores de cada área.",
+   "duracion_seg": 50.6,
+   "generado": "2026-12-28T00:38:02.000Z",
+   "id": "bot:video_claudia_my6j7zz04gyy_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "El Club Atlético Ciclón realizó su cierre de año",
+   "urgente": false,
+   "video_bytes": 7599764,
+   "video_mb": 7.2,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_738f1b8bc98377d2.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/JVCujFNs8EY"
+  },
   "bot:video_matias-zucchi_mxwey41ddtrq_01.mp4": {
    "descripcion": "El handball del Club Alsina vivió una jornada histórica durante su fiesta de fin de año, donde se anunció oficialmente la clasificación del equipo a un torneo nacional para la próxima temporada.\n\nLa confirmación llegó tras consagrarse en la final disputada en Roque Pérez, resultado que le permitirá a la institución representar tanto a la ciudad como a su asociación en la máxima categoría de la disciplina.\n\nEste logro deportivo se concreta en la cuarta temporada del proyecto institucional. Durante este año, el plantel compitió en el torneo regional de Olavarría que otorgaba plazas nacionales, alcanzando una clasificación directa que sorprendió positivamente a la disciplina por la rapidez con la que se dieron los resultados.\n\nLa posibilidad de acceder al certamen se fundamenta en la plaza Nivel A que sostiene la asociación, producto del desempeño de los distintos equipos en años anteriores. De esta manera, el año próximo Alsina competirá contra representativos de FeMeBal, Mendoza, Córdoba capital y los planteles ganadores de las distintas asociaciones del país.",
    "duracion_seg": 76.9,
@@ -2497,6 +2518,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-institucionales-chivilcoy-cecoinse-realizo-su-tradicional",
    "volanta": "Chivilcoy · Institucionales"
   },
+  "web:765c09f0-34ba-4996-b8f4-fa9add6949fb": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: El Club Atlético Ciclón realizó su cierre de año CHIVILCOY.– Cierre de año del Club Atlético Ciclón con un encuentro familiar y muestra de las disciplinas de la institución.",
+   "generado": "2026-12-28T00:36:29.780Z",
+   "id": "web:765c09f0-34ba-4996-b8f4-fa9add6949fb",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_61c191c8d7e64790801c5573145cc5f2~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El Club Atlético Ciclón realizó su cierre de año",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
+   "volanta": "Chivilcoy · Deportes"
+  },
   "web:79c9a373-dd84-4b3d-a793-47a007f18cf2": {
    "categoria": "",
    "descripcion": "Chivilcoy: Mapa completo para el Federal A 2027: cuatro históricos y debutantes se suman a un torneo renovado CHIVILCOY.– Altos Hornos Zapla, Juventud Unida de Gualeguaychú, Huracán de Ingeniero White y Sport Club Pacífico de General Alvear se consagraron campeones del Torneo Regional Federal Amateur 2026 y sacaron boleto a la tercera categoría. El certamen comenzará en marzo, tendrá 36 equipos y marcará el regreso de la Promoción por un tercer ascenso a la Primera Nacional. Con las emociones...",
@@ -3812,6 +3852,62 @@
    "vence": "2026-12-27T15:04:40.000Z",
    "video_bytes": 14985943,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_549f8b634368e004.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok": {
+   "actualizado": "2026-12-28T00:40:19.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok",
+   "creado": "2026-12-28T00:40:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-28T00:38:02.000Z",
+   "id": "bot:video_claudia_my6j7zz04gyy_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "El Club Atlético Ciclón realizó su cierre de año\n\nLa jornada incluyó un encuentro familiar con miembros y allegados de la entidad deportiva por el final de la temporada. Además, se realizó una muestra integral de las distintas disciplinas para visibilizar la labor de deportistas y profesores.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "El Club Atlético Ciclón realizó su cierre de año",
+   "urgente": false,
+   "vence": "2026-12-30T00:38:02.000Z",
+   "video_bytes": 7599764,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_738f1b8bc98377d2.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_my6j7zz04gyy_01.mp4|x": {
+   "actualizado": "2026-12-28T00:40:24.000Z",
+   "buffer_id": "6b31aff931208f43e1c5744a",
+   "clave": "bot:video_claudia_my6j7zz04gyy_01.mp4|x",
+   "creado": "2026-12-28T00:40:19.000Z",
+   "dueAt": "2026-12-28T00:42:55.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-28T00:38:02.000Z",
+   "id": "bot:video_claudia_my6j7zz04gyy_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "El Club Atlético Ciclón realizó su cierre de año\n\nLa jornada reunió a la comunidad en un encuentro familiar. Además, se realizó una muestra integral de las distintas disciplinas para visibilizar la labor del período.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "El Club Atlético Ciclón realizó su cierre de año",
+   "urgente": false,
+   "vence": "2026-12-28T02:38:02.000Z",
+   "video_bytes": 7599764,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_738f1b8bc98377d2.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mxwey41ddtrq_01.mp4|tiktok": {
@@ -8755,6 +8851,31 @@
    "video_url": "",
    "viral": false
   },
+  "web:765c09f0-34ba-4996-b8f4-fa9add6949fb|x": {
+   "actualizado": "2026-12-28T00:40:19.000Z",
+   "buffer_id": "",
+   "clave": "web:765c09f0-34ba-4996-b8f4-fa9add6949fb|x",
+   "creado": "2026-12-28T00:40:19.000Z",
+   "dueAt": "",
+   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "estado": "descartado",
+   "generado": "2026-12-28T00:36:29.780Z",
+   "id": "web:765c09f0-34ba-4996-b8f4-fa9add6949fb",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El Club Atlético Ciclón realizó su cierre de año",
+   "urgente": false,
+   "vence": "2026-12-28T04:36:29.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:79c9a373-dd84-4b3d-a793-47a007f18cf2|x": {
    "actualizado": "2026-12-22T12:00:27.000Z",
    "buffer_id": "6b2a4a39273c707208f9f626",
@@ -10480,33 +10601,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f|x",
-   "cuando": "2026-12-17T16:40:20.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "entrevistas:job00430",
-   "cuando": "2026-12-17T17:20:21.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00430|x",
-   "cuando": "2026-12-17T17:20:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00430|tiktok",
-   "cuando": "2026-12-17T17:20:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "buffer_id": "6b2419d8253b16deab902aa2",
    "clave": "entrevistas:job00430|x",
@@ -14633,6 +14727,37 @@
    "cuando": "2026-12-27T21:20:18.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7724092597282606388"
+  },
+  {
+   "clave": "bot:video_claudia_my6j7zz04gyy_01.mp4|x",
+   "cuando": "2026-12-28T00:40:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok",
+   "cuando": "2026-12-28T00:40:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:765c09f0-34ba-4996-b8f4-fa9add6949fb|x",
+   "cuando": "2026-12-28T00:40:24.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
+   "origen": "web"
+  },
+  {
+   "buffer_id": "6b31aff931208f43e1c5744a",
+   "clave": "bot:video_claudia_my6j7zz04gyy_01.mp4|x",
+   "cuando": "2026-12-28T00:40:25.000Z",
+   "dueAt": "2026-12-28T00:42:55.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -14709,6 +14834,7 @@
   "bot:video_claudia_my0tq8lolz9a_01.mp4": "2026-12-24T01:00:24.000Z",
   "bot:video_claudia_my1xfz7k9ers_01.mp4": "2026-12-24T19:20:16.000Z",
   "bot:video_claudia_my5ubytozfhz_01.mp4": "2026-12-27T13:20:23.000Z",
+  "bot:video_claudia_my6j7zz04gyy_01.mp4": "2026-12-28T00:40:19.000Z",
   "bot:video_matias-zucchi_mx1314iyxhbb_01.mp4": "2026-11-29T00:20:13.000Z",
   "bot:video_matias-zucchi_mx13npcg2h28_01.mp4": "2026-11-29T00:40:13.000Z",
   "bot:video_matias-zucchi_mx14acv50oyw_01.mp4": "2026-11-29T01:00:19.000Z",
@@ -15138,6 +15264,7 @@
   "web:72fca624-712e-4479-bbeb-7454462b9be6": "2026-12-24T19:20:16.000Z",
   "web:75b023f6-c43a-4d27-a6f5-07531931f0fa": "2026-12-11T23:00:18.000Z",
   "web:7611107a-0840-4985-8ff8-e000b953223e": "2026-12-17T09:05:55.000Z",
+  "web:765c09f0-34ba-4996-b8f4-fa9add6949fb": "2026-12-28T00:40:19.000Z",
   "web:76d78df8-82db-4fc0-a620-c4cf336c4400": "2026-12-08T14:00:34.000Z",
   "web:7782b3f8-10e5-4fdc-b181-a58b34382c68": "2026-12-14T12:40:26.000Z",
   "web:78758a0a-b45c-4590-9c84-2c39814beefc": "2026-12-02T19:20:17.000Z",
@@ -15331,7 +15458,6 @@
   "web:f2945e2b-0271-4522-91ed-9659ad5cdf15": "2026-12-14T09:03:59.000Z",
   "web:f2eb3720-6173-420a-8256-bd257ae2da32": "2026-12-08T09:20:17.000Z",
   "web:f2f7bd40-8af6-4abd-8bc6-d1a688d41ac8": "2026-12-02T09:19:27.000Z",
-  "web:f37c1e1a-513a-464b-8229-1909fefa7fc9": "2026-11-28T00:40:14.000Z",
   "web:f43ff79b-3d5c-4e52-9a12-fae6a0e05355": "2026-12-03T09:14:26.000Z",
   "web:f4974b1b-63d3-4590-a919-d0eb02921e94": "2026-12-11T09:06:32.000Z",
   "web:f49e1931-3c9c-43c1-9064-d04bc537fc4b": "2026-11-29T01:00:19.000Z",
