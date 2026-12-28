@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 06:08 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 06:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 28/12/2026 06:08 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 0 | 4 | 11 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 5 | 10 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,7 +27,7 @@ Actualizado: 28/12/2026 06:08 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (12 esperando)
+## Cola propia (11 esperando)
 - X · Notas web · Chivilcoy: Balance positivo y proyección: repaso del torneo local más cierre de  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Otro gran año para el Handball de Independiente: De los títulos en As — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · El balance de Jonathan de los Ríos tras el cierre de año de Gimnasia: "Llegamos  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -36,7 +36,6 @@ Actualizado: 28/12/2026 06:08 (hora AR) · ACTIVO
 - X · Notas web · Chivilcoy: Moquehuá se quedó con la liguilla por penales y va por la Copa Centen — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Comunicado Frente Grande Chivilcoy: ACUERDO ARGENTINA / EEUU: CONSECUENCIAS PARA — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Una República de ciudadanos libres — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · El Concejo Deliberante declaró de interés municipal al Museo Dinámico de Chivilc — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: El debate por las urgencias en la atención de animales dividió al Con — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Eduardo De Lillo: “Evaluaremos si vale la pena hacer una nueva ordena — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · El Club Atlético Ciclón realizó su cierre de año — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -45,7 +44,6 @@ Actualizado: 28/12/2026 06:08 (hora AR) · ACTIVO
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-28T09:07 recibido policiales:https://www.chacabuquero.com.ar/2026/12/una-perso 
 - 2026-12-28T09:07 recibido policiales:https://junin24.com/noticias/murio-motociclista-q 
 - 2026-12-28T09:07 recibido policiales:https://www.chacabuquero.com.ar/2026/12/le-robaro 
 - 2026-12-28T09:07 recibido web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x 
@@ -70,3 +68,4 @@ Actualizado: 28/12/2026 06:08 (hora AR) · ACTIVO
 - 2026-12-28T09:08 programado web:6e7795cf-4246-4b09-a2a1-5117f29d143f|x 
 - 2026-12-28T09:08 programado web:6953ddc0-f882-4858-9d67-49074a7b5217|x 
 - 2026-12-28T09:08 programado web:e75f0686-072d-4567-b814-d67a86efd568|x 
+- 2026-12-28T09:20 programado web:a5ab6175-eea2-4bef-ad3e-da03c748f023|x 
