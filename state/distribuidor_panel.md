@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 07:40 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 08:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 28/12/2026 07:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 2 | 3 | 4 | 1 | 0 | 5 |
+| Notas web | X | 15 | 2 | 3 | 2 | 1 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,11 +27,9 @@ Actualizado: 28/12/2026 07:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (3 esperando)
 - X · Notas web · Chivilcoy: Balance positivo y proyección: repaso del torneo local más cierre de  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Otro gran año para el Handball de Independiente: De los títulos en As — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · El balance de Jonathan de los Ríos tras el cierre de año de Gimnasia: "Llegamos  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Liga Nacional: Racing Club cierra el año ante Argentino en el clásico — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - TikTok · Reels del bot · El Club Atlético Ciclón realizó su cierre de año — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes

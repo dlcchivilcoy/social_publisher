@@ -4,7 +4,7 @@
   "x": []
  },
  "avisos": {
-  "api": "2026-12-16T14:00:55.000Z",
+  "api": "2026-12-28T11:00:51.000Z",
   "pausa_tiktok": "2026-10-25T00:20:18.000Z"
  },
  "canales": {
@@ -8509,10 +8509,10 @@
    "buffer_id": "",
    "clave": "web:46581b5e-5247-4193-9557-69e4e7a32f6f|x",
    "creado": "2026-12-28T09:07:02.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-28T12:11:59.000Z",
    "error": "",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "enviando",
    "generado": "2026-12-28T09:02:58.073Z",
    "id": "web:46581b5e-5247-4193-9557-69e4e7a32f6f",
    "ig_hora": "2026-12-28T12:11:40.000Z",
@@ -8864,10 +8864,10 @@
    "buffer_id": "",
    "clave": "web:5b06eb88-4850-4f85-b474-e967c2bfc186|x",
    "creado": "2026-12-28T09:07:02.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-28T12:26:55.000Z",
    "error": "",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "enviando",
    "generado": "2026-12-28T09:03:01.944Z",
    "id": "web:5b06eb88-4850-4f85-b474-e967c2bfc186",
    "ig_hora": "2026-12-28T12:26:40.000Z",
