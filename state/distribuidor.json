@@ -14,11 +14,11 @@
     "channelId": "6acbfa43778b240e2fdcb2d5",
     "isAtLimit": false,
     "limit": 30,
-    "scheduled": 0,
-    "sent": 1
+    "scheduled": 3,
+    "sent": 3
    },
    "pausado": false,
-   "visto": "2026-12-28T20:20:22.000Z"
+   "visto": "2026-12-28T21:40:31.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-28T20:20:22.000Z"
+   "visto": "2026-12-28T21:40:31.000Z"
   }
  },
  "contenidos": {
@@ -348,48 +348,6 @@
    "video_mb": 27.8,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437.mp4",
    "youtube_url": "https://youtu.be/S1W2TmeGI9w"
-  },
-  "entrevistas:job00437-r1": {
-   "descripcion": "Oscar Pérez, titular de Mikhuna Chivilcoy, recordó cómo insistió para traer la franquicia de sushi libre a la ciudad pese a las dudas iniciales sobre el interior. Tras un año de apertura, el local consolidó su éxito entre los vecinos.",
-   "duracion_seg": null,
-   "entrevistado": "Oscar Pérez",
-   "generado": "2026-12-18T21:00:26.000Z",
-   "id": "entrevistas:job00437-r1",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Oscar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy",
-   "urgente": false,
-   "video_bytes": 29143929,
-   "video_mb": 27.8,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437_r1.mp4",
-   "youtube_url": "https://youtu.be/S1W2TmeGI9w"
-  },
-  "entrevistas:job00438": {
-   "descripcion": "Desde Chivilcoy, el dirigente Matías Carrettoni, presidente de la Juventud Radical de la Cuarta Sección, remarcó la necesidad de que la UCR compita con candidatos propios y recupere su protagonismo.",
-   "duracion_seg": null,
-   "entrevistado": "Matías Carrettoni",
-   "generado": "2026-12-18T20:00:33.000Z",
-   "id": "entrevistas:job00438",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Matías Carrettoni en Chivilcoy: No más detrás de otros partidos",
-   "urgente": false,
-   "video_bytes": 34091818,
-   "video_mb": 32.5,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00438.mp4",
-   "youtube_url": "https://youtu.be/I8vzm0m48tE"
   },
   "entrevistas:job00439": {
    "descripcion": "En diálogo con Radio del Centro, el periodista y productor Facundo Sánchez recordó cómo fueron sus comienzos en los medios y su paso de Splendid a Radio La Red. Repasó las enseñanzas que marcaron sus primeros pasos en la televisión y la producción.",
@@ -4733,45 +4691,6 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00436.mp4",
    "viral": false
   },
-  "entrevistas:job00437-r1|tiktok": {
-   "actualizado": "2026-12-18T21:40:19.000Z",
-   "buffer_id": "6b259eed025ce1998cb79f4e",
-   "categoria": "",
-   "clave": "entrevistas:job00437-r1|tiktok",
-   "creado": "2026-12-18T21:00:26.000Z",
-   "dueAt": "2026-12-18T21:03:33.000Z",
-   "enviado": "2026-12-18T21:06:47.374Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-18T21:00:26.000Z",
-   "id": "entrevistas:job00437-r1",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7720753026041924885",
-   "metricas": {
-    "averageTimeWatched": 6.02,
-    "comments": 0,
-    "engagementRate": 0.25,
-    "reach": 60,
-    "reactions": 1,
-    "shares": 0,
-    "totalTimeWatched": 48.58,
-    "views": 406
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Oscar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy\n\nOscar Pérez, titular de Mikhuna Chivilcoy, recordó cómo insistió para traer la franquicia de sushi libre a la ciudad pese a las dudas iniciales sobre el interior. Tras un año de apertura, el local consolidó su éxito entre los vecinos.\n\nhttps://youtu.be/S1W2TmeGI9w\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Oscar Pérez: el sushi libre que desafió los prejuicios en Chivilcoy",
-   "urgente": false,
-   "vence": "2026-12-20T21:00:26.000Z",
-   "video_bytes": 29143929,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437_r1.mp4",
-   "viral": false
-  },
   "entrevistas:job00437|tiktok": {
    "actualizado": "2026-12-18T23:00:22.000Z",
    "buffer_id": "6b259eef1b94594abeb3638b",
@@ -4809,45 +4728,6 @@
    "vence": "2026-12-20T19:20:17.000Z",
    "video_bytes": 29137627,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00437.mp4",
-   "viral": false
-  },
-  "entrevistas:job00438|tiktok": {
-   "actualizado": "2026-12-18T21:40:19.000Z",
-   "buffer_id": "6b259eee025ce1998cb7a61a",
-   "categoria": "",
-   "clave": "entrevistas:job00438|tiktok",
-   "creado": "2026-12-18T20:00:33.000Z",
-   "dueAt": "2026-12-18T21:23:59.000Z",
-   "enviado": "2026-12-18T21:25:45.518Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-18T20:00:33.000Z",
-   "id": "entrevistas:job00438",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7720757855896341778",
-   "metricas": {
-    "averageTimeWatched": 8.02,
-    "comments": 2,
-    "engagementRate": 1.41,
-    "reach": 53,
-    "reactions": 4,
-    "shares": 0,
-    "totalTimeWatched": 82.22,
-    "views": 427
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Matías Carrettoni en Chivilcoy: No más detrás de otros partidos\n\nDesde Chivilcoy, el dirigente Matías Carrettoni, presidente de la Juventud Radical de la Cuarta Sección, remarcó la necesidad de que la UCR compita con candidatos propios y recupere su protagonismo.\n\nhttps://youtu.be/I8vzm0m48tE\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Matías Carrettoni en Chivilcoy: No más detrás de otros partidos",
-   "urgente": false,
-   "vence": "2026-12-20T20:00:33.000Z",
-   "video_bytes": 34091818,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00438.mp4",
    "viral": false
   },
   "entrevistas:job00439|tiktok": {
@@ -6425,19 +6305,20 @@
    "viral": false
   },
   "entrevistas:job00460|tiktok": {
-   "actualizado": "2026-12-28T21:00:26.000Z",
+   "actualizado": "2026-12-28T21:40:31.000Z",
    "buffer_id": "6b32cdf9342c77b881536a63",
    "categoria": "",
    "clave": "entrevistas:job00460|tiktok",
    "creado": "2026-12-28T18:20:19.000Z",
    "dueAt": "2026-12-28T21:03:57.000Z",
+   "enviado": "2026-12-28T21:06:57.821Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T18:20:19.000Z",
    "id": "entrevistas:job00460",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7724464166903237889",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -6547,19 +6428,20 @@
    "viral": false
   },
   "entrevistas:job00462|tiktok": {
-   "actualizado": "2026-12-28T21:00:26.000Z",
+   "actualizado": "2026-12-28T21:40:31.000Z",
    "buffer_id": "6b32cdfe9efd29bb473b762e",
    "categoria": "",
    "clave": "entrevistas:job00462|tiktok",
    "creado": "2026-12-28T19:40:25.000Z",
    "dueAt": "2026-12-28T21:23:56.000Z",
+   "enviado": "2026-12-28T21:25:43.662Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T19:40:25.000Z",
    "id": "entrevistas:job00462",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7724468704410340609",
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -11002,17 +10884,6 @@
  },
  "registro": [
   {
-   "clave": "web:467f3ca8-9066-4194-82bb-4cfa939e2727|x",
-   "cuando": "2026-12-18T14:20:21.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
-   "clave": "entrevistas:job00435",
-   "cuando": "2026-12-18T17:40:39.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00435|x",
    "cuando": "2026-12-18T17:40:40.000Z",
    "estado": "pendiente",
@@ -15155,6 +15026,18 @@
    "cuando": "2026-12-28T21:01:04.000Z",
    "dueAt": "2026-12-28T22:23:51.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00460|tiktok",
+   "cuando": "2026-12-28T21:40:32.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7724464166903237889"
+  },
+  {
+   "clave": "entrevistas:job00462|tiktok",
+   "cuando": "2026-12-28T21:40:32.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7724468704410340609"
   }
  ],
  "tandas": {
@@ -15192,7 +15075,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-28",
- "ultima_sync": "2026-12-28T20:20:22.000Z",
+ "ultima_sync": "2026-12-28T21:40:31.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
