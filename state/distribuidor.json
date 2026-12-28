@@ -1386,6 +1386,32 @@
    "volanta": "Robo en feria de Chacabuco",
    "youtube_url": "https://youtube.com/shorts/GmxrQ1fJXcg"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html": {
+   "categoria": "robo",
+   "descripcion": "Un vecino denunció que delincuentes ingresaron a una propiedad sin moradores ubicada en el cuartel I y le sustrajeron diversas pertenencias.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-28T02:19:46.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-delincuentes-desvalijaron-una-quinta-deshabitada-en-73e326",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 5,
+   "radio_ok": true,
+   "texto_tiktok": "Un vecino de la ciudad denunció que sufrió un importante robo en una propiedad de su pertenencia.\n\nEl hecho delictivo tuvo como blanco una quinta que se encontraba deshabitada, situada en una zona alejada de la planta urbana.\n\nLos ladrones se llevaron rejas, aberturas, una pava eléctrica y otros elementos de valor del interior del inmueble.\n\nTras constatar el faltante de las pertenencias, el damnificado dio aviso inmediato a la Policía para que intervenga en el caso.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Robo #Inseguridad #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Le robaron aberturas y rejas de una quinta deshabitada en Chacabuco",
+   "urgente": false,
+   "video_bytes": 81188,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_02_chacabuco_le-robaron-aberturas-y-rejas-d.mp4",
+   "volanta": "Robo en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/03Ild8L2sao"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-un-accidente-un-demorado-una.html": {
    "categoria": "otro_policial",
    "descripcion": "La Policía intervino en una serie de hechos durante la madrugada que incluyeron un choque en la ruta 7, un hombre que atacó a sus padres, un sujeto con pedido de captura y una pelea de motociclistas en una vivienda.",
@@ -1567,6 +1593,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_05_25-de-mayo_detuvieron-a-presuntas-mechera.mp4",
    "volanta": "Hurto en 25 de Mayo",
    "youtube_url": "https://youtube.com/shorts/xA_OOlfN6Ww"
+  },
+  "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes": {
+   "categoria": "incendio",
+   "descripcion": "Un importante foco ígneo se registró en la tarde del domingo 27 de diciembre en terrenos rurales situados en la zona bonaerense. Las llamas avanzan rápidamente y los bomberos combaten el fuego.",
+   "distancia_km": 61.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-28T02:04:49.000Z",
+   "id": "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes",
+   "localidad": "25 de Mayo",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-un-voraz-incendio-rural-arrasa-campos-de-trigo-este-2acc21",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Un importante incendio rural se desató durante la tarde del domingo 27 de diciembre en la zona bonaerense.\n\nLas llamas afectaron un predio con cultivo de trigo y se extendieron hacia terrenos linderos.\n\nLos equipos de emergencia acudieron rápidamente al lugar para desplegar un operativo de contención.\n\nHasta el momento no se precisaron las hectáreas afectadas ni los motivos que iniciaron el foco.\n\n📲 Más noticias de 25 de Mayo en www.diariolacampaña.com.ar\n\n#25DeMayo #Incendio #Bomberos #BuenosAires",
+   "tipo": "video",
+   "titulo": "Fuego fuera de control arrasa campos sembrados de trigo este domingo 27 de diciembre",
+   "urgente": false,
+   "video_bytes": 73061,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_01_bolivar_fuego-fuera-de-control-arrasa-.mp4",
+   "volanta": "Incendio rural en 25 de Mayo",
+   "youtube_url": "https://youtube.com/shorts/OR4q9gSBI1Y"
   },
   "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64": {
    "categoria": "",
@@ -6946,6 +6998,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_02_chacabuco_le-robaron-20-gorras-y-30-puls.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html|x": {
+   "actualizado": "2026-12-28T02:20:20.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html|x",
+   "creado": "2026-12-28T02:20:20.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T02:19:46.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-delincuentes-desvalijaron-una-quinta-deshabitada-en-73e326",
+   "noticia": "nota:chacabuco-delincuentes-desvalijaron-una-quinta-deshabitada-en-73e326",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 5,
+   "texto": "Le robaron aberturas y rejas de una quinta deshabitada en Chacabuco\n\nUn vecino denunció que delincuentes ingresaron a una propiedad sin moradores ubicada en el cuartel I y le sustrajeron diversas pertenencias.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-delincuentes-desvalijaron-una-quinta-deshabitada-en-73e326",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Le robaron aberturas y rejas de una quinta deshabitada en Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-28T04:19:46.000Z",
+   "video_bytes": 81188,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_02_chacabuco_le-robaron-aberturas-y-rejas-d.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-un-accidente-un-demorado-una.html|x": {
    "actualizado": "2026-12-20T09:00:39.000Z",
    "buffer_id": "",
@@ -7147,6 +7227,34 @@
    "vence": "2026-12-20T04:01:47.000Z",
    "video_bytes": 96726,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_05_25-de-mayo_detuvieron-a-presuntas-mechera.mp4",
+   "viral": false
+  },
+  "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes|x": {
+   "actualizado": "2026-12-28T02:20:25.000Z",
+   "buffer_id": "6b31c76a31208f43e1ce1206",
+   "clave": "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes|x",
+   "creado": "2026-12-28T02:20:20.000Z",
+   "dueAt": "2026-12-28T02:23:28.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-28T02:04:49.000Z",
+   "id": "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-un-voraz-incendio-rural-arrasa-campos-de-trigo-este-2acc21",
+   "noticia": "nota:25-de-mayo-un-voraz-incendio-rural-arrasa-campos-de-trigo-este-2acc21",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Fuego fuera de control arrasa campos sembrados de trigo este domingo 27 de diciembre\n\nUn importante foco ígneo se registró en terrenos rurales de la zona bonaerense. Las llamas avanzan rápidamente y los bomberos combaten el fuego.\n\nhttps://www.diariolacampaña.com.ar/n/25-de-mayo-un-voraz-incendio-rural-arrasa-campos-de-trigo-este-2acc21",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Fuego fuera de control arrasa campos sembrados de trigo este domingo 27 de diciembre",
+   "urgente": false,
+   "vence": "2026-12-28T04:04:49.000Z",
+   "video_bytes": 73061,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_01_bolivar_fuego-fuera-de-control-arrasa-.mp4",
    "viral": false
   },
   "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x": {
@@ -10602,25 +10710,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00430|x",
-   "cuando": "2026-12-17T17:40:16.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2133613788171587891"
-  },
-  {
-   "clave": "entrevistas:job00431",
-   "cuando": "2026-12-17T18:00:44.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00431|x",
-   "cuando": "2026-12-17T18:00:51.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "clave": "entrevistas:job00431|tiktok",
    "cuando": "2026-12-17T18:00:51.000Z",
@@ -14758,6 +14847,29 @@
    "cuando": "2026-12-28T01:00:38.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2137348572123201805"
+  },
+  {
+   "clave": "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes|x",
+   "cuando": "2026-12-28T02:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html|x",
+   "cuando": "2026-12-28T02:20:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b31c76a31208f43e1ce1206",
+   "clave": "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes|x",
+   "cuando": "2026-12-28T02:20:26.000Z",
+   "dueAt": "2026-12-28T02:23:28.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -14970,7 +15082,6 @@
   "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/": "2026-12-02T02:20:14.000Z",
   "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/": "2026-12-03T02:20:14.000Z",
   "policiales:https://elnuevocronista.com/encargaron-comida-mandaron-un-comprobante-de-transferencia-falso-y-fueron-atrapados/": "2026-12-25T02:40:20.000Z",
-  "policiales:https://elregionaldigital.com.ar/un-nuevo-hecho-de-abigeato-en-un-campo-de-9-de-julio-mataron-dos-terneros-de-240-kilos/": "2026-11-28T02:20:15.000Z",
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada": "2026-12-06T02:20:20.000Z",
   "policiales:https://junin24.com/locales/lastimo-con-un-arma-blanca-a-un-taxista-le-robo-dinero-telefono-y-hasta-las-llaves-del-auto": "2026-12-03T02:20:14.000Z",
   "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7": "2026-12-09T02:20:16.000Z",
@@ -15018,7 +15129,6 @@
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/25/27702-navidad-dos-aprehendidos-tras-una-pelea-a-la-salida-de-una-discoteca": "2026-12-26T02:20:18.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/27717-choque-entre-dos-vehiculos-y-vuelco-sobre-la-ruta-5-un-hombre-sufrio-lesiones-leves": "2026-12-27T09:40:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": "2026-12-01T09:00:20.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/11/dos-salidas-de-bomberos-por-emergencias.html": "2026-11-28T02:20:15.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html": "2026-11-30T09:00:17.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html": "2026-12-18T02:20:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html": "2026-12-21T02:40:19.000Z",
@@ -15037,6 +15147,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html": "2026-12-23T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html": "2026-12-09T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-en-la-feria-de-chacabuco-y.html": "2026-12-23T02:40:16.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html": "2026-12-28T02:20:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/los-medios-nacionales-hablaron-de-los.html": "2026-12-14T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-pelea-en-un-barrio-una.html": "2026-12-08T09:00:21.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-un-accidente-un-demorado-una.html": "2026-12-20T09:00:32.000Z",
@@ -15076,6 +15187,7 @@
   "policiales:https://www.latrochadigital.com.ar/2026/12/08/principio-de-incendio-en-ruta-5/": "2026-12-09T09:00:22.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/12/09/alerta-amarilla-en-9-de-julio-tormentas-fuertes-granizo-y-rafagas-de-viento/": "2026-12-10T09:00:26.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/12/09/una-combi-despisto-y-volco-en-una-profunda-cuneta-de-ruta-5/": "2026-12-10T02:20:15.000Z",
+  "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes": "2026-12-28T02:20:20.000Z",
   "web:002bd711-2877-44db-bef8-805119ff70eb": "2026-12-02T22:40:15.000Z",
   "web:01170074-03ff-4730-9158-1a3345323412": "2026-12-02T09:19:27.000Z",
   "web:0176ce2d-a132-48f0-af88-1a780d51e040": "2026-12-17T09:05:55.000Z",

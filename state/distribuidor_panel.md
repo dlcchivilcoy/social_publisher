@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 27/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 27/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-27)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 27/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 1 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,16 +27,14 @@ Actualizado: 27/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
 - TikTok · Reels del bot · El Club Atlético Ciclón realizó su cierre de año — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- X · Reels policiales · Le robaron aberturas y rejas de una quinta deshabitada en Chacabuco — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-26T21:20 recibido web:46d8af73-c8a9-4b83-b85c-f0f8f3fa74ff|x 
-- 2026-12-26T21:20 depurado web:e4aae5fd-301f-473f-bf0b-13fd01102b0e|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-26T21:20 depurado web:46d8af73-c8a9-4b83-b85c-f0f8f3fa74ff|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-26T22:20 recibido web:c62fee8f-7735-472b-b83b-3d1976037826|x 
 - 2026-12-26T22:20 depurado web:c62fee8f-7735-472b-b83b-3d1976037826|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-27T02:20 recibido policiales:https://chacabucoenred.com/un-herido-en-accidente 
@@ -59,3 +57,6 @@ Actualizado: 27/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-28T00:40 recibido web:765c09f0-34ba-4996-b8f4-fa9add6949fb|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-28T00:40 programado bot:video_claudia_my6j7zz04gyy_01.mp4|x 
 - 2026-12-28T01:00 enviado bot:video_claudia_my6j7zz04gyy_01.mp4|x 
+- 2026-12-28T02:20 recibido policiales:https://www.presentenoticias.com/noticias/2026/12 
+- 2026-12-28T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/le-robaro 
+- 2026-12-28T02:20 programado policiales:https://www.presentenoticias.com/noticias/2026/12 
