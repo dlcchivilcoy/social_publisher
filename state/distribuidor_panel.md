@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 08:20 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 08:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 28/12/2026 08:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 4 | 4 | 1 | 1 | 0 | 5 |
+| Notas web | X | 15 | 4 | 5 | 0 | 1 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,15 +20,14 @@ Actualizado: 28/12/2026 08:20 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 22 con métricas · mediana vistas/impresiones 55.5 · likes 0
 - X · Reels del bot: 11 con métricas · mediana vistas/impresiones 75 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 96 · likes 0
-- X · Notas web: 57 con métricas · mediana vistas/impresiones 32 · likes 0
+- X · Notas web: 54 con métricas · mediana vistas/impresiones 32 · likes 0
 - TikTok · Recortes de entrevistas: 24 con métricas · mediana vistas/impresiones 364 · likes 2
 - TikTok · Reels del bot: 10 con métricas · mediana vistas/impresiones 473 · likes 5
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
-- X · Notas web · Chivilcoy: Balance positivo y proyección: repaso del torneo local más cierre de  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (1 esperando)
 - TikTok · Reels del bot · El Club Atlético Ciclón realizó su cierre de año — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
@@ -36,7 +35,6 @@ Actualizado: 28/12/2026 08:20 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-28T09:08 vencido policiales:https://www.chacabuquero.com.ar/2026/12/una-perso no hubo lugar antes de su vencimiento
 - 2026-12-28T09:08 vencido policiales:https://junin24.com/noticias/murio-motociclista-q no hubo lugar antes de su vencimiento
 - 2026-12-28T09:08 vencido policiales:https://www.chacabuquero.com.ar/2026/12/le-robaro no hubo lugar antes de su vencimiento
 - 2026-12-28T09:08 programado web:94918320-df53-4bb8-aa27-0a139ba7ec50|x 
@@ -61,3 +59,4 @@ Actualizado: 28/12/2026 08:20 (hora AR) · ACTIVO
 - 2026-12-28T11:20 programado web:46581b5e-5247-4193-9557-69e4e7a32f6f|x 
 - 2026-12-28T11:20 programado web:5b06eb88-4850-4f85-b474-e967c2bfc186|x 
 - 2026-12-28T11:20 programado web:cf5dff24-b989-44b0-8041-1540f37580c0|x 
+- 2026-12-28T11:40 programado web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x 
