@@ -1,10 +1,10 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 16:00 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 16:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 4 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
@@ -13,11 +13,11 @@ Actualizado: 28/12/2026 16:00 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 13 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 24 con métricas · mediana vistas/impresiones 48 · likes 0
+- X · Recortes de entrevistas: 23 con métricas · mediana vistas/impresiones 41 · likes 0
 - X · Reels del bot: 12 con métricas · mediana vistas/impresiones 78 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 100 · likes 0
 - X · Notas web: 58 con métricas · mediana vistas/impresiones 26.5 · likes 0
@@ -38,8 +38,6 @@ Actualizado: 28/12/2026 16:00 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-28T13:00 programado bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok 
-- 2026-12-28T13:40 enviado bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok 
 - 2026-12-28T13:40 enviado web:5b06eb88-4850-4f85-b474-e967c2bfc186|x 
 - 2026-12-28T13:40 enviado web:cf5dff24-b989-44b0-8041-1540f37580c0|x 
 - 2026-12-28T13:40 enviado web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x 
@@ -63,3 +61,5 @@ Actualizado: 28/12/2026 16:00 (hora AR) · ACTIVO
 - 2026-12-28T18:40 recibido entrevistas:job00461|x 
 - 2026-12-28T18:40 recibido entrevistas:job00461|tiktok 
 - 2026-12-28T18:40 programado entrevistas:job00461|x 
+- 2026-12-28T19:20 enviado entrevistas:job00460|x 
+- 2026-12-28T19:20 enviado entrevistas:job00461|x 
