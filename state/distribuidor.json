@@ -18,7 +18,7 @@
     "sent": 1
    },
    "pausado": false,
-   "visto": "2026-12-28T01:00:35.000Z"
+   "visto": "2026-12-28T02:40:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 2
+    "sent": 3
    },
    "pausado": false,
-   "visto": "2026-12-28T01:00:35.000Z"
+   "visto": "2026-12-28T02:40:20.000Z"
   }
  },
  "contenidos": {
@@ -1463,6 +1463,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_09_chacabuco_se-reportaron-3-robos-en-chaca.mp4",
    "volanta": "Robos en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/2Pfz2yca0Mc"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/tarde27122026.html": {
+   "categoria": "desaparicion",
+   "descripcion": "Una mujer de 24 años, de apellido Ross, fue encontrada muerta este martes por la tarde en una vivienda ubicada cerca de las calles Córdoba y Larrea. La policía y el SAME acudieron al lugar. La causa fue caratulada como averiguación de causales de muerte.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-28T02:34:56.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/tarde27122026.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-hallaron-sin-vida-a-una-joven-de-24-anos-en-una-406877",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "radio_ok": true,
+   "texto_tiktok": "Una joven de 24 años fue hallada sin vida este martes por la tarde en un domicilio ubicado en las inmediaciones de las calles Córdoba y Larrea, en la ciudad de Chacabuco.\n\nPersonal policial se hizo presente en el lugar tras recibir el aviso y solicitó la urgente intervención del SAME, cuyos profesionales constataron el fallecimiento de la vecina.\n\nDe acuerdo con los datos aportados por fuentes oficiales, la víctima sería de apellido Ross y la principal hipótesis que se investiga apunta a un posible suicidio.\n\nLa Justicia inició un sumario bajo la carátula de averiguación de causales de muerte, el cual incluye la realización de la correspondiente autopsia en la morgue judicial de Junín.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Hallan sin vida a una joven de 24 años en una vivienda de Chacabuco",
+   "urgente": false,
+   "video_bytes": 80430,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_03_chacabuco_hallan-sin-vida-a-una-joven-de.mp4",
+   "volanta": "Tragedia en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/xrCeeMMI2pg"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/una-vecina-pidio-auxilio-por-una.html": {
    "categoria": "otro_policial",
@@ -7081,6 +7107,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-20_0136_09_chacabuco_se-reportaron-3-robos-en-chaca.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/tarde27122026.html|x": {
+   "actualizado": "2026-12-28T02:40:19.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/tarde27122026.html|x",
+   "creado": "2026-12-28T02:40:19.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-28T02:34:56.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/tarde27122026.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-hallaron-sin-vida-a-una-joven-de-24-anos-en-una-406877",
+   "noticia": "nota:chacabuco-hallaron-sin-vida-a-una-joven-de-24-anos-en-una-406877",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Hallan sin vida a una joven de 24 años en una vivienda de Chacabuco\n\nUna mujer fue encontrada muerta este martes en una vivienda. La causa fue caratulada como averiguación de causales de muerte.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-hallaron-sin-vida-a-una-joven-de-24-anos-en-una-406877",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Hallan sin vida a una joven de 24 años en una vivienda de Chacabuco",
+   "urgente": false,
+   "vence": "2026-12-28T04:34:56.000Z",
+   "video_bytes": 80430,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_03_chacabuco_hallan-sin-vida-a-una-joven-de.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/una-vecina-pidio-auxilio-por-una.html|x": {
    "actualizado": "2026-12-23T09:00:35.000Z",
    "buffer_id": "",
@@ -7230,18 +7284,19 @@
    "viral": false
   },
   "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes|x": {
-   "actualizado": "2026-12-28T02:20:25.000Z",
+   "actualizado": "2026-12-28T02:40:20.000Z",
    "buffer_id": "6b31c76a31208f43e1ce1206",
    "clave": "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes|x",
    "creado": "2026-12-28T02:20:20.000Z",
    "dueAt": "2026-12-28T02:23:28.000Z",
+   "enviado": "2026-12-28T02:23:33.195Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T02:04:49.000Z",
    "id": "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137373858420203524",
    "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-un-voraz-incendio-rural-arrasa-campos-de-trigo-este-2acc21",
    "noticia": "nota:25-de-mayo-un-voraz-incendio-rural-arrasa-campos-de-trigo-este-2acc21",
    "origen": "policiales",
@@ -10710,21 +10765,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00431|tiktok",
-   "cuando": "2026-12-17T18:00:51.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b242354d03bb74d1f1441c9",
-   "clave": "entrevistas:job00431|x",
-   "cuando": "2026-12-17T18:00:53.000Z",
-   "dueAt": "2026-12-17T18:02:48.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "entrevistas:job00432",
    "cuando": "2026-12-17T18:40:21.000Z",
@@ -14870,6 +14910,20 @@
    "cuando": "2026-12-28T02:20:26.000Z",
    "dueAt": "2026-12-28T02:23:28.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/tarde27122026.html|x",
+   "cuando": "2026-12-28T02:40:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes|x",
+   "cuando": "2026-12-28T02:40:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137373858420203524"
   }
  ],
  "tandas": {
@@ -14907,7 +14961,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-28",
- "ultima_sync": "2026-12-28T01:00:35.000Z",
+ "ultima_sync": "2026-12-28T02:40:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -15092,7 +15146,6 @@
   "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto": "2026-12-05T02:40:17.000Z",
   "policiales:https://junin24.com/policiales/seis-allanamientos-en-junin-por-un-robo-secuestraron-cinco-celulares-y-aprehendieron-a-un-sospechoso": "2026-12-07T09:00:20.000Z",
   "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito": "2026-12-13T02:40:14.000Z",
-  "policiales:https://lobos24.com.ar/2026/11/27/tres-sujetos-del-conurbano-aprehendidos-en-lobos-las-investigan-por-el-robo-de-ruedas-de-auxilio/": "2026-11-28T02:40:14.000Z",
   "policiales:https://lobos24.com.ar/2026/11/28/voraz-incendio-en-la-galeria-spinosa-pleno-centro-de-lobos-afecto-a-varios-locales-comerciales/": "2026-11-29T02:20:12.000Z",
   "policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-con-operativos-policiales-en-lobos-secuestraron-10-motos-dos-policias-resultaron-heridos-y-hubo-dos-aprehendidos/": "2026-12-01T02:40:22.000Z",
   "policiales:https://losprincipios.com.ar/2026/12/25/fue-hallado-el-cuerpo-de-la-persona-que-se-buscaba-en-el-rio-salto/": "2026-12-26T02:20:18.000Z",
@@ -15164,6 +15217,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/se-eleva-el-grado-de-la-alerta-por.html": "2026-12-13T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/se-evito-un-dano-mayor.html": "2026-12-10T09:00:26.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/sobre-el-robo-de-una-moto-en-chacabuco.html": "2026-12-04T09:00:21.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/tarde27122026.html": "2026-12-28T02:40:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco.html": "2026-12-07T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tremendo-choque-en-chacabuco_01985354963.html": "2026-12-17T02:40:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/tres-allanamientos-contra-el.html": "2026-12-04T02:40:14.000Z",

@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 27/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 27/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-27)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,12 +8,12 @@ Actualizado: 27/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 1 | 0 |
+| Reels policiales | X | 6 | 1 | 0 | 2 | 0 | 1 | 0 |
 | Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 2 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 3 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,16 +27,15 @@ Actualizado: 27/12/2026 23:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
 - TikTok · Reels del bot · El Club Atlético Ciclón realizó su cierre de año — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+- X · Reels policiales · Hallan sin vida a una joven de 24 años en una vivienda de Chacabuco — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Reels policiales · Le robaron aberturas y rejas de una quinta deshabitada en Chacabuco — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · Matías Carrettoni en Chivilcoy: No más detrás de otros partidos — Invalid post: Video could not be read from its URL.
 
 ## Últimos movimientos
-- 2026-12-26T22:20 recibido web:c62fee8f-7735-472b-b83b-3d1976037826|x 
-- 2026-12-26T22:20 depurado web:c62fee8f-7735-472b-b83b-3d1976037826|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-27T02:20 recibido policiales:https://chacabucoenred.com/un-herido-en-accidente 
 - 2026-12-27T02:20 recibido policiales:https://chacabucoenred.com/incendio-de-una-cosech 
 - 2026-12-27T02:40 recibido policiales:https://www.diariodemocracia.com/policiales/34997 
@@ -60,3 +59,5 @@ Actualizado: 27/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-28T02:20 recibido policiales:https://www.presentenoticias.com/noticias/2026/12 
 - 2026-12-28T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/le-robaro 
 - 2026-12-28T02:20 programado policiales:https://www.presentenoticias.com/noticias/2026/12 
+- 2026-12-28T02:40 recibido policiales:https://www.chacabuquero.com.ar/2026/12/tarde2712 
+- 2026-12-28T02:40 enviado policiales:https://www.presentenoticias.com/noticias/2026/12 
