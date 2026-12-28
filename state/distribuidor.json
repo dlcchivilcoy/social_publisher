@@ -1256,32 +1256,6 @@
    "volanta": "Accidente en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/DcgRXcex5vQ"
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html": {
-   "categoria": "otro_policial",
-   "descripcion": "Una camioneta cayó a una zanja en la calle Alberdi y un motociclista derrapó en la Ruta 7. Menores y adultos debieron ser hospitalizados.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-18T02:01:26.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-camioneta-a-la-zanja-y-un-motociclista-herido-en-e276ec",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Dos siniestros viales ocurridos durante la tarde en distintos puntos de Chacabuco dejaron como saldo varias personas hospitalizadas, entre ellas menores de edad.\n\nEl primero de los hechos tuvo lugar en la calle Alberdi, entre las arterias 167 y 169, donde una camioneta Mercedes Benz conducida por un hombre de apellido Chilano despistó y terminó cayendo en una zanja debido a las condiciones climáticas de lluvia.\n\nSi bien sus ocupantes lograron salir por sus propios medios, algunos menores que viajaban a bordo debieron ser trasladados en una ambulancia al hospital municipal.\n\nPor otro lado, un motociclista identificado como un agente de tránsito de apellido Cardozo sufrió una caída en la Ruta 7, en las inmediaciones de la rotonda conocida como la Spada Rota.\n\nTras el pedido de auxilio policial, el motociclista herido fue finalmente trasladado hacia el centro de salud por sus propios compañeros de trabajo.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #BuenosAires",
-   "tipo": "video",
-   "titulo": "Dos choques y despistes en Chacabuco bajo la lluvia con heridos hospitalizados",
-   "urgente": false,
-   "video_bytes": 120436,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_01_chacabuco_dos-choques-y-despistes-en-cha.mp4",
-   "volanta": "Siniestros viales en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/rwxMqbf4yfo"
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-incendio-de-un-vehiculo-en.html": {
    "categoria": "incendio",
    "descripcion": "Una camioneta Chevrolet terminó envuelta en llamas durante la madrugada de este martes en la esquina de Pringles y Combatientes de Malvinas, en Chacabuco. Bomberos voluntarios acudieron al lugar y el propietario radicará una denuncia penal.",
@@ -6866,43 +6840,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-21_0220_01_chacabuco_una-motociclista-sufri-una-des.mp4",
    "viral": false
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html|x": {
-   "actualizado": "2026-12-18T02:40:23.000Z",
-   "buffer_id": "6b249866fe56bf747ce0c272",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html|x",
-   "creado": "2026-12-18T02:20:19.000Z",
-   "dueAt": "2026-12-18T02:23:52.000Z",
-   "enviado": "2026-12-18T02:24:04.257Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-18T02:01:26.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2133750109967970716",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 55,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-camioneta-a-la-zanja-y-un-motociclista-herido-en-e276ec",
-   "noticia": "nota:chacabuco-una-camioneta-a-la-zanja-y-un-motociclista-herido-en-e276ec",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Dos choques y despistes en Chacabuco bajo la lluvia con heridos hospitalizados\n\nUna camioneta cayó a una zanja en la calle Alberdi y un motociclista derrapó en la Ruta 7. Menores y adultos debieron ser hospitalizados.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-una-camioneta-a-la-zanja-y-un-motociclista-herido-en-e276ec",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Dos choques y despistes en Chacabuco bajo la lluvia con heridos hospitalizados",
-   "urgente": false,
-   "vence": "2026-12-18T04:01:26.000Z",
-   "video_bytes": 120436,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-18_0134_01_chacabuco_dos-choques-y-despistes-en-cha.mp4",
-   "viral": false
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-incendio-de-un-vehiculo-en.html|x": {
    "actualizado": "2026-12-19T09:00:24.000Z",
    "buffer_id": "",
@@ -7025,14 +6962,14 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html|x": {
-   "actualizado": "2026-12-28T02:20:20.000Z",
+   "actualizado": "2026-12-28T09:00:25.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html|x",
    "creado": "2026-12-28T02:20:20.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-28T02:19:46.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html",
    "intentos": 0,
@@ -7108,14 +7045,14 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/tarde27122026.html|x": {
-   "actualizado": "2026-12-28T02:40:19.000Z",
+   "actualizado": "2026-12-28T09:00:25.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/tarde27122026.html|x",
    "creado": "2026-12-28T02:40:19.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-28T02:34:56.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/tarde27122026.html",
    "intentos": 0,
@@ -10765,19 +10702,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00432",
-   "cuando": "2026-12-17T18:40:21.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00432|x",
-   "cuando": "2026-12-17T18:40:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "clave": "entrevistas:job00432|tiktok",
    "cuando": "2026-12-17T18:40:29.000Z",
@@ -14924,6 +14848,18 @@
    "cuando": "2026-12-28T02:40:20.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2137373858420203524"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/le-robaron-un-vecino-de-chacabuco.html|x",
+   "cuando": "2026-12-28T09:00:25.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/tarde27122026.html|x",
+   "cuando": "2026-12-28T09:00:25.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
   }
  ],
  "tandas": {
@@ -15121,7 +15057,6 @@
   "entrevistas:job00455": "2026-12-24T18:40:20.000Z",
   "entrevistas:job00456": "2026-12-24T19:20:16.000Z",
   "entrevistas:job00457": "2026-12-24T20:20:19.000Z",
-  "policiales:http://www.elcivismo.com.ar/notas/59435/detuvieron-al-motochorro-que-le-sustrajo-la-cartera-en-el-sarmiento.html": "2026-11-28T09:00:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
@@ -15158,8 +15093,6 @@
   "policiales:https://unoarrecifes.com/informe-sobre-el-temporal-en-salto-rio-estable-y-sin-evacuados/": "2026-12-23T02:40:16.000Z",
   "policiales:https://www.25digital.com.ar/index.php/2026/12/14/secuestraron-cinco-motocicletas-y-aprehendieron-a-un-hombre-por-presunta-tenencia-de-estupefacientes/": "2026-12-15T09:00:23.000Z",
   "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/": "2026-12-11T02:20:15.000Z",
-  "policiales:https://www.bragadoinforma.com.ar/nota/31240/volvio-el-calor-y-regreso-el-humo-nuevo-incendio-en-el-basural-municipal-en-medio-de-la-polemica-por-los-fondos-para-obras.html": "2026-11-28T09:00:18.000Z",
-  "policiales:https://www.bragadoinforma.com.ar/nota/31241/fuerte-descargo-del-automovilista-aprehendido-denuncio-maltratos-una-multa-de-702-mil-pesos-y-acusaciones-falsas.html": "2026-11-28T09:00:18.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html": "2026-11-29T02:40:14.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31250/tercer-auto-incendiado-durante-el-fin-de-semana.html": "2026-11-30T02:40:15.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31263/siniestro-vial-bajo-la-lluvia-en-alem-y-espana-un-motociclista-trasladado-al-hospital.html": "2026-12-02T02:40:15.000Z",
