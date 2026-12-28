@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 09:00 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 09:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 28/12/2026 09:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 4 | 5 | 0 | 1 | 0 | 5 |
+| Notas web | X | 15 | 6 | 3 | 0 | 1 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 7 enviadas + 1 programadas de 100 por día
+- X: conectado · Buffer: 9 enviadas + 3 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -35,8 +35,6 @@ Actualizado: 28/12/2026 09:00 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-28T09:08 vencido policiales:https://junin24.com/noticias/murio-motociclista-q no hubo lugar antes de su vencimiento
-- 2026-12-28T09:08 vencido policiales:https://www.chacabuquero.com.ar/2026/12/le-robaro no hubo lugar antes de su vencimiento
 - 2026-12-28T09:08 programado web:94918320-df53-4bb8-aa27-0a139ba7ec50|x 
 - 2026-12-28T09:08 programado web:6e7795cf-4246-4b09-a2a1-5117f29d143f|x 
 - 2026-12-28T09:08 programado web:6953ddc0-f882-4858-9d67-49074a7b5217|x 
@@ -60,3 +58,5 @@ Actualizado: 28/12/2026 09:00 (hora AR) · ACTIVO
 - 2026-12-28T11:20 programado web:5b06eb88-4850-4f85-b474-e967c2bfc186|x 
 - 2026-12-28T11:20 programado web:cf5dff24-b989-44b0-8041-1540f37580c0|x 
 - 2026-12-28T11:40 programado web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x 
+- 2026-12-28T12:20 enviado web:46581b5e-5247-4193-9557-69e4e7a32f6f|x 
+- 2026-12-28T12:20 enviado web:a33828c2-aa34-4795-acde-a85407b0cee0|x 

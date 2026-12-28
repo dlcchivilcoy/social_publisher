@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-28T11:20:18.000Z"
+   "visto": "2026-12-28T12:20:21.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 1,
-    "sent": 7
+    "scheduled": 3,
+    "sent": 9
    },
    "pausado": false,
-   "visto": "2026-12-28T11:20:18.000Z"
+   "visto": "2026-12-28T12:20:21.000Z"
   }
  },
  "contenidos": {
@@ -2500,25 +2500,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-ceramica-argentina-y-huracan-representaran-a-chivilcoy-en-la",
    "volanta": "Fútbol"
-  },
-  "web:6e2f09de-d674-4f44-b272-6f71bc0bf325": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: La Primera de San Martín se consagró campeona del Torneo Clausura CHIVILCOY.– Las chicas de la Primera de San Martín gritaron campeonas. En un partido donde las celestes dominaron de principio a fin ante un gran rival como lo son las chicas de Argentino, lograron imponerse por 76 a 59 y así festejar el Torneo Clausura de la AJB. Además, por haber ganado por más de 13 puntos, también se quedaron con el trofeo de la Superfinal. Recordamos que las chicas de Argentino fueron campeonas...",
-   "generado": "2026-12-18T11:24:45.521Z",
-   "id": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_ee0be2820c48415dbaedc3564be768f9~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-la-primera-de-san-martin-se-consagro",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: La Primera de San Martín se consagró campeona del Torneo Clausura",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-la-primera-de-san-martin-se-consagro",
-   "volanta": "Chivilcoy · Deportes"
   },
   "web:6e7795cf-4246-4b09-a2a1-5117f29d143f": {
    "categoria": "",
@@ -8448,19 +8429,20 @@
    "viral": false
   },
   "web:46581b5e-5247-4193-9557-69e4e7a32f6f|x": {
-   "actualizado": "2026-12-28T11:20:18.000Z",
+   "actualizado": "2026-12-28T12:20:21.000Z",
    "buffer_id": "6b3245f3f9cc51f51ed35aa1",
    "clave": "web:46581b5e-5247-4193-9557-69e4e7a32f6f|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "2026-12-28T12:11:59.000Z",
+   "enviado": "2026-12-28T12:12:01.778Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T09:02:58.073Z",
    "id": "web:46581b5e-5247-4193-9557-69e4e7a32f6f",
    "ig_hora": "2026-12-28T12:11:40.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137521953132908953",
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-nacional-racing-club-cierra-el-ano-ante",
    "noticia": "nota:basquet-chivilcoy-liga-nacional-racing-club-cierra-el-ano-ante",
    "origen": "web",
@@ -8931,34 +8913,6 @@
    "titulo": "Cerámica Argentina y Huracán representarán a Chivilcoy en la Copa Federación Norte 2027",
    "urgente": false,
    "vence": "2026-12-21T13:03:06.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x": {
-   "actualizado": "2026-12-18T12:20:21.000Z",
-   "buffer_id": "6b252068897aab219c5794cb",
-   "clave": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x",
-   "creado": "2026-12-18T11:40:20.000Z",
-   "dueAt": "2026-12-18T13:11:12.000Z",
-   "error": "no está en el carrusel del diario de hoy (sacado de Buffer)",
-   "espera": "",
-   "estado": "descartado",
-   "generado": "2026-12-18T11:24:45.521Z",
-   "id": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-la-primera-de-san-martin-se-consagro",
-   "noticia": "nota:chivilcoy-deportes-chivilcoy-la-primera-de-san-martin-se-consagro",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: La Primera de San Martín se consagró campeona del Torneo Clausura\n\nLas celestes vencieron 76 a 59 a Argentino y obtuvieron el certamen de la AJB. Por la diferencia de puntos, también ganaron la Superfinal.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-la-primera-de-san-martin-se-consagro",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: La Primera de San Martín se consagró campeona del Torneo Clausura",
-   "urgente": false,
-   "vence": "2026-12-18T15:24:45.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -9655,19 +9609,20 @@
    "viral": false
   },
   "web:a33828c2-aa34-4795-acde-a85407b0cee0|x": {
-   "actualizado": "2026-12-28T10:20:18.000Z",
+   "actualizado": "2026-12-28T12:20:21.000Z",
    "buffer_id": "6b3237e3c62895d0de648b7d",
    "clave": "web:a33828c2-aa34-4795-acde-a85407b0cee0|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "2026-12-28T11:41:08.000Z",
+   "enviado": "2026-12-28T11:41:16.026Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-28T09:02:50.144Z",
    "id": "web:a33828c2-aa34-4795-acde-a85407b0cee0",
    "ig_hora": "2026-12-28T11:41:40.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137514211546640452",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-moquehua-se-quedo-con-la-liguilla-por-penales-y-va",
    "noticia": "nota:futbol-chivilcoy-moquehua-se-quedo-con-la-liguilla-por-penales-y-va",
    "origen": "web",
@@ -10968,22 +10923,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:46f2b7da-c004-44e3-9506-517c9ca5055e|x",
-   "cuando": "2026-12-18T09:07:05.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:ff77ee37-e619-4da2-8e32-61adb3307d8e|x",
-   "cuando": "2026-12-18T09:07:07.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:ff3f9c82-5c38-4fd9-91ff-01956efbc4b2|x",
    "cuando": "2026-12-18T09:07:10.000Z",
@@ -15127,6 +15066,18 @@
    "cuando": "2026-12-28T11:40:23.000Z",
    "dueAt": "2026-12-28T12:56:05.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:46581b5e-5247-4193-9557-69e4e7a32f6f|x",
+   "cuando": "2026-12-28T12:20:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137521953132908953"
+  },
+  {
+   "clave": "web:a33828c2-aa34-4795-acde-a85407b0cee0|x",
+   "cuando": "2026-12-28T12:20:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137514211546640452"
   }
  ],
  "tandas": {
@@ -15164,7 +15115,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-28",
- "ultima_sync": "2026-12-28T11:20:18.000Z",
+ "ultima_sync": "2026-12-28T12:20:21.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
