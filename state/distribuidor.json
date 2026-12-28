@@ -2045,25 +2045,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/acto-de-colacion-chivilcoy-egreso-de-estudiantes-de-la-escuela-de",
    "volanta": "Acto de Colación"
   },
-  "web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: El título que ya no falta: Colón saldó su cuenta pendiente y gritó supercampeón en el “Barca” para cerrar un año inolvidable El equipo de Maximiliano Tamburini venció 85 a 68 a San Martín de Junín en el duelo interasociativo que reunió a los monarcas de Chivilcoy y Junín. Andrés Rolandelli y Erbel De Pietro, con 24 puntos cada uno, fueron las grandes figuras de la noche. Colón le puso el broche de oro a una temporada brillante. Anoche, en el Estadio “Oscar y Alfredo Barca”, el...",
-   "generado": "2026-12-18T09:04:17.565Z",
-   "id": "web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_34fb5d84185840d3ad3113b613ce290e~mv2.png",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/basquetbol-chivilcoy-el-titulo-que-ya-no-falta-colon-saldo-su-cuenta",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: El título que ya no falta: Colón saldó su cuenta pendiente y gritó supercampeón en el “Barca” para cerrar un año inolvidable",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquetbol-chivilcoy-el-titulo-que-ya-no-falta-colon-saldo-su-cuenta",
-   "volanta": "Básquetbol"
-  },
   "web:2c1d9bfe-ca2a-427e-b4e9-3001aae2c4c1": {
    "categoria": "",
    "descripcion": "Chivilcoy: El Concejo Deliberante convocó a la Asamblea de Mayores Contribuyentes para tratar las ordenanzas Fiscal e Impositiva 2027 CHIVILCOY.– La sesión se llevará a cabo este martes 22 de diciembre, a las 20 horas, en el recinto del cuerpo legislativo local. Se pondrá a consideración el esquema tributario municipal que regirá durante el próximo año. El Honorable Concejo Deliberante (HCD) de Chivilcoy oficializó la convocatoria a la Asamblea de Concejales y Mayores Contribuyentes para este...",
@@ -7951,14 +7932,14 @@
    "viral": false
   },
   "web:182b2aac-4485-4e1a-a146-1158d481ef6c|x": {
-   "actualizado": "2026-12-28T09:07:02.000Z",
+   "actualizado": "2026-12-28T10:00:30.000Z",
    "buffer_id": "",
    "clave": "web:182b2aac-4485-4e1a-a146-1158d481ef6c|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-28T09:02:30.140Z",
    "id": "web:182b2aac-4485-4e1a-a146-1158d481ef6c",
    "intentos": 0,
@@ -8284,34 +8265,6 @@
    "titulo": "Chivilcoy: Egreso de estudiantes de la Escuela de Educación Técnica N° 1: Anuncios de obras y nueva diplomatura en Domótica para 2027",
    "urgente": false,
    "vence": "2026-12-21T13:02:21.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
-  "web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5|x": {
-   "actualizado": "2026-12-18T10:00:22.000Z",
-   "buffer_id": "6b24f7cf93eccca857c5db2f",
-   "clave": "web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5|x",
-   "creado": "2026-12-18T09:06:29.000Z",
-   "dueAt": "2026-12-18T10:26:42.000Z",
-   "error": "no está en el carrusel del diario de hoy (sacado de Buffer)",
-   "espera": "",
-   "estado": "descartado",
-   "generado": "2026-12-18T09:04:17.565Z",
-   "id": "web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/basquetbol-chivilcoy-el-titulo-que-ya-no-falta-colon-saldo-su-cuenta",
-   "noticia": "nota:basquetbol-chivilcoy-el-titulo-que-ya-no-falta-colon-saldo-su-cuenta",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Chivilcoy: El título que ya no falta: Colón saldó su cuenta pendiente y gritó supercampeón en el “Barca” para cerrar un año inolvidable\n\nEl equipo de Maximiliano Tamburini venció 85 a 68 a San Martín de Junín. Cerró un año inolvidable.\n\nhttps://www.diariolacampaña.com.ar/n/basquetbol-chivilcoy-el-titulo-que-ya-no-falta-colon-saldo-su-cuenta",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: El título que ya no falta: Colón saldó su cuenta pendiente y gritó supercampeón en el “Barca” para cerrar un año inolvidable",
-   "urgente": false,
-   "vence": "2026-12-18T13:04:17.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -9164,14 +9117,14 @@
    "viral": false
   },
   "web:6953ddc0-f882-4858-9d67-49074a7b5217|x": {
-   "actualizado": "2026-12-28T09:08:26.000Z",
+   "actualizado": "2026-12-28T10:00:30.000Z",
    "buffer_id": "6b32270c566862e1b5b98726",
    "clave": "web:6953ddc0-f882-4858-9d67-49074a7b5217|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "2026-12-28T10:15:19.000Z",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy (sacado de Buffer)",
    "espera": "",
-   "estado": "programado",
+   "estado": "descartado",
    "generado": "2026-12-28T09:02:09.938Z",
    "id": "web:6953ddc0-f882-4858-9d67-49074a7b5217",
    "intentos": 0,
@@ -10751,14 +10704,14 @@
    "viral": false
   },
   "web:d820e538-81ba-45a6-858c-878b51adf53b|x": {
-   "actualizado": "2026-12-28T09:07:02.000Z",
+   "actualizado": "2026-12-28T10:00:30.000Z",
    "buffer_id": "",
    "clave": "web:d820e538-81ba-45a6-858c-878b51adf53b|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-28T09:02:20.120Z",
    "id": "web:d820e538-81ba-45a6-858c-878b51adf53b",
    "intentos": 0,
@@ -11026,14 +10979,14 @@
    "viral": false
   },
   "web:e75f0686-072d-4567-b814-d67a86efd568|x": {
-   "actualizado": "2026-12-28T09:08:26.000Z",
+   "actualizado": "2026-12-28T10:00:30.000Z",
    "buffer_id": "6b32270d1ba997d51638b62e",
    "clave": "web:e75f0686-072d-4567-b814-d67a86efd568|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "2026-12-28T10:30:45.000Z",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy (sacado de Buffer)",
    "espera": "",
-   "estado": "programado",
+   "estado": "descartado",
    "generado": "2026-12-28T09:02:14.117Z",
    "id": "web:e75f0686-072d-4567-b814-d67a86efd568",
    "intentos": 0,
@@ -11081,14 +11034,14 @@
    "viral": false
   },
   "web:ec35a6e8-6320-4488-8ed6-c4c055f081d0|x": {
-   "actualizado": "2026-12-28T09:07:02.000Z",
+   "actualizado": "2026-12-28T10:00:30.000Z",
    "buffer_id": "",
    "clave": "web:ec35a6e8-6320-4488-8ed6-c4c055f081d0|x",
    "creado": "2026-12-28T09:07:02.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "no está en el carrusel del diario de hoy",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-28T09:02:41.506Z",
    "id": "web:ec35a6e8-6320-4488-8ed6-c4c055f081d0",
    "intentos": 0,
@@ -11411,42 +11364,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b24779c4487d8c9690bfc0e",
-   "clave": "bot:video_claudia_mxs2lfo4enz1_01.mp4|tiktok",
-   "cuando": "2026-12-18T00:00:28.000Z",
-   "dueAt": "2026-12-18T00:03:11.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_claudia_mxs2lfo4enz1_01.mp4|tiktok",
-   "cuando": "2026-12-18T00:20:16.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7720428408684956934"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html|x",
-   "cuando": "2026-12-18T02:20:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html|x",
-   "cuando": "2026-12-18T02:20:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "buffer_id": "6b249866fe56bf747ce0c272",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html|x",
-   "cuando": "2026-12-18T02:20:22.000Z",
-   "dueAt": "2026-12-18T02:23:52.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch|x",
    "cuando": "2026-12-18T02:40:23.000Z",
@@ -15589,6 +15506,36 @@
    "cuando": "2026-12-28T09:40:18.000Z",
    "dueAt": "2026-12-28T10:56:28.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:182b2aac-4485-4e1a-a146-1158d481ef6c|x",
+   "cuando": "2026-12-28T10:00:30.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:d820e538-81ba-45a6-858c-878b51adf53b|x",
+   "cuando": "2026-12-28T10:00:30.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:ec35a6e8-6320-4488-8ed6-c4c055f081d0|x",
+   "cuando": "2026-12-28T10:00:30.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:6953ddc0-f882-4858-9d67-49074a7b5217|x",
+   "cuando": "2026-12-28T10:00:34.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
+  },
+  {
+   "clave": "web:e75f0686-072d-4567-b814-d67a86efd568|x",
+   "cuando": "2026-12-28T10:00:34.000Z",
+   "evento": "depurado",
+   "motivo": "no está en el carrusel del diario de hoy (sacado de Buffer)"
   }
  ],
  "tandas": {
