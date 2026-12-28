@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 15:20 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 15:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -17,17 +17,18 @@ Actualizado: 28/12/2026 15:20 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 1 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 21 con métricas · mediana vistas/impresiones 56 · likes 0
-- X · Reels del bot: 11 con métricas · mediana vistas/impresiones 75 · likes 0
-- X · Reels policiales: 7 con métricas · mediana vistas/impresiones 96 · likes 0
-- X · Notas web: 49 con métricas · mediana vistas/impresiones 32 · likes 0
+- X · Recortes de entrevistas: 24 con métricas · mediana vistas/impresiones 48 · likes 0
+- X · Reels del bot: 12 con métricas · mediana vistas/impresiones 78 · likes 0
+- X · Reels policiales: 8 con métricas · mediana vistas/impresiones 100 · likes 0
+- X · Notas web: 58 con métricas · mediana vistas/impresiones 26.5 · likes 0
 - TikTok · Recortes de entrevistas: 24 con métricas · mediana vistas/impresiones 364 · likes 2
-- TikTok · Reels del bot: 10 con métricas · mediana vistas/impresiones 473 · likes 5
+- TikTok · Reels del bot: 12 con métricas · mediana vistas/impresiones 462 · likes 4
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (4 esperando)
+- TikTok · Recortes de entrevistas · Natalia Gattinoni anticipa el clima de enero — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Valentín Miranda: desgarrador reclamo tras choque en Pehuajó — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Victoria Barros: Récord para Administración Agropecuaria — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Jesica Cofré: Primeras marcas en comedores escolares — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -37,10 +38,6 @@ Actualizado: 28/12/2026 15:20 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-28T11:20 programado web:cf5dff24-b989-44b0-8041-1540f37580c0|x 
-- 2026-12-28T11:40 programado web:f15d81bb-1dc4-4215-892f-5e1e9c6d55f9|x 
-- 2026-12-28T12:20 enviado web:46581b5e-5247-4193-9557-69e4e7a32f6f|x 
-- 2026-12-28T12:20 enviado web:a33828c2-aa34-4795-acde-a85407b0cee0|x 
 - 2026-12-28T13:00 programado bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok 
 - 2026-12-28T13:40 enviado bot:video_claudia_my6j7zz04gyy_01.mp4|tiktok 
 - 2026-12-28T13:40 enviado web:5b06eb88-4850-4f85-b474-e967c2bfc186|x 
@@ -62,3 +59,7 @@ Actualizado: 28/12/2026 15:20 (hora AR) · ACTIVO
 - 2026-12-28T18:20 recibido entrevistas:job00460|tiktok 
 - 2026-12-28T18:20 enviado entrevistas:job00459|x 
 - 2026-12-28T18:20 programado entrevistas:job00460|x 
+- 2026-12-28T18:40 entrevista_aprobada entrevistas:job00461 
+- 2026-12-28T18:40 recibido entrevistas:job00461|x 
+- 2026-12-28T18:40 recibido entrevistas:job00461|tiktok 
+- 2026-12-28T18:40 programado entrevistas:job00461|x 

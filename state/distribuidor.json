@@ -853,6 +853,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00460.mp4",
    "youtube_url": "https://youtu.be/EZ8uViT9xqg"
   },
+  "entrevistas:job00461": {
+   "descripcion": "La especialista del Instituto Clima y Agua INTA Castelar, Natalia Gattinoni, detalló cómo iniciará enero en Chivilcoy con temperaturas más templadas. Explicó que no se prevén eventos extremos de calor ni déficit de lluvias para los cultivos.",
+   "duracion_seg": null,
+   "entrevistado": "Natalia Gattinoni",
+   "generado": "2026-12-28T18:40:18.000Z",
+   "id": "entrevistas:job00461",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Natalia Gattinoni anticipa el clima de enero",
+   "urgente": false,
+   "video_bytes": 19816940,
+   "video_mb": 18.9,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00461.mp4",
+   "youtube_url": "https://youtu.be/zUabLI_sYRs"
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": {
    "categoria": "accidente_vial",
    "descripcion": "Ocurrió en la noche del 24 de diciembre en la calle Pellegrini. La víctima fue hospitalizada.",
@@ -3686,11 +3707,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 12,
+  "con_metricas": 17,
   "disponible": true,
-  "enviados": 12,
+  "enviados": 17,
   "motivo": "",
-  "visto": "2026-12-27T18:40:19.000Z"
+  "visto": "2026-12-28T18:40:24.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -3944,6 +3965,16 @@
    "id": "bot:video_claudia_my5ubytozfhz_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724092597282606388",
+   "metricas": {
+    "averageTimeWatched": 5.52,
+    "comments": 0,
+    "engagementRate": 0.88,
+    "reach": 0,
+    "reactions": 4,
+    "shares": 0,
+    "totalTimeWatched": 61.33,
+    "views": 455
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -3976,7 +4007,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 107,
     "reactions": 0,
     "reposts": 0
    },
@@ -4010,6 +4041,16 @@
    "id": "bot:video_claudia_my6j7zz04gyy_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724340924637007156",
+   "metricas": {
+    "averageTimeWatched": 4.02,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 0.27,
+    "views": 11
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -4038,6 +4079,14 @@
    "id": "bot:video_claudia_my6j7zz04gyy_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137348572123201805",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 77,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
    "noticia": "nota:chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
    "origen": "bot",
@@ -6392,6 +6441,14 @@
    "id": "entrevistas:job00458",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137598169248583819",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:cofre-comedores-escolares-jesica-marcas-primeras",
    "origen": "entrevistas",
@@ -6449,6 +6506,14 @@
    "id": "entrevistas:job00459",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137605084431155301",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:administracion-agropecuaria-barros-record-victoria",
    "origen": "entrevistas",
@@ -6505,6 +6570,14 @@
    "id": "entrevistas:job00460",
    "intentos": 0,
    "link": "",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:choque-desgarrador-miranda-pehuajo-reclamo-valentin",
    "origen": "entrevistas",
@@ -6518,6 +6591,62 @@
    "vence": "2026-12-28T20:20:19.000Z",
    "video_bytes": 11013613,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00460.mp4",
+   "viral": false
+  },
+  "entrevistas:job00461|tiktok": {
+   "actualizado": "2026-12-28T18:40:18.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00461|tiktok",
+   "creado": "2026-12-28T18:40:18.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-28T18:40:18.000Z",
+   "id": "entrevistas:job00461",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Natalia Gattinoni anticipa el clima de enero\n\nLa especialista del Instituto Clima y Agua INTA Castelar, Natalia Gattinoni, detalló cómo iniciará enero en Chivilcoy con temperaturas más templadas. Explicó que no se prevén eventos extremos de calor ni déficit de lluvias para los cultivos.\n\nhttps://youtu.be/zUabLI_sYRs\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Natalia Gattinoni anticipa el clima de enero",
+   "urgente": false,
+   "vence": "2026-12-30T18:40:18.000Z",
+   "video_bytes": 19816940,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00461.mp4",
+   "viral": false
+  },
+  "entrevistas:job00461|x": {
+   "actualizado": "2026-12-28T18:40:24.000Z",
+   "buffer_id": "6b32ad19308dc3a0c639dc67",
+   "clave": "entrevistas:job00461|x",
+   "creado": "2026-12-28T18:40:18.000Z",
+   "dueAt": "2026-12-28T18:42:49.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-28T18:40:18.000Z",
+   "id": "entrevistas:job00461",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:anticipa-clima-enero-gattinoni-natalia",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Natalia Gattinoni anticipa el clima de enero\n\nNatalia Gattinoni, especialista del INTA Castelar, detalló que enero iniciará en Chivilcoy con temperaturas templadas. Explicó que no se prevén eventos extremos de calor ni déficit de lluvias.\n\nhttps://youtu.be/zUabLI_sYRs",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Natalia Gattinoni anticipa el clima de enero",
+   "urgente": false,
+   "vence": "2026-12-28T20:40:18.000Z",
+   "video_bytes": 19816940,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00461.mp4",
    "viral": false
   },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x": {
@@ -7482,6 +7611,14 @@
    "id": "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137373858420203524",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 104,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-un-voraz-incendio-rural-arrasa-campos-de-trigo-este-2acc21",
    "noticia": "nota:25-de-mayo-un-voraz-incendio-rural-arrasa-campos-de-trigo-este-2acc21",
    "origen": "policiales",
@@ -8431,6 +8568,14 @@
    "ig_hora": "2026-12-28T12:11:40.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137521953132908953",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 5,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-nacional-racing-club-cierra-el-ano-ante",
    "noticia": "nota:basquet-chivilcoy-liga-nacional-racing-club-cierra-el-ano-ante",
    "origen": "web",
@@ -8722,6 +8867,14 @@
    "ig_hora": "2026-12-28T12:26:40.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137525728090464710",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-el-balance-de-jonathan-de-los-rios-tras-el-cierre-de-ano-de",
    "noticia": "nota:basquet-el-balance-de-jonathan-de-los-rios-tras-el-cierre-de-ano-de",
    "origen": "web",
@@ -8893,6 +9046,14 @@
    "id": "web:6e7795cf-4246-4b09-a2a1-5117f29d143f",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137489798185034216",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 13,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/raids-delictivos-chivilcoy-diecisiete-anos-y-el-circulo-de-la",
    "noticia": "nota:raids-delictivos-chivilcoy-diecisiete-anos-y-el-circulo-de-la",
    "origen": "web",
@@ -9370,6 +9531,14 @@
    "ig_hora": "2026-12-28T09:26:40.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137480300133339167",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 8,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/seguridad-ciudadana-proponen-crear-una-guardia-urbana-en-bicicleta-y",
    "noticia": "nota:seguridad-ciudadana-proponen-crear-una-guardia-urbana-en-bicicleta-y",
    "origen": "web",
@@ -9555,6 +9724,14 @@
    "ig_hora": "2026-12-28T10:56:40.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137502949588787546",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 5,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/opinion-una-republica-de-ciudadanos-libres",
    "noticia": "nota:opinion-una-republica-de-ciudadanos-libres",
    "origen": "web",
@@ -9585,6 +9762,14 @@
    "ig_hora": "2026-12-28T11:41:40.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137514211546640452",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 8,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-moquehua-se-quedo-con-la-liguilla-por-penales-y-va",
    "noticia": "nota:futbol-chivilcoy-moquehua-se-quedo-con-la-liguilla-por-penales-y-va",
    "origen": "web",
@@ -9716,6 +9901,14 @@
    "ig_hora": "2026-12-28T10:41:40.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137499112090050800",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 7.14,
+    "impressions": 14,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/reconocimiento-el-concejo-deliberante-declaro-de-interes-municipal-al",
    "noticia": "nota:reconocimiento-el-concejo-deliberante-declaro-de-interes-municipal-al",
    "origen": "web",
@@ -10182,6 +10375,14 @@
    "ig_hora": "2026-12-28T12:41:40.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137529510199206118",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/a-nivel-regional-e-internacional-chivilcoy-otro-gran-ano-para-el",
    "noticia": "nota:a-nivel-regional-e-internacional-chivilcoy-otro-gran-ano-para-el",
    "origen": "web",
@@ -10691,6 +10892,14 @@
    "ig_hora": "2026-12-28T12:56:40.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137533086132765099",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/newcom-chivilcoy-balance-positivo-y-proyeccion-repaso-del-torneo",
    "noticia": "nota:newcom-chivilcoy-balance-positivo-y-proyeccion-repaso-del-torneo",
    "origen": "web",
@@ -10838,35 +11047,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b250d92d38ef6b5393378bc",
-   "clave": "web:ab1cdefe-72a0-4564-9a7d-51d1809244a8|x",
-   "cuando": "2026-12-18T10:40:19.000Z",
-   "dueAt": "2026-12-18T11:56:19.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b25124b20c1bdc994d7383c",
-   "clave": "web:c5b04ac6-c15f-4e18-ba6b-84d4602024ed|x",
-   "cuando": "2026-12-18T11:00:28.000Z",
-   "dueAt": "2026-12-18T12:11:12.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b2516f470da5208e061a6dd",
-   "clave": "web:367e1fab-763c-4d97-bd73-3b4a8009bd27|x",
-   "cuando": "2026-12-18T11:20:21.000Z",
-   "dueAt": "2026-12-18T12:41:23.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:6e2f09de-d674-4f44-b272-6f71bc0bf325|x",
-   "cuando": "2026-12-18T11:40:22.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:46f2b7da-c004-44e3-9506-517c9ca5055e|x",
    "cuando": "2026-12-18T11:40:22.000Z",
@@ -14988,6 +15168,34 @@
    "cuando": "2026-12-28T18:20:21.000Z",
    "dueAt": "2026-12-28T18:22:44.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00461",
+   "cuando": "2026-12-28T18:40:18.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00461|x",
+   "cuando": "2026-12-28T18:40:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00461|tiktok",
+   "cuando": "2026-12-28T18:40:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b32ad19308dc3a0c639dc67",
+   "clave": "entrevistas:job00461|x",
+   "cuando": "2026-12-28T18:40:26.000Z",
+   "dueAt": "2026-12-28T18:42:49.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -15188,6 +15396,7 @@
   "entrevistas:job00458": "2026-12-28T17:00:43.000Z",
   "entrevistas:job00459": "2026-12-28T17:40:24.000Z",
   "entrevistas:job00460": "2026-12-28T18:20:19.000Z",
+  "entrevistas:job00461": "2026-12-28T18:40:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
