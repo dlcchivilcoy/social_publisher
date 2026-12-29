@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 6
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-29T02:40:20.000Z"
+   "visto": "2026-12-29T09:40:18.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
-    "sent": 15
+    "scheduled": 2,
+    "sent": 14
    },
    "pausado": false,
-   "visto": "2026-12-29T02:40:20.000Z"
+   "visto": "2026-12-29T09:40:18.000Z"
   }
  },
  "contenidos": {
@@ -7619,19 +7619,20 @@
    "viral": false
   },
   "web:1336cc13-97ff-4b39-afad-9439a7a8adfe|x": {
-   "actualizado": "2026-12-29T09:06:51.000Z",
+   "actualizado": "2026-12-29T09:40:18.000Z",
    "buffer_id": "6b33782b7ea0379e222d8b36",
    "clave": "web:1336cc13-97ff-4b39-afad-9439a7a8adfe|x",
    "creado": "2026-12-29T09:05:57.000Z",
    "dueAt": "2026-12-29T09:25:05.000Z",
+   "enviado": "2026-12-29T09:25:16.016Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-29T09:02:07.182Z",
    "id": "web:1336cc13-97ff-4b39-afad-9439a7a8adfe",
    "ig_hora": "2026-12-29T09:25:42.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137842373757370516",
    "nota_url": "https://www.diariolacampaña.com.ar/n/infraestructura-plan-trianual-de-obras-chivilcoy-tiene-cinco",
    "noticia": "nota:infraestructura-plan-trianual-de-obras-chivilcoy-tiene-cinco",
    "origen": "web",
@@ -9478,14 +9479,14 @@
    "viral": false
   },
   "web:88204198-a0a2-47e0-a124-8d9873017b80|x": {
-   "actualizado": "2026-12-29T09:05:57.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-29T09:40:19.000Z",
+   "buffer_id": "6b3380032e0f5d2fa06e8366",
    "clave": "web:88204198-a0a2-47e0-a124-8d9873017b80|x",
    "creado": "2026-12-29T09:05:57.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-29T10:55:12.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-29T09:02:00.958Z",
    "id": "web:88204198-a0a2-47e0-a124-8d9873017b80",
    "intentos": 0,
@@ -10934,14 +10935,14 @@
    "viral": false
   },
   "web:eb1efc77-88c7-4c62-ab86-62ac9a43b506|x": {
-   "actualizado": "2026-12-29T09:05:57.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-29T09:40:19.000Z",
+   "buffer_id": "6b3380035a6ad1030a3a35da",
    "clave": "web:eb1efc77-88c7-4c62-ab86-62ac9a43b506|x",
    "creado": "2026-12-29T09:05:57.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-29T11:10:50.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-29T09:02:11.891Z",
    "id": "web:eb1efc77-88c7-4c62-ab86-62ac9a43b506",
    "intentos": 0,
@@ -11225,27 +11226,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00439|tiktok",
-   "cuando": "2026-12-18T22:00:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b25acfa1b94594abeb83b17",
-   "clave": "entrevistas:job00439|x",
-   "cuando": "2026-12-18T22:00:26.000Z",
-   "dueAt": "2026-12-18T22:02:53.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00435|tiktok",
-   "cuando": "2026-12-18T23:00:22.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7720773356798135604"
-  },
   {
    "clave": "entrevistas:job00436|tiktok",
    "cuando": "2026-12-18T23:00:22.000Z",
@@ -15395,6 +15375,26 @@
    "cuando": "2026-12-29T09:20:17.000Z",
    "dueAt": "2026-12-29T10:40:07.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:1336cc13-97ff-4b39-afad-9439a7a8adfe|x",
+   "cuando": "2026-12-29T09:40:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137842373757370516"
+  },
+  {
+   "buffer_id": "6b3380032e0f5d2fa06e8366",
+   "clave": "web:88204198-a0a2-47e0-a124-8d9873017b80|x",
+   "cuando": "2026-12-29T09:40:19.000Z",
+   "dueAt": "2026-12-29T10:55:12.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b3380035a6ad1030a3a35da",
+   "clave": "web:eb1efc77-88c7-4c62-ab86-62ac9a43b506|x",
+   "cuando": "2026-12-29T09:40:19.000Z",
+   "dueAt": "2026-12-29T11:10:50.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -15432,7 +15432,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-29",
- "ultima_sync": "2026-12-29T02:40:20.000Z",
+ "ultima_sync": "2026-12-29T09:40:18.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",

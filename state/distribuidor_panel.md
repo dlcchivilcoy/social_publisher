@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/12/2026 06:20 (hora AR) · ACTIVO
+Actualizado: 29/12/2026 06:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,12 +9,12 @@ Actualizado: 29/12/2026 06:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 0 | 3 | 10 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 4 | 8 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 6 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 14 enviadas + 2 programadas de 100 por día
+- TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 21 con métricas · mediana vistas/impresiones 39 · likes 0
@@ -27,7 +27,7 @@ Actualizado: 29/12/2026 06:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (10 esperando)
+## Cola propia (8 esperando)
 - X · Notas web · Ciclón despidió 2026 a pura fiesta, con inauguraciones, fútbol y un fuerte balan — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Club Gimnasia: obras, récord de participación y un cierre de año con  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Liga Federal 2027: 108 clubes confirmados, formato de planteles y el  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -36,16 +36,11 @@ Actualizado: 29/12/2026 06:20 (hora AR) · ACTIVO
 - X · Notas web · Chivilcoy: Torneo Clausura 2026: Entre la épica del equipo del pueblo y el orgul — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Patricia Mangino sobre el Hospital local: "está muy bien equipado, ti — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Gianfranco Vaccaro analizó la situación partidaria y planteó: “Desde  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: SAE: “Supimos estar a la altura de lo que se necesitaba: garantizar u — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Otro día en Chivilcoy con las motocicletas en el centro de la escena: siniestros — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-28T23:00 enviado entrevistas:job00459|tiktok 
-- 2026-12-28T23:00 enviado entrevistas:job00461|tiktok 
-- 2026-12-29T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/principio 
 - 2026-12-29T02:20 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/28/ 
 - 2026-12-29T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/principio 
 - 2026-12-29T02:40 recibido policiales:https://www.chacabuquero.com.ar/2026/12/accidente 
@@ -68,3 +63,6 @@ Actualizado: 29/12/2026 06:20 (hora AR) · ACTIVO
 - 2026-12-29T09:06 programado web:1336cc13-97ff-4b39-afad-9439a7a8adfe|x 
 - 2026-12-29T09:06 programado web:7d0e5f05-1cc1-4669-9459-6e6708ab58f9|x 
 - 2026-12-29T09:20 programado web:a6e85d64-1c08-4e47-816f-22e65722db7f|x 
+- 2026-12-29T09:40 enviado web:1336cc13-97ff-4b39-afad-9439a7a8adfe|x 
+- 2026-12-29T09:40 programado web:88204198-a0a2-47e0-a124-8d9873017b80|x 
+- 2026-12-29T09:40 programado web:eb1efc77-88c7-4c62-ab86-62ac9a43b506|x 
