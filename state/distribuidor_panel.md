@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/12/2026 12:00 (hora AR) · ACTIVO
+Actualizado: 29/12/2026 12:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 1 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 6 |
+| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 7 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,17 +27,14 @@ Actualizado: 29/12/2026 12:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- TikTok · Reels del bot · Emilio Carabelli asumió como coordinador de Deportes — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Eduardo Alonso brindó detalles de las obras en el Polideportivo — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-29T09:40 programado web:eb1efc77-88c7-4c62-ab86-62ac9a43b506|x 
-- 2026-12-29T10:00 depurado web:2436fcf1-e361-4f43-bf67-293ed16a3186|x no está en el carrusel del diario de hoy
-- 2026-12-29T10:00 depurado web:2b896ed5-ceb2-46f3-8a23-b9991f91d660|x no está en el carrusel del diario de hoy
-- 2026-12-29T10:00 depurado web:b2b4f675-270e-4a75-a8a5-ecb2c6156709|x no está en el carrusel del diario de hoy
 - 2026-12-29T10:00 depurado web:88204198-a0a2-47e0-a124-8d9873017b80|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-29T10:00 depurado web:eb1efc77-88c7-4c62-ab86-62ac9a43b506|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-29T10:00 programado web:3051595c-640b-4c19-b78b-f087290e42a1|x 
@@ -59,3 +56,7 @@ Actualizado: 29/12/2026 12:00 (hora AR) · ACTIVO
 - 2026-12-29T15:00 recibido bot:video_claudia_my8t7obdc1x5_01.mp4|tiktok 
 - 2026-12-29T15:00 recibido web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3|x 
 - 2026-12-29T15:00 depurado web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-29T15:20 recibido bot:video_claudia_my8u4tt7xwqz_01.mp4|x 
+- 2026-12-29T15:20 recibido bot:video_claudia_my8u4tt7xwqz_01.mp4|tiktok 
+- 2026-12-29T15:20 recibido web:1f9751cb-4f4f-4b3c-a135-58245a32953b|x la misma noticia ya sale en X (Reels del bot, pendiente)
+- 2026-12-29T15:20 programado bot:video_claudia_my8u4tt7xwqz_01.mp4|x 
