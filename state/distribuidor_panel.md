@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/12/2026 18:40 (hora AR) · ACTIVO
+Actualizado: 29/12/2026 19:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 29/12/2026 18:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 7 |
+| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 9 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -33,10 +33,6 @@ Actualizado: 29/12/2026 18:40 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-29T19:00 entrevista_aprobada entrevistas:job00466 
-- 2026-12-29T19:00 recibido entrevistas:job00466|x 
-- 2026-12-29T19:00 recibido entrevistas:job00466|tiktok 
-- 2026-12-29T19:00 enviado entrevistas:job00464|x 
 - 2026-12-29T19:00 enviado entrevistas:job00465|x 
 - 2026-12-29T19:00 programado entrevistas:job00466|x 
 - 2026-12-29T19:40 entrevista_aprobada entrevistas:job00467 
@@ -58,3 +54,7 @@ Actualizado: 29/12/2026 18:40 (hora AR) · ACTIVO
 - 2026-12-29T21:00 programado entrevistas:job00463|tiktok 
 - 2026-12-29T21:20 enviado bot:video_claudia_my8t7obdc1x5_01.mp4|tiktok 
 - 2026-12-29T21:20 enviado entrevistas:job00468|x 
+- 2026-12-29T22:00 recibido web:0e9b5ae4-e1c3-4643-b92c-7d5dba58f979|x 
+- 2026-12-29T22:00 recibido web:096990fb-77aa-435e-9b9b-0310a4f01bc7|x 
+- 2026-12-29T22:00 depurado web:0e9b5ae4-e1c3-4643-b92c-7d5dba58f979|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-29T22:00 depurado web:096990fb-77aa-435e-9b9b-0310a4f01bc7|x de la web, a X solo van las notas del diario de la mañana
