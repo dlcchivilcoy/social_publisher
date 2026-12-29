@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 28/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 3 | 0 |
 | Notas web | X | 15 | 9 | 0 | 0 | 1 | 0 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,13 @@ Actualizado: 28/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Reels policiales · Se prendió fuego un utilitario Fiat en Bragado y sufrió importantes daños — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-28T18:40 entrevista_aprobada entrevistas:job00461 
-- 2026-12-28T18:40 recibido entrevistas:job00461|x 
-- 2026-12-28T18:40 recibido entrevistas:job00461|tiktok 
 - 2026-12-28T18:40 programado entrevistas:job00461|x 
 - 2026-12-28T19:20 enviado entrevistas:job00460|x 
 - 2026-12-28T19:20 enviado entrevistas:job00461|x 
@@ -58,3 +56,6 @@ Actualizado: 28/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-28T23:00 enviado entrevistas:job00458|tiktok 
 - 2026-12-28T23:00 enviado entrevistas:job00459|tiktok 
 - 2026-12-28T23:00 enviado entrevistas:job00461|tiktok 
+- 2026-12-29T02:20 recibido policiales:https://www.chacabuquero.com.ar/2026/12/principio 
+- 2026-12-29T02:20 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/28/ 
+- 2026-12-29T02:20 programado policiales:https://www.chacabuquero.com.ar/2026/12/principio 
