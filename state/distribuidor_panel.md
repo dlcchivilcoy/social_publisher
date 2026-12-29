@@ -1,19 +1,19 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/12/2026 12:20 (hora AR) · ACTIVO
+Actualizado: 29/12/2026 12:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 1 |
+| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 7 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -35,7 +35,6 @@ Actualizado: 29/12/2026 12:20 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-29T10:00 depurado web:88204198-a0a2-47e0-a124-8d9873017b80|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-29T10:00 depurado web:eb1efc77-88c7-4c62-ab86-62ac9a43b506|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-29T10:00 programado web:3051595c-640b-4c19-b78b-f087290e42a1|x 
 - 2026-12-29T10:20 programado web:7ed59cf1-1736-42ea-8e71-dbef1e98fb68|x 
@@ -60,3 +59,4 @@ Actualizado: 29/12/2026 12:20 (hora AR) · ACTIVO
 - 2026-12-29T15:20 recibido bot:video_claudia_my8u4tt7xwqz_01.mp4|tiktok 
 - 2026-12-29T15:20 recibido web:1f9751cb-4f4f-4b3c-a135-58245a32953b|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-29T15:20 programado bot:video_claudia_my8u4tt7xwqz_01.mp4|x 
+- 2026-12-29T15:40 enviado bot:video_claudia_my8u4tt7xwqz_01.mp4|x 
