@@ -2824,25 +2824,6 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-dos-menores-fueron-aprehendidos-tras-1",
    "volanta": "Chivilcoy · Policiales"
   },
-  "web:9cbff326-d0a2-428c-bbb4-1d485ae2d8a4": {
-   "categoria": "",
-   "descripcion": "Chivilcoy: Se realizó el acto de egresados de la Escuela Técnica N° 1 CHIVILCOY.– Se llevó a cabo el acto de egresados de la Escuela de Educación Técnica N° 1. Durante la ceremonia, se realizó el ingreso de las Banderas de Ceremonia y el tradicional traspaso de banderas. Estuvo presente el director Rubén Cruz, acompañado de autoridades municipales y educativas.",
-   "generado": "2026-12-18T23:43:47.635Z",
-   "id": "web:9cbff326-d0a2-428c-bbb4-1d485ae2d8a4",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_cc3e99981ece4c138ba70db4aef82806~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-se-realizo-el-acto-de-egresados-de-la",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Se realizó el acto de egresados de la Escuela Técnica N° 1",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-educacion-chivilcoy-se-realizo-el-acto-de-egresados-de-la",
-   "volanta": "Chivilcoy · Educación"
-  },
   "web:9de35ec5-da59-434c-9b30-803e3821e6ca": {
    "categoria": "",
    "descripcion": "Fiesta de fin de año para el  handball: anuncio histórico, memoria y cierre en cancha Organizada por las entrenadoras Alejandra Leiva y Catherine Carabajal, la fiesta de fin de año del handball de Alsina combinó emoción, sentido de pertenencia y una noticia que marca un antes y un después para la institución: tras consagrarse en la súper final disputada en Roque Pérez, el club representará a la ciudad y a la asociación en un torneo nacional de categoría A durante la próxima temporada con sus...",
@@ -9360,31 +9341,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:9cbff326-d0a2-428c-bbb4-1d485ae2d8a4|x": {
-   "actualizado": "2026-12-18T23:45:29.000Z",
-   "buffer_id": "",
-   "clave": "web:9cbff326-d0a2-428c-bbb4-1d485ae2d8a4|x",
-   "creado": "2026-12-18T23:45:29.000Z",
-   "dueAt": "",
-   "error": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "estado": "descartado",
-   "generado": "2026-12-18T23:43:47.635Z",
-   "id": "web:9cbff326-d0a2-428c-bbb4-1d485ae2d8a4",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-se-realizo-el-acto-de-egresados-de-la",
-   "noticia": "nota:chivilcoy-educacion-chivilcoy-se-realizo-el-acto-de-egresados-de-la",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "tipo": "nota",
-   "titulo": "Chivilcoy: Se realizó el acto de egresados de la Escuela Técnica N° 1",
-   "urgente": false,
-   "vence": "2026-12-19T03:43:47.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:9de35ec5-da59-434c-9b30-803e3821e6ca|x": {
    "actualizado": "2026-12-21T12:40:20.000Z",
    "buffer_id": "6b290b747730a6ffb0e0d352",
@@ -14916,7 +14872,6 @@
  ],
  "tandas": {
   "tiktok": [
-   "2026-12-18 21",
    "2026-12-19 10",
    "2026-12-19 18",
    "2026-12-19 21",
@@ -14945,10 +14900,11 @@
    "2026-12-27 18",
    "2026-12-27 21",
    "2026-12-28 10",
-   "2026-12-28 18"
+   "2026-12-28 18",
+   "2026-12-28 21"
   ]
  },
- "ultima_limpieza_release": "2026-12-28",
+ "ultima_limpieza_release": "2026-12-29",
  "ultima_sync": "2026-12-28T23:00:34.000Z",
  "version": 1,
  "vistos": {
