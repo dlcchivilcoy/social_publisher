@@ -874,6 +874,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00466.mp4",
    "youtube_url": "https://youtu.be/VdPuRPOXwlw"
   },
+  "entrevistas:job00467": {
+   "descripcion": "Pablo Bianchini, referente de CECOINSE en Chivilcoy, advirtió sobre el impacto comercial en la calle Pellegrini y el balance de ventas de fin de año.",
+   "duracion_seg": null,
+   "entrevistado": "Jorge Ballerini",
+   "generado": "2026-12-29T19:40:36.000Z",
+   "id": "entrevistas:job00467",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Pablo Bianchini: Locales vacíos en el centro de Chivilcoy",
+   "urgente": false,
+   "video_bytes": 30981105,
+   "video_mb": 29.5,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00467.mp4",
+   "youtube_url": "https://youtu.be/chC_3JX7QTs"
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": {
    "categoria": "accidente_vial",
    "descripcion": "Ocurrió en la noche del 24 de diciembre en la calle Pellegrini. La víctima fue hospitalizada.",
@@ -7005,6 +7026,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00466.mp4",
    "viral": false
   },
+  "entrevistas:job00467|tiktok": {
+   "actualizado": "2026-12-29T19:40:36.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00467|tiktok",
+   "creado": "2026-12-29T19:40:36.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-29T19:40:36.000Z",
+   "id": "entrevistas:job00467",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Pablo Bianchini: Locales vacíos en el centro de Chivilcoy\n\nPablo Bianchini, referente de CECOINSE en Chivilcoy, advirtió sobre el impacto comercial en la calle Pellegrini y el balance de ventas de fin de año.\n\nhttps://youtu.be/chC_3JX7QTs\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Pablo Bianchini: Locales vacíos en el centro de Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-31T19:40:36.000Z",
+   "video_bytes": 30981105,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00467.mp4",
+   "viral": false
+  },
+  "entrevistas:job00467|x": {
+   "actualizado": "2026-12-29T19:40:36.000Z",
+   "buffer_id": "6b340cb5131484acae224712",
+   "clave": "entrevistas:job00467|x",
+   "creado": "2026-12-29T19:40:36.000Z",
+   "dueAt": "2026-12-29T19:42:59.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-29T19:40:36.000Z",
+   "id": "entrevistas:job00467",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:bianchini-centro-chivilcoy-locales-pablo-vacios",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Pablo Bianchini: Locales vacíos en el centro de Chivilcoy\n\nPablo Bianchini, referente de CECOINSE en Chivilcoy, advirtió sobre el impacto comercial en la calle Pellegrini y el balance de ventas de fin de año.\n\nhttps://youtu.be/chC_3JX7QTs",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Pablo Bianchini: Locales vacíos en el centro de Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-29T21:40:36.000Z",
+   "video_bytes": 30981105,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00467.mp4",
+   "viral": false
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x": {
    "actualizado": "2026-12-25T02:40:21.000Z",
    "buffer_id": "6b2dd2e41190b2fe8469bdac",
@@ -11967,38 +12044,6 @@
  },
  "registro": [
   {
-   "clave": "web:634d3f09-8ed2-4598-8f66-56b2121940b7|x",
-   "cuando": "2026-12-21T09:06:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:f6399e45-51cc-43d1-99f7-de37b9440615|x",
-   "cuando": "2026-12-21T09:06:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:386c2c7f-8e2e-4854-ad12-8790dfa0bd4d|x",
-   "cuando": "2026-12-21T09:06:31.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:34193e5f-283b-4a43-9ea9-d3566522fad8|x",
-   "cuando": "2026-12-21T09:06:33.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:29303d1b-0a8b-4f39-a3d3-cc14ae039939|x",
    "cuando": "2026-12-21T09:06:41.000Z",
    "estado": "pendiente",
@@ -16116,6 +16161,34 @@
    "cuando": "2026-12-29T19:00:44.000Z",
    "dueAt": "2026-12-29T19:02:11.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00467",
+   "cuando": "2026-12-29T19:40:36.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00467|x",
+   "cuando": "2026-12-29T19:40:36.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00467|tiktok",
+   "cuando": "2026-12-29T19:40:36.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b340cb5131484acae224712",
+   "clave": "entrevistas:job00467|x",
+   "cuando": "2026-12-29T19:40:37.000Z",
+   "dueAt": "2026-12-29T19:42:59.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -16320,6 +16393,7 @@
   "entrevistas:job00464": "2026-12-29T17:40:40.000Z",
   "entrevistas:job00465": "2026-12-29T18:20:26.000Z",
   "entrevistas:job00466": "2026-12-29T19:00:27.000Z",
+  "entrevistas:job00467": "2026-12-29T19:40:36.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
