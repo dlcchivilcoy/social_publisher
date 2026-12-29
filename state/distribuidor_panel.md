@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/12/2026 15:00 (hora AR) · ACTIVO
+Actualizado: 29/12/2026 15:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 2 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 1 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 29/12/2026 15:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (3 esperando)
+## Cola propia (4 esperando)
+- TikTok · Recortes de entrevistas · Germán Lago: Marco legal para plataformas digitales — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Hospital Municipal de Chivilcoy sin escritura: Darío Frediani — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Eduardo Alonso brindó detalles de las obras en el Polideportivo — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Francisco García: Moquehuá a la final en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -36,10 +37,6 @@ Actualizado: 29/12/2026 15:00 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-29T12:20 enviado web:3051595c-640b-4c19-b78b-f087290e42a1|x 
-- 2026-12-29T12:20 enviado web:7ed59cf1-1736-42ea-8e71-dbef1e98fb68|x 
-- 2026-12-29T12:20 enviado web:838aace6-8a98-40c7-b065-53844a0dd9a2|x 
-- 2026-12-29T12:20 programado web:1f33d739-d5e5-4904-a9e9-8fb064da6174|x 
 - 2026-12-29T13:20 enviado web:1f33d739-d5e5-4904-a9e9-8fb064da6174|x 
 - 2026-12-29T13:20 enviado web:49dd5ed5-3224-49b1-b1b2-57a763e74349|x 
 - 2026-12-29T15:00 recibido bot:video_claudia_my8t7obdc1x5_01.mp4|x dura 160 s y X admite 140 s sin suscripción
@@ -61,3 +58,7 @@ Actualizado: 29/12/2026 15:00 (hora AR) · ACTIVO
 - 2026-12-29T17:40 recibido entrevistas:job00464|tiktok 
 - 2026-12-29T17:40 enviado entrevistas:job00463|x 
 - 2026-12-29T17:40 programado entrevistas:job00464|x 
+- 2026-12-29T18:20 entrevista_aprobada entrevistas:job00465 
+- 2026-12-29T18:20 recibido entrevistas:job00465|x 
+- 2026-12-29T18:20 recibido entrevistas:job00465|tiktok 
+- 2026-12-29T18:20 programado entrevistas:job00465|x 

@@ -832,6 +832,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00464.mp4",
    "youtube_url": "https://youtu.be/muM9X_V9CGY"
   },
+  "entrevistas:job00465": {
+   "descripcion": "En diálogo con Radio del Centro, el senador provincial Germán Lago explicó el proyecto de ley que impulsa la Legislatura bonaerense para regular la actividad de los trabajadores de aplicaciones y plataformas digitales. Destacó el debate en la Comisión de Legislación General con los sectores involucrados.",
+   "duracion_seg": null,
+   "entrevistado": "Germán Lago",
+   "generado": "2026-12-29T18:20:26.000Z",
+   "id": "entrevistas:job00465",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Germán Lago: Marco legal para plataformas digitales",
+   "urgente": false,
+   "video_bytes": 17087254,
+   "video_mb": 16.3,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00465.mp4",
+   "youtube_url": "https://youtu.be/7RMzgRZddAA"
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": {
    "categoria": "accidente_vial",
    "descripcion": "Ocurrió en la noche del 24 de diciembre en la calle Pellegrini. La víctima fue hospitalizada.",
@@ -6751,6 +6772,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00464.mp4",
    "viral": false
   },
+  "entrevistas:job00465|tiktok": {
+   "actualizado": "2026-12-29T18:20:26.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00465|tiktok",
+   "creado": "2026-12-29T18:20:26.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-29T18:20:26.000Z",
+   "id": "entrevistas:job00465",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Germán Lago: Marco legal para plataformas digitales\n\nEn diálogo con Radio del Centro, el senador provincial Germán Lago explicó el proyecto de ley que impulsa la Legislatura bonaerense para regular la actividad de los trabajadores de aplicaciones y plataformas digitales. Destacó el debate en la Comisión de Legislación General con los sectores involucrados.\n\nhttps://youtu.be/7RMzgRZddAA\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Germán Lago: Marco legal para plataformas digitales",
+   "urgente": false,
+   "vence": "2026-12-31T18:20:26.000Z",
+   "video_bytes": 17087254,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00465.mp4",
+   "viral": false
+  },
+  "entrevistas:job00465|x": {
+   "actualizado": "2026-12-29T18:20:28.000Z",
+   "buffer_id": "6b33f9edee76f8b08e144638",
+   "clave": "entrevistas:job00465|x",
+   "creado": "2026-12-29T18:20:26.000Z",
+   "dueAt": "2026-12-29T18:22:47.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-29T18:20:26.000Z",
+   "id": "entrevistas:job00465",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:digitales-german-lago-legal-marco-plataformas",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Germán Lago: Marco legal para plataformas digitales\n\nEl senador bonaerense Germán Lago explicó en Radio del Centro el proyecto para regular la actividad en plataformas digitales. Destacó el debate en comisión con los sectores involucrados.\n\nhttps://youtu.be/7RMzgRZddAA",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Germán Lago: Marco legal para plataformas digitales",
+   "urgente": false,
+   "vence": "2026-12-29T20:20:26.000Z",
+   "video_bytes": 17087254,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00465.mp4",
+   "viral": false
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x": {
    "actualizado": "2026-12-25T02:40:21.000Z",
    "buffer_id": "6b2dd2e41190b2fe8469bdac",
@@ -11633,35 +11710,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b28919b1ade8fa540dddd62",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x",
-   "cuando": "2026-12-21T02:40:27.000Z",
-   "dueAt": "2026-12-21T02:43:30.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x",
-   "cuando": "2026-12-21T09:00:28.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2134842176152481869"
-  },
-  {
-   "clave": "web:0415f94d-b9a9-4b77-9099-87913cb791a8|x",
-   "cuando": "2026-12-21T09:05:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:9de35ec5-da59-434c-9b30-803e3821e6ca|x",
-   "cuando": "2026-12-21T09:05:37.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
    "clave": "web:51f8a72e-12bc-4c8a-8ed7-ba00029df20d|x",
    "cuando": "2026-12-21T09:05:45.000Z",
    "estado": "pendiente",
@@ -15791,6 +15839,34 @@
    "cuando": "2026-12-29T17:40:41.000Z",
    "dueAt": "2026-12-29T17:42:04.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00465",
+   "cuando": "2026-12-29T18:20:26.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00465|x",
+   "cuando": "2026-12-29T18:20:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00465|tiktok",
+   "cuando": "2026-12-29T18:20:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b33f9edee76f8b08e144638",
+   "clave": "entrevistas:job00465|x",
+   "cuando": "2026-12-29T18:20:29.000Z",
+   "dueAt": "2026-12-29T18:22:47.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -15994,6 +16070,7 @@
   "entrevistas:job00462": "2026-12-28T19:40:25.000Z",
   "entrevistas:job00463": "2026-12-29T17:20:21.000Z",
   "entrevistas:job00464": "2026-12-29T17:40:40.000Z",
+  "entrevistas:job00465": "2026-12-29T18:20:26.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
@@ -16373,7 +16450,6 @@
   "web:9acad995-a038-4c70-af60-213214e6d289": "2026-12-20T17:40:28.000Z",
   "web:9b1726eb-a852-407e-a3f6-e72ebc9d38a5": "2026-12-23T23:20:23.000Z",
   "web:9b3ba8fc-222c-4440-b34f-dc5f9a0db4db": "2026-12-03T12:00:20.000Z",
-  "web:9bad26bd-7b73-4685-97f7-f5a566251d01": "2026-11-29T18:00:26.000Z",
   "web:9bd74783-75ab-4e9b-b9aa-6277f1586f55": "2026-12-09T09:04:06.000Z",
   "web:9cbff326-d0a2-428c-bbb4-1d485ae2d8a4": "2026-12-18T23:45:29.000Z",
   "web:9d32eff7-194e-46c8-8ce8-b4d200a5e608": "2026-12-10T21:40:15.000Z",
