@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-29T09:40:18.000Z"
+   "visto": "2026-12-29T11:00:46.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 14
    },
    "pausado": false,
-   "visto": "2026-12-29T09:40:18.000Z"
+   "visto": "2026-12-29T11:00:46.000Z"
   }
  },
  "contenidos": {
@@ -8567,14 +8567,14 @@
    "viral": false
   },
   "web:49dd5ed5-3224-49b1-b1b2-57a763e74349|x": {
-   "actualizado": "2026-12-29T09:05:57.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-29T11:00:46.000Z",
+   "buffer_id": "6b3392df9a64ce964d922332",
    "clave": "web:49dd5ed5-3224-49b1-b1b2-57a763e74349|x",
    "creado": "2026-12-29T09:05:57.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-29T12:25:30.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-29T09:03:20.598Z",
    "id": "web:49dd5ed5-3224-49b1-b1b2-57a763e74349",
    "ig_hora": "2026-12-29T12:25:42.000Z",
@@ -9225,19 +9225,20 @@
    "viral": false
   },
   "web:7d0e5f05-1cc1-4669-9459-6e6708ab58f9|x": {
-   "actualizado": "2026-12-29T09:06:51.000Z",
+   "actualizado": "2026-12-29T11:00:46.000Z",
    "buffer_id": "6b33782c13c76ae062335797",
    "clave": "web:7d0e5f05-1cc1-4669-9459-6e6708ab58f9|x",
    "creado": "2026-12-29T09:05:57.000Z",
    "dueAt": "2026-12-29T10:25:26.000Z",
+   "enviado": "2026-12-29T10:25:31.018Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-29T09:02:28.684Z",
    "id": "web:7d0e5f05-1cc1-4669-9459-6e6708ab58f9",
    "ig_hora": "2026-12-29T10:25:42.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137857535939928440",
    "nota_url": "https://www.diariolacampaña.com.ar/n/espacio-cultural-el-teatro-la-cueva-presento-la-renovacion-integral",
    "noticia": "nota:espacio-cultural-el-teatro-la-cueva-presento-la-renovacion-integral",
    "origen": "web",
@@ -9385,14 +9386,14 @@
    "viral": false
   },
   "web:838aace6-8a98-40c7-b065-53844a0dd9a2|x": {
-   "actualizado": "2026-12-29T09:05:57.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-29T11:00:46.000Z",
+   "buffer_id": "6b3392dfb7d19f5a76e873de",
    "clave": "web:838aace6-8a98-40c7-b065-53844a0dd9a2|x",
    "creado": "2026-12-29T09:05:57.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-29T12:10:45.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-29T09:03:16.906Z",
    "id": "web:838aace6-8a98-40c7-b065-53844a0dd9a2",
    "ig_hora": "2026-12-29T12:10:42.000Z",
@@ -10019,19 +10020,20 @@
    "viral": false
   },
   "web:a6e85d64-1c08-4e47-816f-22e65722db7f|x": {
-   "actualizado": "2026-12-29T09:20:17.000Z",
+   "actualizado": "2026-12-29T11:00:46.000Z",
    "buffer_id": "6b337b51540cfa944396fb99",
    "clave": "web:a6e85d64-1c08-4e47-816f-22e65722db7f|x",
    "creado": "2026-12-29T09:05:57.000Z",
    "dueAt": "2026-12-29T10:40:07.000Z",
+   "enviado": "2026-12-29T10:40:15.951Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-29T09:02:32.629Z",
    "id": "web:a6e85d64-1c08-4e47-816f-22e65722db7f",
    "ig_hora": "2026-12-29T10:40:42.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137861247949213803",
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-chivilcoy-entrega-de-certificados-a-23-estudiantes-que",
    "noticia": "nota:moquehua-chivilcoy-entrega-de-certificados-a-23-estudiantes-que",
    "origen": "web",
@@ -11226,32 +11228,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b25c9212b6ec5ec4949307c",
-   "clave": "bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok",
-   "cuando": "2026-12-19T00:00:38.000Z",
-   "dueAt": "2026-12-19T00:03:21.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b25c9252b6ec5ec49493465",
-   "clave": "entrevistas:job00439|tiktok",
-   "cuando": "2026-12-19T00:00:38.000Z",
-   "dueAt": "2026-12-19T00:23:34.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok",
-   "cuando": "2026-12-19T01:20:36.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7720799304532675858"
-  },
-  {
-   "clave": "entrevistas:job00439|tiktok",
-   "cuando": "2026-12-19T01:20:36.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7720804213604781313"
-  },
   {
    "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html|x",
    "cuando": "2026-12-19T02:20:24.000Z",
@@ -15391,6 +15367,32 @@
    "cuando": "2026-12-29T10:40:16.000Z",
    "dueAt": "2026-12-29T11:55:13.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:7d0e5f05-1cc1-4669-9459-6e6708ab58f9|x",
+   "cuando": "2026-12-29T11:00:46.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137857535939928440"
+  },
+  {
+   "clave": "web:a6e85d64-1c08-4e47-816f-22e65722db7f|x",
+   "cuando": "2026-12-29T11:00:46.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137861247949213803"
+  },
+  {
+   "buffer_id": "6b3392dfb7d19f5a76e873de",
+   "clave": "web:838aace6-8a98-40c7-b065-53844a0dd9a2|x",
+   "cuando": "2026-12-29T11:00:48.000Z",
+   "dueAt": "2026-12-29T12:10:45.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b3392df9a64ce964d922332",
+   "clave": "web:49dd5ed5-3224-49b1-b1b2-57a763e74349|x",
+   "cuando": "2026-12-29T11:00:48.000Z",
+   "dueAt": "2026-12-29T12:25:30.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -15428,7 +15430,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-29",
- "ultima_sync": "2026-12-29T09:40:18.000Z",
+ "ultima_sync": "2026-12-29T11:00:46.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
