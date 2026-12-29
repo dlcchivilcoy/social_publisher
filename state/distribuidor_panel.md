@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/12/2026 11:40 (hora AR) · ACTIVO
+Actualizado: 29/12/2026 12:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 5 |
+| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,16 +27,13 @@ Actualizado: 29/12/2026 11:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Reels del bot · Eduardo Alonso brindó detalles de las obras en el Polideportivo — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-29T09:06 programado web:7d0e5f05-1cc1-4669-9459-6e6708ab58f9|x 
-- 2026-12-29T09:20 programado web:a6e85d64-1c08-4e47-816f-22e65722db7f|x 
-- 2026-12-29T09:40 enviado web:1336cc13-97ff-4b39-afad-9439a7a8adfe|x 
-- 2026-12-29T09:40 programado web:88204198-a0a2-47e0-a124-8d9873017b80|x 
 - 2026-12-29T09:40 programado web:eb1efc77-88c7-4c62-ab86-62ac9a43b506|x 
 - 2026-12-29T10:00 depurado web:2436fcf1-e361-4f43-bf67-293ed16a3186|x no está en el carrusel del diario de hoy
 - 2026-12-29T10:00 depurado web:2b896ed5-ceb2-46f3-8a23-b9991f91d660|x no está en el carrusel del diario de hoy
@@ -58,3 +55,7 @@ Actualizado: 29/12/2026 11:40 (hora AR) · ACTIVO
 - 2026-12-29T12:20 programado web:1f33d739-d5e5-4904-a9e9-8fb064da6174|x 
 - 2026-12-29T13:20 enviado web:1f33d739-d5e5-4904-a9e9-8fb064da6174|x 
 - 2026-12-29T13:20 enviado web:49dd5ed5-3224-49b1-b1b2-57a763e74349|x 
+- 2026-12-29T15:00 recibido bot:video_claudia_my8t7obdc1x5_01.mp4|x dura 160 s y X admite 140 s sin suscripción
+- 2026-12-29T15:00 recibido bot:video_claudia_my8t7obdc1x5_01.mp4|tiktok 
+- 2026-12-29T15:00 recibido web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3|x 
+- 2026-12-29T15:00 depurado web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3|x de la web, a X solo van las notas del diario de la mañana

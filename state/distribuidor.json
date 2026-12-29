@@ -118,6 +118,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_738f1b8bc98377d2.mp4",
    "youtube_url": "https://www.youtube.com/shorts/JVCujFNs8EY"
   },
+  "bot:video_claudia_my8t7obdc1x5_01.mp4": {
+   "descripcion": "El secretario de Obras Públicas, Eduardo Alonso, brindó detalles sobre los trabajos que se están llevando adelante en las instalaciones del Polideportivo ubicado sobre la avenida 84.\n\nLas tareas forman parte de las intervenciones de infraestructura que el área municipal viene ejecutando en dicho predio deportivo.",
+   "duracion_seg": 159.8,
+   "generado": "2026-12-29T14:55:23.000Z",
+   "id": "bot:video_claudia_my8t7obdc1x5_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-eduardo-alonso-brindo-detalles-de",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Eduardo Alonso brindó detalles de las obras en el Polideportivo",
+   "urgente": false,
+   "video_bytes": 23287624,
+   "video_mb": 22.2,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_8b4da3260d40a0d0.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/WruWh64Gny4"
+  },
   "bot:video_matias-zucchi_mxwey41ddtrq_01.mp4": {
    "descripcion": "El handball del Club Alsina vivió una jornada histórica durante su fiesta de fin de año, donde se anunció oficialmente la clasificación del equipo a un torneo nacional para la próxima temporada.\n\nLa confirmación llegó tras consagrarse en la final disputada en Roque Pérez, resultado que le permitirá a la institución representar tanto a la ciudad como a su asociación en la máxima categoría de la disciplina.\n\nEste logro deportivo se concreta en la cuarta temporada del proyecto institucional. Durante este año, el plantel compitió en el torneo regional de Olavarría que otorgaba plazas nacionales, alcanzando una clasificación directa que sorprendió positivamente a la disciplina por la rapidez con la que se dieron los resultados.\n\nLa posibilidad de acceder al certamen se fundamenta en la plaza Nivel A que sostiene la asociación, producto del desempeño de los distintos equipos en años anteriores. De esta manera, el año próximo Alsina competirá contra representativos de FeMeBal, Mendoza, Córdoba capital y los planteles ganadores de las distintas asociaciones del país.",
    "duracion_seg": 76.9,
@@ -2523,6 +2544,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/tragedia-en-el-corredor-vial-chivilcoy-fin-de-semana-luctuoso-en-la",
    "volanta": "Tragedia en el corredor vial"
   },
+  "web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Eduardo Alonso brindó detalles de las obras en el Polideportivo CHIVILCOY.– Eduardo Alonso, secretario de Obras Públicas, brindó detalles de las obras que se están realizando en el Polideportivo de la avenida 84.",
+   "generado": "2026-12-29T14:54:12.869Z",
+   "id": "web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_58fb3c24ed1f4d1e8d9d8320243e179a~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-eduardo-alonso-brindo-detalles-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Eduardo Alonso brindó detalles de las obras en el Polideportivo",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-obras-publicas-chivilcoy-eduardo-alonso-brindo-detalles-de",
+   "volanta": "Chivilcoy · Obras públicas"
+  },
   "web:6953ddc0-f882-4858-9d67-49074a7b5217": {
    "categoria": "",
    "descripcion": "Chivilcoy: “No dejamos sin ninguna herramienta al municipio; el Ejecutivo puede seguir con los aumentos que tenían previstos si realmente eran menores a la inflación”, sostuvo Juan Ignacio Felice El concejal y presidente del bloque de La Libertad Avanza en Chivilcoy, Juan Ignacio Felice, brindó un extenso balance en los estudios de Radio del Centro sobre el debate legislativo en torno a la Ordenanza Fiscal e Impositiva y el proyecto de presupuesto municipal. Durante la entrevista, el edil...",
@@ -4209,6 +4249,59 @@
    "vence": "2026-12-28T02:38:02.000Z",
    "video_bytes": 7599764,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_738f1b8bc98377d2.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_my8t7obdc1x5_01.mp4|tiktok": {
+   "actualizado": "2026-12-29T15:00:28.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_claudia_my8t7obdc1x5_01.mp4|tiktok",
+   "creado": "2026-12-29T15:00:28.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-29T14:55:23.000Z",
+   "id": "bot:video_claudia_my8t7obdc1x5_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-eduardo-alonso-brindo-detalles-de",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Eduardo Alonso brindó detalles de las obras en el Polideportivo\n\nEl secretario de Obras Públicas, Eduardo Alonso, brindó detalles sobre los trabajos que se están llevando adelante en las instalaciones del Polideportivo ubicado sobre la avenida 84. Las tareas forman parte de las intervenciones de infraestructura que el área municipal viene ejecutando en dicho predio deportivo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-eduardo-alonso-brindo-detalles-de\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Eduardo Alonso brindó detalles de las obras en el Polideportivo",
+   "urgente": false,
+   "vence": "2026-12-31T14:55:23.000Z",
+   "video_bytes": 23287624,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_8b4da3260d40a0d0.mp4",
+   "viral": false
+  },
+  "bot:video_claudia_my8t7obdc1x5_01.mp4|x": {
+   "actualizado": "2026-12-29T15:00:28.000Z",
+   "buffer_id": "",
+   "clave": "bot:video_claudia_my8t7obdc1x5_01.mp4|x",
+   "creado": "2026-12-29T15:00:28.000Z",
+   "dueAt": "",
+   "error": "dura 160 s y X admite 140 s sin suscripción",
+   "estado": "descartado",
+   "generado": "2026-12-29T14:55:23.000Z",
+   "id": "bot:video_claudia_my8t7obdc1x5_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-eduardo-alonso-brindo-detalles-de",
+   "noticia": "nota:chivilcoy-obras-publicas-chivilcoy-eduardo-alonso-brindo-detalles-de",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Eduardo Alonso brindó detalles de las obras en el Polideportivo",
+   "urgente": false,
+   "vence": "2026-12-29T16:55:23.000Z",
+   "video_bytes": 23287624,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_8b4da3260d40a0d0.mp4",
    "viral": false
   },
   "bot:video_matias-zucchi_mxwey41ddtrq_01.mp4|tiktok": {
@@ -8994,6 +9087,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3|x": {
+   "actualizado": "2026-12-29T15:00:28.000Z",
+   "buffer_id": "",
+   "clave": "web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3|x",
+   "creado": "2026-12-29T15:00:28.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-29T14:54:12.869Z",
+   "id": "web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-eduardo-alonso-brindo-detalles-de",
+   "noticia": "nota:chivilcoy-obras-publicas-chivilcoy-eduardo-alonso-brindo-detalles-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Eduardo Alonso brindó detalles de las obras en el Polideportivo\n\nCHIVILCOY.– Eduardo Alonso, secretario de Obras Públicas, brindó detalles de las obras que se están realizando en el Polideportivo de la avenida 84.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-eduardo-alonso-brindo-detalles-de",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Eduardo Alonso brindó detalles de las obras en el Polideportivo",
+   "urgente": false,
+   "vence": "2026-12-29T18:54:12.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:6953ddc0-f882-4858-9d67-49074a7b5217|x": {
    "actualizado": "2026-12-28T10:00:30.000Z",
    "buffer_id": "6b32270c566862e1b5b98726",
@@ -11281,36 +11401,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html|x",
-   "cuando": "2026-12-20T02:20:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/sabado19122026.html|x",
-   "cuando": "2026-12-20T02:40:16.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/madrugada-un-accidente-un-demorado-una.html|x",
-   "cuando": "2026-12-20T09:00:39.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html|x",
-   "cuando": "2026-12-20T09:00:39.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
   {
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/sabado19122026.html|x",
    "cuando": "2026-12-20T09:00:39.000Z",
@@ -15440,6 +15530,36 @@
    "cuando": "2026-12-29T13:20:41.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2137887735083844037"
+  },
+  {
+   "clave": "bot:video_claudia_my8t7obdc1x5_01.mp4|x",
+   "cuando": "2026-12-29T15:00:28.000Z",
+   "estado": "descartado",
+   "evento": "recibido",
+   "motivo": "dura 160 s y X admite 140 s sin suscripción",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_claudia_my8t7obdc1x5_01.mp4|tiktok",
+   "cuando": "2026-12-29T15:00:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3|x",
+   "cuando": "2026-12-29T15:00:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3|x",
+   "cuando": "2026-12-29T15:00:28.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -15517,6 +15637,7 @@
   "bot:video_claudia_my1xfz7k9ers_01.mp4": "2026-12-24T19:20:16.000Z",
   "bot:video_claudia_my5ubytozfhz_01.mp4": "2026-12-27T13:20:23.000Z",
   "bot:video_claudia_my6j7zz04gyy_01.mp4": "2026-12-28T00:40:19.000Z",
+  "bot:video_claudia_my8t7obdc1x5_01.mp4": "2026-12-29T15:00:28.000Z",
   "bot:video_matias-zucchi_mx27ghiddt15_01.mp4": "2026-11-29T19:20:13.000Z",
   "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4": "2026-11-29T20:20:15.000Z",
   "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4": "2026-11-29T22:20:22.000Z",
@@ -15930,6 +16051,7 @@
   "web:65dc5971-2872-4586-a497-7768525735bc": "2026-12-01T09:09:13.000Z",
   "web:66d1e82c-c78e-4993-b4b1-c51a57b49009": "2026-12-09T22:20:14.000Z",
   "web:678fa5cc-397d-4423-ba89-e56d0184f018": "2026-12-16T09:05:08.000Z",
+  "web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3": "2026-12-29T15:00:28.000Z",
   "web:6894e5f8-a7ca-4943-830a-26af430585b8": "2026-12-16T16:00:21.000Z",
   "web:68dff8f4-cf01-4bea-83c1-4f563d1a0095": "2026-12-08T09:04:18.000Z",
   "web:690fdd49-f2bd-4b38-9d66-e67ab27981a4": "2026-12-09T22:20:14.000Z",
@@ -16126,7 +16248,6 @@
   "web:dcaf5f4d-f94e-43d7-b89e-507e0ee350a6": "2026-12-15T09:05:19.000Z",
   "web:dccdfeaa-048b-4164-bbe4-ca81ace4bd05": "2026-12-06T16:00:28.000Z",
   "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb": "2026-12-23T16:20:17.000Z",
-  "web:dd26c1de-1db2-455c-bbfd-932e8bff9491": "2026-11-29T15:00:20.000Z",
   "web:ddc8a6de-38ca-4879-bab3-db7de440cc6f": "2026-12-14T01:20:13.000Z",
   "web:ddeb4aa9-2e71-4285-857e-63ed5bac5ebd": "2026-12-20T23:00:29.000Z",
   "web:df68a9b3-bac5-4a78-b220-97167d2c01c5": "2026-12-24T09:05:14.000Z",
