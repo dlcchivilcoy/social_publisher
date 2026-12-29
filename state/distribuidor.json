@@ -34,27 +34,6 @@
   }
  },
  "contenidos": {
-  "bot:video_claudia_mxtmbgc3ldw4_01.mp4": {
-   "descripcion": "Se llevó a cabo el acto de egresados de la Escuela de Educación Técnica N° 1, en una jornada emotiva para la comunidad de la institución.\n\nDurante el desarrollo de la ceremonia, se procedió al ingreso de las Banderas de Ceremonia y se realizó el tradicional traspaso de las enseñas patrias entre los estudiantes.\n\nEl encuentro contó con la presencia del director del establecimiento, Rubén Cruz, quien estuvo acompañado por autoridades municipales y educativas, junto a las familias que acompañaron el cierre de ciclo de los egresados.",
-   "duracion_seg": 108.3,
-   "generado": "2026-12-18T23:44:43.000Z",
-   "id": "bot:video_claudia_mxtmbgc3ldw4_01.mp4",
-   "localidad": "Chivilcoy",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-se-realizo-el-acto-de-egresados-de-la",
-   "origen": "bot",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Se realizó el acto de egresados de la Escuela Técnica N° 1",
-   "urgente": false,
-   "video_bytes": 19560709,
-   "video_mb": 18.7,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_c3956979736a4dd2.mp4",
-   "youtube_url": "https://www.youtube.com/shorts/8y1lsLyvvxw"
-  },
   "bot:video_claudia_my0tq8lolz9a_01.mp4": {
    "descripcion": "Se concretó la firma de un convenio de colaboración entre los Bomberos y el Parque Industrial.\n\nEl acuerdo involucra a ambas instituciones con el objetivo de coordinar acciones conjuntas y fortalecer el vínculo institucional.",
    "duracion_seg": 77.2,
@@ -285,27 +264,6 @@
    "video_mb": 6.1,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_564e8498bb693212.mp4",
    "youtube_url": "https://www.youtube.com/shorts/Efpa2JZRWGg"
-  },
-  "entrevistas:job00439": {
-   "descripcion": "En diálogo con Radio del Centro, el periodista y productor Facundo Sánchez recordó cómo fueron sus comienzos en los medios y su paso de Splendid a Radio La Red. Repasó las enseñanzas que marcaron sus primeros pasos en la televisión y la producción.",
-   "duracion_seg": null,
-   "entrevistado": "Guillermo 'Mc Willy' Caligari",
-   "generado": "2026-12-18T22:00:23.000Z",
-   "id": "entrevistas:job00439",
-   "localidad": "Chivilcoy",
-   "origen": "entrevistas",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "tipo": "video",
-   "titulo": "Facundo Sánchez: sus inicios en Radio La Red",
-   "urgente": false,
-   "video_bytes": 31118983,
-   "video_mb": 29.7,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00439.mp4",
-   "youtube_url": "https://youtu.be/_EmqDq3qNoQ"
   },
   "entrevistas:job00440": {
    "descripcion": "La consejera escolar Juliana Reyna detalló en Chivilcoy los trabajos de accesibilidad y mejoras edilicias iniciados en la Escuela 14 de Ramón Biaus antes del ciclo lectivo.",
@@ -3657,45 +3615,6 @@
   }
  },
  "publicaciones": {
-  "bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok": {
-   "actualizado": "2026-12-19T01:20:35.000Z",
-   "buffer_id": "6b25c9212b6ec5ec4949307c",
-   "categoria": "",
-   "clave": "bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok",
-   "creado": "2026-12-18T23:45:29.000Z",
-   "dueAt": "2026-12-19T00:03:21.000Z",
-   "enviado": "2026-12-19T00:06:21.801Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-18T23:44:43.000Z",
-   "id": "bot:video_claudia_mxtmbgc3ldw4_01.mp4",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7720799304532675858",
-   "metricas": {
-    "averageTimeWatched": 7.15,
-    "comments": 0,
-    "engagementRate": 1.39,
-    "reach": 0,
-    "reactions": 7,
-    "shares": 0,
-    "totalTimeWatched": 79.35,
-    "views": 505
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-se-realizo-el-acto-de-egresados-de-la",
-   "origen": "bot",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Se realizó el acto de egresados de la Escuela Técnica N° 1\n\nDurante la ceremonia se realizó el traspaso de las Banderas de Ceremonia entre los estudiantes. El director de la institución, Rubén Cruz, encabezó el encuentro junto a autoridades municipales, educativas y familias que acompañaron el cierre de ciclo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-educacion-chivilcoy-se-realizo-el-acto-de-egresados-de-la\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Se realizó el acto de egresados de la Escuela Técnica N° 1",
-   "urgente": false,
-   "vence": "2026-12-20T23:44:43.000Z",
-   "video_bytes": 19560709,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_c3956979736a4dd2.mp4",
-   "viral": false
-  },
   "bot:video_claudia_my0tq8lolz9a_01.mp4|tiktok": {
    "actualizado": "2026-12-24T14:40:19.000Z",
    "buffer_id": "6b2d1771a67e7d5caa932702",
@@ -4530,45 +4449,6 @@
    "vence": "2026-12-24T04:33:26.000Z",
    "video_bytes": 6354290,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_564e8498bb693212.mp4",
-   "viral": false
-  },
-  "entrevistas:job00439|tiktok": {
-   "actualizado": "2026-12-19T01:20:35.000Z",
-   "buffer_id": "6b25c9252b6ec5ec49493465",
-   "categoria": "",
-   "clave": "entrevistas:job00439|tiktok",
-   "creado": "2026-12-18T22:00:23.000Z",
-   "dueAt": "2026-12-19T00:23:34.000Z",
-   "enviado": "2026-12-19T00:25:28.612Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-18T22:00:23.000Z",
-   "id": "entrevistas:job00439",
-   "intentos": 0,
-   "link": "https://tiktok.com/@diarioyradio/video/7720804213604781313",
-   "metricas": {
-    "averageTimeWatched": 3.14,
-    "comments": 0,
-    "engagementRate": 0.81,
-    "reach": 0,
-    "reactions": 3,
-    "shares": 0,
-    "totalTimeWatched": 23.67,
-    "views": 369
-   },
-   "nota_url": "",
-   "origen": "entrevistas",
-   "plataforma": "tiktok",
-   "prioridad": 7,
-   "texto": "Facundo Sánchez: sus inicios en Radio La Red\n\nEn diálogo con Radio del Centro, el periodista y productor Facundo Sánchez recordó cómo fueron sus comienzos en los medios y su paso de Splendid a Radio La Red. Repasó las enseñanzas que marcaron sus primeros pasos en la televisión y la producción.\n\nhttps://youtu.be/_EmqDq3qNoQ\n\n#chivilcoy #diariolacampaña #radiodelcentro",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Facundo Sánchez: sus inicios en Radio La Red",
-   "urgente": false,
-   "vence": "2026-12-20T22:00:23.000Z",
-   "video_bytes": 31118983,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00439.mp4",
    "viral": false
   },
   "entrevistas:job00440|tiktok": {
