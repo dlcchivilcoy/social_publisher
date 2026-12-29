@@ -1672,25 +1672,6 @@
    "volanta": "Incendio rural en 25 de Mayo",
    "youtube_url": "https://youtube.com/shorts/OR4q9gSBI1Y"
   },
-  "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64": {
-   "categoria": "",
-   "descripcion": "Racing de Chivilcoy venció a San Lorenzo en la Liga Nacional Racing de Chivilcoy venció a San Lorenzo por 78 a 71 en la Liga Nacional. El conjunto chivilcoyano ganó en el Grilon Arena en un encuentro de marcador ajustado. Su próxima presentación como local será el 28 de diciembre frente a Argentino de Junín. Racing de Chivilcoy derrotó a San Lorenzo de Almagro por 78 a 71 en el Grilon Arena y sumó una nueva victoria en la Liga Nacional de Básquetbol. El partido tuvo un desarrollo equilibrado,...",
-   "generado": "2026-12-19T16:38:20.298Z",
-   "id": "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_4881c24d0925403abc11f296903dc4e6~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-racing-de-chivilcoy-vencio-a-san-lorenzo-en-la",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Racing de Chivilcoy venció a San Lorenzo en la Liga Nacional",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-racing-de-chivilcoy-vencio-a-san-lorenzo-en-la",
-   "volanta": "Chivilcoy · Deportes"
-  },
   "web:0415f94d-b9a9-4b77-9099-87913cb791a8": {
    "categoria": "",
    "descripcion": "Chivilcoy: El Campeonato Regional celebró la coronación de sus campeones 2026 y anunció que la próxima temporada arranca en febrero Las instalaciones del Auto Club Chivilcoy fueron escenario de la cena de coronación organizada por el Campeonato Regional de Rally, que reunió a pilotos, navegantes, equipos, autoridades, socios, familiares y colaboradores para despedir la temporada 2026. La celebración contó con la presencia del intendente de Chivilcoy, Guillermo Britos; el secretario de...",
@@ -4345,15 +4326,15 @@
    "viral": false
   },
   "bot:video_claudia_my8u4tt7xwqz_01.mp4|tiktok": {
-   "actualizado": "2026-12-29T15:20:42.000Z",
+   "actualizado": "2026-12-29T16:40:19.000Z",
    "buffer_id": "",
    "categoria": "",
    "clave": "bot:video_claudia_my8u4tt7xwqz_01.mp4|tiktok",
    "creado": "2026-12-29T15:20:42.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "la borraron desde el Editor de notas",
    "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
-   "estado": "pendiente",
+   "estado": "descartado",
    "generado": "2026-12-29T15:20:13.000Z",
    "id": "bot:video_claudia_my8u4tt7xwqz_01.mp4",
    "intentos": 0,
@@ -7618,33 +7599,6 @@
    "vence": "2026-12-28T04:04:49.000Z",
    "video_bytes": 73061,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_01_bolivar_fuego-fuera-de-control-arrasa-.mp4",
-   "viral": false
-  },
-  "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x": {
-   "actualizado": "2026-12-19T16:40:19.000Z",
-   "buffer_id": "",
-   "clave": "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x",
-   "creado": "2026-12-19T16:40:17.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-12-19T16:38:20.298Z",
-   "id": "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-racing-de-chivilcoy-vencio-a-san-lorenzo-en-la",
-   "noticia": "nota:chivilcoy-deportes-racing-de-chivilcoy-vencio-a-san-lorenzo-en-la",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Racing de Chivilcoy venció a San Lorenzo en la Liga Nacional\n\nEl conjunto chivilcoyano ganó 78 a 71 en el Grilon Arena en un encuentro de marcador ajustado. Su próxima presentación como local será el 28 de diciembre frente a Argentino de Junín.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-racing-de-chivilcoy-vencio-a-san-lorenzo-en-la",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Racing de Chivilcoy venció a San Lorenzo en la Liga Nacional",
-   "urgente": false,
-   "vence": "2026-12-19T20:38:20.000Z",
-   "video_bytes": 0,
-   "video_url": "",
    "viral": false
   },
   "web:0415f94d-b9a9-4b77-9099-87913cb791a8|x": {
@@ -11523,14 +11477,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de|x",
-   "cuando": "2026-12-20T20:40:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de|x",
    "cuando": "2026-12-20T20:40:21.000Z",
@@ -15687,6 +15633,11 @@
    "cuando": "2026-12-29T15:40:41.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2137932295512158618"
+  },
+  {
+   "clave": "bot:video_claudia_my8u4tt7xwqz_01.mp4|tiktok",
+   "cuando": "2026-12-29T16:40:19.000Z",
+   "evento": "baja"
   }
  ],
  "tandas": {
@@ -15728,6 +15679,7 @@
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
+  "baja:chivilcoy-deportes-chivilcoy-emilio-carabelli-asumio-como-coordinador": "2026-12-29T16:40:19.000Z",
   "baja:chivilcoy-policiales-chivilcoy-denuncian-un-intento-de-asalto-a-un": "2026-11-29T21:00:19.000Z",
   "baja:chivilcoy-sociedad-chivilcoy-mal-olor-en-la-ciudad-y-las-diez-teorias": "2026-12-16T09:00:28.000Z",
   "baja:orden-judicial-podrian-embargar-a-la-liga-chivilcoyana-de-futbol-por": "2026-12-11T15:40:26.000Z",
@@ -15765,7 +15717,7 @@
   "bot:video_claudia_my5ubytozfhz_01.mp4": "2026-12-27T13:20:23.000Z",
   "bot:video_claudia_my6j7zz04gyy_01.mp4": "2026-12-28T00:40:19.000Z",
   "bot:video_claudia_my8t7obdc1x5_01.mp4": "2026-12-29T15:00:28.000Z",
-  "bot:video_claudia_my8u4tt7xwqz_01.mp4": "2026-12-29T15:20:42.000Z",
+  "bot:video_claudia_my8u4tt7xwqz_01.mp4": "2026-12-29T16:40:19.000Z",
   "bot:video_matias-zucchi_mx27ghiddt15_01.mp4": "2026-11-29T19:20:13.000Z",
   "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4": "2026-11-29T20:20:15.000Z",
   "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4": "2026-11-29T22:20:22.000Z",
@@ -16061,7 +16013,7 @@
   "web:1dc814db-4e1c-4703-b61e-d69c914c8cd5": "2026-11-30T09:07:10.000Z",
   "web:1e47f37e-6f9f-44be-b578-88aec6ddeac5": "2026-12-15T09:05:19.000Z",
   "web:1f33d739-d5e5-4904-a9e9-8fb064da6174": "2026-12-29T12:20:19.000Z",
-  "web:1f9751cb-4f4f-4b3c-a135-58245a32953b": "2026-12-29T15:20:42.000Z",
+  "web:1f9751cb-4f4f-4b3c-a135-58245a32953b": "2026-12-29T16:40:19.000Z",
   "web:213f0b67-9225-483e-9955-002a3a275af6": "2026-12-10T09:03:36.000Z",
   "web:217e713a-d19e-4878-adbf-db1faf9a4cfd": "2026-12-15T09:05:19.000Z",
   "web:21f6a674-6371-40f4-adb0-7afa9181fbb1": "2026-12-22T09:07:33.000Z",

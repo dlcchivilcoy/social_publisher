@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/12/2026 13:20 (hora AR) · ACTIVO
+Actualizado: 29/12/2026 13:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,7 +7,7 @@ Actualizado: 29/12/2026 13:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 1 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 1 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 7 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,15 +27,13 @@ Actualizado: 29/12/2026 13:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
-- TikTok · Reels del bot · Emilio Carabelli asumió como coordinador de Deportes — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (1 esperando)
 - TikTok · Reels del bot · Eduardo Alonso brindó detalles de las obras en el Polideportivo — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-29T10:00 depurado web:eb1efc77-88c7-4c62-ab86-62ac9a43b506|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-29T10:00 programado web:3051595c-640b-4c19-b78b-f087290e42a1|x 
 - 2026-12-29T10:20 programado web:7ed59cf1-1736-42ea-8e71-dbef1e98fb68|x 
 - 2026-12-29T10:40 programado web:1dade81c-5be2-4aee-bf27-4785ed2a0625|x 
@@ -60,3 +58,4 @@ Actualizado: 29/12/2026 13:20 (hora AR) · ACTIVO
 - 2026-12-29T15:20 recibido web:1f9751cb-4f4f-4b3c-a135-58245a32953b|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-29T15:20 programado bot:video_claudia_my8u4tt7xwqz_01.mp4|x 
 - 2026-12-29T15:40 enviado bot:video_claudia_my8u4tt7xwqz_01.mp4|x 
+- 2026-12-29T16:40 baja bot:video_claudia_my8u4tt7xwqz_01.mp4|tiktok 
