@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/12/2026 15:40 (hora AR) · ACTIVO
+Actualizado: 29/12/2026 16:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 2 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 3 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 1 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -13,21 +13,22 @@ Actualizado: 29/12/2026 15:40 (hora AR) · ACTIVO
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 16 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 21 con métricas · mediana vistas/impresiones 39 · likes 0
-- X · Reels del bot: 11 con métricas · mediana vistas/impresiones 79 · likes 0
-- X · Reels policiales: 7 con métricas · mediana vistas/impresiones 104 · likes 0
-- X · Notas web: 58 con métricas · mediana vistas/impresiones 26.5 · likes 0
-- TikTok · Recortes de entrevistas: 18 con métricas · mediana vistas/impresiones 366.5 · likes 2.5
-- TikTok · Reels del bot: 11 con métricas · mediana vistas/impresiones 455 · likes 4
+- X · Recortes de entrevistas: 26 con métricas · mediana vistas/impresiones 40 · likes 0
+- X · Reels del bot: 12 con métricas · mediana vistas/impresiones 81 · likes 0
+- X · Reels policiales: 8 con métricas · mediana vistas/impresiones 97.5 · likes 0
+- X · Notas web: 67 con métricas · mediana vistas/impresiones 26 · likes 0
+- TikTok · Recortes de entrevistas: 23 con métricas · mediana vistas/impresiones 314 · likes 1
+- TikTok · Reels del bot: 11 con métricas · mediana vistas/impresiones 469 · likes 4
 
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (4 esperando)
+## Cola propia (5 esperando)
+- TikTok · Recortes de entrevistas · Ezequiel Caselles: exceso de contratos en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Germán Lago: Marco legal para plataformas digitales — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Hospital Municipal de Chivilcoy sin escritura: Darío Frediani — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Reels del bot · Eduardo Alonso brindó detalles de las obras en el Polideportivo — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
@@ -37,12 +38,6 @@ Actualizado: 29/12/2026 15:40 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-29T13:20 enviado web:1f33d739-d5e5-4904-a9e9-8fb064da6174|x 
-- 2026-12-29T13:20 enviado web:49dd5ed5-3224-49b1-b1b2-57a763e74349|x 
-- 2026-12-29T15:00 recibido bot:video_claudia_my8t7obdc1x5_01.mp4|x dura 160 s y X admite 140 s sin suscripción
-- 2026-12-29T15:00 recibido bot:video_claudia_my8t7obdc1x5_01.mp4|tiktok 
-- 2026-12-29T15:00 recibido web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3|x 
-- 2026-12-29T15:00 depurado web:67c5f9b8-cc4a-4676-bfb5-880ee1a4bcb3|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-29T15:20 recibido bot:video_claudia_my8u4tt7xwqz_01.mp4|x 
 - 2026-12-29T15:20 recibido bot:video_claudia_my8u4tt7xwqz_01.mp4|tiktok 
 - 2026-12-29T15:20 recibido web:1f9751cb-4f4f-4b3c-a135-58245a32953b|x la misma noticia ya sale en X (Reels del bot, pendiente)
@@ -62,3 +57,9 @@ Actualizado: 29/12/2026 15:40 (hora AR) · ACTIVO
 - 2026-12-29T18:20 recibido entrevistas:job00465|x 
 - 2026-12-29T18:20 recibido entrevistas:job00465|tiktok 
 - 2026-12-29T18:20 programado entrevistas:job00465|x 
+- 2026-12-29T19:00 entrevista_aprobada entrevistas:job00466 
+- 2026-12-29T19:00 recibido entrevistas:job00466|x 
+- 2026-12-29T19:00 recibido entrevistas:job00466|tiktok 
+- 2026-12-29T19:00 enviado entrevistas:job00464|x 
+- 2026-12-29T19:00 enviado entrevistas:job00465|x 
+- 2026-12-29T19:00 programado entrevistas:job00466|x 
