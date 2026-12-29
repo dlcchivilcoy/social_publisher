@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 28/12/2026 21:00 (hora AR) · ACTIVO
+Actualizado: 28/12/2026 21:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-28)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -18,7 +18,7 @@ Actualizado: 28/12/2026 21:00 (hora AR) · ACTIVO
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 21 con métricas · mediana vistas/impresiones 39 · likes 0
-- X · Reels del bot: 12 con métricas · mediana vistas/impresiones 78 · likes 0
+- X · Reels del bot: 11 con métricas · mediana vistas/impresiones 79 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 100 · likes 0
 - X · Notas web: 58 con métricas · mediana vistas/impresiones 26.5 · likes 0
 - TikTok · Recortes de entrevistas: 19 con métricas · mediana vistas/impresiones 369 · likes 3
