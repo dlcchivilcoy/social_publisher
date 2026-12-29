@@ -10018,14 +10018,14 @@
    "viral": false
   },
   "web:a6e85d64-1c08-4e47-816f-22e65722db7f|x": {
-   "actualizado": "2026-12-29T09:05:57.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-29T09:20:17.000Z",
+   "buffer_id": "6b337b51540cfa944396fb99",
    "clave": "web:a6e85d64-1c08-4e47-816f-22e65722db7f|x",
    "creado": "2026-12-29T09:05:57.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-29T10:40:07.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-29T09:02:32.629Z",
    "id": "web:a6e85d64-1c08-4e47-816f-22e65722db7f",
    "ig_hora": "2026-12-29T10:40:42.000Z",
@@ -11225,14 +11225,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00439|x",
-   "cuando": "2026-12-18T22:00:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "clave": "entrevistas:job00439|tiktok",
    "cuando": "2026-12-18T22:00:25.000Z",
@@ -15395,6 +15387,13 @@
    "clave": "web:7d0e5f05-1cc1-4669-9459-6e6708ab58f9|x",
    "cuando": "2026-12-29T09:06:52.000Z",
    "dueAt": "2026-12-29T10:25:26.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b337b51540cfa944396fb99",
+   "clave": "web:a6e85d64-1c08-4e47-816f-22e65722db7f|x",
+   "cuando": "2026-12-29T09:20:17.000Z",
+   "dueAt": "2026-12-29T10:40:07.000Z",
    "evento": "programado"
   }
  ],
