@@ -7985,14 +7985,14 @@
    "viral": false
   },
   "web:1dade81c-5be2-4aee-bf27-4785ed2a0625|x": {
-   "actualizado": "2026-12-29T09:05:57.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-29T10:40:16.000Z",
+   "buffer_id": "6b338e10800a22049c094a4b",
    "clave": "web:1dade81c-5be2-4aee-bf27-4785ed2a0625|x",
    "creado": "2026-12-29T09:05:57.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-29T11:55:13.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-29T09:03:13.238Z",
    "id": "web:1dade81c-5be2-4aee-bf27-4785ed2a0625",
    "ig_hora": "2026-12-29T11:55:42.000Z",
@@ -11226,12 +11226,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_claudia_mxtmbgc3ldw4_01.mp4|x",
-   "cuando": "2026-12-19T00:00:29.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2134073188594200686"
-  },
   {
    "buffer_id": "6b25c9212b6ec5ec4949307c",
    "clave": "bot:video_claudia_mxtmbgc3ldw4_01.mp4|tiktok",
@@ -15389,6 +15383,13 @@
    "clave": "web:7ed59cf1-1736-42ea-8e71-dbef1e98fb68|x",
    "cuando": "2026-12-29T10:20:17.000Z",
    "dueAt": "2026-12-29T11:40:52.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b338e10800a22049c094a4b",
+   "clave": "web:1dade81c-5be2-4aee-bf27-4785ed2a0625|x",
+   "cuando": "2026-12-29T10:40:16.000Z",
+   "dueAt": "2026-12-29T11:55:13.000Z",
    "evento": "programado"
   }
  ],
