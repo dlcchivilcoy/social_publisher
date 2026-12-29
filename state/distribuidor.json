@@ -18,7 +18,7 @@
     "sent": 6
    },
    "pausado": false,
-   "visto": "2026-12-28T23:00:34.000Z"
+   "visto": "2026-12-29T02:40:20.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 16
+    "sent": 15
    },
    "pausado": false,
-   "visto": "2026-12-28T23:00:34.000Z"
+   "visto": "2026-12-29T02:40:20.000Z"
   }
  },
  "contenidos": {
@@ -1060,32 +1060,6 @@
    "volanta": "Temporal en Salto",
    "youtube_url": "https://youtube.com/shorts/Lsmt4v8Cvt0"
   },
-  "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html": {
-   "categoria": "accidente_vial",
-   "descripcion": "Una moto Honda Biz y otro vehículo colisionaron en la esquina de Palacios y Del Busto. El conductor lesionado fue trasladado al hospital local, mientras que el otro rodado escapó antes de la llegada de la policía.",
-   "distancia_km": 49.3,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-19T02:01:05.000Z",
-   "id": "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html",
-   "localidad": "Bragado",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-chocaron-dos-motos-en-palacios-y-del-busto-un-hombre-3828a1",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Un violento choque entre dos motocicletas se registró en la intersección de las calles Palacios y Del Busto.\n\nEl siniestro involucró a una Honda Biz roja manejada por Ariel Sanes, de 51 años, quien sufrió heridas y fue llevado al hospital.\n\nEl conductor del segundo vehículo involucrado escapó de la escena antes de la llegada de los efectivos policiales.\n\nLas autoridades iniciaron una investigación para esclarecer la mecánica del impacto y dar con el prófugo.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #SiniestroVial #Policiales #BuenosAires",
-   "tipo": "video",
-   "titulo": "Choque de motos en Bragado: un herido hospitalizado y un conductor fugado",
-   "urgente": false,
-   "video_bytes": 103596,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-19_0135_03_bragado_choque-de-motos-en-bragado-un-.mp4",
-   "volanta": "Siniestro vial en Bragado",
-   "youtube_url": "https://youtube.com/shorts/H0az23q8Og4"
-  },
   "policiales:https://www.bragadoinforma.com.ar/nota/31389/choque-entre-dos-vehiculos-en-balcarce-y-belgrano-solo-danos-materiales.html": {
    "categoria": "accidente_vial",
    "descripcion": "Dos vehículos colisionaron en la intersección de Balcarce y Belgrano durante la mañana de este miércoles 23 en Bragado. Solo se registraron daños materiales y no hubo personas heridas.",
@@ -1213,6 +1187,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-29_0135_05_bragado_se-prendi-fuego-un-utilitario-.mp4",
    "volanta": "Incendio vehicular en Bragado",
    "youtube_url": "https://youtube.com/shorts/WIf44wyDBto"
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html": {
+   "categoria": "otro_policial",
+   "descripcion": "Una joven de 24 años y una adolescente de 16 debieron ser trasladadas en ambulancia al Hospital tras colisionar en el acceso a la ciudad.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-29T02:32:56.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-choque-entre-una-moto-y-una-bicicleta-en-la-ruta-7-a01c0d",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento choque entre una moto y una bicicleta movilizó a los servicios de emergencia esta mañana en el acceso a Chacabuco.\n\nEl siniestro vial ocurrió sobre la ruta 7, en el tramo comprendido entre el acceso Hipólito Yrigoyen y la calle Villegas.\n\nComo consecuencia del impacto, una mujer de 24 años y una adolescente de 16 terminaron tendidas en el pavimento.\n\nAmbas fueron asistidas en el lugar por personal policial y posteriormente trasladadas en una ambulancia hacia el Hospital municipal.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #AccidenteDeTransito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Choque entre una moto y una bicicleta en la ruta 7 dejó dos heridas",
+   "urgente": false,
+   "video_bytes": 77793,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-29_0135_07_chacabuco_choque-entre-una-moto-y-una-bi.mp4",
+   "volanta": "Accidente en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/9ofKlX6ZA8E"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html": {
    "categoria": "otro_policial",
@@ -6546,43 +6546,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_03_arrecifes_alerta-naranja-en-salto-por-to.mp4",
    "viral": false
   },
-  "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html|x": {
-   "actualizado": "2026-12-19T02:40:20.000Z",
-   "buffer_id": "6b25e9f22b6ec5ec49539757",
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html|x",
-   "creado": "2026-12-19T02:20:19.000Z",
-   "dueAt": "2026-12-19T02:23:22.000Z",
-   "enviado": "2026-12-19T02:23:33.082Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-19T02:01:05.000Z",
-   "id": "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2134112367193543167",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 96,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-chocaron-dos-motos-en-palacios-y-del-busto-un-hombre-3828a1",
-   "noticia": "nota:bragado-chocaron-dos-motos-en-palacios-y-del-busto-un-hombre-3828a1",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Choque de motos en Bragado: un herido hospitalizado y un conductor fugado\n\nUna moto y otro vehículo chocaron en Palacios y Del Busto. La persona herida fue trasladada al hospital y el otro rodado escapó.\n\nhttps://www.diariolacampaña.com.ar/n/bragado-chocaron-dos-motos-en-palacios-y-del-busto-un-hombre-3828a1",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Choque de motos en Bragado: un herido hospitalizado y un conductor fugado",
-   "urgente": false,
-   "vence": "2026-12-19T04:01:05.000Z",
-   "video_bytes": 103596,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-19_0135_03_bragado_choque-de-motos-en-bragado-un-.mp4",
-   "viral": false
-  },
   "policiales:https://www.bragadoinforma.com.ar/nota/31389/choque-entre-dos-vehiculos-en-balcarce-y-belgrano-solo-danos-materiales.html|x": {
    "actualizado": "2026-12-24T09:00:24.000Z",
    "buffer_id": "",
@@ -6716,6 +6679,34 @@
    "vence": "2026-12-29T04:17:11.000Z",
    "video_bytes": 107237,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-29_0135_05_bragado_se-prendi-fuego-un-utilitario-.mp4",
+   "viral": false
+  },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html|x": {
+   "actualizado": "2026-12-29T02:40:20.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html|x",
+   "creado": "2026-12-29T02:40:20.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-29T02:32:56.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-choque-entre-una-moto-y-una-bicicleta-en-la-ruta-7-a01c0d",
+   "noticia": "nota:chacabuco-choque-entre-una-moto-y-una-bicicleta-en-la-ruta-7-a01c0d",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Choque entre una moto y una bicicleta en la ruta 7 dejó dos heridas\n\nUna joven de 24 años y una adolescente de 16 debieron ser trasladadas en ambulancia al Hospital tras colisionar en el acceso a la ciudad.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-choque-entre-una-moto-y-una-bicicleta-en-la-ruta-7-a01c0d",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Choque entre una moto y una bicicleta en la ruta 7 dejó dos heridas",
+   "urgente": false,
+   "vence": "2026-12-29T04:32:56.000Z",
+   "video_bytes": 77793,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-29_0135_07_chacabuco_choque-entre-una-moto-y-una-bi.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x": {
@@ -6959,18 +6950,19 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/principio-de-incendio-en-el-centro-de.html|x": {
-   "actualizado": "2026-12-29T02:20:28.000Z",
+   "actualizado": "2026-12-29T02:40:20.000Z",
    "buffer_id": "6b3318ed7cf40506c86b76b4",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/principio-de-incendio-en-el-centro-de.html|x",
    "creado": "2026-12-29T02:20:21.000Z",
    "dueAt": "2026-12-29T02:23:59.000Z",
+   "enviado": "2026-12-29T02:24:05.600Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-29T02:02:00.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/principio-de-incendio-en-el-centro-de.html",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137736381233274891",
    "nota_url": "https://www.diariolacampaña.com.ar/n/principio-de-incendio-en-una-confiteria-del-centro-de-la-ciudad-9eadec",
    "noticia": "nota:principio-de-incendio-en-una-confiteria-del-centro-de-la-ciudad-9eadec",
    "origen": "policiales",
@@ -10668,22 +10660,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00437|x",
-   "cuando": "2026-12-18T19:20:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00437|tiktok",
-   "cuando": "2026-12-18T19:20:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "buffer_id": "6b25877b81f4f96425e42181",
    "clave": "entrevistas:job00437|x",
@@ -14824,6 +14800,20 @@
    "cuando": "2026-12-29T02:20:29.000Z",
    "dueAt": "2026-12-29T02:23:59.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html|x",
+   "cuando": "2026-12-29T02:40:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/principio-de-incendio-en-el-centro-de.html|x",
+   "cuando": "2026-12-29T02:40:20.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137736381233274891"
   }
  ],
  "tandas": {
@@ -14861,7 +14851,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-29",
- "ultima_sync": "2026-12-28T23:00:34.000Z",
+ "ultima_sync": "2026-12-29T02:40:20.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -15059,7 +15049,6 @@
   "policiales:https://unoarrecifes.com/informe-sobre-el-temporal-en-salto-rio-estable-y-sin-evacuados/": "2026-12-23T02:40:16.000Z",
   "policiales:https://www.25digital.com.ar/index.php/2026/12/14/secuestraron-cinco-motocicletas-y-aprehendieron-a-un-hombre-por-presunta-tenencia-de-estupefacientes/": "2026-12-15T09:00:23.000Z",
   "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/": "2026-12-11T02:20:15.000Z",
-  "policiales:https://www.bragadoinforma.com.ar/nota/31247/se-incendio-un-peugeot-405-en-un-camino-rural.html": "2026-11-29T02:40:14.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31250/tercer-auto-incendiado-durante-el-fin-de-semana.html": "2026-11-30T02:40:15.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31263/siniestro-vial-bajo-la-lluvia-en-alem-y-espana-un-motociclista-trasladado-al-hospital.html": "2026-12-02T02:40:15.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31278/se-incendio-un-auto-en-la-ruta-5-en-el-que-viajaba-la-directora-de-desarrollo-social-junto-a-profesionales-del-area.html": "2026-12-04T02:20:14.000Z",
@@ -15084,6 +15073,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html": "2026-11-30T09:00:17.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html": "2026-12-18T02:20:19.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html": "2026-12-29T02:40:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html": "2026-12-21T02:40:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la-alerta-meteorologica-es-por.html": "2026-12-03T09:00:22.000Z",
