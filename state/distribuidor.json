@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-29T11:00:46.000Z"
+   "visto": "2026-12-29T12:20:22.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 2,
-    "sent": 14
+    "scheduled": 1,
+    "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-29T11:00:46.000Z"
+   "visto": "2026-12-29T12:20:22.000Z"
   }
  },
  "contenidos": {
@@ -1971,6 +1971,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/basquet-chivilcoy-liga-federal-2027-108-clubes-confirmados-formato-de",
    "volanta": "Básquet"
+  },
+  "web:1f33d739-d5e5-4904-a9e9-8fb064da6174": {
+   "categoria": "",
+   "descripcion": "Racing despidió el año con un triunfo ante Argentino de Junín En un Grilon Arena repleto de público, el elenco de Chivilcoy cerró el año de la mejor manera, con una contundente victoria ante Argentino de Junín por 89 a 72, en una nueva jornada de la Liga Nacional. Con una gran actuación colectiva en defensa y en ataque, Racing manejó el juego de principio a fin. Entre los más destacados del local estuvieron Pepo Barral, con una labor impecable de 18 puntos, 6 rebotes, 5 asistencias y 28 de...",
+   "generado": "2026-12-29T12:07:25.570Z",
+   "id": "web:1f33d739-d5e5-4904-a9e9-8fb064da6174",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_4dd3481a3f4d42ac86d05bf05347b427~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-racing-despidio-el-ano-con-un-triunfo-ante",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Racing despidió el año con un triunfo ante Argentino de Junín",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-racing-despidio-el-ano-con-un-triunfo-ante",
+   "volanta": "Chivilcoy · Deportes"
   },
   "web:21f6a674-6371-40f4-adb0-7afa9181fbb1": {
    "categoria": "",
@@ -7985,19 +8004,20 @@
    "viral": false
   },
   "web:1dade81c-5be2-4aee-bf27-4785ed2a0625|x": {
-   "actualizado": "2026-12-29T10:40:16.000Z",
+   "actualizado": "2026-12-29T12:20:22.000Z",
    "buffer_id": "6b338e10800a22049c094a4b",
    "clave": "web:1dade81c-5be2-4aee-bf27-4785ed2a0625|x",
    "creado": "2026-12-29T09:05:57.000Z",
    "dueAt": "2026-12-29T11:55:13.000Z",
+   "enviado": "2026-12-29T11:55:16.059Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-29T09:03:13.238Z",
    "id": "web:1dade81c-5be2-4aee-bf27-4785ed2a0625",
    "ig_hora": "2026-12-29T11:55:42.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137880122585698481",
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-federal-2027-108-clubes-confirmados-formato-de",
    "noticia": "nota:basquet-chivilcoy-liga-federal-2027-108-clubes-confirmados-formato-de",
    "origen": "web",
@@ -8009,6 +8029,34 @@
    "titulo": "Chivilcoy: Liga Federal 2027: 108 clubes confirmados, formato de planteles y el panorama bonaerense",
    "urgente": false,
    "vence": "2026-12-29T13:03:13.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
+  "web:1f33d739-d5e5-4904-a9e9-8fb064da6174|x": {
+   "actualizado": "2026-12-29T12:20:22.000Z",
+   "buffer_id": "6b33a587bb8c936338159597",
+   "clave": "web:1f33d739-d5e5-4904-a9e9-8fb064da6174|x",
+   "creado": "2026-12-29T12:20:19.000Z",
+   "dueAt": "2026-12-29T12:40:18.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-29T12:07:25.570Z",
+   "id": "web:1f33d739-d5e5-4904-a9e9-8fb064da6174",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-racing-despidio-el-ano-con-un-triunfo-ante",
+   "noticia": "nota:chivilcoy-deportes-racing-despidio-el-ano-con-un-triunfo-ante",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Racing despidió el año con un triunfo ante Argentino de Junín\n\nEl elenco de Chivilcoy venció 89 a 72 a Argentino de Junín en un Grilon Arena colmado por la Liga Nacional. El local dominó el encuentro de principio a fin.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-racing-despidio-el-ano-con-un-triunfo-ante",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Racing despidió el año con un triunfo ante Argentino de Junín",
+   "urgente": false,
+   "vence": "2026-12-29T16:07:25.000Z",
    "video_bytes": 0,
    "video_url": "",
    "viral": false
@@ -8276,19 +8324,20 @@
    "viral": false
   },
   "web:3051595c-640b-4c19-b78b-f087290e42a1|x": {
-   "actualizado": "2026-12-29T10:00:33.000Z",
+   "actualizado": "2026-12-29T12:20:22.000Z",
    "buffer_id": "6b3384c228d8733306fe67ce",
    "clave": "web:3051595c-640b-4c19-b78b-f087290e42a1|x",
    "creado": "2026-12-29T09:05:57.000Z",
    "dueAt": "2026-12-29T11:25:30.000Z",
+   "enviado": "2026-12-29T11:25:30.891Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-29T09:03:05.601Z",
    "id": "web:3051595c-640b-4c19-b78b-f087290e42a1",
    "ig_hora": "2026-12-29T11:25:42.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137872635371381139",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-chivilcoy-vuelve-al-rojo-tras-una-decada-german-colo-sosa-puso",
    "noticia": "nota:futbol-chivilcoy-vuelve-al-rojo-tras-una-decada-german-colo-sosa-puso",
    "origen": "web",
@@ -9255,19 +9304,20 @@
    "viral": false
   },
   "web:7ed59cf1-1736-42ea-8e71-dbef1e98fb68|x": {
-   "actualizado": "2026-12-29T10:20:16.000Z",
+   "actualizado": "2026-12-29T12:20:22.000Z",
    "buffer_id": "6b33896113c76ae06239cfb5",
    "clave": "web:7ed59cf1-1736-42ea-8e71-dbef1e98fb68|x",
    "creado": "2026-12-29T09:05:57.000Z",
    "dueAt": "2026-12-29T11:40:52.000Z",
+   "enviado": "2026-12-29T11:41:01.476Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-29T09:03:09.291Z",
    "id": "web:7ed59cf1-1736-42ea-8e71-dbef1e98fb68",
    "ig_hora": "2026-12-29T11:40:42.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137876538309648850",
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-chivilcoy-liga-de-desarrollo-racing-despidio-el-ano-a-puro",
    "noticia": "nota:basquet-chivilcoy-liga-de-desarrollo-racing-despidio-el-ano-a-puro",
    "origen": "web",
@@ -9386,19 +9436,20 @@
    "viral": false
   },
   "web:838aace6-8a98-40c7-b065-53844a0dd9a2|x": {
-   "actualizado": "2026-12-29T11:00:46.000Z",
+   "actualizado": "2026-12-29T12:20:22.000Z",
    "buffer_id": "6b3392dfb7d19f5a76e873de",
    "clave": "web:838aace6-8a98-40c7-b065-53844a0dd9a2|x",
    "creado": "2026-12-29T09:05:57.000Z",
    "dueAt": "2026-12-29T12:10:45.000Z",
+   "enviado": "2026-12-29T12:10:46.109Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-29T09:03:16.906Z",
    "id": "web:838aace6-8a98-40c7-b065-53844a0dd9a2",
    "ig_hora": "2026-12-29T12:10:42.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2137884023615623244",
    "nota_url": "https://www.diariolacampaña.com.ar/n/tenis-chivilcoy-club-gimnasia-obras-record-de-participacion-y-un",
    "noticia": "nota:tenis-chivilcoy-club-gimnasia-obras-record-de-participacion-y-un",
    "origen": "web",
@@ -11228,49 +11279,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html|x",
-   "cuando": "2026-12-19T02:20:24.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-incendio-de-un-vehiculo-en.html|x",
-   "cuando": "2026-12-19T02:20:32.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
-  {
-   "buffer_id": "6b25e9f22b6ec5ec49539757",
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html|x",
-   "cuando": "2026-12-19T02:20:34.000Z",
-   "dueAt": "2026-12-19T02:23:22.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html|x",
-   "cuando": "2026-12-19T02:40:20.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2134112367193543167"
-  },
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-incendio-de-un-vehiculo-en.html|x",
-   "cuando": "2026-12-19T09:00:24.000Z",
-   "evento": "vencido",
-   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
-  },
-  {
-   "clave": "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x",
-   "cuando": "2026-12-19T16:40:19.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:01f883c8-6119-460a-b1c3-2ceecd0e5b64|x",
    "cuando": "2026-12-19T16:40:19.000Z",
@@ -15393,6 +15401,45 @@
    "cuando": "2026-12-29T11:00:48.000Z",
    "dueAt": "2026-12-29T12:25:30.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:1f33d739-d5e5-4904-a9e9-8fb064da6174|x",
+   "cuando": "2026-12-29T12:20:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:1dade81c-5be2-4aee-bf27-4785ed2a0625|x",
+   "cuando": "2026-12-29T12:20:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137880122585698481"
+  },
+  {
+   "clave": "web:3051595c-640b-4c19-b78b-f087290e42a1|x",
+   "cuando": "2026-12-29T12:20:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137872635371381139"
+  },
+  {
+   "clave": "web:7ed59cf1-1736-42ea-8e71-dbef1e98fb68|x",
+   "cuando": "2026-12-29T12:20:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137876538309648850"
+  },
+  {
+   "clave": "web:838aace6-8a98-40c7-b065-53844a0dd9a2|x",
+   "cuando": "2026-12-29T12:20:22.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2137884023615623244"
+  },
+  {
+   "buffer_id": "6b33a587bb8c936338159597",
+   "clave": "web:1f33d739-d5e5-4904-a9e9-8fb064da6174|x",
+   "cuando": "2026-12-29T12:20:23.000Z",
+   "dueAt": "2026-12-29T12:40:18.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -15430,7 +15477,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-29",
- "ultima_sync": "2026-12-29T11:00:46.000Z",
+ "ultima_sync": "2026-12-29T12:20:22.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -15766,6 +15813,7 @@
   "web:1dade81c-5be2-4aee-bf27-4785ed2a0625": "2026-12-29T09:05:57.000Z",
   "web:1dc814db-4e1c-4703-b61e-d69c914c8cd5": "2026-11-30T09:07:10.000Z",
   "web:1e47f37e-6f9f-44be-b578-88aec6ddeac5": "2026-12-15T09:05:19.000Z",
+  "web:1f33d739-d5e5-4904-a9e9-8fb064da6174": "2026-12-29T12:20:19.000Z",
   "web:213f0b67-9225-483e-9955-002a3a275af6": "2026-12-10T09:03:36.000Z",
   "web:217e713a-d19e-4878-adbf-db1faf9a4cfd": "2026-12-15T09:05:19.000Z",
   "web:21f6a674-6371-40f4-adb0-7afa9181fbb1": "2026-12-22T09:07:33.000Z",
