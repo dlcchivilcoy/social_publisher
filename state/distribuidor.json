@@ -1240,32 +1240,6 @@
    "volanta": "Accidente en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/DcgRXcex5vQ"
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-incendio-de-un-vehiculo-en.html": {
-   "categoria": "incendio",
-   "descripcion": "Una camioneta Chevrolet terminó envuelta en llamas durante la madrugada de este martes en la esquina de Pringles y Combatientes de Malvinas, en Chacabuco. Bomberos voluntarios acudieron al lugar y el propietario radicará una denuncia penal.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-19T02:18:16.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-incendio-de-un-vehiculo-en.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-camioneta-chevrolet-se-prendio-fuego-esta-fbca33",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 6,
-   "radio_ok": true,
-   "texto_tiktok": "Una camioneta Chevrolet se prendió fuego durante la madrugada en la ciudad de Chacabuco.\n\nEl siniestro ocurrió en la intersección de las calles Pringles y Combatientes de Malvinas.\n\nLos bomberos voluntarios acudieron tras sonar la sirena y el propietario radicará una denuncia para que se investigue el origen del foco ígneo.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Incendio #BomberosVoluntarios #BuenosAires",
-   "tipo": "video",
-   "titulo": "Se prendió fuego una camioneta Chevrolet esta madrugada en Chacabuco",
-   "urgente": false,
-   "video_bytes": 78417,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-19_0135_08_chacabuco_se-prendi-fuego-una-camioneta-.mp4",
-   "volanta": "Incendio en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/eRzJmnSXo3g"
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html": {
    "categoria": "incendio",
    "descripcion": "Los bomberos voluntarios acudieron esta tarde a combatir las llamas que afectaron a una maquinaria agrícola y a los sembradíos en una zona rural cercana a la Ruta 30.",
@@ -6654,14 +6628,14 @@
    "viral": false
   },
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/28/27732-un-utilitario-fiat-se-incendio-en-calle-alberdi-y-sufrio-importantes-danos|x": {
-   "actualizado": "2026-12-29T02:20:21.000Z",
+   "actualizado": "2026-12-29T09:00:37.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/28/27732-un-utilitario-fiat-se-incendio-en-calle-alberdi-y-sufrio-importantes-danos|x",
    "creado": "2026-12-29T02:20:21.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-29T02:17:11.000Z",
    "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/28/27732-un-utilitario-fiat-se-incendio-en-calle-alberdi-y-sufrio-importantes-danos",
    "intentos": 0,
@@ -6682,14 +6656,14 @@
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html|x": {
-   "actualizado": "2026-12-29T02:40:20.000Z",
+   "actualizado": "2026-12-29T09:00:37.000Z",
    "buffer_id": "",
    "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html|x",
    "creado": "2026-12-29T02:40:20.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-29T02:32:56.000Z",
    "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html",
    "intentos": 0,
@@ -6744,34 +6718,6 @@
    "vence": "2026-12-21T04:32:47.000Z",
    "video_bytes": 81291,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-21_0220_01_chacabuco_una-motociclista-sufri-una-des.mp4",
-   "viral": false
-  },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-incendio-de-un-vehiculo-en.html|x": {
-   "actualizado": "2026-12-19T09:00:24.000Z",
-   "buffer_id": "",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-incendio-de-un-vehiculo-en.html|x",
-   "creado": "2026-12-19T02:20:19.000Z",
-   "dueAt": "",
-   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "vencido",
-   "generado": "2026-12-19T02:18:16.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-incendio-de-un-vehiculo-en.html",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-camioneta-chevrolet-se-prendio-fuego-esta-fbca33",
-   "noticia": "nota:chacabuco-una-camioneta-chevrolet-se-prendio-fuego-esta-fbca33",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Se prendió fuego una camioneta Chevrolet esta madrugada en Chacabuco\n\nUna camioneta Chevrolet terminó envuelta en llamas durante la madrugada de este martes en la esquina de Pringles y Combatientes de Malvinas, en Chacabuco.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-una-camioneta-chevrolet-se-prendio-fuego-esta-fbca33",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Se prendió fuego una camioneta Chevrolet esta madrugada en Chacabuco",
-   "urgente": false,
-   "vence": "2026-12-19T04:18:16.000Z",
-   "video_bytes": 78417,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-19_0135_08_chacabuco_se-prendi-fuego-una-camioneta-.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html|x": {
@@ -10660,18 +10606,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b25877b81f4f96425e42181",
-   "clave": "entrevistas:job00437|x",
-   "cuando": "2026-12-18T19:20:27.000Z",
-   "dueAt": "2026-12-18T19:22:47.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00438",
-   "cuando": "2026-12-18T20:00:33.000Z",
-   "evento": "entrevista_aprobada"
-  },
   {
    "clave": "entrevistas:job00438|x",
    "cuando": "2026-12-18T20:00:41.000Z",
@@ -14814,6 +14748,18 @@
    "cuando": "2026-12-29T02:40:20.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2137736381233274891"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/28/27732-un-utilitario-fiat-se-incendio-en-calle-alberdi-y-sufrio-importantes-danos|x",
+   "cuando": "2026-12-29T09:00:37.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html|x",
+   "cuando": "2026-12-29T09:00:37.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
   }
  ],
  "tandas": {
@@ -15124,8 +15070,6 @@
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob": "2026-12-10T02:20:15.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel": "2026-12-12T02:20:12.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/349975-murio-un-hombre-de-76-anos-tras-un-enfrentamiento": "2026-12-27T02:40:16.000Z",
-  "policiales:https://www.diariolamanana.com.ar/nota-motociclista-gravemente-herido-tras-choque-en-av--25-de-mayo-157171": "2026-11-29T09:00:17.000Z",
-  "policiales:https://www.junindigital.com/policiales/2026-11-28-10-12-0-volco-una-camioneta-sobre-la-ruta-7-a-metros-del-acceso-a-chacabuco": "2026-11-29T09:00:17.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales": "2026-12-08T02:20:15.000Z",
   "policiales:https://www.lamanana.com.ar/mecheras-esclarecieron-un-hurto-en-una-perfumeria/": "2026-12-20T02:20:19.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/11/29/bragado-se-quedo-dormida-con-un-cigarrillo-encendido-e-incendio-su-casa/": "2026-11-30T09:00:17.000Z",
