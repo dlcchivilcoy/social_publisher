@@ -895,6 +895,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00467.mp4",
    "youtube_url": "https://youtu.be/chC_3JX7QTs"
   },
+  "entrevistas:job00468": {
+   "descripcion": "El ingeniero Néstor Estévez, asesor de la Cooperativa Granjeros Unidos Chacabuco, analizó el panorama agrícola para Chivilcoy y la región. Explicó cómo el adelanto de siembra y las lluvias benefician al maíz en plena floración.",
+   "duracion_seg": null,
+   "entrevistado": "Néstor Estévez",
+   "generado": "2026-12-29T20:20:20.000Z",
+   "id": "entrevistas:job00468",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Néstor Estévez: El maíz puede ser la estrella este año",
+   "urgente": false,
+   "video_bytes": 14307555,
+   "video_mb": 13.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00468.mp4",
+   "youtube_url": "https://youtu.be/vK6BGijBWNE"
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": {
    "categoria": "accidente_vial",
    "descripcion": "Ocurrió en la noche del 24 de diciembre en la calle Pellegrini. La víctima fue hospitalizada.",
@@ -7084,6 +7105,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00467.mp4",
    "viral": false
   },
+  "entrevistas:job00468|tiktok": {
+   "actualizado": "2026-12-29T20:20:20.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00468|tiktok",
+   "creado": "2026-12-29T20:20:20.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-29T20:20:20.000Z",
+   "id": "entrevistas:job00468",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Néstor Estévez: El maíz puede ser la estrella este año\n\nEl ingeniero Néstor Estévez, asesor de la Cooperativa Granjeros Unidos Chacabuco, analizó el panorama agrícola para Chivilcoy y la región. Explicó cómo el adelanto de siembra y las lluvias benefician al maíz en plena floración.\n\nhttps://youtu.be/vK6BGijBWNE\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Néstor Estévez: El maíz puede ser la estrella este año",
+   "urgente": false,
+   "vence": "2026-12-31T20:20:20.000Z",
+   "video_bytes": 14307555,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00468.mp4",
+   "viral": false
+  },
+  "entrevistas:job00468|x": {
+   "actualizado": "2026-12-29T20:20:28.000Z",
+   "buffer_id": "6b34160d83506ddadde88506",
+   "clave": "entrevistas:job00468|x",
+   "creado": "2026-12-29T20:20:20.000Z",
+   "dueAt": "2026-12-29T20:22:24.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-29T20:20:20.000Z",
+   "id": "entrevistas:job00468",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:estevez-estrella-maiz-nestor-puede",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Néstor Estévez: El maíz puede ser la estrella este año\n\nEl ingeniero Néstor Estévez, asesor de la Cooperativa Granjeros Unidos Chacabuco, analizó el panorama agrícola para Chivilcoy y la región.\n\nhttps://youtu.be/vK6BGijBWNE",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Néstor Estévez: El maíz puede ser la estrella este año",
+   "urgente": false,
+   "vence": "2026-12-29T22:20:20.000Z",
+   "video_bytes": 14307555,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00468.mp4",
+   "viral": false
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x": {
    "actualizado": "2026-12-25T02:40:21.000Z",
    "buffer_id": "6b2dd2e41190b2fe8469bdac",
@@ -12046,35 +12123,6 @@
  },
  "registro": [
   {
-   "clave": "web:86924f38-204b-492d-a3df-79df5534b4c6|x",
-   "cuando": "2026-12-21T09:06:49.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b28ec2a3f4646b74e2664e1",
-   "clave": "web:86924f38-204b-492d-a3df-79df5534b4c6|x",
-   "cuando": "2026-12-21T09:06:54.000Z",
-   "dueAt": "2026-12-21T09:09:04.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b28ec2b30e66d73ec821122",
-   "clave": "web:646ae9ef-1fb1-4dd4-b8a6-afe704d344d0|x",
-   "cuando": "2026-12-21T09:06:54.000Z",
-   "dueAt": "2026-12-21T09:24:54.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b28ec2c82eed0c95fff67b5",
-   "clave": "web:29303d1b-0a8b-4f39-a3d3-cc14ae039939|x",
-   "cuando": "2026-12-21T09:06:54.000Z",
-   "dueAt": "2026-12-21T09:39:44.000Z",
-   "evento": "programado"
-  },
-  {
    "buffer_id": "6b28ec2c30e66d73ec821251",
    "clave": "web:34193e5f-283b-4a43-9ea9-d3566522fad8|x",
    "cuando": "2026-12-21T09:06:54.000Z",
@@ -16187,6 +16235,34 @@
    "cuando": "2026-12-29T20:00:43.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2137997875049054330"
+  },
+  {
+   "clave": "entrevistas:job00468",
+   "cuando": "2026-12-29T20:20:21.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00468|x",
+   "cuando": "2026-12-29T20:20:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00468|tiktok",
+   "cuando": "2026-12-29T20:20:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b34160d83506ddadde88506",
+   "clave": "entrevistas:job00468|x",
+   "cuando": "2026-12-29T20:20:29.000Z",
+   "dueAt": "2026-12-29T20:22:24.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -16267,7 +16343,6 @@
   "bot:video_claudia_my6j7zz04gyy_01.mp4": "2026-12-28T00:40:19.000Z",
   "bot:video_claudia_my8t7obdc1x5_01.mp4": "2026-12-29T15:00:28.000Z",
   "bot:video_claudia_my8u4tt7xwqz_01.mp4": "2026-12-29T16:40:19.000Z",
-  "bot:video_matias-zucchi_mx29ta5d6uxt_01.mp4": "2026-11-29T20:20:15.000Z",
   "bot:video_matias-zucchi_mx2dvdmkt1ei_01.mp4": "2026-11-29T22:20:22.000Z",
   "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": "2026-11-30T02:20:12.000Z",
   "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": "2026-11-30T18:40:13.000Z",
@@ -16392,6 +16467,7 @@
   "entrevistas:job00465": "2026-12-29T18:20:26.000Z",
   "entrevistas:job00466": "2026-12-29T19:00:27.000Z",
   "entrevistas:job00467": "2026-12-29T19:40:36.000Z",
+  "entrevistas:job00468": "2026-12-29T20:20:20.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
@@ -16668,7 +16744,6 @@
   "web:58595169-b095-4870-b2e7-ff4b382261cb": "2026-12-16T09:05:08.000Z",
   "web:589d13f5-5995-4fe9-ab48-beed09ce7376": "2026-12-08T09:20:17.000Z",
   "web:5a2bf40c-bff4-4f21-be9a-b88d978206c1": "2026-12-14T01:00:20.000Z",
-  "web:5aada20c-d99e-4653-98ee-bb06a636ad80": "2026-11-29T20:20:15.000Z",
   "web:5b06eb88-4850-4f85-b474-e967c2bfc186": "2026-12-28T09:07:02.000Z",
   "web:5c35f867-6719-4f2d-b0b6-464bcc162d64": "2026-12-07T09:03:19.000Z",
   "web:5cc6491b-8b43-499d-87aa-bcacd93b61dc": "2026-12-05T23:00:19.000Z",
