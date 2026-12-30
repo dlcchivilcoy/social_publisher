@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/12/2026 06:40 (hora AR) · ACTIVO
+Actualizado: 30/12/2026 07:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 30/12/2026 06:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 1 | 5 | 5 | 0 | 0 | 0 |
+| Notas web | X | 15 | 1 | 4 | 3 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,21 +27,15 @@ Actualizado: 30/12/2026 06:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (5 esperando)
+## Cola propia (3 esperando)
 - X · Notas web · Chivilcoy: El periodista y productor Facundo Sánchez analizó el presente del asc — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Racing cerró 2026 con una fiesta en el Grilon Arena: venció con autoridad a Arge — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Inician las obras en el Polideportivo de Avenida 84: “El objetivo es  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Juan Ignacio Rímola realizó un balance de Gimnasia y proyectó el nuev — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Dirigentes de CECOINSE analizaron la actualidad del comercio y la ind — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-30T01:20 depurado web:fad4c06f-ae4c-4a03-b411-54455b2cacf9|x de la web, a X solo van las notas del diario de la mañana
-- 2026-12-30T01:20 enviado bot:video_matias-zucchi_my9ay4pmstdw_01.mp4|tiktok 
-- 2026-12-30T02:20 recibido policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo- 
-- 2026-12-30T02:20 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/ 
 - 2026-12-30T02:20 programado policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo- 
 - 2026-12-30T02:40 enviado policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo- 
 - 2026-12-30T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -63,3 +57,7 @@ Actualizado: 30/12/2026 06:40 (hora AR) · ACTIVO
 - 2026-12-30T09:40 enviado web:103cfaf2-2110-4591-b08c-7d34aa64f5b6|x 
 - 2026-12-30T09:40 programado web:c7a5e48d-f841-4fab-8a67-717db2d93c74|x 
 - 2026-12-30T09:40 programado web:f5721844-f4fc-43fc-9c75-68de54506422|x 
+- 2026-12-30T10:00 depurado web:85e7c178-4d36-4885-8e20-f66e577cf706|x no está en el carrusel del diario de hoy
+- 2026-12-30T10:00 depurado web:c0276485-b800-4c79-a25c-19d4be5996da|x no está en el carrusel del diario de hoy (sacado de Buffer)
+- 2026-12-30T10:00 depurado web:f5721844-f4fc-43fc-9c75-68de54506422|x no está en el carrusel del diario de hoy (sacado de Buffer)
+- 2026-12-30T10:00 programado web:457b5ac1-b561-4e05-8a81-852e5cc67cb8|x 
