@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/12/2026 20:20 (hora AR) · ACTIVO
+Actualizado: 30/12/2026 20:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 30/12/2026 20:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 8 | 0 | 0 | 0 | 0 | 6 |
+| Notas web | X | 15 | 8 | 0 | 0 | 0 | 0 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -33,10 +33,6 @@ Actualizado: 30/12/2026 20:20 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-30T20:00 recibido entrevistas:job00472|tiktok 
-- 2026-12-30T20:00 enviado entrevistas:job00471|x 
-- 2026-12-30T20:00 programado entrevistas:job00472|x 
-- 2026-12-30T20:40 entrevista_aprobada entrevistas:job00473 
 - 2026-12-30T20:40 recibido entrevistas:job00473|x 
 - 2026-12-30T20:40 recibido entrevistas:job00473|tiktok 
 - 2026-12-30T20:40 programado entrevistas:job00473|x 
@@ -58,3 +54,7 @@ Actualizado: 30/12/2026 20:20 (hora AR) · ACTIVO
 - 2026-12-30T23:20 recibido web:852bfa22-71c5-48e6-807b-92b3464208f6|x 
 - 2026-12-30T23:20 depurado web:5c0edc55-2a2f-49bd-b0f5-ddef6e10f5a5|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-30T23:20 depurado web:852bfa22-71c5-48e6-807b-92b3464208f6|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-30T23:40 recibido web:f79004ba-57cc-4eb2-8aca-636df7a3cd54|x 
+- 2026-12-30T23:40 recibido web:bc38158e-af3b-416a-83a8-fdcf597bf2a4|x 
+- 2026-12-30T23:40 depurado web:f79004ba-57cc-4eb2-8aca-636df7a3cd54|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-30T23:40 depurado web:bc38158e-af3b-416a-83a8-fdcf597bf2a4|x de la web, a X solo van las notas del diario de la mañana

@@ -3791,6 +3791,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/puesta-en-valor-chivilcoy-emocion-y-memoria-barrial-la-parroquia",
    "volanta": "Puesta en valor"
   },
+  "web:bc38158e-af3b-416a-83a8-fdcf597bf2a4": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Esclarecieron el hurto a un almacén e identificaron a un menor Personal de la Policía Comunal y de la Sub DDI Chivilcoy esclareció un hurto ocurrido en un almacén ubicado en la intersección de la calle 94 y avenida Mitre. Según la denuncia, autores ignorados ingresaron al local tras abrir una ventana y sustrajeron $120.000 en cambio, sin ocasionar daños. A partir del análisis de cámaras de seguridad, se logró establecer la presunta autoría de un menor de 17 años. Además, se...",
+   "generado": "2026-12-30T23:22:15.793Z",
+   "id": "web:bc38158e-af3b-416a-83a8-fdcf597bf2a4",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_955f4346762143dda05064e27e677f43~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-esclarecieron-el-hurto-a-un-almacen-e",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Esclarecieron el hurto a un almacén e identificaron a un menor",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-esclarecieron-el-hurto-a-un-almacen-e",
+   "volanta": "Chivilcoy · Policiales"
+  },
   "web:be283bd9-37f3-41ce-b927-d1aaf1a56ff9": {
    "categoria": "",
    "descripcion": "Chivilcoy: Firmaron un convenio entre Bomberos y el Parque Industrial CHIVILCOY.– Convenio entre Bomberos y el Parque Industrial.",
@@ -4341,6 +4360,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/entrega-de-certificados-chivilcoy-club-de-ciencias-era-un-proyecto",
    "volanta": "Entrega de certificados"
+  },
+  "web:f79004ba-57cc-4eb2-8aca-636df7a3cd54": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Detuvieron a un joven con orden de captura por robo y daño CHIVILCOY.– En la jornada de este miércoles 30 de diciembre de 2026, personal de la Subestación de Policía de Moquehuá procedió a la detención de un hombre de 26 años sobre quien pesaba una orden de captura vigente. El operativo se llevó a cabo en la intersección de las calles Sargento Cabral e Hipólito Yrigoyen, en la localidad de Moquehuá. El detenido fue identificado como Bruno Francisque, de 26 años. Según se informó...",
+   "generado": "2026-12-30T23:27:09.783Z",
+   "id": "web:f79004ba-57cc-4eb2-8aca-636df7a3cd54",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_f11b75873d53466a813091d397763247~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-policiales-chivilcoy-detuvieron-a-un-joven-con-orden-de-1",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Detuvieron a un joven con orden de captura por robo y daño",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/moquehua-policiales-chivilcoy-detuvieron-a-un-joven-con-orden-de-1",
+   "volanta": "Moquehuá · Policiales"
   },
   "web:f8844c15-6441-45bb-9632-653694eeb397": {
    "categoria": "",
@@ -12346,6 +12384,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:bc38158e-af3b-416a-83a8-fdcf597bf2a4|x": {
+   "actualizado": "2026-12-30T23:40:32.000Z",
+   "buffer_id": "",
+   "clave": "web:bc38158e-af3b-416a-83a8-fdcf597bf2a4|x",
+   "creado": "2026-12-30T23:40:20.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-30T23:22:15.793Z",
+   "id": "web:bc38158e-af3b-416a-83a8-fdcf597bf2a4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-esclarecieron-el-hurto-a-un-almacen-e",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-esclarecieron-el-hurto-a-un-almacen-e",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Esclarecieron el hurto a un almacén e identificaron a un menor\n\nTras abrir una ventana, sustrajeron $120.000 en cambio de un local. Mediante cámaras de seguridad, la policía vinculó a un joven de 17 años con el hecho.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-esclarecieron-el-hurto-a-un-almacen-e",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Esclarecieron el hurto a un almacén e identificaron a un menor",
+   "urgente": false,
+   "vence": "2026-12-31T03:22:15.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:be283bd9-37f3-41ce-b927-d1aaf1a56ff9|x": {
    "actualizado": "2026-12-24T01:00:24.000Z",
    "buffer_id": "",
@@ -13255,6 +13320,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:f79004ba-57cc-4eb2-8aca-636df7a3cd54|x": {
+   "actualizado": "2026-12-30T23:40:32.000Z",
+   "buffer_id": "",
+   "clave": "web:f79004ba-57cc-4eb2-8aca-636df7a3cd54|x",
+   "creado": "2026-12-30T23:40:20.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-30T23:27:09.783Z",
+   "id": "web:f79004ba-57cc-4eb2-8aca-636df7a3cd54",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-policiales-chivilcoy-detuvieron-a-un-joven-con-orden-de-1",
+   "noticia": "nota:moquehua-policiales-chivilcoy-detuvieron-a-un-joven-con-orden-de-1",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Detuvieron a un joven con orden de captura por robo y daño\n\nhttps://www.diariolacampaña.com.ar/n/moquehua-policiales-chivilcoy-detuvieron-a-un-joven-con-orden-de-1",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Detuvieron a un joven con orden de captura por robo y daño",
+   "urgente": false,
+   "vence": "2026-12-31T03:27:09.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:f8844c15-6441-45bb-9632-653694eeb397|x": {
    "actualizado": "2026-12-30T12:00:33.000Z",
    "buffer_id": "6b34dae5ee76f8b08e6bbd7d",
@@ -13424,35 +13516,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "entrevistas:job00443|x",
-   "cuando": "2026-12-22T17:20:33.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00443|tiktok",
-   "cuando": "2026-12-22T17:20:33.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b2ab1638172c626b19d258c",
-   "clave": "entrevistas:job00443|x",
-   "cuando": "2026-12-22T17:20:35.000Z",
-   "dueAt": "2026-12-22T17:22:36.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00443|x",
-   "cuando": "2026-12-22T17:40:19.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2135425850208067866"
-  },
   {
    "clave": "entrevistas:job00444",
    "cuando": "2026-12-22T18:00:41.000Z",
@@ -17569,6 +17632,34 @@
    "cuando": "2026-12-30T23:20:23.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:f79004ba-57cc-4eb2-8aca-636df7a3cd54|x",
+   "cuando": "2026-12-30T23:40:27.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:bc38158e-af3b-416a-83a8-fdcf597bf2a4|x",
+   "cuando": "2026-12-30T23:40:32.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:f79004ba-57cc-4eb2-8aca-636df7a3cd54|x",
+   "cuando": "2026-12-30T23:40:32.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:bc38158e-af3b-416a-83a8-fdcf597bf2a4|x",
+   "cuando": "2026-12-30T23:40:32.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -18201,6 +18292,7 @@
   "web:b9350bb3-21ac-4f22-9a62-145f037067ba": "2026-12-22T09:07:33.000Z",
   "web:bb173b68-43bb-4728-b2d1-d290a4033829": "2026-12-10T09:03:36.000Z",
   "web:bb668a47-25c2-42e6-9e8e-694ed2cca19d": "2026-12-14T13:40:16.000Z",
+  "web:bc38158e-af3b-416a-83a8-fdcf597bf2a4": "2026-12-30T23:40:20.000Z",
   "web:bccbedfe-ebb3-467a-9b0f-edf1e9890d46": "2026-12-10T22:20:15.000Z",
   "web:be283bd9-37f3-41ce-b927-d1aaf1a56ff9": "2026-12-24T01:00:24.000Z",
   "web:be712d33-e5e3-4c34-a1b6-4b132c3e1ec6": "2026-12-12T02:20:12.000Z",
@@ -18291,6 +18383,7 @@
   "web:f5721844-f4fc-43fc-9c75-68de54506422": "2026-12-30T09:05:58.000Z",
   "web:f6399e45-51cc-43d1-99f7-de37b9440615": "2026-12-21T09:05:22.000Z",
   "web:f646bd84-e2c0-4b24-a62d-20817ca84db9": "2026-12-15T09:05:19.000Z",
+  "web:f79004ba-57cc-4eb2-8aca-636df7a3cd54": "2026-12-30T23:40:20.000Z",
   "web:f85232a0-d4e5-402b-aa69-1f25976f8c95": "2026-12-14T09:03:59.000Z",
   "web:f8844c15-6441-45bb-9632-653694eeb397": "2026-12-30T09:05:58.000Z",
   "web:f958f625-9ebb-4650-bef0-97429fd2547d": "2026-12-22T09:07:33.000Z",
