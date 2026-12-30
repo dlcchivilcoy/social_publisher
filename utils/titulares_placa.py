@@ -13,6 +13,7 @@ import json
 import os
 from datetime import date
 
+from utils import entidades
 from utils.logger import get_logger
 
 logger = get_logger("titulares_placa")
@@ -44,9 +45,10 @@ def compartido(titular: str, escribir, http=None, hoy: str = "") -> str:
                 logger.warning(f"[placa] no pude leer los titulares compartidos (HTTP {r.status_code})")
                 break
             if titulares.get(titular):
+                titulares[titular] = entidades.texto(titulares[titular])
                 logger.info(f"[placa] el mismo titular que en la otra red: «{titulares[titular]}»")
                 return titulares[titular]
-            propio = propio or escribir()
+            propio = propio or entidades.texto(escribir())
             titulares[titular] = propio
             cuerpo = {"message": "Titulares de placa [skip ci]", "branch": "main",
                       "content": base64.b64encode(json.dumps({"fecha": hoy, "titulares": titulares}, ensure_ascii=False,

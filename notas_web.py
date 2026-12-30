@@ -66,6 +66,8 @@ def _parse_docx(docx_path: Path) -> tuple[str, str, list[str]]:
     el carrusel: 1er párrafo corto = volanta; si no, el 1ro es el titular."""
     if docx_path.suffix.lower() == ".txt":
         raw = docx_path.read_text(encoding="utf-8", errors="replace")
+        from utils import entidades
+        raw = entidades.texto(raw)
         paras = [ln.strip() for ln in raw.splitlines() if ln.strip()]
         if not paras:
             return "", "", []

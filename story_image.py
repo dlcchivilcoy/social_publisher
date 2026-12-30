@@ -2953,3 +2953,9 @@ def compose_youtube_thumbnail(fondo_path: Path, gancho: str, keyword: str = "",
                          max_size=68, min_size=28, fill=(12, 12, 12), stroke=5,
                          stroke_fill=(255, 255, 255), max_lines=3)
     return _guardar_thumb(canvas, gancho, out_path)
+
+
+# 29/12/2026: ningún texto sale con las tildes en código («Moquehu&aacute;»). Va al final, con todo ya definido.
+from utils.entidades import limpiar_entradas  # noqa: E402
+
+limpiar_entradas(globals(), "compose_")

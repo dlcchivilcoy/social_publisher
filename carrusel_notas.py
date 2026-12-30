@@ -1102,7 +1102,8 @@ def _parse_nota(docx_path):
     (kicker/categoría) y hay más párrafos, es volanta y el segundo es el titular;
     si el primero es largo, NO hay volanta y ese primer párrafo es el titular."""
     from docx import Document
-    paras = [p.text.strip() for p in Document(str(docx_path)).paragraphs if p.text.strip()]
+    from utils import entidades
+    paras = [entidades.texto(p.text).strip() for p in Document(str(docx_path)).paragraphs if p.text.strip()]
     if not paras:
         return "", "", []
     es_volanta = len(paras) >= 2 and (len(paras[0]) <= 55 or len(paras[0].split()) <= 7)

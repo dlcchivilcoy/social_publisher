@@ -21,6 +21,7 @@ from pathlib import Path
 import requests
 
 from utils.config import get
+from utils import entidades
 from utils.logger import get_logger
 
 logger = get_logger("gemini")
@@ -173,6 +174,18 @@ def _generate(model: str, payload: dict, key: str = "", timeout: int = 120, key_
         raise RuntimeError(f"Gemini {r.status_code if r is not None else '???'}: "
                            f"{r.text[:300] if r is not None else ''}")
     _log_consumo(m, r)
+    return _sin_entidades(r)
+
+
+def _sin_entidades(r):
+    """29/12/2026: Gemini a veces escribe «Moquehu&aacute;». Se convierte acá, para todos los que lo usan."""
+    try:
+        datos = r.json()
+        if entidades.respuesta_gemini(datos):
+            r._content, r.encoding = json.dumps(datos).encode("utf-8"), "utf-8"
+            logger.warning("Gemini devolvió tildes o signos en código web (&aacute;…): los convertí.")
+    except Exception as e:  # noqa: BLE001 — antes de publicar hay otra red
+        logger.debug(f"No pude revisar las tildes de la respuesta: {e}")
     return r
 
 

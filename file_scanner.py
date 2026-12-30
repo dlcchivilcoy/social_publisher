@@ -128,7 +128,8 @@ def _read_docx(path: Path) -> dict:
     Devuelve también volanta, titular y cuerpo por separado.
     """
     doc = Document(str(path))
-    paras = [p.text.strip() for p in doc.paragraphs if p.text.strip()]
+    from utils import entidades
+    paras = [entidades.texto(p.text).strip() for p in doc.paragraphs if p.text.strip()]
     if not paras:
         return {"title": path.stem, "body": "", "volanta": "", "titular": "", "cuerpo": ""}
     volanta = paras[0]

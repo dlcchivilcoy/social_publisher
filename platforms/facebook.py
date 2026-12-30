@@ -456,3 +456,9 @@ def _alcance_posteo(post_id: str, token: str) -> int:
         return int(datos[0]["values"][0].get("value") or 0) if datos and datos[0].get("values") else 0
     except Exception:  # noqa: BLE001
         return 0
+
+
+# 29/12/2026: ningún texto sale con las tildes en código («Moquehu&aacute;»). Va al final, con todo ya definido.
+from utils.entidades import limpiar_entradas  # noqa: E402
+
+limpiar_entradas(globals(), "publish", "comment")

@@ -962,3 +962,9 @@ def media_insights(media_id: str) -> dict:
     except Exception as e:  # noqa: BLE001
         logger.warning(f"[ig insights] {media_id}: {e}")
     return out
+
+
+# 29/12/2026: ningún texto sale con las tildes en código («Moquehu&aacute;»). Va al final, con todo ya definido.
+from utils.entidades import limpiar_entradas  # noqa: E402
+
+limpiar_entradas(globals(), "publish")
