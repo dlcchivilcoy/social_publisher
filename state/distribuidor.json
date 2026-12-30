@@ -3643,6 +3643,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/handball-chivilcoy-24-fiesta-anual-una-noche-de-emociones-premios",
    "volanta": "Handball"
   },
+  "web:c528d82d-a0eb-4cb5-8d08-9e9773bfdccd": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: El Municipio concretó la última entrega del año de subsidios a clubes CHIVILCOY.– El Municipio concretó la última entrega del año de subsidios a entidades deportivas por más de $15 millones. En el predio del Club Florencio Varela, el intendente municipal, acompañado por funcionarios de su gabinete, encabezó la última entrega del año de los subsidios mensuales destinados a las entidades deportivas locales, correspondientes al mes de diciembre. En esta oportunidad, fueron 31 las...",
+   "generado": "2026-12-30T00:07:10.824Z",
+   "id": "web:c528d82d-a0eb-4cb5-8d08-9e9773bfdccd",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_c1ed383186dd43129e7586123d128a68~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-municipio-concreto-la-ultima-entrega",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El Municipio concretó la última entrega del año de subsidios a clubes",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-el-municipio-concreto-la-ultima-entrega",
+   "volanta": "Chivilcoy · Deportes"
+  },
   "web:c62fee8f-7735-472b-b83b-3d1976037826": {
    "categoria": "",
    "descripcion": "Germán Sosa regresa a Independiente de Chivilcoy tras diez años Independiente de Chivilcoy anunció el retorno de Germán Sosa. El delantero se volverá a poner la camiseta del Rojo por tercera vez en su carrera, siendo su primer ciclo en 2010 y el segundo en 2016. Finalmente, tras diez años, volverá a la institución. El delantero de 36 años viene de marcar cuatro goles en 25 partidos (nueve de ellos como titular) con la camiseta de Alvarado de Mar del Plata. Según expresó el comunicado del club...",
@@ -11539,6 +11558,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:c528d82d-a0eb-4cb5-8d08-9e9773bfdccd|x": {
+   "actualizado": "2026-12-30T00:20:22.000Z",
+   "buffer_id": "",
+   "clave": "web:c528d82d-a0eb-4cb5-8d08-9e9773bfdccd|x",
+   "creado": "2026-12-30T00:20:20.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-30T00:07:10.824Z",
+   "id": "web:c528d82d-a0eb-4cb5-8d08-9e9773bfdccd",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-municipio-concreto-la-ultima-entrega",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-el-municipio-concreto-la-ultima-entrega",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: El Municipio concretó la última entrega del año de subsidios a clubes\n\nEl intendente encabezó la entrega de aportes mensuales a entidades deportivas locales en el Club Florencio Varela. La suma supera los $15 millones.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-municipio-concreto-la-ultima-entrega",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: El Municipio concretó la última entrega del año de subsidios a clubes",
+   "urgente": false,
+   "vence": "2026-12-30T04:07:10.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:c62fee8f-7735-472b-b83b-3d1976037826|x": {
    "actualizado": "2026-12-26T22:20:19.000Z",
    "buffer_id": "",
@@ -12344,20 +12390,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:0415f94d-b9a9-4b77-9099-87913cb791a8|x",
-   "cuando": "2026-12-21T13:40:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2134995993552670727"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x",
-   "cuando": "2026-12-21T15:00:37.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
   {
    "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|tiktok",
    "cuando": "2026-12-21T15:00:39.000Z",
@@ -16493,6 +16525,20 @@
    "cuando": "2026-12-30T00:00:35.000Z",
    "dueAt": "2026-12-30T00:03:07.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:c528d82d-a0eb-4cb5-8d08-9e9773bfdccd|x",
+   "cuando": "2026-12-30T00:20:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:c528d82d-a0eb-4cb5-8d08-9e9773bfdccd|x",
+   "cuando": "2026-12-30T00:20:22.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -17146,6 +17192,7 @@
   "web:c3e27c9a-3425-4ab9-bee0-8e1b18dff985": "2026-12-17T09:05:55.000Z",
   "web:c4b860eb-8384-4680-8d24-d7853d5bd152": "2026-12-05T23:40:24.000Z",
   "web:c4bc0d19-3885-4c18-8cca-46fefe1a76e6": "2026-12-10T09:03:36.000Z",
+  "web:c528d82d-a0eb-4cb5-8d08-9e9773bfdccd": "2026-12-30T00:20:20.000Z",
   "web:c5b04ac6-c15f-4e18-ba6b-84d4602024ed": "2026-12-18T09:06:29.000Z",
   "web:c62fee8f-7735-472b-b83b-3d1976037826": "2026-12-26T22:20:17.000Z",
   "web:c68500bb-06c4-428a-8cbb-c13aa3b27944": "2026-12-17T09:05:55.000Z",
