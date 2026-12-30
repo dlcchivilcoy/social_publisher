@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/12/2026 07:40 (hora AR) · ACTIVO
+Actualizado: 30/12/2026 08:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 30/12/2026 07:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 3 | 4 | 1 | 0 | 0 | 3 |
+| Notas web | X | 15 | 3 | 5 | 0 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,14 +27,12 @@ Actualizado: 30/12/2026 07:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- X · Notas web · Chivilcoy: El periodista y productor Facundo Sánchez analizó el presente del asc — espera su momento (se programa cerca de la hora en que sale en las otras redes)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-30T09:06 recibido web:e039b142-f263-4fd2-885e-c0115f0f3311|x 
 - 2026-12-30T09:06 recibido web:f8844c15-6441-45bb-9632-653694eeb397|x 
 - 2026-12-30T09:06 recibido web:457b5ac1-b561-4e05-8a81-852e5cc67cb8|x 
 - 2026-12-30T09:06 recibido web:c7a5e48d-f841-4fab-8a67-717db2d93c74|x 
@@ -59,3 +57,4 @@ Actualizado: 30/12/2026 07:40 (hora AR) · ACTIVO
 - 2026-12-30T10:40 enviado web:947e9f60-e6ad-442f-9bf8-c26e1b004c7e|x 
 - 2026-12-30T10:40 enviado web:da09348b-ecaa-4610-9e14-36756e3516ff|x 
 - 2026-12-30T10:40 programado web:e039b142-f263-4fd2-885e-c0115f0f3311|x 
+- 2026-12-30T11:00 programado web:b2ccf5b2-70a0-4995-bd68-fc2e3f3a1135|x 

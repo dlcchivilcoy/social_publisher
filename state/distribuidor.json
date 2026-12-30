@@ -11597,14 +11597,14 @@
    "viral": false
   },
   "web:b2ccf5b2-70a0-4995-bd68-fc2e3f3a1135|x": {
-   "actualizado": "2026-12-30T09:05:58.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-30T11:00:40.000Z",
+   "buffer_id": "6b34e4592d966fc1e38e9599",
    "clave": "web:b2ccf5b2-70a0-4995-bd68-fc2e3f3a1135|x",
    "creado": "2026-12-30T09:05:58.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-30T12:10:28.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-30T09:04:16.615Z",
    "id": "web:b2ccf5b2-70a0-4995-bd68-fc2e3f3a1135",
    "ig_hora": "2026-12-30T12:10:39.000Z",
@@ -12859,14 +12859,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x",
-   "cuando": "2026-12-22T02:20:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "policiales"
-  },
   {
    "buffer_id": "6b29de698ce2727aa1143303",
    "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x",
@@ -17015,6 +17007,13 @@
    "clave": "web:e039b142-f263-4fd2-885e-c0115f0f3311|x",
    "cuando": "2026-12-30T10:40:22.000Z",
    "dueAt": "2026-12-30T11:55:41.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b34e4592d966fc1e38e9599",
+   "clave": "web:b2ccf5b2-70a0-4995-bd68-fc2e3f3a1135|x",
+   "cuando": "2026-12-30T11:00:41.000Z",
+   "dueAt": "2026-12-30T12:10:28.000Z",
    "evento": "programado"
   }
  ],
