@@ -1021,6 +1021,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00472.mp4",
    "youtube_url": "https://youtu.be/9IbCQdUFYao"
   },
+  "entrevistas:job00473": {
+   "descripcion": "El Defensor del Pueblo bonaerense, Walter Martello, dialogó para Chivilcoy sobre los amparos judiciales contra la ley de apuestas y el respaldo de la Iglesia para frenar el acceso de menores. Mirá sus declaraciones completas.",
+   "duracion_seg": null,
+   "entrevistado": "Walter Martello",
+   "generado": "2026-12-30T20:40:18.000Z",
+   "id": "entrevistas:job00473",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Walter Martello: restricciones al juego online y menores",
+   "urgente": false,
+   "video_bytes": 12610949,
+   "video_mb": 12.0,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00473.mp4",
+   "youtube_url": "https://youtu.be/cZnA5OAsXWo"
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": {
    "categoria": "accidente_vial",
    "descripcion": "Ocurrió en la noche del 24 de diciembre en la calle Pellegrini. La víctima fue hospitalizada.",
@@ -4149,25 +4170,6 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/fuerza-patria-rechazo-a-la-ordenanza-fiscal-2027-una-tasa-se-cobra-a",
    "volanta": "Fuerza Patria"
-  },
-  "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de": {
-   "categoria": "",
-   "descripcion": "Un joven murió tras chocar un auto y un camión sobre la ruta 5 A las 5:50 horas de la mañana de hoy domingo se produjo un lamentable siniestro vial sobre el trazado de la RUTA 5, en jurisdicción del partido de Suipacha. El hecho ocurrió a la altura del kilómetro 128,100, frente al predio de la Sociedad Rural, donde colisionaron un automóvil y un camión con el trágico saldo de un joven suipachense fallecido. Allí, un camión Mercedes-Benz Atego 1726, color blanco, dominio AD952JS, con caja...",
-   "generado": "2026-12-20T20:36:23.247Z",
-   "id": "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de",
-   "imagen_url": "https://static.wixstatic.com/media/82cea5_3f76b81a20a04cccb307f22803949bd7~mv2.jpg",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/suipacha-accidente-un-joven-murio-tras-chocar-un-auto-y-un-camion",
-   "origen": "web",
-   "plataformas": [
-    "x"
-   ],
-   "prioridad": 6,
-   "solo_finde": false,
-   "tipo": "nota",
-   "titulo": "Un joven murió tras chocar un auto y un camión sobre la ruta 5",
-   "urgente": false,
-   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/suipacha-accidente-un-joven-murio-tras-chocar-un-auto-y-un-camion",
-   "volanta": "Suipacha · Accidente"
   },
   "web:eb1efc77-88c7-4c62-ab86-62ac9a43b506": {
    "categoria": "",
@@ -7918,6 +7920,62 @@
    "vence": "2026-12-30T22:00:26.000Z",
    "video_bytes": 22394439,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00472.mp4",
+   "viral": false
+  },
+  "entrevistas:job00473|tiktok": {
+   "actualizado": "2026-12-30T20:40:18.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00473|tiktok",
+   "creado": "2026-12-30T20:40:18.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-30T20:40:18.000Z",
+   "id": "entrevistas:job00473",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Walter Martello: restricciones al juego online y menores\n\nEl Defensor del Pueblo bonaerense, Walter Martello, dialogó para Chivilcoy sobre los amparos judiciales contra la ley de apuestas y el respaldo de la Iglesia para frenar el acceso de menores. Mirá sus declaraciones completas.\n\nhttps://youtu.be/cZnA5OAsXWo\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Walter Martello: restricciones al juego online y menores",
+   "urgente": false,
+   "vence": "2027-01-01T20:40:18.000Z",
+   "video_bytes": 12610949,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00473.mp4",
+   "viral": false
+  },
+  "entrevistas:job00473|x": {
+   "actualizado": "2026-12-30T20:40:21.000Z",
+   "buffer_id": "6b356c36bb0f54f22d800842",
+   "clave": "entrevistas:job00473|x",
+   "creado": "2026-12-30T20:40:18.000Z",
+   "dueAt": "2026-12-30T20:42:00.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-30T20:40:18.000Z",
+   "id": "entrevistas:job00473",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:juego-martello-menores-online-restricciones-walter",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Walter Martello: restricciones al juego online y menores\n\nEl Defensor del Pueblo bonaerense habló sobre los amparos contra la ley de apuestas y el apoyo de la Iglesia para frenar el acceso de menores. Mirá sus declaraciones completas.\n\nhttps://youtu.be/cZnA5OAsXWo",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Walter Martello: restricciones al juego online y menores",
+   "urgente": false,
+   "vence": "2026-12-30T22:40:18.000Z",
+   "video_bytes": 12610949,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00473.mp4",
    "viral": false
   },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x": {
@@ -12917,33 +12975,6 @@
    "video_url": "",
    "viral": false
   },
-  "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de|x": {
-   "actualizado": "2026-12-20T20:40:21.000Z",
-   "buffer_id": "",
-   "clave": "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de|x",
-   "creado": "2026-12-20T20:40:19.000Z",
-   "dueAt": "",
-   "error": "de la web, a X solo van las notas del diario de la mañana",
-   "estado": "descartado",
-   "generado": "2026-12-20T20:36:23.247Z",
-   "id": "web:e9f0f4ac-e5a4-4817-a5b6-0a945b8ee4de",
-   "intentos": 0,
-   "link": "",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/suipacha-accidente-un-joven-murio-tras-chocar-un-auto-y-un-camion",
-   "noticia": "nota:suipacha-accidente-un-joven-murio-tras-chocar-un-auto-y-un-camion",
-   "origen": "web",
-   "plataforma": "x",
-   "prioridad": 6,
-   "texto": "Un joven murió tras chocar un auto y un camión sobre la ruta 5\n\nEl siniestro ocurrió a la altura del kilómetro 128,100, en Suipacha, frente a la Sociedad Rural. La colisión dejó como saldo a una persona de esa localidad fallecida.\n\nhttps://www.diariolacampaña.com.ar/n/suipacha-accidente-un-joven-murio-tras-chocar-un-auto-y-un-camion",
-   "texto_v": 2,
-   "tipo": "nota",
-   "titulo": "Un joven murió tras chocar un auto y un camión sobre la ruta 5",
-   "urgente": false,
-   "vence": "2026-12-21T00:36:23.000Z",
-   "video_bytes": 0,
-   "video_url": "",
-   "viral": false
-  },
   "web:eb1efc77-88c7-4c62-ab86-62ac9a43b506|x": {
    "actualizado": "2026-12-29T10:00:31.000Z",
    "buffer_id": "6b3380035a6ad1030a3a35da",
@@ -13329,32 +13360,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:edaed8e9-e586-4bdf-9cab-df696989b238|x",
-   "cuando": "2026-12-22T10:00:24.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
-  {
-   "buffer_id": "6b2a4a39273c707208f9f626",
-   "clave": "web:79c9a373-dd84-4b3d-a793-47a007f18cf2|x",
-   "cuando": "2026-12-22T10:00:25.000Z",
-   "dueAt": "2026-12-22T11:27:59.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b2a4ee24574ea9215573730",
-   "clave": "web:ede287d9-edfa-4b31-8115-ecb4e2ad107e|x",
-   "cuando": "2026-12-22T10:20:18.000Z",
-   "dueAt": "2026-12-22T11:42:29.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:1bd6bec4-adbe-44bc-8ce4-abd21542bdd0|x",
-   "cuando": "2026-12-22T10:40:33.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2135313711690584285"
-  },
   {
    "clave": "web:2c1d9bfe-ca2a-427e-b4e9-3001aae2c4c1|x",
    "cuando": "2026-12-22T10:40:33.000Z",
@@ -17465,6 +17470,34 @@
    "cuando": "2026-12-30T20:00:44.000Z",
    "dueAt": "2026-12-30T20:02:56.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "entrevistas:job00473",
+   "cuando": "2026-12-30T20:40:19.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00473|x",
+   "cuando": "2026-12-30T20:40:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00473|tiktok",
+   "cuando": "2026-12-30T20:40:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b356c36bb0f54f22d800842",
+   "clave": "entrevistas:job00473|x",
+   "cuando": "2026-12-30T20:40:23.000Z",
+   "dueAt": "2026-12-30T20:42:00.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17666,6 +17699,7 @@
   "entrevistas:job00470": "2026-12-30T18:20:19.000Z",
   "entrevistas:job00471": "2026-12-30T19:20:22.000Z",
   "entrevistas:job00472": "2026-12-30T20:00:26.000Z",
+  "entrevistas:job00473": "2026-12-30T20:40:18.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
