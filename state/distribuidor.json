@@ -12698,14 +12698,14 @@
    "viral": false
   },
   "web:f8844c15-6441-45bb-9632-653694eeb397|x": {
-   "actualizado": "2026-12-30T09:05:58.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-30T10:20:20.000Z",
+   "buffer_id": "6b34dae5ee76f8b08e6bbd7d",
    "clave": "web:f8844c15-6441-45bb-9632-653694eeb397|x",
    "creado": "2026-12-30T09:05:58.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-30T11:40:22.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-30T09:04:07.581Z",
    "id": "web:f8844c15-6441-45bb-9632-653694eeb397",
    "ig_hora": "2026-12-30T11:40:39.000Z",
@@ -12857,14 +12857,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|tiktok",
-   "cuando": "2026-12-22T01:00:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
   {
    "clave": "web:155f0287-c874-439b-8990-af5a64323eb8|x",
    "cuando": "2026-12-22T01:00:31.000Z",
@@ -17016,6 +17008,13 @@
    "clave": "web:457b5ac1-b561-4e05-8a81-852e5cc67cb8|x",
    "cuando": "2026-12-30T10:00:33.000Z",
    "dueAt": "2026-12-30T11:25:11.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b34dae5ee76f8b08e6bbd7d",
+   "clave": "web:f8844c15-6441-45bb-9632-653694eeb397|x",
+   "cuando": "2026-12-30T10:20:21.000Z",
+   "dueAt": "2026-12-30T11:40:22.000Z",
    "evento": "programado"
   }
  ],
