@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/12/2026 06:07 (hora AR) · ACTIVO
+Actualizado: 30/12/2026 06:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 30/12/2026 06:07 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 0 | 3 | 8 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 4 | 7 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,7 +27,7 @@ Actualizado: 30/12/2026 06:07 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (8 esperando)
+## Cola propia (7 esperando)
 - X · Notas web · Chivilcoy: El periodista y productor Facundo Sánchez analizó el presente del asc — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Racing cerró 2026 con una fiesta en el Grilon Arena: venció con autoridad a Arge — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Inician las obras en el Polideportivo de Avenida 84: “El objetivo es  — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -35,13 +35,11 @@ Actualizado: 30/12/2026 06:07 (hora AR) · ACTIVO
 - X · Notas web · Chivilcoy conmemoró los 181 años de su creación institucional — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Dirigentes de CECOINSE analizaron la actualidad del comercio y la ind — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · “Hoy la Provincia de Buenos Aires es el único estamento que financia obras estru — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Chivilcoy: Recategorizaciones municipales: Caselles y Felice con opiniones disti — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-30T00:00 programado bot:video_matias-zucchi_my9ay4pmstdw_01.mp4|tiktok 
 - 2026-12-30T00:20 recibido web:c528d82d-a0eb-4cb5-8d08-9e9773bfdccd|x 
 - 2026-12-30T00:20 depurado web:c528d82d-a0eb-4cb5-8d08-9e9773bfdccd|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-30T01:20 recibido web:fad4c06f-ae4c-4a03-b411-54455b2cacf9|x 
@@ -66,3 +64,4 @@ Actualizado: 30/12/2026 06:07 (hora AR) · ACTIVO
 - 2026-12-30T09:07 programado web:103cfaf2-2110-4591-b08c-7d34aa64f5b6|x 
 - 2026-12-30T09:07 programado web:da09348b-ecaa-4610-9e14-36756e3516ff|x 
 - 2026-12-30T09:07 programado web:947e9f60-e6ad-442f-9bf8-c26e1b004c7e|x 
+- 2026-12-30T09:20 programado web:c0276485-b800-4c79-a25c-19d4be5996da|x 
