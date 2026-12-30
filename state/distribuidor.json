@@ -18,7 +18,7 @@
     "sent": 8
    },
    "pausado": false,
-   "visto": "2026-12-30T01:20:23.000Z"
+   "visto": "2026-12-30T02:40:17.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 18
    },
    "pausado": false,
-   "visto": "2026-12-30T01:20:23.000Z"
+   "visto": "2026-12-30T02:40:17.000Z"
   }
  },
  "contenidos": {
@@ -7461,18 +7461,19 @@
    "viral": false
   },
   "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/|x": {
-   "actualizado": "2026-12-30T02:20:22.000Z",
+   "actualizado": "2026-12-30T02:40:17.000Z",
    "buffer_id": "6b346a67131484acae48dbef",
    "clave": "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/|x",
    "creado": "2026-12-30T02:20:20.000Z",
    "dueAt": "2026-12-30T02:23:26.000Z",
+   "enviado": "2026-12-30T02:23:33.401Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-30T02:03:30.000Z",
    "id": "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138098635044700388",
    "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-danos-caida-de-arboles-y-cortes-de-luz-por-el-temporal-5f29b9",
    "noticia": "nota:bragado-danos-caida-de-arboles-y-cortes-de-luz-por-el-temporal-5f29b9",
    "origen": "policiales",
@@ -12546,14 +12547,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00440|tiktok",
-   "cuando": "2026-12-21T17:00:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "buffer_id": "6b295b35187740d85a3555c3",
    "clave": "entrevistas:job00440|x",
    "cuando": "2026-12-21T17:00:41.000Z",
@@ -16695,6 +16688,12 @@
    "cuando": "2026-12-30T02:20:23.000Z",
    "dueAt": "2026-12-30T02:23:26.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/|x",
+   "cuando": "2026-12-30T02:40:17.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138098635044700388"
   }
  ],
  "tandas": {
@@ -16732,7 +16731,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-30",
- "ultima_sync": "2026-12-30T01:20:23.000Z",
+ "ultima_sync": "2026-12-30T02:40:17.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -16933,7 +16932,6 @@
   "policiales:https://unoarrecifes.com/informe-sobre-el-temporal-en-salto-rio-estable-y-sin-evacuados/": "2026-12-23T02:40:16.000Z",
   "policiales:https://www.25digital.com.ar/index.php/2026/12/14/secuestraron-cinco-motocicletas-y-aprehendieron-a-un-hombre-por-presunta-tenencia-de-estupefacientes/": "2026-12-15T09:00:23.000Z",
   "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/": "2026-12-11T02:20:15.000Z",
-  "policiales:https://www.bragadoinforma.com.ar/nota/31250/tercer-auto-incendiado-durante-el-fin-de-semana.html": "2026-11-30T02:40:15.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31263/siniestro-vial-bajo-la-lluvia-en-alem-y-espana-un-motociclista-trasladado-al-hospital.html": "2026-12-02T02:40:15.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31278/se-incendio-un-auto-en-la-ruta-5-en-el-que-viajaba-la-directora-de-desarrollo-social-junto-a-profesionales-del-area.html": "2026-12-04T02:20:14.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31289/accidente-en-ruta-46-un-peugeot-207-termino-en-una-cuneta-tras-un-despiste.html": "2026-12-06T02:40:21.000Z",

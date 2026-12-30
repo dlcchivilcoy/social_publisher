@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/12/2026 23:20 (hora AR) · ACTIVO
+Actualizado: 29/12/2026 23:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 29/12/2026 23:20 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 6 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 2 | 0 | 0 | 0 | 0 | 1 |
-| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 1 | 0 | 1 | 0 | 0 | 0 |
 | Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 12 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -34,7 +34,6 @@ Actualizado: 29/12/2026 23:20 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-29T21:20 enviado entrevistas:job00468|x 
 - 2026-12-29T22:00 recibido web:0e9b5ae4-e1c3-4643-b92c-7d5dba58f979|x 
 - 2026-12-29T22:00 recibido web:096990fb-77aa-435e-9b9b-0310a4f01bc7|x 
 - 2026-12-29T22:00 depurado web:0e9b5ae4-e1c3-4643-b92c-7d5dba58f979|x de la web, a X solo van las notas del diario de la mañana
@@ -59,3 +58,4 @@ Actualizado: 29/12/2026 23:20 (hora AR) · ACTIVO
 - 2026-12-30T02:20 recibido policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo- 
 - 2026-12-30T02:20 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/ 
 - 2026-12-30T02:20 programado policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo- 
+- 2026-12-30T02:40 enviado policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo- 
