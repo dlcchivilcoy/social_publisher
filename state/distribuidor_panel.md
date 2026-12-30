@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/12/2026 14:00 (hora AR) · ACTIVO
+Actualizado: 30/12/2026 14:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,16 +27,13 @@ Actualizado: 30/12/2026 14:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Recortes de entrevistas · Silvia González: solo 7 de 300 condenados viales asumieron la culpa — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-30T09:06 recibido web:da09348b-ecaa-4610-9e14-36756e3516ff|x 
-- 2026-12-30T09:06 recibido web:f5721844-f4fc-43fc-9c75-68de54506422|x 
-- 2026-12-30T09:06 recibido web:103cfaf2-2110-4591-b08c-7d34aa64f5b6|x 
-- 2026-12-30T09:07 recibido web:c0276485-b800-4c79-a25c-19d4be5996da|x 
 - 2026-12-30T09:07 programado web:103cfaf2-2110-4591-b08c-7d34aa64f5b6|x 
 - 2026-12-30T09:07 programado web:da09348b-ecaa-4610-9e14-36756e3516ff|x 
 - 2026-12-30T09:07 programado web:947e9f60-e6ad-442f-9bf8-c26e1b004c7e|x 
@@ -58,3 +55,7 @@ Actualizado: 30/12/2026 14:00 (hora AR) · ACTIVO
 - 2026-12-30T12:00 enviado web:e039b142-f263-4fd2-885e-c0115f0f3311|x 
 - 2026-12-30T12:00 enviado web:f8844c15-6441-45bb-9632-653694eeb397|x 
 - 2026-12-30T13:20 enviado web:b2ccf5b2-70a0-4995-bd68-fc2e3f3a1135|x 
+- 2026-12-30T17:20 entrevista_aprobada entrevistas:job00469 
+- 2026-12-30T17:20 recibido entrevistas:job00469|x 
+- 2026-12-30T17:20 recibido entrevistas:job00469|tiktok 
+- 2026-12-30T17:20 programado entrevistas:job00469|x 
