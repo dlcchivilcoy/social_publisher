@@ -979,6 +979,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00470.mp4",
    "youtube_url": "https://youtu.be/VSzRliSPIes"
   },
+  "entrevistas:job00471": {
+   "descripcion": "La concejal Yanila Cofré cruzó al Ejecutivo de Chivilcoy por la falta de diálogo para implementar la guardia veterinaria tras el rechazo del proyecto en el Concejo Deliberante.",
+   "duracion_seg": null,
+   "entrevistado": "Yanila Cofré",
+   "generado": "2026-12-30T19:20:22.000Z",
+   "id": "entrevistas:job00471",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Yanila Cofré: \"Para el oficialismo todo es imposible\"",
+   "urgente": false,
+   "video_bytes": 30811648,
+   "video_mb": 29.4,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00471.mp4",
+   "youtube_url": "https://youtu.be/VRXQ4_uGVaY"
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": {
    "categoria": "accidente_vial",
    "descripcion": "Ocurrió en la noche del 24 de diciembre en la calle Pellegrini. La víctima fue hospitalizada.",
@@ -4375,11 +4396,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 38,
+  "con_metricas": 60,
   "disponible": true,
-  "enviados": 38,
+  "enviados": 60,
   "motivo": "",
-  "visto": "2026-12-29T19:00:28.000Z"
+  "visto": "2026-12-30T19:20:22.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -4558,14 +4579,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724092597282606388",
    "metricas": {
-    "averageTimeWatched": 5.49,
+    "averageTimeWatched": 5.46,
     "comments": 0,
-    "engagementRate": 0.85,
-    "reach": 192,
+    "engagementRate": 0.82,
+    "reach": 463,
     "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 63.13,
-    "views": 473
+    "totalTimeWatched": 64.02,
+    "views": 485
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-coleccionistas-de-chivilcoy-celebro-su-noveno",
    "origen": "bot",
@@ -4634,14 +4655,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724340924637007156",
    "metricas": {
-    "averageTimeWatched": 3.92,
+    "averageTimeWatched": 3.93,
     "comments": 0,
-    "engagementRate": 0.4,
-    "reach": 0,
+    "engagementRate": 0.38,
+    "reach": 154,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 20.43,
-    "views": 251
+    "totalTimeWatched": 21.15,
+    "views": 260
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
    "origen": "bot",
@@ -4674,8 +4695,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 1.15,
-    "impressions": 87,
+    "engagementRate": 1.12,
+    "impressions": 89,
     "reactions": 1,
     "reposts": 0
    },
@@ -4709,6 +4730,16 @@
    "id": "bot:video_claudia_my8t7obdc1x5_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724835302610652468",
+   "metricas": {
+    "averageTimeWatched": 4.23,
+    "comments": 1,
+    "engagementRate": 0.25,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 56.22,
+    "views": 404
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-eduardo-alonso-brindo-detalles-de",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5360,6 +5391,16 @@
    "id": "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724881630107684097",
+   "metricas": {
+    "averageTimeWatched": 4.64,
+    "comments": 0,
+    "engagementRate": 1.86,
+    "reach": 0,
+    "reactions": 4,
+    "shares": 0,
+    "totalTimeWatched": 26.15,
+    "views": 215
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-medio-ambiente-chivilcoy-rsu-ambiental-reconocio-a-clubes",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -5388,6 +5429,14 @@
    "id": "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138048886761538042",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 4.17,
+    "impressions": 24,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-medio-ambiente-chivilcoy-rsu-ambiental-reconocio-a-clubes",
    "noticia": "nota:chivilcoy-medio-ambiente-chivilcoy-rsu-ambiental-reconocio-a-clubes",
    "origen": "bot",
@@ -6787,14 +6836,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724484187734019334",
    "metricas": {
-    "averageTimeWatched": 3.49,
+    "averageTimeWatched": 3.48,
     "comments": 0,
-    "engagementRate": 0.46,
-    "reach": 0,
+    "engagementRate": 0.36,
+    "reach": 38,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 18.33,
-    "views": 219
+    "totalTimeWatched": 23.1,
+    "views": 276
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6827,8 +6876,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 1.33,
-    "impressions": 75,
+    "engagementRate": 1.2,
+    "impressions": 83,
     "reactions": 0,
     "reposts": 1
    },
@@ -6863,14 +6912,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724479365257415956",
    "metricas": {
-    "averageTimeWatched": 2.7,
+    "averageTimeWatched": 2.74,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 47,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 8.55,
-    "views": 138
+    "totalTimeWatched": 10.6,
+    "views": 169
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6903,8 +6952,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 16.24,
-    "impressions": 117,
+    "engagementRate": 14.39,
+    "impressions": 132,
     "reactions": 9,
     "reposts": 10
    },
@@ -6939,14 +6988,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724464166903237889",
    "metricas": {
-    "averageTimeWatched": 4.49,
+    "averageTimeWatched": 5.09,
     "comments": 0,
-    "engagementRate": 0.53,
-    "reach": 0,
-    "reactions": 1,
+    "engagementRate": 1.19,
+    "reach": 48,
+    "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 20.5,
-    "views": 187
+    "totalTimeWatched": 30.38,
+    "views": 252
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6980,7 +7029,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 120,
+    "impressions": 123,
     "reactions": 0,
     "reposts": 0
    },
@@ -7015,14 +7064,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724473833486322945",
    "metricas": {
-    "averageTimeWatched": 2.21,
+    "averageTimeWatched": 2.35,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 0,
+    "reach": 59,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 4.22,
-    "views": 104
+    "totalTimeWatched": 4.77,
+    "views": 111
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7055,8 +7104,8 @@
    "metricas": {
     "clicks": 1,
     "comments": 0,
-    "engagementRate": 3.7,
-    "impressions": 27,
+    "engagementRate": 2.86,
+    "impressions": 35,
     "reactions": 0,
     "reposts": 0
    },
@@ -7091,14 +7140,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724468704410340609",
    "metricas": {
-    "averageTimeWatched": 8.62,
+    "averageTimeWatched": 8.85,
     "comments": 0,
-    "engagementRate": 0.66,
-    "reach": 0,
-    "reactions": 2,
+    "engagementRate": 0.8,
+    "reach": 67,
+    "reactions": 3,
     "shares": 1,
-    "totalTimeWatched": 116.95,
-    "views": 453
+    "totalTimeWatched": 132.05,
+    "views": 500
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7131,8 +7180,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 2.94,
-    "impressions": 34,
+    "engagementRate": 2,
+    "impressions": 50,
     "reactions": 0,
     "reposts": 1
    },
@@ -7166,6 +7215,16 @@
    "id": "entrevistas:job00463",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724866104866114824",
+   "metricas": {
+    "averageTimeWatched": 5.63,
+    "comments": 1,
+    "engagementRate": 1.69,
+    "reach": 0,
+    "reactions": 3,
+    "shares": 1,
+    "totalTimeWatched": 40.1,
+    "views": 295
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7198,7 +7257,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 78,
     "reactions": 0,
     "reposts": 0
    },
@@ -7232,6 +7291,16 @@
    "id": "entrevistas:job00464",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724860436369165575",
+   "metricas": {
+    "averageTimeWatched": 3.78,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 10.12,
+    "views": 127
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7263,10 +7332,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 1.28,
+    "impressions": 78,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "",
    "noticia": "titulo:chivilcoy-dario-escritura-frediani-hospital-municipal",
@@ -7298,6 +7367,16 @@
    "id": "entrevistas:job00465",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724855173889166612",
+   "metricas": {
+    "averageTimeWatched": 3.24,
+    "comments": 0,
+    "engagementRate": 0.63,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 12.58,
+    "views": 160
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7330,7 +7409,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 44,
     "reactions": 0,
     "reposts": 0
    },
@@ -7364,6 +7443,16 @@
    "id": "entrevistas:job00466",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724850773628112146",
+   "metricas": {
+    "averageTimeWatched": 5.3,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 20.73,
+    "views": 158
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7392,6 +7481,14 @@
    "id": "entrevistas:job00466",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137989024702779842",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 3.7,
+    "impressions": 27,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "",
    "noticia": "titulo:caselles-chivilcoy-contratos-exceso-ezequiel",
    "origen": "entrevistas",
@@ -7422,6 +7519,16 @@
    "id": "entrevistas:job00467",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724844737529761042",
+   "metricas": {
+    "averageTimeWatched": 6.35,
+    "comments": 0,
+    "engagementRate": 0.58,
+    "reach": 0,
+    "reactions": 2,
+    "shares": 0,
+    "totalTimeWatched": 61.8,
+    "views": 345
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7450,6 +7557,14 @@
    "id": "entrevistas:job00467",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137997875049054330",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 3.23,
+    "impressions": 31,
+    "reactions": 0,
+    "reposts": 1
+   },
    "nota_url": "",
    "noticia": "titulo:bianchini-centro-chivilcoy-locales-pablo-vacios",
    "origen": "entrevistas",
@@ -7480,6 +7595,16 @@
    "id": "entrevistas:job00468",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724839705832967442",
+   "metricas": {
+    "averageTimeWatched": 2.68,
+    "comments": 0,
+    "engagementRate": 0.89,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 6.12,
+    "views": 112
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7508,6 +7633,14 @@
    "id": "entrevistas:job00468",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138007794439557280",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 25,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:estevez-estrella-maiz-nestor-puede",
    "origen": "entrevistas",
@@ -7565,6 +7698,14 @@
    "id": "entrevistas:job00469",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138324891162055154",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:asumieron-condenados-culpa-gonzalez-silvia-solo-viales",
    "origen": "entrevistas",
@@ -7622,6 +7763,14 @@
    "id": "entrevistas:job00470",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138340119752986794",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:2030-asia-cirelli-futuro-marcelo",
    "origen": "entrevistas",
@@ -7635,6 +7784,62 @@
    "vence": "2026-12-30T20:20:19.000Z",
    "video_bytes": 30285060,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00470.mp4",
+   "viral": false
+  },
+  "entrevistas:job00471|tiktok": {
+   "actualizado": "2026-12-30T19:20:22.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00471|tiktok",
+   "creado": "2026-12-30T19:20:22.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-30T19:20:22.000Z",
+   "id": "entrevistas:job00471",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Yanila Cofré: \"Para el oficialismo todo es imposible\"\n\nLa concejal Yanila Cofré cruzó al Ejecutivo de Chivilcoy por la falta de diálogo para implementar la guardia veterinaria tras el rechazo del proyecto en el Concejo Deliberante.\n\nhttps://youtu.be/VRXQ4_uGVaY\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Yanila Cofré: \"Para el oficialismo todo es imposible\"",
+   "urgente": false,
+   "vence": "2027-01-01T19:20:22.000Z",
+   "video_bytes": 30811648,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00471.mp4",
+   "viral": false
+  },
+  "entrevistas:job00471|x": {
+   "actualizado": "2026-12-30T19:20:23.000Z",
+   "buffer_id": "6b355978bb0f54f22d7725c8",
+   "clave": "entrevistas:job00471|x",
+   "creado": "2026-12-30T19:20:22.000Z",
+   "dueAt": "2026-12-30T19:22:02.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-30T19:20:22.000Z",
+   "id": "entrevistas:job00471",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:cofre-imposible-oficialismo-yanila",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Yanila Cofré: \"Para el oficialismo todo es imposible\"\n\nLa concejal Yanila Cofré cruzó al Ejecutivo de Chivilcoy por la falta de diálogo para implementar la guardia veterinaria tras el rechazo del proyecto en el Concejo Deliberante.\n\nhttps://youtu.be/VRXQ4_uGVaY",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Yanila Cofré: \"Para el oficialismo todo es imposible\"",
+   "urgente": false,
+   "vence": "2026-12-30T21:20:22.000Z",
+   "video_bytes": 30811648,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00471.mp4",
    "viral": false
   },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x": {
@@ -7716,6 +7921,14 @@
    "id": "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138098635044700388",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 85,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-danos-caida-de-arboles-y-cortes-de-luz-por-el-temporal-5f29b9",
    "noticia": "nota:bragado-danos-caida-de-arboles-y-cortes-de-luz-por-el-temporal-5f29b9",
    "origen": "policiales",
@@ -8393,7 +8606,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 70,
+    "impressions": 79,
     "reactions": 0,
     "reposts": 0
    },
@@ -8807,6 +9020,14 @@
    "ig_hora": "2026-12-30T09:25:39.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138204761560080622",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 4,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/sustraccion-vehicular-preocupacion-por-el-robo-de-dos-motocicletas-en",
    "noticia": "nota:sustraccion-vehicular-preocupacion-por-el-robo-de-dos-motocicletas-en",
    "origen": "web",
@@ -8878,8 +9099,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 8.33,
-    "impressions": 12,
+    "engagementRate": 6.25,
+    "impressions": 32,
     "reactions": 0,
     "reposts": 0
    },
@@ -9250,10 +9471,10 @@
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137880122585698481",
    "metricas": {
-    "clicks": 0,
+    "clicks": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 2.94,
+    "impressions": 34,
     "reactions": 0,
     "reposts": 0
    },
@@ -9289,9 +9510,9 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reactions": 0,
+    "engagementRate": 1.92,
+    "impressions": 52,
+    "reactions": 1,
     "reposts": 0
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-racing-despidio-el-ano-con-un-triunfo-ante",
@@ -9615,7 +9836,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 39,
     "reactions": 0,
     "reposts": 0
    },
@@ -9846,6 +10067,14 @@
    "ig_hora": "2026-12-30T11:25:39.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138234960825712681",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/actualidad-institucional-y-deportiva-chivilcoy-juan-ignacio-rimola",
    "noticia": "nota:actualidad-institucional-y-deportiva-chivilcoy-juan-ignacio-rimola",
    "origen": "web",
@@ -9880,7 +10109,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 26,
+    "impressions": 29,
     "reactions": 0,
     "reposts": 0
    },
@@ -9945,7 +10174,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 25,
     "reactions": 0,
     "reposts": 0
    },
@@ -10423,7 +10652,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 46,
+    "impressions": 47,
     "reactions": 0,
     "reposts": 0
    },
@@ -10638,10 +10867,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 6,
+    "engagementRate": 3.7,
+    "impressions": 27,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/espacio-cultural-el-teatro-la-cueva-presento-la-renovacion-integral",
    "noticia": "nota:espacio-cultural-el-teatro-la-cueva-presento-la-renovacion-integral",
@@ -10674,10 +10903,10 @@
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2137876538309648850",
    "metricas": {
-    "clicks": 0,
+    "clicks": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 2.27,
+    "impressions": 44,
     "reactions": 0,
     "reposts": 0
    },
@@ -10815,11 +11044,11 @@
    "link": "https://x.com/3000669687/status/2137884023615623244",
    "metricas": {
     "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "comments": 1,
+    "engagementRate": 7.14,
+    "impressions": 42,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/tenis-chivilcoy-club-gimnasia-obras-record-de-participacion-y-un",
    "noticia": "nota:tenis-chivilcoy-club-gimnasia-obras-record-de-participacion-y-un",
@@ -11101,6 +11330,14 @@
    "ig_hora": "2026-12-30T10:25:39.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138219987571450051",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/educacion-superior-chivilcoy-egresos-2026-en-el-cuch-8-en",
    "noticia": "nota:educacion-superior-chivilcoy-egresos-2026-en-el-cuch-8-en",
    "origen": "web",
@@ -11134,8 +11371,8 @@
    "metricas": {
     "clicks": 1,
     "comments": 0,
-    "engagementRate": 4,
-    "impressions": 25,
+    "engagementRate": 3.85,
+    "impressions": 26,
     "reactions": 0,
     "reposts": 0
    },
@@ -11314,7 +11551,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 24,
+    "impressions": 25,
     "reactions": 0,
     "reposts": 0
    },
@@ -11452,8 +11689,8 @@
    "metricas": {
     "clicks": 1,
     "comments": 0,
-    "engagementRate": 8.33,
-    "impressions": 36,
+    "engagementRate": 8.11,
+    "impressions": 37,
     "reactions": 0,
     "reposts": 1
    },
@@ -11490,10 +11727,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 9,
-    "reactions": 0,
-    "reposts": 0
+    "engagementRate": 4.69,
+    "impressions": 64,
+    "reactions": 1,
+    "reposts": 2
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/moquehua-chivilcoy-entrega-de-certificados-a-23-estudiantes-que",
    "noticia": "nota:moquehua-chivilcoy-entrega-de-certificados-a-23-estudiantes-que",
@@ -11722,6 +11959,14 @@
    "ig_hora": "2026-12-30T12:10:39.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138246348289839600",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/aca-hay-buen-futbol-chivilcoy-el-periodista-y-productor-facundo",
    "noticia": "nota:aca-hay-buen-futbol-chivilcoy-el-periodista-y-productor-facundo",
    "origen": "web",
@@ -12036,6 +12281,14 @@
    "ig_hora": "2026-12-30T10:55:39.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138227410935943258",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/acto-en-el-centro-chivilcoy-conmemoro-los-181-anos-de-su-creacion",
    "noticia": "nota:acto-en-el-centro-chivilcoy-conmemoro-los-181-anos-de-su-creacion",
    "origen": "web",
@@ -12132,8 +12385,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 13.64,
-    "impressions": 22,
+    "engagementRate": 13.04,
+    "impressions": 23,
     "reactions": 0,
     "reposts": 1
    },
@@ -12223,6 +12476,14 @@
    "ig_hora": "2026-12-30T09:55:39.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138212506266927518",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 5,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/regreso-al-hcd-paola-kohli-mantuvo-su-agenda-territorial-en-barrios-y",
    "noticia": "nota:regreso-al-hcd-paola-kohli-mantuvo-su-agenda-territorial-en-barrios-y",
    "origen": "web",
@@ -12395,6 +12656,14 @@
    "ig_hora": "2026-12-30T11:55:39.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138242637224100182",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/basquet-racing-cerro-2026-con-una-fiesta-en-el-grilon-arena-vencio",
    "noticia": "nota:basquet-racing-cerro-2026-con-una-fiesta-en-el-grilon-arena-vencio",
    "origen": "web",
@@ -12737,10 +13006,10 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 4.76,
-    "impressions": 21,
+    "engagementRate": 8,
+    "impressions": 25,
     "reactions": 0,
-    "reposts": 0
+    "reposts": 1
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/newcom-chivilcoy-balance-positivo-y-proyeccion-repaso-del-torneo",
    "noticia": "nota:newcom-chivilcoy-balance-positivo-y-proyeccion-repaso-del-torneo",
@@ -12828,6 +13097,14 @@
    "ig_hora": "2026-12-30T11:40:39.000Z",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138238798693585401",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/nueva-etapa-chivilcoy-inician-las-obras-en-el-polideportivo-de",
    "noticia": "nota:nueva-etapa-chivilcoy-inician-las-obras-en-el-polideportivo-de",
    "origen": "web",
@@ -12974,35 +13251,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:21f6a674-6371-40f4-adb0-7afa9181fbb1|x",
-   "cuando": "2026-12-22T09:08:15.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b2a3e00ab866dbb53ed699c",
-   "clave": "web:21f6a674-6371-40f4-adb0-7afa9181fbb1|x",
-   "cuando": "2026-12-22T09:08:19.000Z",
-   "dueAt": "2026-12-22T09:12:23.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b2a3e0083d86b2a4aef8b43",
-   "clave": "web:2c1d9bfe-ca2a-427e-b4e9-3001aae2c4c1|x",
-   "cuando": "2026-12-22T09:08:19.000Z",
-   "dueAt": "2026-12-22T09:27:47.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b2a3e01d4200784d2d5f5ee",
-   "clave": "web:f958f625-9ebb-4650-bef0-97429fd2547d|x",
-   "cuando": "2026-12-22T09:08:19.000Z",
-   "dueAt": "2026-12-22T09:42:13.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b2a3e02daea0103b523b40c",
    "clave": "web:1bd6bec4-adbe-44bc-8ce4-abd21542bdd0|x",
@@ -17111,6 +17359,34 @@
    "cuando": "2026-12-30T18:40:17.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2138340119752986794"
+  },
+  {
+   "clave": "entrevistas:job00471",
+   "cuando": "2026-12-30T19:20:22.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00471|x",
+   "cuando": "2026-12-30T19:20:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00471|tiktok",
+   "cuando": "2026-12-30T19:20:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b355978bb0f54f22d7725c8",
+   "clave": "entrevistas:job00471|x",
+   "cuando": "2026-12-30T19:20:24.000Z",
+   "dueAt": "2026-12-30T19:22:02.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17310,6 +17586,7 @@
   "entrevistas:job00468": "2026-12-29T20:20:20.000Z",
   "entrevistas:job00469": "2026-12-30T17:20:16.000Z",
   "entrevistas:job00470": "2026-12-30T18:20:19.000Z",
+  "entrevistas:job00471": "2026-12-30T19:20:22.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
