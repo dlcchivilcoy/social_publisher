@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/12/2026 22:00 (hora AR) · ACTIVO
+Actualizado: 29/12/2026 22:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -7,14 +7,14 @@ Actualizado: 29/12/2026 22:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | X | 8 | 6 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 6 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 1 |
-| Reels del bot | TikTok | 20 | 1 | 1 | 0 | 0 | 0 | 1 |
+| Reels del bot | TikTok | 20 | 2 | 0 | 0 | 0 | 0 | 1 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 11 |
+| Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 12 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
 - X: conectado · Buffer: 18 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 7 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 8 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 26 con métricas · mediana vistas/impresiones 40 · likes 0
@@ -33,9 +33,6 @@ Actualizado: 29/12/2026 22:00 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-29T21:00 programado entrevistas:job00467|tiktok 
-- 2026-12-29T21:00 programado entrevistas:job00466|tiktok 
-- 2026-12-29T21:00 programado entrevistas:job00465|tiktok 
 - 2026-12-29T21:00 programado entrevistas:job00464|tiktok 
 - 2026-12-29T21:00 programado entrevistas:job00463|tiktok 
 - 2026-12-29T21:20 enviado bot:video_claudia_my8t7obdc1x5_01.mp4|tiktok 
@@ -58,3 +55,6 @@ Actualizado: 29/12/2026 22:00 (hora AR) · ACTIVO
 - 2026-12-30T00:00 programado bot:video_matias-zucchi_my9ay4pmstdw_01.mp4|tiktok 
 - 2026-12-30T00:20 recibido web:c528d82d-a0eb-4cb5-8d08-9e9773bfdccd|x 
 - 2026-12-30T00:20 depurado web:c528d82d-a0eb-4cb5-8d08-9e9773bfdccd|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-30T01:20 recibido web:fad4c06f-ae4c-4a03-b411-54455b2cacf9|x 
+- 2026-12-30T01:20 depurado web:fad4c06f-ae4c-4a03-b411-54455b2cacf9|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-30T01:20 enviado bot:video_matias-zucchi_my9ay4pmstdw_01.mp4|tiktok 

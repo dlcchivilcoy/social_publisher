@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 7
+    "sent": 8
    },
    "pausado": false,
-   "visto": "2026-12-30T00:00:29.000Z"
+   "visto": "2026-12-30T01:20:23.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 18
    },
    "pausado": false,
-   "visto": "2026-12-30T00:00:29.000Z"
+   "visto": "2026-12-30T01:20:23.000Z"
   }
  },
  "contenidos": {
@@ -4137,6 +4137,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/suipacha-accidente-una-mujer-murio-al-caer-en-un-pozo-ciego-en-una",
    "volanta": "Suipacha · Accidente"
   },
+  "web:fad4c06f-ae4c-4a03-b411-54455b2cacf9": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Britos realizó su balance de fin de año y anunció obras En un balance de fin de año, el intendente de Chivilcoy confirmó el depósito de los haberes municipales y el próximo pago de un bono en enero. Además, anticipó el inicio de la finalización del polideportivo de la avenida 84, una obra de salud mental en el Hospital Municipal y la presentación de un sistema de monitoreo con drones y cámaras biométricas cedido en comodato. En el plano político, apuntó contra concejales opositores...",
+   "generado": "2026-12-30T01:04:16.550Z",
+   "id": "web:fad4c06f-ae4c-4a03-b411-54455b2cacf9",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_0bdb238e53ff48cdb96d2c6848b19410~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-britos-realizo-su-balance-de-fin-de-ano",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Britos realizó su balance de fin de año y anunció obras",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-politica-chivilcoy-britos-realizo-su-balance-de-fin-de-ano",
+   "volanta": "Chivilcoy · Política"
+  },
   "web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc": {
    "categoria": "",
    "descripcion": "Chivilcoy: ADJUDICATARIOS del barrio SAN Ceferino 3 reclaman por fallas en las viviendas CHIVILCOY.– SAN Ceferino 3: AXEL KICILLOF, Maroa y otra NAVIDAD sin respuestas. Un mes más sin respuestas. Los adjudicatarios del barrio SAN Ceferino 3 seguimos sin soluciones, sin gestiones y con una situación que cada día que pasa es peor. Es la segunda NAVIDAD sin respuesta a las presentaciones ante las autoridades provinciales, Defensoría del Pueblo y el Honorable Concejo Deliberante (donde los...",
@@ -5147,19 +5166,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4|tiktok": {
-   "actualizado": "2026-12-30T00:00:30.000Z",
+   "actualizado": "2026-12-30T01:20:23.000Z",
    "buffer_id": "6b3449a32a68e87cc696fd97",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4|tiktok",
    "creado": "2026-12-29T23:00:45.000Z",
    "dueAt": "2026-12-30T00:03:07.000Z",
+   "enviado": "2026-12-30T00:07:59.135Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-29T23:00:17.000Z",
    "id": "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7724881630107684097",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-medio-ambiente-chivilcoy-rsu-ambiental-reconocio-a-clubes",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -12351,6 +12371,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:fad4c06f-ae4c-4a03-b411-54455b2cacf9|x": {
+   "actualizado": "2026-12-30T01:20:23.000Z",
+   "buffer_id": "",
+   "clave": "web:fad4c06f-ae4c-4a03-b411-54455b2cacf9|x",
+   "creado": "2026-12-30T01:20:21.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-30T01:04:16.550Z",
+   "id": "web:fad4c06f-ae4c-4a03-b411-54455b2cacf9",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-britos-realizo-su-balance-de-fin-de-ano",
+   "noticia": "nota:chivilcoy-politica-chivilcoy-britos-realizo-su-balance-de-fin-de-ano",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Britos realizó su balance de fin de año y anunció obras\n\nEl intendente confirmó el depósito de haberes y el pago de un bono. Además, anticipó obras en un polideportivo, en el hospital y la presentación de un sistema de monitoreo.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-britos-realizo-su-balance-de-fin-de-ano",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Britos realizó su balance de fin de año y anunció obras",
+   "urgente": false,
+   "vence": "2026-12-30T05:04:16.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x": {
    "actualizado": "2026-12-23T14:00:27.000Z",
    "buffer_id": "6b2bc5f2ddcefce61a01d304",
@@ -12390,29 +12437,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|tiktok",
-   "cuando": "2026-12-21T15:00:39.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "clave": "web:cb75bb29-46a5-46c7-ba1d-25d5a1f7d408|x",
-   "cuando": "2026-12-21T15:00:39.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b293f1b1d0c0faecdb6b889",
-   "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x",
-   "cuando": "2026-12-21T15:00:43.000Z",
-   "dueAt": "2026-12-21T15:02:15.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x",
    "cuando": "2026-12-21T15:20:18.000Z",
@@ -16539,6 +16563,26 @@
    "cuando": "2026-12-30T00:20:22.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:fad4c06f-ae4c-4a03-b411-54455b2cacf9|x",
+   "cuando": "2026-12-30T01:20:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:fad4c06f-ae4c-4a03-b411-54455b2cacf9|x",
+   "cuando": "2026-12-30T01:20:23.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4|tiktok",
+   "cuando": "2026-12-30T01:20:23.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7724881630107684097"
   }
  ],
  "tandas": {
@@ -16576,7 +16620,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-30",
- "ultima_sync": "2026-12-30T00:00:29.000Z",
+ "ultima_sync": "2026-12-30T01:20:23.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -17274,6 +17318,7 @@
   "web:f958f625-9ebb-4650-bef0-97429fd2547d": "2026-12-22T09:07:33.000Z",
   "web:f973980f-901e-4bbc-a048-b85b87093489": "2026-12-23T20:00:22.000Z",
   "web:fa35a155-46da-4d7d-addc-e13920928906": "2026-12-04T09:07:13.000Z",
+  "web:fad4c06f-ae4c-4a03-b411-54455b2cacf9": "2026-12-30T01:20:21.000Z",
   "web:fb79c48a-eed7-4cd4-837e-6a4dd05c6042": "2026-12-16T14:00:22.000Z",
   "web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc": "2026-12-23T13:00:23.000Z",
   "web:fc4b805b-a926-4c0b-b136-316a613a45ee": "2026-12-10T09:03:36.000Z",
