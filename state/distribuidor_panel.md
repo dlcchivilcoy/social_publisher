@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 29/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 29/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 6 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 1 |
 | Reels del bot | TikTok | 20 | 2 | 0 | 0 | 0 | 0 | 1 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 0 | 0 |
 | Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 12 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,13 @@ Actualizado: 29/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Reels policiales · Feroz incendio rural exigió un gran despliegue de bomberos en Bragado — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-29T21:00 programado entrevistas:job00464|tiktok 
-- 2026-12-29T21:00 programado entrevistas:job00463|tiktok 
-- 2026-12-29T21:20 enviado bot:video_claudia_my8t7obdc1x5_01.mp4|tiktok 
 - 2026-12-29T21:20 enviado entrevistas:job00468|x 
 - 2026-12-29T22:00 recibido web:0e9b5ae4-e1c3-4643-b92c-7d5dba58f979|x 
 - 2026-12-29T22:00 recibido web:096990fb-77aa-435e-9b9b-0310a4f01bc7|x 
@@ -58,3 +56,6 @@ Actualizado: 29/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-30T01:20 recibido web:fad4c06f-ae4c-4a03-b411-54455b2cacf9|x 
 - 2026-12-30T01:20 depurado web:fad4c06f-ae4c-4a03-b411-54455b2cacf9|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-30T01:20 enviado bot:video_matias-zucchi_my9ay4pmstdw_01.mp4|tiktok 
+- 2026-12-30T02:20 recibido policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo- 
+- 2026-12-30T02:20 recibido policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/ 
+- 2026-12-30T02:20 programado policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo- 

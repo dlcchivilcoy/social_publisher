@@ -989,6 +989,32 @@
    "volanta": "Choque en Bragado",
    "youtube_url": "https://youtube.com/shorts/yyHzOuTxYkk"
   },
+  "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/": {
+   "categoria": "otro_policial",
+   "descripcion": "Un rayo afectó el tendido eléctrico en Mechita y hubo árboles caídos sobre la Ruta 46 cerca de O'Brien debido a las fuertes ráfagas. Trabajan bomberos, policía y operarios de las empresas de servicios.",
+   "distancia_km": 40.8,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-30T02:03:30.000Z",
+   "id": "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/",
+   "localidad": "Mechita",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-danos-caida-de-arboles-y-cortes-de-luz-por-el-temporal-5f29b9",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 8,
+   "radio_ok": true,
+   "texto_tiktok": "El temporal de viento y descargas eléctricas causó complicaciones en distintos puntos del partido de Bragado durante la tormenta.\n\nEn la localidad de Mechita, la caída de un rayo sobre el tendido eléctrico dejó a un sector sin suministro de energía.\n\nEn paralelo, las fuertes ráfagas en la zona rural próxima a O'Brien provocaron la caída de árboles sobre la Ruta 46, aunque la traza fue liberada rápidamente.\n\nTambién se registraron cortes de luz en Máximo Fernández y La Limpia.\n\n📲 Más noticias de Mechita en www.diariolacampaña.com.ar\n\n#Mechita #Temporal #Clima #Bragado #BuenosAires",
+   "tipo": "video",
+   "titulo": "Rayos, árboles caídos y cortes de luz por el temporal en Mechita y O'Brien",
+   "urgente": false,
+   "video_bytes": 87553,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-30_0134_01_bragado_rayos-rboles-ca-dos-y-cortes-d.mp4",
+   "volanta": "Temporal en Mechita",
+   "youtube_url": "https://youtube.com/shorts/eKwwIERicU4"
+  },
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": {
    "categoria": "otro_policial",
    "descripcion": "El siniestro ocurrió este miércoles por la noche en el acceso Juan Domingo Perón. La moto que conducía el adolescente impactó contra una camioneta Toyota Hilux. El chico debió ser trasladado al hospital local.",
@@ -1376,6 +1402,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-29_0135_05_bragado_se-prendi-fuego-un-utilitario-.mp4",
    "volanta": "Incendio vehicular en Bragado",
    "youtube_url": "https://youtube.com/shorts/WIf44wyDBto"
+  },
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/27756-un-incendio-forestal-en-el-limite-entre-bragado-y-25-de-mayo-demando-un-importante-operativo": {
+   "categoria": "incendio",
+   "descripcion": "Un vasto foco ígneo en la zona rural entre Bragado y 25 de Mayo movilizó a los servidores públicos el 29/12/2026.",
+   "distancia_km": 49.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-30T02:16:31.000Z",
+   "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/27756-un-incendio-forestal-en-el-limite-entre-bragado-y-25-de-mayo-demando-un-importante-operativo",
+   "localidad": "Bragado",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-incendio-forestal-en-la-zona-rural-exigio-un-amplio-60dc68",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 8,
+   "radio_ok": true,
+   "texto_tiktok": "Un gran incendio forestal se desató en la zona rural ubicada entre los partidos de Bragado y 25 de Mayo.\n\nEl operativo requirió la intervención conjunta de los servidores públicos de Comodoro Py y Bragado el 29/12/2026.\n\nLas labores se centraron en frenar el avance de las llamas para proteger campos linderos y áreas habitadas.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #IncendioForestal #BomberosVoluntarios #BuenosAires",
+   "tipo": "video",
+   "titulo": "Feroz incendio rural exigió un gran despliegue de bomberos en Bragado",
+   "urgente": false,
+   "video_bytes": 117313,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-30_0134_08_bragado_feroz-incendio-rural-exigi-un-.mp4",
+   "volanta": "Incendio forestal en Bragado",
+   "youtube_url": "https://youtube.com/shorts/i2UOshK0SIA"
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html": {
    "categoria": "otro_policial",
@@ -7408,6 +7460,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-26_0134_07_bragado_choc-contra-una-columna-de-fib.mp4",
    "viral": false
   },
+  "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/|x": {
+   "actualizado": "2026-12-30T02:20:22.000Z",
+   "buffer_id": "6b346a67131484acae48dbef",
+   "clave": "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/|x",
+   "creado": "2026-12-30T02:20:20.000Z",
+   "dueAt": "2026-12-30T02:23:26.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-30T02:03:30.000Z",
+   "id": "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-danos-caida-de-arboles-y-cortes-de-luz-por-el-temporal-5f29b9",
+   "noticia": "nota:bragado-danos-caida-de-arboles-y-cortes-de-luz-por-el-temporal-5f29b9",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 8,
+   "texto": "Rayos, árboles caídos y cortes de luz por el temporal en Mechita y O'Brien\n\nUn rayo afectó el tendido eléctrico y hubo árboles caídos sobre la Ruta 46 por fuertes ráfagas. Trabajan bomberos, policía y operarios de servicios.\n\nhttps://www.diariolacampaña.com.ar/n/bragado-danos-caida-de-arboles-y-cortes-de-luz-por-el-temporal-5f29b9",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Rayos, árboles caídos y cortes de luz por el temporal en Mechita y O'Brien",
+   "urgente": false,
+   "vence": "2026-12-30T04:03:30.000Z",
+   "video_bytes": 87553,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-30_0134_01_bragado_rayos-rboles-ca-dos-y-cortes-d.mp4",
+   "viral": false
+  },
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/|x": {
    "actualizado": "2026-12-24T09:00:24.000Z",
    "buffer_id": "6b2c816e03970872cc94ab14",
@@ -7837,6 +7917,34 @@
    "vence": "2026-12-29T04:17:11.000Z",
    "video_bytes": 107237,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-29_0135_05_bragado_se-prendi-fuego-un-utilitario-.mp4",
+   "viral": false
+  },
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/27756-un-incendio-forestal-en-el-limite-entre-bragado-y-25-de-mayo-demando-un-importante-operativo|x": {
+   "actualizado": "2026-12-30T02:20:20.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/27756-un-incendio-forestal-en-el-limite-entre-bragado-y-25-de-mayo-demando-un-importante-operativo|x",
+   "creado": "2026-12-30T02:20:20.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-30T02:16:31.000Z",
+   "id": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/27756-un-incendio-forestal-en-el-limite-entre-bragado-y-25-de-mayo-demando-un-importante-operativo",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-incendio-forestal-en-la-zona-rural-exigio-un-amplio-60dc68",
+   "noticia": "nota:bragado-un-incendio-forestal-en-la-zona-rural-exigio-un-amplio-60dc68",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 8,
+   "texto": "Feroz incendio rural exigió un gran despliegue de bomberos en Bragado\n\nUn vasto foco ígneo en la zona rural entre Bragado y 25 de Mayo movilizó a los servidores públicos el 29/12/2026.\n\nhttps://www.diariolacampaña.com.ar/n/bragado-un-incendio-forestal-en-la-zona-rural-exigio-un-amplio-60dc68",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Feroz incendio rural exigió un gran despliegue de bomberos en Bragado",
+   "urgente": false,
+   "vence": "2026-12-30T04:16:31.000Z",
+   "video_bytes": 117313,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-30_0134_08_bragado_feroz-incendio-rural-exigi-un-.mp4",
    "viral": false
   },
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html|x": {
@@ -12438,25 +12546,6 @@
  },
  "registro": [
   {
-   "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|x",
-   "cuando": "2026-12-21T15:20:18.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2135030306520412580"
-  },
-  {
-   "clave": "entrevistas:job00440",
-   "cuando": "2026-12-21T17:00:26.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00440|x",
-   "cuando": "2026-12-21T17:00:26.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00440|tiktok",
    "cuando": "2026-12-21T17:00:26.000Z",
    "estado": "pendiente",
@@ -16583,6 +16672,29 @@
    "cuando": "2026-12-30T01:20:23.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7724881630107684097"
+  },
+  {
+   "clave": "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/|x",
+   "cuando": "2026-12-30T02:20:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/27756-un-incendio-forestal-en-el-limite-entre-bragado-y-25-de-mayo-demando-un-importante-operativo|x",
+   "cuando": "2026-12-30T02:20:22.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b346a67131484acae48dbef",
+   "clave": "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/|x",
+   "cuando": "2026-12-30T02:20:23.000Z",
+   "dueAt": "2026-12-30T02:23:26.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -16661,7 +16773,6 @@
   "bot:video_claudia_my6j7zz04gyy_01.mp4": "2026-12-28T00:40:19.000Z",
   "bot:video_claudia_my8t7obdc1x5_01.mp4": "2026-12-29T15:00:28.000Z",
   "bot:video_claudia_my8u4tt7xwqz_01.mp4": "2026-12-29T16:40:19.000Z",
-  "bot:video_matias-zucchi_mx2mnmj9i2dx_01.mp4": "2026-11-30T02:20:12.000Z",
   "bot:video_matias-zucchi_mx3lkhzw7amw_01.mp4": "2026-11-30T18:40:13.000Z",
   "bot:video_matias-zucchi_mx61swpsfqn3_01.mp4": "2026-12-02T12:00:22.000Z",
   "bot:video_matias-zucchi_mx9mofcg5y81_01.mp4": "2026-12-05T00:00:20.000Z",
@@ -16789,6 +16900,7 @@
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
+  "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/": "2026-12-30T02:20:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": "2026-12-24T02:20:20.000Z",
   "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/": "2026-12-27T02:20:16.000Z",
   "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/": "2026-12-24T02:40:40.000Z",
@@ -16807,7 +16919,6 @@
   "policiales:https://junin24.com/noticias/murio-motociclista-que-sufrio-un-grave-siniestro-vial-en-el-acceso-hipolito-yrigoyen-en-chacabuco": "2026-12-28T09:07:02.000Z",
   "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio": "2026-12-17T09:00:22.000Z",
   "policiales:https://junin24.com/policiales/allanamiento-en-el-barrio-san-juan-esclarecieron-el-hurto-de-un-carro-playo-en-el-parque-industrial-de-junin": "2026-11-30T09:00:17.000Z",
-  "policiales:https://junin24.com/policiales/barrio-foetra-aprehendieron-a-un-menor-por-tenencia-de-marihuana-y-secuestraron-una-moto": "2026-11-30T02:20:12.000Z",
   "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto": "2026-12-05T02:40:17.000Z",
   "policiales:https://junin24.com/policiales/seis-allanamientos-en-junin-por-un-robo-secuestraron-cinco-celulares-y-aprehendieron-a-un-sospechoso": "2026-12-07T09:00:20.000Z",
   "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito": "2026-12-13T02:40:14.000Z",
@@ -16843,6 +16954,7 @@
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/25/27702-navidad-dos-aprehendidos-tras-una-pelea-a-la-salida-de-una-discoteca": "2026-12-26T02:20:18.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/27717-choque-entre-dos-vehiculos-y-vuelco-sobre-la-ruta-5-un-hombre-sufrio-lesiones-leves": "2026-12-27T09:40:21.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/28/27732-un-utilitario-fiat-se-incendio-en-calle-alberdi-y-sufrio-importantes-danos": "2026-12-29T02:20:21.000Z",
+  "policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/27756-un-incendio-forestal-en-el-limite-entre-bragado-y-25-de-mayo-demando-un-importante-operativo": "2026-12-30T02:20:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/11/madrugada-accidentada-en-chacabuco.html": "2026-11-30T09:00:17.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html": "2026-12-18T02:20:19.000Z",
@@ -16891,7 +17003,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html": "2026-12-17T09:00:22.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch": "2026-12-18T02:40:23.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e": "2026-12-22T02:20:19.000Z",
-  "policiales:https://www.diariodemocracia.com/policiales/348715-secuestraron-en-una-carcel-de-florencio-varela-un": "2026-11-30T02:20:12.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h": "2026-12-01T02:20:16.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob": "2026-12-10T02:20:15.000Z",
@@ -17138,7 +17249,6 @@
   "web:89c96ed9-c426-472a-871c-1cd0c5575680": "2026-12-07T09:03:19.000Z",
   "web:8bbf23b4-5c1c-4478-b259-6705abf3f859": "2026-12-11T23:20:16.000Z",
   "web:8c0ef3d5-3d46-460a-ac4a-609fe9582044": "2026-12-22T09:07:33.000Z",
-  "web:8c537a20-d0e0-4569-8ba7-49c06cec01ee": "2026-11-30T02:20:12.000Z",
   "web:8d0902cb-44f2-4202-b988-6300f381ff53": "2026-12-04T09:07:13.000Z",
   "web:8d8e296d-bf98-4276-a72c-be50e0e404a0": "2026-12-15T09:05:19.000Z",
   "web:8e3ab229-1046-4987-9679-6491e420a516": "2026-12-21T09:05:22.000Z",
