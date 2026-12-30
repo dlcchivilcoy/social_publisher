@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/12/2026 19:20 (hora AR) · ACTIVO
+Actualizado: 30/12/2026 19:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 1 | 4 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -14,7 +14,7 @@ Actualizado: 30/12/2026 19:20 (hora AR) · ACTIVO
 
 ## Canales
 - X: conectado · Buffer: 15 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 1 enviadas + 4 programadas de 30 por día · tope medido 13 por 24 h
+- TikTok: conectado · Buffer: 5 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 31 con métricas · mediana vistas/impresiones 44 · likes 0
@@ -33,10 +33,6 @@ Actualizado: 30/12/2026 19:20 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-30T18:20 recibido entrevistas:job00470|x 
-- 2026-12-30T18:20 recibido entrevistas:job00470|tiktok 
-- 2026-12-30T18:20 programado entrevistas:job00470|x 
-- 2026-12-30T18:40 enviado entrevistas:job00470|x 
 - 2026-12-30T19:20 entrevista_aprobada entrevistas:job00471 
 - 2026-12-30T19:20 recibido entrevistas:job00471|x 
 - 2026-12-30T19:20 recibido entrevistas:job00471|tiktok 
@@ -58,3 +54,7 @@ Actualizado: 30/12/2026 19:20 (hora AR) · ACTIVO
 - 2026-12-30T21:20 enviado entrevistas:job00472|x 
 - 2026-12-30T21:20 enviado entrevistas:job00473|tiktok 
 - 2026-12-30T21:20 enviado entrevistas:job00473|x 
+- 2026-12-30T22:40 enviado entrevistas:job00469|tiktok 
+- 2026-12-30T22:40 enviado entrevistas:job00470|tiktok 
+- 2026-12-30T22:40 enviado entrevistas:job00471|tiktok 
+- 2026-12-30T22:40 enviado entrevistas:job00472|tiktok 
