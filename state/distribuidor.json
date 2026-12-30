@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 8
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-30T02:40:17.000Z"
+   "visto": "2026-12-30T09:40:17.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 0,
+    "scheduled": 1,
     "sent": 18
    },
    "pausado": false,
-   "visto": "2026-12-30T02:40:17.000Z"
+   "visto": "2026-12-30T09:40:17.000Z"
   }
  },
  "contenidos": {
@@ -8656,19 +8656,20 @@
    "viral": false
   },
   "web:103cfaf2-2110-4591-b08c-7d34aa64f5b6|x": {
-   "actualizado": "2026-12-30T09:07:05.000Z",
+   "actualizado": "2026-12-30T09:40:17.000Z",
    "buffer_id": "6b34c9baf825697b22aedc81",
    "clave": "web:103cfaf2-2110-4591-b08c-7d34aa64f5b6|x",
    "creado": "2026-12-30T09:05:58.000Z",
    "dueAt": "2026-12-30T09:25:11.000Z",
+   "enviado": "2026-12-30T09:25:15.974Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-30T09:03:03.025Z",
    "id": "web:103cfaf2-2110-4591-b08c-7d34aa64f5b6",
    "ig_hora": "2026-12-30T09:25:39.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138204761560080622",
    "nota_url": "https://www.diariolacampaña.com.ar/n/sustraccion-vehicular-preocupacion-por-el-robo-de-dos-motocicletas-en",
    "noticia": "nota:sustraccion-vehicular-preocupacion-por-el-robo-de-dos-motocicletas-en",
    "origen": "web",
@@ -11908,14 +11909,14 @@
    "viral": false
   },
   "web:c7a5e48d-f841-4fab-8a67-717db2d93c74|x": {
-   "actualizado": "2026-12-30T09:05:58.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-30T09:40:17.000Z",
+   "buffer_id": "6b34d182ee76f8b08e67d0cd",
    "clave": "web:c7a5e48d-f841-4fab-8a67-717db2d93c74|x",
    "creado": "2026-12-30T09:05:58.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-30T10:55:06.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-30T09:03:51.109Z",
    "id": "web:c7a5e48d-f841-4fab-8a67-717db2d93c74",
    "ig_hora": "2026-12-30T10:55:39.000Z",
@@ -12641,14 +12642,14 @@
    "viral": false
   },
   "web:f5721844-f4fc-43fc-9c75-68de54506422|x": {
-   "actualizado": "2026-12-30T09:05:58.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-30T09:40:17.000Z",
+   "buffer_id": "6b34d182131484acae6e9f12",
    "clave": "web:f5721844-f4fc-43fc-9c75-68de54506422|x",
    "creado": "2026-12-30T09:05:58.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-30T11:10:09.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-30T09:03:12.339Z",
    "id": "web:f5721844-f4fc-43fc-9c75-68de54506422",
    "intentos": 0,
@@ -12856,26 +12857,6 @@
   }
  },
  "registro": [
-  {
-   "buffer_id": "6b299378715798936f78e3aa",
-   "clave": "entrevistas:job00441|tiktok",
-   "cuando": "2026-12-21T21:00:41.000Z",
-   "dueAt": "2026-12-21T21:43:31.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b299379365ff227253c679e",
-   "clave": "entrevistas:job00440|tiktok",
-   "cuando": "2026-12-21T21:00:41.000Z",
-   "dueAt": "2026-12-21T22:03:20.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxxe6ukc4xcm_01.mp4|tiktok",
-   "cuando": "2026-12-21T21:20:36.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7721866698063826184"
-  },
   {
    "clave": "entrevistas:job00440|tiktok",
    "cuando": "2026-12-21T22:40:17.000Z",
@@ -17017,6 +16998,26 @@
    "cuando": "2026-12-30T09:20:27.000Z",
    "dueAt": "2026-12-30T10:40:27.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:103cfaf2-2110-4591-b08c-7d34aa64f5b6|x",
+   "cuando": "2026-12-30T09:40:17.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138204761560080622"
+  },
+  {
+   "buffer_id": "6b34d182ee76f8b08e67d0cd",
+   "clave": "web:c7a5e48d-f841-4fab-8a67-717db2d93c74|x",
+   "cuando": "2026-12-30T09:40:18.000Z",
+   "dueAt": "2026-12-30T10:55:06.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b34d182131484acae6e9f12",
+   "clave": "web:f5721844-f4fc-43fc-9c75-68de54506422|x",
+   "cuando": "2026-12-30T09:40:18.000Z",
+   "dueAt": "2026-12-30T11:10:09.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17054,7 +17055,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-30",
- "ultima_sync": "2026-12-30T02:40:17.000Z",
+ "ultima_sync": "2026-12-30T09:40:17.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
