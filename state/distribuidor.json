@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-30T12:00:33.000Z"
+   "visto": "2026-12-30T13:20:19.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 1,
-    "sent": 19
+    "scheduled": 0,
+    "sent": 17
    },
    "pausado": false,
-   "visto": "2026-12-30T12:00:33.000Z"
+   "visto": "2026-12-30T13:20:19.000Z"
   }
  },
  "contenidos": {
@@ -11598,19 +11598,20 @@
    "viral": false
   },
   "web:b2ccf5b2-70a0-4995-bd68-fc2e3f3a1135|x": {
-   "actualizado": "2026-12-30T11:00:40.000Z",
+   "actualizado": "2026-12-30T13:20:19.000Z",
    "buffer_id": "6b34e4592d966fc1e38e9599",
    "clave": "web:b2ccf5b2-70a0-4995-bd68-fc2e3f3a1135|x",
    "creado": "2026-12-30T09:05:58.000Z",
    "dueAt": "2026-12-30T12:10:28.000Z",
+   "enviado": "2026-12-30T12:10:31.039Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-30T09:04:16.615Z",
    "id": "web:b2ccf5b2-70a0-4995-bd68-fc2e3f3a1135",
    "ig_hora": "2026-12-30T12:10:39.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138246348289839600",
    "nota_url": "https://www.diariolacampaña.com.ar/n/aca-hay-buen-futbol-chivilcoy-el-periodista-y-productor-facundo",
    "noticia": "nota:aca-hay-buen-futbol-chivilcoy-el-periodista-y-productor-facundo",
    "origen": "web",
@@ -12863,14 +12864,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:b7e4735e-7dfb-4fd3-ac4b-c71c3eede562|x",
-   "cuando": "2026-12-22T09:07:38.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:8c0ef3d5-3d46-460a-ac4a-609fe9582044|x",
    "cuando": "2026-12-22T09:07:40.000Z",
@@ -17014,6 +17007,12 @@
    "cuando": "2026-12-30T12:00:39.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2138238798693585401"
+  },
+  {
+   "clave": "web:b2ccf5b2-70a0-4995-bd68-fc2e3f3a1135|x",
+   "cuando": "2026-12-30T13:20:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138246348289839600"
   }
  ],
  "tandas": {
@@ -17051,7 +17050,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-30",
- "ultima_sync": "2026-12-30T12:00:33.000Z",
+ "ultima_sync": "2026-12-30T13:20:19.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
