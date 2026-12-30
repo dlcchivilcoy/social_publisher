@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/12/2026 15:00 (hora AR) · ACTIVO
+Actualizado: 30/12/2026 15:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -27,17 +27,14 @@ Actualizado: 30/12/2026 15:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- TikTok · Recortes de entrevistas · Marcelo Cirelli y el futuro de Asia hacia 2030 — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Silvia González: solo 7 de 300 condenados viales asumieron la culpa — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-30T09:07 programado web:da09348b-ecaa-4610-9e14-36756e3516ff|x 
-- 2026-12-30T09:07 programado web:947e9f60-e6ad-442f-9bf8-c26e1b004c7e|x 
-- 2026-12-30T09:20 programado web:c0276485-b800-4c79-a25c-19d4be5996da|x 
-- 2026-12-30T09:40 enviado web:103cfaf2-2110-4591-b08c-7d34aa64f5b6|x 
 - 2026-12-30T09:40 programado web:c7a5e48d-f841-4fab-8a67-717db2d93c74|x 
 - 2026-12-30T09:40 programado web:f5721844-f4fc-43fc-9c75-68de54506422|x 
 - 2026-12-30T10:00 depurado web:85e7c178-4d36-4885-8e20-f66e577cf706|x no está en el carrusel del diario de hoy
@@ -59,3 +56,7 @@ Actualizado: 30/12/2026 15:00 (hora AR) · ACTIVO
 - 2026-12-30T17:20 recibido entrevistas:job00469|tiktok 
 - 2026-12-30T17:20 programado entrevistas:job00469|x 
 - 2026-12-30T17:40 enviado entrevistas:job00469|x 
+- 2026-12-30T18:20 entrevista_aprobada entrevistas:job00470 
+- 2026-12-30T18:20 recibido entrevistas:job00470|x 
+- 2026-12-30T18:20 recibido entrevistas:job00470|tiktok 
+- 2026-12-30T18:20 programado entrevistas:job00470|x 
