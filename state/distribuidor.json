@@ -1891,6 +1891,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/rally-chivilcoy-el-campeonato-regional-celebro-la-coronacion-de-sus",
    "volanta": "Rally"
   },
+  "web:06b79c54-a1cb-4923-92c6-91586a8cb068": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Britos brindó con empleados municipales y reconoció su labor En el cierre del año 2026, el intendente de Chivilcoy, Guillermo Britos, acompañado por funcionarios de las distintas áreas del Departamento Ejecutivo, realizó una recorrida por diferentes dependencias para compartir el tradicional brindis de fin de año con los trabajadores municipales y desear un 2027 lleno de posibilidades. El itinerario comenzó en el Hospital Municipal \"Dr. Santiago Fornos\", continuó en el Corralón...",
+   "generado": "2026-12-30T22:58:47.845Z",
+   "id": "web:06b79c54-a1cb-4923-92c6-91586a8cb068",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_7cab5aef34834b3c87cac5c88bca326d~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-britos-brindo-con-empleados-municipales",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Britos brindó con empleados municipales y reconoció su labor",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-politica-chivilcoy-britos-brindo-con-empleados-municipales",
+   "volanta": "Chivilcoy · Política"
+  },
   "web:096990fb-77aa-435e-9b9b-0310a4f01bc7": {
    "categoria": "",
    "descripcion": "Chivilcoy volvió a obtener el puntaje máximo en transparencia fiscal Chivilcoy sigue en lo más alto: volvió a obtener el puntaje máximo en transparencia fiscal. El distrito alcanzó los 100 puntos en el nuevo informe de la Asociación Argentina de Presupuesto y Administración Financiera Pública (ASAP). Integra el grupo de 74 municipios bonaerenses que publican la totalidad de sus cuentas públicas de manera completa y en plazo. Una vez más, el Municipio de Chivilcoy se destacó en el relevamiento...",
@@ -8990,6 +9009,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:06b79c54-a1cb-4923-92c6-91586a8cb068|x": {
+   "actualizado": "2026-12-30T23:00:28.000Z",
+   "buffer_id": "",
+   "clave": "web:06b79c54-a1cb-4923-92c6-91586a8cb068|x",
+   "creado": "2026-12-30T23:00:26.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2026-12-30T22:58:47.845Z",
+   "id": "web:06b79c54-a1cb-4923-92c6-91586a8cb068",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-britos-brindo-con-empleados-municipales",
+   "noticia": "nota:chivilcoy-politica-chivilcoy-britos-brindo-con-empleados-municipales",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Britos brindó con empleados municipales y reconoció su labor\n\nAcompañado por funcionarios, el intendente Guillermo Britos recorrió dependencias para compartir el tradicional brindis de fin de año con los trabajadores y desear un próspero 2027.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-politica-chivilcoy-britos-brindo-con-empleados-municipales",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Britos brindó con empleados municipales y reconoció su labor",
+   "urgente": false,
+   "vence": "2026-12-31T02:58:47.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:096990fb-77aa-435e-9b9b-0310a4f01bc7|x": {
    "actualizado": "2026-12-29T22:00:27.000Z",
    "buffer_id": "",
@@ -13368,19 +13414,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b2a7471f8057d7efad1dafa",
-   "clave": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|tiktok",
-   "cuando": "2026-12-22T13:00:35.000Z",
-   "dueAt": "2026-12-22T13:03:33.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|tiktok",
-   "cuando": "2026-12-22T13:20:19.000Z",
-   "evento": "enviado",
-   "link": "https://tiktok.com/@diarioyradio/video/7722114222112427265"
-  },
-  {
    "clave": "web:1d2a183a-40d0-46a3-82cc-5ebe7710372d|x",
    "cuando": "2026-12-22T13:20:19.000Z",
    "evento": "enviado",
@@ -17506,6 +17539,20 @@
    "cuando": "2026-12-30T22:40:21.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7725210886553488692"
+  },
+  {
+   "clave": "web:06b79c54-a1cb-4923-92c6-91586a8cb068|x",
+   "cuando": "2026-12-30T23:00:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:06b79c54-a1cb-4923-92c6-91586a8cb068|x",
+   "cuando": "2026-12-30T23:00:28.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -17833,6 +17880,7 @@
   "web:031f4053-2d33-468b-b69d-2a24c61a6478": "2026-12-04T09:07:13.000Z",
   "web:0415f94d-b9a9-4b77-9099-87913cb791a8": "2026-12-21T09:05:22.000Z",
   "web:05ebdbf7-74f4-44f0-a9f1-12c174a3471d": "2026-12-03T09:14:26.000Z",
+  "web:06b79c54-a1cb-4923-92c6-91586a8cb068": "2026-12-30T23:00:26.000Z",
   "web:071b513d-38b2-4f8a-9355-9f9c682ed960": "2026-12-10T09:03:36.000Z",
   "web:081542f6-cb5d-429f-83e4-ddf0146efef7": "2026-12-05T22:00:19.000Z",
   "web:096990fb-77aa-435e-9b9b-0310a4f01bc7": "2026-12-29T22:00:23.000Z",
