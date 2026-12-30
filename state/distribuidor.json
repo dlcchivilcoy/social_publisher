@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-30T09:40:17.000Z"
+   "visto": "2026-12-30T10:40:21.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 1,
+    "scheduled": 2,
     "sent": 18
    },
    "pausado": false,
-   "visto": "2026-12-30T09:40:17.000Z"
+   "visto": "2026-12-30T10:40:21.000Z"
   }
  },
  "contenidos": {
@@ -10949,19 +10949,20 @@
    "viral": false
   },
   "web:947e9f60-e6ad-442f-9bf8-c26e1b004c7e|x": {
-   "actualizado": "2026-12-30T09:07:05.000Z",
+   "actualizado": "2026-12-30T10:40:21.000Z",
    "buffer_id": "6b34c9bbee76f8b08e649d59",
    "clave": "web:947e9f60-e6ad-442f-9bf8-c26e1b004c7e|x",
    "creado": "2026-12-30T09:05:58.000Z",
    "dueAt": "2026-12-30T10:25:33.000Z",
+   "enviado": "2026-12-30T10:25:46.143Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-30T09:03:41.187Z",
    "id": "web:947e9f60-e6ad-442f-9bf8-c26e1b004c7e",
    "ig_hora": "2026-12-30T10:25:39.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138219987571450051",
    "nota_url": "https://www.diariolacampaña.com.ar/n/educacion-superior-chivilcoy-egresos-2026-en-el-cuch-8-en",
    "noticia": "nota:educacion-superior-chivilcoy-egresos-2026-en-el-cuch-8-en",
    "origen": "web",
@@ -12095,19 +12096,20 @@
    "viral": false
   },
   "web:da09348b-ecaa-4610-9e14-36756e3516ff|x": {
-   "actualizado": "2026-12-30T09:07:05.000Z",
+   "actualizado": "2026-12-30T10:40:21.000Z",
    "buffer_id": "6b34c9bbf825697b22aedc83",
    "clave": "web:da09348b-ecaa-4610-9e14-36756e3516ff|x",
    "creado": "2026-12-30T09:05:58.000Z",
    "dueAt": "2026-12-30T09:55:56.000Z",
+   "enviado": "2026-12-30T09:56:02.527Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-30T09:03:19.805Z",
    "id": "web:da09348b-ecaa-4610-9e14-36756e3516ff",
    "ig_hora": "2026-12-30T09:55:39.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138212506266927518",
    "nota_url": "https://www.diariolacampaña.com.ar/n/regreso-al-hcd-paola-kohli-mantuvo-su-agenda-territorial-en-barrios-y",
    "noticia": "nota:regreso-al-hcd-paola-kohli-mantuvo-su-agenda-territorial-en-barrios-y",
    "origen": "web",
@@ -12266,14 +12268,14 @@
    "viral": false
   },
   "web:e039b142-f263-4fd2-885e-c0115f0f3311|x": {
-   "actualizado": "2026-12-30T09:05:58.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-30T10:40:21.000Z",
+   "buffer_id": "6b34df96816c717eb7981a96",
    "clave": "web:e039b142-f263-4fd2-885e-c0115f0f3311|x",
    "creado": "2026-12-30T09:05:58.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-30T11:55:41.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-30T09:04:11.534Z",
    "id": "web:e039b142-f263-4fd2-885e-c0115f0f3311",
    "ig_hora": "2026-12-30T11:55:39.000Z",
@@ -12857,27 +12859,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:155f0287-c874-439b-8990-af5a64323eb8|x",
-   "cuando": "2026-12-22T01:00:31.000Z",
-   "estado": "descartado",
-   "evento": "recibido",
-   "motivo": "la misma noticia ya sale en X (Reels del bot, pendiente)",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b29cbb057f52dcb11e9fb68",
-   "clave": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|x",
-   "cuando": "2026-12-22T01:00:32.000Z",
-   "dueAt": "2026-12-22T01:02:23.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "bot:video_matias-zucchi_mxxzjr75xfna_01.mp4|x",
-   "cuando": "2026-12-22T01:20:32.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2135179960448864485"
-  },
   {
    "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x",
    "cuando": "2026-12-22T02:20:25.000Z",
@@ -17016,6 +16997,25 @@
    "cuando": "2026-12-30T10:20:21.000Z",
    "dueAt": "2026-12-30T11:40:22.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:947e9f60-e6ad-442f-9bf8-c26e1b004c7e|x",
+   "cuando": "2026-12-30T10:40:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138219987571450051"
+  },
+  {
+   "clave": "web:da09348b-ecaa-4610-9e14-36756e3516ff|x",
+   "cuando": "2026-12-30T10:40:21.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138212506266927518"
+  },
+  {
+   "buffer_id": "6b34df96816c717eb7981a96",
+   "clave": "web:e039b142-f263-4fd2-885e-c0115f0f3311|x",
+   "cuando": "2026-12-30T10:40:22.000Z",
+   "dueAt": "2026-12-30T11:55:41.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17053,7 +17053,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-30",
- "ultima_sync": "2026-12-30T09:40:17.000Z",
+ "ultima_sync": "2026-12-30T10:40:21.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",

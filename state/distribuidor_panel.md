@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/12/2026 07:20 (hora AR) · ACTIVO
+Actualizado: 30/12/2026 07:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 30/12/2026 07:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 1 | 5 | 2 | 0 | 0 | 3 |
+| Notas web | X | 15 | 3 | 4 | 1 | 0 | 0 | 3 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 18 enviadas + 1 programadas de 100 por día
+- X: conectado · Buffer: 18 enviadas + 2 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -27,17 +27,13 @@ Actualizado: 30/12/2026 07:20 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (1 esperando)
 - X · Notas web · Chivilcoy: El periodista y productor Facundo Sánchez analizó el presente del asc — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Racing cerró 2026 con una fiesta en el Grilon Arena: venció con autoridad a Arge — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-30T02:40 enviado policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo- 
-- 2026-12-30T09:00 vencido policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/ espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- 2026-12-30T09:06 recibido web:b2ccf5b2-70a0-4995-bd68-fc2e3f3a1135|x 
 - 2026-12-30T09:06 recibido web:e039b142-f263-4fd2-885e-c0115f0f3311|x 
 - 2026-12-30T09:06 recibido web:f8844c15-6441-45bb-9632-653694eeb397|x 
 - 2026-12-30T09:06 recibido web:457b5ac1-b561-4e05-8a81-852e5cc67cb8|x 
@@ -60,3 +56,6 @@ Actualizado: 30/12/2026 07:20 (hora AR) · ACTIVO
 - 2026-12-30T10:00 depurado web:f5721844-f4fc-43fc-9c75-68de54506422|x no está en el carrusel del diario de hoy (sacado de Buffer)
 - 2026-12-30T10:00 programado web:457b5ac1-b561-4e05-8a81-852e5cc67cb8|x 
 - 2026-12-30T10:20 programado web:f8844c15-6441-45bb-9632-653694eeb397|x 
+- 2026-12-30T10:40 enviado web:947e9f60-e6ad-442f-9bf8-c26e1b004c7e|x 
+- 2026-12-30T10:40 enviado web:da09348b-ecaa-4610-9e14-36756e3516ff|x 
+- 2026-12-30T10:40 programado web:e039b142-f263-4fd2-885e-c0115f0f3311|x 
