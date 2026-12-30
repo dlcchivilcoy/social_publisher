@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/12/2026 20:00 (hora AR) · ACTIVO
+Actualizado: 30/12/2026 20:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 30/12/2026 20:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notas web | X | 15 | 8 | 0 | 0 | 0 | 0 | 4 |
+| Notas web | X | 15 | 8 | 0 | 0 | 0 | 0 | 6 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -18,7 +18,7 @@ Actualizado: 30/12/2026 20:00 (hora AR) · ACTIVO
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 31 con métricas · mediana vistas/impresiones 44 · likes 0
-- X · Reels del bot: 13 con métricas · mediana vistas/impresiones 79 · likes 0
+- X · Reels del bot: 12 con métricas · mediana vistas/impresiones 77 · likes 0
 - X · Reels policiales: 9 con métricas · mediana vistas/impresiones 86 · likes 0
 - X · Notas web: 75 con métricas · mediana vistas/impresiones 29 · likes 0
 - TikTok · Recortes de entrevistas: 29 con métricas · mediana vistas/impresiones 295 · likes 1
@@ -33,10 +33,6 @@ Actualizado: 30/12/2026 20:00 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-30T19:20 recibido entrevistas:job00471|tiktok 
-- 2026-12-30T19:20 programado entrevistas:job00471|x 
-- 2026-12-30T20:00 entrevista_aprobada entrevistas:job00472 
-- 2026-12-30T20:00 recibido entrevistas:job00472|x 
 - 2026-12-30T20:00 recibido entrevistas:job00472|tiktok 
 - 2026-12-30T20:00 enviado entrevistas:job00471|x 
 - 2026-12-30T20:00 programado entrevistas:job00472|x 
@@ -58,3 +54,7 @@ Actualizado: 30/12/2026 20:00 (hora AR) · ACTIVO
 - 2026-12-30T22:40 enviado entrevistas:job00472|tiktok 
 - 2026-12-30T23:00 recibido web:06b79c54-a1cb-4923-92c6-91586a8cb068|x 
 - 2026-12-30T23:00 depurado web:06b79c54-a1cb-4923-92c6-91586a8cb068|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-30T23:20 recibido web:5c0edc55-2a2f-49bd-b0f5-ddef6e10f5a5|x 
+- 2026-12-30T23:20 recibido web:852bfa22-71c5-48e6-807b-92b3464208f6|x 
+- 2026-12-30T23:20 depurado web:5c0edc55-2a2f-49bd-b0f5-ddef6e10f5a5|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-30T23:20 depurado web:852bfa22-71c5-48e6-807b-92b3464208f6|x de la web, a X solo van las notas del diario de la mañana
