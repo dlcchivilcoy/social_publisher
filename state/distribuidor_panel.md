@@ -1,20 +1,20 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 29/12/2026 20:40 (hora AR) · ACTIVO
+Actualizado: 29/12/2026 21:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-29)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 6 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 4 | 2 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 1 | 0 | 0 | 0 | 1 |
-| Reels del bot | TikTok | 20 | 1 | 0 | 1 | 0 | 0 | 1 |
+| Recortes de entrevistas | TikTok | 10 | 6 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 2 | 0 | 0 | 0 | 0 | 1 |
+| Reels del bot | TikTok | 20 | 1 | 1 | 0 | 0 | 0 | 1 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Notas web | X | 15 | 9 | 0 | 0 | 0 | 0 | 10 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 17 enviadas + 0 programadas de 100 por día
-- TikTok: conectado · Buffer: 5 enviadas + 2 programadas de 30 por día · tope medido 13 por 24 h
+- X: conectado · Buffer: 18 enviadas + 0 programadas de 100 por día
+- TikTok: conectado · Buffer: 7 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 26 con métricas · mediana vistas/impresiones 40 · likes 0
@@ -27,17 +27,12 @@ Actualizado: 29/12/2026 20:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- TikTok · Reels del bot · RSU Ambiental reconoció a clubes locales por su compromiso con el reciclado — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-29T20:20 entrevista_aprobada entrevistas:job00468 
-- 2026-12-29T20:20 recibido entrevistas:job00468|x 
-- 2026-12-29T20:20 recibido entrevistas:job00468|tiktok 
-- 2026-12-29T20:20 programado entrevistas:job00468|x 
 - 2026-12-29T21:00 programado bot:video_claudia_my8t7obdc1x5_01.mp4|tiktok 
 - 2026-12-29T21:00 programado entrevistas:job00468|tiktok 
 - 2026-12-29T21:00 programado entrevistas:job00467|tiktok 
@@ -59,3 +54,7 @@ Actualizado: 29/12/2026 20:40 (hora AR) · ACTIVO
 - 2026-12-29T23:00 recibido bot:video_matias-zucchi_my9ay4pmstdw_01.mp4|tiktok 
 - 2026-12-29T23:00 recibido web:b72ea363-27b6-4007-b393-2b1e2d2d8c68|x la misma noticia ya sale en X (Reels del bot, pendiente)
 - 2026-12-29T23:00 programado bot:video_matias-zucchi_my9ay4pmstdw_01.mp4|x 
+- 2026-12-30T00:00 enviado bot:video_matias-zucchi_my9ay4pmstdw_01.mp4|x 
+- 2026-12-30T00:00 enviado entrevistas:job00463|tiktok 
+- 2026-12-30T00:00 enviado entrevistas:job00464|tiktok 
+- 2026-12-30T00:00 programado bot:video_matias-zucchi_my9ay4pmstdw_01.mp4|tiktok 
