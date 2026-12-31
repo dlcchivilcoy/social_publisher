@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 31/12/2026 14:40 (hora AR) · ACTIVO
+Actualizado: 31/12/2026 15:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-31)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,17 +27,14 @@ Actualizado: 31/12/2026 14:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
+## Cola propia (2 esperando)
+- TikTok · Recortes de entrevistas · Héctor Alagia: Se duplicaron los incendios de autos en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Oscar Tancredi: la dura crisis y recuperación de Atiadim — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-31T09:40 enviado web:3afe6693-3938-420a-9c5f-96eb36733d33|x 
-- 2026-12-31T09:40 programado web:242c2bd6-8022-45e8-b189-30b4bdacb2c7|x 
-- 2026-12-31T10:00 depurado web:14605857-5413-41f1-bff2-b2c0ff6eb462|x no está en el carrusel del diario de hoy
-- 2026-12-31T10:00 depurado web:b2935b6c-1f6a-4075-ba51-c8db2497b9f4|x no está en el carrusel del diario de hoy
 - 2026-12-31T10:00 depurado web:b7f3efc7-c8f5-413b-8455-e10bc4eb58a8|x no está en el carrusel del diario de hoy
 - 2026-12-31T10:00 depurado web:bc21a2ac-bdbf-48a7-ba78-3f574a24db4e|x no está en el carrusel del diario de hoy
 - 2026-12-31T10:40 enviado web:19cd671a-60a1-4efb-9b94-effbe34bb01b|x 
@@ -59,3 +56,7 @@ Actualizado: 31/12/2026 14:40 (hora AR) · ACTIVO
 - 2026-12-31T17:20 recibido entrevistas:job00474|tiktok 
 - 2026-12-31T17:20 programado entrevistas:job00474|x 
 - 2026-12-31T17:40 enviado entrevistas:job00474|x 
+- 2026-12-31T18:00 entrevista_aprobada entrevistas:job00475 
+- 2026-12-31T18:00 recibido entrevistas:job00475|x 
+- 2026-12-31T18:00 recibido entrevistas:job00475|tiktok 
+- 2026-12-31T18:00 programado entrevistas:job00475|x 

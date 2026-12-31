@@ -1042,6 +1042,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00474.mp4",
    "youtube_url": "https://youtu.be/t3eVYVuhxxU"
   },
+  "entrevistas:job00475": {
+   "descripcion": "Héctor Alagia, jefe del Cuerpo Activo de Bomberos Voluntarios de Chivilcoy, alertó sobre el fuerte aumento de siniestros vehiculares en la ciudad. Reveló que ya atendieron 61 incendios de vehículos en el año, casi el doble respecto al período anterior.",
+   "duracion_seg": null,
+   "entrevistado": "Héctor Alagia",
+   "generado": "2026-12-31T18:00:23.000Z",
+   "id": "entrevistas:job00475",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Héctor Alagia: Se duplicaron los incendios de autos en Chivilcoy",
+   "urgente": false,
+   "video_bytes": 21697709,
+   "video_mb": 20.7,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00475.mp4",
+   "youtube_url": "https://youtu.be/Vy9iEseP08U"
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": {
    "categoria": "accidente_vial",
    "descripcion": "Ocurrió en la noche del 24 de diciembre en la calle Pellegrini. La víctima fue hospitalizada.",
@@ -8060,6 +8081,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00474.mp4",
    "viral": false
   },
+  "entrevistas:job00475|tiktok": {
+   "actualizado": "2026-12-31T18:00:23.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00475|tiktok",
+   "creado": "2026-12-31T18:00:23.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-31T18:00:23.000Z",
+   "id": "entrevistas:job00475",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Héctor Alagia: Se duplicaron los incendios de autos en Chivilcoy\n\nHéctor Alagia, jefe del Cuerpo Activo de Bomberos Voluntarios de Chivilcoy, alertó sobre el fuerte aumento de siniestros vehiculares en la ciudad. Reveló que ya atendieron 61 incendios de vehículos en el año, casi el doble respecto al período anterior.\n\nhttps://youtu.be/Vy9iEseP08U\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Héctor Alagia: Se duplicaron los incendios de autos en Chivilcoy",
+   "urgente": false,
+   "vence": "2027-01-02T18:00:23.000Z",
+   "video_bytes": 21697709,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00475.mp4",
+   "viral": false
+  },
+  "entrevistas:job00475|x": {
+   "actualizado": "2026-12-31T18:00:25.000Z",
+   "buffer_id": "6b3698455871fb99d5fee93f",
+   "clave": "entrevistas:job00475|x",
+   "creado": "2026-12-31T18:00:23.000Z",
+   "dueAt": "2026-12-31T18:02:18.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-31T18:00:23.000Z",
+   "id": "entrevistas:job00475",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:alagia-autos-chivilcoy-duplicaron-hector-incendios",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Héctor Alagia: Se duplicaron los incendios de autos en Chivilcoy\n\nEl jefe de Bomberos Voluntarios alertó que atendieron 61 siniestros vehiculares en el año. La cifra representa casi el doble respecto al período anterior.\n\nhttps://youtu.be/Vy9iEseP08U",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Héctor Alagia: Se duplicaron los incendios de autos en Chivilcoy",
+   "urgente": false,
+   "vence": "2026-12-31T20:00:23.000Z",
+   "video_bytes": 21697709,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00475.mp4",
+   "viral": false
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x": {
    "actualizado": "2026-12-25T02:40:21.000Z",
    "buffer_id": "6b2dd2e41190b2fe8469bdac",
@@ -13532,33 +13609,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b2b8f2097ccd0c07ee23b6e",
-   "clave": "web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d|x",
-   "cuando": "2026-12-23T09:06:41.000Z",
-   "dueAt": "2026-12-23T10:10:38.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b2b8f21f246ed45ed08da05",
-   "clave": "web:7101766b-181c-4ab7-bd87-396248b8c3bc|x",
-   "cuando": "2026-12-23T09:06:41.000Z",
-   "dueAt": "2026-12-23T10:25:31.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:a4a04ee6-55d3-4816-a910-3d557e4de19f|x",
-   "cuando": "2026-12-23T09:20:19.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2135664397611598306"
-  },
-  {
-   "buffer_id": "6b2b925497ccd0c07ee3acb9",
-   "clave": "web:0c9880d3-632d-4d7b-94bf-e398229cb999|x",
-   "cuando": "2026-12-23T09:20:20.000Z",
-   "dueAt": "2026-12-23T10:40:46.000Z",
-   "evento": "programado"
-  },
-  {
    "buffer_id": "6b2b9702b205fc5c2e32e4ea",
    "clave": "web:b5802184-6931-407c-86cd-b6f3c219aada|x",
    "cuando": "2026-12-23T09:40:19.000Z",
@@ -17669,6 +17719,34 @@
    "cuando": "2026-12-31T17:40:15.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2138687213663625310"
+  },
+  {
+   "clave": "entrevistas:job00475",
+   "cuando": "2026-12-31T18:00:23.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00475|x",
+   "cuando": "2026-12-31T18:00:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00475|tiktok",
+   "cuando": "2026-12-31T18:00:25.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b3698455871fb99d5fee93f",
+   "clave": "entrevistas:job00475|x",
+   "cuando": "2026-12-31T18:00:39.000Z",
+   "dueAt": "2026-12-31T18:02:18.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17765,7 +17843,6 @@
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
   "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4": "2026-12-29T23:00:45.000Z",
-  "entrevistas:job00368": "2026-12-01T18:00:31.000Z",
   "entrevistas:job00369": "2026-12-01T18:40:18.000Z",
   "entrevistas:job00370": "2026-12-01T19:20:15.000Z",
   "entrevistas:job00371": "2026-12-01T20:00:19.000Z",
@@ -17871,6 +17948,7 @@
   "entrevistas:job00472": "2026-12-30T20:00:26.000Z",
   "entrevistas:job00473": "2026-12-30T20:40:18.000Z",
   "entrevistas:job00474": "2026-12-31T17:20:17.000Z",
+  "entrevistas:job00475": "2026-12-31T18:00:23.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
