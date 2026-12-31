@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 31/12/2026 06:06 (hora AR) · ACTIVO
+Actualizado: 31/12/2026 06:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-31)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 31/12/2026 06:06 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 0 | 5 | 10 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 6 | 9 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,7 +27,7 @@ Actualizado: 31/12/2026 06:06 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (10 esperando)
+## Cola propia (9 esperando)
 - X · Notas web · El Municipio concretó la última entrega del año de subsidios a entidades deporti — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: De los kilos a la economía circular: RSU Ambiental proyecta un 2027 c — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Colón cerró con una Copa más: Andrés Rolandelli destacó “teníamos que — espera su momento (se programa cerca de la hora en que sale en las otras redes)
@@ -36,14 +36,12 @@ Actualizado: 31/12/2026 06:06 (hora AR) · ACTIVO
 - X · Notas web · Chivilcoy: “Somos un equipo que siempre intenta jugar, que termina generando var — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: Dellepiane: “Esta construcción va a devolverle al peronismo de la ciu — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Chivilcoy: El intendente reconoció el trabajo de los empleados municipales y rat — espera su momento (se programa cerca de la hora en que sale en las otras redes)
-- X · Notas web · Talleres protegidos y políticas públicas: FETAP llevó sus reclamos a la asamblea — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - X · Notas web · Silvia González y estadísticas que preocupan: “el denominado tramo Pampa de la R — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-31T09:00 vencido policiales:https://diarioelsalado.com.ar/2026/12/tres-vehicu espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-31T09:00 vencido policiales:https://junin24.com/noticias/chacabuco-se-incendi espera su momento (se programa cerca de la hora en que sale en las otras redes)
 - 2026-12-31T09:00 vencido policiales:https://www.lamanana.com.ar/secuestraron-motos-en no hubo lugar antes de su vencimiento
 - 2026-12-31T09:00 vencido policiales:https://chacabucoenred.com/ddi-junin-detenido-por no hubo lugar antes de su vencimiento
@@ -68,3 +66,4 @@ Actualizado: 31/12/2026 06:06 (hora AR) · ACTIVO
 - 2026-12-31T09:06 programado web:19cd671a-60a1-4efb-9b94-effbe34bb01b|x 
 - 2026-12-31T09:06 programado web:b95f3c8e-7dc7-4c9b-b629-c29d6248ea74|x 
 - 2026-12-31T09:06 programado web:52200c9b-033b-42d7-805f-36b64ea24ce5|x 
+- 2026-12-31T09:20 programado web:f4c0add1-1e6e-490e-839c-1847f8e462b5|x 
