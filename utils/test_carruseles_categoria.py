@@ -272,9 +272,23 @@ ok("dos frenos se suman", K.frenados(L, g) == {"radio", "campo"})
 ok("lo frenado ayer no cuenta hoy", K.frenados(L + timedelta(days=1), g) == set())
 ok("«todos» frena los seis", K.frenar("2027-01-05:todos", g) and K.frenados(date(2027, 1, 5), g) == set(K.BLOQUES))
 ok("un pedido inválido no hace nada", not K.frenar("2027-01-04:x", g) and not K.frenar("", g))
-p = {"caption": "📰 CAMPO · Lunes 4 de enero\n\nTexto"}
+p = {"caption": "📰 CAMPO · Lunes 4 de enero\n\nTexto\n\n👉 Deslizá"}
 ok("si ya está en la cuenta no se repite", K.ya_esta(p, lambda: [{"id": 9, "caption": p["caption"] + " otro"}]) == "9")
+la, lb = ({"caption": f"📰 LOCALES · Lunes 4 de enero\n\n📌 {x}\n\n👉 Deslizá"} for x in ("Sesionó el Concejo.", "Robaron una moto."))
+ok("los dos de Locales no se confunden entre sí", K.ya_esta(lb, lambda: [dict(la, id=1)]) == "" and K.ya_esta(la, lambda: [dict(la, id=1)]) == "1")
+ok("los dos dicen solo LOCALES", {K.titulo_portada(b, [n("Robo", "robo")]) for b in ("locales_a", "locales_b")} == {"LOCALES"})
 ok("el de otro día no cuenta", K.ya_esta(p, lambda: [{"id": 9, "caption": "📰 CAMPO · Martes 5 de enero\n"}]) == "")
+
+# ---- 6 bis. la portada de Locales lleva las fotos de todas sus notas
+from PIL import Image  # noqa: E402
+
+import story_image as SI  # noqa: E402
+
+COLORES = [(200, 0, 0), (0, 160, 0), (0, 0, 200), (200, 200, 0)]
+for formas in ([(4, 3), (3, 4)], [(9, 16), (16, 9), (4, 3)], [(4, 3)] * 4, [(9, 16)] * 4, [(3, 4), (16, 9), (4, 3), (1, 1)]):
+    m = SI._mosaico_bloque([Image.new("RGB", (a * 60, b * 60), COLORES[i]) for i, (a, b) in enumerate(formas)], 1080, 480)
+    area = [sum(1 for px in m.resize((108, 48), Image.NEAREST).getdata() if px == COLORES[i]) for i in range(len(formas))]
+    ok(f"con {len(formas)} fotos se ven todas {formas}", m.size == (1080, 480) and min(area) > 108 * 48 * 0.05)
 
 # ---- 7. la colaboración: solo la de Campo
 os.environ.pop("COLAB_AGRO", None)

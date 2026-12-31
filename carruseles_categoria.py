@@ -328,11 +328,8 @@ def etiqueta(n: dict, bloque: str) -> str:
 
 
 def titulo_portada(bloque: str, notas: list) -> str:
-    if bloque == "locales_a":
-        return "LOCALES, POLÍTICA Y CULTURA"
-    if bloque == "locales_b":
-        pol = sum(SC.es_policial(n["sub"]) for n in notas)
-        return "MÁS LOCALES" if not pol else "POLICIALES" if pol == len(notas) else "POLICIALES Y LOCALES"
+    if bloque.startswith("locales"):                          # los dos dicen solo «Locales» (el editor, 31/12/2026)
+        return "LOCALES"
     if bloque == "radio":
         return "ENTREVISTAS DE RADIO DEL CENTRO"
     if bloque == "campo":
@@ -388,7 +385,9 @@ def placas(bloque: str, notas: list, carpeta: Path) -> list:
     total, sitio = 1 + 2 * len(notas), CN._site()
     # La foto de la portada: la primera que no sea un afiche y sea apaisada; si no hay, la de la primera nota.
     tapa = next((n for n in notas if es_horizontal(Path(n["image"])) and not CN._es_afiche(Path(n["image"]))), notas[0])
-    crudas = [SI.compose_portada_bloque(Path(tapa["image"]), titulo_portada(bloque, notas), [n["placa"] for n in notas],
+    # Locales A y B: las fotos de todas sus notas (el editor, 31/12/2026).
+    fotos = [Path(n["image"]) for n in notas] if bloque.startswith("locales") else Path(tapa["image"])
+    crudas = [SI.compose_portada_bloque(fotos, titulo_portada(bloque, notas), [n["placa"] for n in notas],
                                         sitio, idx=1, total=total)]
     salida = [_mover(crudas[0], carpeta / "01.jpg", shutil)]
     for k, n in enumerate(notas):
@@ -751,9 +750,12 @@ def publicar_bloque(bloque: str, p: dict, hoy: date) -> str:
 
 
 def ya_esta(p: dict, pedir=None) -> str:
-    """El id del carrusel si YA está en la cuenta (misma primera línea: categoría y fecha), o "". Cubre los dos casos que
+    """El id del carrusel si YA está en la cuenta (mismo arranque: categoría, fecha y primera
+    noticia; los dos de Locales empiezan con la misma línea), o "". Cubre los dos casos que
     lo repetirían: Instagram dijo «falló» y lo publicó igual, o la corrida anterior no pudo guardar el registro."""
-    titulo = (p.get("caption") or "").split("\n", 1)[0].strip()
+    def arranque(t):
+        return " ".join((t or "").split("👉")[0].split())[:160]
+    titulo = arranque(p.get("caption"))
     if not titulo:
         return ""
     try:
@@ -765,7 +767,7 @@ def ya_esta(p: dict, pedir=None) -> str:
                                  params={"fields": "id,caption", "limit": 25, "access_token": get("INSTAGRAM_ACCESS_TOKEN")})
                 r.raise_for_status()
                 return r.json().get("data") or []
-        return next((str(m["id"]) for m in pedir() if (m.get("caption") or "").split("\n", 1)[0].strip() == titulo), "")
+        return next((str(m["id"]) for m in pedir() if arranque(m.get("caption")) == titulo), "")
     except Exception as e:  # noqa: BLE001 — si no se puede mirar, se publica como siempre
         logger.warning(f"[instagram] no pude mirar si ya estaba publicado ({type(e).__name__})")
         return ""

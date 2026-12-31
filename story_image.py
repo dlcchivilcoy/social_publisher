@@ -1970,20 +1970,82 @@ def compose_carrusel_slide(photo_path, volanta: str, titular: str, bajada: str =
     return _save(canvas, "carrusel_" + _safe_stem(titular or volanta, "nota"))
 
 
+PORTADA_BLOQUE_LOGO = 146
 PORTADA_BLOQUE_FOTO_H = (640, 540)      # la foto más alta con la que la lista todavía se lee bien
+
+
+def _fila_de(w: int, g: int) -> list:
+    a = (w - g) // 2
+    return [(0, 0, a, 0), (a + g, 0, w - g - a, 0)]
+
+
+def _repartos_mosaico(n: int, w: int, h: int, g: int):
+    """Las maneras de partir un cuadro de w × h en n lugares (x, y, ancho, alto), con un filete de g entre ellos."""
+    cortes = [c / 100 for c in range(34, 68, 3)]
+
+    def fila(y, alto, c):
+        a = round((w - g) * c)
+        return [(0, y, a, alto), (a + g, y, w - g - a, alto)]
+    for c in cortes:
+        a, b = round((w - g) * c), round((h - g) * c)
+        if n == 2:
+            yield fila(0, h, c)
+        elif n == 3:
+            for d in cortes:
+                e = round((h - g) * d)
+                yield [(0, 0, a, h), (a + g, 0, w - g - a, e), (a + g, e + g, w - g - a, h - g - e)]
+                yield [(0, 0, w, b)] + fila(b + g, h - g - b, d)
+        elif 0.4 <= c <= 0.6:
+            for d in cortes[::2]:
+                for e in cortes[::2]:
+                    yield fila(0, b, d) + fila(b + g, h - g - b, e)
+                # una vertical a todo el alto y, al lado, una arriba y dos abajo
+                x = round((w - g) * (d - 0.06))
+                yield [(0, 0, x, h), (x + g, 0, w - g - x, b)] + [(x + g + k, b + g, a_, h - g - b) for k, _y, a_, _h in
+                                                                 _fila_de(w - g - x, g)]
+
+
+def _mosaico_bloque(fotos: list, w: int, h: int) -> "Image.Image":
+    """De 2 a 4 fotos en un cuadro de w × h separadas por un filete blanco. Se elige el reparto en el que cada foto ocupa
+    un lugar de su misma forma: así casi no se recorta nada. La que igual perdería mucho va entera."""
+    from itertools import permutations
+    from math import log
+    g, fotos = 8, list(fotos)[:4]
+    formas = [f.width / f.height for f in fotos]
+
+    def queda(forma, caja):
+        r = caja[2] / caja[3]
+        return min(forma, r) / max(forma, r)
+    mejor = None
+    for cajas in _repartos_mosaico(len(fotos), w, h, g):
+        if min(c[2] for c in cajas) < 300 or min(c[3] for c in cajas) < 190:
+            continue
+        desparejo = 0.05 * log(max(c[2] * c[3] for c in cajas) / min(c[2] * c[3] for c in cajas))
+        for orden in permutations(range(len(fotos))):
+            # Al cuadrado: mejor recortar un poco cada una que arruinar una sola.
+            nota = -sum(log(queda(formas[k], c)) ** 2 for k, c in zip(orden, cajas)) - desparejo
+            if mejor is None or nota > mejor[0]:
+                mejor = (nota, orden, cajas)
+    lienzo = Image.new("RGB", (w, h), (255, 255, 255))
+    for k, c in zip(mejor[1], mejor[2]):
+        lienzo.paste((_encuadrar if queda(formas[k], c) >= 0.55 else _entera)(fotos[k], c[2], c[3]), c[:2])
+    return lienzo
 
 
 def compose_portada_bloque(photo_path, categoria: str, titulares: list, site_url: str = "", idx: int = 1,
                            total: int = 1) -> Path:
     """La PORTADA de los carruseles de la mañana por categoría (31/12/2026, carruseles_categoria.py): la foto de una de
-    las notas con los logos, la franja naranja con la categoría y la lista numerada de las noticias del bloque. La letra
-    de la lista es la más grande con la que entran todas enteras."""
+    las notas (o, si viene una lista, el mosaico con las de todas) con los logos, la franja naranja con la categoría y
+    la lista numerada de las noticias del bloque. La letra de la lista es la más grande con la que entran todas enteras."""
     t, m = TEMAS_CARRUSEL["claro"], CARRUSEL_MARGEN
     canvas = Image.new("RGB", (SLIDE_W, SLIDE_H), t["fondo"])
     draw = ImageDraw.Draw(canvas)
-    franja, pie_y, sangria = 150, SLIDE_H - 66, 76
+    rutas = list(photo_path) if isinstance(photo_path, (list, tuple)) else [photo_path]
+    fotos = [_abrir_foto(r) for r in rutas]
+    varias = len(fotos) > 1
+    franja, pie_y, sangria = 116 if varias else 150, SLIDE_H - 66, 76
     ancho = SLIDE_W - 2 * m - sangria
-    for y0 in PORTADA_BLOQUE_FOTO_H:
+    for y0 in ((690, 640, 590) if varias else PORTADA_BLOQUE_FOTO_H):
         arriba = y0 + franja + 36
         libre = pie_y - 50 - arriba
         for size in range(46, 25, -1):
@@ -1995,11 +2057,15 @@ def compose_portada_bloque(photo_path, categoria: str, titulares: list, site_url
                 break
         if size >= 38:
             break
-    canvas.paste(_entera(_abrir_foto(photo_path), SLIDE_W, y0), (0, 0))      # entera: recortada cortaba cabezas
-    _cabecera_carrusel(canvas)
+    if varias:                                               # el logo va en su franja: no tapa ninguna foto
+        canvas.paste(FRANJA_AFICHE, (0, 0, SLIDE_W, PORTADA_BLOQUE_LOGO))
+        canvas.paste(_mosaico_bloque(fotos, SLIDE_W, y0 - PORTADA_BLOQUE_LOGO), (0, PORTADA_BLOQUE_LOGO))
+    else:
+        canvas.paste(_entera(fotos[0], SLIDE_W, y0), (0, 0))      # entera: recortada cortaba cabezas
+    _cabecera_carrusel(canvas, velo=not varias)
     draw = ImageDraw.Draw(canvas)
     draw.rectangle((0, y0, SLIDE_W, y0 + franja), fill=TEMAS_CARRUSEL["naranja"]["fondo"])
-    grande = 80
+    grande = 72 if varias else 80
     while grande > 40 and draw.textlength(categoria, font=_sans(grande, 700)) > SLIDE_W - 2 * m:
         grande -= 2
     draw.text((m, y0 + franja // 2), categoria, font=_sans(grande, 700), fill=(255, 255, 255), anchor="lm")
