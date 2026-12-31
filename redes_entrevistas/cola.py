@@ -83,6 +83,21 @@ def anotar(doc: dict, sha: str) -> str:
     return sha
 
 
+def disparar(workflow: str) -> None:
+    r = requests.post(f"{API}/repos/{REPO}/actions/workflows/{workflow}/dispatches",
+                      headers=_cab(), json={"ref": "main"}, timeout=60)
+    r.raise_for_status()
+
+
+def avisar_a_x_y_tiktok() -> None:
+    """El reel ya tomó su turno: el distribuidor suelta su recorte para X y TikTok (Buffer). Si falla,
+    lo suelta igual en su próxima pasada, de día cada 20 minutos."""
+    try:
+        disparar("distribuidor.yml")
+    except requests.RequestException as e:
+        print(f"no se pudo avisar al distribuidor: {type(e).__name__}")
+
+
 def fecha(texto) -> datetime | None:
     try:
         return datetime.fromisoformat(str(texto))
@@ -196,6 +211,7 @@ def pasada(ahora: datetime | None = None) -> dict:
         except Cambio:
             print(f"{doc['id']}: cambió recién; se vuelve a mirar en la próxima pasada")
             return {"accion": "cambio", "proximo": ahora + timedelta(minutes=2)}
+        avisar_a_x_y_tiktok()
         with tempfile.TemporaryDirectory() as tmp:
             for i, red in enumerate(faltan):
                 try:

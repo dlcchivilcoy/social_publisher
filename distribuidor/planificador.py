@@ -178,13 +178,58 @@ def elegir_reparto(cola: list, n: int, limite: dict, ahora: datetime) -> list:
     return elegidas
 
 
-def planificar_tanda(est: dict, plataforma: str, ahora: datetime) -> tuple[list, list, dict]:
+A_LA_PAR_H = 2
+
+
+def _tope_24h(est: dict, plataforma: str, ahora: datetime) -> int:
+    """El tope propio o, durante 7 días, el que la red de verdad aguantó."""
+    medido = (est.get("pausas") or {}).get(plataforma) or {}
+    if medido.get("tope_medido") and (estado.de_iso(medido.get("medido")) or ahora) > ahora - timedelta(days=7):
+        return min(config.tope_24h(plataforma), int(medido["tope_medido"]))
+    return config.tope_24h(plataforma)
+
+
+def planificar_a_la_par(est: dict, plataforma: str, ahora: datetime) -> tuple[list, dict]:
+    """Los recortes cuyo reel acaba de salir en Instagram: ya, fuera de las tandas y de la franja (pedido
+    del editor, 31/12/2026). Valen el tope de 24 h y el máximo de recortes por día. El que no entró en
+    A_LA_PAR_H horas pasa a las tandas, como cualquier otro."""
+    mias = [p for p in est["publicaciones"].values() if p["plataforma"] == plataforma]
+    cola = sorted((p for p in mias if p["estado"] == "pendiente" and p.get("a_la_par")
+                   and ahora - (estado.de_iso(p.get("generado")) or ahora) <= timedelta(hours=A_LA_PAR_H)),
+                  key=lambda p: p.get("generado") or "")
+    hechas = [(estado.de_iso(p["dueAt"]), p) for p in mias if p["estado"] in CUENTAN and p.get("dueAt")]
+    ocupadas = [d for d, _ in hechas]
+    en_buffer = [p for d, p in hechas if p["estado"] != "enviado" and d > ahora - timedelta(minutes=2)]
+    libres = config.max_pendientes(plataforma) - len(en_buffer)
+    por_dia = config.tiktok_reparto().get("recortes", config.cupo("entrevistas", plataforma))
+    hoy = sum(1 for d, p in hechas if p["origen"] == "entrevistas" and _dia_ar(d) == _dia_ar(ahora))
+    asignadas, espera = [], {}
+    for pub in cola:
+        t = ahora + timedelta(minutes=2)
+        while any(abs(t - d) < timedelta(minutes=5) for d in ocupadas):
+            t += timedelta(minutes=1)
+        if sum(1 for d in ocupadas if t - timedelta(hours=24) < d <= t) >= _tope_24h(est, plataforma, ahora):
+            espera[pub["clave"]] = "tope de publicaciones en 24 h de TikTok"
+        elif hoy + len(asignadas) >= por_dia:
+            espera[pub["clave"]] = f"ya salieron los {por_dia} recortes de hoy en TikTok"
+        elif len(asignadas) >= libres:
+            espera[pub["clave"]] = "Buffer lleno"
+        else:
+            due = _segundo_fijo(t, pub["clave"])
+            asignadas.append((pub["clave"], estado.iso(due)))
+            ocupadas.append(due)
+    return asignadas, espera
+
+
+def planificar_tanda(est: dict, plataforma: str, ahora: datetime, ya: list = ()) -> tuple[list, list, dict]:
     """TikTok en TANDAS (19/10/2026): solo a las 10, 18 y 21 se programa en Buffer, y en cada tanda entra
     lo más viral del momento (tope de 24 h / cantidad de tandas), una cada TIKTOK_TANDA_SEPARACION_MIN,
     sin dos policiales seguidos. Lo que no entra sigue en la cola para la tanda siguiente (o vence)."""
     pubs = est["publicaciones"]
     mias = [p for p in pubs.values() if p["plataforma"] == plataforma]
-    pendientes = [p for p in mias if p["estado"] == "pendiente"]
+    # `ya`: los recortes que en esta misma pasada salen a la par de su reel (planificar_a_la_par).
+    ya_van = dict(ya)
+    pendientes = [p for p in mias if p["estado"] == "pendiente" and p["clave"] not in ya_van]
     tanda = tanda_actual(plataforma, ahora)
     hechas = est.setdefault("tandas", {}).setdefault(plataforma, [])
     if not tanda or tanda in hechas:
@@ -197,13 +242,16 @@ def planificar_tanda(est: dict, plataforma: str, ahora: datetime) -> tuple[list,
     medido = (est.get("pausas") or {}).get(plataforma) or {}
     if medido.get("tope_medido") and (estado.de_iso(medido.get("medido")) or ahora) > ahora - timedelta(days=7):
         tope24 = min(tope24, int(medido["tope_medido"]))
-    ocupadas = sorted(estado.de_iso(p["dueAt"]) for p in mias if p["estado"] in CUENTAN and p.get("dueAt"))
-    en_24h = sum(1 for d in ocupadas if ahora - timedelta(hours=24) < d <= ahora + timedelta(hours=3))
+    ocupadas = sorted([estado.de_iso(p["dueAt"]) for p in mias if p["estado"] in CUENTAN and p.get("dueAt")]
+                      + [estado.de_iso(d) for d in ya_van.values()])
+    # Los recortes que todavía esperan la hora de su reel tienen su lugar guardado (31/12/2026).
+    por_venir = int(est.get("recortes_por_venir") or 0)
+    en_24h = por_venir + sum(1 for d in ocupadas if ahora - timedelta(hours=24) < d <= ahora + timedelta(hours=3))
     en_buffer = [p for p in mias if p["estado"] in ("programado", "enviando")
                  and (estado.de_iso(p.get("dueAt")) or ahora) > ahora - timedelta(minutes=2)]
     # Lo de cada tanda, redondeado para arriba (20 / 3 = 7): el tope de 24 h igual frena el total.
     n = min(max(1, -(-tope24 // max(1, len(config.tiktok_tandas())))),
-            config.max_pendientes(plataforma) - len(en_buffer), max(0, tope24 - en_24h))
+            config.max_pendientes(plataforma) - len(en_buffer) - len(ya_van), max(0, tope24 - en_24h))
     espera = {}
     if n <= 0:
         return [], [], {p["clave"]: "tanda sin lugar (tope de 24 h o Buffer lleno)" for p in pendientes}
@@ -215,6 +263,7 @@ def planificar_tanda(est: dict, plataforma: str, ahora: datetime) -> tuple[list,
         hoy = _dia_ar(ahora)
         hechas_hoy = {p["clave"]: x_sincro.categoria_tiktok(p) for p in mias if p["estado"] in CUENTAN
                       and p.get("dueAt") and _dia_ar(estado.de_iso(p["dueAt"])) == hoy}
+        hechas_hoy.update({clave: "recortes" for clave in ya_van})
         local = ahora.astimezone(AR)
         tandas_quedan = max(1, sum(1 for h in config.tiktok_tandas() if h >= local.hour))
         limite = {}
@@ -232,7 +281,7 @@ def planificar_tanda(est: dict, plataforma: str, ahora: datetime) -> tuple[list,
         guardados = sum(min(lim["dia"], en_cola.get(c, 0)) for c, lim in limite.items())
         for cat, total in reparto.items():
             if total == config.RESTO:
-                libre = max(0, tope24 - len(hechas_hoy) - guardados)
+                libre = max(0, tope24 - len(hechas_hoy) - guardados - por_venir)
                 limite[cat] = {"dia": 0, "tanda": 0, "resto": libre}
         elegidas = elegir_reparto(pendientes, n, limite, ahora)
         for p in pendientes:
@@ -272,7 +321,9 @@ def planificar_tanda(est: dict, plataforma: str, ahora: datetime) -> tuple[list,
 def planificar(est: dict, plataforma: str, ahora: datetime) -> tuple[list, list, dict]:
     """Devuelve (asignaciones, a_desprogramar, motivos_de_espera)."""
     if plataforma == "tiktok" and config.tiktok_tandas():
-        return planificar_tanda(est, plataforma, ahora)
+        ya, espera_ya = planificar_a_la_par(est, plataforma, ahora)
+        asignadas, borrar, espera = planificar_tanda(est, plataforma, ahora, ya)
+        return ya + asignadas, borrar, {**espera, **espera_ya}
     if plataforma == "x":
         from . import x_sincro
         if x_sincro.activo():

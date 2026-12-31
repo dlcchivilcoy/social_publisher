@@ -88,11 +88,23 @@ def parecido(a: str, b: str) -> float:
     return len(pa & pb) / len(pa | pb)
 
 
+_RECORTE = re.compile(r"^entrevistas:job(\d+)")
+
+
+def otro_recorte(a: str, b: str) -> bool:
+    """¿Son dos recortes distintos de la misma entrevista? No es una noticia repetida: van los dos
+    invitados, y el corregido (-r1) también aunque el que estaba mal ya haya salido (31/12/2026)."""
+    x, y = _RECORTE.match(a or ""), _RECORTE.match(b or "")
+    return bool(x and y and x.group(1) == y.group(1) and a != b)
+
+
 def misma_noticia(est: dict, ev: dict, noticia: str, ahora: datetime) -> dict | None:
     """La publicación de X de la misma noticia que ya está (activa o enviada), o None."""
     desde = ahora - timedelta(hours=VENTANA_DEDUP_H)
     for p in est["publicaciones"].values():
         if p.get("plataforma") != "x" or p.get("estado") not in ACTIVAS or p.get("id") == ev.get("id"):
+            continue
+        if otro_recorte(p.get("id"), ev.get("id")):
             continue
         if (estado.de_iso(p.get("generado")) or ahora) < desde:
             continue
@@ -298,12 +310,14 @@ def planificar(est: dict, ahora: datetime) -> tuple[list, list, dict]:
                     estado.de_iso(pub.get("generado")) or ahora)
             if pub["origen"] == "web" and ultima_web:
                 t = max(t, ultima_web + ritmo_web)
-            t = PL.en_franja(t, "x")
+            # Un recorte a la par de su reel sale también de madrugada (31/12/2026).
+            franja = (lambda h, _red: h) if pub.get("a_la_par") else PL.en_franja
+            t = franja(t, "x")
             for _ in range(24 * 60):
                 libre = all(abs(t - d) >= sep for d in ocupadas)
                 if libre and not (policial and intercalar and PL.pegado(linea, t, n_inter)):
                     break
-                t = PL.en_franja(t + timedelta(minutes=1), "x")
+                t = franja(t + timedelta(minutes=1), "x")
         if t > horizonte:
             espera[pub["clave"]] = "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
             continue

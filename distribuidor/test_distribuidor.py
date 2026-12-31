@@ -930,6 +930,92 @@ def prueba_recortes_tiktok():
                 os.environ[k] = v
 
 
+def prueba_recortes_a_la_par():
+    """31/12/2026: los recortes salen en X y TikTok a la hora de su reel de Instagram, también de madrugada y
+    fuera de las tandas; los dos de una misma entrevista; y el bot no les come el lugar."""
+    print("\n— Recortes a la par de su reel de Instagram")
+    claves = ("TIKTOK_TANDAS", "TIKTOK_REPARTO", "TOPE_TIKTOK_24H", "CUPO_ENTREVISTAS_TIKTOK", "CUPO_BOT_TIKTOK",
+              "X_SINCRO")
+    viejos = {k: os.environ.pop(k, None) for k in claves}
+    reales = (run.REELS, estado.ahora, fuentes.video_verificado, fuentes.privacidad_youtube)
+    AR = planificador.AR
+    reloj = [datetime(2027, 1, 4, 17, 0, tzinfo=AR)]
+    try:
+        carpeta = Path(tempfile.mkdtemp())
+        run.REELS = carpeta
+        estado.ahora = lambda: reloj[0].astimezone(timezone.utc)
+        fuentes.video_verificado = lambda ev: (True, "", {"bytes": 1000})
+        fuentes.privacidad_youtube = lambda ids: {i: "public" for i in ids}
+
+        def reel(ident, tomada=None):
+            (carpeta / f"{ident}.json").write_text(json.dumps(
+                {"id": ident, "estado": "terminada" if tomada else "pendiente", "tomada": tomada}), encoding="utf-8")
+
+        def ficha(job, p=1):
+            return {"id": f"entrevistas:job{job:05d}" + ("" if p == 1 else f"-p{p}"), "origen": "entrevistas",
+                    "tipo": "video", "generado": estado.iso(estado.ahora()), "prioridad": 7, "plataformas": ["x"],
+                    "titulo": "Radio del Centro: las hermanas Pérez y el club", "descripcion": "Bajada.",
+                    "video_url": f"https://github.com/x/y/releases/download/b/{job}_{p}.mp4", "duracion_seg": 50,
+                    "espera_youtube_publico": {"short": f"s{job}{p}", "largo": "l"}, "reel": f"e{job:05d}-p{p}"}
+
+        def pasar(est, fichas):
+            run.encolar(est, [dict(f) for f in fichas])
+            est["recortes_por_venir"] = run.recortes_por_venir()
+            salen = []
+            for red in ("x", "tiktok"):
+                for k, due in planificador.planificar(est, red, estado.ahora())[0]:
+                    est["publicaciones"][k].update(estado="programado", dueAt=due)
+                    salen.append((red, k.split("|")[0], estado.de_iso(due).astimezone(AR).strftime("%d %H:%M")))
+            return salen
+
+        est, fichas = estado.vacio(), [ficha(1), ficha(1, 2)]
+        reel("e00001-p1"), reel("e00001-p2")
+        chequear("antes de la hora de su reel no sale nada ni se anota", pasar(est, fichas) == []
+                 and not est["vistos"], est["vistos"])
+        reloj[0] = datetime(2027, 1, 4, 19, 1, tzinfo=AR)
+        reel("e00001-p1", "x")
+        s = pasar(est, fichas)
+        chequear("cuando sale el reel (19 h, fuera de tanda) va a X y a TikTok a los 2 minutos",
+                 s == [("x", "entrevistas:job00001", "04 19:03"), ("tiktok", "entrevistas:job00001", "04 19:03")], s)
+        chequear("no se repite en la pasada siguiente", pasar(est, fichas) == [])
+        reloj[0] = datetime(2027, 1, 5, 1, 1, tzinfo=AR)
+        reel("e00001-p2", "x")
+        s = pasar(est, fichas)
+        chequear("el segundo recorte de la misma entrevista sale en las dos, de madrugada",
+                 s == [("x", "entrevistas:job00001-p2", "05 01:03"),
+                       ("tiktok", "entrevistas:job00001-p2", "05 01:03")], s)
+
+        corregido = {**ficha(1, 2), "id": "entrevistas:job00001-p2-r1"}
+        corregido.pop("reel")
+        s = pasar(est, fichas + [corregido])
+        chequear("el corregido de uno que ya salió va en las dos y en el momento (no es «la misma noticia»)",
+                 sorted(x[:2] for x in s) == [("tiktok", "entrevistas:job00001-p2-r1"),
+                                              ("x", "entrevistas:job00001-p2-r1")], s)
+        est["publicaciones"]["entrevistas:job00001-p2-r1|tiktok"]["estado"] = "pendiente"
+        run.encolar(est, [{**corregido, "id": "entrevistas:job00001-p2-r2"}])
+        chequear("un segundo corregido saca de la cola al anterior",
+                 est["publicaciones"]["entrevistas:job00001-p2-r1|tiktok"]["estado"] == "descartado")
+
+        # El lugar de los que faltan, en la tanda de las 18.
+        est = estado.vacio()
+        for i in range(2, 8):
+            reel(f"e{i:05d}-p1")
+        reloj[0] = datetime(2027, 1, 5, 18, 5, tzinfo=AR)
+        os.environ["TOPE_TIKTOK_24H"] = "10"
+        for i in range(12):
+            est["publicaciones"][f"bot{i}|tiktok"] = {
+                "clave": f"bot{i}|tiktok", "id": f"bot{i}", "plataforma": "tiktok", "estado": "pendiente",
+                "origen": "bot", "prioridad": 9, "titulo": f"Bot {i}", "generado": estado.iso(estado.ahora())}
+        s = pasar(est, [])
+        chequear("con tope 10 y 6 recortes por salir, el bot usa hasta 4", 0 < len(s) <= 4, s)
+    finally:
+        run.REELS, estado.ahora, fuentes.video_verificado, fuentes.privacidad_youtube = reales
+        for k, v in viejos.items():
+            os.environ.pop(k, None)
+            if v is not None:
+                os.environ[k] = v
+
+
 def prueba_bajas_editor():
     """27/10/2026: el botón «Borrar todo» del Editor de notas deja una baja; el distribuidor saca esa nota de
     la cola y de Buffer y no la vuelve a aceptar."""
@@ -1017,7 +1103,7 @@ if __name__ == "__main__":
     for f in (prueba_bajas_editor, prueba_textos, prueba_migracion_textos, prueba_idempotencia_y_cupos, prueba_tope_tiktok_15, prueba_urgente,
               prueba_corte_y_recuperacion, prueba_vencimiento_y_reglas, prueba_misma_nota,
               prueba_entrevistas_esperan_youtube, prueba_video_cambiado, prueba_franja, prueba_intercalado, prueba_etapa6, prueba_metricas_buffer, prueba_tandas_tiktok, prueba_x_sincro,
-              prueba_semana_finde, prueba_reparto_tiktok, prueba_recortes_tiktok):
+              prueba_semana_finde, prueba_reparto_tiktok, prueba_recortes_tiktok, prueba_recortes_a_la_par):
         f()
     print(f"\n{len(OK)}/{len(OK) + len(MAL)} ok")
     sys.exit(1 if MAL else 0)

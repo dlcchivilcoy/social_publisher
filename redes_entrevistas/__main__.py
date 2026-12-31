@@ -12,8 +12,6 @@ import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
-import requests
-
 from . import cola, meta
 
 # De 6 a 23:59 el distribuidor pasa cada 20 minutos y dispara esto a la hora justa. De madrugada
@@ -23,9 +21,7 @@ MAXIMO = timedelta(hours=5)              # GitHub corta a las 6 h: antes le pasa
 
 
 def _relevo() -> None:
-    r = requests.post(f"{cola.API}/repos/{cola.REPO}/actions/workflows/redes_entrevistas.yml/"
-                      "dispatches", headers=cola._cab(), json={"ref": "main"}, timeout=60)
-    r.raise_for_status()
+    cola.disparar("redes_entrevistas.yml")
 
 
 def hay_turno(carpeta: Path, ahora: datetime) -> bool:

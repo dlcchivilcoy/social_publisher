@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 from datetime import datetime, timedelta
 from urllib.parse import unquote
@@ -93,10 +94,68 @@ def esperan_youtube(est: dict, eventos: list) -> list:
     return otros + salen
 
 
+REELS = estado.BUZON.parent / "redes_entrevistas"
+DIAS_ESPERA_REEL = 4
+
+
+def esperan_su_reel(est: dict, eventos: list) -> list:
+    """Los recortes de las entrevistas van a X y TikTok a la MISMA hora que su reel de Instagram (pedido
+    del editor, 31/12/2026). El evento llega temprano (la historia de las 19:00 usa la ficha) y trae en
+    `reel` el nombre de su archivo en state/redes_entrevistas/: sale cuando ese reel tomó su turno."""
+    ahora, quedan, out = estado.ahora(), 0, []
+    for e in eventos:
+        if not isinstance(e, dict) or not e.get("reel") or str(e.get("id")) in est["vistos"]:
+            out.append(e)
+            continue
+        try:
+            reel = json.loads((REELS / f"{e['reel']}.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            reel = {}
+        if reel.get("tomada") or reel.get("ya_salio"):
+            e = {**e, "a_la_par": True}
+            if not e.get("espera_youtube_publico"):     # si espera YouTube, la fecha la pone esperan_youtube
+                e["generado"] = estado.iso(ahora)
+            out.append(e)
+        elif ahora - (estado.de_iso(e.get("generado")) or ahora) > timedelta(days=DIAS_ESPERA_REEL):
+            est["vistos"][e["id"]] = estado.iso(ahora)
+            estado.anotar(est, "recorte_sin_reel", clave=e["id"],
+                          motivo=f"su reel no salió en Instagram en {DIAS_ESPERA_REEL} días")
+        else:
+            quedan += 1
+    if quedan:
+        logger.info(f"recortes esperando la hora de su reel: {quedan}")
+    return out
+
+
+def reemplazar_recorte(est: dict, nuevo: str, ahora: datetime) -> bool:
+    """Llegó el recorte corregido (job00310-r1): el anterior, si todavía esperaba, ya no sale. True si
+    `nuevo` es un corregido: va en el momento, sin esperar la tanda."""
+    base = re.sub(r"-r\d+$", "", nuevo)
+    if base == nuevo or not base.startswith("entrevistas:"):
+        return False
+    for p in est["publicaciones"].values():
+        if p["estado"] == "pendiente" and p["id"] != nuevo and re.sub(r"-r\d+$", "", p["id"]) == base:
+            p.update(estado="descartado", actualizado=estado.iso(ahora), error="reemplazado por el corregido")
+            estado.anotar(est, "reemplazada", clave=p["clave"], motivo=p["error"])
+    return True
+
+
+def recortes_por_venir() -> int:
+    """Cuántos reels de entrevistas esperan turno: su lugar en el tope de TikTok es de ellos."""
+    n = 0
+    for f in REELS.glob("*.json") if REELS.exists() else []:
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        n += d.get("estado") == "pendiente" and not d.get("ya_salio")
+    return n
+
+
 def encolar(est: dict, eventos: list) -> dict:
     cuenta = {"nuevos": 0, "repetidos": 0, "rechazados": 0, "reintentar": 0}
     ahora = estado.ahora()
-    eventos = esperan_youtube(est, eventos)
+    eventos = esperan_youtube(est, esperan_su_reel(est, eventos))
     # X sin repetidos (19/10/2026): los REELS primero, así el video de una noticia gana a su nota.
     eventos = sorted(eventos, key=lambda e: 1 if (e.get("tipo") or ("nota" if e.get("origen") == "web" else "video"))
                      == "nota" else 0)
@@ -132,6 +191,7 @@ def encolar(est: dict, eventos: list) -> dict:
         est["vistos"][ev["id"]] = estado.iso(ahora)
         cuenta["nuevos"] += 1
         # X: una noticia, un posteo (x_sincro). La nota que ya estaba en la cola cede su lugar al reel.
+        corregido = reemplazar_recorte(est, ev["id"], ahora)
         noticia, repetida_x = ("", "")
         if "x" in redes and x_sincro.activo():
             noticia, repetida_x = x_sincro.filtrar(est, ev, ahora)
@@ -148,6 +208,8 @@ def encolar(est: dict, eventos: list) -> dict:
                    "video_bytes": ev.get("video_bytes", 0),
                    "estado": "pendiente", "intentos": 0, "buffer_id": "", "dueAt": "",
                    "error": "", "link": ""}
+            if ev.get("a_la_par") or corregido:
+                pub["a_la_par"] = True          # a la hora de su reel de Instagram (31/12/2026)
             if red == "tiktok":
                 pub["viral"] = x_sincro.viral_tiktok(ev)        # para el reparto 5 + 5 + 5 (20/10/2026)
                 pub["categoria"] = ev.get("categoria_nacional") or ""
@@ -490,6 +552,7 @@ def pausada(est: dict, red: str, ahora: datetime) -> str:
 def enviar(est: dict, simular: bool = False) -> dict:
     ahora = estado.ahora()
     asignadas, borrar, resumen = [], [], {}
+    est["recortes_por_venir"] = recortes_por_venir()
     for red in config.PLATAFORMAS:
         if not config.plataforma_activa(red):
             continue

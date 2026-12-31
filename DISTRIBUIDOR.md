@@ -221,12 +221,26 @@ diario y de los recortes de la radio».
   (`workflow_dispatch`). La primera nota sale 5 minutos después (`CARRUSEL_PLAN_ADELANTO_MIN`), así el
   distribuidor llega a programarla. Cada nota va a X a la hora exacta del plan (`ig_hora`). Una nota de la
   carga de la mañana de un día hábil espera el plan hasta 3 h; después sale sola.
-- **Recortes de la radio.** Salen apenas su Short es público (el momento de Instagram), a 2 minutos.
+- **Recortes de la radio.** A la hora de su reel de Instagram (ver «Los recortes, a la hora de su reel»).
 - **Primero ellos.** Las notas del diario con su hora de IG y los recortes no los frenan la reserva de los
   virales ni el cupo de su origen; solo el tope de 24 h de X.
 - **Las nacionales de la web ya no van a X** (`X_SIN_NOTAS_NACIONALES`): llegan como reel por el buzón de
   policiales-bsas.
 - Interruptores: `CARRUSEL_PLAN_X=0` (el carrusel no deja plan y arranca enseguida), `X_A_LA_PAR_IG=0`.
+
+## Los recortes, a la hora de su reel (31/12/2026)
+
+Pedido del editor: los recortes de la radio salen en X y TikTok a la misma hora que en Instagram y Facebook
+(uno por hora desde las 18, REDES_ENTREVISTAS.md), y si la nota tiene dos invitados van los dos recortes.
+
+- La ficha del buzón trae `reel`: espera a que ese reel tome su turno. Ahí `redes_entrevistas` dispara este
+  distribuidor y el recorte sale a los 2 minutos en las dos redes, también de madrugada.
+- En TikTok van **fuera de las tandas**. Siguen valiendo los 10 recortes por día y el tope de 24 h; el bot no usa
+  los lugares de los recortes que esperan su hora. Si uno no entra en 2 h, pasa a las tandas.
+- Corregido antes de su hora: la PC reemplaza la ficha y sale sólo el bueno. Corregido después (`-r1`): sale en el
+  momento, y el anterior se descarta si todavía esperaba.
+- Dos recortes de la misma entrevista no cuentan como noticia repetida en X.
+- Una ficha sin `reel` sigue como antes: apenas su Short es público.
 
 ## Entre semana, solo lo propio (20/10/2026)
 

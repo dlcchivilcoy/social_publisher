@@ -26,12 +26,14 @@ class Reloj(datetime):
 
 class Noche(unittest.TestCase):
     def setUp(self):
+        self.avisos = []
         self.repo, self.version, self.salio, self.falla, self.muerta = {}, 0, [], {}, set()
         for donde, nombre, valor in (
                 (cola, "leer", self.leer), (cola, "guardar", self.guardar),
                 (cola, "_se_baja", lambda u: u not in self.muerta),
                 (cola, "_publicar_en", self.publicar),
                 (cola.meta, "verificar_cuentas", lambda: None),
+                (cola, "disparar", lambda w: self.avisos.append(w)),
                 (cola.time, "sleep", self.dormir)):
             p = mock.patch.object(donde, nombre, valor)
             p.start()
@@ -94,6 +96,7 @@ class Noche(unittest.TestCase):
         self.assertEqual([j for _, j, red in self.salio if red == "instagram"],
                          list(range(1, 11)))
         self.assertEqual(len(self.salio), 40)
+        self.assertEqual(self.avisos, ["distribuidor.yml"] * 10)     # X y TikTok, a la par
         self.assertTrue(all(self.doc(i)["estado"] == "terminada" for i in self.repo))
 
     def test_uno_solo_por_hora(self):
