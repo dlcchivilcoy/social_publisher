@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 30/12/2026 23:00 (hora AR) · ACTIVO
+Actualizado: 30/12/2026 23:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-30)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -8,7 +8,7 @@ Actualizado: 30/12/2026 23:00 (hora AR) · ACTIVO
 | Recortes de entrevistas | TikTok | 10 | 5 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels policiales | X | 6 | 0 | 1 | 1 | 0 | 0 | 0 |
 | Notas web | X | 15 | 8 | 0 | 0 | 0 | 0 | 8 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -27,15 +27,13 @@ Actualizado: 30/12/2026 23:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- X · Reels policiales · Chacabuco: se prendió fuego un camión en la playa de estacionamiento municipal — espera su momento (se programa cerca de la hora en que sale en las otras redes)
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-30T20:40 recibido entrevistas:job00473|x 
-- 2026-12-30T20:40 recibido entrevistas:job00473|tiktok 
-- 2026-12-30T20:40 programado entrevistas:job00473|x 
 - 2026-12-30T21:01 programado entrevistas:job00473|tiktok 
 - 2026-12-30T21:01 programado entrevistas:job00472|tiktok 
 - 2026-12-30T21:01 programado entrevistas:job00471|tiktok 
@@ -58,3 +56,6 @@ Actualizado: 30/12/2026 23:00 (hora AR) · ACTIVO
 - 2026-12-30T23:40 recibido web:bc38158e-af3b-416a-83a8-fdcf597bf2a4|x 
 - 2026-12-30T23:40 depurado web:f79004ba-57cc-4eb2-8aca-636df7a3cd54|x de la web, a X solo van las notas del diario de la mañana
 - 2026-12-30T23:40 depurado web:bc38158e-af3b-416a-83a8-fdcf597bf2a4|x de la web, a X solo van las notas del diario de la mañana
+- 2026-12-31T02:20 recibido policiales:https://noticiasmercedes.com/mercedes-video-del-a 
+- 2026-12-31T02:20 recibido policiales:https://junin24.com/noticias/chacabuco-se-incendi 
+- 2026-12-31T02:20 programado policiales:https://noticiasmercedes.com/mercedes-video-del-a 

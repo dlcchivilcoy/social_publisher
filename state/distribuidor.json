@@ -1281,6 +1281,32 @@
    "volanta": "Estafas con falsas transferencias en Mercedes",
    "youtube_url": "https://youtube.com/shorts/ucVKNYFInm0"
   },
+  "policiales:https://junin24.com/noticias/chacabuco-se-incendio-un-scania-en-la-playa-de-estacionamiento-municipal": {
+   "categoria": "incendio",
+   "descripcion": "Las llamas destruyeron por completo la cabina y el motor de un camión Scania 113 perteneciente a una empresa santafesina. Trabajaron bomberos voluntarios.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-31T02:20:06.000Z",
+   "id": "policiales:https://junin24.com/noticias/chacabuco-se-incendio-un-scania-en-la-playa-de-estacionamiento-municipal",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-un-camion-sufrio-danos-totales-tras-incendiarse-en-el-e53861",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un camión Scania 113 sufrió daños totales tras desatarse un incendio en la playa de estacionamiento municipal de Chacabuco.\n\nEl episodio ocurrió pasadas las 14:30 e involucró a un transporte de cargas de la firma santafesina Transporte Morales, oriunda de la localidad de Roldán.\n\nA pesar del esfuerzo de otros conductores que intentaron apagar las llamas con matafuegos, el fuego avanzó con rapidez sobre la cabina y el motor.\n\nDotaciones de los Bomberos Voluntarios locales acudieron al predio para controlar la situación y realizar tareas de enfriamiento, sin que se registraran personas heridas.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Incendio #BomberosVoluntarios #BuenosAires",
+   "tipo": "video",
+   "titulo": "Chacabuco: se prendió fuego un camión en la playa de estacionamiento municipal",
+   "urgente": false,
+   "video_bytes": 98571,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-31_0135_02_junin_chacabuco-se-prendi-fuego-un-c.mp4",
+   "volanta": "Incendio en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/mz3RnIKpqOw"
+  },
   "policiales:https://junin24.com/noticias/murio-motociclista-que-sufrio-un-grave-siniestro-vial-en-el-acceso-hipolito-yrigoyen-en-chacabuco": {
    "categoria": "accidente_vial",
    "descripcion": "El conductor de una moto falleció luego de perder el control y golpear contra un poste de alumbrado en el acceso a la ciudad. Tenía 45 años.",
@@ -1332,6 +1358,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-26_0134_04_salto_hallaron-el-cuerpo-del-hombre-.mp4",
    "volanta": "Hallazgo en Salto",
    "youtube_url": "https://youtube.com/shorts/JXL02dl5LCI"
+  },
+  "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/": {
+   "categoria": "narcotrafico",
+   "descripcion": "Un enfermero bajo los efectos de la cocaína intentó apuñalar en el cuello a una compañera en el hospital Blas Dubarry de Mercedes. El agresor fue liberado sin notificar el hecho y la víctima debió radicar la denuncia por sus propios medios.",
+   "distancia_km": 60.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-31T02:05:13.000Z",
+   "id": "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/",
+   "localidad": "Mercedes",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-un-enfermero-drogado-intento-apunalar-a-una-companera-79258a",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 9,
+   "radio_ok": true,
+   "texto_tiktok": "Un enfermero bajo los efectos de las drogas intentó apuñalar a una compañera en el hospital Blas Dubarry de la ciudad de Mercedes.\n\nLa víctima fue identificada como la enfermera Margarita de la Cruz, quien sufrió el ataque en el cuello por parte de un colega que estaba intoxicado.\n\nTras el episodio, el agresor fue mantenido esposado por un día y luego liberado sin que las autoridades notificaran a la policía.\n\nLa trabajadora debió realizar la denuncia por sus propios medios mientras en el nosocomio intentaban ocultar lo ocurrido.\n\n📲 Más noticias de Mercedes en www.diariolacampaña.com.ar\n\n#Mercedes #Narcotrafico #Operativo #BuenosAires",
+   "tipo": "video",
+   "titulo": "Enfermero drogado intentó apuñalar a una compañera en el hospital Blas Dubarry",
+   "urgente": false,
+   "video_bytes": 74831,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-31_0135_01_mercedes_enfermero-drogado-intent-apu-a.mp4",
+   "volanta": "Mercedes",
+   "youtube_url": "https://youtube.com/shorts/XZf21uQcl_s"
   },
   "policiales:https://unoarrecifes.com/informe-sobre-el-temporal-en-salto-rio-estable-y-sin-evacuados/": {
    "categoria": "alerta_meteorologica",
@@ -8279,6 +8331,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-25_0135_03_mercedes_detuvieron-a-un-sujeto-de-35-a.mp4",
    "viral": false
   },
+  "policiales:https://junin24.com/noticias/chacabuco-se-incendio-un-scania-en-la-playa-de-estacionamiento-municipal|x": {
+   "actualizado": "2026-12-31T02:20:31.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://junin24.com/noticias/chacabuco-se-incendio-un-scania-en-la-playa-de-estacionamiento-municipal|x",
+   "creado": "2026-12-31T02:20:31.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-31T02:20:06.000Z",
+   "id": "policiales:https://junin24.com/noticias/chacabuco-se-incendio-un-scania-en-la-playa-de-estacionamiento-municipal",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-un-camion-sufrio-danos-totales-tras-incendiarse-en-el-e53861",
+   "noticia": "nota:chacabuco-un-camion-sufrio-danos-totales-tras-incendiarse-en-el-e53861",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chacabuco: se prendió fuego un camión en la playa de estacionamiento municipal\n\nLas llamas destruyeron por completo la cabina y el motor de un camión Scania 113 perteneciente a una empresa santafesina. Trabajaron bomberos voluntarios.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-un-camion-sufrio-danos-totales-tras-incendiarse-en-el-e53861",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Chacabuco: se prendió fuego un camión en la playa de estacionamiento municipal",
+   "urgente": false,
+   "vence": "2026-12-31T04:20:06.000Z",
+   "video_bytes": 98571,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-31_0135_02_junin_chacabuco-se-prendi-fuego-un-c.mp4",
+   "viral": false
+  },
   "policiales:https://junin24.com/noticias/murio-motociclista-que-sufrio-un-grave-siniestro-vial-en-el-acceso-hipolito-yrigoyen-en-chacabuco|x": {
    "actualizado": "2026-12-28T09:08:26.000Z",
    "buffer_id": "",
@@ -8333,6 +8413,34 @@
    "video_bytes": 109296,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-26_0134_04_salto_hallaron-el-cuerpo-del-hombre-.mp4",
    "viral": false
+  },
+  "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/|x": {
+   "actualizado": "2026-12-31T02:20:37.000Z",
+   "buffer_id": "6b35bbf52d966fc1e3f2cd72",
+   "clave": "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/|x",
+   "creado": "2026-12-31T02:20:31.000Z",
+   "dueAt": "2026-12-31T02:23:27.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-31T02:05:13.000Z",
+   "id": "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-un-enfermero-drogado-intento-apunalar-a-una-companera-79258a",
+   "noticia": "nota:mercedes-un-enfermero-drogado-intento-apunalar-a-una-companera-79258a",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 9,
+   "texto": "Enfermero drogado intentó apuñalar a una compañera en el hospital Blas Dubarry\n\nEl agresor, que estaba bajo los efectos de la cocaína, fue liberado. La víctima debió radicar la denuncia por sus propios medios en Mercedes.\n\nhttps://www.diariolacampaña.com.ar/n/mercedes-un-enfermero-drogado-intento-apunalar-a-una-companera-79258a",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Enfermero drogado intentó apuñalar a una compañera en el hospital Blas Dubarry",
+   "urgente": false,
+   "vence": "2026-12-31T04:05:13.000Z",
+   "video_bytes": 74831,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-31_0135_01_mercedes_enfermero-drogado-intent-apu-a.mp4",
+   "viral": true
   },
   "policiales:https://unoarrecifes.com/informe-sobre-el-temporal-en-salto-rio-estable-y-sin-evacuados/|x": {
    "actualizado": "2026-12-23T09:00:35.000Z",
@@ -13457,27 +13565,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00444",
-   "cuando": "2026-12-22T18:00:41.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00444|x",
-   "cuando": "2026-12-22T18:00:41.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00444|tiktok",
-   "cuando": "2026-12-22T18:00:41.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "buffer_id": "6b2abaccfa9d6c9e04984469",
    "clave": "entrevistas:job00444|x",
    "cuando": "2026-12-22T18:00:44.000Z",
@@ -17600,6 +17687,29 @@
    "cuando": "2026-12-30T23:40:32.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/|x",
+   "cuando": "2026-12-31T02:20:36.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://junin24.com/noticias/chacabuco-se-incendio-un-scania-en-la-playa-de-estacionamiento-municipal|x",
+   "cuando": "2026-12-31T02:20:37.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "buffer_id": "6b35bbf52d966fc1e3f2cd72",
+   "clave": "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/|x",
+   "cuando": "2026-12-31T02:20:38.000Z",
+   "dueAt": "2026-12-31T02:23:27.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17820,6 +17930,7 @@
   "policiales:https://junin24.com/locales/colision-entre-un-auto-y-un-movil-policial-esta-madrugada": "2026-12-06T02:20:20.000Z",
   "policiales:https://junin24.com/locales/lastimo-con-un-arma-blanca-a-un-taxista-le-robo-dinero-telefono-y-hasta-las-llaves-del-auto": "2026-12-03T02:20:14.000Z",
   "policiales:https://junin24.com/noticias/carmen-de-areco-cuatro-heridos-tras-un-choque-entre-dos-camiones-y-una-camioneta-en-ruta-7": "2026-12-09T02:20:16.000Z",
+  "policiales:https://junin24.com/noticias/chacabuco-se-incendio-un-scania-en-la-playa-de-estacionamiento-municipal": "2026-12-31T02:20:31.000Z",
   "policiales:https://junin24.com/noticias/en-el-cruce-de-las-rutas-provinciales-46-y-65-volco-un-camion-que-quedo-cruzado-sobre-la-cinta-asfaltica": "2026-12-06T02:20:20.000Z",
   "policiales:https://junin24.com/noticias/murio-motociclista-que-sufrio-un-grave-siniestro-vial-en-el-acceso-hipolito-yrigoyen-en-chacabuco": "2026-12-28T09:07:02.000Z",
   "policiales:https://junin24.com/noticias/salto-camion-choco-contra-el-guardarrail-del-puente-de-hunter-y-evito-caer-al-rio": "2026-12-17T09:00:22.000Z",
@@ -17833,7 +17944,7 @@
   "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/": "2026-12-04T02:20:14.000Z",
   "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/": "2026-12-11T02:20:15.000Z",
   "policiales:https://noticiasmercedes.com/mercedes-enfermero-del-hospital-blas-dubarry-intento-apunalar-a-su-companera/": "2026-12-10T02:40:15.000Z",
-  "policiales:https://noticiasmercedes.com/mercedes-una-mujer-denuncia-presion-por-parte-de-policias-para-formular-una-falsa-denuncia-contra-su-esposo/": "2026-12-01T02:20:16.000Z",
+  "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/": "2026-12-31T02:20:31.000Z",
   "policiales:https://unoarrecifes.com/informe-sobre-el-temporal-en-salto-rio-estable-y-sin-evacuados/": "2026-12-23T02:40:16.000Z",
   "policiales:https://www.25digital.com.ar/index.php/2026/12/14/secuestraron-cinco-motocicletas-y-aprehendieron-a-un-hombre-por-presunta-tenencia-de-estupefacientes/": "2026-12-15T09:00:23.000Z",
   "policiales:https://www.abcsaladillo.com.ar/la-region/25-de-mayo/25-de-mayo-el-municipio-y-la-policia-secuestraron-doce-motos-durante-el-fin-de-semana/": "2026-12-11T02:20:15.000Z",
@@ -17905,7 +18016,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/vecinos-accidentados-en-distintos.html": "2026-12-17T09:00:22.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349517-una-tolva-sufrio-un-vuelco-en-el-cuartel-iii-de-ch": "2026-12-18T02:40:23.000Z",
   "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e": "2026-12-22T02:20:19.000Z",
-  "policiales:https://www.diariodemocracia.com/policiales/348764-detuvieron-en-junin-a-dos-acusados-de-intento-de-h": "2026-12-01T02:20:16.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/348960-detienen-en-capilla-de-loreto-a-un-joven-profugo-c": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/349195-habria-dos-policias-heridos-tras-un-intento-de-rob": "2026-12-10T02:20:15.000Z",
   "policiales:https://www.diariodemocracia.com/policiales/349246-juicio-por-ramiro-albornoz-la-fiscalia-y-la-querel": "2026-12-12T02:20:12.000Z",
