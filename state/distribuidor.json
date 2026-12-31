@@ -1125,6 +1125,32 @@
    "volanta": "Siniestro vial en Bragado",
    "youtube_url": "https://youtube.com/shorts/yuWydq9lKy0"
   },
+  "policiales:https://chacabucoenred.com/ddi-junin-detenido-por-abuso-sexual-gravemente-ultrajante-contra-una-menor-de-edad/": {
+   "categoria": "abuso_sexual",
+   "descripcion": "Personal policial arrestó en nuestra ciudad a un individuo que era requerido por la Justicia por una grave causa vinculada a la integridad sexual.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-31T03:05:09.000Z",
+   "id": "policiales:https://chacabucoenred.com/ddi-junin-detenido-por-abuso-sexual-gravemente-ultrajante-contra-una-menor-de-edad/",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-detuvieron-a-un-hombre-con-pedido-de-captura-por-un-6f9c46",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 8,
+   "radio_ok": true,
+   "texto_tiktok": "Efectivos policiales detuvieron en Chacabuco a un individuo que era buscado por la Justicia en el marco de una causa penal por delitos contra la integridad sexual.\n\nEl operativo se concretó tras una orden emitida por un tribunal departamental tras diversas tareas investigativas.\n\nEl aprehendido quedó alojado en una dependencia a la espera de su traslado a una cárcel.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Policiales #Seguridad #BuenosAires",
+   "tipo": "video",
+   "titulo": "Cayó un sujeto con pedido de captura por un delito contra la integridad sexual",
+   "urgente": false,
+   "video_bytes": 113437,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-31_0135_07_chacabuco_cay-un-sujeto-con-pedido-de-ca.mp4",
+   "volanta": "Operativo policial en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/b70-PsyZCdM"
+  },
   "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/": {
    "categoria": "incendio",
    "descripcion": "Las llamas afectaron a una cosechadora y a un sector sembrado con trigo este sábado por la tarde. El siniestro ocurrió sobre el kilómetro 190 de la Ruta Nacional 7, con la intervención de los Bomberos Voluntarios.",
@@ -1254,6 +1280,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_02_chacabuco_un-joven-de-21-a-os-herido-tra.mp4",
    "volanta": "Choque en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/v-l7ZDlItJc"
+  },
+  "policiales:https://cuartopoderbragado.com.ar/segunda-victima-fatal-del-ano-por-accidentes-de-transito-fallecio-omar-pipo-bussi-de-68-anos": {
+   "categoria": "otro_policial",
+   "descripcion": "Tenía 68 años y estaba internado desde diciembre tras chocar con su moto contra un auto en la intersección de Maestros Argentinos y Los Nogales. Es la segunda muerte urbana del año en accidentes viales.",
+   "distancia_km": 49.3,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-31T03:20:18.000Z",
+   "id": "policiales:https://cuartopoderbragado.com.ar/segunda-victima-fatal-del-ano-por-accidentes-de-transito-fallecio-omar-pipo-bussi-de-68-anos",
+   "localidad": "Bragado",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-fallecio-omar-bussi-la-segunda-victima-fatal-por-b7b4cf",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 8,
+   "radio_ok": true,
+   "texto_tiktok": "Falleció Omar Bussi, de 68 años, tras permanecer internado en terapia intensiva desde el pasado 6 de diciembre.\n\nEl vecino había sufrido heridas graves en un choque entre la motocicleta Suzuki que conducía y un automóvil Ford Ka.\n\nEl siniestro vial ocurrió en la esquina de las calles Maestros Argentinos y Los Nogales, desde donde fue trasladado por el SAME.\n\nSe trata de la segunda víctima fatal por accidentes de tránsito dentro de la planta urbana de la ciudad en lo que va del año.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Murió Omar Bussi, la segunda víctima fatal por siniestros viales en la ciudad",
+   "urgente": false,
+   "video_bytes": 80425,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-31_0135_09_bragado_muri-omar-bussi-la-segunda-v-c.mp4",
+   "volanta": "Bragado",
+   "youtube_url": "https://youtube.com/shorts/zyofpqq-AwY"
   },
   "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/": {
    "categoria": "accidente_vial",
@@ -1617,32 +1669,6 @@
    "volanta": "Accidente en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/9ofKlX6ZA8E"
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html": {
-   "categoria": "otro_policial",
-   "descripcion": "Una mujer de 32 años identificada como Alessandro sufrió una caída en moto este martes por la tarde en el acceso a la ciudad, tras experimentar un problema de presión arterial. Fue asistida por el servicio de emergencias SAME y trasladada consciente al Hospital Municipal.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-21T02:32:47.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-de-32-anos-sufrio-una-b4b7ed",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 4,
-   "radio_ok": true,
-   "texto_tiktok": "Una motociclista de 32 años sufrió una descompensación y protagonizó un accidente este martes por la tarde en uno de los accesos a la ciudad de Chacabuco.\n\nEl episodio ocurrió en la intersección de la avenida Juan XXIII y la calle 641, cuando la conductora, de apellido Alessandro, experimentó un problema de presión arterial que le hizo perder el control del rodado.\n\nTras el llamado de alerta, personal del SAME acudió rápidamente al lugar para brindarle las primeras curaciones y luego la derivó en una ambulancia hacia el hospital local.\n\nDe acuerdo con los datos recabados en el lugar del hecho, la víctima ingresó al centro de salud consciente y quedó en observación para su evaluación médica.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #Accidente #BuenosAires",
-   "tipo": "video",
-   "titulo": "Una motociclista sufrió una descompensación y cayó en un acceso",
-   "urgente": false,
-   "video_bytes": 81291,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-21_0220_01_chacabuco_una-motociclista-sufri-una-des.mp4",
-   "volanta": "Accidente en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/DcgRXcex5vQ"
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html": {
    "categoria": "otro_policial",
    "descripcion": "Desconocidos dañaron el perímetro de una obra en construcción en la zona de Sarmiento y 642, y se llevaron varios elementos. Un vecino descubrió el faltante y alertó a las autoridades policiales.",
@@ -1902,6 +1928,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_06_chacabuco_muri-un-hombre-de-76-a-os-tras.mp4",
    "volanta": "Trágico enfrentamiento en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/GRqg0l1mEw0"
+  },
+  "policiales:https://www.lamanana.com.ar/secuestraron-motos-en-la-ciudad-y-en-norberto-de-la-riestra/": {
+   "categoria": "operativo_policial",
+   "descripcion": "Durante controles vehiculares conjuntos entre la policía y el municipio, incautaron motos en Norberto de la Riestra y en la cabecera distrital. Uno de los conductores reaccionó con insultos y amenazas.",
+   "distancia_km": 61.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-31T02:50:24.000Z",
+   "id": "policiales:https://www.lamanana.com.ar/secuestraron-motos-en-la-ciudad-y-en-norberto-de-la-riestra/",
+   "localidad": "25 de Mayo",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-secuestraron-motos-y-un-conductor-amenazo-a-2988e5",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Una serie de controles vehiculares coordinados por fuerzas policiales y personal comunal derivó en el secuestro de varios motovehículos en Norberto de la Riestra y la ciudad cabecera de 25 de Mayo.\n\nEl despliegue incluyó la intervención de las comisarías primera y segunda junto al Grupo de Apoyo Departamental.\n\nDurante una de las inspecciones concretadas a las 19.45 del lunes 28 de diciembre, agentes retuvieron una motocicleta Honda Twister roja que carecía de patente, luces y papeles obligatorios, además de tener el escape modificado.\n\nEl conductor, señalado por maniobras temerarias previas, insultó y amenazó a los inspectores viales.\n\nLas autoridades comunales destacaron que estas acciones preventivas se desarrollan de manera constante para evitar siniestros viales y disuadir conductas peligrosas en la vía pública.\n\n📲 Más noticias de 25 de Mayo en www.diariolacampaña.com.ar\n\n#25DeMayo #OperativoPolicial #SecuestroDeMotos #SeguridadVial #BuenosAires",
+   "tipo": "video",
+   "titulo": "Secuestraron motos y un conductor amenazó a los inspectores",
+   "urgente": false,
+   "video_bytes": 82229,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-31_0135_05_25-de-mayo_secuestraron-motos-y-un-conduc.mp4",
+   "volanta": "Operativos en 25 de Mayo y Riestra",
+   "youtube_url": "https://youtube.com/shorts/y-gafB_mpP8"
   },
   "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes": {
    "categoria": "incendio",
@@ -8181,6 +8233,33 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-24_0135_01_bragado_un-menor-de-15-a-os-result-her.mp4",
    "viral": false
   },
+  "policiales:https://chacabucoenred.com/ddi-junin-detenido-por-abuso-sexual-gravemente-ultrajante-contra-una-menor-de-edad/|x": {
+   "actualizado": "2026-12-31T09:00:48.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://chacabucoenred.com/ddi-junin-detenido-por-abuso-sexual-gravemente-ultrajante-contra-una-menor-de-edad/|x",
+   "creado": "2026-12-31T09:00:32.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-31T03:05:09.000Z",
+   "id": "policiales:https://chacabucoenred.com/ddi-junin-detenido-por-abuso-sexual-gravemente-ultrajante-contra-una-menor-de-edad/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-detuvieron-a-un-hombre-con-pedido-de-captura-por-un-6f9c46",
+   "noticia": "nota:chacabuco-detuvieron-a-un-hombre-con-pedido-de-captura-por-un-6f9c46",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 8,
+   "texto": "Cayó un sujeto con pedido de captura por un delito contra la integridad sexual\n\nPersonal policial arrestó en nuestra ciudad a un individuo que era requerido por la Justicia por una grave causa vinculada a la integridad sexual.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-detuvieron-a-un-hombre-con-pedido-de-captura-por-un-6f9c46",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Cayó un sujeto con pedido de captura por un delito contra la integridad sexual",
+   "urgente": false,
+   "vence": "2026-12-31T05:05:09.000Z",
+   "video_bytes": 113437,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-31_0135_07_chacabuco_cay-un-sujeto-con-pedido-de-ca.mp4",
+   "viral": false
+  },
   "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/|x": {
    "actualizado": "2026-12-27T09:00:24.000Z",
    "buffer_id": "",
@@ -8329,15 +8408,42 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_02_chacabuco_un-joven-de-21-a-os-herido-tra.mp4",
    "viral": false
   },
+  "policiales:https://cuartopoderbragado.com.ar/segunda-victima-fatal-del-ano-por-accidentes-de-transito-fallecio-omar-pipo-bussi-de-68-anos|x": {
+   "actualizado": "2026-12-31T09:00:48.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://cuartopoderbragado.com.ar/segunda-victima-fatal-del-ano-por-accidentes-de-transito-fallecio-omar-pipo-bussi-de-68-anos|x",
+   "creado": "2026-12-31T09:00:32.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-31T03:20:18.000Z",
+   "id": "policiales:https://cuartopoderbragado.com.ar/segunda-victima-fatal-del-ano-por-accidentes-de-transito-fallecio-omar-pipo-bussi-de-68-anos",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-fallecio-omar-bussi-la-segunda-victima-fatal-por-b7b4cf",
+   "noticia": "nota:bragado-fallecio-omar-bussi-la-segunda-victima-fatal-por-b7b4cf",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 8,
+   "texto": "Murió Omar Bussi, la segunda víctima fatal por siniestros viales en la ciudad\n\nTenía 68 años y estaba internado desde diciembre tras chocar con su moto contra un auto en la intersección de Maestros Argentinos y Los Nogales.\n\nhttps://www.diariolacampaña.com.ar/n/bragado-fallecio-omar-bussi-la-segunda-victima-fatal-por-b7b4cf",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Murió Omar Bussi, la segunda víctima fatal por siniestros viales en la ciudad",
+   "urgente": false,
+   "vence": "2026-12-31T05:20:18.000Z",
+   "video_bytes": 80425,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-31_0135_09_bragado_muri-omar-bussi-la-segunda-v-c.mp4",
+   "viral": false
+  },
   "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/|x": {
-   "actualizado": "2026-12-31T02:40:23.000Z",
+   "actualizado": "2026-12-31T09:00:48.000Z",
    "buffer_id": "",
    "clave": "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/|x",
    "creado": "2026-12-31T02:40:23.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-31T02:35:30.000Z",
    "id": "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/",
    "intentos": 0,
@@ -8386,14 +8492,14 @@
    "viral": false
   },
   "policiales:https://junin24.com/noticias/chacabuco-se-incendio-un-scania-en-la-playa-de-estacionamiento-municipal|x": {
-   "actualizado": "2026-12-31T02:20:31.000Z",
+   "actualizado": "2026-12-31T09:00:48.000Z",
    "buffer_id": "",
    "clave": "policiales:https://junin24.com/noticias/chacabuco-se-incendio-un-scania-en-la-playa-de-estacionamiento-municipal|x",
    "creado": "2026-12-31T02:20:31.000Z",
    "dueAt": "",
-   "error": "",
+   "error": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
    "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "estado": "vencido",
    "generado": "2026-12-31T02:20:06.000Z",
    "id": "policiales:https://junin24.com/noticias/chacabuco-se-incendio-un-scania-en-la-playa-de-estacionamiento-municipal",
    "intentos": 0,
@@ -8716,43 +8822,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-29_0135_07_chacabuco_choque-entre-una-moto-y-una-bi.mp4",
    "viral": false
   },
-  "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x": {
-   "actualizado": "2026-12-21T09:00:26.000Z",
-   "buffer_id": "6b28919b1ade8fa540dddd62",
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html|x",
-   "creado": "2026-12-21T02:40:19.000Z",
-   "dueAt": "2026-12-21T02:43:30.000Z",
-   "enviado": "2026-12-21T02:43:33.101Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-21T02:32:47.000Z",
-   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2134842176152481869",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0.63,
-    "impressions": 158,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-de-32-anos-sufrio-una-b4b7ed",
-   "noticia": "nota:chacabuco-una-motociclista-de-32-anos-sufrio-una-b4b7ed",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 4,
-   "texto": "Una motociclista sufrió una descompensación y cayó en un acceso\n\nUna mujer de 32 años identificada como Alessandro sufrió una caída en moto este martes por la tarde en el acceso a la ciudad, tras experimentar un problema de presión arterial.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-una-motociclista-de-32-anos-sufrio-una-b4b7ed",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Una motociclista sufrió una descompensación y cayó en un acceso",
-   "urgente": false,
-   "vence": "2026-12-21T04:32:47.000Z",
-   "video_bytes": 81291,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-21_0220_01_chacabuco_una-motociclista-sufri-una-des.mp4",
-   "viral": false
-  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html|x": {
    "actualizado": "2026-12-23T02:40:16.000Z",
    "buffer_id": "6b2b2fe3e4cc67a486dbe173",
@@ -9056,6 +9125,33 @@
    "video_bytes": 93024,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_06_chacabuco_muri-un-hombre-de-76-a-os-tras.mp4",
    "viral": true
+  },
+  "policiales:https://www.lamanana.com.ar/secuestraron-motos-en-la-ciudad-y-en-norberto-de-la-riestra/|x": {
+   "actualizado": "2026-12-31T09:00:48.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.lamanana.com.ar/secuestraron-motos-en-la-ciudad-y-en-norberto-de-la-riestra/|x",
+   "creado": "2026-12-31T09:00:32.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2026-12-31T02:50:24.000Z",
+   "id": "policiales:https://www.lamanana.com.ar/secuestraron-motos-en-la-ciudad-y-en-norberto-de-la-riestra/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/25-de-mayo-secuestraron-motos-y-un-conductor-amenazo-a-2988e5",
+   "noticia": "nota:25-de-mayo-secuestraron-motos-y-un-conductor-amenazo-a-2988e5",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Secuestraron motos y un conductor amenazó a los inspectores\n\nDurante controles vehiculares conjuntos entre la policía y el municipio, incautaron motos en Norberto de la Riestra y en la cabecera distrital.\n\nhttps://www.diariolacampaña.com.ar/n/25-de-mayo-secuestraron-motos-y-un-conductor-amenazo-a-2988e5",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Secuestraron motos y un conductor amenazó a los inspectores",
+   "urgente": false,
+   "vence": "2026-12-31T04:50:24.000Z",
+   "video_bytes": 82229,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-31_0135_05_25-de-mayo_secuestraron-motos-y-un-conduc.mp4",
+   "viral": false
   },
   "policiales:https://www.presentenoticias.com/noticias/2026/12/27/24096-impactante-incendio-rural-el-fuego-avanzo-sobre-campos-entre-25-de-mayo-y-valdes|x": {
    "actualizado": "2026-12-28T02:40:20.000Z",
@@ -13620,63 +13716,6 @@
  },
  "registro": [
   {
-   "clave": "entrevistas:job00445|x",
-   "cuando": "2026-12-22T18:40:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00445|tiktok",
-   "cuando": "2026-12-22T18:40:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00444|x",
-   "cuando": "2026-12-22T18:40:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2135437582850789604"
-  },
-  {
-   "buffer_id": "6b2ac41624912a5a0932d587",
-   "clave": "entrevistas:job00445|x",
-   "cuando": "2026-12-22T18:40:22.000Z",
-   "dueAt": "2026-12-22T18:42:48.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00446",
-   "cuando": "2026-12-22T19:20:19.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00446|x",
-   "cuando": "2026-12-22T19:20:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00446|tiktok",
-   "cuando": "2026-12-22T19:20:20.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "buffer_id": "6b2acd75ebc0fa7a71e71429",
-   "clave": "entrevistas:job00446|x",
-   "cuando": "2026-12-22T19:20:21.000Z",
-   "dueAt": "2026-12-22T19:22:10.000Z",
-   "evento": "programado"
-  },
-  {
    "clave": "entrevistas:job00447",
    "cuando": "2026-12-22T20:00:28.000Z",
    "evento": "entrevista_aprobada"
@@ -17767,6 +17806,60 @@
    "cuando": "2026-12-31T02:40:23.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2138461023354970139"
+  },
+  {
+   "clave": "policiales:https://www.lamanana.com.ar/secuestraron-motos-en-la-ciudad-y-en-norberto-de-la-riestra/|x",
+   "cuando": "2026-12-31T09:00:40.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://chacabucoenred.com/ddi-junin-detenido-por-abuso-sexual-gravemente-ultrajante-contra-una-menor-de-edad/|x",
+   "cuando": "2026-12-31T09:00:40.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://cuartopoderbragado.com.ar/segunda-victima-fatal-del-ano-por-accidentes-de-transito-fallecio-omar-pipo-bussi-de-68-anos|x",
+   "cuando": "2026-12-31T09:00:48.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/|x",
+   "cuando": "2026-12-31T09:00:48.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://junin24.com/noticias/chacabuco-se-incendio-un-scania-en-la-playa-de-estacionamiento-municipal|x",
+   "cuando": "2026-12-31T09:00:48.000Z",
+   "evento": "vencido",
+   "motivo": "espera su momento (se programa cerca de la hora en que sale en las otras redes)"
+  },
+  {
+   "clave": "policiales:https://www.lamanana.com.ar/secuestraron-motos-en-la-ciudad-y-en-norberto-de-la-riestra/|x",
+   "cuando": "2026-12-31T09:00:48.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://chacabucoenred.com/ddi-junin-detenido-por-abuso-sexual-gravemente-ultrajante-contra-una-menor-de-edad/|x",
+   "cuando": "2026-12-31T09:00:48.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://cuartopoderbragado.com.ar/segunda-victima-fatal-del-ano-por-accidentes-de-transito-fallecio-omar-pipo-bussi-de-68-anos|x",
+   "cuando": "2026-12-31T09:00:48.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
   }
  ],
  "tandas": {
@@ -17974,11 +18067,13 @@
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
   "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/": "2026-12-30T02:20:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": "2026-12-24T02:20:20.000Z",
+  "policiales:https://chacabucoenred.com/ddi-junin-detenido-por-abuso-sexual-gravemente-ultrajante-contra-una-menor-de-edad/": "2026-12-31T09:00:32.000Z",
   "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/": "2026-12-27T02:20:16.000Z",
   "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/": "2026-12-24T02:40:40.000Z",
   "policiales:https://chacabucoenred.com/recuperaron-dos-motos-robadas-3/": "2026-12-24T02:20:20.000Z",
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/": "2026-12-23T09:00:26.000Z",
   "policiales:https://chacabucoenred.com/un-herido-en-accidente-de-transito-13/": "2026-12-27T02:20:16.000Z",
+  "policiales:https://cuartopoderbragado.com.ar/segunda-victima-fatal-del-ano-por-accidentes-de-transito-fallecio-omar-pipo-bussi-de-68-anos": "2026-12-31T09:00:32.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": "2026-12-17T09:00:22.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/": "2026-12-31T02:40:23.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/un-automovil-volco-en-el-camino-real-entre-alberti-y-pla/": "2026-12-03T09:00:22.000Z",
@@ -17997,7 +18092,6 @@
   "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito": "2026-12-13T02:40:14.000Z",
   "policiales:https://losprincipios.com.ar/2026/12/25/fue-hallado-el-cuerpo-de-la-persona-que-se-buscaba-en-el-rio-salto/": "2026-12-26T02:20:18.000Z",
   "policiales:https://noticiasgilenses.com.ar/detuvieron-en-el-centro-de-nuestra-ciudad-a-dos-hombres-armados-y-con-pedido-de-captura/": "2026-12-02T02:20:14.000Z",
-  "policiales:https://noticiasgilenses.com.ar/preocupan-los-robos-de-herramientas-de-trabajo-en-obras-en-construccion/": "2026-12-01T09:00:20.000Z",
   "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/": "2026-12-04T02:20:14.000Z",
   "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/": "2026-12-11T02:20:15.000Z",
   "policiales:https://noticiasmercedes.com/mercedes-enfermero-del-hospital-blas-dubarry-intento-apunalar-a-su-companera/": "2026-12-10T02:40:15.000Z",
@@ -18014,7 +18108,6 @@
   "policiales:https://www.bragadoinforma.com.ar/nota/31364/choque-entre-dos-motos-en-palacios-y-del-busto-un-herido-y-un-conductor-fugado-.html": "2026-12-19T02:20:19.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31389/choque-entre-dos-vehiculos-en-balcarce-y-belgrano-solo-danos-materiales.html": "2026-12-24T09:00:23.000Z",
   "policiales:https://www.bragadoinforma.com.ar/nota/31397/vuelco-en-la-ruta-5-dos-jovenes-resultaron-ilesas-tras-un-choque-en-alberti.html": "2026-12-25T02:20:17.000Z",
-  "policiales:https://www.bragadotv.com.ar/noticias/2026/11/30/27231-intensa-actividad-durante-el-fin-de-semana-tres-incendios-vehiculares-y-focos-en-el-basural": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/04/27323-detuvieron-en-jose-c-paz-a-un-hombre-acusado-de-cometer-una-estafa-en-bragado": "2026-12-05T09:00:20.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/07/27365-fuerte-choque-entre-una-moto-y-una-camioneta-en-catamarca-y-lavalle": "2026-12-08T02:40:13.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/08/27374-un-motociclista-de-67-anos-continua-en-estado-critico-tras-protagonizar-un-choque-con-un-automovil": "2026-12-09T02:40:14.000Z",
@@ -18026,7 +18119,6 @@
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/26/27717-choque-entre-dos-vehiculos-y-vuelco-sobre-la-ruta-5-un-hombre-sufrio-lesiones-leves": "2026-12-27T09:40:21.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/28/27732-un-utilitario-fiat-se-incendio-en-calle-alberdi-y-sufrio-importantes-danos": "2026-12-29T02:20:21.000Z",
   "policiales:https://www.bragadotv.com.ar/noticias/2026/12/29/27756-un-incendio-forestal-en-el-limite-entre-bragado-y-25-de-mayo-demando-un-importante-operativo": "2026-12-30T02:20:20.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/11/accidente-y-vuelco-en-chacabuco.html": "2026-12-01T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-el-centro-de-chacabuco_01061521754.html": "2026-12-18T02:20:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-la-ruta-7-cerca-de-la.html": "2026-12-29T02:40:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-acceso-chacabuco.html": "2026-12-21T02:40:19.000Z",
@@ -18079,6 +18171,7 @@
   "policiales:https://www.diariodemocracia.com/policiales/349975-murio-un-hombre-de-76-anos-tras-un-enfrentamiento": "2026-12-27T02:40:16.000Z",
   "policiales:https://www.junindigital.com/policiales/2026-12-7-9-21-0-junin-aprehendieron-a-un-hombre-acusado-de-efectuar-disparos-con-un-arma-de-fuego-y-hubo-otros-procedimientos-policiales": "2026-12-08T02:20:15.000Z",
   "policiales:https://www.lamanana.com.ar/mecheras-esclarecieron-un-hurto-en-una-perfumeria/": "2026-12-20T02:20:19.000Z",
+  "policiales:https://www.lamanana.com.ar/secuestraron-motos-en-la-ciudad-y-en-norberto-de-la-riestra/": "2026-12-31T09:00:32.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/12/02/continua-la-busqueda-de-una-motocicleta-robada-en-el-barrio-alborada-2/": "2026-12-03T09:00:22.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/12/08/principio-de-incendio-en-ruta-5/": "2026-12-09T09:00:22.000Z",
   "policiales:https://www.latrochadigital.com.ar/2026/12/09/alerta-amarilla-en-9-de-julio-tormentas-fuertes-granizo-y-rafagas-de-viento/": "2026-12-10T09:00:26.000Z",
