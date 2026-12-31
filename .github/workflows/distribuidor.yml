@@ -18,6 +18,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write      # disparar redes_entrevistas.yml
 
 jobs:
   distribuir:
@@ -73,4 +74,17 @@ jobs:
               echo "Push rechazado, reintento $intento..."; sleep 4
             done
             [ "$ok" = "1" ] || { echo "::error::No se pudo guardar el estado del distribuidor"; exit 1; }
+          fi
+
+      # Los reels de las entrevistas en Instagram y Facebook, uno por hora (REDES_ENTREVISTAS.md).
+      # Va en su propio workflow: publicar un video tarda minutos y esto corre cada 20.
+      - name: Disparar el reel de esta hora, si toca
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if python -m redes_entrevistas --hay-turno; then
+            gh workflow run redes_entrevistas.yml --ref main
+          else
+            echo "Nada para publicar ahora."
           fi

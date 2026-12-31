@@ -1,0 +1,47 @@
+name: Reels de entrevistas (Instagram y Facebook, uno por hora)
+
+# Publica de a uno por hora, desde las 18, los reels que deja la PC de la radio. Ver
+# REDES_ENTREVISTAS.md. Lo dispara distribuidor.yml cuando hay un turno; de madrugada, mientras
+# quede cola, la propia corrida espera el turno siguiente. El horario de abajo es sólo un respaldo.
+on:
+  workflow_dispatch:
+    inputs:
+      args:
+        description: 'Vacío = publicar lo que toque; --verificar = sólo comprobar las cuentas'
+        required: false
+        default: ''
+  schedule:
+    - cron: '9 * * * *'
+
+concurrency:
+  group: redes-entrevistas
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      TZ: America/Argentina/Buenos_Aires
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests python-dotenv
+      - name: Escribir credenciales (.env)
+        env:
+          ENV_FILE: ${{ secrets.ENV_FILE }}
+        run: printf '%s' "$ENV_FILE" > .env
+      - name: Publicar
+        env:
+          ARGS: ${{ github.event.inputs.args }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONUNBUFFERED: '1'
+        run: python -m redes_entrevistas $ARGS
