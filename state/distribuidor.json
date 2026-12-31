@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-31T09:40:16.000Z"
+   "visto": "2026-12-31T10:40:18.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 4,
-    "sent": 13
+    "scheduled": 1,
+    "sent": 16
    },
    "pausado": false,
-   "visto": "2026-12-31T09:40:16.000Z"
+   "visto": "2026-12-31T10:40:18.000Z"
   }
  },
  "contenidos": {
@@ -9904,19 +9904,20 @@
    "viral": false
   },
   "web:19cd671a-60a1-4efb-9b94-effbe34bb01b|x": {
-   "actualizado": "2026-12-31T09:06:34.000Z",
+   "actualizado": "2026-12-31T10:40:18.000Z",
    "buffer_id": "6b361b1c5871fb99d5c4b9c3",
    "clave": "web:19cd671a-60a1-4efb-9b94-effbe34bb01b|x",
    "creado": "2026-12-31T09:05:27.000Z",
    "dueAt": "2026-12-31T09:40:24.000Z",
+   "enviado": "2026-12-31T09:40:30.945Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-31T09:03:17.735Z",
    "id": "web:19cd671a-60a1-4efb-9b94-effbe34bb01b",
    "ig_hora": "2026-12-31T09:40:15.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138570987029316019",
    "nota_url": "https://www.diariolacampaña.com.ar/n/concejo-deliberante-yanila-cofre-aviso-que-insistira-con-el-proyecto",
    "noticia": "nota:concejo-deliberante-yanila-cofre-aviso-que-insistira-con-el-proyecto",
    "origen": "web",
@@ -10927,19 +10928,20 @@
    "viral": false
   },
   "web:52200c9b-033b-42d7-805f-36b64ea24ce5|x": {
-   "actualizado": "2026-12-31T09:06:34.000Z",
+   "actualizado": "2026-12-31T10:40:18.000Z",
    "buffer_id": "6b361b1e5871fb99d5c4b9c7",
    "clave": "web:52200c9b-033b-42d7-805f-36b64ea24ce5|x",
    "creado": "2026-12-31T09:05:27.000Z",
    "dueAt": "2026-12-31T10:25:23.000Z",
+   "enviado": "2026-12-31T10:25:30.983Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-31T09:03:32.293Z",
    "id": "web:52200c9b-033b-42d7-805f-36b64ea24ce5",
    "ig_hora": "2026-12-31T10:25:15.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138582311700431139",
    "nota_url": "https://www.diariolacampaña.com.ar/n/direccion-de-discapacidad-chivilcoy-laura-azcola-anuncio-la-creacion",
    "noticia": "nota:direccion-de-discapacidad-chivilcoy-laura-azcola-anuncio-la-creacion",
    "origen": "web",
@@ -12658,14 +12660,14 @@
    "viral": false
   },
   "web:b658d750-511d-4f8c-9ff3-f97853b447e7|x": {
-   "actualizado": "2026-12-31T09:05:27.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-31T10:40:19.000Z",
+   "buffer_id": "6b3631136fcef7f14c7a27f1",
    "clave": "web:b658d750-511d-4f8c-9ff3-f97853b447e7|x",
    "creado": "2026-12-31T09:05:27.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-31T11:55:09.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-31T09:04:05.059Z",
    "id": "web:b658d750-511d-4f8c-9ff3-f97853b447e7",
    "ig_hora": "2026-12-31T11:55:15.000Z",
@@ -12816,19 +12818,20 @@
    "viral": false
   },
   "web:b95f3c8e-7dc7-4c9b-b629-c29d6248ea74|x": {
-   "actualizado": "2026-12-31T09:06:34.000Z",
+   "actualizado": "2026-12-31T10:40:18.000Z",
    "buffer_id": "6b361b1d897ea29066f8f048",
    "clave": "web:b95f3c8e-7dc7-4c9b-b629-c29d6248ea74|x",
    "creado": "2026-12-31T09:05:27.000Z",
    "dueAt": "2026-12-31T09:55:17.000Z",
+   "enviado": "2026-12-31T09:55:30.966Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-31T09:03:22.236Z",
    "id": "web:b95f3c8e-7dc7-4c9b-b629-c29d6248ea74",
    "ig_hora": "2026-12-31T09:55:15.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138574761995251948",
    "nota_url": "https://www.diariolacampaña.com.ar/n/robos-y-danos-chivilcoy-esclarecieron-el-hurto-cometido-en-un",
    "noticia": "nota:robos-y-danos-chivilcoy-esclarecieron-el-hurto-cometido-en-un",
    "origen": "web",
@@ -13184,14 +13187,14 @@
    "viral": false
   },
   "web:d027ba9b-7e19-4cae-ab1e-4ddc08a3af3a|x": {
-   "actualizado": "2026-12-31T09:05:27.000Z",
-   "buffer_id": "",
+   "actualizado": "2026-12-31T10:40:19.000Z",
+   "buffer_id": "6b363114066df54c8202b3d2",
    "clave": "web:d027ba9b-7e19-4cae-ab1e-4ddc08a3af3a|x",
    "creado": "2026-12-31T09:05:27.000Z",
-   "dueAt": "",
+   "dueAt": "2026-12-31T12:10:36.000Z",
    "error": "",
-   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2026-12-31T09:04:09.260Z",
    "id": "web:d027ba9b-7e19-4cae-ab1e-4ddc08a3af3a",
    "ig_hora": "2026-12-31T12:10:15.000Z",
@@ -13556,19 +13559,20 @@
    "viral": false
   },
   "web:e6e57de1-d3cc-4b8a-9793-4c46582ff603|x": {
-   "actualizado": "2026-12-31T09:06:34.000Z",
+   "actualizado": "2026-12-31T10:40:18.000Z",
    "buffer_id": "6b361b1b066df54c82f97d24",
    "clave": "web:e6e57de1-d3cc-4b8a-9793-4c46582ff603|x",
    "creado": "2026-12-31T09:05:27.000Z",
    "dueAt": "2026-12-31T10:10:17.000Z",
+   "enviado": "2026-12-31T10:10:31.054Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-31T09:03:26.779Z",
    "id": "web:e6e57de1-d3cc-4b8a-9793-4c46582ff603",
    "ig_hora": "2026-12-31T10:10:15.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138578537133015157",
    "nota_url": "https://www.diariolacampaña.com.ar/n/balance-legislativo-chivilcoy-valentin-miranda-fijo-postura-las",
    "noticia": "nota:balance-legislativo-chivilcoy-valentin-miranda-fijo-postura-las",
    "origen": "web",
@@ -14063,52 +14067,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/una-vecina-pidio-auxilio-por-una.html|x",
-   "cuando": "2026-12-23T09:00:35.000Z",
-   "evento": "vencido",
-   "motivo": "no hubo lugar antes de su vencimiento"
-  },
-  {
-   "clave": "web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x",
-   "cuando": "2026-12-23T09:05:47.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:c076cbcb-62cc-41f3-bcd3-10a98fadab41|x",
-   "cuando": "2026-12-23T09:05:49.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:e753a1a2-4a3e-49ec-b477-a8d9d9da9987|x",
-   "cuando": "2026-12-23T09:05:51.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:37ec66a8-2d56-4611-ac20-0bfc66d4a021|x",
-   "cuando": "2026-12-23T09:05:57.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:1aa4e718-b0bc-462a-a726-173492694f7b|x",
-   "cuando": "2026-12-23T09:06:05.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:12ba4dbe-fd5f-4f35-9e9d-7fd35a36e0f3|x",
    "cuando": "2026-12-23T09:06:06.000Z",
@@ -18225,6 +18183,44 @@
    "cuando": "2026-12-31T10:00:29.000Z",
    "evento": "depurado",
    "motivo": "no está en el carrusel del diario de hoy"
+  },
+  {
+   "clave": "web:19cd671a-60a1-4efb-9b94-effbe34bb01b|x",
+   "cuando": "2026-12-31T10:40:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138570987029316019"
+  },
+  {
+   "clave": "web:52200c9b-033b-42d7-805f-36b64ea24ce5|x",
+   "cuando": "2026-12-31T10:40:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138582311700431139"
+  },
+  {
+   "clave": "web:b95f3c8e-7dc7-4c9b-b629-c29d6248ea74|x",
+   "cuando": "2026-12-31T10:40:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138574761995251948"
+  },
+  {
+   "clave": "web:e6e57de1-d3cc-4b8a-9793-4c46582ff603|x",
+   "cuando": "2026-12-31T10:40:19.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138578537133015157"
+  },
+  {
+   "buffer_id": "6b3631136fcef7f14c7a27f1",
+   "clave": "web:b658d750-511d-4f8c-9ff3-f97853b447e7|x",
+   "cuando": "2026-12-31T10:40:20.000Z",
+   "dueAt": "2026-12-31T11:55:09.000Z",
+   "evento": "programado"
+  },
+  {
+   "buffer_id": "6b363114066df54c8202b3d2",
+   "clave": "web:d027ba9b-7e19-4cae-ab1e-4ddc08a3af3a|x",
+   "cuando": "2026-12-31T10:40:20.000Z",
+   "dueAt": "2026-12-31T12:10:36.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -18262,7 +18258,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-31",
- "ultima_sync": "2026-12-31T09:40:16.000Z",
+ "ultima_sync": "2026-12-31T10:40:18.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
