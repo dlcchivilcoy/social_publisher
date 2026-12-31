@@ -18,7 +18,7 @@
     "sent": 5
    },
    "pausado": false,
-   "visto": "2026-12-30T22:40:20.000Z"
+   "visto": "2026-12-31T02:40:23.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 15
+    "sent": 14
    },
    "pausado": false,
-   "visto": "2026-12-30T22:40:20.000Z"
+   "visto": "2026-12-31T02:40:23.000Z"
   }
  },
  "contenidos": {
@@ -1254,6 +1254,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_02_chacabuco_un-joven-de-21-a-os-herido-tra.mp4",
    "volanta": "Choque en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/v-l7ZDlItJc"
+  },
+  "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/": {
+   "categoria": "accidente_vial",
+   "descripcion": "Tres vehículos chocaron en la esquina de Humberto Eliff y Almirante Brown. Dos motociclistas y una niña fueron trasladados al Hospital Municipal y ya recibieron el alta.",
+   "distancia_km": 28.1,
+   "duracion_seg": 13.0,
+   "generado": "2026-12-31T02:35:30.000Z",
+   "id": "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/",
+   "localidad": "Alberti",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/alberti-tres-vehiculos-protagonizaron-un-violento-choque-en-la-9ef181",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un doble impacto entre dos motocicletas y un auto estacionado sacudió las calles locales durante la noche del lunes.\n\nEl episodio tuvo lugar en el cruce de Humberto Eliff y Almirante Brown, con la participación de dos motovehículos y un rodado mayor.\n\nLos servicios de emergencia trasladaron a los heridos hacia el centro de salud local, donde constataron que estaban fuera de peligro.\n\nLa investigación judicial quedó en manos de la fiscalía descentralizada departamental para esclarecer los motivos del incidente.\n\n📲 Más noticias de Alberti en www.diariolacampaña.com.ar\n\n#Alberti #SiniestroVial #AccidenteDeTransito #BuenosAires",
+   "tipo": "video",
+   "titulo": "Dos motos y un auto protagonizaron un violento choque en Alberti",
+   "urgente": false,
+   "video_bytes": 93198,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-31_0135_03_alberti_dos-motos-y-un-auto-protagoniz.mp4",
+   "volanta": "Doble choque en Alberti",
+   "youtube_url": "https://youtube.com/shorts/jBldGKtQ78I"
   },
   "policiales:https://elnuevocronista.com/encargaron-comida-mandaron-un-comprobante-de-transferencia-falso-y-fueron-atrapados/": {
    "categoria": "otro_policial",
@@ -8303,6 +8329,34 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-27_0136_02_chacabuco_un-joven-de-21-a-os-herido-tra.mp4",
    "viral": false
   },
+  "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/|x": {
+   "actualizado": "2026-12-31T02:40:23.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/|x",
+   "creado": "2026-12-31T02:40:23.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su momento (se programa cerca de la hora en que sale en las otras redes)",
+   "estado": "pendiente",
+   "generado": "2026-12-31T02:35:30.000Z",
+   "id": "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/alberti-tres-vehiculos-protagonizaron-un-violento-choque-en-la-9ef181",
+   "noticia": "nota:alberti-tres-vehiculos-protagonizaron-un-violento-choque-en-la-9ef181",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Dos motos y un auto protagonizaron un violento choque en Alberti\n\nTres vehículos chocaron en la esquina de Humberto Eliff y Almirante Brown. Dos motociclistas y una niña fueron trasladados al Hospital Municipal y ya recibieron el alta.\n\nhttps://www.diariolacampaña.com.ar/n/alberti-tres-vehiculos-protagonizaron-un-violento-choque-en-la-9ef181",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Dos motos y un auto protagonizaron un violento choque en Alberti",
+   "urgente": false,
+   "vence": "2026-12-31T04:35:30.000Z",
+   "video_bytes": 93198,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-31_0135_03_alberti_dos-motos-y-un-auto-protagoniz.mp4",
+   "viral": false
+  },
   "policiales:https://elnuevocronista.com/encargaron-comida-mandaron-un-comprobante-de-transferencia-falso-y-fueron-atrapados/|x": {
    "actualizado": "2026-12-25T09:00:24.000Z",
    "buffer_id": "",
@@ -8415,18 +8469,19 @@
    "viral": false
   },
   "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/|x": {
-   "actualizado": "2026-12-31T02:20:37.000Z",
+   "actualizado": "2026-12-31T02:40:23.000Z",
    "buffer_id": "6b35bbf52d966fc1e3f2cd72",
    "clave": "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/|x",
    "creado": "2026-12-31T02:20:31.000Z",
    "dueAt": "2026-12-31T02:23:27.000Z",
+   "enviado": "2026-12-31T02:23:33.512Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-31T02:05:13.000Z",
    "id": "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138461023354970139",
    "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-un-enfermero-drogado-intento-apunalar-a-una-companera-79258a",
    "noticia": "nota:mercedes-un-enfermero-drogado-intento-apunalar-a-una-companera-79258a",
    "origen": "policiales",
@@ -13565,18 +13620,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b2abaccfa9d6c9e04984469",
-   "clave": "entrevistas:job00444|x",
-   "cuando": "2026-12-22T18:00:44.000Z",
-   "dueAt": "2026-12-22T18:02:10.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "entrevistas:job00445",
-   "cuando": "2026-12-22T18:40:18.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
    "clave": "entrevistas:job00445|x",
    "cuando": "2026-12-22T18:40:20.000Z",
    "estado": "pendiente",
@@ -17710,6 +17753,20 @@
    "cuando": "2026-12-31T02:20:38.000Z",
    "dueAt": "2026-12-31T02:23:27.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/|x",
+   "cuando": "2026-12-31T02:40:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://noticiasmercedes.com/mercedes-video-del-ataque-de-un-enfermero-drogado-a-sus-companera-en-hospital-blas-dubarry/|x",
+   "cuando": "2026-12-31T02:40:23.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138461023354970139"
   }
  ],
  "tandas": {
@@ -17747,7 +17804,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-31",
- "ultima_sync": "2026-12-30T22:40:20.000Z",
+ "ultima_sync": "2026-12-31T02:40:23.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -17923,6 +17980,7 @@
   "policiales:https://chacabucoenred.com/tragedia-enluta-a-una-familia-chacabuquense-padre-e-hijo-murieron-en-accidentes-de-moto-con-cuatro-meses-de-diferencia/": "2026-12-23T09:00:26.000Z",
   "policiales:https://chacabucoenred.com/un-herido-en-accidente-de-transito-13/": "2026-12-27T02:20:16.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/dos-personas-resultaron-heridas-en-un-choque-entre-una-moto-y-un-auto/": "2026-12-17T09:00:22.000Z",
+  "policiales:https://diarioelsalado.com.ar/2026/12/tres-vehiculos-involucrados-en-un-doble-choque/": "2026-12-31T02:40:23.000Z",
   "policiales:https://diarioelsalado.com.ar/2026/12/un-automovil-volco-en-el-camino-real-entre-alberti-y-pla/": "2026-12-03T09:00:22.000Z",
   "policiales:https://elnuevocronista.com/alerta-amarilla-por-vientos-en-mercedes/": "2026-12-02T02:20:14.000Z",
   "policiales:https://elnuevocronista.com/choque-entre-un-camion-y-una-combi-en-el-acceso-san-martin-dejo-un-herido-grave/": "2026-12-03T02:20:14.000Z",
@@ -17937,7 +17995,6 @@
   "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto": "2026-12-05T02:40:17.000Z",
   "policiales:https://junin24.com/policiales/seis-allanamientos-en-junin-por-un-robo-secuestraron-cinco-celulares-y-aprehendieron-a-un-sospechoso": "2026-12-07T09:00:20.000Z",
   "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito": "2026-12-13T02:40:14.000Z",
-  "policiales:https://lobos24.com.ar/2026/11/30/fin-de-semana-con-operativos-policiales-en-lobos-secuestraron-10-motos-dos-policias-resultaron-heridos-y-hubo-dos-aprehendidos/": "2026-12-01T02:40:22.000Z",
   "policiales:https://losprincipios.com.ar/2026/12/25/fue-hallado-el-cuerpo-de-la-persona-que-se-buscaba-en-el-rio-salto/": "2026-12-26T02:20:18.000Z",
   "policiales:https://noticiasgilenses.com.ar/detuvieron-en-el-centro-de-nuestra-ciudad-a-dos-hombres-armados-y-con-pedido-de-captura/": "2026-12-02T02:20:14.000Z",
   "policiales:https://noticiasgilenses.com.ar/preocupan-los-robos-de-herramientas-de-trabajo-en-obras-en-construccion/": "2026-12-01T09:00:20.000Z",
