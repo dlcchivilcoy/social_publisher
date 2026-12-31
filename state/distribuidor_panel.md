@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 31/12/2026 14:00 (hora AR) · ACTIVO
+Actualizado: 31/12/2026 14:20 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-31)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,16 +27,13 @@ Actualizado: 31/12/2026 14:00 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (0 esperando)
+## Cola propia (1 esperando)
+- TikTok · Recortes de entrevistas · Oscar Tancredi: la dura crisis y recuperación de Atiadim — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-31T09:06 programado web:3afe6693-3938-420a-9c5f-96eb36733d33|x 
-- 2026-12-31T09:06 programado web:19cd671a-60a1-4efb-9b94-effbe34bb01b|x 
-- 2026-12-31T09:06 programado web:b95f3c8e-7dc7-4c9b-b629-c29d6248ea74|x 
-- 2026-12-31T09:06 programado web:52200c9b-033b-42d7-805f-36b64ea24ce5|x 
 - 2026-12-31T09:20 programado web:f4c0add1-1e6e-490e-839c-1847f8e462b5|x 
 - 2026-12-31T09:40 enviado web:3afe6693-3938-420a-9c5f-96eb36733d33|x 
 - 2026-12-31T09:40 programado web:242c2bd6-8022-45e8-b189-30b4bdacb2c7|x 
@@ -58,3 +55,7 @@ Actualizado: 31/12/2026 14:00 (hora AR) · ACTIVO
 - 2026-12-31T13:00 enviado web:02bd6228-88fe-4b2f-b0fe-393975a0c230|x 
 - 2026-12-31T13:00 enviado web:42b7a2d7-a7ac-4195-9079-41afb62a5459|x 
 - 2026-12-31T13:00 enviado web:d027ba9b-7e19-4cae-ab1e-4ddc08a3af3a|x 
+- 2026-12-31T17:20 entrevista_aprobada entrevistas:job00474 
+- 2026-12-31T17:20 recibido entrevistas:job00474|x 
+- 2026-12-31T17:20 recibido entrevistas:job00474|tiktok 
+- 2026-12-31T17:20 programado entrevistas:job00474|x 
