@@ -1,11 +1,11 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 31/12/2026 15:40 (hora AR) · ACTIVO
+Actualizado: 31/12/2026 16:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-31)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 2 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 2 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 3 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
@@ -27,7 +27,8 @@ Actualizado: 31/12/2026 15:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (2 esperando)
+## Cola propia (3 esperando)
+- TikTok · Recortes de entrevistas · Juan José Ascheri: El impacto de las retenciones al campo — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Héctor Alagia: Se duplicaron los incendios de autos en Chivilcoy — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 - TikTok · Recortes de entrevistas · Oscar Tancredi: la dura crisis y recuperación de Atiadim — TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima
 
@@ -35,10 +36,6 @@ Actualizado: 31/12/2026 15:40 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-31T10:00 depurado web:bc21a2ac-bdbf-48a7-ba78-3f574a24db4e|x no está en el carrusel del diario de hoy
-- 2026-12-31T10:40 enviado web:19cd671a-60a1-4efb-9b94-effbe34bb01b|x 
-- 2026-12-31T10:40 enviado web:52200c9b-033b-42d7-805f-36b64ea24ce5|x 
-- 2026-12-31T10:40 enviado web:b95f3c8e-7dc7-4c9b-b629-c29d6248ea74|x 
 - 2026-12-31T10:40 enviado web:e6e57de1-d3cc-4b8a-9793-4c46582ff603|x 
 - 2026-12-31T10:40 programado web:b658d750-511d-4f8c-9ff3-f97853b447e7|x 
 - 2026-12-31T10:40 programado web:d027ba9b-7e19-4cae-ab1e-4ddc08a3af3a|x 
@@ -60,3 +57,7 @@ Actualizado: 31/12/2026 15:40 (hora AR) · ACTIVO
 - 2026-12-31T18:00 recibido entrevistas:job00475|tiktok 
 - 2026-12-31T18:00 programado entrevistas:job00475|x 
 - 2026-12-31T18:40 enviado entrevistas:job00475|x 
+- 2026-12-31T19:00 entrevista_aprobada entrevistas:job00476 
+- 2026-12-31T19:00 recibido entrevistas:job00476|x 
+- 2026-12-31T19:00 recibido entrevistas:job00476|tiktok 
+- 2026-12-31T19:00 programado entrevistas:job00476|x 

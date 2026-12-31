@@ -1063,6 +1063,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00475.mp4",
    "youtube_url": "https://youtu.be/Vy9iEseP08U"
   },
+  "entrevistas:job00476": {
+   "descripcion": "En Chivilcoy, el ingeniero agrónomo Juan José Ascheri cuestionó el destino de más de 200.000 millones de dólares aportados por el sector agropecuario en retenciones. Aseguró que la presión fiscal frena la inversión productiva.",
+   "duracion_seg": null,
+   "entrevistado": "Juan José Ascheri",
+   "generado": "2026-12-31T19:00:23.000Z",
+   "id": "entrevistas:job00476",
+   "localidad": "Chivilcoy",
+   "origen": "entrevistas",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Juan José Ascheri: El impacto de las retenciones al campo",
+   "urgente": false,
+   "video_bytes": 23123194,
+   "video_mb": 22.1,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00476.mp4",
+   "youtube_url": "https://youtu.be/J3z5-i2Rv14"
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": {
    "categoria": "accidente_vial",
    "descripcion": "Ocurrió en la noche del 24 de diciembre en la calle Pellegrini. La víctima fue hospitalizada.",
@@ -8101,6 +8122,62 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00475.mp4",
    "viral": false
   },
+  "entrevistas:job00476|tiktok": {
+   "actualizado": "2026-12-31T19:00:23.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "entrevistas:job00476|tiktok",
+   "creado": "2026-12-31T19:00:23.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2026-12-31T19:00:23.000Z",
+   "id": "entrevistas:job00476",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "origen": "entrevistas",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Juan José Ascheri: El impacto de las retenciones al campo\n\nEn Chivilcoy, el ingeniero agrónomo Juan José Ascheri cuestionó el destino de más de 200.000 millones de dólares aportados por el sector agropecuario en retenciones. Aseguró que la presión fiscal frena la inversión productiva.\n\nhttps://youtu.be/J3z5-i2Rv14\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Juan José Ascheri: El impacto de las retenciones al campo",
+   "urgente": false,
+   "vence": "2027-01-02T19:00:23.000Z",
+   "video_bytes": 23123194,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00476.mp4",
+   "viral": false
+  },
+  "entrevistas:job00476|x": {
+   "actualizado": "2026-12-31T19:00:32.000Z",
+   "buffer_id": "6b36a653bb0f54f22d0862de",
+   "clave": "entrevistas:job00476|x",
+   "creado": "2026-12-31T19:00:23.000Z",
+   "dueAt": "2026-12-31T19:02:27.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2026-12-31T19:00:23.000Z",
+   "id": "entrevistas:job00476",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "",
+   "noticia": "titulo:ascheri-campo-impacto-jose-juan-retenciones",
+   "origen": "entrevistas",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Juan José Ascheri: El impacto de las retenciones al campo\n\nEn Chivilcoy, el ingeniero agrónomo Juan José Ascheri cuestionó el destino de más de 200.000 millones de dólares aportados por el sector agropecuario en retenciones.\n\nhttps://youtu.be/J3z5-i2Rv14",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Juan José Ascheri: El impacto de las retenciones al campo",
+   "urgente": false,
+   "vence": "2026-12-31T21:00:23.000Z",
+   "video_bytes": 23123194,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00476.mp4",
+   "viral": false
+  },
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/|x": {
    "actualizado": "2026-12-25T02:40:21.000Z",
    "buffer_id": "6b2dd2e41190b2fe8469bdac",
@@ -13573,31 +13650,6 @@
  },
  "registro": [
   {
-   "buffer_id": "6b2b9bbd97ccd0c07ee74223",
-   "clave": "web:12ba4dbe-fd5f-4f35-9e9d-7fd35a36e0f3|x",
-   "cuando": "2026-12-23T10:00:30.000Z",
-   "dueAt": "2026-12-23T11:25:42.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:406b3cfc-743f-4d4f-9d05-f452f757f12a|x",
-   "cuando": "2026-12-23T10:20:20.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2135668172623651160"
-  },
-  {
-   "clave": "web:a3b81408-ff28-4709-b7ba-a3e4ba344527|x",
-   "cuando": "2026-12-23T10:20:20.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2135671821366092107"
-  },
-  {
-   "clave": "web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d|x",
-   "cuando": "2026-12-23T10:20:20.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2135679497550569690"
-  },
-  {
    "clave": "web:aef53369-99ff-4b6c-96fe-d3c07fc5880e|x",
    "cuando": "2026-12-23T10:20:20.000Z",
    "evento": "enviado",
@@ -17710,6 +17762,34 @@
    "cuando": "2026-12-31T18:40:19.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2138699879404740972"
+  },
+  {
+   "clave": "entrevistas:job00476",
+   "cuando": "2026-12-31T19:00:23.000Z",
+   "evento": "entrevista_aprobada"
+  },
+  {
+   "clave": "entrevistas:job00476|x",
+   "cuando": "2026-12-31T19:00:32.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "clave": "entrevistas:job00476|tiktok",
+   "cuando": "2026-12-31T19:00:32.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "entrevistas"
+  },
+  {
+   "buffer_id": "6b36a653bb0f54f22d0862de",
+   "clave": "entrevistas:job00476|x",
+   "cuando": "2026-12-31T19:00:35.000Z",
+   "dueAt": "2026-12-31T19:02:27.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17911,6 +17991,7 @@
   "entrevistas:job00473": "2026-12-30T20:40:18.000Z",
   "entrevistas:job00474": "2026-12-31T17:20:17.000Z",
   "entrevistas:job00475": "2026-12-31T18:00:23.000Z",
+  "entrevistas:job00476": "2026-12-31T19:00:23.000Z",
   "policiales:http://www.elcivismo.com.ar/notas/59473/volco-un-camion-cargado-con-frutas-en-la-autopista-7.html": "2026-12-05T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
