@@ -49,6 +49,9 @@ on:
 #   - publicador-notas          : carga de notas del diario a WEB/FB: --notes-web / --run-now.
 #   - publicador-carrusel       : --notes-carousel (desde el 19/10/2026 a las 7, a la par de --notes-web: ~3 h 30
 #                                 de una nota cada 15 min; si compartiera grupo, la web esperaría hasta las 10:30).
+#                                 Desde el 4/1/2027 son seis carruseles por categoria (carruseles_categoria.py): una
+#                                 corrida a las 6 arma el plan y manda el mail; otra por hora publica, de 7 a 12.
+#   - publicador-freno-<args>   : --frenar-carrusel (boton del mail). Un grupo por pedido: nunca espera ni se pisa.
 #   - publicador-otros          : el resto manual/raro (--mail, --newsletter, --reel, --repost, --videos-report, --dry-run).
 # Nota anti-falsos-positivos: se usa '-radio' (con guion) para no confundir un email de --uploader
 # que contenga "radio"; y 'corresponsales' (plural) no matchea el --file "corresponsal_..." (singular).
@@ -57,6 +60,7 @@ concurrency:
     ${{
     (github.event.schedule == '0 3 * * *') && 'publicador-tapa-farmacias'
     || (github.event.schedule == '*/15 * * * *') && 'publicador-publicidades'
+    || contains(github.event.inputs.args, 'frenar-carrusel') && format('publicador-freno-{0}', github.event.inputs.args)
     || contains(github.event.inputs.args, 'publicidades') && 'publicador-publicidades'
     || contains(github.event.inputs.args, '-radio') && 'publicador-radio'
     || contains(github.event.inputs.args, 'reels-listos') && 'publicador-reels-listos'
@@ -226,7 +230,7 @@ jobs:
           mkdir -p "diario/NOTAS AUTOMATICAS" "diario/DIARIO PDF"
           # Los comandos de video (desgrabador) NO necesitan toda la carpeta Diario:
           # saltear el sync pesado acelera esas corridas varios minutos.
-          if echo "$ARGS" | grep -qE -- "video|placa|yt-desgrabar|yt-seo|reels-listos"; then
+          if echo "$ARGS" | grep -qE -- "video|placa|yt-desgrabar|yt-seo|reels-listos|frenar-carrusel"; then
             echo "Comando que NO usa la edición: se saltea el sync completo de gdrive:Diario."
           else
             rclone sync "gdrive:Diario" diario

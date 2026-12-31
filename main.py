@@ -195,6 +195,13 @@ def main() -> None:
         help="CARRUSEL con todas las notas del día en FB/IG + 1 historia 'Noticias de hoy' (cada nota va a Wix).",
     )
     parser.add_argument(
+        "--frenar-carrusel",
+        type=str,
+        default=None,
+        metavar="FECHA:BLOQUE",
+        help="Frena un carrusel de la mañana de Instagram (botón del mail): 2027-01-04:locales_a, o :todos.",
+    )
+    parser.add_argument(
         "--reel",
         action="store_true",
         help="Publicar el REEL 'Las 5 más leídas del día' (video 9:16) en FB+IG (feed + historia).",
@@ -488,6 +495,12 @@ def main() -> None:
         import reels_listos
         logger.info(f"Modo --reels-listos (dry_run={args.dry_run}).")
         reels_listos.correr(dry=args.dry_run)
+        return
+    if args.frenar_carrusel:
+        import carruseles_categoria
+        logger.info("Modo --frenar-carrusel.")
+        if not carruseles_categoria.frenar(args.frenar_carrusel):
+            raise SystemExit(1)
         return
     if args.notes_web:
         from carrusel_notas import run_notes_web

@@ -45,19 +45,27 @@ def activo() -> bool:
     return (get("COLAB_AGRO") or "0").strip().lower() in ("1", "true", "si", "sí", "on")
 
 
+def p6_activo() -> bool:
+    """31/12/2026 (el editor, sobre el carrusel de Campo de la mañana: «quiero que se publique en colaboración con
+    @diarioyradioagro»): SOLO ese carrusel (colab="p6") invita a agro, aunque COLAB_AGRO siga apagada.
+    COLAB_AGRO_P6=0 lo apaga."""
+    return (get("COLAB_AGRO_P6") or "1").strip().lower() not in ("0", "no", "false", "off")
+
+
 def es_del_campo(texto: str) -> bool:
     t = _norm(texto or "")
     return len(_hay(t, FIRMES)) >= 1
 
 
-def colaborador_para(texto: str, user_id: str = "", siempre: bool = False) -> str:
+def colaborador_para(texto: str, user_id: str = "", siempre: bool = False, p6: bool = False) -> str:
     """«diarioyradioagro» si este posteo de @diarioyradio es del campo (o `siempre`: la nota fija de agro del
     Drive, ver notas_siempre); "" si no corresponde."""
-    if not activo():
+    p6 = p6 and p6_activo()
+    if not (activo() or p6):
         return ""
     if (user_id or get("INSTAGRAM_USER_ID") or "").strip() != (get("DIARIO_IG_ID") or DIARIO_IG):
         return ""
-    if siempre:
+    if siempre or p6:
         return CUENTA_AGRO
     # 24/11/2026 (el editor: «poné en colab solo las de la página 6 de diarioyradio, porque hoy metiste una de un
     # médico que nada que ver»): por palabras del campo queda APAGADA; solo la nota 6 del Drive (`siempre`).

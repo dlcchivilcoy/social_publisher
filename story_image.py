@@ -1970,6 +1970,52 @@ def compose_carrusel_slide(photo_path, volanta: str, titular: str, bajada: str =
     return _save(canvas, "carrusel_" + _safe_stem(titular or volanta, "nota"))
 
 
+PORTADA_BLOQUE_FOTO_H = (640, 540)      # la foto más alta con la que la lista todavía se lee bien
+
+
+def compose_portada_bloque(photo_path, categoria: str, titulares: list, site_url: str = "", idx: int = 1,
+                           total: int = 1) -> Path:
+    """La PORTADA de los carruseles de la mañana por categoría (31/12/2026, carruseles_categoria.py): la foto de una de
+    las notas con los logos, la franja naranja con la categoría y la lista numerada de las noticias del bloque. La letra
+    de la lista es la más grande con la que entran todas enteras."""
+    t, m = TEMAS_CARRUSEL["claro"], CARRUSEL_MARGEN
+    canvas = Image.new("RGB", (SLIDE_W, SLIDE_H), t["fondo"])
+    draw = ImageDraw.Draw(canvas)
+    franja, pie_y, sangria = 150, SLIDE_H - 66, 76
+    ancho = SLIDE_W - 2 * m - sangria
+    for y0 in PORTADA_BLOQUE_FOTO_H:
+        arriba = y0 + franja + 36
+        libre = pie_y - 50 - arriba
+        for size in range(46, 25, -1):
+            f, lh = _sans(size, 600), round(size * 1.2)
+            bloques = [_partir_palabras(draw, [(w, t["texto"]) for w in tit.split()], f, ancho) for tit in titulares]
+            hueco = round(size * 0.85)
+            alto = sum(len(b) * lh for b in bloques) + hueco * (len(bloques) - 1)
+            if alto <= libre:
+                break
+        if size >= 38:
+            break
+    canvas.paste(_entera(_abrir_foto(photo_path), SLIDE_W, y0), (0, 0))      # entera: recortada cortaba cabezas
+    _cabecera_carrusel(canvas)
+    draw = ImageDraw.Draw(canvas)
+    draw.rectangle((0, y0, SLIDE_W, y0 + franja), fill=TEMAS_CARRUSEL["naranja"]["fondo"])
+    grande = 80
+    while grande > 40 and draw.textlength(categoria, font=_sans(grande, 700)) > SLIDE_W - 2 * m:
+        grande -= 2
+    draw.text((m, y0 + franja // 2), categoria, font=_sans(grande, 700), fill=(255, 255, 255), anchor="lm")
+    y = arriba + min(40, (libre - alto) // 2 if libre > alto else 0)
+    for i, b in enumerate(bloques, 1):
+        draw.text((m, y), str(i), font=_sans(round(size * 1.35), 700), fill=t["acento"])
+        for renglon in b:
+            draw.text((m + sangria, y), " ".join(w for w, _c in renglon), font=f, fill=t["texto"])
+            y += lh
+        if i < len(bloques):
+            draw.line((m + sangria, y + hueco // 2, SLIDE_W - m, y + hueco // 2), fill=(225, 225, 228), width=2)
+        y += hueco
+    _pie_carrusel(canvas, draw, t, m, SLIDE_W - m, pie_y, idx, total, site_url)
+    return _save(canvas, "portada_bloque_" + _safe_stem(categoria, "bloque"))
+
+
 def compose_lamina_carrusel(photo_path, volanta: str, titulo: str, texto: str, site_url: str = "",
                             idx: int | None = None, total: int | None = None, *, tema: str = "claro",
                             afiche: bool = False) -> Path:
@@ -2186,6 +2232,10 @@ def _lamina_solo_texto(volanta: str, titulo: str, texto: str, site_url: str, idx
     ft, lt, lht = _medir_texto(draw, [(w, t["texto"]) for w in titulo.split()], ancho, 330,
                                lambda s_: _sans(s_, 700), max_size=76, min_size=48, salto=1.12,
                                max_lineas=4, partir=_partir_titular) if titulo else (None, [], 0)
+    if lt and str(lt[-1][-1][0]).endswith("…") and not titulo.endswith("…"):      # antes de cortarlo, letra más chica
+        ft, lt, lht = _medir_texto(draw, [(w, t["texto"]) for w in titulo.split()], ancho, 330,
+                                   lambda s_: _sans(s_, 700), max_size=46, min_size=34, salto=1.14,
+                                   max_lineas=6, partir=_partir_titular)
     resto = abajo - arriba - alto_vol - len(lt) * lht - 44
     fx, lx, lhx = _medir_texto(draw, [(w, t["suave"]) for w in (texto or "").split()], ancho, max(resto, 120),
                                lambda s_: _sans(s_, 400), max_size=50, min_size=34,

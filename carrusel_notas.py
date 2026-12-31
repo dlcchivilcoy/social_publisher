@@ -1141,6 +1141,12 @@ def _find_notes(posts_folder: Path) -> list:
 
 
 def run_notes_carousel(posts_folder: Path, allowed_pages: set[int], dry_run: bool = False) -> None:
+    # 31/12/2026: desde el 4/1/2027, seis carruseles por categoría, uno por hora de 7 a 12 (carruseles_categoria.py).
+    # CARRUSEL_CATEGORIAS=0 vuelve a este carrusel, nota por nota.
+    import carruseles_categoria
+    if carruseles_categoria.activo():
+        carruseles_categoria.correr(posts_folder, dry_run=dry_run)
+        return
     modo = "SIMULACIÓN (dry-run)" if dry_run else "PUBLICACIÓN REAL"
     hoy = date.today()
     logger.info(f"=== Carrusel de notas [{modo}] — {hoy.isoformat()} — carpeta: {posts_folder} ===")
