@@ -1,10 +1,10 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 31/12/2026 14:20 (hora AR) · ACTIVO
+Actualizado: 31/12/2026 14:40 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-31)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -17,7 +17,7 @@ Actualizado: 31/12/2026 14:20 (hora AR) · ACTIVO
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
-- X · Recortes de entrevistas: 31 con métricas · mediana vistas/impresiones 44 · likes 0
+- X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 47 · likes 0
 - X · Reels del bot: 11 con métricas · mediana vistas/impresiones 79 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 85.5 · likes 0
 - X · Notas web: 63 con métricas · mediana vistas/impresiones 27 · likes 0
@@ -34,7 +34,6 @@ Actualizado: 31/12/2026 14:20 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-31T09:20 programado web:f4c0add1-1e6e-490e-839c-1847f8e462b5|x 
 - 2026-12-31T09:40 enviado web:3afe6693-3938-420a-9c5f-96eb36733d33|x 
 - 2026-12-31T09:40 programado web:242c2bd6-8022-45e8-b189-30b4bdacb2c7|x 
 - 2026-12-31T10:00 depurado web:14605857-5413-41f1-bff2-b2c0ff6eb462|x no está en el carrusel del diario de hoy
@@ -59,3 +58,4 @@ Actualizado: 31/12/2026 14:20 (hora AR) · ACTIVO
 - 2026-12-31T17:20 recibido entrevistas:job00474|x 
 - 2026-12-31T17:20 recibido entrevistas:job00474|tiktok 
 - 2026-12-31T17:20 programado entrevistas:job00474|x 
+- 2026-12-31T17:40 enviado entrevistas:job00474|x 
