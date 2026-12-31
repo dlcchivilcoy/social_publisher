@@ -636,13 +636,14 @@ def _resumen_caption(texto: str, max_chars: int = 280, tope: int = 700) -> str:
 TITULAR_PLACA_MAX = 110          # caracteres que entran enteros en la placa (con el cuerpo mínimo de la letra)
 
 
-def _titular_placa_comun(volanta: str, titular: str, cuerpo) -> str:
+def _titular_placa_comun(volanta: str, titular: str, cuerpo, hoy: str = "") -> str:
     """_titular_placa, pero el mismo en Instagram y en Facebook (utils/titulares_placa.py, 16/12/2026)."""
     t = " ".join((titular or "").split()).strip()
     if len(t) <= TITULAR_PLACA_MAX:
         return t
     from utils import titulares_placa
-    return titulares_placa.compartido(t, lambda: _titular_placa(volanta, titular, cuerpo))
+    return titulares_placa.compartido(t, lambda: _titular_placa(volanta, titular, cuerpo),
+                                      **({"hoy": hoy} if hoy else {}))
 
 
 def _titular_placa(volanta: str, titular: str, cuerpo, escribir=None) -> str:
@@ -1112,11 +1113,11 @@ def _parse_nota(docx_path):
     return "", paras[0], paras[1:]
 
 
-def _find_notes(posts_folder: Path) -> list:
+def _find_notes(posts_folder: Path, fecha: date | None = None) -> list:
     """Busca las notas del día. Soporta DOS estructuras dentro de la carpeta de la
     edición de hoy: (1) notas SUELTAS numeradas en la raíz (estructura nueva del
-    carrusel) y, si no hay, (2) subcarpetas 'PÁGINA X' (estructura vieja)."""
-    ed = find_todays_edition(posts_folder)
+    carrusel) y, si no hay, (2) subcarpetas 'PÁGINA X' (estructura vieja). `fecha`: la edición de otro día."""
+    ed = find_todays_edition(posts_folder, fecha)
     if ed is None:
         return []
     notes = []
@@ -1144,7 +1145,7 @@ def run_notes_carousel(posts_folder: Path, allowed_pages: set[int], dry_run: boo
     # 31/12/2026: desde el 4/1/2027, seis carruseles por categoría, uno por hora de 7 a 12 (carruseles_categoria.py).
     # CARRUSEL_CATEGORIAS=0 vuelve a este carrusel, nota por nota.
     import carruseles_categoria
-    if carruseles_categoria.activo():
+    if carruseles_categoria.de_noche() or carruseles_categoria.activo():
         carruseles_categoria.correr(posts_folder, dry_run=dry_run)
         return
     modo = "SIMULACIÓN (dry-run)" if dry_run else "PUBLICACIÓN REAL"

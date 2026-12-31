@@ -78,6 +78,12 @@ ok("si la IA falla van las palabras", SC.clasificar([("Robaron una moto", "")], 
 ok("si la IA inventa una subcategoría no se usa",
    SC.clasificar([("Robaron una moto", "")], pedir=lambda t: {"notas": [{"n": 1, "subcategoria": "ovnis", "deporte": "no"}]})[0]["sub"] == "robo")
 
+for t in ("Cosecha de trigo y siembra de soja en la zona", "Chivilcoy palpita la XXX Fiesta del Resero", "Gran jineteada el domingo"):
+    x = SC.clasificar([(t, "")], pedir=lambda _t: {"notas": [{"n": 1, "subcategoria": "sociedad", "deporte": "otro", "campo": False}]})[0]
+    ok(f"lo de campo nunca es deporte, aunque la IA lo diga: «{t[:32]}»", x["campo"] and x["deporte"] == "no")
+r, _ = K.repartir([n("Salud"), n("Robo", "robo"), n("Fiesta del Resero", campo=True), n("Fútbol", dep="futbol"), n("Básquet", dep="basquet")])
+ok("la p6 va a Campo aunque sea la Fiesta del Resero", r["campo"] == [2])
+
 # ---- 4. control de textos
 F = "Hurto en Mitre y 94. La Policía identificó a un joven de 17 años. «Fue muy rápido lo que pasó», dijo Juan Pérez."
 ok("un texto fiel pasa", K.problemas("La Policía identificó a un joven de 17 años en Mitre.", F) == [])
@@ -129,13 +135,13 @@ def _jpg(destino):
 K._carpeta = lambda hoy, b: tmp / b
 
 
-def leer(crudas, clasificar=None):
-    return [dict(x, key=f"ed|{i}.docx", docx=str(tmp / "ed" / f"{i}.docx"), image=str(tmp / "ed" / f"{i}.jpg"), page=0, volanta="",
+def leer(crudas, clasificar=None, fecha=None):
+    return [dict(x, key=x.get("key") or f"{fecha}|{i}.docx", docx=str(tmp / "ed" / f"{i}.docx"), image=str(tmp / "ed" / f"{i}.jpg"), page=0, volanta="",
                  cuerpo=["Texto."]) for i, x in enumerate(crudas)]
 
 
 K.leer_notas = leer
-salidas, mails, x_avisos, historias = [], [], [], []
+salidas, mails, x_avisos, historias, buscados = [], [], [], [], []
 
 
 def pasada(hora, minuto, dia=L, falla=(), freno=(), crudas=ED, **kw):
@@ -146,7 +152,7 @@ def pasada(hora, minuto, dia=L, falla=(), freno=(), crudas=ED, **kw):
             raise RuntimeError("Instagram caído")
         salidas.append((reloj.t.strftime("%H:%M"), b))
         return f"id-{b}"
-    return K.correr(tmp / "ed", ahora=reloj, dormir=reloj.dormir, publicar=publicar, buscar=lambda _: leer(crudas),
+    return K.correr(tmp / "ed", ahora=reloj, dormir=reloj.dormir, publicar=publicar, buscar=lambda _, fecha: buscados.append(fecha) or leer(crudas, fecha=fecha),
                     mandar=lambda m: mails.append(m) or True, frenados_fn=lambda hoy: set(freno),
                     historia=lambda *a: historias.append(a[0]), insights=lambda i: {"reach": 100, "views": 200},
                     avisar_x=x_avisos.append, preguntar=lambda *a: "¿Qué opinás?", verificar=lambda n: [], **kw)
@@ -184,6 +190,59 @@ st = pasada(12, 0, dia=L + timedelta(days=5))
 ok("el sábado mide y no publica", len(salidas) == antes and "metricas" in st["dias"]["2027-01-04"]["bloques"]["deportes_b"])
 ok("si la edición llega después de las 12, no sale nada", "2027-01-08" not in pasada(13, 0, dia=date(2027, 1, 8))["dias"])
 
+# La corrida de las 23 (31/12/2026): el mail de mañana sale la noche anterior.
+for lista in (salidas, mails, x_avisos, historias, buscados):
+    lista.clear()
+D11, M12 = date(2027, 1, 11), date(2027, 1, 12)
+st = pasada(23, 0, dia=D11)
+ok("a las 23 busca la edición de mañana y arma ese plan", buscados == [M12] and "2027-01-12" in st["dias"] and "2027-01-11" not in st["dias"])
+ok("manda el mail y no publica ni avisa a X", len(mails) == 1 and not salidas and not x_avisos and "de mañana" in mails[0]["Subject"]
+   and "martes 12 de enero" in mails[0]["Subject"])
+ok("los botones frenan los de esa fecha", K.ESTADO.is_file() and st["dias"]["2027-01-12"]["semana"] == 2)
+pasada(6, 0, dia=M12)
+ok("a las 6, si nada cambió, no manda otro mail; X arranca", len(mails) == 1 and len(x_avisos) == 1 and not salidas)
+pasada(6, 50, dia=M12)
+ok("a las 7 sale el que toca en la semana 2 (Deportes B)", salidas == [("07:00", "deportes_b")] and len(x_avisos) == 1)
+M13 = date(2027, 1, 13)
+pasada(23, 0, dia=M12, crudas=ED[:-1])
+pasada(6, 0, dia=M13)
+ok("si se agregó una nota después de las 23, a las 6 lo rehace y avisa", len(mails) == 3 and mails[-1]["Subject"].startswith("CAMBIARON"))
+pasada(23, 0, dia=M13)
+(tmp / "ed" / "0.docx").write_bytes(b"texto corregido")
+st = pasada(6, 0, dia=date(2027, 1, 14))
+ok("si se corrigió el texto de una nota, también", len(mails) == 5 and mails[-1]["Subject"].startswith("CAMBIARON"))
+pasada(6, 50, dia=date(2027, 1, 14))
+(tmp / "ed" / "0.docx").write_bytes(b"otra correccion")
+pasada(7, 50, dia=date(2027, 1, 14))
+ok("con el primero ya publicado el plan no se toca más", len(mails) == 5)
+pasada(23, 0, dia=date(2027, 1, 14), crudas=[])
+pasada(6, 0, dia=date(2027, 1, 15))
+ok("si a las 23 no estaban las notas, el mail sale a las 6", len(mails) == 6 and "de hoy" in mails[-1]["Subject"])
+antes = len(mails)
+pasada(23, 0, dia=date(2027, 1, 15))
+pasada(23, 0, dia=date(2027, 1, 16))
+ok("viernes y sábado a la noche no prepara nada", len(mails) == antes)
+pasada(23, 0, dia=date(2027, 1, 17))
+ok("el domingo a la noche prepara el lunes", len(mails) == antes + 1 and "lunes 18" in mails[-1]["Subject"])
+K.ESTADO.unlink()
+pasada(23, 0, dia=date(2027, 1, 3))
+ok("el domingo 3/1 a las 23 sale el primer mail, para el lunes 4", "lunes 4 de enero" in mails[-1]["Subject"] and len(mails) == antes + 2)
+pasada(23, 0, dia=date(2026, 12, 30))
+ok("antes de esa noche no hace nada", len(mails) == antes + 2)
+
+
+import file_scanner as FS  # noqa: E402
+
+
+class Fecha(date):
+    @classmethod
+    def today(cls):
+        return cls(2026, 12, 31)
+
+
+FS.date = Fecha
+ok("el 31/12 a la noche encuentra la carpeta del 1 de enero", FS._folder_date("diario para viernes 1 de enero") == date(2027, 1, 1)
+   and FS._folder_date("diario para 30 de diciembre") == date(2026, 12, 30))
 
 # ---- 6. freno y repetidos
 class GitHub:

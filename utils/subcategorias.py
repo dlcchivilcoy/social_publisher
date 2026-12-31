@@ -63,8 +63,13 @@ SUB = {
 FAMILIAS_B = ("calle", "bolsillo", "sociedad", "gobierno", "cultura")      # en qué orden completan el bloque B
 DEPORTE = {"futbol": r"futbol|futsal|federal a|lichfa|liga chivilcoyana|torneo clausura|torneo apertura",
            "basquet": r"basquet|basketbol|liga nacional|liga federal|supercopa de campeones"}
+# Lo rural que las reglas de la web no toman como «campo» y la IA puede confundir con un deporte (31/12/2026, el editor:
+# «la nota de página 6 siempre va en campo/agro, no es deportes»).
+TRADICION = re.compile(r"\bresero|jinetead|\bdomas?\b|destrezas? criolla|desfile (?:criollo|tradicional|gaucho)|"
+                       r"\bgauch|tropilla|expo ?rural|sociedad rural|cabalgata")
 _SCHEMA = {"type": "OBJECT", "required": ["notas"], "properties": {"notas": {"type": "ARRAY", "items": {
-    "type": "OBJECT", "required": ["n", "subcategoria", "deporte"], "properties": {
+    "type": "OBJECT", "required": ["n", "subcategoria", "deporte", "campo"], "properties": {
+        "campo": {"type": "BOOLEAN"},
         "n": {"type": "INTEGER"}, "subcategoria": {"type": "STRING", "enum": list(SUB)},
         "deporte": {"type": "STRING", "enum": ["no", "futbol", "basquet", "otro"]}}}}}}
 
@@ -119,14 +124,22 @@ Para cada una devolvé:
   policiales, judiciales, accidentes o incendios. Un proyecto del Concejo es «concejo»; la obra de un partido, «politica»;
   estadísticas o reclamos por una ruta, «transito»; lo que hace el Municipio, «municipio» u «obras».
 - deporte: «futbol» (también futsal y senior), «basquet», «otro» (cualquier otro deporte, o clubes en general) o «no».
+- campo: true si trata del agro, la ganadería, el INTA, el clima para los cultivos, la vida rural o las fiestas y destrezas
+  criollas (la Fiesta del Resero, una jineteada, un desfile gaucho). Eso NUNCA es deporte.
 Devolvé todas las notas, con su número n.
 
 """
 
 
+def es_campo(titulo: str, cuerpo: str = "") -> bool:
+    """¿Es de campo? Las reglas de la web o, en el título, la tradición rural."""
+    from utils import secciones
+    return secciones.por_reglas(titulo, cuerpo)[0] == secciones.CAMPO or bool(TRADICION.search(plano(titulo)))
+
+
 def clasificar(notas: list, pedir=None) -> list:
-    """[{sub, deporte}] en el orden de `notas` ([(titulo con volanta, cuerpo)]). Nunca lanza."""
-    salida = [{"sub": por_palabras(t, c), "deporte": deporte_por_palabras(t, c)} for t, c in notas]
+    """[{sub, deporte, campo}] (lo de campo nunca es deporte) en el orden de `notas` ([(titulo con volanta, cuerpo)]). Nunca lanza."""
+    salida = [{"sub": por_palabras(t, c), "deporte": deporte_por_palabras(t, c), "campo": es_campo(t, c)} for t, c in notas]
     try:
         if pedir is None:
             from utils import gemini
@@ -141,9 +154,13 @@ def clasificar(notas: list, pedir=None) -> list:
         for d in (pedir(texto) or {}).get("notas") or []:
             i = int(d.get("n") or 0) - 1
             if 0 <= i < len(salida) and d.get("subcategoria") in SUB and d.get("deporte") in ("no", "futbol", "basquet", "otro"):
-                salida[i] = {"sub": d["subcategoria"], "deporte": d["deporte"]}
+                salida[i] = {"sub": d["subcategoria"], "deporte": d["deporte"],
+                             "campo": salida[i]["campo"] or d.get("campo") is True}
                 n += 1
         logger.info(f"subcategorías: {n} de {len(notas)} las decidió la IA")
     except Exception as e:  # noqa: BLE001 — nunca frena la publicación
         logger.warning(f"subcategorías: la IA no contestó ({e}); van las palabras clave")
+    for x in salida:
+        if x["campo"]:
+            x["deporte"] = "no"
     return salida

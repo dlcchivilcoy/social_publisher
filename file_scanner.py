@@ -45,11 +45,15 @@ def _folder_date(folder_name: str) -> date | None:
         m = re.search(rf"(\d{{1,2}})\s*(?:de\s*)?{mes_nombre}", norm)
         if m:
             day = int(m.group(1))
-            year = date.today().year
-            try:
-                return date(year, mes_num, day)
-            except ValueError:
-                pass
+            # El año que deja la fecha más cerca de hoy: la noche del 31/12 ya se busca la edición del 1/1.
+            hoy, posibles = date.today(), []
+            for year in (hoy.year - 1, hoy.year, hoy.year + 1):
+                try:
+                    posibles.append(date(year, mes_num, day))
+                except ValueError:
+                    pass
+            if posibles:
+                return min(posibles, key=lambda d: abs((d - hoy).days))
 
     # Patrón numérico: DD-MM-YYYY o DD/MM/YYYY
     m = re.search(r"(\d{1,2})[-/](\d{1,2})[-/](\d{4})", norm)
@@ -62,12 +66,12 @@ def _folder_date(folder_name: str) -> date | None:
     return None
 
 
-def find_todays_edition(posts_folder: Path) -> Path | None:
+def find_todays_edition(posts_folder: Path, fecha: date | None = None) -> Path | None:
     """
     Busca dentro de POSTS_FOLDER una carpeta cuyo nombre corresponda
-    a la fecha de HOY. Devuelve su Path o None si no existe.
+    a la fecha de HOY (o a `fecha`). Devuelve su Path o None si no existe.
     """
-    today = date.today()
+    today = fecha or date.today()
     if not posts_folder.exists():
         logger.error(f"Carpeta de posts no encontrada: {posts_folder}")
         return None

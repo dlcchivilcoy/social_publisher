@@ -14,13 +14,16 @@ deportes (en las 30 ediciones revisadas, 29 veces era de campo y la otra, la Fie
 
 ROTACIÓN: cada semana cada categoría avanza una hora y la de las 12 pasa a las 7 (`horarios`).
 
-CÓMO CORRE: cron-job.org llama `--notes-carousel` a las 6:00 y después a los :50 y :00 de cada hora hasta las 12.
-La primera arma el plan del día (state/carruseles_manana.json) y manda el mail con los seis; las otras publican el
-bloque de la hora justa. La de los :00 es el respaldo: si el bloque ya salió, no hace nada. Cada posteo se mide a las
+CÓMO CORRE: cron-job.org llama `--notes-carousel` a las 23:00 (domingo a jueves), a las 6:00 y después a los :50 y :02
+de cada hora hasta las 12. La de las 23 arma el plan del día SIGUIENTE (state/carruseles_manana.json) y manda el mail
+con los seis (pedido del editor, 31/12/2026: «las va a tener cargadas en Drive»). La de las 6 mira si algo cambió en el
+Drive: si cambió, rehace todo y manda otro mail; si a las 23 no estaba la edición, lo hace ella. Las otras publican el
+bloque de la hora justa; la de los :02 es el respaldo: si el bloque ya salió, no hace nada. Cada posteo se mide a las
 48 horas. El botón «Frenar» del mail anota el bloque en state/carruseles_freno.json, que se lee antes de publicar.
 
 CARRUSEL_CATEGORIAS=0 vuelve al carrusel nota por nota. CARRUSEL_CATEGORIAS_DESDE cambia el primer día."""
 import base64
+import hashlib
 import html
 import json
 import os
@@ -81,6 +84,11 @@ def activo(hoy: date | None = None) -> bool:
     if (get("CARRUSEL_CATEGORIAS") or "1").strip().lower() in ("0", "no", "false", "off"):
         return False
     return (hoy or datetime.now(TZ_AR).date()) >= inicio()
+
+
+def de_noche(ahora: datetime | None = None) -> bool:
+    """La corrida de las 23: prepara lo de mañana y no publica nada."""
+    return (ahora or datetime.now(TZ_AR)).hour >= 22
 
 
 def semana(hoy: date) -> int:
@@ -221,7 +229,7 @@ def _textos(n: dict) -> None:
     """Le pone a la nota `placa` (titular corto, el mismo de Facebook) y `resumen` (2 o 3 oraciones)."""
     import carrusel_notas as CN
     fuente = "\n".join([n["volanta"], n["titular"]] + n["cuerpo"])
-    placa = CN._titular_placa_comun(n["volanta"], n["titular"], n["cuerpo"])
+    placa = CN._titular_placa_comun(n["volanta"], n["titular"], n["cuerpo"], hoy=n.get("fecha", ""))
     mal = problemas(placa, fuente)
     if mal:
         logger.warning(f"el titular «{placa[:60]}» dice algo que no está en la nota ({', '.join(mal)}); va el original")
@@ -424,7 +432,6 @@ def guardar_estado(st: dict) -> None:
 def leer_notas(crudas: list, clasificar=None) -> list:
     """Las notas de la edición, leídas y clasificadas, en el orden del número del archivo."""
     import carrusel_notas as CN
-    from utils import secciones
     salida = []
     for c in sorted(crudas, key=CN._orden):
         volanta, titular, cuerpo = CN._parse_nota(c["docx"])
@@ -433,9 +440,8 @@ def leer_notas(crudas: list, clasificar=None) -> list:
                        "volanta": volanta, "titular": titular, "cuerpo": cuerpo})
     pares = [(f"{n['volanta']} — {n['titular']}" if n["volanta"] else n["titular"], "\n".join(n["cuerpo"])) for n in salida]
     for n, (t, c), s in zip(salida, pares, (clasificar or SC.clasificar)(pares)):
-        regla = secciones.por_reglas(t, c)[0]
         n.update(sub=s["sub"], deporte=s["deporte"], es_radio=bool(RADIO.search(f"{t}\n{c}")),
-                 es_campo=regla == secciones.CAMPO, es_deporte=s["deporte"] != "no")
+                 es_campo=s["campo"], es_deporte=s["deporte"] != "no")
     return salida
 
 
@@ -462,6 +468,9 @@ def preparar(crudas: list, posts_folder: Path, hoy: date, st: dict, ledger: set,
     notas = [n for n in leer_notas(crudas, clasificar)]
     reparto, sobran = repartir(notas)
     sem, plan = semana(hoy), {}
+    # Si el plan se rehace (cambió algo en el Drive), las sobras que valen son las de la edición anterior.
+    previas = st["sobras"].get("previas") or {} if st["sobras"].get("fecha") == hoy.isoformat() else dict(st["sobras"], previas=None)
+    st["sobras"] = previas
     hs = horarios(sem)
     usadas = set(ledger)
     if preguntar is None:
@@ -473,7 +482,7 @@ def preparar(crudas: list, posts_folder: Path, hoy: date, st: dict, ledger: set,
             elegidas += _de_ayer(st, b, hoy, usadas, posts_folder)[:2 - len(elegidas)]
         usadas |= {n["key"] for n in elegidas}
         for n in elegidas:
-            n["etiqueta"] = etiqueta(n, b)
+            n["etiqueta"], n["fecha"] = etiqueta(n, b), hoy.isoformat()
             (textos or _textos)(n)
         if len(elegidas) == 1:                                 # una sola: explicativo, con las láminas ya escritas
             _laminas(elegidas[0])
@@ -490,7 +499,7 @@ def preparar(crudas: list, posts_folder: Path, hoy: date, st: dict, ledger: set,
         logger.info(f"[{hs[b]}:00] {NOMBRES[b]}: " + (" | ".join(f"{n['etiqueta']}: {n['placa'][:45]}" for n in elegidas)
                                                      or "SIN NOTAS, ese horario no sale"))
     dep = lambda n: "deportes_a" if n["deporte"] in ("futbol", "basquet") else "deportes_b"      # noqa: E731
-    st["sobras"] = {"fecha": hoy.isoformat(), "notas": []}
+    st["sobras"] = {"fecha": hoy.isoformat(), "notas": [], "previas": previas}
     for i in sobran:
         n = notas[i]
         logger.info(f"no entra hoy en Instagram (sale en la web y en Facebook): «{n['titular'][:70]}»")
@@ -503,6 +512,16 @@ def preparar(crudas: list, posts_folder: Path, hoy: date, st: dict, ledger: set,
         st["sobras"]["notas"].append(dict(n, bloque=b, **rel))
     return {"preparado": datetime.now(TZ_AR).isoformat(timespec="minutes"), "semana": sem, "n_notas": len(crudas),
             "bloques": plan}
+
+
+def huella(crudas: list) -> str:
+    """Lo que hay en el Drive para esa edición (nombres, textos y fotos): si cambia, el plan se rehace."""
+    h = hashlib.sha1()
+    for c in sorted(crudas, key=lambda c: c["key"]):
+        h.update(c["key"].encode("utf-8"))
+        for f in (Path(c["docx"]), Path(c["image"])):
+            h.update(hashlib.sha1(f.read_bytes()).digest() if f.is_file() else b"-")
+    return h.hexdigest()
 
 
 def _laminas(n: dict) -> None:
@@ -611,15 +630,17 @@ def _hoja(rutas: list, destino: Path) -> Path:
     return destino
 
 
-def armar_mail(dia: dict, hoy: date, hojas: dict) -> EmailMessage:
+def armar_mail(dia: dict, hoy: date, hojas: dict, cuando: str = "hoy", cambio: bool = False) -> EmailMessage:
     msg = EmailMessage()
     f = hoy.isoformat()
-    msg["Subject"] = f"Carruseles de hoy en Instagram ({fecha_larga(hoy)}): míralos antes de que salgan"
+    msg["Subject"] = (("CAMBIARON: carruseles" if cambio else "Carruseles") + f" de {cuando} en Instagram ({fecha_larga(hoy)}): "
+                      "miralos antes de que salgan")
+    aviso = "<p><b>La edición cambió en el Drive después del mail anterior: vale este.</b></p>" if cambio else ""
     partes, plano = [], []
     for b, p in sorted(dia["bloques"].items(), key=lambda x: x[1]["hora"]):
         cab = f"{p['hora']}:00 · {NOMBRES[b]}"
         if not p["notas"]:
-            partes.append(f'<h2 style="color:#999">{cab}</h2><p>Hoy no hay notas de esta categoría: ese horario no sale.</p>')
+            partes.append(f'<h2 style="color:#999">{cab}</h2><p>No hay notas de esta categoría: ese horario no sale.</p>')
             plano.append(f"{cab}: sin notas, no sale")
             continue
         lista = "".join(f"<li><b>{html.escape(n['etiqueta'])}:</b> {html.escape(n['placa'])}"
@@ -629,11 +650,12 @@ def armar_mail(dia: dict, hoy: date, hojas: dict) -> EmailMessage:
         partes.append(f'<h2 style="color:#e2620c;margin:34px 0 6px">{cab}</h2><ul>{lista}</ul>{img}'
                       f'<p>{_boton("Frenar este", f"{f}:{b}", "#444")}</p>')
         plano.append(f"{cab}\n" + "\n".join(f"  - {n['placa']}" for n in p["notas"]))
-    msg.set_content("Carruseles de hoy en Instagram. Salen solos a su hora si no los frenás.\n\n" + "\n\n".join(plano))
+    msg.set_content(f"Carruseles de {cuando} en Instagram. Salen solos a su hora si no los frenás.\n\n" + "\n\n".join(plano))
     cuerpo = (f'<div style="font-family:system-ui,Arial;max-width:780px;margin:auto;color:#222;font-size:15px">'
-              f'<h1 style="font-size:22px">Carruseles de hoy, {fecha_larga(hoy)}</h1>'
+              f'<h1 style="font-size:22px">Carruseles de {cuando}, {fecha_larga(hoy)}</h1>{aviso}'
               f'<p>Semana {dia["semana"]} de la prueba. <b>Salen solos a su hora si no los frenás.</b> El freno tarda '
-              f'unos 3 minutos en hacer efecto.</p>{_boton("Frenar todos los de hoy", f"{f}:todos", "#b00020")}'
+              f'unos 3 minutos en hacer efecto. Si corregís una nota en el Drive antes de las 6, el carrusel se rehace con el '
+              f'texto nuevo.</p>{_boton(f"Frenar todos los de {cuando}", f"{f}:todos", "#b00020")}'
               + "".join(partes) + "</div>")
     msg.add_alternative(cuerpo, subtype="html")
     parte = msg.get_payload()[1]
@@ -820,31 +842,38 @@ def _avisar_x(crudas: list) -> None:
 
 def correr(posts_folder: Path, dry_run: bool = False, ahora=None, dormir=time.sleep, publicar=None, mandar=None,
            frenados_fn=None, historia=None, insights=None, avisar_x=None, buscar=None, **para_preparar) -> dict:
-    """Una pasada: mide lo que cumplió 48 horas, arma el plan si falta y publica el bloque de la hora."""
+    """Una pasada: mide lo que cumplió 48 horas, arma el plan si falta y publica el bloque de la hora. Desde las 22, el
+    plan es el de MAÑANA y no se publica nada."""
     import carrusel_notas as CN
     from publisher import _load_ledger
     ahora = ahora or (lambda: datetime.now(TZ_AR))
-    hoy, st = ahora().date(), leer_estado()
+    noche, st = de_noche(ahora()), leer_estado()
+    hoy = ahora().date() + timedelta(days=1 if noche else 0)      # el día de la edición
+    if not activo(hoy):
+        logger.info(f"Los carruseles por categoría no corren para el {hoy.isoformat()}.")
+        return st
     if not dry_run:
         n = medir(st, ahora(), insights)
         if n:
             logger.info(f"[medición] {n} carrusel(es) medidos a las 48 horas")
             guardar_estado(st)
     if hoy.weekday() >= 5:
-        logger.info("Fin de semana: no hay carruseles de la mañana (solo se mide).")
+        logger.info(f"{hoy.isoformat()} es fin de semana: no hay carruseles de la mañana (solo se mide).")
         return st
-    crudas = (buscar or CN._find_notes)(posts_folder)
+    crudas = (buscar or CN._find_notes)(posts_folder, hoy)
     if not crudas:
-        logger.info("No hay notas de la edición de hoy: no hay carruseles.")
+        logger.info(f"No están las notas del {hoy.isoformat()} en el Drive" + (": lo vuelve a mirar la corrida de las 6." if noche else "."))
         return st
     ledger, clave = _load_ledger(posts_folder), hoy.isoformat()
     dia = st["dias"].get(clave)
-    salio_algo = dia and any(p["estado"] in ("publicado", "frenado") for p in dia["bloques"].values())
-    if dia is None or (dia["n_notas"] != len(crudas) and not salio_algo):
-        if ahora().hour >= 12:
+    salio_algo = dia and any(p["estado"] != "pendiente" and p["estado"] != "sin notas" for p in dia["bloques"].values())
+    marca = huella(crudas)
+    if dia is None or (dia.get("huella") != marca and not salio_algo):
+        cambio = dia is not None
+        if not noche and ahora().hour >= 12:
             logger.info("Ya pasaron las 12 y no hay plan: hoy no salen los carruseles de la mañana.")
             return st
-        dia = st["dias"][clave] = preparar(crudas, posts_folder, hoy, st, ledger, **para_preparar)
+        dia = st["dias"][clave] = dict(preparar(crudas, posts_folder, hoy, st, ledger, **para_preparar), huella=marca)
         hojas = {}
         for b, p in dia["bloques"].items():
             if not p["notas"]:
@@ -856,14 +885,17 @@ def correr(posts_folder: Path, dry_run: bool = False, ahora=None, dormir=time.sl
         if dry_run:
             return st
         guardar_estado(st)
-        dia["mail"] = bool((mandar or _mandar)(armar_mail(dia, hoy, hojas)))
+        dia["mail"] = bool((mandar or _mandar)(armar_mail(dia, hoy, hojas, "mañana" if noche else "hoy", cambio)))
         guardar_estado(st)
+    if dry_run or noche:
+        return st
+    if not dia.get("x"):                                      # X arranca a las 6, como siempre
         try:
             (avisar_x or _avisar_x)(crudas)
         except Exception as e:  # noqa: BLE001 — X nunca frena los carruseles
             logger.warning(f"[x] no pude dejar el plan: {e}")
-    if dry_run:
-        return st
+        dia["x"] = True
+        guardar_estado(st)
     _publicar_lo_que_toca(st, dia, crudas, posts_folder, hoy, ledger, ahora, dormir, publicar or publicar_bloque,
                           frenados_fn or frenados, historia or _historia)
     guardar_estado(st)
