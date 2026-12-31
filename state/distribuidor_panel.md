@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 31/12/2026 08:40 (hora AR) · ACTIVO
+Actualizado: 31/12/2026 09:00 (hora AR) · ACTIVO
 
 ## Hoy (2026-12-31)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,11 +9,11 @@ Actualizado: 31/12/2026 08:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 5 | 6 | 0 | 0 | 0 | 4 |
+| Notas web | X | 15 | 8 | 3 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 16 enviadas + 1 programadas de 100 por día
+- X: conectado · Buffer: 14 enviadas + 3 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -33,9 +33,6 @@ Actualizado: 31/12/2026 08:40 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-31T09:06 recibido web:e6e57de1-d3cc-4b8a-9793-4c46582ff603|x 
-- 2026-12-31T09:06 recibido web:b95f3c8e-7dc7-4c9b-b629-c29d6248ea74|x 
-- 2026-12-31T09:06 recibido web:19cd671a-60a1-4efb-9b94-effbe34bb01b|x 
 - 2026-12-31T09:06 recibido web:3afe6693-3938-420a-9c5f-96eb36733d33|x 
 - 2026-12-31T09:06 recibido web:bc21a2ac-bdbf-48a7-ba78-3f574a24db4e|x 
 - 2026-12-31T09:06 programado web:e6e57de1-d3cc-4b8a-9793-4c46582ff603|x 
@@ -58,3 +55,6 @@ Actualizado: 31/12/2026 08:40 (hora AR) · ACTIVO
 - 2026-12-31T10:40 programado web:d027ba9b-7e19-4cae-ab1e-4ddc08a3af3a|x 
 - 2026-12-31T11:00 programado web:02bd6228-88fe-4b2f-b0fe-393975a0c230|x 
 - 2026-12-31T11:40 programado web:42b7a2d7-a7ac-4195-9079-41afb62a5459|x 
+- 2026-12-31T12:00 enviado web:242c2bd6-8022-45e8-b189-30b4bdacb2c7|x 
+- 2026-12-31T12:00 enviado web:b658d750-511d-4f8c-9ff3-f97853b447e7|x 
+- 2026-12-31T12:00 enviado web:f4c0add1-1e6e-490e-839c-1847f8e462b5|x 

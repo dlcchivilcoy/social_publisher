@@ -18,7 +18,7 @@
     "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-31T10:40:18.000Z"
+   "visto": "2026-12-31T12:00:21.000Z"
   },
   "x": {
    "desconectado": false,
@@ -26,11 +26,11 @@
     "channelId": "6acbfabe778b240e2fdcc1b9",
     "isAtLimit": false,
     "limit": 100,
-    "scheduled": 1,
-    "sent": 16
+    "scheduled": 3,
+    "sent": 14
    },
    "pausado": false,
-   "visto": "2026-12-31T10:40:18.000Z"
+   "visto": "2026-12-31T12:00:21.000Z"
   }
  },
  "contenidos": {
@@ -10108,19 +10108,20 @@
    "viral": false
   },
   "web:242c2bd6-8022-45e8-b189-30b4bdacb2c7|x": {
-   "actualizado": "2026-12-31T09:40:16.000Z",
+   "actualizado": "2026-12-31T12:00:21.000Z",
    "buffer_id": "6b3623016fcef7f14c74362a",
    "clave": "web:242c2bd6-8022-45e8-b189-30b4bdacb2c7|x",
    "creado": "2026-12-31T09:05:27.000Z",
    "dueAt": "2026-12-31T11:10:00.000Z",
+   "enviado": "2026-12-31T11:10:02.360Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-31T09:03:50.033Z",
    "id": "web:242c2bd6-8022-45e8-b189-30b4bdacb2c7",
    "ig_hora": "2026-12-31T11:10:15.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138593516162871654",
    "nota_url": "https://www.diariolacampaña.com.ar/n/mdf-chivilcoy-chivilcoy-dellepiane-esta-construccion-va-a-devolverle",
    "noticia": "nota:mdf-chivilcoy-chivilcoy-dellepiane-esta-construccion-va-a-devolverle",
    "origen": "web",
@@ -12489,19 +12490,20 @@
    "viral": false
   },
   "web:b658d750-511d-4f8c-9ff3-f97853b447e7|x": {
-   "actualizado": "2026-12-31T10:40:19.000Z",
+   "actualizado": "2026-12-31T12:00:21.000Z",
    "buffer_id": "6b3631136fcef7f14c7a27f1",
    "clave": "web:b658d750-511d-4f8c-9ff3-f97853b447e7|x",
    "creado": "2026-12-31T09:05:27.000Z",
    "dueAt": "2026-12-31T11:55:09.000Z",
+   "enviado": "2026-12-31T11:55:16.071Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-31T09:04:05.059Z",
    "id": "web:b658d750-511d-4f8c-9ff3-f97853b447e7",
    "ig_hora": "2026-12-31T11:55:15.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138604898631434597",
    "nota_url": "https://www.diariolacampaña.com.ar/n/futbol-ceramica-y-ciclon-van-por-el-titulo-en-el-cuadrangular-senior",
    "noticia": "nota:futbol-ceramica-y-ciclon-van-por-el-titulo-en-el-cuadrangular-senior",
    "origen": "web",
@@ -13644,19 +13646,20 @@
    "viral": false
   },
   "web:f4c0add1-1e6e-490e-839c-1847f8e462b5|x": {
-   "actualizado": "2026-12-31T09:20:18.000Z",
+   "actualizado": "2026-12-31T12:00:21.000Z",
    "buffer_id": "6b361e530ddb17bb3e55c324",
    "clave": "web:f4c0add1-1e6e-490e-839c-1847f8e462b5|x",
    "creado": "2026-12-31T09:05:27.000Z",
    "dueAt": "2026-12-31T10:40:35.000Z",
+   "enviado": "2026-12-31T10:40:45.990Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2026-12-31T09:03:40.135Z",
    "id": "web:f4c0add1-1e6e-490e-839c-1847f8e462b5",
    "ig_hora": "2026-12-31T10:40:15.000Z",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2138586149559927294",
    "nota_url": "https://www.diariolacampaña.com.ar/n/pronunciamiento-institucional-talleres-protegidos-y-politicas",
    "noticia": "nota:pronunciamiento-institucional-talleres-protegidos-y-politicas",
    "origen": "web",
@@ -13896,30 +13899,6 @@
   }
  },
  "registro": [
-  {
-   "clave": "web:0c9880d3-632d-4d7b-94bf-e398229cb999|x",
-   "cuando": "2026-12-23T09:06:09.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:7101766b-181c-4ab7-bd87-396248b8c3bc|x",
-   "cuando": "2026-12-23T09:06:11.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d|x",
-   "cuando": "2026-12-23T09:06:17.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:aef53369-99ff-4b6c-96fe-d3c07fc5880e|x",
    "cuando": "2026-12-23T09:06:24.000Z",
@@ -18048,6 +18027,24 @@
    "cuando": "2026-12-31T11:40:15.000Z",
    "dueAt": "2026-12-31T12:55:07.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:242c2bd6-8022-45e8-b189-30b4bdacb2c7|x",
+   "cuando": "2026-12-31T12:00:42.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138593516162871654"
+  },
+  {
+   "clave": "web:b658d750-511d-4f8c-9ff3-f97853b447e7|x",
+   "cuando": "2026-12-31T12:00:42.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138604898631434597"
+  },
+  {
+   "clave": "web:f4c0add1-1e6e-490e-839c-1847f8e462b5|x",
+   "cuando": "2026-12-31T12:00:42.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2138586149559927294"
   }
  ],
  "tandas": {
@@ -18085,7 +18082,7 @@
   ]
  },
  "ultima_limpieza_release": "2026-12-31",
- "ultima_sync": "2026-12-31T10:40:18.000Z",
+ "ultima_sync": "2026-12-31T12:00:21.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
