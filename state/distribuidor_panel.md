@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 31/12/2026 23:40 (hora AR) · ACTIVO
+Actualizado: 01/01/2027 06:00 (hora AR) · ACTIVO
 
-## Hoy (2026-12-31)
+## Hoy (2027-01-01)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Recortes de entrevistas | X | 8 | 4 | 0 | 0 | 0 | 0 | 0 |
-| Recortes de entrevistas | TikTok | 10 | 4 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Notas web | X | 15 | 11 | 0 | 0 | 0 | 0 | 4 |
+| Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 4 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -19,7 +19,7 @@ Actualizado: 31/12/2026 23:40 (hora AR) · ACTIVO
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 34 con métricas · mediana vistas/impresiones 50.5 · likes 0
 - X · Reels del bot: 10 con métricas · mediana vistas/impresiones 81 · likes 0
-- X · Reels policiales: 9 con métricas · mediana vistas/impresiones 101 · likes 0
+- X · Reels policiales: 8 con métricas · mediana vistas/impresiones 105 · likes 0
 - X · Notas web: 74 con métricas · mediana vistas/impresiones 27.5 · likes 0
 - TikTok · Recortes de entrevistas: 31 con métricas · mediana vistas/impresiones 274 · likes 2
 - TikTok · Reels del bot: 11 con métricas · mediana vistas/impresiones 387 · likes 3
@@ -33,14 +33,6 @@ Actualizado: 31/12/2026 23:40 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-31T17:20 programado entrevistas:job00474|x 
-- 2026-12-31T17:40 enviado entrevistas:job00474|x 
-- 2026-12-31T18:00 entrevista_aprobada entrevistas:job00475 
-- 2026-12-31T18:00 recibido entrevistas:job00475|x 
-- 2026-12-31T18:00 recibido entrevistas:job00475|tiktok 
-- 2026-12-31T18:00 programado entrevistas:job00475|x 
-- 2026-12-31T18:40 enviado entrevistas:job00475|x 
-- 2026-12-31T19:00 entrevista_aprobada entrevistas:job00476 
 - 2026-12-31T19:00 recibido entrevistas:job00476|x 
 - 2026-12-31T19:00 recibido entrevistas:job00476|tiktok 
 - 2026-12-31T19:00 programado entrevistas:job00476|x 
@@ -58,3 +50,11 @@ Actualizado: 31/12/2026 23:40 (hora AR) · ACTIVO
 - 2026-12-31T22:00 enviado entrevistas:job00476|tiktok 
 - 2026-12-31T22:00 enviado entrevistas:job00477|tiktok 
 - 2026-12-31T23:20 enviado entrevistas:job00474|tiktok 
+- 2027-01-01T09:00 recibido policiales:https://laopinionline.ar/articulo/salto-encontrar 
+- 2027-01-01T09:00 recibido policiales:https://bragadoesnoticia.com.ar/siguen-pasando-un 
+- 2027-01-01T09:00 recibido policiales:https://chacabucoenred.com/choque-entre-camion-y- 
+- 2027-01-01T09:00 recibido policiales:https://www.chacabuquero.com.ar/2026/12/incendio- 
+- 2027-01-01T09:00 vencido policiales:https://laopinionline.ar/articulo/salto-encontrar no hubo lugar antes de su vencimiento
+- 2027-01-01T09:00 vencido policiales:https://bragadoesnoticia.com.ar/siguen-pasando-un no hubo lugar antes de su vencimiento
+- 2027-01-01T09:00 vencido policiales:https://chacabucoenred.com/choque-entre-camion-y- no hubo lugar antes de su vencimiento
+- 2027-01-01T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/incendio- no hubo lugar antes de su vencimiento

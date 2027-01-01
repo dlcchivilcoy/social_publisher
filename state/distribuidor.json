@@ -1099,6 +1099,32 @@
    "volanta": "Temporal en Mechita",
    "youtube_url": "https://youtube.com/shorts/eKwwIERicU4"
   },
+  "policiales:https://bragadoesnoticia.com.ar/siguen-pasando-una-moto-choco-con-una-camioneta-menor-herido/": {
+   "categoria": "otro_policial",
+   "descripcion": "Un adolescente que manejaba una moto 110 cc sin elementos de seguridad debió ser internado en el hospital San Luis tras colisionar contra una camioneta en la esquina de Urquiza y Roca. El conductor del otro rodado fue identificado como Francisco Marco, de 19 años.",
+   "distancia_km": 49.3,
+   "duracion_seg": 13.0,
+   "generado": "2027-01-01T03:31:33.000Z",
+   "id": "policiales:https://bragadoesnoticia.com.ar/siguen-pasando-una-moto-choco-con-una-camioneta-menor-herido/",
+   "localidad": "Bragado",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-menor-herido-tras-chocar-con-su-moto-contra-una-7ab01e",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un violento choque entre una moto y una camioneta se registró en las últimas horas en la esquina de las calles Urquiza y Roca, en la localidad de Bragado.\n\nComo consecuencia del fuerte impacto, el conductor del rodado menor, un adolescente cuya identidad se resguarda por su edad, debió ser trasladado de urgencia al hospital San Luis para su atención médica.\n\nEn el lugar trabajaron los servicios de emergencia tras el siniestro protagonizado por una moto 110 cc y una Toyota Hilux guiada por Francisco Marco, de 19 años.\n\n📲 Más noticias de Bragado en www.diariolacampaña.com.ar\n\n#Bragado #SiniestroVial #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Un menor herido tras chocar con su moto contra una camioneta en Bragado",
+   "urgente": false,
+   "video_bytes": 95486,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2027-01-01_0235_01_bragado_un-menor-herido-tras-chocar-co.mp4",
+   "volanta": "Choque en Bragado",
+   "youtube_url": "https://youtube.com/shorts/zf6MjaSmDcw"
+  },
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": {
    "categoria": "otro_policial",
    "descripcion": "El siniestro ocurrió este miércoles por la noche en el acceso Juan Domingo Perón. La moto que conducía el adolescente impactó contra una camioneta Toyota Hilux. El chico debió ser trasladado al hospital local.",
@@ -1124,6 +1150,32 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-24_0135_01_bragado_un-menor-de-15-a-os-result-her.mp4",
    "volanta": "Siniestro vial en Bragado",
    "youtube_url": "https://youtube.com/shorts/yuWydq9lKy0"
+  },
+  "policiales:https://chacabucoenred.com/choque-entre-camion-y-moto/": {
+   "categoria": "accidente_vial",
+   "descripcion": "El episodio ocurrió en la tarde del jueves 31 de diciembre en la esquina de Cervantes y Viamonte. Tras el impacto, el conductor del rodado menor se levantó y se retiró del lugar por sus propios medios sin aguardar la asistencia médica.",
+   "distancia_km": 60.3,
+   "duracion_seg": 13.0,
+   "generado": "2027-01-01T04:02:45.000Z",
+   "id": "policiales:https://chacabucoenred.com/choque-entre-camion-y-moto/",
+   "localidad": "Mercedes",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-un-motociclista-choco-contra-un-camion-y-escapo-del-6382cd",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un choque entre un camión y una moto generó tensión este jueves 31 de diciembre en la ciudad de Mercedes.\n\nEl episodio ocurrió cerca de las 16:15 en la esquina de las calles Cervantes y Viamonte.\n\nTras la colisión, el motociclista se puso de pie y se retiró del lugar por sus propios medios.\n\nEl chofer del transporte de carga alertó a las autoridades policiales sobre lo sucedido.\n\n📲 Más noticias de Mercedes en www.diariolacampaña.com.ar\n\n#Mercedes #SiniestroVial #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Un motociclista escapó tras chocar contra un camión en Mercedes",
+   "urgente": false,
+   "video_bytes": 110018,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2027-01-01_0235_02_chacabuco_un-motociclista-escap-tras-cho.mp4",
+   "volanta": "Siniestro vial en Mercedes",
+   "youtube_url": "https://youtube.com/shorts/BDPwqqrk2II"
   },
   "policiales:https://chacabucoenred.com/ddi-junin-detenido-por-abuso-sexual-gravemente-ultrajante-contra-una-menor-de-edad/": {
    "categoria": "abuso_sexual",
@@ -1411,6 +1463,32 @@
    "volanta": "Tragedia en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/kv6Ngct8Erc"
   },
+  "policiales:https://laopinionline.ar/articulo/salto-encontraron-sin-vida-al-periodista-jonathan-rivera-tras-tres-dias-de-busqueda": {
+   "categoria": "desaparicion",
+   "descripcion": "El joven trabajador de prensa, de 30 años, era intensamente buscado desde que se ausentó de su domicilio. Su cuerpo fue hallado por la tarde tras el aviso de una vecina.",
+   "distancia_km": 70.7,
+   "duracion_seg": 13.0,
+   "generado": "2027-01-01T03:04:47.000Z",
+   "id": "policiales:https://laopinionline.ar/articulo/salto-encontraron-sin-vida-al-periodista-jonathan-rivera-tras-tres-dias-de-busqueda",
+   "localidad": "Salto",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/salto-hallaron-sin-vida-al-periodista-jonathan-rivera-tras-tres-d3ac5e",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 9,
+   "radio_ok": true,
+   "texto_tiktok": "La comunidad periodística de Salto despide con profundo dolor a Jonathan Rivera, un comunicador de 30 años que era intensamente buscado desde el fin de semana pasado.\n\nSu cuerpo fue localizado este miércoles por la tarde luego de que una vecina diera aviso a las autoridades sobre el hallazgo de un cadáver en la zona.\n\nEl joven había desaparecido de su domicilio durante la madrugada del domingo 27 de diciembre, lo que motivó la activación inmediata de un protocolo de rastrillaje que se extendió durante tres jornadas.\n\nSu partida causó conmoción en colegas, amigos y familiares de toda la región.\n\n📲 Más noticias de Salto en www.diariolacampaña.com.ar\n\n#Salto #Busqueda #SeBusca #BuenosAires",
+   "tipo": "video",
+   "titulo": "Hallaron sin vida al periodista Jonathan Rivera tras tres días de búsqueda",
+   "urgente": false,
+   "video_bytes": 66930,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2027-01-01_0235_04_pergamino_hallaron-sin-vida-al-periodist.mp4",
+   "volanta": "Salto",
+   "youtube_url": "https://youtube.com/shorts/jZr19jpubCM"
+  },
   "policiales:https://losprincipios.com.ar/2026/12/25/fue-hallado-el-cuerpo-de-la-persona-que-se-buscaba-en-el-rio-salto/": {
    "categoria": "otro_policial",
    "descripcion": "Tras casi 48 horas de intensa búsqueda, hallaron este viernes 25 de diciembre el cuerpo del hombre que había caído al río Salto en inmediaciones del parque Tobin.",
@@ -1669,6 +1747,32 @@
    "volanta": "Accidente en Chacabuco",
    "youtube_url": "https://youtube.com/shorts/9ofKlX6ZA8E"
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-el-centro-de-chacabuco.html": {
+   "categoria": "incendio",
+   "descripcion": "Un incendio afectó este jueves 31/12/2026 a las 8.00 las instalaciones de un edificio desocupado en San Martín entre Santa Fe y Entre Ríos, donde funcionaban consultorios médicos.",
+   "distancia_km": 50.1,
+   "duracion_seg": 13.0,
+   "generado": "2027-01-01T04:32:22.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-el-centro-de-chacabuco.html",
+   "localidad": "Chacabuco",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/incendio-en-una-ex-clinica-en-la-zona-centrica-de-chacabuco-2f3eb1",
+   "origen": "policiales",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 6,
+   "radio_ok": true,
+   "texto_tiktok": "Un incendio afectó este jueves 31/12/2026 a las 8.00 un edificio desocupado en la zona céntrica de Chacabuco.\n\nEl siniestro ocurrió en un inmueble situado en la calle San Martín, entre Santa Fe y Entre Ríos.\n\nUn comerciante vecino advirtió el humo y dio aviso a los bomberos voluntarios, quienes forzaron la puerta principal para ingresar.\n\nLas llamas se concentraron en el área de recepción y se notificó a las inmobiliarias encargadas de la venta de la propiedad.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #Incendio #BomberosVoluntarios #Policiales #BuenosAires",
+   "tipo": "video",
+   "titulo": "Incendio en una ex clínica de Chacabuco este jueves a las 8.00",
+   "urgente": false,
+   "video_bytes": 90259,
+   "video_mb": 0.1,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2027-01-01_0235_07_chacabuco_incendio-en-una-ex-cl-nica-de-.mp4",
+   "volanta": "Incendio en Chacabuco",
+   "youtube_url": "https://youtube.com/shorts/gi8TZfvQuLE"
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html": {
    "categoria": "otro_policial",
    "descripcion": "Desconocidos dañaron el perímetro de una obra en construcción en la zona de Sarmiento y 642, y se llevaron varios elementos. Un vecino descubrió el faltante y alertó a las autoridades policiales.",
@@ -1876,32 +1980,6 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_10_chacabuco_vecina-pidi-auxilio-tras-una-e.mp4",
    "volanta": "Chacabuco",
    "youtube_url": "https://youtube.com/shorts/-LTKK_P7wqA"
-  },
-  "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e": {
-   "categoria": "accidente_vial",
-   "descripcion": "El brutal impacto entre dos rodados ocurrió en la madrugada del lunes 21 de diciembre de 2026 en Soler y Pueyrredón. Tres personas fueron hospitalizadas, entre ellas un conductor en terapia intensiva.",
-   "distancia_km": 50.1,
-   "duracion_seg": 13.0,
-   "generado": "2026-12-22T02:02:32.000Z",
-   "id": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e",
-   "localidad": "Chacabuco",
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-tres-heridos-uno-grave-tras-un-fuerte-choque-de-motos-ac95c6",
-   "origen": "policiales",
-   "plataformas": [
-    "x",
-    "tiktok"
-   ],
-   "prioridad": 7,
-   "radio_ok": true,
-   "texto_tiktok": "Un violento choque entre dos motocicletas dejó este lunes tres heridos en la ciudad de Chacabuco.\n\nEl impacto sucedió cerca de las 4 de la madrugada en el cruce de las calles Soler y Pueyrredón.\n\nLos rodados involucrados fueron una Zanella ZR 150 y una Gilera 110.\n\nA raíz del fuerte impacto, los involucrados requirieron asistencia médica de urgencia en el lugar.\n\nTodos los heridos debieron ser trasladados en ambulancia hacia el Hospital Municipal para su atención.\n\nEl conductor de la primera moto quedó internado en terapia intensiva con traumatismo de cráneo.\n\n📲 Más noticias de Chacabuco en www.diariolacampaña.com.ar\n\n#Chacabuco #SiniestroVial #Transito #BuenosAires",
-   "tipo": "video",
-   "titulo": "Dos motociclistas graves tras un violento choque en Chacabuco",
-   "urgente": false,
-   "video_bytes": 96594,
-   "video_mb": 0.1,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-22_0135_05_chacabuco_dos-motociclistas-graves-tras-.mp4",
-   "volanta": "Siniestro vial en Chacabuco",
-   "youtube_url": "https://youtube.com/shorts/lfP_H4rFrNA"
   },
   "policiales:https://www.diariodemocracia.com/policiales/349975-murio-un-hombre-de-76-anos-tras-un-enfrentamiento": {
    "categoria": "otro_policial",
@@ -8128,6 +8206,33 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-30_0134_01_bragado_rayos-rboles-ca-dos-y-cortes-d.mp4",
    "viral": false
   },
+  "policiales:https://bragadoesnoticia.com.ar/siguen-pasando-una-moto-choco-con-una-camioneta-menor-herido/|x": {
+   "actualizado": "2027-01-01T09:00:32.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://bragadoesnoticia.com.ar/siguen-pasando-una-moto-choco-con-una-camioneta-menor-herido/|x",
+   "creado": "2027-01-01T09:00:20.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2027-01-01T03:31:33.000Z",
+   "id": "policiales:https://bragadoesnoticia.com.ar/siguen-pasando-una-moto-choco-con-una-camioneta-menor-herido/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/bragado-un-menor-herido-tras-chocar-con-su-moto-contra-una-7ab01e",
+   "noticia": "nota:bragado-un-menor-herido-tras-chocar-con-su-moto-contra-una-7ab01e",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Un menor herido tras chocar con su moto contra una camioneta en Bragado\n\nhttps://www.diariolacampaña.com.ar/n/bragado-un-menor-herido-tras-chocar-con-su-moto-contra-una-7ab01e",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Un menor herido tras chocar con su moto contra una camioneta en Bragado",
+   "urgente": false,
+   "vence": "2027-01-01T05:31:33.000Z",
+   "video_bytes": 95486,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2027-01-01_0235_01_bragado_un-menor-herido-tras-chocar-co.mp4",
+   "viral": false
+  },
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/|x": {
    "actualizado": "2026-12-24T09:00:24.000Z",
    "buffer_id": "6b2c816e03970872cc94ab14",
@@ -8163,6 +8268,33 @@
    "vence": "2026-12-24T04:05:11.000Z",
    "video_bytes": 95076,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-24_0135_01_bragado_un-menor-de-15-a-os-result-her.mp4",
+   "viral": false
+  },
+  "policiales:https://chacabucoenred.com/choque-entre-camion-y-moto/|x": {
+   "actualizado": "2027-01-01T09:00:32.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://chacabucoenred.com/choque-entre-camion-y-moto/|x",
+   "creado": "2027-01-01T09:00:20.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2027-01-01T04:02:45.000Z",
+   "id": "policiales:https://chacabucoenred.com/choque-entre-camion-y-moto/",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/mercedes-un-motociclista-choco-contra-un-camion-y-escapo-del-6382cd",
+   "noticia": "nota:mercedes-un-motociclista-choco-contra-un-camion-y-escapo-del-6382cd",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Un motociclista escapó tras chocar contra un camión en Mercedes\n\nOcurrió en la esquina de Cervantes y Viamonte.\n\nhttps://www.diariolacampaña.com.ar/n/mercedes-un-motociclista-choco-contra-un-camion-y-escapo-del-6382cd",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Un motociclista escapó tras chocar contra un camión en Mercedes",
+   "urgente": false,
+   "vence": "2027-01-01T06:02:45.000Z",
+   "video_bytes": 110018,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2027-01-01_0235_02_chacabuco_un-motociclista-escap-tras-cho.mp4",
    "viral": false
   },
   "policiales:https://chacabucoenred.com/ddi-junin-detenido-por-abuso-sexual-gravemente-ultrajante-contra-una-menor-de-edad/|x": {
@@ -8478,6 +8610,33 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-28_0135_05_junin_muri-un-motociclista-al-chocar.mp4",
    "viral": false
   },
+  "policiales:https://laopinionline.ar/articulo/salto-encontraron-sin-vida-al-periodista-jonathan-rivera-tras-tres-dias-de-busqueda|x": {
+   "actualizado": "2027-01-01T09:00:32.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://laopinionline.ar/articulo/salto-encontraron-sin-vida-al-periodista-jonathan-rivera-tras-tres-dias-de-busqueda|x",
+   "creado": "2027-01-01T09:00:20.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2027-01-01T03:04:47.000Z",
+   "id": "policiales:https://laopinionline.ar/articulo/salto-encontraron-sin-vida-al-periodista-jonathan-rivera-tras-tres-dias-de-busqueda",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/salto-hallaron-sin-vida-al-periodista-jonathan-rivera-tras-tres-d3ac5e",
+   "noticia": "nota:salto-hallaron-sin-vida-al-periodista-jonathan-rivera-tras-tres-d3ac5e",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 9,
+   "texto": "Hallaron sin vida al periodista Jonathan Rivera tras tres días de búsqueda\n\nEl joven trabajador de prensa, de 30 años, era intensamente buscado desde que se ausentó de su domicilio. Su cuerpo fue hallado por la tarde tras el aviso de una vecina.\n\nhttps://www.diariolacampaña.com.ar/n/salto-hallaron-sin-vida-al-periodista-jonathan-rivera-tras-tres-d3ac5e",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Hallaron sin vida al periodista Jonathan Rivera tras tres días de búsqueda",
+   "urgente": false,
+   "vence": "2027-01-01T05:04:47.000Z",
+   "video_bytes": 66930,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2027-01-01_0235_04_pergamino_hallaron-sin-vida-al-periodist.mp4",
+   "viral": true
+  },
   "policiales:https://losprincipios.com.ar/2026/12/25/fue-hallado-el-cuerpo-de-la-persona-que-se-buscaba-en-el-rio-salto/|x": {
    "actualizado": "2026-12-26T09:00:40.000Z",
    "buffer_id": "",
@@ -8762,6 +8921,33 @@
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-29_0135_07_chacabuco_choque-entre-una-moto-y-una-bi.mp4",
    "viral": false
   },
+  "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-el-centro-de-chacabuco.html|x": {
+   "actualizado": "2027-01-01T09:00:32.000Z",
+   "buffer_id": "",
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-el-centro-de-chacabuco.html|x",
+   "creado": "2027-01-01T09:00:20.000Z",
+   "dueAt": "",
+   "error": "no hubo lugar antes de su vencimiento",
+   "estado": "vencido",
+   "generado": "2027-01-01T04:32:22.000Z",
+   "id": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-el-centro-de-chacabuco.html",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/incendio-en-una-ex-clinica-en-la-zona-centrica-de-chacabuco-2f3eb1",
+   "noticia": "nota:incendio-en-una-ex-clinica-en-la-zona-centrica-de-chacabuco-2f3eb1",
+   "origen": "policiales",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Incendio en una ex clínica de Chacabuco este jueves a las 8.00\n\nUn incendio afectó este jueves 31/12/2026 a las 8.00 las instalaciones de un edificio desocupado en San Martín entre Santa Fe y Entre Ríos, donde funcionaban consultorios médicos.\n\nhttps://www.diariolacampaña.com.ar/n/incendio-en-una-ex-clinica-en-la-zona-centrica-de-chacabuco-2f3eb1",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Incendio en una ex clínica de Chacabuco este jueves a las 8.00",
+   "urgente": false,
+   "vence": "2027-01-01T06:32:22.000Z",
+   "video_bytes": 90259,
+   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2027-01-01_0235_07_chacabuco_incendio-en-una-ex-cl-nica-de-.mp4",
+   "viral": false
+  },
   "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html|x": {
    "actualizado": "2026-12-23T02:40:16.000Z",
    "buffer_id": "6b2b2fe3e4cc67a486dbe173",
@@ -8999,43 +9185,6 @@
    "vence": "2026-12-23T05:05:10.000Z",
    "video_bytes": 97055,
    "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-23_0140_10_chacabuco_vecina-pidi-auxilio-tras-una-e.mp4",
-   "viral": false
-  },
-  "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x": {
-   "actualizado": "2026-12-22T02:40:40.000Z",
-   "buffer_id": "6b29de698ce2727aa1143303",
-   "clave": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e|x",
-   "creado": "2026-12-22T02:20:19.000Z",
-   "dueAt": "2026-12-22T02:23:19.000Z",
-   "enviado": "2026-12-22T02:23:33.154Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-22T02:02:32.000Z",
-   "id": "policiales:https://www.diariodemocracia.com/ciudad/chacabuco/349734-violento-choque-de-motos-dejo-dos-graves-heridos-e",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2135199531113324664",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 48,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "https://www.diariolacampaña.com.ar/n/chacabuco-tres-heridos-uno-grave-tras-un-fuerte-choque-de-motos-ac95c6",
-   "noticia": "nota:chacabuco-tres-heridos-uno-grave-tras-un-fuerte-choque-de-motos-ac95c6",
-   "origen": "policiales",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Dos motociclistas graves tras un violento choque en Chacabuco\n\nTres personas fueron hospitalizadas tras un brutal impacto entre dos rodados en Soler y Pueyrredón. Un conductor quedó internado en terapia intensiva.\n\nhttps://www.diariolacampaña.com.ar/n/chacabuco-tres-heridos-uno-grave-tras-un-fuerte-choque-de-motos-ac95c6",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Dos motociclistas graves tras un violento choque en Chacabuco",
-   "urgente": false,
-   "vence": "2026-12-22T04:02:32.000Z",
-   "video_bytes": 96594,
-   "video_url": "https://github.com/dlcchivilcoy/policiales-bsas/releases/download/reels-policiales/2026-12-22_0135_05_chacabuco_dos-motociclistas-graves-tras-.mp4",
    "viral": false
   },
   "policiales:https://www.diariodemocracia.com/policiales/349975-murio-un-hombre-de-76-anos-tras-un-enfrentamiento|x": {
@@ -13570,61 +13719,6 @@
  "recortes_por_venir": 0,
  "registro": [
   {
-   "clave": "web:1a646d65-471f-4aa1-8b70-2fef77938c62|x",
-   "cuando": "2026-12-23T13:00:25.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x",
-   "cuando": "2026-12-23T13:00:27.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "buffer_id": "6b2bc5f2ddcefce61a01d304",
-   "clave": "web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x",
-   "cuando": "2026-12-23T13:00:37.000Z",
-   "dueAt": "2026-12-23T13:03:41.000Z",
-   "evento": "programado"
-  },
-  {
-   "clave": "web:1a646d65-471f-4aa1-8b70-2fef77938c62|x",
-   "cuando": "2026-12-23T13:40:21.000Z",
-   "evento": "depurado",
-   "motivo": "no está en el carrusel del diario de hoy"
-  },
-  {
-   "clave": "web:4cd3687a-7ec3-4751-a7ad-cf24dfdd344f|x",
-   "cuando": "2026-12-23T14:00:33.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2135717321826062515"
-  },
-  {
-   "clave": "web:fbfca949-af41-4edf-bc00-ba7ac3a6c0dc|x",
-   "cuando": "2026-12-23T14:00:33.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2135723789136674819"
-  },
-  {
-   "clave": "web:1a70af10-c07c-4761-afb6-4ebb8a1d4330|x",
-   "cuando": "2026-12-23T15:40:39.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
-  {
-   "clave": "web:1a70af10-c07c-4761-afb6-4ebb8a1d4330|x",
-   "cuando": "2026-12-23T15:40:39.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
-  {
    "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x",
    "cuando": "2026-12-23T16:00:29.000Z",
    "estado": "pendiente",
@@ -17713,6 +17807,62 @@
    "cuando": "2026-12-31T23:20:15.000Z",
    "evento": "enviado",
    "link": "https://tiktok.com/@diarioyradio/video/7725592989627583765"
+  },
+  {
+   "clave": "policiales:https://laopinionline.ar/articulo/salto-encontraron-sin-vida-al-periodista-jonathan-rivera-tras-tres-dias-de-busqueda|x",
+   "cuando": "2027-01-01T09:00:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://bragadoesnoticia.com.ar/siguen-pasando-una-moto-choco-con-una-camioneta-menor-herido/|x",
+   "cuando": "2027-01-01T09:00:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://chacabucoenred.com/choque-entre-camion-y-moto/|x",
+   "cuando": "2027-01-01T09:00:32.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-el-centro-de-chacabuco.html|x",
+   "cuando": "2027-01-01T09:00:32.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "policiales"
+  },
+  {
+   "clave": "policiales:https://laopinionline.ar/articulo/salto-encontraron-sin-vida-al-periodista-jonathan-rivera-tras-tres-dias-de-busqueda|x",
+   "cuando": "2027-01-01T09:00:32.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://bragadoesnoticia.com.ar/siguen-pasando-una-moto-choco-con-una-camioneta-menor-herido/|x",
+   "cuando": "2027-01-01T09:00:32.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://chacabucoenred.com/choque-entre-camion-y-moto/|x",
+   "cuando": "2027-01-01T09:00:32.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-el-centro-de-chacabuco.html|x",
+   "cuando": "2027-01-01T09:00:32.000Z",
+   "evento": "vencido",
+   "motivo": "no hubo lugar antes de su vencimiento"
   }
  ],
  "tandas": {
@@ -17918,7 +18068,9 @@
   "policiales:https://bragadoesnoticia.com.ar/atropello-una-mujer-y-se-dio-a-la-fuga/": "2026-12-25T02:20:17.000Z",
   "policiales:https://bragadoesnoticia.com.ar/choco-una-columna-en-la-calle-no-hubo-heridos-graves/": "2026-12-26T02:40:19.000Z",
   "policiales:https://bragadoesnoticia.com.ar/la-tormenta-dejo-consecuencias-en-mechita-y-ruta-46/": "2026-12-30T02:20:20.000Z",
+  "policiales:https://bragadoesnoticia.com.ar/siguen-pasando-una-moto-choco-con-una-camioneta-menor-herido/": "2027-01-01T09:00:20.000Z",
   "policiales:https://bragadoesnoticia.com.ar/un-joven-de-15-anos-conducia-la-moto-que-choco-con-una-camioneta-en-el-acceso-peron/": "2026-12-24T02:20:20.000Z",
+  "policiales:https://chacabucoenred.com/choque-entre-camion-y-moto/": "2027-01-01T09:00:20.000Z",
   "policiales:https://chacabucoenred.com/ddi-junin-detenido-por-abuso-sexual-gravemente-ultrajante-contra-una-menor-de-edad/": "2026-12-31T09:00:32.000Z",
   "policiales:https://chacabucoenred.com/incendio-de-una-cosechadora-y-un-campo-de-trigo-sobre-la-ruta-7/": "2026-12-27T02:20:16.000Z",
   "policiales:https://chacabucoenred.com/le-robaron-la-moto-46/": "2026-12-24T02:40:40.000Z",
@@ -17941,6 +18093,7 @@
   "policiales:https://junin24.com/policiales/operativos-policiales-en-junin-esclarecieron-tres-hechos-de-robo-y-hurto": "2026-12-05T02:40:17.000Z",
   "policiales:https://junin24.com/policiales/seis-allanamientos-en-junin-por-un-robo-secuestraron-cinco-celulares-y-aprehendieron-a-un-sospechoso": "2026-12-07T09:00:20.000Z",
   "policiales:https://laopinionline.ar/articulo/salto-detectaron-tres-conductores-alcoholizados-y-secuestraron-siete-vehiculos-en-controles-de-transito": "2026-12-13T02:40:14.000Z",
+  "policiales:https://laopinionline.ar/articulo/salto-encontraron-sin-vida-al-periodista-jonathan-rivera-tras-tres-dias-de-busqueda": "2027-01-01T09:00:20.000Z",
   "policiales:https://losprincipios.com.ar/2026/12/25/fue-hallado-el-cuerpo-de-la-persona-que-se-buscaba-en-el-rio-salto/": "2026-12-26T02:20:18.000Z",
   "policiales:https://noticiasgilenses.com.ar/tragedia-un-vecino-murio-al-caer-de-su-moto-tras-embestir-a-un-perro/": "2026-12-04T02:20:14.000Z",
   "policiales:https://noticiasmercedes.com/mercedes-denuncia-que-le-robaron-su-gato-para-castrarlo-y-se-lo-devolvieron-en-mal-estado-murio-y-descubrio-que-le-extirparon-los-testiculos/": "2026-12-11T02:20:15.000Z",
@@ -17974,7 +18127,6 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/accidente-en-un-barrio-de-chacabuco.html": "2026-12-05T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/ahora-la-alerta-meteorologica-es-por.html": "2026-12-03T09:00:22.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/alerta-por-una-enfermedad.html": "2026-12-08T02:20:15.000Z",
-  "policiales:https://www.chacabuquero.com.ar/2026/12/algo-se-cruzo-en-su-camino.html": "2026-12-02T09:00:18.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/allanamiento-y-detenido-en-chacabuco.html": "2026-12-17T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-datos-de-la-salida-en-chacabuco.html": "2026-12-18T02:20:19.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/bomberos-incendio-de-un-vehiculo-en.html": "2026-12-19T02:20:19.000Z",
@@ -17982,6 +18134,7 @@
   "policiales:https://www.chacabuquero.com.ar/2026/12/hallazgo-sin-vida-en-un-barrio-de.html": "2026-12-16T02:20:23.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/hubo-un-procedimiento-policial-en.html": "2026-12-15T02:20:13.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-de-una-cosechadora-en-un-campo.html": "2026-12-20T02:20:19.000Z",
+  "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-el-centro-de-chacabuco.html": "2027-01-01T09:00:20.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/incendio-en-una-vivienda-de-chacabuco.html": "2026-12-07T02:20:14.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/ladrones-actuaron-en-un-barrio-de.html": "2026-12-23T02:20:16.000Z",
   "policiales:https://www.chacabuquero.com.ar/2026/12/le-chocaron-el-auto-estacionado-en.html": "2026-12-09T02:20:16.000Z",
