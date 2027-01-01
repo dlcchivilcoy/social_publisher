@@ -2988,6 +2988,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-el-club-atletico-ciclon-realizo-su",
    "volanta": "Chivilcoy · Deportes"
   },
+  "web:765dcc60-6c40-4e89-8663-48cf650d72a6": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Un incendio afectó la cocina de una vivienda en Pascual Contursi Un incendio se registró alrededor de las 7 de este viernes 1 de enero en una vivienda ubicada en Pascual Contursi 110, en Chivilcoy, propiedad de Yaquelina Acosta. Según la información preliminar, el fuego se habría iniciado en la cocina mientras la mujer preparaba alimentos. Las llamas alcanzaron el cielorraso de ese ambiente y provocaron daños localizados, sin extenderse al resto de la casa. La acumulación de humo...",
+   "generado": "2027-01-01T13:46:08.337Z",
+   "id": "web:765dcc60-6c40-4e89-8663-48cf650d72a6",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_9d982ac96df549a9b6ef61109ea3e110~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-un-incendio-afecto-la-cocina-de-una",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Un incendio afectó la cocina de una vivienda en Pascual Contursi",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-bomberos-chivilcoy-un-incendio-afecto-la-cocina-de-una",
+   "volanta": "Chivilcoy · Bomberos"
+  },
   "web:7d06ad91-b354-4498-b836-b085a1ff0d09": {
    "categoria": "",
    "descripcion": "Chivilcoy: RECUPERARON una moto robada y aprehendieron a un menor CHIVILCOY.– Personal del Grupo Táctico Operativo (GTO) logró recuperar una motocicleta que registraba pedido de secuestro activo en el marco de una investigación por hurto de vehículo dejado en la vía pública. El procedimiento se llevó a cabo en la intersección de las calles 135 y 544, donde los efectivos procedieron a la aprehensión de un menor de 15 años que circulaba a bordo de una motocicleta Honda XR 150. Al cursar los...",
@@ -10587,6 +10606,34 @@
    "video_url": "",
    "viral": false
   },
+  "web:765dcc60-6c40-4e89-8663-48cf650d72a6|x": {
+   "actualizado": "2027-01-01T14:00:22.000Z",
+   "buffer_id": "",
+   "clave": "web:765dcc60-6c40-4e89-8663-48cf650d72a6|x",
+   "creado": "2027-01-01T14:00:22.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "espera su hora en Instagram (el carrusel del diario todavía no dejó su plan)",
+   "estado": "pendiente",
+   "generado": "2027-01-01T13:46:08.337Z",
+   "id": "web:765dcc60-6c40-4e89-8663-48cf650d72a6",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-un-incendio-afecto-la-cocina-de-una",
+   "noticia": "nota:chivilcoy-bomberos-chivilcoy-un-incendio-afecto-la-cocina-de-una",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Un incendio afectó la cocina de una vivienda en Pascual Contursi\n\nEl fuego se inició mientras la dueña cocinaba y alcanzó el cielorraso. Provocó daños localizados sin extenderse al resto de la casa.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-un-incendio-afecto-la-cocina-de-una",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Un incendio afectó la cocina de una vivienda en Pascual Contursi",
+   "urgente": false,
+   "vence": "2027-01-01T17:46:08.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:7d06ad91-b354-4498-b836-b085a1ff0d09|x": {
    "actualizado": "2026-12-28T23:00:34.000Z",
    "buffer_id": "",
@@ -12870,14 +12917,6 @@
  },
  "recortes_por_venir": 0,
  "registro": [
-  {
-   "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x",
-   "cuando": "2026-12-23T16:00:29.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
   {
    "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok",
    "cuando": "2026-12-23T16:00:31.000Z",
@@ -17015,6 +17054,14 @@
    "cuando": "2027-01-01T09:00:32.000Z",
    "evento": "vencido",
    "motivo": "no hubo lugar antes de su vencimiento"
+  },
+  {
+   "clave": "web:765dcc60-6c40-4e89-8663-48cf650d72a6|x",
+   "cuando": "2027-01-01T14:00:24.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
   }
  ],
  "tandas": {
@@ -17514,6 +17561,7 @@
   "web:75b023f6-c43a-4d27-a6f5-07531931f0fa": "2026-12-11T23:00:18.000Z",
   "web:7611107a-0840-4985-8ff8-e000b953223e": "2026-12-17T09:05:55.000Z",
   "web:765c09f0-34ba-4996-b8f4-fa9add6949fb": "2026-12-28T00:40:19.000Z",
+  "web:765dcc60-6c40-4e89-8663-48cf650d72a6": "2027-01-01T14:00:22.000Z",
   "web:76d78df8-82db-4fc0-a620-c4cf336c4400": "2026-12-08T14:00:34.000Z",
   "web:7782b3f8-10e5-4fdc-b181-a58b34382c68": "2026-12-14T12:40:26.000Z",
   "web:78758a0a-b45c-4590-9c84-2c39814beefc": "2026-12-02T19:20:17.000Z",
