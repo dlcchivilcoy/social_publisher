@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 4
+    "sent": 0
    },
    "pausado": false,
-   "visto": "2026-12-31T23:20:15.000Z"
+   "visto": "2027-01-01T17:20:40.000Z"
   },
   "x": {
    "desconectado": false,
@@ -27,10 +27,10 @@
     "isAtLimit": false,
     "limit": 100,
     "scheduled": 0,
-    "sent": 16
+    "sent": 5
    },
    "pausado": false,
-   "visto": "2026-12-31T23:20:15.000Z"
+   "visto": "2027-01-01T17:20:40.000Z"
   }
  },
  "contenidos": {
@@ -10626,18 +10626,19 @@
    "viral": false
   },
   "web:765dcc60-6c40-4e89-8663-48cf650d72a6|x": {
-   "actualizado": "2027-01-01T17:00:41.000Z",
+   "actualizado": "2027-01-01T17:20:40.000Z",
    "buffer_id": "6b37dbc1bb0f54f22d888fd9",
    "clave": "web:765dcc60-6c40-4e89-8663-48cf650d72a6|x",
    "creado": "2027-01-01T14:00:22.000Z",
    "dueAt": "2027-01-01T17:03:17.000Z",
+   "enviado": "2027-01-01T17:13:46.366Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2027-01-01T13:46:08.337Z",
    "id": "web:765dcc60-6c40-4e89-8663-48cf650d72a6",
    "intentos": 0,
-   "link": "",
+   "link": "https://x.com/3000669687/status/2139047440539942927",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-un-incendio-afecto-la-cocina-de-una",
    "noticia": "nota:chivilcoy-bomberos-chivilcoy-un-incendio-afecto-la-cocina-de-una",
    "origen": "web",
@@ -12963,12 +12964,6 @@
  },
  "recortes_por_venir": 0,
  "registro": [
-  {
-   "clave": "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x",
-   "cuando": "2026-12-23T16:20:21.000Z",
-   "evento": "depurado",
-   "motivo": "de la web, a X solo van las notas del diario de la mañana"
-  },
   {
    "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x",
    "cuando": "2026-12-23T16:20:21.000Z",
@@ -17106,6 +17101,12 @@
    "cuando": "2027-01-01T17:00:53.000Z",
    "dueAt": "2027-01-01T17:03:17.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "web:765dcc60-6c40-4e89-8663-48cf650d72a6|x",
+   "cuando": "2027-01-01T17:20:41.000Z",
+   "evento": "enviado",
+   "link": "https://x.com/3000669687/status/2139047440539942927"
   }
  ],
  "tandas": {
@@ -17143,7 +17144,7 @@
   ]
  },
  "ultima_limpieza_release": "2027-01-01",
- "ultima_sync": "2026-12-31T23:20:15.000Z",
+ "ultima_sync": "2027-01-01T17:20:40.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
@@ -17519,7 +17520,6 @@
   "web:3d70f17c-b05e-4872-8c59-16896900e2d9": "2026-12-09T09:04:06.000Z",
   "web:3e8aea2a-8407-46a3-8f5f-81467214f656": "2026-12-17T09:05:55.000Z",
   "web:3fee8411-5d50-47b5-96b3-cbd99103bc59": "2026-12-10T13:20:15.000Z",
-  "web:40370f15-69bb-4609-9a65-1d78bdc86e28": "2026-12-02T17:20:13.000Z",
   "web:406b3cfc-743f-4d4f-9d05-f452f757f12a": "2026-12-23T09:05:45.000Z",
   "web:40dd11f0-44b6-42d3-afb9-fa2c961368e3": "2026-12-09T00:40:14.000Z",
   "web:41a52b41-438d-44e7-b95d-83f89caf31a1": "2026-12-18T09:06:29.000Z",
@@ -17552,7 +17552,6 @@
   "web:50de6ecc-c96d-4138-88aa-3959bc6af80c": "2026-12-22T09:07:33.000Z",
   "web:511e9c0b-07ca-4333-a4ca-99c6b8d75551": "2026-12-08T09:20:17.000Z",
   "web:51df0080-9b0a-48dc-ba16-1c886d3d2474": "2026-12-17T09:05:55.000Z",
-  "web:51e4667e-1986-423e-8932-f7602daaa319": "2026-12-02T17:20:13.000Z",
   "web:51f8a72e-12bc-4c8a-8ed7-ba00029df20d": "2026-12-21T09:05:22.000Z",
   "web:520eabe9-f8c9-493b-b0b4-4f475e8379da": "2026-12-10T09:03:36.000Z",
   "web:52200c9b-033b-42d7-805f-36b64ea24ce5": "2026-12-31T09:05:27.000Z",
