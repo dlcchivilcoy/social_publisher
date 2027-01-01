@@ -10626,14 +10626,14 @@
    "viral": false
   },
   "web:765dcc60-6c40-4e89-8663-48cf650d72a6|x": {
-   "actualizado": "2027-01-01T14:00:22.000Z",
-   "buffer_id": "",
+   "actualizado": "2027-01-01T17:00:41.000Z",
+   "buffer_id": "6b37dbc1bb0f54f22d888fd9",
    "clave": "web:765dcc60-6c40-4e89-8663-48cf650d72a6|x",
    "creado": "2027-01-01T14:00:22.000Z",
-   "dueAt": "",
+   "dueAt": "2027-01-01T17:03:17.000Z",
    "error": "",
-   "espera": "espera su hora en Instagram (el carrusel del diario todavía no dejó su plan)",
-   "estado": "pendiente",
+   "espera": "",
+   "estado": "programado",
    "generado": "2027-01-01T13:46:08.337Z",
    "id": "web:765dcc60-6c40-4e89-8663-48cf650d72a6",
    "intentos": 0,
@@ -12963,14 +12963,6 @@
  },
  "recortes_por_venir": 0,
  "registro": [
-  {
-   "clave": "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x",
-   "cuando": "2026-12-23T16:20:21.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "web"
-  },
   {
    "clave": "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x",
    "cuando": "2026-12-23T16:20:21.000Z",
@@ -17107,6 +17099,13 @@
    "cuando": "2027-01-01T15:20:21.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "buffer_id": "6b37dbc1bb0f54f22d888fd9",
+   "clave": "web:765dcc60-6c40-4e89-8663-48cf650d72a6|x",
+   "cuando": "2027-01-01T17:00:53.000Z",
+   "dueAt": "2027-01-01T17:03:17.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -17202,7 +17201,6 @@
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
   "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4": "2026-12-29T23:00:45.000Z",
-  "entrevistas:job00372": "2026-12-02T17:00:22.000Z",
   "entrevistas:job00373": "2026-12-02T17:40:14.000Z",
   "entrevistas:job00374": "2026-12-02T18:40:15.000Z",
   "entrevistas:job00375": "2026-12-02T19:20:17.000Z",

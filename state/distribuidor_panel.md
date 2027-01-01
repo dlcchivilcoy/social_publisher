@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 01/01/2027 13:40 (hora AR) · ACTIVO
+Actualizado: 01/01/2027 14:00 (hora AR) · ACTIVO
 
 ## Hoy (2027-01-01)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 01/01/2027 13:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 4 | 0 |
-| Notas web | X | 15 | 0 | 0 | 1 | 0 | 0 | 1 |
+| Notas web | X | 15 | 0 | 1 | 0 | 0 | 0 | 1 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -27,14 +27,12 @@ Actualizado: 01/01/2027 13:40 (hora AR) · ACTIVO
 ## Cuota de la API de Buffer
 15m: quedan 148 de 150 · 24h: quedan 583 de 600 · 30d: quedan 872 de 2000 (visto 2026-11-02T17:20:19.000Z)
 
-## Cola propia (1 esperando)
-- X · Notas web · Chivilcoy: Un incendio afectó la cocina de una vivienda en Pascual Contursi — espera su hora en Instagram (el carrusel del diario todavía no dejó su plan)
+## Cola propia (0 esperando)
 
 ## Errores recientes
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-31T19:40 entrevista_aprobada entrevistas:job00477 
 - 2026-12-31T19:40 recibido entrevistas:job00477|x 
 - 2026-12-31T19:40 recibido entrevistas:job00477|tiktok 
 - 2026-12-31T19:40 enviado entrevistas:job00476|x 
@@ -59,3 +57,4 @@ Actualizado: 01/01/2027 13:40 (hora AR) · ACTIVO
 - 2027-01-01T14:00 recibido web:765dcc60-6c40-4e89-8663-48cf650d72a6|x 
 - 2027-01-01T15:20 recibido web:887aeef1-74b9-412e-919c-e57780a95793|x 
 - 2027-01-01T15:20 depurado web:887aeef1-74b9-412e-919c-e57780a95793|x de la web, a X solo van las notas del diario de la mañana
+- 2027-01-01T17:00 programado web:765dcc60-6c40-4e89-8663-48cf650d72a6|x 
