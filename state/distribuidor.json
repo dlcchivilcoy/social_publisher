@@ -4414,11 +4414,11 @@
  },
  "cuota_visto": "2026-11-02T17:20:19.000Z",
  "metricas_buffer": {
-  "con_metricas": 66,
+  "con_metricas": 50,
   "disponible": true,
-  "enviados": 66,
+  "enviados": 50,
   "motivo": "",
-  "visto": "2026-12-31T19:40:24.000Z"
+  "visto": "2027-01-01T20:00:22.000Z"
  },
  "pausas": {
   "tiktok": {
@@ -4749,14 +4749,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724835302610652468",
    "metricas": {
-    "averageTimeWatched": 4.21,
+    "averageTimeWatched": 4.19,
     "comments": 1,
     "engagementRate": 0.24,
-    "reach": 100,
+    "reach": 415,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 57.33,
-    "views": 418
+    "totalTimeWatched": 57.78,
+    "views": 425
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-obras-publicas-chivilcoy-eduardo-alonso-brindo-detalles-de",
    "origen": "bot",
@@ -5182,14 +5182,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724881630107684097",
    "metricas": {
-    "averageTimeWatched": 4.25,
+    "averageTimeWatched": 4.24,
     "comments": 0,
-    "engagementRate": 1.06,
-    "reach": 0,
+    "engagementRate": 1.04,
+    "reach": 341,
     "reactions": 4,
     "shares": 0,
-    "totalTimeWatched": 40.55,
-    "views": 377
+    "totalTimeWatched": 41.13,
+    "views": 383
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-medio-ambiente-chivilcoy-rsu-ambiental-reconocio-a-clubes",
    "origen": "bot",
@@ -6704,14 +6704,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724866104866114824",
    "metricas": {
-    "averageTimeWatched": 5.65,
+    "averageTimeWatched": 5.6,
     "comments": 1,
-    "engagementRate": 2.36,
-    "reach": 41,
+    "engagementRate": 2.33,
+    "reach": 415,
     "reactions": 8,
     "shares": 1,
-    "totalTimeWatched": 55.9,
-    "views": 423
+    "totalTimeWatched": 56.32,
+    "views": 430
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6780,14 +6780,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724860436369165575",
    "metricas": {
-    "averageTimeWatched": 4.23,
+    "averageTimeWatched": 4.2,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 40,
+    "reach": 175,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 17.7,
-    "views": 184
+    "totalTimeWatched": 17.83,
+    "views": 187
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6858,12 +6858,12 @@
    "metricas": {
     "averageTimeWatched": 3.11,
     "comments": 0,
-    "engagementRate": 0.49,
-    "reach": 43,
+    "engagementRate": 0.47,
+    "reach": 201,
     "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 16.28,
-    "views": 205
+    "totalTimeWatched": 16.63,
+    "views": 211
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -6932,14 +6932,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724850773628112146",
    "metricas": {
-    "averageTimeWatched": 5.86,
+    "averageTimeWatched": 5.77,
     "comments": 0,
     "engagementRate": 0,
-    "reach": 41,
+    "reach": 216,
     "reactions": 0,
     "shares": 0,
-    "totalTimeWatched": 34.73,
-    "views": 225
+    "totalTimeWatched": 34.92,
+    "views": 231
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7008,14 +7008,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724844737529761042",
    "metricas": {
-    "averageTimeWatched": 6.41,
+    "averageTimeWatched": 6.39,
     "comments": 0,
-    "engagementRate": 0.56,
-    "reach": 42,
+    "engagementRate": 0.55,
+    "reach": 353,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 64.65,
-    "views": 358
+    "totalTimeWatched": 65.18,
+    "views": 363
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7084,14 +7084,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7724839705832967442",
    "metricas": {
-    "averageTimeWatched": 2.78,
+    "averageTimeWatched": 2.75,
     "comments": 0,
-    "engagementRate": 1.32,
-    "reach": 68,
+    "engagementRate": 1.28,
+    "reach": 145,
     "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 8.62,
-    "views": 151
+    "totalTimeWatched": 8.75,
+    "views": 156
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7125,7 +7125,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 44,
+    "impressions": 67,
     "reactions": 0,
     "reposts": 0
    },
@@ -7160,14 +7160,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7725226349203410183",
    "metricas": {
-    "averageTimeWatched": 6.2,
+    "averageTimeWatched": 5.82,
     "comments": 0,
-    "engagementRate": 0.49,
-    "reach": 0,
-    "reactions": 1,
+    "engagementRate": 0.74,
+    "reach": 47,
+    "reactions": 2,
     "shares": 0,
-    "totalTimeWatched": 30.58,
-    "views": 206
+    "totalTimeWatched": 37.5,
+    "views": 270
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7201,7 +7201,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 76,
+    "impressions": 78,
     "reactions": 0,
     "reposts": 0
    },
@@ -7236,14 +7236,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7725221769333853458",
    "metricas": {
-    "averageTimeWatched": 8.15,
+    "averageTimeWatched": 8,
     "comments": 0,
-    "engagementRate": 1.47,
-    "reach": 0,
+    "engagementRate": 1.44,
+    "reach": 58,
     "reactions": 6,
     "shares": 0,
-    "totalTimeWatched": 76.1,
-    "views": 407
+    "totalTimeWatched": 77.35,
+    "views": 417
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7277,7 +7277,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 82,
+    "impressions": 86,
     "reactions": 0,
     "reposts": 0
    },
@@ -7312,14 +7312,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7725215897303960840",
    "metricas": {
-    "averageTimeWatched": 6.19,
+    "averageTimeWatched": 6.52,
     "comments": 2,
-    "engagementRate": 1.24,
-    "reach": 0,
-    "reactions": 0,
+    "engagementRate": 1.33,
+    "reach": 40,
+    "reactions": 1,
     "shares": 0,
-    "totalTimeWatched": 28.07,
-    "views": 161
+    "totalTimeWatched": 44.42,
+    "views": 226
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7353,7 +7353,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 65,
+    "impressions": 68,
     "reactions": 0,
     "reposts": 0
    },
@@ -7388,14 +7388,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7725210886553488692",
    "metricas": {
-    "averageTimeWatched": 5.65,
+    "averageTimeWatched": 6.35,
     "comments": 0,
-    "engagementRate": 2.99,
-    "reach": 0,
-    "reactions": 5,
+    "engagementRate": 3.17,
+    "reach": 51,
+    "reactions": 9,
     "shares": 0,
-    "totalTimeWatched": 23.7,
-    "views": 167
+    "totalTimeWatched": 43.18,
+    "views": 284
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7428,8 +7428,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 1,
-    "engagementRate": 2.27,
-    "impressions": 44,
+    "engagementRate": 2.13,
+    "impressions": 47,
     "reactions": 0,
     "reposts": 0
    },
@@ -7464,14 +7464,14 @@
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7725206431556783412",
    "metricas": {
-    "averageTimeWatched": 4.09,
+    "averageTimeWatched": 4.31,
     "comments": 0,
-    "engagementRate": 0.87,
-    "reach": 0,
-    "reactions": 2,
+    "engagementRate": 0.85,
+    "reach": 67,
+    "reactions": 3,
     "shares": 0,
-    "totalTimeWatched": 24.75,
-    "views": 229
+    "totalTimeWatched": 42.85,
+    "views": 355
    },
    "nota_url": "",
    "origen": "entrevistas",
@@ -7505,7 +7505,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 23,
+    "impressions": 29,
     "reactions": 0,
     "reposts": 0
    },
@@ -7539,6 +7539,16 @@
    "id": "entrevistas:job00474",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7725592989627583765",
+   "metricas": {
+    "averageTimeWatched": 3.93,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 11.98,
+    "views": 102
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7571,7 +7581,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 63,
     "reactions": 0,
     "reposts": 0
    },
@@ -7605,6 +7615,16 @@
    "id": "entrevistas:job00475",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7725587179749182740",
+   "metricas": {
+    "averageTimeWatched": 4.17,
+    "comments": 1,
+    "engagementRate": 1.82,
+    "reach": 0,
+    "reactions": 1,
+    "shares": 0,
+    "totalTimeWatched": 10.97,
+    "views": 110
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7636,8 +7656,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 1.92,
+    "impressions": 52,
     "reactions": 0,
     "reposts": 0
    },
@@ -7671,6 +7691,16 @@
    "id": "entrevistas:job00476",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7725581861778541845",
+   "metricas": {
+    "averageTimeWatched": 6.49,
+    "comments": 1,
+    "engagementRate": 3.1,
+    "reach": 0,
+    "reactions": 3,
+    "shares": 0,
+    "totalTimeWatched": 20,
+    "views": 129
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7703,7 +7733,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 67,
     "reactions": 0,
     "reposts": 0
    },
@@ -7737,6 +7767,16 @@
    "id": "entrevistas:job00477",
    "intentos": 0,
    "link": "https://tiktok.com/@diarioyradio/video/7725577480941079809",
+   "metricas": {
+    "averageTimeWatched": 5.35,
+    "comments": 0,
+    "engagementRate": 0,
+    "reach": 0,
+    "reactions": 0,
+    "shares": 0,
+    "totalTimeWatched": 15.5,
+    "views": 126
+   },
    "nota_url": "",
    "origen": "entrevistas",
    "plataforma": "tiktok",
@@ -7765,6 +7805,14 @@
    "id": "entrevistas:job00477",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2138722570320908357",
+   "metricas": {
+    "clicks": 0,
+    "comments": 1,
+    "engagementRate": 3.45,
+    "impressions": 29,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "",
    "noticia": "titulo:adrian-argentina-cambio-ceramica-club-zapata",
    "origen": "entrevistas",
@@ -7862,8 +7910,8 @@
    "metricas": {
     "clicks": 2,
     "comments": 0,
-    "engagementRate": 2.52,
-    "impressions": 119,
+    "engagementRate": 2.46,
+    "impressions": 122,
     "reactions": 0,
     "reposts": 0
    },
@@ -8359,7 +8407,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 101,
+    "impressions": 132,
     "reactions": 0,
     "reposts": 0
    },
@@ -8972,9 +9020,9 @@
    "link": "https://x.com/3000669687/status/2138612448273834316",
    "metricas": {
     "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "comments": 1,
+    "engagementRate": 3.85,
+    "impressions": 26,
     "reactions": 0,
     "reposts": 0
    },
@@ -9367,7 +9415,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 14,
     "reactions": 0,
     "reposts": 0
    },
@@ -9598,7 +9646,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 25,
     "reactions": 0,
     "reposts": 0
    },
@@ -9888,7 +9936,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 17,
     "reactions": 0,
     "reposts": 0
    },
@@ -9991,7 +10039,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 20,
     "reactions": 0,
     "reposts": 0
    },
@@ -10028,8 +10076,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 2.22,
-    "impressions": 45,
+    "engagementRate": 2.13,
+    "impressions": 47,
     "reactions": 0,
     "reposts": 1
    },
@@ -10235,7 +10283,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 20,
     "reactions": 0,
     "reposts": 0
    },
@@ -10603,6 +10651,14 @@
    "id": "web:765dcc60-6c40-4e89-8663-48cf650d72a6",
    "intentos": 0,
    "link": "https://x.com/3000669687/status/2139047440539942927",
+   "metricas": {
+    "clicks": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reactions": 0,
+    "reposts": 0
+   },
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-bomberos-chivilcoy-un-incendio-afecto-la-cocina-de-una",
    "noticia": "nota:chivilcoy-bomberos-chivilcoy-un-incendio-afecto-la-cocina-de-una",
    "origen": "web",
@@ -11765,7 +11821,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 12,
     "reactions": 0,
     "reposts": 0
    },
@@ -11856,7 +11912,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 33,
     "reactions": 0,
     "reposts": 0
    },
@@ -12170,7 +12226,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 21,
     "reactions": 0,
     "reposts": 0
    },
@@ -12418,8 +12474,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 2.5,
-    "impressions": 40,
+    "engagementRate": 2.38,
+    "impressions": 42,
     "reactions": 1,
     "reposts": 0
    },
@@ -12551,7 +12607,7 @@
     "clicks": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
+    "impressions": 31,
     "reactions": 0,
     "reposts": 0
    },
@@ -12748,8 +12804,8 @@
    "metricas": {
     "clicks": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
+    "engagementRate": 5.88,
+    "impressions": 17,
     "reactions": 0,
     "reposts": 0
    },
@@ -12841,9 +12897,9 @@
    "metricas": {
     "clicks": 1,
     "comments": 0,
-    "engagementRate": 9.5,
-    "impressions": 221,
-    "reactions": 9,
+    "engagementRate": 9.61,
+    "impressions": 229,
+    "reactions": 10,
     "reposts": 9
    },
    "nota_url": "https://www.diariolacampaña.com.ar/n/nueva-etapa-chivilcoy-inician-las-obras-en-el-polideportivo-de",
@@ -17221,7 +17277,6 @@
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
   "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4": "2026-12-29T23:00:45.000Z",
-  "entrevistas:job00376": "2026-12-02T19:40:23.000Z",
   "entrevistas:job00377": "2026-12-03T17:00:21.000Z",
   "entrevistas:job00378": "2026-12-03T19:40:14.000Z",
   "entrevistas:job00379": "2026-12-03T17:40:15.000Z",
