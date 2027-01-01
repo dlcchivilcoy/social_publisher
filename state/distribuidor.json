@@ -3197,6 +3197,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/motos-protagonistas-otro-dia-en-chivilcoy-con-las-motocicletas-en-el",
    "volanta": "Motos protagonistas"
   },
+  "web:887aeef1-74b9-412e-919c-e57780a95793": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Donato Pitteti ascendió a comisario inspector y destacó a su equipo Donato Pitteti, al frente de la Subdelegación Departamental de Investigaciones del Tráfico de Drogas Ilícitas de Chivilcoy, anunció que fue ascendido al grado de comisario inspector y recibió un reconocimiento de sus superiores por el trabajo realizado durante 2026. En un mensaje dirigido a la comunidad, el funcionario policial sostuvo que las distinciones responden a una tarea colectiva: “Este premio y este...",
+   "generado": "2027-01-01T15:04:20.024Z",
+   "id": "web:887aeef1-74b9-412e-919c-e57780a95793",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_2d04669ef1d94874b12f23b5c7a69ef7~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-donato-pitteti-ascendio-a-comisario",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Donato Pitteti ascendió a comisario inspector y destacó a su equipo",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-donato-pitteti-ascendio-a-comisario",
+   "volanta": "Chivilcoy · Policiales"
+  },
   "web:88dcf3ca-df6f-4867-b4db-00cc465090e8": {
    "categoria": "",
    "descripcion": "Chivilcoy: El Teatro La Cueva recibió nuevo equipamiento de la Fundación Honorio Bigand CHIVILCOY.– La Sala del Teatro La Cueva concretó la renovación de su equipamiento a través de la Fundación Honorio Bigand, luego de la aprobación del pedido presentado con los presupuestos correspondientes. La entrega incluyó 100 sillas nuevas, un proyector, una consola de luces y una consola de sonido, elementos que la institución no tenía y que eran necesarios para el funcionamiento de la sala. La...",
@@ -10960,6 +10979,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:887aeef1-74b9-412e-919c-e57780a95793|x": {
+   "actualizado": "2027-01-01T15:20:21.000Z",
+   "buffer_id": "",
+   "clave": "web:887aeef1-74b9-412e-919c-e57780a95793|x",
+   "creado": "2027-01-01T15:20:19.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2027-01-01T15:04:20.024Z",
+   "id": "web:887aeef1-74b9-412e-919c-e57780a95793",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-donato-pitteti-ascendio-a-comisario",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-donato-pitteti-ascendio-a-comisario",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Donato Pitteti ascendió a comisario inspector y destacó a su equipo\n\nEl titular de la Subdelegación de Drogas Ilícitas local fue reconocido por sus superiores. El funcionario sostuvo que la distinción responde a una tarea colectiva.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-donato-pitteti-ascendio-a-comisario",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Donato Pitteti ascendió a comisario inspector y destacó a su equipo",
+   "urgente": false,
+   "vence": "2027-01-01T19:04:20.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:88dcf3ca-df6f-4867-b4db-00cc465090e8|x": {
    "actualizado": "2026-12-24T02:40:40.000Z",
    "buffer_id": "",
@@ -12917,21 +12963,6 @@
  },
  "recortes_por_venir": 0,
  "registro": [
-  {
-   "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok",
-   "cuando": "2026-12-23T16:00:31.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "bot"
-  },
-  {
-   "buffer_id": "6b2bf024fa4d14975cb4113e",
-   "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x",
-   "cuando": "2026-12-23T16:00:37.000Z",
-   "dueAt": "2026-12-23T16:02:22.000Z",
-   "evento": "programado"
-  },
   {
    "clave": "web:dd19842e-0c6d-46fe-9c5e-57ad376f3dbb|x",
    "cuando": "2026-12-23T16:20:21.000Z",
@@ -17062,6 +17093,20 @@
    "evento": "recibido",
    "motivo": "",
    "origen": "web"
+  },
+  {
+   "clave": "web:887aeef1-74b9-412e-919c-e57780a95793|x",
+   "cuando": "2027-01-01T15:20:21.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:887aeef1-74b9-412e-919c-e57780a95793|x",
+   "cuando": "2027-01-01T15:20:21.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -17596,6 +17641,7 @@
   "web:86924f38-204b-492d-a3df-79df5534b4c6": "2026-12-21T09:05:22.000Z",
   "web:88204198-a0a2-47e0-a124-8d9873017b80": "2026-12-29T09:05:57.000Z",
   "web:88454a99-b325-4cef-a714-9ff33566455a": "2026-12-15T09:05:19.000Z",
+  "web:887aeef1-74b9-412e-919c-e57780a95793": "2027-01-01T15:20:19.000Z",
   "web:88dcf3ca-df6f-4867-b4db-00cc465090e8": "2026-12-24T02:40:40.000Z",
   "web:89c96ed9-c426-472a-871c-1cd0c5575680": "2026-12-07T09:03:19.000Z",
   "web:8bbf23b4-5c1c-4478-b259-6705abf3f859": "2026-12-11T23:20:16.000Z",
