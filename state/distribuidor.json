@@ -4374,6 +4374,25 @@
    "urgente": false,
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-sociedad-chivilcoy-adjudicatarios-del-barrio-san-ceferino-3",
    "volanta": "CHIVILCOY · Sociedad"
+  },
+  "web:ffbcfb75-56ad-4de8-845d-4f95e58d370e": {
+   "categoria": "",
+   "descripcion": "Nació el primer bebé de 2027 en Chivilcoy CHIVILCOY.– Nació a media mañana de este viernes 1 de enero en el Hospital Municipal “Dr. Santiago Fornos” con 3,510 kilos. Sus padres, Laura Aquiles y Enzo Burello, junto a su hermanita de 4 años, celebran un comienzo de año inolvidable. La primera gran noticia de 2027 llegó desde la sala de maternidad del Hospital Municipal “Dr. Santiago Fornos”. A media mañana de este viernes 1 de enero, nació el primer bebé en llegar al mundo en la ciudad durante...",
+   "generado": "2027-01-01T18:42:25.419Z",
+   "id": "web:ffbcfb75-56ad-4de8-845d-4f95e58d370e",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_752859e0a3054c549b17fdeacfd22da6~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-nacio-el-primer-bebe-de-2027-en-chivilcoy",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Nació el primer bebé de 2027 en Chivilcoy",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-sociedad-nacio-el-primer-bebe-de-2027-en-chivilcoy",
+   "volanta": "Chivilcoy · Sociedad"
   }
  },
  "cuota": {
@@ -5297,43 +5316,6 @@
    "titulo": "Lorena Frisco: Indacochea hoy tiene tres habitantes",
    "urgente": false,
    "vence": "2026-12-24T18:00:41.000Z",
-   "video_bytes": 16833183,
-   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00444.mp4",
-   "viral": false
-  },
-  "entrevistas:job00444|x": {
-   "actualizado": "2026-12-22T18:40:20.000Z",
-   "buffer_id": "6b2abaccfa9d6c9e04984469",
-   "clave": "entrevistas:job00444|x",
-   "creado": "2026-12-22T18:00:41.000Z",
-   "dueAt": "2026-12-22T18:02:10.000Z",
-   "enviado": "2026-12-22T18:09:29.172Z",
-   "error": "",
-   "espera": "",
-   "estado": "enviado",
-   "generado": "2026-12-22T18:00:41.000Z",
-   "id": "entrevistas:job00444",
-   "intentos": 0,
-   "link": "https://x.com/3000669687/status/2135437582850789604",
-   "metricas": {
-    "clicks": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "impressions": 57,
-    "reactions": 0,
-    "reposts": 0
-   },
-   "nota_url": "",
-   "noticia": "titulo:frisco-habitantes-indacochea-lorena-tres",
-   "origen": "entrevistas",
-   "plataforma": "x",
-   "prioridad": 7,
-   "texto": "Lorena Frisco: Indacochea hoy tiene tres habitantes\n\nLorena Frisco, responsable de La Ramona Equinoterapia en Chivilcoy, contó cómo la localidad rural de Indacochea quedó con solo tres habitantes y el valor de sostener allí su centro terapéutico.\n\nhttps://youtu.be/O8Pu0W-iq9s",
-   "texto_v": 2,
-   "tipo": "video",
-   "titulo": "Lorena Frisco: Indacochea hoy tiene tres habitantes",
-   "urgente": false,
-   "vence": "2026-12-22T20:00:41.000Z",
    "video_bytes": 16833183,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/buzon-distribuidor/entrevista_job00444.mp4",
    "viral": false
@@ -12969,26 +12951,37 @@
    "video_bytes": 0,
    "video_url": "",
    "viral": false
+  },
+  "web:ffbcfb75-56ad-4de8-845d-4f95e58d370e|x": {
+   "actualizado": "2027-01-01T19:00:23.000Z",
+   "buffer_id": "",
+   "clave": "web:ffbcfb75-56ad-4de8-845d-4f95e58d370e|x",
+   "creado": "2027-01-01T19:00:21.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2027-01-01T18:42:25.419Z",
+   "id": "web:ffbcfb75-56ad-4de8-845d-4f95e58d370e",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-nacio-el-primer-bebe-de-2027-en-chivilcoy",
+   "noticia": "nota:chivilcoy-sociedad-nacio-el-primer-bebe-de-2027-en-chivilcoy",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Nació el primer bebé de 2027 en Chivilcoy\n\nEl bebé pesó 3,510 kilos y nació este viernes 1 de enero en el Hospital Municipal Dr. Santiago Fornos. Sus padres, Laura Aquiles y Enzo Burello, celebran la llegada junto a su hermanita de 4 años.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-nacio-el-primer-bebe-de-2027-en-chivilcoy",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Nació el primer bebé de 2027 en Chivilcoy",
+   "urgente": false,
+   "vence": "2027-01-01T22:42:25.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
   }
  },
  "recortes_por_venir": 0,
  "registro": [
-  {
-   "clave": "entrevistas:job00448|x",
-   "cuando": "2026-12-23T17:00:35.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00448|tiktok",
-   "cuando": "2026-12-23T17:00:35.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "buffer_id": "6b2bfe38dd84ee16c20a7ace",
    "clave": "entrevistas:job00448|x",
@@ -17119,6 +17112,20 @@
    "cuando": "2027-01-01T17:40:16.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:ffbcfb75-56ad-4de8-845d-4f95e58d370e|x",
+   "cuando": "2027-01-01T19:00:23.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:ffbcfb75-56ad-4de8-845d-4f95e58d370e|x",
+   "cuando": "2027-01-01T19:00:23.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -17214,7 +17221,6 @@
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
   "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4": "2026-12-29T23:00:45.000Z",
-  "entrevistas:job00374": "2026-12-02T18:40:15.000Z",
   "entrevistas:job00375": "2026-12-02T19:20:17.000Z",
   "entrevistas:job00376": "2026-12-02T19:40:23.000Z",
   "entrevistas:job00377": "2026-12-03T17:00:21.000Z",
@@ -17839,6 +17845,7 @@
   "web:ff3f9c82-5c38-4fd9-91ff-01956efbc4b2": "2026-12-18T09:06:29.000Z",
   "web:ff77ee37-e619-4da2-8e32-61adb3307d8e": "2026-12-18T09:06:29.000Z",
   "web:ffae9e8a-3cce-4f3e-9d8e-7c3240def450": "2026-12-13T14:00:19.000Z",
+  "web:ffbcfb75-56ad-4de8-845d-4f95e58d370e": "2027-01-01T19:00:21.000Z",
   "web:fff81cc8-d2d9-4fcb-94c5-c4010b93479f": "2026-12-17T16:40:17.000Z"
  }
 }
