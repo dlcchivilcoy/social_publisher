@@ -3349,6 +3349,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/opinion-una-republica-de-ciudadanos-libres",
    "volanta": "Opinión"
   },
+  "web:a0f4843c-9363-4261-9d5b-c4dafd7014f4": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Se registró un incendio de pastos en calle Brandsen al 620 Un incendio de pastos se registró en calle Brandsen al 620, en Chivilcoy, según la ubicación aportada a este medio. De acuerdo con la información recibida, el llamado de alerta inicial advertía sobre un posible peligro de propagación del fuego hacia una vivienda cercana. Sin embargo, al arribar al lugar se constató que el siniestro afectaba únicamente pastos, sin que el reporte recibido mencionara afectación sobre el inmueble.",
+   "generado": "2027-01-01T17:40:08.568Z",
+   "id": "web:a0f4843c-9363-4261-9d5b-c4dafd7014f4",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_f867c3b6f06746b8abadb45f9947fff7~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-siniestros-chivilcoy-se-registro-un-incendio-de-pastos-en",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Se registró un incendio de pastos en calle Brandsen al 620",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-siniestros-chivilcoy-se-registro-un-incendio-de-pastos-en",
+   "volanta": "Chivilcoy · Siniestros"
+  },
   "web:a33828c2-aa34-4795-acde-a85407b0cee0": {
    "categoria": "",
    "descripcion": "Chivilcoy: Moquehuá se quedó con la liguilla por penales y va por la Copa Centenario ante Gimnasia CHIVILCOY.– En el Estadio \"Walter Biondo\", el local igualó 0-0 ante Independiente en un cierre caliente y se impuso 4-2 desde los doce pasos. La serie decisiva por el título comenzará en Moquehuá y se definirá en el \"José María Paz\". Social de Moquehuá se consagró ganador de la liguilla del Torneo Clausura de la Primera División de la Liga Chivilcoyana de Fútbol y sacó pasaje a la final del...",
@@ -11239,6 +11258,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:a0f4843c-9363-4261-9d5b-c4dafd7014f4|x": {
+   "actualizado": "2027-01-01T17:40:16.000Z",
+   "buffer_id": "",
+   "clave": "web:a0f4843c-9363-4261-9d5b-c4dafd7014f4|x",
+   "creado": "2027-01-01T17:40:14.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2027-01-01T17:40:08.568Z",
+   "id": "web:a0f4843c-9363-4261-9d5b-c4dafd7014f4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-siniestros-chivilcoy-se-registro-un-incendio-de-pastos-en",
+   "noticia": "nota:chivilcoy-siniestros-chivilcoy-se-registro-un-incendio-de-pastos-en",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Se registró un incendio de pastos en calle Brandsen al 620\n\nPese a la alerta inicial por peligro hacia una vivienda cercana, se constató que el fuego afectó únicamente pastos, sin que el reporte recibido mencionara daños sobre el inmueble.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-siniestros-chivilcoy-se-registro-un-incendio-de-pastos-en",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Se registró un incendio de pastos en calle Brandsen al 620",
+   "urgente": false,
+   "vence": "2027-01-01T21:40:08.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:a33828c2-aa34-4795-acde-a85407b0cee0|x": {
    "actualizado": "2026-12-28T12:20:21.000Z",
    "buffer_id": "6b3237e3c62895d0de648b7d",
@@ -12964,17 +13010,6 @@
  },
  "recortes_por_venir": 0,
  "registro": [
-  {
-   "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|x",
-   "cuando": "2026-12-23T16:20:21.000Z",
-   "evento": "enviado",
-   "link": "https://x.com/3000669687/status/2135769674193215574"
-  },
-  {
-   "clave": "entrevistas:job00448",
-   "cuando": "2026-12-23T17:00:28.000Z",
-   "evento": "entrevista_aprobada"
-  },
   {
    "clave": "entrevistas:job00448|x",
    "cuando": "2026-12-23T17:00:35.000Z",
@@ -17107,6 +17142,20 @@
    "cuando": "2027-01-01T17:20:41.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2139047440539942927"
+  },
+  {
+   "clave": "web:a0f4843c-9363-4261-9d5b-c4dafd7014f4|x",
+   "cuando": "2027-01-01T17:40:16.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:a0f4843c-9363-4261-9d5b-c4dafd7014f4|x",
+   "cuando": "2027-01-01T17:40:16.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -17202,7 +17251,6 @@
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
   "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4": "2026-12-29T23:00:45.000Z",
-  "entrevistas:job00373": "2026-12-02T17:40:14.000Z",
   "entrevistas:job00374": "2026-12-02T18:40:15.000Z",
   "entrevistas:job00375": "2026-12-02T19:20:17.000Z",
   "entrevistas:job00376": "2026-12-02T19:40:23.000Z",
@@ -17671,6 +17719,7 @@
   "web:9e5268d2-88c9-42ca-8b5c-b6c83ea8443b": "2026-12-28T09:07:02.000Z",
   "web:9fdeaafc-25af-4a45-9acb-9ac2147ac796": "2026-12-09T09:04:06.000Z",
   "web:9ffcb578-5444-4c55-bca3-16c03b2a8813": "2026-12-15T09:05:19.000Z",
+  "web:a0f4843c-9363-4261-9d5b-c4dafd7014f4": "2027-01-01T17:40:14.000Z",
   "web:a25794ab-a67b-4158-92c9-041e59f45209": "2026-12-09T10:20:13.000Z",
   "web:a2c98162-ad51-4b0f-95af-8cf64d4d0aae": "2026-12-08T14:20:16.000Z",
   "web:a33828c2-aa34-4795-acde-a85407b0cee0": "2026-12-28T09:07:02.000Z",

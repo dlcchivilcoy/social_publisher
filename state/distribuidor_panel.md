@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 01/01/2027 14:20 (hora AR) · ACTIVO
+Actualizado: 01/01/2027 14:40 (hora AR) · ACTIVO
 
 ## Hoy (2027-01-01)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 01/01/2027 14:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 4 | 0 |
-| Notas web | X | 15 | 1 | 0 | 0 | 0 | 0 | 1 |
+| Notas web | X | 15 | 1 | 0 | 0 | 0 | 0 | 2 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -33,8 +33,6 @@ Actualizado: 01/01/2027 14:20 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-31T19:40 recibido entrevistas:job00477|tiktok 
-- 2026-12-31T19:40 enviado entrevistas:job00476|x 
 - 2026-12-31T19:40 programado entrevistas:job00477|x 
 - 2026-12-31T21:00 enviado entrevistas:job00477|x 
 - 2026-12-31T21:00 programado entrevistas:job00477|tiktok 
@@ -58,3 +56,5 @@ Actualizado: 01/01/2027 14:20 (hora AR) · ACTIVO
 - 2027-01-01T15:20 depurado web:887aeef1-74b9-412e-919c-e57780a95793|x de la web, a X solo van las notas del diario de la mañana
 - 2027-01-01T17:00 programado web:765dcc60-6c40-4e89-8663-48cf650d72a6|x 
 - 2027-01-01T17:20 enviado web:765dcc60-6c40-4e89-8663-48cf650d72a6|x 
+- 2027-01-01T17:40 recibido web:a0f4843c-9363-4261-9d5b-c4dafd7014f4|x 
+- 2027-01-01T17:40 depurado web:a0f4843c-9363-4261-9d5b-c4dafd7014f4|x de la web, a X solo van las notas del diario de la mañana
