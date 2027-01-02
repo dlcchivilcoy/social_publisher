@@ -1,19 +1,19 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 01/01/2027 21:20 (hora AR) · ACTIVO
+Actualizado: 01/01/2027 21:40 (hora AR) · ACTIVO
 
 ## Hoy (2027-01-01)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 0 | 1 | 0 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 4 | 0 |
 | Notas web | X | 15 | 1 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
-- X: conectado · Buffer: 5 enviadas + 0 programadas de 100 por día
+- X: conectado · Buffer: 2 enviadas + 0 programadas de 100 por día
 - TikTok: conectado · Buffer: 0 enviadas + 0 programadas de 30 por día · tope medido 13 por 24 h
 
 ## Métricas (Buffer, lo enviado en 3 días)
@@ -34,7 +34,6 @@ Actualizado: 01/01/2027 21:20 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-31T22:00 enviado entrevistas:job00476|tiktok 
 - 2026-12-31T22:00 enviado entrevistas:job00477|tiktok 
 - 2026-12-31T23:20 enviado entrevistas:job00474|tiktok 
 - 2027-01-01T09:00 recibido policiales:https://laopinionline.ar/articulo/salto-encontrar 
@@ -59,3 +58,4 @@ Actualizado: 01/01/2027 21:20 (hora AR) · ACTIVO
 - 2027-01-02T00:20 recibido bot:video_matias-zucchi_mydng4stkryq_01.mp4|x 
 - 2027-01-02T00:20 recibido bot:video_matias-zucchi_mydng4stkryq_01.mp4|tiktok 
 - 2027-01-02T00:20 programado bot:video_matias-zucchi_mydng4stkryq_01.mp4|x 
+- 2027-01-02T00:40 enviado bot:video_matias-zucchi_mydng4stkryq_01.mp4|x 
