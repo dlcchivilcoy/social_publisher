@@ -15,10 +15,10 @@
     "isAtLimit": false,
     "limit": 30,
     "scheduled": 0,
-    "sent": 0
+    "sent": 1
    },
    "pausado": false,
-   "visto": "2027-01-02T00:40:14.000Z"
+   "visto": "2027-01-02T13:20:13.000Z"
   },
   "x": {
    "desconectado": false,
@@ -30,7 +30,7 @@
     "sent": 2
    },
    "pausado": false,
-   "visto": "2027-01-02T00:40:14.000Z"
+   "visto": "2027-01-02T13:20:13.000Z"
   }
  },
  "contenidos": {
@@ -4924,19 +4924,20 @@
    "viral": false
   },
   "bot:video_matias-zucchi_mydng4stkryq_01.mp4|tiktok": {
-   "actualizado": "2027-01-02T13:00:21.000Z",
+   "actualizado": "2027-01-02T13:20:13.000Z",
    "buffer_id": "6b38f4e94ded4d9c9185ca8e",
    "categoria": "",
    "clave": "bot:video_matias-zucchi_mydng4stkryq_01.mp4|tiktok",
    "creado": "2027-01-02T00:20:34.000Z",
    "dueAt": "2027-01-02T13:03:19.000Z",
+   "enviado": "2027-01-02T13:09:14.255Z",
    "error": "",
    "espera": "",
-   "estado": "programado",
+   "estado": "enviado",
    "generado": "2027-01-02T00:00:52.000Z",
    "id": "bot:video_matias-zucchi_mydng4stkryq_01.mp4",
    "intentos": 0,
-   "link": "",
+   "link": "https://tiktok.com/@diarioyradio/video/7726196467441945857",
    "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-bomberos-intervinieron-por-un-derrame",
    "origen": "bot",
    "plataforma": "tiktok",
@@ -11992,14 +11993,6 @@
  "recortes_por_venir": 0,
  "registro": [
   {
-   "clave": "entrevistas:job00452|x",
-   "cuando": "2026-12-23T20:00:30.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "clave": "entrevistas:job00452|tiktok",
    "cuando": "2026-12-23T20:00:30.000Z",
    "estado": "pendiente",
@@ -16141,6 +16134,12 @@
    "cuando": "2027-01-02T13:00:26.000Z",
    "dueAt": "2027-01-02T13:03:19.000Z",
    "evento": "programado"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mydng4stkryq_01.mp4|tiktok",
+   "cuando": "2027-01-02T13:20:13.000Z",
+   "evento": "enviado",
+   "link": "https://tiktok.com/@diarioyradio/video/7726196467441945857"
   }
  ],
  "tandas": {
@@ -16178,7 +16177,7 @@
   ]
  },
  "ultima_limpieza_release": "2027-01-02",
- "ultima_sync": "2027-01-02T00:40:14.000Z",
+ "ultima_sync": "2027-01-02T13:20:13.000Z",
  "version": 1,
  "vistos": {
   "baja:cerro-plantium-en-santa-fe-mas-de-100-despedidos-por-la-6a7086": "2026-12-04T22:00:20.000Z",
