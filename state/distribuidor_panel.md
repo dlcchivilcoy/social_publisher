@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/01/2027 10:40 (hora AR) · ACTIVO
+Actualizado: 02/01/2027 11:00 (hora AR) · ACTIVO
 
 ## Hoy (2027-01-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 02/01/2027 10:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 4 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -20,7 +20,7 @@ Actualizado: 02/01/2027 10:40 (hora AR) · ACTIVO
 - X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 59.5 · likes 0
 - X · Reels del bot: 10 con métricas · mediana vistas/impresiones 81 · likes 0
 - X · Reels policiales: 7 con métricas · mediana vistas/impresiones 122 · likes 0
-- X · Notas web: 49 con métricas · mediana vistas/impresiones 27 · likes 0
+- X · Notas web: 47 con métricas · mediana vistas/impresiones 27 · likes 0
 - TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 278 · likes 2
 - TikTok · Reels del bot: 10 con métricas · mediana vistas/impresiones 406 · likes 3
 
@@ -33,14 +33,6 @@ Actualizado: 02/01/2027 10:40 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2027-01-01T15:20 depurado web:887aeef1-74b9-412e-919c-e57780a95793|x de la web, a X solo van las notas del diario de la mañana
-- 2027-01-01T17:00 programado web:765dcc60-6c40-4e89-8663-48cf650d72a6|x 
-- 2027-01-01T17:20 enviado web:765dcc60-6c40-4e89-8663-48cf650d72a6|x 
-- 2027-01-01T17:40 recibido web:a0f4843c-9363-4261-9d5b-c4dafd7014f4|x 
-- 2027-01-01T17:40 depurado web:a0f4843c-9363-4261-9d5b-c4dafd7014f4|x de la web, a X solo van las notas del diario de la mañana
-- 2027-01-01T19:00 recibido web:ffbcfb75-56ad-4de8-845d-4f95e58d370e|x 
-- 2027-01-01T19:00 depurado web:ffbcfb75-56ad-4de8-845d-4f95e58d370e|x de la web, a X solo van las notas del diario de la mañana
-- 2027-01-02T00:00 recibido web:b8df1c7c-4f66-40dd-932e-72075c673600|x 
 - 2027-01-02T00:00 depurado web:b8df1c7c-4f66-40dd-932e-72075c673600|x de la web, a X solo van las notas del diario de la mañana
 - 2027-01-02T00:20 recibido bot:video_matias-zucchi_mydng4stkryq_01.mp4|x 
 - 2027-01-02T00:20 recibido bot:video_matias-zucchi_mydng4stkryq_01.mp4|tiktok 
@@ -58,3 +50,11 @@ Actualizado: 02/01/2027 10:40 (hora AR) · ACTIVO
 - 2027-01-02T09:00 vencido policiales:https://www.chacabuquero.com.ar/2027/01/alguien-s no hubo lugar antes de su vencimiento
 - 2027-01-02T13:00 programado bot:video_matias-zucchi_mydng4stkryq_01.mp4|tiktok 
 - 2027-01-02T13:20 enviado bot:video_matias-zucchi_mydng4stkryq_01.mp4|tiktok 
+- 2027-01-02T14:00 recibido web:6ce7788a-e880-4c14-aa0a-7245cdbf55ad|x 
+- 2027-01-02T14:00 recibido web:9d6593ec-891b-4fb9-beb0-53884caca3ca|x 
+- 2027-01-02T14:00 recibido web:f2f112de-8eff-4e23-90d5-f9f7ebd65be0|x 
+- 2027-01-02T14:00 recibido web:16f67033-c7e6-44b8-ba61-4234baedd965|x 
+- 2027-01-02T14:00 depurado web:6ce7788a-e880-4c14-aa0a-7245cdbf55ad|x de la web, a X solo van las notas del diario de la mañana
+- 2027-01-02T14:00 depurado web:9d6593ec-891b-4fb9-beb0-53884caca3ca|x de la web, a X solo van las notas del diario de la mañana
+- 2027-01-02T14:00 depurado web:f2f112de-8eff-4e23-90d5-f9f7ebd65be0|x de la web, a X solo van las notas del diario de la mañana
+- 2027-01-02T14:00 depurado web:16f67033-c7e6-44b8-ba61-4234baedd965|x de la web, a X solo van las notas del diario de la mañana
