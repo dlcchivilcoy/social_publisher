@@ -265,6 +265,27 @@
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_502615583529c7ff.mp4",
    "youtube_url": "https://www.youtube.com/shorts/bswNejgvOBU"
   },
+  "bot:video_matias-zucchi_mydng4stkryq_01.mp4": {
+   "descripcion": "Hacia el final de la tarde del viernes 1 de enero, Bomberos Voluntarios debieron intervenir en la Farmacia Homar, ubicada en avenida Villarino 116, a raíz de un derrame de sustancias químicas. Afortunadamente, el incidente no causó daños a ninguna de las personas presentes en el comercio.\n\nAl lugar acudieron dos dotaciones integradas por diez efectivos, bajo el mando del jefe del Cuerpo Activo, Héctor Alagia, tras la convocatoria realizada por las encargadas del establecimiento.\n\nSegún explicó Alagia, el hecho se originó cuando aparentemente cedió una estantería que sostenía frascos de colección antiguos, cuyo contenido líquido quedó esparcido sobre el suelo del local.\n\nDadas las características del material derramado, intervino la Brigada de Materiales Peligrosos con equipamiento especial. Las labores se centraron en neutralizar la sustancia mediante absorbentes y recolectarla en recipientes seguros para su posterior disposición final.\n\nEl operativo demandó la colaboración de personal de Policía y Guardia Urbana, quienes cortaron el tránsito en la avenida Villarino, entre Paso y Pinto, para facilitar las maniobras del personal de emergencias.",
+   "duracion_seg": 36.5,
+   "generado": "2027-01-02T00:00:52.000Z",
+   "id": "bot:video_matias-zucchi_mydng4stkryq_01.mp4",
+   "localidad": "Chivilcoy",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-bomberos-intervinieron-por-un-derrame",
+   "origen": "bot",
+   "plataformas": [
+    "x",
+    "tiktok"
+   ],
+   "prioridad": 7,
+   "tipo": "video",
+   "titulo": "Bomberos intervinieron por un derrame químico en una farmacia céntrica",
+   "urgente": false,
+   "video_bytes": 11077483,
+   "video_mb": 10.6,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d02da6d204058985.mp4",
+   "youtube_url": "https://www.youtube.com/shorts/TBcu4QWXI_E"
+  },
   "entrevistas:job00448": {
    "descripcion": "Laura Azcola, Directora Municipal de Discapacidad de Chivilcoy, advirtió sobre la importancia de controlar la fecha de vencimiento del CUD. Explicó que al vencerse se caen los beneficios asociados y detalló el trabajo del equipo para reactivarlos.",
    "duracion_seg": null,
@@ -5154,6 +5175,62 @@
    "vence": "2026-12-30T01:00:17.000Z",
    "video_bytes": 10296804,
    "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_502615583529c7ff.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mydng4stkryq_01.mp4|tiktok": {
+   "actualizado": "2027-01-02T00:20:34.000Z",
+   "buffer_id": "",
+   "categoria": "",
+   "clave": "bot:video_matias-zucchi_mydng4stkryq_01.mp4|tiktok",
+   "creado": "2027-01-02T00:20:34.000Z",
+   "dueAt": "",
+   "error": "",
+   "espera": "TikTok sale en tandas (10:00, 18:00, 21:00): espera la próxima",
+   "estado": "pendiente",
+   "generado": "2027-01-02T00:00:52.000Z",
+   "id": "bot:video_matias-zucchi_mydng4stkryq_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-bomberos-intervinieron-por-un-derrame",
+   "origen": "bot",
+   "plataforma": "tiktok",
+   "prioridad": 7,
+   "texto": "Bomberos intervinieron por un derrame químico en una farmacia céntrica\n\nPersonal de emergencias trabajó para neutralizar y recolectar líquidos esparcidos tras la caída de una estantería con frascos antiguos en la Farmacia Homar, según explicó el jefe del Cuerpo Activo, Héctor Alagia. El incidente no provocó daños a las personas presentes en el comercio.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-bomberos-intervinieron-por-un-derrame\n\n#chivilcoy #diariolacampaña #radiodelcentro",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Bomberos intervinieron por un derrame químico en una farmacia céntrica",
+   "urgente": false,
+   "vence": "2027-01-04T00:00:52.000Z",
+   "video_bytes": 11077483,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d02da6d204058985.mp4",
+   "viral": false
+  },
+  "bot:video_matias-zucchi_mydng4stkryq_01.mp4|x": {
+   "actualizado": "2027-01-02T00:20:38.000Z",
+   "buffer_id": "6b3842d77dc5efb27385169a",
+   "clave": "bot:video_matias-zucchi_mydng4stkryq_01.mp4|x",
+   "creado": "2027-01-02T00:20:34.000Z",
+   "dueAt": "2027-01-02T00:22:56.000Z",
+   "error": "",
+   "espera": "",
+   "estado": "programado",
+   "generado": "2027-01-02T00:00:52.000Z",
+   "id": "bot:video_matias-zucchi_mydng4stkryq_01.mp4",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-bomberos-intervinieron-por-un-derrame",
+   "noticia": "nota:chivilcoy-sociedad-chivilcoy-bomberos-intervinieron-por-un-derrame",
+   "origen": "bot",
+   "plataforma": "x",
+   "prioridad": 7,
+   "texto": "Bomberos intervinieron por un derrame químico en una farmacia céntrica\n\nEl hecho ocurrió tras ceder una estantería con frascos antiguos, según explicó el jefe del Cuerpo Activo. El incidente no causó daños a las personas presentes.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-sociedad-chivilcoy-bomberos-intervinieron-por-un-derrame",
+   "texto_v": 2,
+   "tipo": "video",
+   "titulo": "Bomberos intervinieron por un derrame químico en una farmacia céntrica",
+   "urgente": false,
+   "vence": "2027-01-02T02:00:52.000Z",
+   "video_bytes": 11077483,
+   "video_url": "https://github.com/dlcchivilcoy/social_publisher/releases/download/reel-latest/dist_d02da6d204058985.mp4",
    "viral": false
   },
   "entrevistas:job00448|tiktok": {
@@ -12674,27 +12751,6 @@
  "recortes_por_venir": 0,
  "registro": [
   {
-   "clave": "entrevistas:job00449",
-   "cuando": "2026-12-23T18:00:40.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00449|x",
-   "cuando": "2026-12-23T18:00:48.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
-   "clave": "entrevistas:job00449|tiktok",
-   "cuando": "2026-12-23T18:00:48.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
-  {
    "buffer_id": "6b2c0c5245634be0ca2a8357",
    "clave": "entrevistas:job00449|x",
    "cuando": "2026-12-23T18:00:50.000Z",
@@ -16818,6 +16874,29 @@
    "cuando": "2027-01-02T00:00:43.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mydng4stkryq_01.mp4|x",
+   "cuando": "2027-01-02T00:20:37.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "clave": "bot:video_matias-zucchi_mydng4stkryq_01.mp4|tiktok",
+   "cuando": "2027-01-02T00:20:38.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "bot"
+  },
+  {
+   "buffer_id": "6b3842d77dc5efb27385169a",
+   "clave": "bot:video_matias-zucchi_mydng4stkryq_01.mp4|x",
+   "cuando": "2027-01-02T00:20:39.000Z",
+   "dueAt": "2027-01-02T00:22:56.000Z",
+   "evento": "programado"
   }
  ],
  "tandas": {
@@ -16913,6 +16992,7 @@
   "bot:video_matias-zucchi_my0uphxf9df7_01.mp4": "2026-12-24T01:20:17.000Z",
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
   "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4": "2026-12-29T23:00:45.000Z",
+  "bot:video_matias-zucchi_mydng4stkryq_01.mp4": "2027-01-02T00:20:34.000Z",
   "entrevistas:job00377": "2026-12-03T17:00:21.000Z",
   "entrevistas:job00378": "2026-12-03T19:40:14.000Z",
   "entrevistas:job00379": "2026-12-03T17:40:15.000Z",
