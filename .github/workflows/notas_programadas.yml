@@ -1,0 +1,59 @@
+name: Notas programadas
+
+# Carga a su hora las notas que dejó el editor, con la computadora apagada. Ver notas_programadas/nube.py.
+# No tiene horario propio: se pone en marcha al programar notas. Si no alcanzan las 5 h 30 de una corrida, sigue la otra.
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'esperar = cargar cada nota a su hora; probar = solo comprobar, no carga nada'
+        required: false
+        default: 'esperar'
+
+concurrency:
+  group: notas-programadas-${{ inputs.modo }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  TZ: America/Argentina/Buenos_Aires
+  PYTHONUNBUFFERED: '1'
+
+jobs:
+  tanda1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      falta: ${{ steps.cargar.outputs.falta }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests cryptography
+      - id: cargar
+        env:
+          EDITORIAL_MCP_TOKEN: ${{ secrets.EDITORIAL_MCP_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MODO: ${{ inputs.modo }}
+        run: |
+          if [ "$MODO" = "probar" ]; then python -m notas_programadas.nube --probar
+          else python -m notas_programadas.nube --esperar; fi
+
+  tanda2:
+    needs: tanda1
+    if: ${{ !cancelled() && inputs.modo != 'probar' && needs.tanda1.outputs.falta != 'no' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests cryptography
+      - env:
+          EDITORIAL_MCP_TOKEN: ${{ secrets.EDITORIAL_MCP_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m notas_programadas.nube --esperar
