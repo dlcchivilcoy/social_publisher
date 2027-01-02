@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 01/01/2027 20:40 (hora AR) · ACTIVO
+Actualizado: 01/01/2027 21:00 (hora AR) · ACTIVO
 
 ## Hoy (2027-01-01)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 01/01/2027 20:40 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 4 | 0 |
-| Notas web | X | 15 | 1 | 0 | 0 | 0 | 0 | 3 |
+| Notas web | X | 15 | 1 | 0 | 0 | 0 | 0 | 4 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -21,7 +21,7 @@ Actualizado: 01/01/2027 20:40 (hora AR) · ACTIVO
 - X · Reels del bot: 10 con métricas · mediana vistas/impresiones 81 · likes 0
 - X · Reels policiales: 8 con métricas · mediana vistas/impresiones 115.5 · likes 0
 - X · Notas web: 62 con métricas · mediana vistas/impresiones 27 · likes 0
-- TikTok · Recortes de entrevistas: 31 con métricas · mediana vistas/impresiones 282 · likes 2
+- TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 278 · likes 2
 - TikTok · Reels del bot: 10 con métricas · mediana vistas/impresiones 406 · likes 3
 
 ## Cuota de la API de Buffer
@@ -33,8 +33,6 @@ Actualizado: 01/01/2027 20:40 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-31T21:00 programado entrevistas:job00477|tiktok 
-- 2026-12-31T21:00 programado entrevistas:job00476|tiktok 
 - 2026-12-31T21:00 programado entrevistas:job00475|tiktok 
 - 2026-12-31T21:00 programado entrevistas:job00474|tiktok 
 - 2026-12-31T22:00 enviado entrevistas:job00475|tiktok 
@@ -58,3 +56,5 @@ Actualizado: 01/01/2027 20:40 (hora AR) · ACTIVO
 - 2027-01-01T17:40 depurado web:a0f4843c-9363-4261-9d5b-c4dafd7014f4|x de la web, a X solo van las notas del diario de la mañana
 - 2027-01-01T19:00 recibido web:ffbcfb75-56ad-4de8-845d-4f95e58d370e|x 
 - 2027-01-01T19:00 depurado web:ffbcfb75-56ad-4de8-845d-4f95e58d370e|x de la web, a X solo van las notas del diario de la mañana
+- 2027-01-02T00:00 recibido web:b8df1c7c-4f66-40dd-932e-72075c673600|x 
+- 2027-01-02T00:00 depurado web:b8df1c7c-4f66-40dd-932e-72075c673600|x de la web, a X solo van las notas del diario de la mañana
