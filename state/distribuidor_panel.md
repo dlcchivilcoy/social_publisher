@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 02/01/2027 12:20 (hora AR) · ACTIVO
+Actualizado: 02/01/2027 12:40 (hora AR) · ACTIVO
 
 ## Hoy (2027-01-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 02/01/2027 12:20 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 4 | 0 |
-| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 4 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -33,8 +33,6 @@ Actualizado: 02/01/2027 12:20 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2027-01-02T00:00 depurado web:b8df1c7c-4f66-40dd-932e-72075c673600|x de la web, a X solo van las notas del diario de la mañana
-- 2027-01-02T00:20 recibido bot:video_matias-zucchi_mydng4stkryq_01.mp4|x 
 - 2027-01-02T00:20 recibido bot:video_matias-zucchi_mydng4stkryq_01.mp4|tiktok 
 - 2027-01-02T00:20 programado bot:video_matias-zucchi_mydng4stkryq_01.mp4|x 
 - 2027-01-02T00:40 enviado bot:video_matias-zucchi_mydng4stkryq_01.mp4|x 
@@ -58,3 +56,5 @@ Actualizado: 02/01/2027 12:20 (hora AR) · ACTIVO
 - 2027-01-02T14:00 depurado web:9d6593ec-891b-4fb9-beb0-53884caca3ca|x de la web, a X solo van las notas del diario de la mañana
 - 2027-01-02T14:00 depurado web:f2f112de-8eff-4e23-90d5-f9f7ebd65be0|x de la web, a X solo van las notas del diario de la mañana
 - 2027-01-02T14:00 depurado web:16f67033-c7e6-44b8-ba61-4234baedd965|x de la web, a X solo van las notas del diario de la mañana
+- 2027-01-02T15:40 recibido web:a7967f7b-83b8-43ea-8b86-764b29883526|x 
+- 2027-01-02T15:40 depurado web:a7967f7b-83b8-43ea-8b86-764b29883526|x de la web, a X solo van las notas del diario de la mañana

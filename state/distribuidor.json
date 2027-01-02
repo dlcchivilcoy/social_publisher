@@ -3258,6 +3258,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/moquehua-chivilcoy-entrega-de-certificados-a-23-estudiantes-que",
    "volanta": "Moquehuá"
   },
+  "web:a7967f7b-83b8-43ea-8b86-764b29883526": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Aprehendieron a dos personas mientras desarmaban una moto robada Personal policial y efectivos de la SubDDI Chivilcoy realizaron un procedimiento conjunto el jueves 31 de diciembre, que culminó con dos aprehensiones y el secuestro de una motocicleta denunciada como robada horas antes. Según la información difundida, al ingresar a un domicilio ubicado en calle 88 N.º 519, los efectivos encontraron a Braian Mitrovich, de 29 años, y a un adolescente de 14 años mientras desarmaban una...",
+   "generado": "2027-01-02T15:31:10.963Z",
+   "id": "web:a7967f7b-83b8-43ea-8b86-764b29883526",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_c4f49a300c46438188856eb80eff83d5~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-dos-personas-mientras",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Aprehendieron a dos personas mientras desarmaban una moto robada",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-policiales-chivilcoy-aprehendieron-a-dos-personas-mientras",
+   "volanta": "Chivilcoy · Policiales"
+  },
   "web:a85781ce-522f-4703-8496-070409ca770c": {
    "categoria": "",
    "descripcion": "Chivilcoy: Nahuel Del Valle: “Cerrar el año dentro de una cancha, jugando unos minutos, para mí fue un premio, porque la verdad que no me lo esperaba” Nahuel Del Valle dialogó en el programa Mañana del Centro, emitido por Radio del Centro, donde abordó su momento deportivo en Colón de Chivilcoy, su función dentro del plantel conducido por Maxi, la consagración local y su situación física con vistas a los próximos compromisos. Durante la entrevista, el jugador explicó que la última etapa en...",
@@ -10652,6 +10671,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:a7967f7b-83b8-43ea-8b86-764b29883526|x": {
+   "actualizado": "2027-01-02T15:40:20.000Z",
+   "buffer_id": "",
+   "clave": "web:a7967f7b-83b8-43ea-8b86-764b29883526|x",
+   "creado": "2027-01-02T15:40:15.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2027-01-02T15:31:10.963Z",
+   "id": "web:a7967f7b-83b8-43ea-8b86-764b29883526",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-dos-personas-mientras",
+   "noticia": "nota:chivilcoy-policiales-chivilcoy-aprehendieron-a-dos-personas-mientras",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Aprehendieron a dos personas mientras desarmaban una moto robada\n\nPersonal policial y de la SubDDI secuestraron una motocicleta denunciada como robada y aprehendieron a dos personas durante un procedimiento conjunto.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-policiales-chivilcoy-aprehendieron-a-dos-personas-mientras",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Aprehendieron a dos personas mientras desarmaban una moto robada",
+   "urgente": false,
+   "vence": "2027-01-02T19:31:10.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:a85781ce-522f-4703-8496-070409ca770c|x": {
    "actualizado": "2026-12-24T10:00:25.000Z",
    "buffer_id": "",
@@ -12016,20 +12062,6 @@
  },
  "recortes_por_venir": 0,
  "registro": [
-  {
-   "buffer_id": "6b2c28742880381f190dca7b",
-   "clave": "entrevistas:job00452|x",
-   "cuando": "2026-12-23T20:00:53.000Z",
-   "dueAt": "2026-12-23T20:02:44.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b2c36703bd26f9f13fa21b6",
-   "clave": "bot:video_matias-zucchi_my0alo6yz5iq_01.mp4|tiktok",
-   "cuando": "2026-12-23T21:00:38.000Z",
-   "dueAt": "2026-12-23T21:03:36.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b2c367219ced2050a6f3f03",
    "clave": "entrevistas:job00452|tiktok",
@@ -16164,6 +16196,20 @@
    "cuando": "2027-01-02T14:00:51.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:a7967f7b-83b8-43ea-8b86-764b29883526|x",
+   "cuando": "2027-01-02T15:40:20.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:a7967f7b-83b8-43ea-8b86-764b29883526|x",
+   "cuando": "2027-01-02T15:40:20.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -16732,6 +16778,7 @@
   "web:a726b3f7-3e92-45c5-9369-0442b5fdb5f0": "2026-12-16T09:05:08.000Z",
   "web:a749c295-b7af-4a56-a9e4-d0e9f03a4c4d": "2026-12-23T09:05:45.000Z",
   "web:a779061d-2d5c-497e-8041-c0aa8dea937b": "2026-12-09T01:00:18.000Z",
+  "web:a7967f7b-83b8-43ea-8b86-764b29883526": "2027-01-02T15:40:15.000Z",
   "web:a85781ce-522f-4703-8496-070409ca770c": "2026-12-24T09:05:14.000Z",
   "web:a8b165a0-65ee-4418-a59d-5e93f7a29e93": "2026-12-17T09:05:55.000Z",
   "web:a9a8c502-50b1-44b8-b998-3ad610131e32": "2026-12-07T09:03:19.000Z",
