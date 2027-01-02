@@ -1,5 +1,5 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 01/01/2027 22:00 (hora AR) · ACTIVO
+Actualizado: 01/01/2027 22:20 (hora AR) · ACTIVO
 
 ## Hoy (2027-01-01)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
@@ -9,7 +9,7 @@ Actualizado: 01/01/2027 22:00 (hora AR) · ACTIVO
 | Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 4 | 0 |
-| Notas web | X | 15 | 1 | 0 | 0 | 0 | 0 | 4 |
+| Notas web | X | 15 | 1 | 0 | 0 | 0 | 0 | 5 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -34,8 +34,6 @@ Actualizado: 01/01/2027 22:00 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2026-12-31T22:00 enviado entrevistas:job00477|tiktok 
-- 2026-12-31T23:20 enviado entrevistas:job00474|tiktok 
 - 2027-01-01T09:00 recibido policiales:https://laopinionline.ar/articulo/salto-encontrar 
 - 2027-01-01T09:00 recibido policiales:https://bragadoesnoticia.com.ar/siguen-pasando-un 
 - 2027-01-01T09:00 recibido policiales:https://chacabucoenred.com/choque-entre-camion-y- 
@@ -59,3 +57,5 @@ Actualizado: 01/01/2027 22:00 (hora AR) · ACTIVO
 - 2027-01-02T00:20 recibido bot:video_matias-zucchi_mydng4stkryq_01.mp4|tiktok 
 - 2027-01-02T00:20 programado bot:video_matias-zucchi_mydng4stkryq_01.mp4|x 
 - 2027-01-02T00:40 enviado bot:video_matias-zucchi_mydng4stkryq_01.mp4|x 
+- 2027-01-02T01:20 recibido web:29a695c4-d614-4533-b48d-34ea8f99bf83|x 
+- 2027-01-02T01:20 depurado web:29a695c4-d614-4533-b48d-34ea8f99bf83|x de la web, a X solo van las notas del diario de la mañana

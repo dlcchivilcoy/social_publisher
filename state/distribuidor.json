@@ -2372,6 +2372,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-seguridad-chivilcoy-realizaron-una-nueva-mesa-de",
    "volanta": "Chivilcoy · Seguridad"
   },
+  "web:29a695c4-d614-4533-b48d-34ea8f99bf83": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Gimnasia y Esgrima canceló el fichaje de un delantero por su situación judicial CHIVILCOY.– El Club Social, Cultural y Deportivo Gimnasia y Esgrima informó este viernes que dejó sin efecto la incorporación del delantero Ramón Ledesma, quien había sido anunciado oficialmente el pasado 30 de diciembre como uno de los refuerzos para afrontar el Torneo Federal A. La decisión se tomó luego de que la institución tomara conocimiento de la situación judicial que involucra al futbolista y...",
+   "generado": "2027-01-02T01:00:28.905Z",
+   "id": "web:29a695c4-d614-4533-b48d-34ea8f99bf83",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_150a8adb94954c839b10ec0fa827241c~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-gimnasia-y-esgrima-cancelo-el-fichaje-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Gimnasia y Esgrima canceló el fichaje de un delantero por su situación judicial",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-deportes-chivilcoy-gimnasia-y-esgrima-cancelo-el-fichaje-de",
+   "volanta": "Chivilcoy · Deportes"
+  },
   "web:2b896ed5-ceb2-46f3-8a23-b9991f91d660": {
    "categoria": "",
    "descripcion": "Chivilcoy: Gianfranco Vaccaro analizó la situación partidaria y planteó: “Desde el radicalismo tenemos algo claro, que separados no podemos ir más” El presidente del Comité de la Unión Cívica Radical de Chivilcoy, Gianfranco Vaccaro, realizó un balance sobre sus primeros meses al frente de la conducción partidaria local, evaluó la coyuntura política y delineó los principales desafíos institucionales y electorales del espacio. En diálogo radial, el dirigente de 26 años enfatizó la necesidad de...",
@@ -9406,6 +9425,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:29a695c4-d614-4533-b48d-34ea8f99bf83|x": {
+   "actualizado": "2027-01-02T01:20:14.000Z",
+   "buffer_id": "",
+   "clave": "web:29a695c4-d614-4533-b48d-34ea8f99bf83|x",
+   "creado": "2027-01-02T01:20:13.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2027-01-02T01:00:28.905Z",
+   "id": "web:29a695c4-d614-4533-b48d-34ea8f99bf83",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-gimnasia-y-esgrima-cancelo-el-fichaje-de",
+   "noticia": "nota:chivilcoy-deportes-chivilcoy-gimnasia-y-esgrima-cancelo-el-fichaje-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Gimnasia y Esgrima canceló el fichaje de un delantero por su situación judicial\n\nEl club informó que dejó sin efecto la llegada del delantero Ramón Ledesma tras conocer su situación judicial. Había sido anunciado para el Torneo Federal A.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-deportes-chivilcoy-gimnasia-y-esgrima-cancelo-el-fichaje-de",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Gimnasia y Esgrima canceló el fichaje de un delantero por su situación judicial",
+   "urgente": false,
+   "vence": "2027-01-02T05:00:28.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:2b896ed5-ceb2-46f3-8a23-b9991f91d660|x": {
    "actualizado": "2026-12-29T10:00:31.000Z",
    "buffer_id": "",
@@ -12751,19 +12797,6 @@
  },
  "recortes_por_venir": 0,
  "registro": [
-  {
-   "clave": "entrevistas:job00450",
-   "cuando": "2026-12-23T18:20:19.000Z",
-   "evento": "entrevista_aprobada"
-  },
-  {
-   "clave": "entrevistas:job00450|x",
-   "cuando": "2026-12-23T18:20:23.000Z",
-   "estado": "pendiente",
-   "evento": "recibido",
-   "motivo": "",
-   "origen": "entrevistas"
-  },
   {
    "clave": "entrevistas:job00450|tiktok",
    "cuando": "2026-12-23T18:20:23.000Z",
@@ -16897,6 +16930,20 @@
    "cuando": "2027-01-02T00:40:15.000Z",
    "evento": "enviado",
    "link": "https://x.com/3000669687/status/2139155484267458939"
+  },
+  {
+   "clave": "web:29a695c4-d614-4533-b48d-34ea8f99bf83|x",
+   "cuando": "2027-01-02T01:20:14.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:29a695c4-d614-4533-b48d-34ea8f99bf83|x",
+   "cuando": "2027-01-02T01:20:14.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -17274,6 +17321,7 @@
   "web:28fcf2c2-34c5-4f5d-8ca8-4c4948bcb7ed": "2026-12-04T16:00:22.000Z",
   "web:29303d1b-0a8b-4f39-a3d3-cc14ae039939": "2026-12-21T09:05:22.000Z",
   "web:296a3fec-a530-409a-bdc1-d1839b804ea1": "2026-12-15T09:05:19.000Z",
+  "web:29a695c4-d614-4533-b48d-34ea8f99bf83": "2027-01-02T01:20:13.000Z",
   "web:29fcf1e5-fe71-4235-8810-0c7987612db8": "2026-12-16T16:40:15.000Z",
   "web:2a0281ef-852e-4a83-92b8-545c7d2f2ac5": "2026-12-18T09:06:29.000Z",
   "web:2af0724f-13b2-43a2-8180-7c20c131e37e": "2026-12-04T09:07:13.000Z",
