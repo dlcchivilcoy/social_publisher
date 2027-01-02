@@ -3828,6 +3828,25 @@
    "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/futbol-tomas-damelio-tras-llevar-a-independiente-a-la-final-teniamos",
    "volanta": "Fútbol"
   },
+  "web:e62a0c9e-5e2d-4aa4-bc14-c69967355252": {
+   "categoria": "",
+   "descripcion": "Chivilcoy: Confirmaron ascensos para efectivos de la Policía bonaerense en dependencias locales El Ministerio de Seguridad de la Provincia de Buenos Aires oficializó los ascensos correspondientes al ciclo 2026 para el personal de la Policía bonaerense, con varias promociones confirmadas en distintas dependencias de Chivilcoy y la región. Entre las novedades más destacadas se encuentra el ascenso de Carlos Gastón Perotti, actual titular de la Policía Comunal —cargo que ocupa desde octubre de...",
+   "generado": "2027-01-02T19:34:32.224Z",
+   "id": "web:e62a0c9e-5e2d-4aa4-bc14-c69967355252",
+   "imagen_url": "https://static.wixstatic.com/media/82cea5_9ecafe9e9ef74738b791a92b88180cb2~mv2.jpg",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-seguridad-chivilcoy-confirmaron-ascensos-para-efectivos-de",
+   "origen": "web",
+   "plataformas": [
+    "x"
+   ],
+   "prioridad": 6,
+   "solo_finde": false,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Confirmaron ascensos para efectivos de la Policía bonaerense en dependencias locales",
+   "urgente": false,
+   "url_canonica": "https://www.xn--diariolacampaa-2nb.com.ar/single-post/chivilcoy-seguridad-chivilcoy-confirmaron-ascensos-para-efectivos-de",
+   "volanta": "Chivilcoy · Seguridad"
+  },
   "web:e6e57de1-d3cc-4b8a-9793-4c46582ff603": {
    "categoria": "",
    "descripcion": "Chivilcoy: Valentín Miranda fijó postura: “las reglas de juego electorales deben tener la definición más rápida posible; que se cambien y se manipulen a último momento no es lo mejor nunca” CHIVILCOY.– En diálogo con Radio del Centro, el diputado provincial de la Unión Cívica Radical, Valentín Miranda, realizó un balance exhaustivo del cierre de año parlamentario en la Cámara de Diputados de la Provincia de Buenos Aires. Durante la entrevista, el legislador oriundo de Trenque Lauquen analizó...",
@@ -11420,6 +11439,33 @@
    "video_url": "",
    "viral": false
   },
+  "web:e62a0c9e-5e2d-4aa4-bc14-c69967355252|x": {
+   "actualizado": "2027-01-02T19:40:28.000Z",
+   "buffer_id": "",
+   "clave": "web:e62a0c9e-5e2d-4aa4-bc14-c69967355252|x",
+   "creado": "2027-01-02T19:40:23.000Z",
+   "dueAt": "",
+   "error": "de la web, a X solo van las notas del diario de la mañana",
+   "estado": "descartado",
+   "generado": "2027-01-02T19:34:32.224Z",
+   "id": "web:e62a0c9e-5e2d-4aa4-bc14-c69967355252",
+   "intentos": 0,
+   "link": "",
+   "nota_url": "https://www.diariolacampaña.com.ar/n/chivilcoy-seguridad-chivilcoy-confirmaron-ascensos-para-efectivos-de",
+   "noticia": "nota:chivilcoy-seguridad-chivilcoy-confirmaron-ascensos-para-efectivos-de",
+   "origen": "web",
+   "plataforma": "x",
+   "prioridad": 6,
+   "texto": "Chivilcoy: Confirmaron ascensos para efectivos de la Policía bonaerense en dependencias locales\n\nEl Ministerio de Seguridad bonaerense oficializó ascensos en la Policía de la provincia, con promociones en dependencias locales.\n\nhttps://www.diariolacampaña.com.ar/n/chivilcoy-seguridad-chivilcoy-confirmaron-ascensos-para-efectivos-de",
+   "texto_v": 2,
+   "tipo": "nota",
+   "titulo": "Chivilcoy: Confirmaron ascensos para efectivos de la Policía bonaerense en dependencias locales",
+   "urgente": false,
+   "vence": "2027-01-02T23:34:32.000Z",
+   "video_bytes": 0,
+   "video_url": "",
+   "viral": false
+  },
   "web:e6e57de1-d3cc-4b8a-9793-4c46582ff603|x": {
    "actualizado": "2026-12-31T10:40:18.000Z",
    "buffer_id": "6b361b1b066df54c82f97d24",
@@ -11822,20 +11868,6 @@
  },
  "recortes_por_venir": 0,
  "registro": [
-  {
-   "buffer_id": "6b2c367219ced2050a6f3f03",
-   "clave": "entrevistas:job00452|tiktok",
-   "cuando": "2026-12-23T21:00:38.000Z",
-   "dueAt": "2026-12-23T21:23:38.000Z",
-   "evento": "programado"
-  },
-  {
-   "buffer_id": "6b2c3673f4651c6202b4147a",
-   "clave": "entrevistas:job00451|tiktok",
-   "cuando": "2026-12-23T21:00:38.000Z",
-   "dueAt": "2026-12-23T21:43:15.000Z",
-   "evento": "programado"
-  },
   {
    "buffer_id": "6b2c3674f4651c6202b414c5",
    "clave": "entrevistas:job00450|tiktok",
@@ -15970,6 +16002,20 @@
    "cuando": "2027-01-02T15:40:20.000Z",
    "evento": "depurado",
    "motivo": "de la web, a X solo van las notas del diario de la mañana"
+  },
+  {
+   "clave": "web:e62a0c9e-5e2d-4aa4-bc14-c69967355252|x",
+   "cuando": "2027-01-02T19:40:28.000Z",
+   "estado": "pendiente",
+   "evento": "recibido",
+   "motivo": "",
+   "origen": "web"
+  },
+  {
+   "clave": "web:e62a0c9e-5e2d-4aa4-bc14-c69967355252|x",
+   "cuando": "2027-01-02T19:40:28.000Z",
+   "evento": "depurado",
+   "motivo": "de la web, a X solo van las notas del diario de la mañana"
   }
  ],
  "tandas": {
@@ -16066,7 +16112,6 @@
   "bot:video_matias-zucchi_my0xxkzz9wvq_01.mp4": "2026-12-24T02:40:40.000Z",
   "bot:video_matias-zucchi_my9ay4pmstdw_01.mp4": "2026-12-29T23:00:45.000Z",
   "bot:video_matias-zucchi_mydng4stkryq_01.mp4": "2027-01-02T00:20:34.000Z",
-  "entrevistas:job00378": "2026-12-03T19:40:14.000Z",
   "entrevistas:job00383": "2026-12-04T17:00:21.000Z",
   "entrevistas:job00384": "2026-12-04T18:00:20.000Z",
   "entrevistas:job00385": "2026-12-04T18:40:15.000Z",
@@ -16632,6 +16677,7 @@
   "web:e47dbd70-9724-402c-9335-9662f887e219": "2026-12-10T09:03:36.000Z",
   "web:e4aae5fd-301f-473f-bf0b-13fd01102b0e": "2026-12-26T21:20:18.000Z",
   "web:e4d5a6cf-e865-4387-b88f-88947f820604": "2026-12-24T09:05:14.000Z",
+  "web:e62a0c9e-5e2d-4aa4-bc14-c69967355252": "2027-01-02T19:40:23.000Z",
   "web:e637af0c-af94-4ac1-a847-ba7c70244d69": "2026-12-09T09:04:06.000Z",
   "web:e6e57de1-d3cc-4b8a-9793-4c46582ff603": "2026-12-31T09:05:27.000Z",
   "web:e70e221d-7af2-405e-8684-fa16ab767945": "2026-12-13T09:00:19.000Z",
