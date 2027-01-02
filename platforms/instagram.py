@@ -284,7 +284,11 @@ def _es_transitorio(resp) -> bool:
         err = (resp.json() or {}).get("error") or {}
     except ValueError:
         return False
-    return bool(err.get("is_transient")) or err.get("code") in (1, 2, 4, 17, 32, 341)
+    # 9007 / 2207027 «Media ID is not available: el contenido no está listo» (02/01/2027, el carrusel de Viglietti): el
+    # contenedor ya decía FINISHED y al publicarlo Instagram contestó que no. Dice is_transient=false, pero con esperar
+    # unos segundos sale.
+    return (bool(err.get("is_transient")) or err.get("code") in (1, 2, 4, 17, 32, 341, 9007)
+            or err.get("error_subcode") == 2207027)
 
 
 def _clave_caption(texto: str) -> str:
