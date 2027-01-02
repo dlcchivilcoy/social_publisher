@@ -1,15 +1,15 @@
 # Distribuidor X / TikTok — panel
-Actualizado: 01/01/2027 23:40 (hora AR) · ACTIVO
+Actualizado: 02/01/2027 06:00 (hora AR) · ACTIVO
 
-## Hoy (2027-01-01)
+## Hoy (2027-01-02)
 | Origen | Red | Cupo | enviado | programado | pendiente | error | vencido | descartado |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Recortes de entrevistas | X | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Recortes de entrevistas | TikTok | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | X | 10 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Reels del bot | TikTok | 20 | 0 | 0 | 1 | 0 | 0 | 0 |
+| Reels del bot | X | 10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Reels del bot | TikTok | 20 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Reels policiales | X | 6 | 0 | 0 | 0 | 0 | 4 | 0 |
-| Notas web | X | 15 | 1 | 0 | 0 | 0 | 0 | 5 |
+| Notas web | X | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nacionales y categorías | X | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Canales
@@ -19,7 +19,7 @@ Actualizado: 01/01/2027 23:40 (hora AR) · ACTIVO
 ## Métricas (Buffer, lo enviado en 3 días)
 - X · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 59.5 · likes 0
 - X · Reels del bot: 10 con métricas · mediana vistas/impresiones 81 · likes 0
-- X · Reels policiales: 8 con métricas · mediana vistas/impresiones 115.5 · likes 0
+- X · Reels policiales: 7 con métricas · mediana vistas/impresiones 122 · likes 0
 - X · Notas web: 62 con métricas · mediana vistas/impresiones 27 · likes 0
 - TikTok · Recortes de entrevistas: 30 con métricas · mediana vistas/impresiones 278 · likes 2
 - TikTok · Reels del bot: 10 con métricas · mediana vistas/impresiones 406 · likes 3
@@ -34,14 +34,6 @@ Actualizado: 01/01/2027 23:40 (hora AR) · ACTIVO
 - X · Chivilcoy: El último baile de la Li.Ch.F.A.: Saludent y El Olimpo van  — Invalid post: Twitter / X posts cannot exceed 280 characters.
 
 ## Últimos movimientos
-- 2027-01-01T09:00 recibido policiales:https://laopinionline.ar/articulo/salto-encontrar 
-- 2027-01-01T09:00 recibido policiales:https://bragadoesnoticia.com.ar/siguen-pasando-un 
-- 2027-01-01T09:00 recibido policiales:https://chacabucoenred.com/choque-entre-camion-y- 
-- 2027-01-01T09:00 recibido policiales:https://www.chacabuquero.com.ar/2026/12/incendio- 
-- 2027-01-01T09:00 vencido policiales:https://laopinionline.ar/articulo/salto-encontrar no hubo lugar antes de su vencimiento
-- 2027-01-01T09:00 vencido policiales:https://bragadoesnoticia.com.ar/siguen-pasando-un no hubo lugar antes de su vencimiento
-- 2027-01-01T09:00 vencido policiales:https://chacabucoenred.com/choque-entre-camion-y- no hubo lugar antes de su vencimiento
-- 2027-01-01T09:00 vencido policiales:https://www.chacabuquero.com.ar/2026/12/incendio- no hubo lugar antes de su vencimiento
 - 2027-01-01T14:00 recibido web:765dcc60-6c40-4e89-8663-48cf650d72a6|x 
 - 2027-01-01T15:20 recibido web:887aeef1-74b9-412e-919c-e57780a95793|x 
 - 2027-01-01T15:20 depurado web:887aeef1-74b9-412e-919c-e57780a95793|x de la web, a X solo van las notas del diario de la mañana
@@ -59,3 +51,11 @@ Actualizado: 01/01/2027 23:40 (hora AR) · ACTIVO
 - 2027-01-02T00:40 enviado bot:video_matias-zucchi_mydng4stkryq_01.mp4|x 
 - 2027-01-02T01:20 recibido web:29a695c4-d614-4533-b48d-34ea8f99bf83|x 
 - 2027-01-02T01:20 depurado web:29a695c4-d614-4533-b48d-34ea8f99bf83|x de la web, a X solo van las notas del diario de la mañana
+- 2027-01-02T09:00 recibido policiales:https://bragadoesnoticia.com.ar/despiste-en-ruta- 
+- 2027-01-02T09:00 recibido policiales:https://www.chacabuquero.com.ar/2027/01/incendio- 
+- 2027-01-02T09:00 recibido policiales:https://www.lamanana.com.ar/ano-nuevo-secuestraro 
+- 2027-01-02T09:00 recibido policiales:https://www.chacabuquero.com.ar/2027/01/alguien-s 
+- 2027-01-02T09:00 vencido policiales:https://bragadoesnoticia.com.ar/despiste-en-ruta- no hubo lugar antes de su vencimiento
+- 2027-01-02T09:00 vencido policiales:https://www.chacabuquero.com.ar/2027/01/incendio- no hubo lugar antes de su vencimiento
+- 2027-01-02T09:00 vencido policiales:https://www.lamanana.com.ar/ano-nuevo-secuestraro no hubo lugar antes de su vencimiento
+- 2027-01-02T09:00 vencido policiales:https://www.chacabuquero.com.ar/2027/01/alguien-s no hubo lugar antes de su vencimiento
